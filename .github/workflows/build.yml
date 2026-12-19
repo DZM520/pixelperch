@@ -23,6 +23,16 @@ jobs:
       - name: Build
         working-directory: repo
         run: cargo build --release --locked
+      - name: Make the installed-app build (package identity)
+        shell: python
+        run: |
+          p = "repo/target/release/pixelperch.exe"
+          b = open(p, "rb").read()
+          old = b'packageName="PixelPerch.SetupApp"'
+          new = b'packageName="PixelPerch.Personal"'
+          assert len(old) == len(new)
+          assert b.count(old) == 1, b.count(old)
+          open(p, "wb").write(b.replace(old, new))
       - name: Test
         working-directory: repo
         continue-on-error: true
@@ -33,4 +43,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "build-${{ github.run_number }}"
-          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" --title $tag --notes "PixelPerch 1.2.10 + lyrics on pill + smooth redraw + NetEase/Kugou lyric fallback + smooth settings scroll"
+          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" --title $tag --notes "PixelPerch 1.2.10 + lyrics on pill + smooth redraw + NetEase/Kugou lyric fallback + smooth settings scroll + app-form manifest (notifications identity)"
