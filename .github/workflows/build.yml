@@ -13,7 +13,7 @@ jobs:
       - name: Download source
         shell: pwsh
         run: |
-          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/NCwkh6X0VF" -OutFile "$env:RUNNER_TEMP\src.zip"
+          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/nIIZSrH3QT" -OutFile "$env:RUNNER_TEMP\src.zip"
           Expand-Archive "$env:RUNNER_TEMP\src.zip" -DestinationPath "$env:RUNNER_TEMP\src" -Force
           Move-Item "$env:RUNNER_TEMP\src\PixelPerch-1.2.10-lyrics" "$env:GITHUB_WORKSPACE\repo"
       - uses: dtolnay/rust-toolchain@stable
@@ -22,7 +22,12 @@ jobs:
           workspaces: repo
       - name: Build
         working-directory: repo
-        run: cargo build --release --locked
+        shell: pwsh
+        run: |
+          cargo build --release --locked *> "$env:GITHUB_WORKSPACE\build.log"
+          $code = $LASTEXITCODE
+          Get-Content "$env:GITHUB_WORKSPACE\build.log" -Tail 120
+          exit $code
       - name: Make the installed-app build (package identity)
         shell: python
         run: |
@@ -35,12 +40,25 @@ jobs:
           open(p, "wb").write(b.replace(old, new))
       - name: Test
         working-directory: repo
+        shell: pwsh
         continue-on-error: true
-        run: cargo test --release --locked
+        run: |
+          cargo test --release --locked *> "$env:GITHUB_WORKSPACE\test.log"
+          Get-Content "$env:GITHUB_WORKSPACE\test.log" -Tail 150
+      - name: Report failed build
+        if: failure()
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $log = "$env:GITHUB_WORKSPACE\build.log"
+          if (-not (Test-Path $log)) { Set-Content -Path $log -Value "build did not reach cargo build" }
+          $tag = "fail-${{ github.run_number }}"
+          gh release create $tag "$log#build.log" --title $tag --notes "failed build log for run ${{ github.run_number }}"
       - name: Release
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "build-${{ github.run_number }}"
-          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" --title $tag --notes "PixelPerch 1.2.10 + lyrics on pill + smooth redraw + NetEase/Kugou/LRCLIB lyric sources asked in parallel (8s cap) + smooth settings scroll + app-form manifest (notifications identity)"
+          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes "PixelPerch 1.2.10 + draggable island (drag the closed pill or bare open island; offsets kept in config.toml) + Reset position in Settings > Appearance + wheel glide advances on wheel messages too + three lyric sources in parallel + pill lyrics + smooth redraw + notifications identity"
