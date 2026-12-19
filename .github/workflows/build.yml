@@ -13,7 +13,7 @@ jobs:
       - name: Download source
         shell: pwsh
         run: |
-          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/uiiuSQeLVi" -OutFile "$env:RUNNER_TEMP\src.zip"
+          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/NCwkh6X0VF" -OutFile "$env:RUNNER_TEMP\src.zip"
           Expand-Archive "$env:RUNNER_TEMP\src.zip" -DestinationPath "$env:RUNNER_TEMP\src" -Force
           Move-Item "$env:RUNNER_TEMP\src\PixelPerch-1.2.10-lyrics" "$env:GITHUB_WORKSPACE\repo"
       - uses: dtolnay/rust-toolchain@stable
@@ -43,4 +43,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "build-${{ github.run_number }}"
-          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" --title $tag --notes "PixelPerch 1.2.10 + lyrics on pill + smooth redraw + NetEase/Kugou lyric fallback + smooth settings scroll + app-form manifest (notifications identity)"
+          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" --title $tag --notes "PixelPerch 1.2.10 + lyrics on pill + smooth redraw + NetEase/Kugou/LRCLIB lyric sources asked in parallel (8s cap) + smooth settings scroll + app-form manifest (notifications identity)"
