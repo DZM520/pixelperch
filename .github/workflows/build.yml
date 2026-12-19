@@ -13,7 +13,7 @@ jobs:
       - name: Download source
         shell: pwsh
         run: |
-          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/nIIZSrH3QT" -OutFile "$env:RUNNER_TEMP\src.zip"
+          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/FwRMSkucHA" -OutFile "$env:RUNNER_TEMP\src.zip"
           Expand-Archive "$env:RUNNER_TEMP\src.zip" -DestinationPath "$env:RUNNER_TEMP\src" -Force
           Move-Item "$env:RUNNER_TEMP\src\PixelPerch-1.2.10-lyrics" "$env:GITHUB_WORKSPACE\repo"
       - uses: dtolnay/rust-toolchain@stable
@@ -61,4 +61,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "build-${{ github.run_number }}"
-          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes "PixelPerch 1.2.10 + draggable island (drag the closed pill or bare open island; offsets kept in config.toml) + Reset position in Settings > Appearance + wheel glide advances on wheel messages too + three lyric sources in parallel + pill lyrics + smooth redraw + notifications identity"
+          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes "PixelPerch 1.2.10 + draggable island (drag the closed pill or bare open island; offsets kept in config.toml) + Reset position in Settings > Appearance + wheel glide advances on wheel messages too + three lyric sources in parallel + pill lyrics + smooth redraw + notifications identity + all translations"
