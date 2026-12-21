@@ -13,9 +13,9 @@ jobs:
       - name: Download source
         shell: pwsh
         run: |
-          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/V92AYdfjj0" -OutFile "$env:RUNNER_TEMP\src.zip"
+          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/pxB0eNBgkZ" -OutFile "$env:RUNNER_TEMP\src.zip"
           Expand-Archive "$env:RUNNER_TEMP\src.zip" -DestinationPath "$env:RUNNER_TEMP\src" -Force
-          Move-Item "$env:RUNNER_TEMP\src\PixelPerch-1.2.10-lyrics" "$env:GITHUB_WORKSPACE\repo"
+          Move-Item "$env:RUNNER_TEMP\src\PixelPerch-1.3.0-lyrics" "$env:GITHUB_WORKSPACE\repo"
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
         with:
@@ -61,4 +61,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "build-${{ github.run_number }}"
-          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes "PixelPerch 1.2.10 + draggable island (drag the closed pill or bare open island; offsets kept in config.toml) + Reset position in Settings > Appearance + wheel glide advances on wheel messages too + three lyric sources in parallel + pill lyrics + smooth redraw + notifications identity + all translations + reset icon on the expanded island + closed pill catches the mouse while hovered so dragging it no longer drags the window underneath + QQ Music lyrics source + lyric lookup retries once after a timeout/failure + Chinese place lookup falls back to Photon so districts like 开福区 resolve to weather + smooth animation pacing: animation timers are no longer re-armed by every redraw, 1 ms timer resolution while anything slides/glides, wheel no longer waits for a redundant repaint (timer-only frames while it turns), and shaped DirectWrite text layouts are cached across frames + the official updater is disabled in this custom build so an official setup can no longer overwrite it and make config.toml unreadable (which looked like lost settings) + Chinese island date now reads 周一 12月21日 instead of 周一 21 12月 + idle island puts the day at the left and the time at the right with the left, middle and right gaps split evenly + idle island now shows the month-day at the left, the weekday in the middle and the time at the right with four even gaps"
+          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes "PixelPerch 1.3.0 + custom patches: merged all official 1.3.0 features and fixes (opacity slider, Windows accent colour, hidden idle mode, smooth list scrolling + thin scrollbar + draggable thumb, hover highlight, drive cards, dock jump lists, more file previews, tray icons on every screen, pinned browser profiles, and all 1.3.0 dock/island/settings fixes) on top of draggable island with saved offsets, Reset position in Settings and restore icon on expanded island, three lyric sources in parallel + QQ Music lyrics + pill lyrics, Chinese place fallback weather, smooth animation pacing / cached text layouts / smooth settings scrolling, official updater disabled so custom build and config are kept, and Chinese idle island with month-day left, weekday middle and time right in four even gaps."
