@@ -13,7 +13,7 @@ jobs:
       - name: Download source
         shell: pwsh
         run: |
-          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/4q2JaWfuv0" -OutFile "$env:RUNNER_TEMP\src.zip"
+          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/7MjLHLuM0W" -OutFile "$env:RUNNER_TEMP\src.zip"
           Expand-Archive "$env:RUNNER_TEMP\src.zip" -DestinationPath "$env:RUNNER_TEMP\src" -Force
           Move-Item "$env:RUNNER_TEMP\src\PixelPerch-1.2.10-lyrics" "$env:GITHUB_WORKSPACE\repo"
       - uses: dtolnay/rust-toolchain@stable
