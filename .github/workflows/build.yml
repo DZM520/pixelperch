@@ -13,7 +13,7 @@ jobs:
       - name: Download source
         shell: pwsh
         run: |
-          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/pxB0eNBgkZ" -OutFile "$env:RUNNER_TEMP\src.zip"
+          Invoke-WebRequest -Uri "https://aka.doubaocdn.com/s/VPogUMxCPi" -OutFile "$env:RUNNER_TEMP\src.zip"
           Expand-Archive "$env:RUNNER_TEMP\src.zip" -DestinationPath "$env:RUNNER_TEMP\src" -Force
           Move-Item "$env:RUNNER_TEMP\src\PixelPerch-1.3.0-lyrics" "$env:GITHUB_WORKSPACE\repo"
       - uses: dtolnay/rust-toolchain@stable
@@ -61,4 +61,4 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "build-${{ github.run_number }}"
-          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes "PixelPerch 1.3.0 + custom patches: merged all official 1.3.0 features and fixes (opacity slider, Windows accent colour, hidden idle mode, smooth list scrolling + thin scrollbar + draggable thumb, hover highlight, drive cards, dock jump lists, more file previews, tray icons on every screen, pinned browser profiles, and all 1.3.0 dock/island/settings fixes) on top of draggable island with saved offsets, Reset position in Settings and restore icon on expanded island, three lyric sources in parallel + QQ Music lyrics + pill lyrics, Chinese place fallback weather, smooth animation pacing / cached text layouts / smooth settings scrolling, official updater disabled so custom build and config are kept, and Chinese idle island with month-day left, weekday middle and time right in four even gaps."
+          gh release create $tag "repo/target/release/pixelperch.exe#pixelperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes "PixelPerch 1.3.0 + custom patches: merged all official 1.3.0 features and fixes (opacity slider, Windows accent colour, hidden idle mode, smooth list scrolling + thin scrollbar + draggable thumb, hover highlight, drive cards, dock jump lists, more file previews, tray icons on every screen, pinned browser profiles, and all 1.3.0 dock/island/settings fixes) on top of draggable island with saved offsets, Reset position in Settings and restore icon on expanded island, three lyric sources in parallel + QQ Music lyrics + pill lyrics, Chinese place fallback weather, smooth animation pacing / cached text layouts / smooth settings scrolling, official updater disabled so custom build and config are kept, and Chinese idle island with month-day left, weekday middle and time right in four even gaps. Custom app icon embedded from res/pixelperch.ico."
