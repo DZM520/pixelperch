@@ -1,0 +1,6 @@
+*.rs linguist-language=Rust
+*.ico binary
+*.png binary
+*.webp binary
+*.msix binary
+*.cer binary
