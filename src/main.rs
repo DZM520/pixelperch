@@ -1,3 +1,4 @@
+// GitHub Linguist: keep all *.rs mapped to Rust via .gitattributes.
 #![windows_subsystem = "windows"]
 // Modules are wired up task by task; remove this allow in Task 17.
 #![allow(dead_code)]
