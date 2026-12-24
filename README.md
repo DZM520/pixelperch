@@ -123,6 +123,7 @@ target\release\pixelperch.exe
 
 - 构建后需要把 `pixelperch.exe` 内嵌清单里的 `packageName="PixelPerch.SetupApp"` 等长替换为 `packageName="PixelPerch.Personal"`（用于通知权限包身份）；`.github\workflows\build.yml` 会自动完成这一步。
 - `res/pixelperch.ico` 是构建时嵌入的唯一图标源；`res/app.rc` 通过资源 ID 1 引用，`build.rs` 负责打包资源。
+- `.gitattributes` 已将 `*.rs` 标记为 `linguist-language=Rust`，避免与 RenderScript 共用扩展名时被误判。
 - 推送到 `main` 会触发 GitHub Actions：构建 → 替换包身份 → 运行测试 → 发布 `build-N` Release；测试日志随 Release 一并上传为 `test.log`。
 - 源码不含构建产物、日志与个人配置。
 
