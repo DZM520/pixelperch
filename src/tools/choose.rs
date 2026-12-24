@@ -1,1 +1,72 @@
-Ly8hIEZpbGVzIHRvIGNvbnZlcnQsIHBpY2tlZCBpbiBXaW5kb3dzJyBvd24gZGlhbG9nLgoKdXNlIHN0ZDo6c3luYzo6YXRvbWljOjp7QXRvbWljQm9vbCwgT3JkZXJpbmd9OwoKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6e0NMU0NUWF9JTlBST0NfU0VSVkVSLCBDT0lOSVRfQVBBUlRNRU5UVEhSRUFERUQsIENvQ3JlYXRlSW5zdGFuY2UsIENvSW5pdGlhbGl6ZUV4LCBDb1Rhc2tNZW1GcmVlfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6U2hlbGw6OkNvbW1vbjo6Q09NRExHX0ZJTFRFUlNQRUM7CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OlNoZWxsOjp7Rk9TX0FMTE9XTVVMVElTRUxFQ1QsIEZPU19GT1JDRUZJTEVTWVNURU0sIEZpbGVPcGVuRGlhbG9nLCBJRmlsZU9wZW5EaWFsb2csIFNJR0ROX0ZJTEVTWVNQQVRIfTsKdXNlIHdpbmRvd3M6OmNvcmU6OntIU1RSSU5HLCBQQ1dTVFIsIFJlc3VsdCwgd307Cgp1c2Ugc3VwZXI6Ok5ld3M7CnVzZSBzdXBlcjo6Y29udmVydDo6ZW5kaW5nczsKdXNlIGNyYXRlOjpldmVudHM6OntBcHBFdmVudCwgRXZlbnRTZW5kZXJ9Owp1c2UgY3JhdGU6OmxvZzsKCi8vLyBFdmVyeSBlbmRpbmcgdGhhdCBjYW4gYmUgY29udmVydGVkOiAiKi5wbmc7Ki5qcGc74oCmIgpmbiBwYXR0ZXJuKCkgLT4gU3RyaW5nIHsKICAgIGVuZGluZ3MoKS5tYXAofGV8IGZvcm1hdCEoIioue2V9IikpLmNvbGxlY3Q6OjxWZWM8Xz4+KCkuam9pbigiOyIpCn0KCmZuIHBpY2soKSAtPiBSZXN1bHQ8VmVjPFN0cmluZz4+IHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IGRpYWxvZzogSUZpbGVPcGVuRGlhbG9nID0gQ29DcmVhdGVJbnN0YW5jZSgmRmlsZU9wZW5EaWFsb2csIE5vbmUsIENMU0NUWF9JTlBST0NfU0VSVkVSKT87CiAgICAgICAgZGlhbG9nLlNldE9wdGlvbnMoZGlhbG9nLkdldE9wdGlvbnMoKT8gfCBGT1NfQUxMT1dNVUxUSVNFTEVDVCB8IEZPU19GT1JDRUZJTEVTWVNURU0pPzsKICAgICAgICBkaWFsb2cuU2V0VGl0bGUodyEoIkZpbGVzIHRvIGNvbnZlcnQiKSk/OwogICAgICAgIGxldCBwYXR0ZXJuID0gSFNUUklORzo6ZnJvbShwYXR0ZXJuKCkpOwogICAgICAgIGRpYWxvZy5TZXRGaWxlVHlwZXMoJltDT01ETEdfRklMVEVSU1BFQyB7IHBzek5hbWU6IHchKCJGaWxlcyB0aGF0IGNhbiBiZSBjb252ZXJ0ZWQiKSwgcHN6U3BlYzogUENXU1RSKHBhdHRlcm4uYXNfcHRyKCkpIH1dKT87CiAgICAgICAgLy8gRmFpbHMgdG9vIHdoZW4gaXQgaXMgY2xvc2VkIHdpdGhvdXQgYSBjaG9pY2UuCiAgICAgICAgZGlhbG9nLlNob3coTm9uZSk/OwogICAgICAgIGxldCBpdGVtcyA9IGRpYWxvZy5HZXRSZXN1bHRzKCk/OwogICAgICAgIGxldCBwYXRoID0gfGl8IC0+IFJlc3VsdDxTdHJpbmc+IHsKICAgICAgICAgICAgbGV0IHAgPSBpdGVtcy5HZXRJdGVtQXQoaSk/LkdldERpc3BsYXlOYW1lKFNJR0ROX0ZJTEVTWVNQQVRIKT87CiAgICAgICAgICAgIGxldCBzID0gcC50b19zdHJpbmcoKS51bndyYXBfb3JfZGVmYXVsdCgpOwogICAgICAgICAgICBDb1Rhc2tNZW1GcmVlKFNvbWUocC4wIGFzICpjb25zdCBfKSk7CiAgICAgICAgICAgIE9rKHMpCiAgICAgICAgfTsKICAgICAgICAoMC4uaXRlbXMuR2V0Q291bnQoKT8pLm1hcChwYXRoKS5jb2xsZWN0KCkKICAgIH0KfQoKLy8vIFNob3dzIFdpbmRvd3MnIGRpYWxvZyAob24gYSB0aHJlYWQgb2YgaXRzIG93bjogdGhlIGlzbGFuZCBnb2VzIG9uKS4KcHViIGZuIGNob29zZSh0eDogRXZlbnRTZW5kZXIpIHsKICAgIHN0YXRpYyBVUDogQXRvbWljQm9vbCA9IEF0b21pY0Jvb2w6Om5ldyhmYWxzZSk7CiAgICBpZiBVUC5zd2FwKHRydWUsIE9yZGVyaW5nOjpSZWxheGVkKSB7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgbGV0IHNwYXduZWQgPSBzdGQ6OnRocmVhZDo6QnVpbGRlcjo6bmV3KCkubmFtZSgiY2hvb3NlLWZpbGUiLmludG8oKSkuc3Bhd24obW92ZSB8fCB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBDb0luaXRpYWxpemVFeChOb25lLCBDT0lOSVRfQVBBUlRNRU5UVEhSRUFERUQpOwogICAgICAgIH0KICAgICAgICBpZiBsZXQgT2soZmlsZXMpID0gcGljaygpIHsKICAgICAgICAgICAgdHguc2VuZChBcHBFdmVudDo6VG9vbChOZXdzOjpGaWxlcyhmaWxlcykpKTsKICAgICAgICB9CiAgICAgICAgVVAuc3RvcmUoZmFsc2UsIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgIH0pOwogICAgaWYgbGV0IEVycihlKSA9IHNwYXduZWQgewogICAgICAgIFVQLnN0b3JlKGZhbHNlLCBPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgiZmlsZSBkaWFsb2cgdGhyZWFkIGZhaWxlZDoge2V9IikpOwogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKICAgIHVzZSBjcmF0ZTo6dG9vbHM6OmNvbnZlcnQ6OmtpbmRfb2Y7CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2RpYWxvZ19saXN0c193aGF0X2Nhbl9iZV9jb252ZXJ0ZWQoKSB7CiAgICAgICAgbGV0IHAgPSBwYXR0ZXJuKCk7CiAgICAgICAgYXNzZXJ0IShwLnN0YXJ0c193aXRoKCIqLnBuZzsiKSAmJiBwLmNvbnRhaW5zKCI7Ki5tcDM7IikgJiYgcC5lbmRzX3dpdGgoIioucGRmIikpOwogICAgICAgIGFzc2VydCEocC5zcGxpdCgnOycpLmFsbCh8ZXwga2luZF9vZigmZS5yZXBsYWNlKCcqJywgImEiKSkuaXNfc29tZSgpKSk7CiAgICB9Cn0K
+//! Files to convert, picked in Windows' own dialog.
+
+use std::sync::atomic::{AtomicBool, Ordering};
+
+use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, COINIT_APARTMENTTHREADED, CoCreateInstance, CoInitializeEx, CoTaskMemFree};
+use windows::Win32::UI::Shell::Common::COMDLG_FILTERSPEC;
+use windows::Win32::UI::Shell::{FOS_ALLOWMULTISELECT, FOS_FORCEFILESYSTEM, FileOpenDialog, IFileOpenDialog, SIGDN_FILESYSPATH};
+use windows::core::{HSTRING, PCWSTR, Result, w};
+
+use super::News;
+use super::convert::endings;
+use crate::events::{AppEvent, EventSender};
+use crate::log;
+
+/// Every ending that can be converted: "*.png;*.jpg;…"
+fn pattern() -> String {
+    endings().map(|e| format!("*.{e}")).collect::<Vec<_>>().join(";")
+}
+
+fn pick() -> Result<Vec<String>> {
+    unsafe {
+        let dialog: IFileOpenDialog = CoCreateInstance(&FileOpenDialog, None, CLSCTX_INPROC_SERVER)?;
+        dialog.SetOptions(dialog.GetOptions()? | FOS_ALLOWMULTISELECT | FOS_FORCEFILESYSTEM)?;
+        dialog.SetTitle(w!("Files to convert"))?;
+        let pattern = HSTRING::from(pattern());
+        dialog.SetFileTypes(&[COMDLG_FILTERSPEC { pszName: w!("Files that can be converted"), pszSpec: PCWSTR(pattern.as_ptr()) }])?;
+        // Fails too when it is closed without a choice.
+        dialog.Show(None)?;
+        let items = dialog.GetResults()?;
+        let path = |i| -> Result<String> {
+            let p = items.GetItemAt(i)?.GetDisplayName(SIGDN_FILESYSPATH)?;
+            let s = p.to_string().unwrap_or_default();
+            CoTaskMemFree(Some(p.0 as *const _));
+            Ok(s)
+        };
+        (0..items.GetCount()?).map(path).collect()
+    }
+}
+
+/// Shows Windows' dialog (on a thread of its own: the island goes on).
+pub fn choose(tx: EventSender) {
+    static UP: AtomicBool = AtomicBool::new(false);
+    if UP.swap(true, Ordering::Relaxed) {
+        return;
+    }
+    let spawned = std::thread::Builder::new().name("choose-file".into()).spawn(move || {
+        unsafe {
+            let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
+        }
+        if let Ok(files) = pick() {
+            tx.send(AppEvent::Tool(News::Files(files)));
+        }
+        UP.store(false, Ordering::Relaxed);
+    });
+    if let Err(e) = spawned {
+        UP.store(false, Ordering::Relaxed);
+        log::debug(&format!("file dialog thread failed: {e}"));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::tools::convert::kind_of;
+
+    #[test]
+    fn the_dialog_lists_what_can_be_converted() {
+        let p = pattern();
+        assert!(p.starts_with("*.png;") && p.contains(";*.mp3;") && p.ends_with("*.pdf"));
+        assert!(p.split(';').all(|e| kind_of(&e.replace('*', "a")).is_some()));
+    }
+}

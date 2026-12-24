@@ -1,1 +1,52 @@
-Ly8hIFRoZSBmaWxlIHNlbGVjdGVkIGluIGFuIEV4cGxvcmVyIHdpbmRvdyBvciBvbiB0aGUgZGVza3RvcC4KCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6SFdORDsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6e0NMU0NUWF9MT0NBTF9TRVJWRVIsIENvQ3JlYXRlSW5zdGFuY2UsIENvVGFza01lbUZyZWUsIElEaXNwYXRjaCwgSVNlcnZpY2VQcm92aWRlcn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpWYXJpYW50OjpWQVJJQU5UOwp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpTaGVsbDo6ewogICAgQ1NJRExfREVTS1RPUCwgSUZvbGRlclZpZXcsIElTaGVsbEJyb3dzZXIsIElTaGVsbEl0ZW1BcnJheSwgSVNoZWxsV2luZG93cywgSVdlYkJyb3dzZXJBcHAsIFNJRF9TVG9wTGV2ZWxCcm93c2VyLCBTSUdETl9GSUxFU1lTUEFUSCwgU1ZHSU9fU0VMRUNUSU9OLAogICAgU1dDX0RFU0tUT1AsIFNXRk9fTkVFRERJU1BBVENILCBTaGVsbFdpbmRvd3MsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OkZpbmRXaW5kb3dFeFc7CnVzZSB3aW5kb3dzOjpjb3JlOjp7SW50ZXJmYWNlLCBSZXN1bHQsIHd9OwoKLy8vIFRoZSBmaXJzdCBzZWxlY3RlZCBmaWxlIG9yIGZvbGRlciBpbiBgZXhwbG9yZXJgLCBpZiBpdCBoYXMgYSBwYXRoLgpwdWIgZm4gc2VsZWN0ZWQoZXhwbG9yZXI6IEhXTkQpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgIGxldCB2aWV3ID0gYnJvd3Nlcl9vZihleHBsb3JlcikuYW5kX3RoZW4ofGJ8IHVuc2FmZSB7IGIuUXVlcnlBY3RpdmVTaGVsbFZpZXcoKSB9Py5jYXN0Ojo8SUZvbGRlclZpZXc+KCkpOwogICAgbGV0IHZpZXcgPSB2aWV3Lmluc3BlY3RfZXJyKHxlfCBjcmF0ZTo6bG9nOjpkZWJ1ZygmZm9ybWF0ISgicHJldmlldzogbm8gdmlldzoge2V9IikpKS5vaygpPzsKICAgIHVuc2FmZSB7CiAgICAgICAgLy8gRmFpbHMgd2hlbiBub3RoaW5nIGlzIHNlbGVjdGVkLgogICAgICAgIGxldCBpdGVtczogSVNoZWxsSXRlbUFycmF5ID0gdmlldy5JdGVtcyhTVkdJT19TRUxFQ1RJT04pLm9rKCk/OwogICAgICAgIGxldCBwYXRoID0gaXRlbXMuR2V0SXRlbUF0KDApLm9rKCk/LkdldERpc3BsYXlOYW1lKFNJR0ROX0ZJTEVTWVNQQVRIKS5vaygpPzsKICAgICAgICBsZXQgcyA9IHBhdGgudG9fc3RyaW5nKCkub2soKTsKICAgICAgICBDb1Rhc2tNZW1GcmVlKFNvbWUocGF0aC4wIGFzICpjb25zdCBfKSk7CiAgICAgICAgcy5maWx0ZXIofHN8ICFzLmlzX2VtcHR5KCkpCiAgICB9Cn0KCmZuIHRvcF9icm93c2VyKHdpbmRvdzogJklEaXNwYXRjaCkgLT4gUmVzdWx0PElTaGVsbEJyb3dzZXI+IHsKICAgIHVuc2FmZSB7IHdpbmRvdy5jYXN0Ojo8SVNlcnZpY2VQcm92aWRlcj4oKT8uUXVlcnlTZXJ2aWNlKCZTSURfU1RvcExldmVsQnJvd3NlcikgfQp9CgpmbiBicm93c2VyX29mKGV4cGxvcmVyOiBIV05EKSAtPiBSZXN1bHQ8SVNoZWxsQnJvd3Nlcj4gewogICAgdW5zYWZlIHsKICAgICAgICBsZXQgYWxsOiBJU2hlbGxXaW5kb3dzID0gQ29DcmVhdGVJbnN0YW5jZSgmU2hlbGxXaW5kb3dzLCBOb25lLCBDTFNDVFhfTE9DQUxfU0VSVkVSKT87CiAgICAgICAgLy8gQW4gRXhwbG9yZXIgd2luZG93IGhhcyBvbmUgZW50cnkgcGVyIHRhYjsgdGhlIHRhYiBpbiBmcm9udCBjb21lcwogICAgICAgIC8vIGZpcnN0IGFtb25nIGl0cyBjaGlsZHJlbi4KICAgICAgICBsZXQgdGFiID0gRmluZFdpbmRvd0V4VyhTb21lKGV4cGxvcmVyKSwgTm9uZSwgdyEoIlNoZWxsVGFiV2luZG93Q2xhc3MiKSwgTm9uZSkub2soKTsKICAgICAgICBmb3IgaSBpbiAwLi5hbGwuQ291bnQoKT8gewogICAgICAgICAgICBsZXQgT2sod2luZG93KSA9IGFsbC5JdGVtKCZWQVJJQU5UOjpmcm9tKGkpKSBlbHNlIHsgY29udGludWUgfTsKICAgICAgICAgICAgbGV0IHNhbWUgPSB3aW5kb3cuY2FzdDo6PElXZWJCcm93c2VyQXBwPigpLmFuZF90aGVuKHxifCBiLkhXTkQoKSkuaXNfb2tfYW5kKHxofCBoLjAgPT0gZXhwbG9yZXIuMCBhcyBpc2l6ZSk7CiAgICAgICAgICAgIGlmICFzYW1lIHsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCBicm93c2VyID0gdG9wX2Jyb3dzZXIoJndpbmRvdyk/OwogICAgICAgICAgICBpZiB0YWIuaXNfbm9uZSgpIHx8IGJyb3dzZXIuR2V0V2luZG93KCkub2soKSA9PSB0YWIgewogICAgICAgICAgICAgICAgcmV0dXJuIE9rKGJyb3dzZXIpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGxldCBtdXQgaHduZCA9IDA7CiAgICAgICAgbGV0IGRlc2t0b3AgPSBhbGwuRmluZFdpbmRvd1NXKCZWQVJJQU5UOjpmcm9tKENTSURMX0RFU0tUT1AgYXMgaTMyKSwgJlZBUklBTlQ6OmRlZmF1bHQoKSwgU1dDX0RFU0tUT1AsICZtdXQgaHduZCwgU1dGT19ORUVERElTUEFUQ0gpPzsKICAgICAgICB0b3BfYnJvd3NlcigmZGVza3RvcCkKICAgIH0KfQo=
+//! The file selected in an Explorer window or on the desktop.
+
+use windows::Win32::Foundation::HWND;
+use windows::Win32::System::Com::{CLSCTX_LOCAL_SERVER, CoCreateInstance, CoTaskMemFree, IDispatch, IServiceProvider};
+use windows::Win32::System::Variant::VARIANT;
+use windows::Win32::UI::Shell::{
+    CSIDL_DESKTOP, IFolderView, IShellBrowser, IShellItemArray, IShellWindows, IWebBrowserApp, SID_STopLevelBrowser, SIGDN_FILESYSPATH, SVGIO_SELECTION,
+    SWC_DESKTOP, SWFO_NEEDDISPATCH, ShellWindows,
+};
+use windows::Win32::UI::WindowsAndMessaging::FindWindowExW;
+use windows::core::{Interface, Result, w};
+
+/// The first selected file or folder in `explorer`, if it has a path.
+pub fn selected(explorer: HWND) -> Option<String> {
+    let view = browser_of(explorer).and_then(|b| unsafe { b.QueryActiveShellView() }?.cast::<IFolderView>());
+    let view = view.inspect_err(|e| crate::log::debug(&format!("preview: no view: {e}"))).ok()?;
+    unsafe {
+        // Fails when nothing is selected.
+        let items: IShellItemArray = view.Items(SVGIO_SELECTION).ok()?;
+        let path = items.GetItemAt(0).ok()?.GetDisplayName(SIGDN_FILESYSPATH).ok()?;
+        let s = path.to_string().ok();
+        CoTaskMemFree(Some(path.0 as *const _));
+        s.filter(|s| !s.is_empty())
+    }
+}
+
+fn top_browser(window: &IDispatch) -> Result<IShellBrowser> {
+    unsafe { window.cast::<IServiceProvider>()?.QueryService(&SID_STopLevelBrowser) }
+}
+
+fn browser_of(explorer: HWND) -> Result<IShellBrowser> {
+    unsafe {
+        let all: IShellWindows = CoCreateInstance(&ShellWindows, None, CLSCTX_LOCAL_SERVER)?;
+        // An Explorer window has one entry per tab; the tab in front comes
+        // first among its children.
+        let tab = FindWindowExW(Some(explorer), None, w!("ShellTabWindowClass"), None).ok();
+        for i in 0..all.Count()? {
+            let Ok(window) = all.Item(&VARIANT::from(i)) else { continue };
+            let same = window.cast::<IWebBrowserApp>().and_then(|b| b.HWND()).is_ok_and(|h| h.0 == explorer.0 as isize);
+            if !same {
+                continue;
+            }
+            let browser = top_browser(&window)?;
+            if tab.is_none() || browser.GetWindow().ok() == tab {
+                return Ok(browser);
+            }
+        }
+        let mut hwnd = 0;
+        let desktop = all.FindWindowSW(&VARIANT::from(CSIDL_DESKTOP as i32), &VARIANT::default(), SWC_DESKTOP, &mut hwnd, SWFO_NEEDDISPATCH)?;
+        top_browser(&desktop)
+    }
+}

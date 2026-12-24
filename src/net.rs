@@ -1,1 +1,161 @@
-Ly8hIFRoZSBmZXcgcmVxdWVzdHMgUGl4ZWxQZXJjaCBtYWtlcyB0byB0aGUgaW50ZXJuZXQsIGVhY2ggZm9yIHNvbWV0aGluZyB0aGUKLy8hIHVzZXIgYXNrZWQgZm9yIChseXJpY3MsIHdlYXRoZXIsIHdhbGxwYXBlcnMpLiBObyBjb29raWVzIGFuZCBub3RoaW5nIGluCi8vISBXaW5kb3dzJyB3ZWIgY2FjaGU7IHdoYXQgaXMga2VwdCwgdGhlIGNhbGxlcnMga2VlcCBpbiB0aGUgZGF0YSBmb2xkZXIuCgp1c2Ugd2luZG93czo6Rm91bmRhdGlvbjo6VXJpOwp1c2Ugd2luZG93czo6U3RvcmFnZTo6U3RyZWFtczo6e0RhdGFSZWFkZXIsIElucHV0U3RyZWFtT3B0aW9uc307CnVzZSB3aW5kb3dzOjpXZWI6Okh0dHA6OkZpbHRlcnM6OntIdHRwQmFzZVByb3RvY29sRmlsdGVyLCBIdHRwQ2FjaGVSZWFkQmVoYXZpb3IsIEh0dHBDYWNoZVdyaXRlQmVoYXZpb3IsIEh0dHBDb29raWVVc2FnZUJlaGF2aW9yfTsKdXNlIHdpbmRvd3M6OldlYjo6SHR0cDo6e0h0dHBDbGllbnQsIEh0dHBDb21wbGV0aW9uT3B0aW9uLCBIdHRwUmVxdWVzdE1lc3NhZ2UsIEh0dHBSZXNwb25zZU1lc3NhZ2V9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjp7Q09JTklUX01VTFRJVEhSRUFERUQsIENvSW5pdGlhbGl6ZUV4fTsKdXNlIHdpbmRvd3M6OmNvcmU6OntIU1RSSU5HLCBSZXN1bHR9OwoKdXNlIGNyYXRlOjpsb2c7Cgpjb25zdCBVU0VSX0FHRU5UOiAmc3RyID0gIlBpeGVsUGVyY2giOwovLy8gTGFyZ2VyIGFuc3dlcnMgYXJlIHJlZnVzZWQuCmNvbnN0IE1BWF9CWVRFUzogdTMyID0gNDAgKiAxMDI0ICogMTAyNDsKCnB1YiBzdHJ1Y3QgTmV0KEh0dHBDbGllbnQpOwoKaW1wbCBOZXQgewogICAgcHViIGZuIG5ldygpIC0+IFJlc3VsdDxOZXQ+IHsKICAgICAgICBsZXQgZmlsdGVyID0gSHR0cEJhc2VQcm90b2NvbEZpbHRlcjo6bmV3KCk/OwogICAgICAgIGZpbHRlci5TZXRBbGxvd1VJKGZhbHNlKT87CiAgICAgICAgLy8gV2luZG93cycgb3duIHVucGFja2luZyBmYWlscyBvbiB0aGUgd2VhdGhlciBzZXJ2aWNlJ3MgY29tcHJlc3NlZAogICAgICAgIC8vIGFuc3dlcnMgKDB4ODAwNzJGOEY6IGRlY29kaW5nIGZhaWxlZCksIHNvIHBsYWluIG9uZXMgYXJlIGFza2VkIGZvci4KICAgICAgICBmaWx0ZXIuU2V0QXV0b21hdGljRGVjb21wcmVzc2lvbihmYWxzZSk/OwogICAgICAgIGZpbHRlci5TZXRDb29raWVVc2FnZUJlaGF2aW9yKEh0dHBDb29raWVVc2FnZUJlaGF2aW9yOjpOb0Nvb2tpZXMpPzsKICAgICAgICBsZXQgY2FjaGUgPSBmaWx0ZXIuQ2FjaGVDb250cm9sKCk/OwogICAgICAgIGNhY2hlLlNldFJlYWRCZWhhdmlvcihIdHRwQ2FjaGVSZWFkQmVoYXZpb3I6Ok5vQ2FjaGUpPzsKICAgICAgICBjYWNoZS5TZXRXcml0ZUJlaGF2aW9yKEh0dHBDYWNoZVdyaXRlQmVoYXZpb3I6Ok5vQ2FjaGUpPzsKICAgICAgICBsZXQgY2xpZW50ID0gSHR0cENsaWVudDo6Q3JlYXRlKCZmaWx0ZXIpPzsKICAgICAgICBjbGllbnQuRGVmYXVsdFJlcXVlc3RIZWFkZXJzKCk/LlVzZXJBZ2VudCgpPy5UcnlQYXJzZUFkZCgmSFNUUklORzo6ZnJvbShVU0VSX0FHRU5UKSk/OwogICAgICAgIE9rKE5ldChjbGllbnQpKQogICAgfQoKICAgIC8vLyBUaGUgYW5zd2VyLCB3aGVuIHRoZSBzZXJ2ZXIgZ2F2ZSBvbmUgKCJub3QgZm91bmQiIGFuZCB0aGUgbGlrZTogYE5vbmVgKS4KICAgIGZuIGdldCgmc2VsZiwgdXJsOiAmc3RyKSAtPiBSZXN1bHQ8T3B0aW9uPEh0dHBSZXNwb25zZU1lc3NhZ2U+PiB7CiAgICAgICAgbGV0IHJlc3AgPSBzZWxmLjAuR2V0QXN5bmMoJlVyaTo6Q3JlYXRlVXJpKCZIU1RSSU5HOjpmcm9tKHVybCkpPyk/LmpvaW4oKT87CiAgICAgICAgT2socmVzcC5Jc1N1Y2Nlc3NTdGF0dXNDb2RlKCk/LnRoZW5fc29tZShyZXNwKSkKICAgIH0KCiAgICAvLy8gTGlrZSBgZ2V0YCwgd2l0aCBhIFJlZmVyZXIgaGVhZGVyOiBRUSBNdXNpYydzIGx5cmljIGVuZHBvaW50IHJlZnVzZXMKICAgIC8vLyByZXF1ZXN0cyB0aGF0IGRvIG5vdCBjb21lIGZyb20gaXRzIHdlYiBwbGF5ZXIuCiAgICBmbiBnZXRfd2l0aF9yZWZlcmVyKCZzZWxmLCB1cmw6ICZzdHIsIHJlZmVyZXI6ICZzdHIpIC0+IFJlc3VsdDxPcHRpb248SHR0cFJlc3BvbnNlTWVzc2FnZT4+IHsKICAgICAgICBsZXQgcmVxdWVzdCA9IEh0dHBSZXF1ZXN0TWVzc2FnZTo6bmV3KCk/OwogICAgICAgIHJlcXVlc3QuSGVhZGVycygpPy5TZXRSZWZlcmVyKCZVcmk6OkNyZWF0ZVVyaSgmSFNUUklORzo6ZnJvbShyZWZlcmVyKSk/KT87CiAgICAgICAgbGV0IHJlc3AgPSBzZWxmLjAuU2VuZFJlcXVlc3RBc3luYygmcmVxdWVzdCk/LmpvaW4oKT87CiAgICAgICAgT2socmVzcC5Jc1N1Y2Nlc3NTdGF0dXNDb2RlKCk/LnRoZW5fc29tZShyZXNwKSkKICAgIH0KCiAgICBwdWIgZm4ganNvbigmc2VsZiwgdXJsOiAmc3RyKSAtPiBSZXN1bHQ8T3B0aW9uPHNlcmRlX2pzb246OlZhbHVlPj4gewogICAgICAgIGxldCBTb21lKHJlc3ApID0gc2VsZi5nZXQodXJsKT8gZWxzZSB7IHJldHVybiBPayhOb25lKSB9OwogICAgICAgIGxldCBib2R5ID0gcmVzcC5Db250ZW50KCk/LlJlYWRBc1N0cmluZ0FzeW5jKCk/LmpvaW4oKT87CiAgICAgICAgT2soc2VyZGVfanNvbjo6ZnJvbV9zdHIoJmJvZHkudG9fc3RyaW5nX2xvc3N5KCkpLm9rKCkpCiAgICB9CgogICAgcHViIGZuIGpzb25fd2l0aF9yZWZlcmVyKCZzZWxmLCB1cmw6ICZzdHIsIHJlZmVyZXI6ICZzdHIpIC0+IFJlc3VsdDxPcHRpb248c2VyZGVfanNvbjo6VmFsdWU+PiB7CiAgICAgICAgbGV0IFNvbWUocmVzcCkgPSBzZWxmLmdldF93aXRoX3JlZmVyZXIodXJsLCByZWZlcmVyKT8gZWxzZSB7IHJldHVybiBPayhOb25lKSB9OwogICAgICAgIGxldCBib2R5ID0gcmVzcC5Db250ZW50KCk/LlJlYWRBc1N0cmluZ0FzeW5jKCk/LmpvaW4oKT87CiAgICAgICAgT2soc2VyZGVfanNvbjo6ZnJvbV9zdHIoJmJvZHkudG9fc3RyaW5nX2xvc3N5KCkpLm9rKCkpCiAgICB9CgogICAgcHViIGZuIGJ5dGVzKCZzZWxmLCB1cmw6ICZzdHIpIC0+IFJlc3VsdDxPcHRpb248VmVjPHU4Pj4+IHsKICAgICAgICBzZWxmLmJ5dGVzX3VwX3RvKHVybCwgTUFYX0JZVEVTKQogICAgfQoKICAgIC8vLyBUaGUgYW5zd2VyJ3MgYnl0ZXMsIHdoZW4gdGhlcmUgYXJlIGF0IG1vc3QgYG1vc3RgIG9mIHRoZW0uCiAgICBwdWIgZm4gYnl0ZXNfdXBfdG8oJnNlbGYsIHVybDogJnN0ciwgbW9zdDogdTMyKSAtPiBSZXN1bHQ8T3B0aW9uPFZlYzx1OD4+PiB7CiAgICAgICAgLy8gT25seSB0aGUgaGVhZGVycyBmaXJzdDogdGhlIGJvZHkgaXMgcmVhZCBiZWxvdywgYSBwaWVjZSBhdCBhIHRpbWUuCiAgICAgICAgbGV0IHJlc3AgPSBzZWxmLjAuR2V0V2l0aE9wdGlvbkFzeW5jKCZVcmk6OkNyZWF0ZVVyaSgmSFNUUklORzo6ZnJvbSh1cmwpKT8sIEh0dHBDb21wbGV0aW9uT3B0aW9uOjpSZXNwb25zZUhlYWRlcnNSZWFkKT8uam9pbigpPzsKICAgICAgICBpZiAhcmVzcC5Jc1N1Y2Nlc3NTdGF0dXNDb2RlKCk/IHsKICAgICAgICAgICAgcmV0dXJuIE9rKE5vbmUpOwogICAgICAgIH0KICAgICAgICAvLyBSZWZ1c2VkIGJlZm9yZSByZWFkaW5nLCB3aGVuIHRoZSBzZXJ2ZXIgc2F5cyBob3cgbG9uZyBpdCBpcy4KICAgICAgICBsZXQgc2FpZCA9IHJlc3AuQ29udGVudCgpPy5IZWFkZXJzKCk/LkNvbnRlbnRMZW5ndGgoKS5vaygpLmFuZF90aGVuKHxufCBuLlZhbHVlKCkub2soKSk7CiAgICAgICAgaWYgc2FpZC5pc19zb21lX2FuZCh8bnwgbiA+IHU2NDo6ZnJvbShtb3N0KSkgewogICAgICAgICAgICByZXR1cm4gT2soTm9uZSk7CiAgICAgICAgfQogICAgICAgIGxldCByZWFkZXIgPSBEYXRhUmVhZGVyOjpDcmVhdGVEYXRhUmVhZGVyKCZyZXNwLkNvbnRlbnQoKT8uUmVhZEFzSW5wdXRTdHJlYW1Bc3luYygpPy5qb2luKCk/KT87CiAgICAgICAgcmVhZGVyLlNldElucHV0U3RyZWFtT3B0aW9ucyhJbnB1dFN0cmVhbU9wdGlvbnM6OlBhcnRpYWwpPzsKICAgICAgICByZWFkX2NhcHBlZCgKICAgICAgICAgICAgfHwgewogICAgICAgICAgICAgICAgbGV0IG4gPSByZWFkZXIuTG9hZEFzeW5jKFBJRUNFKT8uam9pbigpPzsKICAgICAgICAgICAgICAgIGxldCBtdXQgcGllY2UgPSB2ZWMhWzB1ODsgbiBhcyB1c2l6ZV07CiAgICAgICAgICAgICAgICByZWFkZXIuUmVhZEJ5dGVzKCZtdXQgcGllY2UpPzsKICAgICAgICAgICAgICAgIE9rKHBpZWNlKQogICAgICAgICAgICB9LAogICAgICAgICAgICBtb3N0LAogICAgICAgICkKICAgIH0KfQoKLy8vIEhvdyBtdWNoIG9mIGFuIGFuc3dlciBpcyByZWFkIGF0IGEgdGltZS4KY29uc3QgUElFQ0U6IHUzMiA9IDY0ICogMTAyNDsKCi8vLyBUaGUgcGllY2VzIGBuZXh0YCBnaXZlcyB1bnRpbCBhbiBlbXB0eSBvbmUsIG9yIGBOb25lYCBhcyBzb29uIGFzIHRoZXkKLy8vIGNvbWUgdG8gbW9yZSB0aGFuIGBtb3N0YCBieXRlcyAodGhlIHJlc3QgaXMgbmV2ZXIgcmVhZCkuCmZuIHJlYWRfY2FwcGVkKG11dCBuZXh0OiBpbXBsIEZuTXV0KCkgLT4gUmVzdWx0PFZlYzx1OD4+LCBtb3N0OiB1MzIpIC0+IFJlc3VsdDxPcHRpb248VmVjPHU4Pj4+IHsKICAgIGxldCBtdXQgb3V0ID0gVmVjOjpuZXcoKTsKICAgIGxvb3AgewogICAgICAgIGxldCBwaWVjZSA9IG5leHQoKT87CiAgICAgICAgaWYgcGllY2UuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgIHJldHVybiBPayhTb21lKG91dCkpOwogICAgICAgIH0KICAgICAgICBvdXQuZXh0ZW5kX2Zyb21fc2xpY2UoJnBpZWNlKTsKICAgICAgICBpZiBvdXQubGVuKCkgPiBtb3N0IGFzIHVzaXplIHsKICAgICAgICAgICAgcmV0dXJuIE9rKE5vbmUpOwogICAgICAgIH0KICAgIH0KfQoKLy8vIFJ1bnMgYGpvYmAgb24gYSB0aHJlYWQgb2YgaXRzIG93biwgcmVhZHkgZm9yIGBOZXRgLgpwdWIgZm4gc3Bhd24obmFtZTogJnN0ciwgam9iOiBpbXBsIEZuT25jZSgpICsgU2VuZCArICdzdGF0aWMpIHsKICAgIGxldCBzcGF3bmVkID0gc3RkOjp0aHJlYWQ6OkJ1aWxkZXI6Om5ldygpLm5hbWUobmFtZS5pbnRvKCkpLnNwYXduKG1vdmUgfHwgewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBfID0gQ29Jbml0aWFsaXplRXgoTm9uZSwgQ09JTklUX01VTFRJVEhSRUFERUQpOwogICAgICAgIH0KICAgICAgICBqb2IoKTsKICAgIH0pOwogICAgaWYgbGV0IEVycihlKSA9IHNwYXduZWQgewogICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoIntuYW1lfSB0aHJlYWQgZmFpbGVkOiB7ZX0iKSk7CiAgICB9Cn0KCnB1YiBmbiB1cmxfZW5jb2RlKHM6ICZzdHIpIC0+IFN0cmluZyB7CiAgICBsZXQgbXV0IG91dCA9IFN0cmluZzo6d2l0aF9jYXBhY2l0eShzLmxlbigpKTsKICAgIGZvciBiIGluIHMuYnl0ZXMoKSB7CiAgICAgICAgbWF0Y2ggYiB7CiAgICAgICAgICAgIGInQScuLj1iJ1onIHwgYidhJy4uPWIneicgfCBiJzAnLi49Yic5JyB8IGInLScgfCBiJ18nIHwgYicuJyB8IGInficgPT4gb3V0LnB1c2goYiBhcyBjaGFyKSwKICAgICAgICAgICAgXyA9PiBvdXQucHVzaF9zdHIoJmZvcm1hdCEoIiV7YjowMlh9IikpLAogICAgICAgIH0KICAgIH0KICAgIG91dAp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBhbl9hbnN3ZXJfdG9vX2xvbmdfaXNfZ2l2ZW5fdXBfd2l0aG91dF9yZWFkaW5nX3RoZV9yZXN0KCkgewogICAgICAgIGxldCBtdXQgYXNrZWQgPSAwOwogICAgICAgIGxldCBnb3QgPSByZWFkX2NhcHBlZCgKICAgICAgICAgICAgfHwgewogICAgICAgICAgICAgICAgYXNrZWQgKz0gMTsKICAgICAgICAgICAgICAgIE9rKHZlYyFbN3U4OyA0XSkKICAgICAgICAgICAgfSwKICAgICAgICAgICAgMTAsCiAgICAgICAgKTsKICAgICAgICBhc3NlcnRfZXEhKGdvdC51bndyYXAoKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShhc2tlZCwgMywgInN0b3BwZWQgYXQgdGhlIGNodW5rIHRoYXQgd2VudCBvdmVyIik7CiAgICAgICAgbGV0IG11dCBwYXJ0cyA9IHZlYyFbdmVjIVsxdTgsIDJdLCB2ZWMhWzNdLCB2ZWMhW11dLmludG9faXRlcigpOwogICAgICAgIGFzc2VydF9lcSEocmVhZF9jYXBwZWQofHwgT2socGFydHMubmV4dCgpLnVud3JhcF9vcl9kZWZhdWx0KCkpLCAzKS51bndyYXAoKSwgU29tZSh2ZWMhWzEsIDIsIDNdKSwgImV4YWN0bHkgdGhlIG1vc3QgaXMgZmluZSIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHF1ZXJ5X3ZhbHVlc19hcmVfcGVyY2VudF9lbmNvZGVkKCkgewogICAgICAgIGFzc2VydF9lcSEodXJsX2VuY29kZSgiQUMvREMgJiBNZSDDvCIpLCAiQUMlMkZEQyUyMCUyNiUyME1lJTIwJUMzJUJDIik7CiAgICAgICAgYXNzZXJ0X2VxISh1cmxfZW5jb2RlKCJhLWJfYy5kfiIpLCAiYS1iX2MuZH4iKTsKICAgIH0KfQo=
+//! The few requests PixelPerch makes to the internet, each for something the
+//! user asked for (lyrics, weather, wallpapers). No cookies and nothing in
+//! Windows' web cache; what is kept, the callers keep in the data folder.
+
+use windows::Foundation::Uri;
+use windows::Storage::Streams::{DataReader, InputStreamOptions};
+use windows::Web::Http::Filters::{HttpBaseProtocolFilter, HttpCacheReadBehavior, HttpCacheWriteBehavior, HttpCookieUsageBehavior};
+use windows::Web::Http::{HttpClient, HttpCompletionOption, HttpRequestMessage, HttpResponseMessage};
+use windows::Win32::System::Com::{COINIT_MULTITHREADED, CoInitializeEx};
+use windows::core::{HSTRING, Result};
+
+use crate::log;
+
+const USER_AGENT: &str = "PixelPerch";
+/// Larger answers are refused.
+const MAX_BYTES: u32 = 40 * 1024 * 1024;
+
+pub struct Net(HttpClient);
+
+impl Net {
+    pub fn new() -> Result<Net> {
+        let filter = HttpBaseProtocolFilter::new()?;
+        filter.SetAllowUI(false)?;
+        // Windows' own unpacking fails on the weather service's compressed
+        // answers (0x80072F8F: decoding failed), so plain ones are asked for.
+        filter.SetAutomaticDecompression(false)?;
+        filter.SetCookieUsageBehavior(HttpCookieUsageBehavior::NoCookies)?;
+        let cache = filter.CacheControl()?;
+        cache.SetReadBehavior(HttpCacheReadBehavior::NoCache)?;
+        cache.SetWriteBehavior(HttpCacheWriteBehavior::NoCache)?;
+        let client = HttpClient::Create(&filter)?;
+        client.DefaultRequestHeaders()?.UserAgent()?.TryParseAdd(&HSTRING::from(USER_AGENT))?;
+        Ok(Net(client))
+    }
+
+    /// The answer, when the server gave one ("not found" and the like: `None`).
+    fn get(&self, url: &str) -> Result<Option<HttpResponseMessage>> {
+        let resp = self.0.GetAsync(&Uri::CreateUri(&HSTRING::from(url))?)?.join()?;
+        Ok(resp.IsSuccessStatusCode()?.then_some(resp))
+    }
+
+    /// Like `get`, with a Referer header: QQ Music's lyric endpoint refuses
+    /// requests that do not come from its web player.
+    fn get_with_referer(&self, url: &str, referer: &str) -> Result<Option<HttpResponseMessage>> {
+        let request = HttpRequestMessage::new()?;
+        request.Headers()?.SetReferer(&Uri::CreateUri(&HSTRING::from(referer))?)?;
+        let resp = self.0.SendRequestAsync(&request)?.join()?;
+        Ok(resp.IsSuccessStatusCode()?.then_some(resp))
+    }
+
+    pub fn json(&self, url: &str) -> Result<Option<serde_json::Value>> {
+        let Some(resp) = self.get(url)? else { return Ok(None) };
+        let body = resp.Content()?.ReadAsStringAsync()?.join()?;
+        Ok(serde_json::from_str(&body.to_string_lossy()).ok())
+    }
+
+    pub fn json_with_referer(&self, url: &str, referer: &str) -> Result<Option<serde_json::Value>> {
+        let Some(resp) = self.get_with_referer(url, referer)? else { return Ok(None) };
+        let body = resp.Content()?.ReadAsStringAsync()?.join()?;
+        Ok(serde_json::from_str(&body.to_string_lossy()).ok())
+    }
+
+    pub fn bytes(&self, url: &str) -> Result<Option<Vec<u8>>> {
+        self.bytes_up_to(url, MAX_BYTES)
+    }
+
+    /// The answer's bytes, when there are at most `most` of them.
+    pub fn bytes_up_to(&self, url: &str, most: u32) -> Result<Option<Vec<u8>>> {
+        // Only the headers first: the body is read below, a piece at a time.
+        let resp = self.0.GetWithOptionAsync(&Uri::CreateUri(&HSTRING::from(url))?, HttpCompletionOption::ResponseHeadersRead)?.join()?;
+        if !resp.IsSuccessStatusCode()? {
+            return Ok(None);
+        }
+        // Refused before reading, when the server says how long it is.
+        let said = resp.Content()?.Headers()?.ContentLength().ok().and_then(|n| n.Value().ok());
+        if said.is_some_and(|n| n > u64::from(most)) {
+            return Ok(None);
+        }
+        let reader = DataReader::CreateDataReader(&resp.Content()?.ReadAsInputStreamAsync()?.join()?)?;
+        reader.SetInputStreamOptions(InputStreamOptions::Partial)?;
+        read_capped(
+            || {
+                let n = reader.LoadAsync(PIECE)?.join()?;
+                let mut piece = vec![0u8; n as usize];
+                reader.ReadBytes(&mut piece)?;
+                Ok(piece)
+            },
+            most,
+        )
+    }
+}
+
+/// How much of an answer is read at a time.
+const PIECE: u32 = 64 * 1024;
+
+/// The pieces `next` gives until an empty one, or `None` as soon as they
+/// come to more than `most` bytes (the rest is never read).
+fn read_capped(mut next: impl FnMut() -> Result<Vec<u8>>, most: u32) -> Result<Option<Vec<u8>>> {
+    let mut out = Vec::new();
+    loop {
+        let piece = next()?;
+        if piece.is_empty() {
+            return Ok(Some(out));
+        }
+        out.extend_from_slice(&piece);
+        if out.len() > most as usize {
+            return Ok(None);
+        }
+    }
+}
+
+/// Runs `job` on a thread of its own, ready for `Net`.
+pub fn spawn(name: &str, job: impl FnOnce() + Send + 'static) {
+    let spawned = std::thread::Builder::new().name(name.into()).spawn(move || {
+        unsafe {
+            let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+        }
+        job();
+    });
+    if let Err(e) = spawned {
+        log::debug(&format!("{name} thread failed: {e}"));
+    }
+}
+
+pub fn url_encode(s: &str) -> String {
+    let mut out = String::with_capacity(s.len());
+    for b in s.bytes() {
+        match b {
+            b'A'..=b'Z' | b'a'..=b'z' | b'0'..=b'9' | b'-' | b'_' | b'.' | b'~' => out.push(b as char),
+            _ => out.push_str(&format!("%{b:02X}")),
+        }
+    }
+    out
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn an_answer_too_long_is_given_up_without_reading_the_rest() {
+        let mut asked = 0;
+        let got = read_capped(
+            || {
+                asked += 1;
+                Ok(vec![7u8; 4])
+            },
+            10,
+        );
+        assert_eq!(got.unwrap(), None);
+        assert_eq!(asked, 3, "stopped at the chunk that went over");
+        let mut parts = vec![vec![1u8, 2], vec![3], vec![]].into_iter();
+        assert_eq!(read_capped(|| Ok(parts.next().unwrap_or_default()), 3).unwrap(), Some(vec![1, 2, 3]), "exactly the most is fine");
+    }
+
+    #[test]
+    fn query_values_are_percent_encoded() {
+        assert_eq!(url_encode("AC/DC & Me ü"), "AC%2FDC%20%26%20Me%20%C3%BC");
+        assert_eq!(url_encode("a-b_c.d~"), "a-b_c.d~");
+    }
+}

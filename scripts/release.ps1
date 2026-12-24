@@ -1,1 +1,73 @@
-IyBNYWtlcyBhIHJlbGVhc2U6IHJhaXNlcyB0aGUgdmVyc2lvbiwgdGVzdHMsIGJ1aWxkcyB0aGUgb25lIGZpbGUgcGVvcGxlCiMgZG93bmxvYWQgYW5kIHNpZ25zIGl0IGZvciB0aGUgdXBkYXRlci4KIwojICAgcG93ZXJzaGVsbCAtRXhlY3V0aW9uUG9saWN5IEJ5cGFzcyAtRmlsZSBzY3JpcHRzXHJlbGVhc2UucHMxIC1WZXJzaW9uIDEuMC4xIC1Ob3RlcyAiV2hhdCBpcyBuZXciCiMgICAuLi4gdGhlIHNhbWUgd2l0aCAtUHVibGlzaDogY29tbWl0cywgdGFncywgcHVzaGVzIGFuZCBwdXRzIGl0IG9uIEdpdEh1YgojCiMgTmVlZHMgdGhlIHByaXZhdGUga2V5IG1hZGUgYnkgbWFrZS1rZXlzLnBzMSwgYW5kIGZvciAtUHVibGlzaCB0aGUgR2l0SHViCiMgQ0xJIChnaCksIHNpZ25lZCBpbi4gSW5zdGFsbGVkIGNvcGllcyBmaW5kIHRoZSByZWxlYXNlIHdpdGhpbiB0ZW4gbWludXRlcy4KcGFyYW0oCiAgICBbUGFyYW1ldGVyKE1hbmRhdG9yeSA9ICR0cnVlKV1bVmFsaWRhdGVQYXR0ZXJuKCdeXGQrXC5cZCtcLlxkKyQnKV1bc3RyaW5nXSRWZXJzaW9uLAogICAgW3N0cmluZ10kTm90ZXMgPSAnJywKICAgIFtzdHJpbmddJEtleXMsCiAgICBbc3RyaW5nXSRHaCA9ICdnaCcsCiAgICBbc3dpdGNoXSRQdWJsaXNoCikKJEVycm9yQWN0aW9uUHJlZmVyZW5jZSA9ICdTdG9wJwokcm9vdCA9IFNwbGl0LVBhdGggJFBTU2NyaXB0Um9vdAppZiAoLW5vdCAkS2V5cykgeyAkS2V5cyA9IEpvaW4tUGF0aCAoU3BsaXQtUGF0aCAkcm9vdCkgJ1BpeGVsUGVyY2gtS2V5cycgfQojIFRoZSBvd25lcidzIFJ1c3Q7IGVsc2V3aGVyZSB0aGUgdXN1YWwgb25lIGlzIHVzZWQuCmlmIChUZXN0LVBhdGggJ0U6XFJ1c3RcY2FyZ29cYmluJykgewogICAgJGVudjpSVVNUVVBfSE9NRSA9ICdFOlxSdXN0XHJ1c3R1cCc7ICRlbnY6Q0FSR09fSE9NRSA9ICdFOlxSdXN0XGNhcmdvJwogICAgJGVudjpQYXRoID0gIkU6XFJ1c3RcY2FyZ29cYmluOyRlbnY6UGF0aCIKICAgICRlbnY6VEVNUCA9IEpvaW4tUGF0aCAkcm9vdCAnLnRtcCc7ICRlbnY6VE1QID0gJGVudjpURU1QCn0KZnVuY3Rpb24gU3RlcChbc3RyaW5nXSR3aGF0LCBbc2NyaXB0YmxvY2tdJGRvKSB7CiAgICBXcml0ZS1Ib3N0ICI9PSAkd2hhdCIKICAgICYgJGRvCiAgICBpZiAoJExBU1RFWElUQ09ERSAtbmUgMCkgeyB0aHJvdyAiJHdoYXQgZmFpbGVkIiB9Cn0KIyBBIHRlc3QgZmVlZCBtdXN0IG5ldmVyIGVuZCB1cCBpbiBhIHJlbGVhc2UuClJlbW92ZS1JdGVtIEVudjpQSVhFTFBFUkNIX0ZFRUQgLUVycm9yQWN0aW9uIFNpbGVudGx5Q29udGludWUKUHVzaC1Mb2NhdGlvbiAkcm9vdAp0cnkgewogICAgaWYgKCRQdWJsaXNoKSB7CiAgICAgICAgaWYgKGdpdCBzdGF0dXMgLS1wb3JjZWxhaW4pIHsgdGhyb3cgJ1RoZXJlIGFyZSBjaGFuZ2VzIHRoYXQgYXJlIG5vdCBjb21taXR0ZWQnIH0KICAgICAgICBpZiAoZ2l0IHRhZyAtLWxpc3QgInYkVmVyc2lvbiIpIHsgdGhyb3cgInYkVmVyc2lvbiBpcyB0aGVyZSBhbHJlYWR5IiB9CiAgICAgICAgU3RlcCAnR2l0SHViJyB7ICYgJEdoIGF1dGggc3RhdHVzIH0KICAgIH0KICAgICMgT25seSB0aGUgcGFja2FnZSdzIG93biB2ZXJzaW9uLCB0aGUgZmlyc3QgaW4gdGhlIGZpbGUuCiAgICAkdG9tbCA9IFtJTy5GaWxlXTo6UmVhZEFsbFRleHQoIiRyb290XENhcmdvLnRvbWwiKQogICAgJG5ldyA9IChbcmVnZXhdJyg/bSledmVyc2lvbiA9ICJbXiJdKiInKS5SZXBsYWNlKCR0b21sLCAidmVyc2lvbiA9IGAiJFZlcnNpb25gIiIsIDEpCiAgICBpZiAoJG5ldyAtbmUgJHRvbWwpIHsgW0lPLkZpbGVdOjpXcml0ZUFsbFRleHQoIiRyb290XENhcmdvLnRvbWwiLCAkbmV3KSB9CiAgICBTdGVwICdUZXN0cycgeyBjYXJnbyB0ZXN0IC0tcXVpZXQgfQogICAgU3RlcCAnQnVpbGQnIHsgY2FyZ28gYnVpbGQgLS1yZWxlYXNlIH0KCiAgICAkZGlzdCA9IEpvaW4tUGF0aCAkcm9vdCAnZGlzdCcKICAgIE5ldy1JdGVtIC1JdGVtVHlwZSBEaXJlY3RvcnkgLUZvcmNlICRkaXN0IHwgT3V0LU51bGwKICAgICRzZXR1cCA9IEpvaW4tUGF0aCAkZGlzdCAnUGl4ZWxQZXJjaC1TZXR1cC5leGUnCiAgICAkb2ZmZXIgPSBKb2luLVBhdGggJGRpc3QgJ3VwZGF0ZS5qc29uJwogICAgQ29weS1JdGVtICd0YXJnZXRccmVsZWFzZVxwaXhlbHBlcmNoLmV4ZScgJHNldHVwIC1Gb3JjZQogICAgJiAoSm9pbi1QYXRoICRQU1NjcmlwdFJvb3QgJ3NpZ24tdXBkYXRlLnBzMScpIC1GaWxlICRzZXR1cCAtVmVyc2lvbiAkVmVyc2lvbiAtT3V0ICRvZmZlciAtS2V5cyAkS2V5cwogICAgIyBUaGUgcG9ydGFibGUgY29weSAoIzMxKTogdGhlIGFwcCBpbiBhIGZvbGRlciBvZiBpdHMgb3duLiBJdHMgc2V0dGluZ3MKICAgICMgc3RheSBpbiBhIGRhdGEgZm9sZGVyIGJlc2lkZSBpdCwgYW5kIHVwZGF0ZXMgcmVwbGFjZSBpdCB3aGVyZSBpdCBpcy4KICAgICR6aXAgPSBKb2luLVBhdGggJGRpc3QgJ1BpeGVsUGVyY2gtcG9ydGFibGUteDY0LnppcCcKICAgICRib3ggPSBKb2luLVBhdGggJGRpc3QgJ3BvcnRhYmxlJwogICAgUmVtb3ZlLUl0ZW0gLVJlY3Vyc2UgLUZvcmNlICRib3ggLUVycm9yQWN0aW9uIFNpbGVudGx5Q29udGludWUKICAgIE5ldy1JdGVtIC1JdGVtVHlwZSBEaXJlY3RvcnkgLUZvcmNlICIkYm94XFBpeGVsUGVyY2giIHwgT3V0LU51bGwKICAgIENvcHktSXRlbSAndGFyZ2V0XHJlbGVhc2VccGl4ZWxwZXJjaC5leGUnICIkYm94XFBpeGVsUGVyY2hccGl4ZWxwZXJjaC5leGUiCiAgICBDb21wcmVzcy1BcmNoaXZlIC1QYXRoICIkYm94XFBpeGVsUGVyY2giIC1EZXN0aW5hdGlvblBhdGggJHppcCAtRm9yY2UKICAgIFJlbW92ZS1JdGVtIC1SZWN1cnNlIC1Gb3JjZSAkYm94CiAgICBXcml0ZS1Ib3N0ICJSZWFkeTogJHNldHVwLCAkemlwIgoKICAgIGlmICgtbm90ICRQdWJsaXNoKSB7IHJldHVybiB9CiAgICBpZiAoZ2l0IHN0YXR1cyAtLXBvcmNlbGFpbikgewogICAgICAgIFN0ZXAgJ0NvbW1pdCcgeyBnaXQgY29tbWl0IC1xIC1tICJjaG9yZTogcmVsZWFzZSAkVmVyc2lvbiIgLS0gQ2FyZ28udG9tbCBDYXJnby5sb2NrIH0KICAgIH0KICAgIFN0ZXAgJ1RhZycgeyBnaXQgdGFnICJ2JFZlcnNpb24iIH0KICAgIFN0ZXAgJ1B1c2gnIHsgZ2l0IHB1c2ggb3JpZ2luIEhFQUQgInYkVmVyc2lvbiIgfQogICAgIyBCb3RoIGZpbGVzIGF0IG9uY2U6ICJsYXRlc3QiIG11c3QgbmV2ZXIgaGF2ZSBvbmUgd2l0aG91dCB0aGUgb3RoZXIuCiAgICAkdGV4dCA9IEpvaW4tUGF0aCAkZGlzdCAnbm90ZXMubWQnCiAgICBbSU8uRmlsZV06OldyaXRlQWxsVGV4dCgkdGV4dCwgJChpZiAoJE5vdGVzKSB7ICROb3RlcyB9IGVsc2UgeyAiUGl4ZWxQZXJjaCAkVmVyc2lvbiIgfSkpCiAgICBTdGVwICdSZWxlYXNlJyB7ICYgJEdoIHJlbGVhc2UgY3JlYXRlICJ2JFZlcnNpb24iICRzZXR1cCAkemlwICRvZmZlciAtLXRpdGxlICJQaXhlbFBlcmNoICRWZXJzaW9uIiAtLW5vdGVzLWZpbGUgJHRleHQgLS1sYXRlc3QgfQp9IGZpbmFsbHkgeyBQb3AtTG9jYXRpb24gfQo=
+# Makes a release: raises the version, tests, builds the one file people
+# download and signs it for the updater.
+#
+#   powershell -ExecutionPolicy Bypass -File scripts\release.ps1 -Version 1.0.1 -Notes "What is new"
+#   ... the same with -Publish: commits, tags, pushes and puts it on GitHub
+#
+# Needs the private key made by make-keys.ps1, and for -Publish the GitHub
+# CLI (gh), signed in. Installed copies find the release within ten minutes.
+param(
+    [Parameter(Mandatory = $true)][ValidatePattern('^\d+\.\d+\.\d+$')][string]$Version,
+    [string]$Notes = '',
+    [string]$Keys,
+    [string]$Gh = 'gh',
+    [switch]$Publish
+)
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot
+if (-not $Keys) { $Keys = Join-Path (Split-Path $root) 'PixelPerch-Keys' }
+# The owner's Rust; elsewhere the usual one is used.
+if (Test-Path 'E:\Rust\cargo\bin') {
+    $env:RUSTUP_HOME = 'E:\Rust\rustup'; $env:CARGO_HOME = 'E:\Rust\cargo'
+    $env:Path = "E:\Rust\cargo\bin;$env:Path"
+    $env:TEMP = Join-Path $root '.tmp'; $env:TMP = $env:TEMP
+}
+function Step([string]$what, [scriptblock]$do) {
+    Write-Host "== $what"
+    & $do
+    if ($LASTEXITCODE -ne 0) { throw "$what failed" }
+}
+# A test feed must never end up in a release.
+Remove-Item Env:PIXELPERCH_FEED -ErrorAction SilentlyContinue
+Push-Location $root
+try {
+    if ($Publish) {
+        if (git status --porcelain) { throw 'There are changes that are not committed' }
+        if (git tag --list "v$Version") { throw "v$Version is there already" }
+        Step 'GitHub' { & $Gh auth status }
+    }
+    # Only the package's own version, the first in the file.
+    $toml = [IO.File]::ReadAllText("$root\Cargo.toml")
+    $new = ([regex]'(?m)^version = "[^"]*"').Replace($toml, "version = `"$Version`"", 1)
+    if ($new -ne $toml) { [IO.File]::WriteAllText("$root\Cargo.toml", $new) }
+    Step 'Tests' { cargo test --quiet }
+    Step 'Build' { cargo build --release }
+
+    $dist = Join-Path $root 'dist'
+    New-Item -ItemType Directory -Force $dist | Out-Null
+    $setup = Join-Path $dist 'PixelPerch-Setup.exe'
+    $offer = Join-Path $dist 'update.json'
+    Copy-Item 'target\release\pixelperch.exe' $setup -Force
+    & (Join-Path $PSScriptRoot 'sign-update.ps1') -File $setup -Version $Version -Out $offer -Keys $Keys
+    # The portable copy (#31): the app in a folder of its own. Its settings
+    # stay in a data folder beside it, and updates replace it where it is.
+    $zip = Join-Path $dist 'PixelPerch-portable-x64.zip'
+    $box = Join-Path $dist 'portable'
+    Remove-Item -Recurse -Force $box -ErrorAction SilentlyContinue
+    New-Item -ItemType Directory -Force "$box\PixelPerch" | Out-Null
+    Copy-Item 'target\release\pixelperch.exe' "$box\PixelPerch\pixelperch.exe"
+    Compress-Archive -Path "$box\PixelPerch" -DestinationPath $zip -Force
+    Remove-Item -Recurse -Force $box
+    Write-Host "Ready: $setup, $zip"
+
+    if (-not $Publish) { return }
+    if (git status --porcelain) {
+        Step 'Commit' { git commit -q -m "chore: release $Version" -- Cargo.toml Cargo.lock }
+    }
+    Step 'Tag' { git tag "v$Version" }
+    Step 'Push' { git push origin HEAD "v$Version" }
+    # Both files at once: "latest" must never have one without the other.
+    $text = Join-Path $dist 'notes.md'
+    [IO.File]::WriteAllText($text, $(if ($Notes) { $Notes } else { "PixelPerch $Version" }))
+    Step 'Release' { & $Gh release create "v$Version" $setup $zip $offer --title "PixelPerch $Version" --notes-file $text --latest }
+} finally { Pop-Location }

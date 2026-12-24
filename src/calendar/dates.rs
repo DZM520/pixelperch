@@ -1,1 +1,203 @@
-Ly8hIERhdGUgc3VtcyBmb3IgdGhlIGNhbGVuZGFyIChHcmVnb3JpYW4sIHB1cmUpLCBhbmQgdGhlIG5hbWVzIGFuZCBmaXJzdAovLyEgd2Vla2RheSBvZiB0aGUgdXNlcidzIG93biBXaW5kb3dzIHJlZ2lvbi4KCnVzZSBjcmF0ZTo6aTE4bjo6e3RyLCB0cmZ9Owp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OntGSUxFVElNRSwgU1lTVEVNVElNRX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6R2xvYmFsaXphdGlvbjo6e0VOVU1fREFURV9GT1JNQVRTX0ZMQUdTLCBHZXREYXRlRm9ybWF0RXgsIEdldExvY2FsZUluZm9FeCwgTE9DQUxFX0lGSVJTVERBWU9GV0VFS307CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpTeXN0ZW1JbmZvcm1hdGlvbjo6R2V0TG9jYWxUaW1lOwp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6VGltZTo6e0ZpbGVUaW1lVG9TeXN0ZW1UaW1lLCBTeXN0ZW1UaW1lVG9UelNwZWNpZmljTG9jYWxUaW1lfTsKdXNlIHdpbmRvd3M6OmNvcmU6OntIU1RSSU5HLCBQQ1dTVFJ9OwoKLy8vIENlbGxzIGluIHRoZSBtb250aCBncmlkOiBzaXggd2Vla3MgYWx3YXlzIGhvbGQgYSBtb250aC4KcHViIGNvbnN0IENFTExTOiB1c2l6ZSA9IDQyOwovLy8gV2luZG93cycgZGF0ZSBmdW5jdGlvbnMga25vdyB0aGUgeWVhcnMgMTYwMS4uPTMwODI3OyBmYXIgZmV3ZXIgd2lsbCBkby4KY29uc3QgWUVBUlM6IHN0ZDo6b3BzOjpSYW5nZUluY2x1c2l2ZTxpMzI+ID0gMTcwMC4uPTI1MDA7CgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcsIFBhcnRpYWxPcmQsIE9yZCldCnB1YiBzdHJ1Y3QgRGF5IHsKICAgIHB1YiB5ZWFyOiBpMzIsCiAgICAvLy8gMS4uPTEyCiAgICBwdWIgbW9udGg6IHU4LAogICAgcHViIGRheTogdTgsCn0KCmltcGwgRGF5IHsKICAgIHB1YiBmbiB0b2RheSgpIC0+IERheSB7CiAgICAgICAgbGV0IHQgPSB1bnNhZmUgeyBHZXRMb2NhbFRpbWUoKSB9OwogICAgICAgIERheSB7IHllYXI6IHQud1llYXIuaW50bygpLCBtb250aDogdC53TW9udGggYXMgdTgsIGRheTogdC53RGF5IGFzIHU4IH0KICAgIH0KCiAgICAvLy8gVGhlIGxvY2FsIGRheSBvZiBhIGZpbGUncyB0aW1lICgxMDAgbnMgc2luY2UgMTYwMSwgVVRDKS4KICAgIHB1YiBmbiBvZl9maWxlX3RpbWUodDogdTY0KSAtPiBPcHRpb248RGF5PiB7CiAgICAgICAgbGV0IGZ0ID0gRklMRVRJTUUgeyBkd0xvd0RhdGVUaW1lOiB0IGFzIHUzMiwgZHdIaWdoRGF0ZVRpbWU6ICh0ID4+IDMyKSBhcyB1MzIgfTsKICAgICAgICBsZXQgKG11dCB1dGMsIG11dCBsb2NhbCkgPSAoU1lTVEVNVElNRTo6ZGVmYXVsdCgpLCBTWVNURU1USU1FOjpkZWZhdWx0KCkpOwogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIEZpbGVUaW1lVG9TeXN0ZW1UaW1lKCZmdCwgJm11dCB1dGMpLm9rKCk/OwogICAgICAgICAgICBTeXN0ZW1UaW1lVG9UelNwZWNpZmljTG9jYWxUaW1lKE5vbmUsICZ1dGMsICZtdXQgbG9jYWwpLm9rKCk/OwogICAgICAgIH0KICAgICAgICBTb21lKERheSB7IHllYXI6IGxvY2FsLndZZWFyLmludG8oKSwgbW9udGg6IGxvY2FsLndNb250aCBhcyB1OCwgZGF5OiBsb2NhbC53RGF5IGFzIHU4IH0pCiAgICB9CgogICAgLy8vIERheXMgc2luY2UgMSBKYW51YXJ5IDE5NzAuCiAgICBwdWIgZm4gbnVtYmVyKHNlbGYpIC0+IGk2NCB7CiAgICAgICAgLy8gWWVhcnMgY291bnRlZCBmcm9tIE1hcmNoIHB1dCB0aGUgbGVhcCBkYXkgbGFzdC4KICAgICAgICBsZXQgeSA9IGk2NDo6ZnJvbShzZWxmLnllYXIpIC0gaTY0Ojpmcm9tKHNlbGYubW9udGggPD0gMik7CiAgICAgICAgbGV0IGVyYSA9IHkuZGl2X2V1Y2xpZCg0MDApOwogICAgICAgIGxldCB5b2UgPSB5LnJlbV9ldWNsaWQoNDAwKTsKICAgICAgICBsZXQgbSA9IChpNjQ6OmZyb20oc2VsZi5tb250aCkgKyA5KSAlIDEyOwogICAgICAgIGxldCBkb3kgPSAoMTUzICogbSArIDIpIC8gNSArIGk2NDo6ZnJvbShzZWxmLmRheSkgLSAxOwogICAgICAgIGVyYSAqIDE0Nl8wOTcgKyB5b2UgKiAzNjUgKyB5b2UgLyA0IC0geW9lIC8gMTAwICsgZG95IC0gNzE5XzQ2OAogICAgfQoKICAgIHB1YiBmbiBmcm9tX251bWJlcihuOiBpNjQpIC0+IERheSB7CiAgICAgICAgbGV0IHogPSBuICsgNzE5XzQ2ODsKICAgICAgICBsZXQgZXJhID0gei5kaXZfZXVjbGlkKDE0Nl8wOTcpOwogICAgICAgIGxldCBkb2UgPSB6LnJlbV9ldWNsaWQoMTQ2XzA5Nyk7CiAgICAgICAgbGV0IHlvZSA9IChkb2UgLSBkb2UgLyAxNDYwICsgZG9lIC8gMzZfNTI0IC0gZG9lIC8gMTQ2XzA5NikgLyAzNjU7CiAgICAgICAgbGV0IGRveSA9IGRvZSAtICgzNjUgKiB5b2UgKyB5b2UgLyA0IC0geW9lIC8gMTAwKTsKICAgICAgICBsZXQgbXAgPSAoNSAqIGRveSArIDIpIC8gMTUzOwogICAgICAgIGxldCBtb250aCA9IGlmIG1wIDwgMTAgeyBtcCArIDMgfSBlbHNlIHsgbXAgLSA5IH07CiAgICAgICAgRGF5IHsgeWVhcjogKHlvZSArIGVyYSAqIDQwMCArIGk2NDo6ZnJvbShtb250aCA8PSAyKSkgYXMgaTMyLCBtb250aDogbW9udGggYXMgdTgsIGRheTogKGRveSAtICgxNTMgKiBtcCArIDIpIC8gNSArIDEpIGFzIHU4IH0KICAgIH0KCiAgICAvLy8gMCA9IE1vbmRheSAuLiA2ID0gU3VuZGF5LgogICAgcHViIGZuIHdlZWtkYXkoc2VsZikgLT4gdTggewogICAgICAgIChzZWxmLm51bWJlcigpICsgMykucmVtX2V1Y2xpZCg3KSBhcyB1OAogICAgfQoKICAgIC8vLyBUaGUgSVNPIHdlZWsgbnVtYmVyICgxLi49NTMpOiB0aGUgd2VlayBvZiB0aGlzIHdlZWsncyBUaHVyc2RheS4KICAgIHB1YiBmbiB3ZWVrKHNlbGYpIC0+IHU4IHsKICAgICAgICBsZXQgdGh1cnNkYXkgPSBzZWxmLm51bWJlcigpIC0gaTY0Ojpmcm9tKHNlbGYud2Vla2RheSgpKSArIDM7CiAgICAgICAgbGV0IGZpcnN0ID0gRGF5IHsgeWVhcjogRGF5Ojpmcm9tX251bWJlcih0aHVyc2RheSkueWVhciwgbW9udGg6IDEsIGRheTogMSB9OwogICAgICAgICgodGh1cnNkYXkgLSBmaXJzdC5udW1iZXIoKSkgLyA3ICsgMSkgYXMgdTgKICAgIH0KCiAgICAvLy8gSW4gdGhlIHVzZXIncyBsYW5ndWFnZSwgYnkgYSBXaW5kb3dzIGRhdGUgcGljdHVyZSAoYGRkZGRgLCBgTU1NTSB5eXl5YCkuCiAgICBwdWIgZm4gdGV4dChzZWxmLCBwaWN0dXJlOiAmc3RyKSAtPiBTdHJpbmcgewogICAgICAgIGxldCB0ID0gU1lTVEVNVElNRSB7IHdZZWFyOiBzZWxmLnllYXIgYXMgdTE2LCB3TW9udGg6IHNlbGYubW9udGguaW50bygpLCB3RGF5OiBzZWxmLmRheS5pbnRvKCksIC4uRGVmYXVsdDo6ZGVmYXVsdCgpIH07CiAgICAgICAgbGV0IG11dCBidWYgPSBbMHUxNjsgOTZdOwogICAgICAgIGxldCBuID0gdW5zYWZlIHsKICAgICAgICAgICAgR2V0RGF0ZUZvcm1hdEV4KFBDV1NUUjo6bnVsbCgpLCBFTlVNX0RBVEVfRk9STUFUU19GTEFHUygwKSwgU29tZSgmdCksICZIU1RSSU5HOjpmcm9tKHBpY3R1cmUpLCBTb21lKCZtdXQgYnVmKSwgUENXU1RSOjpudWxsKCkpCiAgICAgICAgfTsKICAgICAgICBTdHJpbmc6OmZyb21fdXRmMTZfbG9zc3koJmJ1ZlsuLnVzaXplOjp0cnlfZnJvbShuKS51bndyYXBfb3IoMCkuc2F0dXJhdGluZ19zdWIoMSkubWluKGJ1Zi5sZW4oKSldKQogICAgfQp9CgovLy8gQSBtb250aCBvbiBzaG93LgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcpXQpwdWIgc3RydWN0IE1vbnRoIHsKICAgIHB1YiB5ZWFyOiBpMzIsCiAgICBwdWIgbW9udGg6IHU4LAp9CgppbXBsIE1vbnRoIHsKICAgIHB1YiBmbiBvZihkOiBEYXkpIC0+IE1vbnRoIHsKICAgICAgICBNb250aCB7IHllYXI6IGQueWVhciwgbW9udGg6IGQubW9udGggfQogICAgfQoKICAgIC8vLyBgYnlgIG1vbnRocyBsYXRlciAoZWFybGllciB3aGVuIG5lZ2F0aXZlKSwgd2l0aGluIHNlbnNpYmxlIHllYXJzLgogICAgcHViIGZuIG1vdmVkKHNlbGYsIGJ5OiBpMzIpIC0+IE1vbnRoIHsKICAgICAgICBsZXQgbiA9IHNlbGYueWVhciAqIDEyICsgaTMyOjpmcm9tKHNlbGYubW9udGgpIC0gMSArIGJ5OwogICAgICAgIGxldCB0byA9IE1vbnRoIHsgeWVhcjogbi5kaXZfZXVjbGlkKDEyKSwgbW9udGg6IG4ucmVtX2V1Y2xpZCgxMikgYXMgdTggKyAxIH07CiAgICAgICAgaWYgWUVBUlMuY29udGFpbnMoJnRvLnllYXIpIHsgdG8gfSBlbHNlIHsgc2VsZiB9CiAgICB9CgogICAgcHViIGZuIGZpcnN0KHNlbGYpIC0+IERheSB7CiAgICAgICAgRGF5IHsgeWVhcjogc2VsZi55ZWFyLCBtb250aDogc2VsZi5tb250aCwgZGF5OiAxIH0KICAgIH0KCiAgICAvLy8gU2l4IHdlZWtzIGFyb3VuZCB0aGUgbW9udGgsIGZyb20gaXRzIGZpcnN0IHdlZWsncyBmaXJzdCBkYXk7CiAgICAvLy8gYHdlZWtfc3RhcnRzYCBpcyAwIGZvciBNb25kYXkgLi4gNiBmb3IgU3VuZGF5LgogICAgcHViIGZuIGdyaWQoc2VsZiwgd2Vla19zdGFydHM6IHU4KSAtPiBbRGF5OyBDRUxMU10gewogICAgICAgIGxldCBmaXJzdCA9IHNlbGYuZmlyc3QoKTsKICAgICAgICBsZXQgbGVhZCA9IChmaXJzdC53ZWVrZGF5KCkgKyA3IC0gd2Vla19zdGFydHMgJSA3KSAlIDc7CiAgICAgICAgbGV0IHN0YXJ0ID0gZmlyc3QubnVtYmVyKCkgLSBpNjQ6OmZyb20obGVhZCk7CiAgICAgICAgc3RkOjphcnJheTo6ZnJvbV9mbih8aXwgRGF5Ojpmcm9tX251bWJlcihzdGFydCArIGkgYXMgaTY0KSkKICAgIH0KfQoKLy8vIEhvdyBmYXIgYGRgIGlzIGZyb20gYHRvZGF5YCwgaW4gd29yZHMuCnB1YiBmbiBkaXN0YW5jZShkOiBEYXksIHRvZGF5OiBEYXkpIC0+IFN0cmluZyB7CiAgICBtYXRjaCBkLm51bWJlcigpIC0gdG9kYXkubnVtYmVyKCkgewogICAgICAgIDAgPT4gdHIoIlRvZGF5IikuaW50bygpLAogICAgICAgIDEgPT4gdHIoIlRvbW9ycm93IikuaW50bygpLAogICAgICAgIC0xID0+IHRyKCJZZXN0ZXJkYXkiKS5pbnRvKCksCiAgICAgICAgbiBpZiBuID4gMCA9PiB0cmYoIkluIHt9IGRheXMiLCAmWyZuXSksCiAgICAgICAgbiA9PiB0cmYoInt9IGRheXMgYWdvIiwgJlsmLW5dKSwKICAgIH0KfQoKLy8vIFRoZSB1c2VyJ3MgZmlyc3QgZGF5IG9mIHRoZSB3ZWVrOiAwID0gTW9uZGF5IC4uIDYgPSBTdW5kYXkuCnB1YiBmbiB3ZWVrX3N0YXJ0KCkgLT4gdTggewogICAgbGV0IG11dCBidWYgPSBbMHUxNjsgNF07CiAgICBsZXQgbiA9IHVuc2FmZSB7IEdldExvY2FsZUluZm9FeChQQ1dTVFI6Om51bGwoKSwgTE9DQUxFX0lGSVJTVERBWU9GV0VFSywgU29tZSgmbXV0IGJ1ZikpIH07CiAgICBsZXQgZGlnaXQgPSBpZiBuID4gMSB7IGNoYXI6OmZyb21fdTMyKGJ1ZlswXS5pbnRvKCkpLmFuZF90aGVuKHxjfCBjLnRvX2RpZ2l0KDEwKSkgfSBlbHNlIHsgTm9uZSB9OwogICAgZGlnaXQuZmlsdGVyKHxkfCAqZCA8IDcpLnVud3JhcF9vcigwKSBhcyB1OAp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICBmbiBkKHllYXI6IGkzMiwgbW9udGg6IHU4LCBkYXk6IHU4KSAtPiBEYXkgewogICAgICAgIERheSB7IHllYXIsIG1vbnRoLCBkYXkgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRheXNfY291bnRfdGhlcmVfYW5kX2JhY2tfb3Zlcl9jZW50dXJpZXMoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShkKDE5NzAsIDEsIDEpLm51bWJlcigpLCAwKTsKICAgICAgICBhc3NlcnRfZXEhKGQoMjAyNiwgMTIsIDcpLm51bWJlcigpLCAyMF83OTQpOwogICAgICAgIGxldCAoZnJvbSwgdG8pID0gKGQoMTc5OSwgMTIsIDI1KS5udW1iZXIoKSwgZCgyMTAxLCAxLCA1KS5udW1iZXIoKSk7CiAgICAgICAgbGV0IG11dCBiZWZvcmUgPSBEYXk6OmZyb21fbnVtYmVyKGZyb20gLSAxKTsKICAgICAgICBmb3IgbiBpbiBmcm9tLi50byB7CiAgICAgICAgICAgIGxldCBkYXkgPSBEYXk6OmZyb21fbnVtYmVyKG4pOwogICAgICAgICAgICBhc3NlcnRfZXEhKGRheS5udW1iZXIoKSwgbik7CiAgICAgICAgICAgIGFzc2VydCEoZGF5ID4gYmVmb3JlLCAie2JlZm9yZTo/fSB0aGVuIHtkYXk6P30iKTsKICAgICAgICAgICAgYmVmb3JlID0gZGF5OwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB3ZWVrZGF5c19hbmRfd2Vla3NfbWF0Y2hfa25vd25fZGF0ZXMoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShkKDIwMjYsIDEyLCA3KS53ZWVrZGF5KCksIDApOyAvLyBhIE1vbmRheQogICAgICAgIGFzc2VydF9lcSEoZCgyMDAwLCAyLCAyOSkud2Vla2RheSgpLCAxKTsgLy8gYSBUdWVzZGF5CiAgICAgICAgYXNzZXJ0X2VxIShkKDIwMjYsIDEyLCA3KS53ZWVrKCksIDUwKTsKICAgICAgICAvLyBUaGUgZmlyc3QgZGF5cyBvZiBhIHllYXIgY2FuIGJlbG9uZyB0byB0aGUgb2xkIHllYXIncyBsYXN0IHdlZWsuCiAgICAgICAgYXNzZXJ0X2VxIShkKDIwMjcsIDEsIDEpLndlZWsoKSwgNTMpOwogICAgICAgIGFzc2VydF9lcSEoZCgyMDI0LCAxMiwgMzApLndlZWsoKSwgMSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2dyaWRfaG9sZHNfdGhlX3dob2xlX21vbnRoX2Zyb21fdGhlX3JpZ2h0X3dlZWtkYXkoKSB7CiAgICAgICAgbGV0IGRlYyA9IE1vbnRoIHsgeWVhcjogMjAyNiwgbW9udGg6IDEyIH07CiAgICAgICAgbGV0IG1vbmRheSA9IGRlYy5ncmlkKDApOwogICAgICAgIGFzc2VydF9lcSEoKG1vbmRheVswXSwgbW9uZGF5WzFdKSwgKGQoMjAyNiwgMTEsIDMwKSwgZCgyMDI2LCAxMiwgMSkpKTsKICAgICAgICBhc3NlcnRfZXEhKGRlYy5ncmlkKDYpWzBdLCBkKDIwMjYsIDExLCAyOSkpOwogICAgICAgIGZvciBzdGFydCBpbiAwLi43IHsKICAgICAgICAgICAgZm9yIG0gaW4gMC4uMjQwIHsKICAgICAgICAgICAgICAgIGxldCBtb250aCA9IE1vbnRoIHsgeWVhcjogMjAyMCwgbW9udGg6IDEgfS5tb3ZlZChtKTsKICAgICAgICAgICAgICAgIGxldCBnID0gbW9udGguZ3JpZChzdGFydCk7CiAgICAgICAgICAgICAgICBhc3NlcnRfZXEhKGdbMF0ud2Vla2RheSgpLCBzdGFydCk7CiAgICAgICAgICAgICAgICBhc3NlcnQhKGdbLi43XS5jb250YWlucygmbW9udGguZmlyc3QoKSkgJiYgZy5jb250YWlucygmRGF5Ojpmcm9tX251bWJlcihtb250aC5tb3ZlZCgxKS5maXJzdCgpLm51bWJlcigpIC0gMSkpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBtb250aHNfcm9sbF9vdmVyX3RoZV95ZWFyX2FuZF9zdG9wX2F0X3RoZV9lbmRzKCkgewogICAgICAgIGFzc2VydF9lcSEoTW9udGggeyB5ZWFyOiAyMDI2LCBtb250aDogMTIgfS5tb3ZlZCgxKSwgTW9udGggeyB5ZWFyOiAyMDI3LCBtb250aDogMSB9KTsKICAgICAgICBhc3NlcnRfZXEhKE1vbnRoIHsgeWVhcjogMjAyNiwgbW9udGg6IDEgfS5tb3ZlZCgtMSksIE1vbnRoIHsgeWVhcjogMjAyNSwgbW9udGg6IDEyIH0pOwogICAgICAgIGxldCBsYXN0ID0gTW9udGggeyB5ZWFyOiAyNTAwLCBtb250aDogMTIgfTsKICAgICAgICBhc3NlcnRfZXEhKGxhc3QubW92ZWQoMSksIGxhc3QpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRpc3RhbmNlc19yZWFkX25hdHVyYWxseSgpIHsKICAgICAgICBsZXQgdCA9IGQoMjAyNiwgMTIsIDcpOwogICAgICAgIGFzc2VydF9lcSEoZGlzdGFuY2UodCwgdCksICJUb2RheSIpOwogICAgICAgIGFzc2VydF9lcSEoZGlzdGFuY2UoZCgyMDI2LCAxMiwgOCksIHQpLCAiVG9tb3Jyb3ciKTsKICAgICAgICBhc3NlcnRfZXEhKGRpc3RhbmNlKGQoMjAyNiwgMTIsIDYpLCB0KSwgIlllc3RlcmRheSIpOwogICAgICAgIGFzc2VydF9lcSEoZGlzdGFuY2UoZCgyMDI2LCAxMiwgMjUpLCB0KSwgIkluIDE4IGRheXMiKTsKICAgICAgICBhc3NlcnRfZXEhKGRpc3RhbmNlKGQoMjAyNiwgMTEsIDcpLCB0KSwgIjMwIGRheXMgYWdvIik7CiAgICB9Cn0K
+//! Date sums for the calendar (Gregorian, pure), and the names and first
+//! weekday of the user's own Windows region.
+
+use crate::i18n::{tr, trf};
+use windows::Win32::Foundation::{FILETIME, SYSTEMTIME};
+use windows::Win32::Globalization::{ENUM_DATE_FORMATS_FLAGS, GetDateFormatEx, GetLocaleInfoEx, LOCALE_IFIRSTDAYOFWEEK};
+use windows::Win32::System::SystemInformation::GetLocalTime;
+use windows::Win32::System::Time::{FileTimeToSystemTime, SystemTimeToTzSpecificLocalTime};
+use windows::core::{HSTRING, PCWSTR};
+
+/// Cells in the month grid: six weeks always hold a month.
+pub const CELLS: usize = 42;
+/// Windows' date functions know the years 1601..=30827; far fewer will do.
+const YEARS: std::ops::RangeInclusive<i32> = 1700..=2500;
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug, PartialOrd, Ord)]
+pub struct Day {
+    pub year: i32,
+    /// 1..=12
+    pub month: u8,
+    pub day: u8,
+}
+
+impl Day {
+    pub fn today() -> Day {
+        let t = unsafe { GetLocalTime() };
+        Day { year: t.wYear.into(), month: t.wMonth as u8, day: t.wDay as u8 }
+    }
+
+    /// The local day of a file's time (100 ns since 1601, UTC).
+    pub fn of_file_time(t: u64) -> Option<Day> {
+        let ft = FILETIME { dwLowDateTime: t as u32, dwHighDateTime: (t >> 32) as u32 };
+        let (mut utc, mut local) = (SYSTEMTIME::default(), SYSTEMTIME::default());
+        unsafe {
+            FileTimeToSystemTime(&ft, &mut utc).ok()?;
+            SystemTimeToTzSpecificLocalTime(None, &utc, &mut local).ok()?;
+        }
+        Some(Day { year: local.wYear.into(), month: local.wMonth as u8, day: local.wDay as u8 })
+    }
+
+    /// Days since 1 January 1970.
+    pub fn number(self) -> i64 {
+        // Years counted from March put the leap day last.
+        let y = i64::from(self.year) - i64::from(self.month <= 2);
+        let era = y.div_euclid(400);
+        let yoe = y.rem_euclid(400);
+        let m = (i64::from(self.month) + 9) % 12;
+        let doy = (153 * m + 2) / 5 + i64::from(self.day) - 1;
+        era * 146_097 + yoe * 365 + yoe / 4 - yoe / 100 + doy - 719_468
+    }
+
+    pub fn from_number(n: i64) -> Day {
+        let z = n + 719_468;
+        let era = z.div_euclid(146_097);
+        let doe = z.rem_euclid(146_097);
+        let yoe = (doe - doe / 1460 + doe / 36_524 - doe / 146_096) / 365;
+        let doy = doe - (365 * yoe + yoe / 4 - yoe / 100);
+        let mp = (5 * doy + 2) / 153;
+        let month = if mp < 10 { mp + 3 } else { mp - 9 };
+        Day { year: (yoe + era * 400 + i64::from(month <= 2)) as i32, month: month as u8, day: (doy - (153 * mp + 2) / 5 + 1) as u8 }
+    }
+
+    /// 0 = Monday .. 6 = Sunday.
+    pub fn weekday(self) -> u8 {
+        (self.number() + 3).rem_euclid(7) as u8
+    }
+
+    /// The ISO week number (1..=53): the week of this week's Thursday.
+    pub fn week(self) -> u8 {
+        let thursday = self.number() - i64::from(self.weekday()) + 3;
+        let first = Day { year: Day::from_number(thursday).year, month: 1, day: 1 };
+        ((thursday - first.number()) / 7 + 1) as u8
+    }
+
+    /// In the user's language, by a Windows date picture (`dddd`, `MMMM yyyy`).
+    pub fn text(self, picture: &str) -> String {
+        let t = SYSTEMTIME { wYear: self.year as u16, wMonth: self.month.into(), wDay: self.day.into(), ..Default::default() };
+        let mut buf = [0u16; 96];
+        let n = unsafe {
+            GetDateFormatEx(PCWSTR::null(), ENUM_DATE_FORMATS_FLAGS(0), Some(&t), &HSTRING::from(picture), Some(&mut buf), PCWSTR::null())
+        };
+        String::from_utf16_lossy(&buf[..usize::try_from(n).unwrap_or(0).saturating_sub(1).min(buf.len())])
+    }
+}
+
+/// A month on show.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub struct Month {
+    pub year: i32,
+    pub month: u8,
+}
+
+impl Month {
+    pub fn of(d: Day) -> Month {
+        Month { year: d.year, month: d.month }
+    }
+
+    /// `by` months later (earlier when negative), within sensible years.
+    pub fn moved(self, by: i32) -> Month {
+        let n = self.year * 12 + i32::from(self.month) - 1 + by;
+        let to = Month { year: n.div_euclid(12), month: n.rem_euclid(12) as u8 + 1 };
+        if YEARS.contains(&to.year) { to } else { self }
+    }
+
+    pub fn first(self) -> Day {
+        Day { year: self.year, month: self.month, day: 1 }
+    }
+
+    /// Six weeks around the month, from its first week's first day;
+    /// `week_starts` is 0 for Monday .. 6 for Sunday.
+    pub fn grid(self, week_starts: u8) -> [Day; CELLS] {
+        let first = self.first();
+        let lead = (first.weekday() + 7 - week_starts % 7) % 7;
+        let start = first.number() - i64::from(lead);
+        std::array::from_fn(|i| Day::from_number(start + i as i64))
+    }
+}
+
+/// How far `d` is from `today`, in words.
+pub fn distance(d: Day, today: Day) -> String {
+    match d.number() - today.number() {
+        0 => tr("Today").into(),
+        1 => tr("Tomorrow").into(),
+        -1 => tr("Yesterday").into(),
+        n if n > 0 => trf("In {} days", &[&n]),
+        n => trf("{} days ago", &[&-n]),
+    }
+}
+
+/// The user's first day of the week: 0 = Monday .. 6 = Sunday.
+pub fn week_start() -> u8 {
+    let mut buf = [0u16; 4];
+    let n = unsafe { GetLocaleInfoEx(PCWSTR::null(), LOCALE_IFIRSTDAYOFWEEK, Some(&mut buf)) };
+    let digit = if n > 1 { char::from_u32(buf[0].into()).and_then(|c| c.to_digit(10)) } else { None };
+    digit.filter(|d| *d < 7).unwrap_or(0) as u8
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn d(year: i32, month: u8, day: u8) -> Day {
+        Day { year, month, day }
+    }
+
+    #[test]
+    fn days_count_there_and_back_over_centuries() {
+        assert_eq!(d(1970, 1, 1).number(), 0);
+        assert_eq!(d(2026, 12, 7).number(), 20_794);
+        let (from, to) = (d(1799, 12, 25).number(), d(2101, 1, 5).number());
+        let mut before = Day::from_number(from - 1);
+        for n in from..to {
+            let day = Day::from_number(n);
+            assert_eq!(day.number(), n);
+            assert!(day > before, "{before:?} then {day:?}");
+            before = day;
+        }
+    }
+
+    #[test]
+    fn weekdays_and_weeks_match_known_dates() {
+        assert_eq!(d(2026, 12, 7).weekday(), 0); // a Monday
+        assert_eq!(d(2000, 2, 29).weekday(), 1); // a Tuesday
+        assert_eq!(d(2026, 12, 7).week(), 50);
+        // The first days of a year can belong to the old year's last week.
+        assert_eq!(d(2027, 1, 1).week(), 53);
+        assert_eq!(d(2024, 12, 30).week(), 1);
+    }
+
+    #[test]
+    fn the_grid_holds_the_whole_month_from_the_right_weekday() {
+        let dec = Month { year: 2026, month: 12 };
+        let monday = dec.grid(0);
+        assert_eq!((monday[0], monday[1]), (d(2026, 11, 30), d(2026, 12, 1)));
+        assert_eq!(dec.grid(6)[0], d(2026, 11, 29));
+        for start in 0..7 {
+            for m in 0..240 {
+                let month = Month { year: 2020, month: 1 }.moved(m);
+                let g = month.grid(start);
+                assert_eq!(g[0].weekday(), start);
+                assert!(g[..7].contains(&month.first()) && g.contains(&Day::from_number(month.moved(1).first().number() - 1)));
+            }
+        }
+    }
+
+    #[test]
+    fn months_roll_over_the_year_and_stop_at_the_ends() {
+        assert_eq!(Month { year: 2026, month: 12 }.moved(1), Month { year: 2027, month: 1 });
+        assert_eq!(Month { year: 2026, month: 1 }.moved(-1), Month { year: 2025, month: 12 });
+        let last = Month { year: 2500, month: 12 };
+        assert_eq!(last.moved(1), last);
+    }
+
+    #[test]
+    fn distances_read_naturally() {
+        let t = d(2026, 12, 7);
+        assert_eq!(distance(t, t), "Today");
+        assert_eq!(distance(d(2026, 12, 8), t), "Tomorrow");
+        assert_eq!(distance(d(2026, 12, 6), t), "Yesterday");
+        assert_eq!(distance(d(2026, 12, 25), t), "In 18 days");
+        assert_eq!(distance(d(2026, 11, 7), t), "30 days ago");
+    }
+}

@@ -1,1 +1,8 @@
-L3RhcmdldAovYXBwCi8udG1wCi8uc3VwZXJwb3dlcnMKKi5wZngKL2Rpc3QKX19weWNhY2hlX18vCi9kYXRhCg==
+/target
+/app
+/.tmp
+/.superpowers
+*.pfx
+/dist
+__pycache__/
+/data

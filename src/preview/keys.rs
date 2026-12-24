@@ -1,1 +1,158 @@
-Ly8hIFNwYWNlIG9uIGEgc2VsZWN0ZWQgZmlsZSwgYW5kIEVzYyB3aGlsZSBhIHByZXZpZXcgaXMgdXAuIEEgbG93LWxldmVsCi8vISBrZXlib2FyZCBob29rIG9uIGl0cyBvd24gdGhyZWFkIGxvb2tzIGF0IHRob3NlIHR3byBrZXlzOyBldmVyeSBvdGhlcgovLyEga2V5IG9ubHkgY291bnRzIGFzICJ0eXBpbmcgYSBuYW1lIiBpbiBFeHBsb3Jlci4gTm90aGluZyB0eXBlZCBpcyBrZXB0LgoKdXNlIHN0ZDo6c3luYzo6YXRvbWljOjp7QXRvbWljQm9vbCwgQXRvbWljSXNpemUsIEF0b21pY1UzMiwgQXRvbWljVTY0LCBPcmRlcmluZ307Cgp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OntIV05ELCBMUEFSQU0sIExSRVNVTFQsIFdQQVJBTX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpTeXN0ZW1JbmZvcm1hdGlvbjo6R2V0VGlja0NvdW50NjQ7CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OklucHV0OjpLZXlib2FyZEFuZE1vdXNlOjp7R2V0QXN5bmNLZXlTdGF0ZSwgVklSVFVBTF9LRVksIFZLX0NPTlRST0wsIFZLX0VTQ0FQRSwgVktfTFdJTiwgVktfTUVOVSwgVktfUldJTiwgVktfU0hJRlQsIFZLX1NQQUNFfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6ewogICAgQ2FsbE5leHRIb29rRXgsIEdVSVRIUkVBRElORk8sIEdldENsYXNzTmFtZVcsIEdldEZvcmVncm91bmRXaW5kb3csIEdldEdVSVRocmVhZEluZm8sIEdldFdpbmRvd1RocmVhZFByb2Nlc3NJZCwgSENfQUNUSU9OLCBLQkRMTEhPT0tTVFJVQ1QsIExMS0hGX1VQLAogICAgUG9zdE1lc3NhZ2VXLAp9OwoKdXNlIHN1cGVyOjpTaWduYWw7CnVzZSBjcmF0ZTo6ZXZlbnRzOjpXTV9BUFBfUFJFVklFVzsKdXNlIGNyYXRlOjp3aW5kb3c6OmtleWhvb2s6OktleUhvb2s7CgovLy8gQSBzcGFjZSB0aGlzIHNvb24gYWZ0ZXIgYSBsZXR0ZXIgYmVsb25ncyB0byB0aGUgbmFtZSBiZWluZyB0eXBlZCAobXMpLgpjb25zdCBOQU1FX01TOiB1NjQgPSAxMjAwOwoKc3RhdGljIFRBUkdFVDogQXRvbWljSXNpemUgPSBBdG9taWNJc2l6ZTo6bmV3KDApOwpzdGF0aWMgT1BFTjogQXRvbWljQm9vbCA9IEF0b21pY0Jvb2w6Om5ldyhmYWxzZSk7Ci8vLyBXaGVuIGEgbGV0dGVyIG9yIGRpZ2l0IGxhc3Qgd2VudCB0byBhIHdpbmRvdyB3aXRoIGZpbGVzLgpzdGF0aWMgVFlQRURfQVQ6IEF0b21pY1U2NCA9IEF0b21pY1U2NDo6bmV3KDApOwovLy8gVGhlIGtleSBoZWxkIGRvd24sIHdob3NlIHJlcGVhdHMgZG9uJ3QgY291bnQuCnN0YXRpYyBIRUxEOiBBdG9taWNVMzIgPSBBdG9taWNVMzI6Om5ldygwKTsKCnB1YiBzdHJ1Y3QgS2V5cyB7CiAgICBfaG9vazogS2V5SG9vaywKfQoKaW1wbCBLZXlzIHsKICAgIHB1YiBmbiBzdGFydCh0YXJnZXQ6IEhXTkQpIC0+IFJlc3VsdDxLZXlzLCBTdHJpbmc+IHsKICAgICAgICBUQVJHRVQuc3RvcmUodGFyZ2V0LjAgYXMgaXNpemUsIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgICAgICBPayhLZXlzIHsgX2hvb2s6IEtleUhvb2s6OnN0YXJ0KCJwcmV2aWV3LWtleXMiLCBob29rX3Byb2MpPyB9KQogICAgfQp9CgovLy8gV2hldGhlciBhIHByZXZpZXcgaXMgdXAgKEVzYyBpcyBvbmx5IG91cnMgdGhlbikuCnB1YiBmbiBzZXRfb3BlbihvbjogYm9vbCkgewogICAgT1BFTi5zdG9yZShvbiwgT3JkZXJpbmc6OlJlbGF4ZWQpOwp9CgpmbiBjbGFzc19vZihoOiBIV05EKSAtPiBTdHJpbmcgewogICAgbGV0IG11dCBidWYgPSBbMHUxNjsgNjRdOwogICAgbGV0IG4gPSB1bnNhZmUgeyBHZXRDbGFzc05hbWVXKGgsICZtdXQgYnVmKSB9Lm1heCgwKSBhcyB1c2l6ZTsKICAgIFN0cmluZzo6ZnJvbV91dGYxNl9sb3NzeSgmYnVmWy4ubl0pCn0KCmZuIGlzX2ZpbGVfd2luZG93KGNsYXNzOiAmc3RyKSAtPiBib29sIHsKICAgIG1hdGNoZXMhKGNsYXNzLCAiQ2FiaW5ldFdDbGFzcyIgfCAiUHJvZ21hbiIgfCAiV29ya2VyVyIpCn0KCi8vLyBFeHBsb3JlcidzIGxpc3Qgb2YgZmlsZXM7IG5vdCBpdHMgYWRkcmVzcywgaXRzIHNlYXJjaCBvciBhIG5hbWUgYmVpbmcKLy8vIGNoYW5nZWQuCmZuIGlzX2ZpbGVfbGlzdChjbGFzczogJnN0cikgLT4gYm9vbCB7CiAgICBtYXRjaGVzIShjbGFzcywgIkRpcmVjdFVJSFdORCIgfCAiU3lzTGlzdFZpZXczMiIgfCAiU0hFTExETExfRGVmVmlldyIpCn0KCnB1YiBmbiBzaG93c19maWxlcyhoOiBIV05EKSAtPiBib29sIHsKICAgIGlzX2ZpbGVfd2luZG93KCZjbGFzc19vZihoKSkKfQoKLy8vIFRoZSBrZXlib2FyZCBpcyBpbiBhIGxpc3Qgb2YgZmlsZXMuCmZuIGluX2ZpbGVfbGlzdCgpIC0+IGJvb2wgewogICAgdW5zYWZlIHsKICAgICAgICBsZXQgZnJvbnQgPSBHZXRGb3JlZ3JvdW5kV2luZG93KCk7CiAgICAgICAgaWYgIXNob3dzX2ZpbGVzKGZyb250KSB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBpbmZvID0gR1VJVEhSRUFESU5GTyB7IGNiU2l6ZTogc2l6ZV9vZjo6PEdVSVRIUkVBRElORk8+KCkgYXMgdTMyLCAuLkRlZmF1bHQ6OmRlZmF1bHQoKSB9OwogICAgICAgIGxldCB0aHJlYWQgPSBHZXRXaW5kb3dUaHJlYWRQcm9jZXNzSWQoZnJvbnQsIE5vbmUpOwogICAgICAgIEdldEdVSVRocmVhZEluZm8odGhyZWFkLCAmbXV0IGluZm8pLmlzX29rKCkgJiYgaXNfZmlsZV9saXN0KCZjbGFzc19vZihpbmZvLmh3bmRGb2N1cykpCiAgICB9Cn0KCi8vLyBXaGF0IGEga2V5IHByZXNzZWQgaW4gYSBsaXN0IG9mIGZpbGVzIGFza3MgZm9yLgpmbiBtZWFuaW5nKHZrOiB1MzIsIG1vZGlmaWVkOiBib29sLCBvcGVuOiBib29sLCBzaW5jZV9sZXR0ZXI6IHU2NCkgLT4gT3B0aW9uPFNpZ25hbD4gewogICAgbWF0Y2ggVklSVFVBTF9LRVkodmsgYXMgdTE2KSB7CiAgICAgICAgXyBpZiBtb2RpZmllZCA9PiBOb25lLAogICAgICAgIFZLX1NQQUNFIGlmIG9wZW4gfHwgc2luY2VfbGV0dGVyID49IE5BTUVfTVMgPT4gU29tZShTaWduYWw6OlRvZ2dsZSksCiAgICAgICAgVktfRVNDQVBFIGlmIG9wZW4gPT4gU29tZShTaWduYWw6OkNsb3NlKSwKICAgICAgICBfID0+IE5vbmUsCiAgICB9Cn0KCmZuIG1vZGlmaWVkKCkgLT4gYm9vbCB7CiAgICBbVktfQ09OVFJPTCwgVktfTUVOVSwgVktfU0hJRlQsIFZLX0xXSU4sIFZLX1JXSU5dLml0ZXIoKS5hbnkofGt8IHVuc2FmZSB7IEdldEFzeW5jS2V5U3RhdGUoaTMyOjpmcm9tKGsuMCkpIH0gPCAwKQp9Cgp1bnNhZmUgZXh0ZXJuICJzeXN0ZW0iIGZuIGhvb2tfcHJvYyhjb2RlOiBpMzIsIHdwOiBXUEFSQU0sIGxwOiBMUEFSQU0pIC0+IExSRVNVTFQgewogICAgaWYgY29kZSA9PSBIQ19BQ1RJT04gYXMgaTMyIHsKICAgICAgICAvLyBTQUZFVFk6IGZvciBIQ19BQ1RJT04sIGxQYXJhbSBwb2ludHMgdG8gdGhlIGtleSdzIEtCRExMSE9PS1NUUlVDVC4KICAgICAgICBsZXQgayA9IHVuc2FmZSB7ICYqKGxwLjAgYXMgKmNvbnN0IEtCRExMSE9PS1NUUlVDVCkgfTsKICAgICAgICBpZiBrLmZsYWdzLjAgJiBMTEtIRl9VUC4wICE9IDAgewogICAgICAgICAgICBIRUxELnN0b3JlKDAsIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgICAgICB9IGVsc2UgaWYgSEVMRC5zd2FwKGsudmtDb2RlLCBPcmRlcmluZzo6UmVsYXhlZCkgIT0gay52a0NvZGUgJiYgcHJlc3NlZChrLnZrQ29kZSkgewogICAgICAgICAgICByZXR1cm4gTFJFU1VMVCgxKTsKICAgICAgICB9CiAgICB9CiAgICB1bnNhZmUgeyBDYWxsTmV4dEhvb2tFeChOb25lLCBjb2RlLCB3cCwgbHApIH0KfQoKLy8vIEEga2V5IHdlbnQgZG93bi4gVHJ1ZSB3aGVuIGl0IGlzIG91cnMgYW5kIEV4cGxvcmVyIHNob3VsZG4ndCBzZWUgaXQKLy8vICh0aGUgU3BhY2UgdGhhdCBvcGVucyBnb2VzIG9uIHRvIGl0OiBpdCBzZWxlY3RzIHRoZSBmaWxlIGluIGZvY3VzKS4KZm4gcHJlc3NlZCh2azogdTMyKSAtPiBib29sIHsKICAgIGxldCBub3cgPSB1bnNhZmUgeyBHZXRUaWNrQ291bnQ2NCgpIH07CiAgICBsZXQgbmFtZXMgPSAoMHgzMC4uPTB4NUEpLmNvbnRhaW5zKCZ2ayk7CiAgICBsZXQgb3VycyA9IHZrID09IHUzMjo6ZnJvbShWS19TUEFDRS4wKSB8fCAodmsgPT0gdTMyOjpmcm9tKFZLX0VTQ0FQRS4wKSAmJiBPUEVOLmxvYWQoT3JkZXJpbmc6OlJlbGF4ZWQpKTsKICAgIGlmICEobmFtZXMgfHwgb3VycykgfHwgIWluX2ZpbGVfbGlzdCgpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICBpZiBuYW1lcyB7CiAgICAgICAgVFlQRURfQVQuc3RvcmUobm93LCBPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogICAgbGV0IHNpbmNlID0gbm93LnNhdHVyYXRpbmdfc3ViKFRZUEVEX0FULmxvYWQoT3JkZXJpbmc6OlJlbGF4ZWQpKTsKICAgIGxldCBvcGVuID0gT1BFTi5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKTsKICAgIGxldCBTb21lKHMpID0gbWVhbmluZyh2aywgbW9kaWZpZWQoKSwgb3Blbiwgc2luY2UpIGVsc2UgeyByZXR1cm4gZmFsc2UgfTsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IF8gPSBQb3N0TWVzc2FnZVcoU29tZShIV05EKFRBUkdFVC5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSBhcyAqbXV0IF8pKSwgV01fQVBQX1BSRVZJRVcsIFdQQVJBTShzIGFzIHVzaXplKSwgTFBBUkFNKDApKTsKICAgIH0KICAgIG9wZW4KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgY29uc3QgU1BBQ0U6IHUzMiA9IFZLX1NQQUNFLjAgYXMgdTMyOwogICAgY29uc3QgRVNDOiB1MzIgPSBWS19FU0NBUEUuMCBhcyB1MzI7CgogICAgI1t0ZXN0XQogICAgZm4gc3BhY2VfbG9va3NfYXRfdGhlX2ZpbGVfdW5sZXNzX2FfbmFtZV9pc19iZWluZ190eXBlZCgpIHsKICAgICAgICBhc3NlcnRfZXEhKG1lYW5pbmcoU1BBQ0UsIGZhbHNlLCBmYWxzZSwgNV8wMDApLCBTb21lKFNpZ25hbDo6VG9nZ2xlKSk7CiAgICAgICAgYXNzZXJ0X2VxIShtZWFuaW5nKFNQQUNFLCBmYWxzZSwgZmFsc2UsIDMwMCksIE5vbmUpOwogICAgICAgIC8vIFdpdGggYSBwcmV2aWV3IHVwIG5vYm9keSBpcyB0eXBpbmcgYSBuYW1lLgogICAgICAgIGFzc2VydF9lcSEobWVhbmluZyhTUEFDRSwgZmFsc2UsIHRydWUsIDMwMCksIFNvbWUoU2lnbmFsOjpUb2dnbGUpKTsKICAgICAgICBhc3NlcnRfZXEhKG1lYW5pbmcoU1BBQ0UsIHRydWUsIGZhbHNlLCA1XzAwMCksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGVzY19pc19vdXJzX29ubHlfd2hpbGVfYV9wcmV2aWV3X2lzX3VwKCkgewogICAgICAgIGFzc2VydF9lcSEobWVhbmluZyhFU0MsIGZhbHNlLCB0cnVlLCAwKSwgU29tZShTaWduYWw6OkNsb3NlKSk7CiAgICAgICAgYXNzZXJ0X2VxIShtZWFuaW5nKEVTQywgZmFsc2UsIGZhbHNlLCA1XzAwMCksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEobWVhbmluZygweDQxLCBmYWxzZSwgdHJ1ZSwgNV8wMDApLCBOb25lKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvbmx5X2xpc3RzX29mX2ZpbGVzX2NvdW50KCkgewogICAgICAgIGFzc2VydCEoaXNfZmlsZV93aW5kb3coIkNhYmluZXRXQ2xhc3MiKSAmJiBpc19maWxlX3dpbmRvdygiUHJvZ21hbiIpKTsKICAgICAgICBhc3NlcnQhKCFpc19maWxlX3dpbmRvdygiQ2hyb21lX1dpZGdldFdpbl8xIikpOwogICAgICAgIGFzc2VydCEoaXNfZmlsZV9saXN0KCJEaXJlY3RVSUhXTkQiKSAmJiBpc19maWxlX2xpc3QoIlN5c0xpc3RWaWV3MzIiKSk7CiAgICAgICAgLy8gQ2hhbmdpbmcgYSBuYW1lLCB0aGUgZm9sZGVyIHRyZWUgYW5kIHRoZSBhZGRyZXNzIGJhci4KICAgICAgICBhc3NlcnQhKCFpc19maWxlX2xpc3QoIkVkaXQiKSAmJiAhaXNfZmlsZV9saXN0KCJTeXNUcmVlVmlldzMyIikgJiYgIWlzX2ZpbGVfbGlzdCgiTWljcm9zb2Z0LlVJLkNvbnRlbnQuRGVza3RvcENoaWxkU2l0ZUJyaWRnZSIpKTsKICAgIH0KfQo=
+//! Space on a selected file, and Esc while a preview is up. A low-level
+//! keyboard hook on its own thread looks at those two keys; every other
+//! key only counts as "typing a name" in Explorer. Nothing typed is kept.
+
+use std::sync::atomic::{AtomicBool, AtomicIsize, AtomicU32, AtomicU64, Ordering};
+
+use windows::Win32::Foundation::{HWND, LPARAM, LRESULT, WPARAM};
+use windows::Win32::System::SystemInformation::GetTickCount64;
+use windows::Win32::UI::Input::KeyboardAndMouse::{GetAsyncKeyState, VIRTUAL_KEY, VK_CONTROL, VK_ESCAPE, VK_LWIN, VK_MENU, VK_RWIN, VK_SHIFT, VK_SPACE};
+use windows::Win32::UI::WindowsAndMessaging::{
+    CallNextHookEx, GUITHREADINFO, GetClassNameW, GetForegroundWindow, GetGUIThreadInfo, GetWindowThreadProcessId, HC_ACTION, KBDLLHOOKSTRUCT, LLKHF_UP,
+    PostMessageW,
+};
+
+use super::Signal;
+use crate::events::WM_APP_PREVIEW;
+use crate::window::keyhook::KeyHook;
+
+/// A space this soon after a letter belongs to the name being typed (ms).
+const NAME_MS: u64 = 1200;
+
+static TARGET: AtomicIsize = AtomicIsize::new(0);
+static OPEN: AtomicBool = AtomicBool::new(false);
+/// When a letter or digit last went to a window with files.
+static TYPED_AT: AtomicU64 = AtomicU64::new(0);
+/// The key held down, whose repeats don't count.
+static HELD: AtomicU32 = AtomicU32::new(0);
+
+pub struct Keys {
+    _hook: KeyHook,
+}
+
+impl Keys {
+    pub fn start(target: HWND) -> Result<Keys, String> {
+        TARGET.store(target.0 as isize, Ordering::Relaxed);
+        Ok(Keys { _hook: KeyHook::start("preview-keys", hook_proc)? })
+    }
+}
+
+/// Whether a preview is up (Esc is only ours then).
+pub fn set_open(on: bool) {
+    OPEN.store(on, Ordering::Relaxed);
+}
+
+fn class_of(h: HWND) -> String {
+    let mut buf = [0u16; 64];
+    let n = unsafe { GetClassNameW(h, &mut buf) }.max(0) as usize;
+    String::from_utf16_lossy(&buf[..n])
+}
+
+fn is_file_window(class: &str) -> bool {
+    matches!(class, "CabinetWClass" | "Progman" | "WorkerW")
+}
+
+/// Explorer's list of files; not its address, its search or a name being
+/// changed.
+fn is_file_list(class: &str) -> bool {
+    matches!(class, "DirectUIHWND" | "SysListView32" | "SHELLDLL_DefView")
+}
+
+pub fn shows_files(h: HWND) -> bool {
+    is_file_window(&class_of(h))
+}
+
+/// The keyboard is in a list of files.
+fn in_file_list() -> bool {
+    unsafe {
+        let front = GetForegroundWindow();
+        if !shows_files(front) {
+            return false;
+        }
+        let mut info = GUITHREADINFO { cbSize: size_of::<GUITHREADINFO>() as u32, ..Default::default() };
+        let thread = GetWindowThreadProcessId(front, None);
+        GetGUIThreadInfo(thread, &mut info).is_ok() && is_file_list(&class_of(info.hwndFocus))
+    }
+}
+
+/// What a key pressed in a list of files asks for.
+fn meaning(vk: u32, modified: bool, open: bool, since_letter: u64) -> Option<Signal> {
+    match VIRTUAL_KEY(vk as u16) {
+        _ if modified => None,
+        VK_SPACE if open || since_letter >= NAME_MS => Some(Signal::Toggle),
+        VK_ESCAPE if open => Some(Signal::Close),
+        _ => None,
+    }
+}
+
+fn modified() -> bool {
+    [VK_CONTROL, VK_MENU, VK_SHIFT, VK_LWIN, VK_RWIN].iter().any(|k| unsafe { GetAsyncKeyState(i32::from(k.0)) } < 0)
+}
+
+unsafe extern "system" fn hook_proc(code: i32, wp: WPARAM, lp: LPARAM) -> LRESULT {
+    if code == HC_ACTION as i32 {
+        // SAFETY: for HC_ACTION, lParam points to the key's KBDLLHOOKSTRUCT.
+        let k = unsafe { &*(lp.0 as *const KBDLLHOOKSTRUCT) };
+        if k.flags.0 & LLKHF_UP.0 != 0 {
+            HELD.store(0, Ordering::Relaxed);
+        } else if HELD.swap(k.vkCode, Ordering::Relaxed) != k.vkCode && pressed(k.vkCode) {
+            return LRESULT(1);
+        }
+    }
+    unsafe { CallNextHookEx(None, code, wp, lp) }
+}
+
+/// A key went down. True when it is ours and Explorer shouldn't see it
+/// (the Space that opens goes on to it: it selects the file in focus).
+fn pressed(vk: u32) -> bool {
+    let now = unsafe { GetTickCount64() };
+    let names = (0x30..=0x5A).contains(&vk);
+    let ours = vk == u32::from(VK_SPACE.0) || (vk == u32::from(VK_ESCAPE.0) && OPEN.load(Ordering::Relaxed));
+    if !(names || ours) || !in_file_list() {
+        return false;
+    }
+    if names {
+        TYPED_AT.store(now, Ordering::Relaxed);
+        return false;
+    }
+    let since = now.saturating_sub(TYPED_AT.load(Ordering::Relaxed));
+    let open = OPEN.load(Ordering::Relaxed);
+    let Some(s) = meaning(vk, modified(), open, since) else { return false };
+    unsafe {
+        let _ = PostMessageW(Some(HWND(TARGET.load(Ordering::Relaxed) as *mut _)), WM_APP_PREVIEW, WPARAM(s as usize), LPARAM(0));
+    }
+    open
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const SPACE: u32 = VK_SPACE.0 as u32;
+    const ESC: u32 = VK_ESCAPE.0 as u32;
+
+    #[test]
+    fn space_looks_at_the_file_unless_a_name_is_being_typed() {
+        assert_eq!(meaning(SPACE, false, false, 5_000), Some(Signal::Toggle));
+        assert_eq!(meaning(SPACE, false, false, 300), None);
+        // With a preview up nobody is typing a name.
+        assert_eq!(meaning(SPACE, false, true, 300), Some(Signal::Toggle));
+        assert_eq!(meaning(SPACE, true, false, 5_000), None);
+    }
+
+    #[test]
+    fn esc_is_ours_only_while_a_preview_is_up() {
+        assert_eq!(meaning(ESC, false, true, 0), Some(Signal::Close));
+        assert_eq!(meaning(ESC, false, false, 5_000), None);
+        assert_eq!(meaning(0x41, false, true, 5_000), None);
+    }
+
+    #[test]
+    fn only_lists_of_files_count() {
+        assert!(is_file_window("CabinetWClass") && is_file_window("Progman"));
+        assert!(!is_file_window("Chrome_WidgetWin_1"));
+        assert!(is_file_list("DirectUIHWND") && is_file_list("SysListView32"));
+        // Changing a name, the folder tree and the address bar.
+        assert!(!is_file_list("Edit") && !is_file_list("SysTreeView32") && !is_file_list("Microsoft.UI.Content.DesktopChildSiteBridge"));
+    }
+}

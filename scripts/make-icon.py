@@ -1,1 +1,91 @@
-IyBEcmF3cyB0aGUgYXBwIGljb246IGEgYmx1ZS12aW9sZXQgZ2xhc3MgdGlsZSB3aXRoIGEgYmxhY2sgaXNsYW5kIHBpbGwgbmVhcgojIHRoZSB0b3AgKGEgc21hbGwgY3lhbiBsaWdodCBhdCBpdHMgcmlnaHQgZW5kKS4gV3JpdGVzIHJlcy9waXhlbHBlcmNoLmljbwojIChldmVyeSBzaXplIFdpbmRvd3MgYXNrcyBmb3IsIGVhY2ggZHJhd24gb24gaXRzIG93biBzbyBzbWFsbCBvbmVzIHN0YXkKIyBjcmlzcCkgYW5kIHRoZSBwYWNrYWdlIGxvZ29zLgojCiMgICBweXRob24gc2NyaXB0cy9tYWtlLWljb24ucHkKaW1wb3J0IG9zCgpmcm9tIFBJTCBpbXBvcnQgSW1hZ2UsIEltYWdlRHJhdwoKUk9PVCA9IG9zLnBhdGguZGlybmFtZShvcy5wYXRoLmRpcm5hbWUob3MucGF0aC5hYnNwYXRoKF9fZmlsZV9fKSkpCklDT19TSVpFUyA9IFsxNiwgMjAsIDI0LCAzMiwgNDAsIDQ4LCA2NCwgOTYsIDEyOCwgMjU2XQpTUyA9IDggICMgc3VwZXJzYW1wbGluZwoKVE9QID0gKDk4LCAxMzIsIDI1NSkKQk9UVE9NID0gKDEyNCwgNjYsIDI0NikKUElMTCA9ICgxMCwgMTAsIDE2KQpMSUdIVCA9ICg1NCwgMjI3LCAyNDApCgoKZGVmIGxlcnAoYSwgYiwgdCk6CiAgICByZXR1cm4gdHVwbGUocm91bmQoeCArICh5IC0geCkgKiB0KSBmb3IgeCwgeSBpbiB6aXAoYSwgYikpCgoKZGVmIGRyYXcoc2l6ZSk6CiAgICBuID0gc2l6ZSAqIFNTCiAgICBwYWQgPSBtYXgoMSwgcm91bmQoc2l6ZSAqIDAuMDYpKSAqIFNTIGlmIHNpemUgPj0gMjQgZWxzZSBTUyAvLyAyCiAgICB0aWxlID0gKHBhZCwgcGFkLCBuIC0gcGFkLCBuIC0gcGFkKQogICAgdyA9IHRpbGVbMl0gLSB0aWxlWzBdCiAgICByYWRpdXMgPSByb3VuZCh3ICogMC4yNCkKCiAgICAjIERpYWdvbmFsIGdyYWRpZW50LCBjbGlwcGVkIHRvIHRoZSByb3VuZGVkIHRpbGUuCiAgICBncmFkID0gSW1hZ2UubmV3KCJSR0JBIiwgKG4sIG4pKQogICAgcHggPSBncmFkLmxvYWQoKQogICAgZm9yIHkgaW4gcmFuZ2Uobik6CiAgICAgICAgZm9yIHggaW4gcmFuZ2Uobik6CiAgICAgICAgICAgIHB4W3gsIHldID0gbGVycChUT1AsIEJPVFRPTSwgKHggKyB5KSAvICgyICogbikpICsgKDI1NSwpCiAgICBtYXNrID0gSW1hZ2UubmV3KCJMIiwgKG4sIG4pLCAwKQogICAgSW1hZ2VEcmF3LkRyYXcobWFzaykucm91bmRlZF9yZWN0YW5nbGUodGlsZSwgcmFkaXVzLCBmaWxsPTI1NSkKICAgIGltZyA9IEltYWdlLm5ldygiUkdCQSIsIChuLCBuKSwgKDAsIDAsIDAsIDApKQogICAgaW1nLnBhc3RlKGdyYWQsICgwLCAwKSwgbWFzaykKCiAgICAjIEdsYXNzIHNoZWVuIG92ZXIgdGhlIHRvcCBoYWxmLgogICAgc2hlZW4gPSBJbWFnZS5uZXcoIlJHQkEiLCAobiwgbiksICgwLCAwLCAwLCAwKSkKICAgIHNkID0gSW1hZ2VEcmF3LkRyYXcoc2hlZW4pCiAgICBoYWxmID0gdGlsZVsxXSArIHcgLy8gMgogICAgZm9yIHkgaW4gcmFuZ2UodGlsZVsxXSwgaGFsZik6CiAgICAgICAgYSA9IHJvdW5kKDQ2ICogKDEgLSAoeSAtIHRpbGVbMV0pIC8gKGhhbGYgLSB0aWxlWzFdKSkpCiAgICAgICAgc2QubGluZShbKHRpbGVbMF0sIHkpLCAodGlsZVsyXSwgeSldLCBmaWxsPSgyNTUsIDI1NSwgMjU1LCBhKSkKICAgIGNsaXBwZWQgPSBJbWFnZS5uZXcoIlJHQkEiLCAobiwgbiksICgwLCAwLCAwLCAwKSkKICAgIGNsaXBwZWQucGFzdGUoc2hlZW4sICgwLCAwKSwgbWFzaykKICAgIGltZyA9IEltYWdlLmFscGhhX2NvbXBvc2l0ZShpbWcsIGNsaXBwZWQpCgogICAgIyBUaGUgaXNsYW5kOiBhIGJsYWNrIHBpbGwgaGFuZ2luZyBuZWFyIHRoZSB0b3AsIHdpdGggaXRzIGxpZ2h0LgogICAgZCA9IEltYWdlRHJhdy5EcmF3KGltZykKICAgIHB3LCBwaCA9IHJvdW5kKHcgKiAwLjU4KSwgbWF4KHJvdW5kKHcgKiAwLjE5KSwgMyAqIFNTKQogICAgcHgwID0gdGlsZVswXSArICh3IC0gcHcpIC8vIDIKICAgIHB5MCA9IHRpbGVbMV0gKyByb3VuZCh3ICogMC4xNykKICAgIGQucm91bmRlZF9yZWN0YW5nbGUoKHB4MCwgcHkwLCBweDAgKyBwdywgcHkwICsgcGgpLCBwaCAvLyAyLCBmaWxsPVBJTEwgKyAoMjU1LCkpCiAgICBpZiBzaXplID49IDIwOgogICAgICAgIHIgPSByb3VuZChwaCAqIDAuMjYpCiAgICAgICAgY3gsIGN5ID0gcHgwICsgcHcgLSBwaCAvLyAyLCBweTAgKyBwaCAvLyAyCiAgICAgICAgZC5lbGxpcHNlKChjeCAtIHIsIGN5IC0gciwgY3ggKyByLCBjeSArIHIpLCBmaWxsPUxJR0hUICsgKDI1NSwpKQogICAgcmV0dXJuIGltZy5yZXNpemUoKHNpemUsIHNpemUpLCBJbWFnZS5MQU5DWk9TKQoKCmRlZiBtYWluKCk6CiAgICBmcmFtZXMgPSBbZHJhdyhzKSBmb3IgcyBpbiBJQ09fU0laRVNdCiAgICBiaWcgPSBmcmFtZXNbLTFdCiAgICBiaWcuc2F2ZShvcy5wYXRoLmpvaW4oUk9PVCwgInJlcyIsICJwaXhlbHBlcmNoLmljbyIpLCBzaXplcz1bKHMsIHMpIGZvciBzIGluIElDT19TSVpFU10sIGFwcGVuZF9pbWFnZXM9ZnJhbWVzWzotMV0pCiAgICBhc3NldHMgPSBvcy5wYXRoLmpvaW4oUk9PVCwgInBhY2thZ2UiLCAiY29udGVudCIsICJBc3NldHMiKQogICAgZHJhdygxNTApLnNhdmUob3MucGF0aC5qb2luKGFzc2V0cywgImxvZ28ucG5nIikpCiAgICBkcmF3KDI1Nikuc2F2ZShvcy5wYXRoLmpvaW4oYXNzZXRzLCAibG9nbzQ0LnBuZyIpKQogICAgc3RvcmUoKQogICAgcHJpbnQoImljb24gd3JpdHRlbjoiLCBJQ09fU0laRVMpCgoKZGVmIHN0b3JlKCk6CiAgICAiIiJUaGUgTWljcm9zb2Z0IFN0b3JlIHBhY2thZ2UncyBsb2dvcywgZWFjaCBhdCB0aGUgc2l6ZXMgV2luZG93cyBhc2tzIGZvci4iIiIKICAgIHRvID0gb3MucGF0aC5qb2luKFJPT1QsICJwYWNrYWdlIiwgInN0b3JlIiwgIkFzc2V0cyIpCiAgICBvcy5tYWtlZGlycyh0bywgZXhpc3Rfb2s9VHJ1ZSkKICAgIGZvciBuYW1lLCBzaXplIGluIFsoIlN0b3JlTG9nbyIsIDUwKSwgKCJTcXVhcmU0NHg0NExvZ28iLCA0NCksICgiU3F1YXJlMTUweDE1MExvZ28iLCAxNTApXToKICAgICAgICBmb3Igc2NhbGUgaW4gKDEwMCwgMjAwKToKICAgICAgICAgICAgZHJhdyhzaXplICogc2NhbGUgLy8gMTAwKS5zYXZlKG9zLnBhdGguam9pbih0bywgZiJ7bmFtZX0uc2NhbGUte3NjYWxlfS5wbmciKSkKICAgIGZvciBzaXplIGluICgxNiwgMjAsIDI0LCAzMiwgNDAsIDQ4LCA2NCwgMjU2KToKICAgICAgICBmb3Iga2luZCBpbiAoIiIsICJfYWx0Zm9ybS11bnBsYXRlZCIsICJfYWx0Zm9ybS1saWdodHVucGxhdGVkIik6CiAgICAgICAgICAgIGRyYXcoc2l6ZSkuc2F2ZShvcy5wYXRoLmpvaW4odG8sIGYiU3F1YXJlNDR4NDRMb2dvLnRhcmdldHNpemUte3NpemV9e2tpbmR9LnBuZyIpKQoKCmlmIF9fbmFtZV9fID09ICJfX21haW5fXyI6CiAgICBtYWluKCkK
+# Draws the app icon: a blue-violet glass tile with a black island pill near
+# the top (a small cyan light at its right end). Writes res/pixelperch.ico
+# (every size Windows asks for, each drawn on its own so small ones stay
+# crisp) and the package logos.
+#
+#   python scripts/make-icon.py
+import os
+
+from PIL import Image, ImageDraw
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+ICO_SIZES = [16, 20, 24, 32, 40, 48, 64, 96, 128, 256]
+SS = 8  # supersampling
+
+TOP = (98, 132, 255)
+BOTTOM = (124, 66, 246)
+PILL = (10, 10, 16)
+LIGHT = (54, 227, 240)
+
+
+def lerp(a, b, t):
+    return tuple(round(x + (y - x) * t) for x, y in zip(a, b))
+
+
+def draw(size):
+    n = size * SS
+    pad = max(1, round(size * 0.06)) * SS if size >= 24 else SS // 2
+    tile = (pad, pad, n - pad, n - pad)
+    w = tile[2] - tile[0]
+    radius = round(w * 0.24)
+
+    # Diagonal gradient, clipped to the rounded tile.
+    grad = Image.new("RGBA", (n, n))
+    px = grad.load()
+    for y in range(n):
+        for x in range(n):
+            px[x, y] = lerp(TOP, BOTTOM, (x + y) / (2 * n)) + (255,)
+    mask = Image.new("L", (n, n), 0)
+    ImageDraw.Draw(mask).rounded_rectangle(tile, radius, fill=255)
+    img = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+    img.paste(grad, (0, 0), mask)
+
+    # Glass sheen over the top half.
+    sheen = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+    sd = ImageDraw.Draw(sheen)
+    half = tile[1] + w // 2
+    for y in range(tile[1], half):
+        a = round(46 * (1 - (y - tile[1]) / (half - tile[1])))
+        sd.line([(tile[0], y), (tile[2], y)], fill=(255, 255, 255, a))
+    clipped = Image.new("RGBA", (n, n), (0, 0, 0, 0))
+    clipped.paste(sheen, (0, 0), mask)
+    img = Image.alpha_composite(img, clipped)
+
+    # The island: a black pill hanging near the top, with its light.
+    d = ImageDraw.Draw(img)
+    pw, ph = round(w * 0.58), max(round(w * 0.19), 3 * SS)
+    px0 = tile[0] + (w - pw) // 2
+    py0 = tile[1] + round(w * 0.17)
+    d.rounded_rectangle((px0, py0, px0 + pw, py0 + ph), ph // 2, fill=PILL + (255,))
+    if size >= 20:
+        r = round(ph * 0.26)
+        cx, cy = px0 + pw - ph // 2, py0 + ph // 2
+        d.ellipse((cx - r, cy - r, cx + r, cy + r), fill=LIGHT + (255,))
+    return img.resize((size, size), Image.LANCZOS)
+
+
+def main():
+    frames = [draw(s) for s in ICO_SIZES]
+    big = frames[-1]
+    big.save(os.path.join(ROOT, "res", "pixelperch.ico"), sizes=[(s, s) for s in ICO_SIZES], append_images=frames[:-1])
+    assets = os.path.join(ROOT, "package", "content", "Assets")
+    draw(150).save(os.path.join(assets, "logo.png"))
+    draw(256).save(os.path.join(assets, "logo44.png"))
+    store()
+    print("icon written:", ICO_SIZES)
+
+
+def store():
+    """The Microsoft Store package's logos, each at the sizes Windows asks for."""
+    to = os.path.join(ROOT, "package", "store", "Assets")
+    os.makedirs(to, exist_ok=True)
+    for name, size in [("StoreLogo", 50), ("Square44x44Logo", 44), ("Square150x150Logo", 150)]:
+        for scale in (100, 200):
+            draw(size * scale // 100).save(os.path.join(to, f"{name}.scale-{scale}.png"))
+    for size in (16, 20, 24, 32, 40, 48, 64, 256):
+        for kind in ("", "_altform-unplated", "_altform-lightunplated"):
+            draw(size).save(os.path.join(to, f"Square44x44Logo.targetsize-{size}{kind}.png"))
+
+
+if __name__ == "__main__":
+    main()

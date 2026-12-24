@@ -1,1 +1,42 @@
-PD94bWwgdmVyc2lvbj0iMS4wIiBlbmNvZGluZz0idXRmLTgiPz4KPCEtLSBUaGUgTWljcm9zb2Z0IFN0b3JlJ3MgcGFja2FnZS4gVGhlIGlkZW50aXR5IGlzIHRoZSBvbmUgUGFydG5lciBDZW50ZXIgZ2F2ZQogICAgIHRoZSBhcHA7IHNjcmlwdHNcc3RvcmUucHMxIHB1dHMgdGhlIHZlcnNpb24gaW4uIC0tPgo8UGFja2FnZQogIHhtbG5zPSJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL2FwcHgvbWFuaWZlc3QvZm91bmRhdGlvbi93aW5kb3dzMTAiCiAgeG1sbnM6dWFwPSJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL2FwcHgvbWFuaWZlc3QvdWFwL3dpbmRvd3MxMCIKICB4bWxuczp1YXAzPSJodHRwOi8vc2NoZW1hcy5taWNyb3NvZnQuY29tL2FwcHgvbWFuaWZlc3QvdWFwL3dpbmRvd3MxMC8zIgogIHhtbG5zOmRlc2t0b3A9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYXBweC9tYW5pZmVzdC9kZXNrdG9wL3dpbmRvd3MxMCIKICB4bWxuczpyZXNjYXA9Imh0dHA6Ly9zY2hlbWFzLm1pY3Jvc29mdC5jb20vYXBweC9tYW5pZmVzdC9mb3VuZGF0aW9uL3dpbmRvd3MxMC9yZXN0cmljdGVkY2FwYWJpbGl0aWVzIgogIElnbm9yYWJsZU5hbWVzcGFjZXM9InVhcCB1YXAzIGRlc2t0b3AgcmVzY2FwIj4KICA8SWRlbnRpdHkgTmFtZT0iUm92ZXIxMjE4LlBpeGVsUGVyY2giIFB1Ymxpc2hlcj0iQ049NzI1MEZCNjgtRjgzMC00MENCLUIzRjktRTE5RUZFNDJDQUEzIiBWZXJzaW9uPSIwLjAuMC4wIiBQcm9jZXNzb3JBcmNoaXRlY3R1cmU9Ing2NCIgLz4KICA8UHJvcGVydGllcz4KICAgIDxEaXNwbGF5TmFtZT5QaXhlbFBlcmNoPC9EaXNwbGF5TmFtZT4KICAgIDxQdWJsaXNoZXJEaXNwbGF5TmFtZT5Sb3ZlcjEyMTg8L1B1Ymxpc2hlckRpc3BsYXlOYW1lPgogICAgPExvZ28+QXNzZXRzXFN0b3JlTG9nby5wbmc8L0xvZ28+CiAgPC9Qcm9wZXJ0aWVzPgogIDxEZXBlbmRlbmNpZXM+CiAgICA8VGFyZ2V0RGV2aWNlRmFtaWx5IE5hbWU9IldpbmRvd3MuRGVza3RvcCIgTWluVmVyc2lvbj0iMTAuMC4yMjAwMC4wIiBNYXhWZXJzaW9uVGVzdGVkPSIxMC4wLjI2MTAwLjAiIC8+CiAgPC9EZXBlbmRlbmNpZXM+CiAgPFJlc291cmNlcz4KICAgIDxSZXNvdXJjZSBMYW5ndWFnZT0iZW4tdXMiIC8+CiAgPC9SZXNvdXJjZXM+CiAgPEFwcGxpY2F0aW9ucz4KICAgIDxBcHBsaWNhdGlvbiBJZD0iUGl4ZWxQZXJjaCIgRXhlY3V0YWJsZT0icGl4ZWxwZXJjaC5leGUiIEVudHJ5UG9pbnQ9IldpbmRvd3MuRnVsbFRydXN0QXBwbGljYXRpb24iPgogICAgICA8dWFwOlZpc3VhbEVsZW1lbnRzIERpc3BsYXlOYW1lPSJQaXhlbFBlcmNoIiBEZXNjcmlwdGlvbj0iQW4gaXNsYW5kIGF0IHRoZSB0b3Agb2YgdGhlIHNjcmVlbiBhbmQgYSBnbGFzcyBkb2NrIgogICAgICAgICAgICAgICAgICAgICAgICAgIEJhY2tncm91bmRDb2xvcj0idHJhbnNwYXJlbnQiIFNxdWFyZTE1MHgxNTBMb2dvPSJBc3NldHNcU3F1YXJlMTUweDE1MExvZ28ucG5nIgogICAgICAgICAgICAgICAgICAgICAgICAgIFNxdWFyZTQ0eDQ0TG9nbz0iQXNzZXRzXFNxdWFyZTQ0eDQ0TG9nby5wbmciIC8+CiAgICAgIDxFeHRlbnNpb25zPgogICAgICAgIDxkZXNrdG9wOkV4dGVuc2lvbiBDYXRlZ29yeT0id2luZG93cy5zdGFydHVwVGFzayIgRXhlY3V0YWJsZT0icGl4ZWxwZXJjaC5leGUiIEVudHJ5UG9pbnQ9IldpbmRvd3MuRnVsbFRydXN0QXBwbGljYXRpb24iPgogICAgICAgICAgPGRlc2t0b3A6U3RhcnR1cFRhc2sgVGFza0lkPSJQaXhlbFBlcmNoIiBFbmFibGVkPSJ0cnVlIiBEaXNwbGF5TmFtZT0iUGl4ZWxQZXJjaCIgLz4KICAgICAgICA8L2Rlc2t0b3A6RXh0ZW5zaW9uPgogICAgICA8L0V4dGVuc2lvbnM+CiAgICA8L0FwcGxpY2F0aW9uPgogIDwvQXBwbGljYXRpb25zPgogIDxDYXBhYmlsaXRpZXM+CiAgICA8Q2FwYWJpbGl0eSBOYW1lPSJpbnRlcm5ldENsaWVudCIgLz4KICAgIDx1YXAzOkNhcGFiaWxpdHkgTmFtZT0idXNlck5vdGlmaWNhdGlvbkxpc3RlbmVyIiAvPgogICAgPHJlc2NhcDpDYXBhYmlsaXR5IE5hbWU9InJ1bkZ1bGxUcnVzdCIgLz4KICAgIDxEZXZpY2VDYXBhYmlsaXR5IE5hbWU9InJhZGlvcyIgLz4KICAgIDxEZXZpY2VDYXBhYmlsaXR5IE5hbWU9IndpRmlDb250cm9sIiAvPgogIDwvQ2FwYWJpbGl0aWVzPgo8L1BhY2thZ2U+Cg==
+<?xml version="1.0" encoding="utf-8"?>
+<!-- The Microsoft Store's package. The identity is the one Partner Center gave
+     the app; scripts\store.ps1 puts the version in. -->
+<Package
+  xmlns="http://schemas.microsoft.com/appx/manifest/foundation/windows10"
+  xmlns:uap="http://schemas.microsoft.com/appx/manifest/uap/windows10"
+  xmlns:uap3="http://schemas.microsoft.com/appx/manifest/uap/windows10/3"
+  xmlns:desktop="http://schemas.microsoft.com/appx/manifest/desktop/windows10"
+  xmlns:rescap="http://schemas.microsoft.com/appx/manifest/foundation/windows10/restrictedcapabilities"
+  IgnorableNamespaces="uap uap3 desktop rescap">
+  <Identity Name="Rover1218.PixelPerch" Publisher="CN=7250FB68-F830-40CB-B3F9-E19EFE42CAA3" Version="0.0.0.0" ProcessorArchitecture="x64" />
+  <Properties>
+    <DisplayName>PixelPerch</DisplayName>
+    <PublisherDisplayName>Rover1218</PublisherDisplayName>
+    <Logo>Assets\StoreLogo.png</Logo>
+  </Properties>
+  <Dependencies>
+    <TargetDeviceFamily Name="Windows.Desktop" MinVersion="10.0.22000.0" MaxVersionTested="10.0.26100.0" />
+  </Dependencies>
+  <Resources>
+    <Resource Language="en-us" />
+  </Resources>
+  <Applications>
+    <Application Id="PixelPerch" Executable="pixelperch.exe" EntryPoint="Windows.FullTrustApplication">
+      <uap:VisualElements DisplayName="PixelPerch" Description="An island at the top of the screen and a glass dock"
+                          BackgroundColor="transparent" Square150x150Logo="Assets\Square150x150Logo.png"
+                          Square44x44Logo="Assets\Square44x44Logo.png" />
+      <Extensions>
+        <desktop:Extension Category="windows.startupTask" Executable="pixelperch.exe" EntryPoint="Windows.FullTrustApplication">
+          <desktop:StartupTask TaskId="PixelPerch" Enabled="true" DisplayName="PixelPerch" />
+        </desktop:Extension>
+      </Extensions>
+    </Application>
+  </Applications>
+  <Capabilities>
+    <Capability Name="internetClient" />
+    <uap3:Capability Name="userNotificationListener" />
+    <rescap:Capability Name="runFullTrust" />
+    <DeviceCapability Name="radios" />
+    <DeviceCapability Name="wiFiControl" />
+  </Capabilities>
+</Package>

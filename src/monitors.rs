@@ -1,1 +1,196 @@
-Ly8hIE1vbml0b3IgZW51bWVyYXRpb24gKFdpbjMyKSBwbHVzIHB1cmUgbW9uaXRvciBzZWxlY3Rpb24gYW5kIGZ1bGxzY3JlZW4gZGV0ZWN0aW9uLgoKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7TFBBUkFNLCBSRUNUfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6R2RpOjp7RW51bURpc3BsYXlNb25pdG9ycywgR2V0TW9uaXRvckluZm9XLCBIREMsIEhNT05JVE9SLCBNT05JVE9SSU5GT0VYV307CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OkhpRHBpOjp7R2V0RHBpRm9yTW9uaXRvciwgTURUX0VGRkVDVElWRV9EUEl9Owp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjpNT05JVE9SSU5GT0ZfUFJJTUFSWTsKdXNlIHdpbmRvd3M6OmNvcmU6OkJPT0w7Cgp1c2UgY3JhdGU6OmNvbmZpZzo6Rm9sbG93TW9kZTsKdXNlIGNyYXRlOjpsYXlvdXQ6OlJlY3RJOwoKLy8vIEFsbCBjb25uZWN0ZWQgbW9uaXRvcnMgd2l0aCB0aGVpciBmdWxsIHJlY3RhbmdsZXMgYW5kIERQSSBzY2FsZS4KcHViIGZuIGVudW1lcmF0ZSgpIC0+IFZlYzxNb25pdG9ySW5mbz4gewogICAgdW5zYWZlIGV4dGVybiAic3lzdGVtIiBmbiBjb2xsZWN0KGg6IEhNT05JVE9SLCBfOiBIREMsIF86ICptdXQgUkVDVCwgZGF0YTogTFBBUkFNKSAtPiBCT09MIHsKICAgICAgICBsZXQgbGlzdCA9IHVuc2FmZSB7ICZtdXQgKihkYXRhLjAgYXMgKm11dCBWZWM8SE1PTklUT1I+KSB9OwogICAgICAgIGxpc3QucHVzaChoKTsKICAgICAgICBCT09MKDEpCiAgICB9CiAgICBsZXQgbXV0IGhhbmRsZXM6IFZlYzxITU9OSVRPUj4gPSBWZWM6Om5ldygpOwogICAgdW5zYWZlIHsKICAgICAgICBsZXQgXyA9IEVudW1EaXNwbGF5TW9uaXRvcnMoTm9uZSwgTm9uZSwgU29tZShjb2xsZWN0KSwgTFBBUkFNKCZtdXQgaGFuZGxlcyBhcyAqbXV0IF8gYXMgaXNpemUpKTsKICAgIH0KICAgIGhhbmRsZXMuaW50b19pdGVyKCkuZmlsdGVyX21hcChpbmZvX2ZvcikuY29sbGVjdCgpCn0KCi8vLyBNb25pdG9yIGluZm8gZm9yIG9uZSBITU9OSVRPUjsgYE5vbmVgIGlmIFdpbmRvd3MgY2FuJ3QgZGVzY3JpYmUgaXQuCi8vLyBUaGUgd29yayBhcmVhIG9mIHRoZSBtb25pdG9yIHdob3NlIHJlY3RhbmdsZSBpcyBgc2NyZWVuYCwgYXMgaXQgaXMgbm93Ci8vLyAoYmFycyBhbG9uZyBpdHMgZWRnZXMgbGVmdCBvdXQpOyBgTm9uZWAgd2hlbiBXaW5kb3dzIGNhbid0IHNheS4KcHViIGZuIHdvcmtfYXJlYShzY3JlZW46IFJlY3RJKSAtPiBPcHRpb248UmVjdEk+IHsKICAgIHVzZSB3aW5kb3dzOjpXaW4zMjo6R3JhcGhpY3M6OkdkaTo6e01PTklUT1JfREVGQVVMVFRPTlVMTCwgTU9OSVRPUklORk8sIE1vbml0b3JGcm9tUmVjdH07CiAgICBsZXQgciA9IFJFQ1QgeyBsZWZ0OiBzY3JlZW4ubGVmdCwgdG9wOiBzY3JlZW4udG9wLCByaWdodDogc2NyZWVuLnJpZ2h0LCBib3R0b206IHNjcmVlbi5ib3R0b20gfTsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IGggPSBNb25pdG9yRnJvbVJlY3QoJnIsIE1PTklUT1JfREVGQVVMVFRPTlVMTCk7CiAgICAgICAgaWYgaC5pc19pbnZhbGlkKCkgewogICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBtaSA9IE1PTklUT1JJTkZPIHsgY2JTaXplOiBzaXplX29mOjo8TU9OSVRPUklORk8+KCkgYXMgdTMyLCAuLkRlZmF1bHQ6OmRlZmF1bHQoKSB9OwogICAgICAgIGlmICFHZXRNb25pdG9ySW5mb1coaCwgJm11dCBtaSkuYXNfYm9vbCgpIHsKICAgICAgICAgICAgcmV0dXJuIE5vbmU7CiAgICAgICAgfQogICAgICAgIGxldCB3ID0gbWkucmNXb3JrOwogICAgICAgIFNvbWUoUmVjdEkgeyBsZWZ0OiB3LmxlZnQsIHRvcDogdy50b3AsIHJpZ2h0OiB3LnJpZ2h0LCBib3R0b206IHcuYm90dG9tIH0pCiAgICB9Cn0KCnB1YiBmbiBpbmZvX2ZvcihoOiBITU9OSVRPUikgLT4gT3B0aW9uPE1vbml0b3JJbmZvPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBtdXQgbWkgPSBNT05JVE9SSU5GT0VYVzo6ZGVmYXVsdCgpOwogICAgICAgIG1pLm1vbml0b3JJbmZvLmNiU2l6ZSA9IHNpemVfb2Y6OjxNT05JVE9SSU5GT0VYVz4oKSBhcyB1MzI7CiAgICAgICAgaWYgIUdldE1vbml0b3JJbmZvVyhoLCAmbXV0IG1pIGFzICptdXQgXyBhcyAqbXV0IF8pLmFzX2Jvb2woKSB7CiAgICAgICAgICAgIHJldHVybiBOb25lOwogICAgICAgIH0KICAgICAgICBsZXQgKG11dCBkeCwgbXV0IGR5KSA9ICg5NnUzMiwgOTZ1MzIpOwogICAgICAgIGxldCBfID0gR2V0RHBpRm9yTW9uaXRvcihoLCBNRFRfRUZGRUNUSVZFX0RQSSwgJm11dCBkeCwgJm11dCBkeSk7CiAgICAgICAgbGV0IHIgPSBtaS5tb25pdG9ySW5mby5yY01vbml0b3I7CiAgICAgICAgbGV0IG5hbWVfbGVuID0gbWkuc3pEZXZpY2UuaXRlcigpLnBvc2l0aW9uKHwmY3wgYyA9PSAwKS51bndyYXBfb3IobWkuc3pEZXZpY2UubGVuKCkpOwogICAgICAgIFNvbWUoTW9uaXRvckluZm8gewogICAgICAgICAgICBpZDogU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZtaS5zekRldmljZVsuLm5hbWVfbGVuXSksCiAgICAgICAgICAgIHJlY3Q6IFJlY3RJIHsgbGVmdDogci5sZWZ0LCB0b3A6IHIudG9wLCByaWdodDogci5yaWdodCwgYm90dG9tOiByLmJvdHRvbSB9LAogICAgICAgICAgICBzY2FsZTogZHggYXMgZjMyIC8gOTYuMCwKICAgICAgICAgICAgcHJpbWFyeTogbWkubW9uaXRvckluZm8uZHdGbGFncyAmIE1PTklUT1JJTkZPRl9QUklNQVJZICE9IDAsCiAgICAgICAgfSkKICAgIH0KfQoKI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEpXQpwdWIgc3RydWN0IE1vbml0b3JJbmZvIHsKICAgIC8vLyBEZXZpY2UgbmFtZSwgZS5nLiBgXFwuXERJU1BMQVkxYC4KICAgIHB1YiBpZDogU3RyaW5nLAogICAgLy8vIEZ1bGwgbW9uaXRvciByZWN0YW5nbGUgKG5vdCB0aGUgd29yayBhcmVhKSBpbiBwaHlzaWNhbCBwaXhlbHMuCiAgICBwdWIgcmVjdDogUmVjdEksCiAgICAvLy8gRFBJIC8gOTYuCiAgICBwdWIgc2NhbGU6IGYzMiwKICAgIHB1YiBwcmltYXJ5OiBib29sLAp9CgovLy8gQ2hvb3NlcyB0aGUgbW9uaXRvciBmb3IgdGhlIGlzbGFuZC4gRmFsbHMgYmFjayB0byB0aGUgcHJpbWFyeSwgdGhlbiB0aGUKLy8vIGZpcnN0IG1vbml0b3I7IGBOb25lYCBvbmx5IHdoZW4gdGhlcmUgYXJlIG5vIG1vbml0b3JzLgpwdWIgZm4gcGlja19tb25pdG9yPCdhPigKICAgIG1vZGU6IEZvbGxvd01vZGUsCiAgICBmaXhlZDogT3B0aW9uPCZzdHI+LAogICAgY3Vyc29yX21vbml0b3I6IE9wdGlvbjwmc3RyPiwKICAgIG1vbml0b3JzOiAmJ2EgW01vbml0b3JJbmZvXSwKKSAtPiBPcHRpb248JidhIE1vbml0b3JJbmZvPiB7CiAgICBsZXQgYnlfaWQgPSB8aWQ6IE9wdGlvbjwmc3RyPnwgaWQuYW5kX3RoZW4ofGlkfCBtb25pdG9ycy5pdGVyKCkuZmluZCh8bXwgbS5pZCA9PSBpZCkpOwogICAgbGV0IHByZWZlcnJlZCA9IG1hdGNoIG1vZGUgewogICAgICAgIEZvbGxvd01vZGU6OkZvbGxvdyA9PiBieV9pZChjdXJzb3JfbW9uaXRvciksCiAgICAgICAgRm9sbG93TW9kZTo6Rml4ZWQgPT4gYnlfaWQoZml4ZWQpLAogICAgICAgIEZvbGxvd01vZGU6OlByaW1hcnkgPT4gTm9uZSwKICAgIH07CiAgICBwcmVmZXJyZWQKICAgICAgICAub3JfZWxzZSh8fCBtb25pdG9ycy5pdGVyKCkuZmluZCh8bXwgbS5wcmltYXJ5KSkKICAgICAgICAub3JfZWxzZSh8fCBtb25pdG9ycy5maXJzdCgpKQp9CgovLy8gV2luZG93IGNsYXNzZXMgdGhhdCBjb3ZlciB0aGUgc2NyZWVuIGJ1dCBhcmUgbmV2ZXIgImZ1bGxzY3JlZW4gYXBwcyIuCmNvbnN0IE5FVkVSX0ZVTExTQ1JFRU46IFsmc3RyOyA0XSA9IFsiUHJvZ21hbiIsICJXb3JrZXJXIiwgIlNoZWxsX1RyYXlXbmQiLCAiV2luZG93cy5VSS5Db3JlLkNvcmVXaW5kb3ciXTsKCi8vLyBUaGUgZGVza3RvcCdzIG93biB3aW5kb3cuIEl0IGlzIGJlaGluZCBldmVyeXRoaW5nLCB1bnRpbCAiU2hvdyBkZXNrdG9wIgovLy8gbGlmdHMgaXQgYmVmb3JlIHRoZSB3aW5kb3dzIHRoYXQgY2FuJ3QgYmUgbWluaW1pc2VkIChnYW1lcykuCnB1YiBmbiBpc19kZXNrdG9wKGNsYXNzX25hbWU6ICZzdHIpIC0+IGJvb2wgewogICAgbWF0Y2hlcyEoY2xhc3NfbmFtZSwgIlByb2dtYW4iIHwgIldvcmtlclciKQp9CgovLy8gVHJ1ZSB3aGVuIGEgd2luZG93IGNvdmVycyB0aGUgd2hvbGUgbW9uaXRvciBhbmQgaXNuJ3QgdGhlIGRlc2t0b3Agb3Igc2hlbGwuCnB1YiBmbiBpc19mdWxsc2NyZWVuKHdpbmRvdzogUmVjdEksIG1vbml0b3I6IFJlY3RJLCBjbGFzc19uYW1lOiAmc3RyKSAtPiBib29sIHsKICAgIGlmIE5FVkVSX0ZVTExTQ1JFRU4uY29udGFpbnMoJmNsYXNzX25hbWUpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICB3aW5kb3cubGVmdCA8PSBtb25pdG9yLmxlZnQKICAgICAgICAmJiB3aW5kb3cudG9wIDw9IG1vbml0b3IudG9wCiAgICAgICAgJiYgd2luZG93LnJpZ2h0ID49IG1vbml0b3IucmlnaHQKICAgICAgICAmJiB3aW5kb3cuYm90dG9tID49IG1vbml0b3IuYm90dG9tCn0KCi8vLyBXaGV0aGVyIFdpbmRvd3Mgc2F5cyBhIERpcmVjdDNEIGdhbWUgaG9sZHMgdGhlIHNjcmVlbiBleGNsdXNpdmVseS4gU3VjaAovLy8gYSBnYW1lIG1pbmltaXNlcyB3aGVuIGEgd2luZG93IGNvbWVzIG92ZXIgaXQgKCMzNyksIGhvd2V2ZXIgaXQgaXMgZnJhbWVkLgpwdWIgZm4gZ2FtZV9ob2xkc19zY3JlZW4oKSAtPiBib29sIHsKICAgIHVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OlNoZWxsOjp7UVVOU19SVU5OSU5HX0QzRF9GVUxMX1NDUkVFTiwgU0hRdWVyeVVzZXJOb3RpZmljYXRpb25TdGF0ZX07CiAgICAvLyBTQUZFVFk6IGEgcGxhaW4gcXVlcnkuCiAgICB1bnNhZmUgeyBTSFF1ZXJ5VXNlck5vdGlmaWNhdGlvblN0YXRlKCkgfS5pc19va19hbmQofHN8IHMgPT0gUVVOU19SVU5OSU5HX0QzRF9GVUxMX1NDUkVFTikKfQoKLy8vIFRoZSBtb25pdG9yIHVuZGVyIHRoZSBtb3VzZSBjdXJzb3IsIGlmIGFueS4KcHViIGZuIGN1cnNvcl9tb25pdG9yKCkgLT4gT3B0aW9uPE1vbml0b3JJbmZvPiB7CiAgICB1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OlBPSU5UOwogICAgdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6R2RpOjp7TU9OSVRPUl9ERUZBVUxUVE9ORUFSRVNULCBNb25pdG9yRnJvbVBvaW50fTsKICAgIHVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OkdldEN1cnNvclBvczsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IG11dCBwdCA9IFBPSU5UOjpkZWZhdWx0KCk7CiAgICAgICAgR2V0Q3Vyc29yUG9zKCZtdXQgcHQpLm9rKCk/OwogICAgICAgIGluZm9fZm9yKE1vbml0b3JGcm9tUG9pbnQocHQsIE1PTklUT1JfREVGQVVMVFRPTkVBUkVTVCkpCiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwogICAgdXNlIGNyYXRlOjpjb25maWc6OkZvbGxvd01vZGU7CiAgICB1c2UgY3JhdGU6OmxheW91dDo6UmVjdEk7CgogICAgZm4gbW9ucygpIC0+IFZlYzxNb25pdG9ySW5mbz4gewogICAgICAgIHZlYyFbCiAgICAgICAgICAgIE1vbml0b3JJbmZvIHsgaWQ6IHIiXC5cRElTUExBWTEiLmludG8oKSwgcmVjdDogUmVjdEkgeyBsZWZ0OiAwLCB0b3A6IDAsIHJpZ2h0OiAxOTIwLCBib3R0b206IDEwODAgfSwgc2NhbGU6IDEuMCwgcHJpbWFyeTogdHJ1ZSB9LAogICAgICAgICAgICBNb25pdG9ySW5mbyB7IGlkOiByIlwuXERJU1BMQVkyIi5pbnRvKCksIHJlY3Q6IFJlY3RJIHsgbGVmdDogMTkyMCwgdG9wOiAwLCByaWdodDogNDQ4MCwgYm90dG9tOiAxNDQwIH0sIHNjYWxlOiAxLjI1LCBwcmltYXJ5OiBmYWxzZSB9LAogICAgICAgIF0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBwaWNrX21vbml0b3JfZmFsbHNfYmFja190b19wcmltYXJ5X3doZW5fZml4ZWRfbWlzc2luZygpIHsKICAgICAgICBsZXQgbSA9IG1vbnMoKTsKICAgICAgICBsZXQgcCA9IHBpY2tfbW9uaXRvcihGb2xsb3dNb2RlOjpGaXhlZCwgU29tZShyIlwuXERJU1BMQVk5IiksIE5vbmUsICZtKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKHAuaWQsIHIiXC5cRElTUExBWTEiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBwaWNrX21vbml0b3JfZml4ZWRfdXNlc19uYW1lZF9tb25pdG9yKCkgewogICAgICAgIGxldCBtID0gbW9ucygpOwogICAgICAgIGFzc2VydF9lcSEocGlja19tb25pdG9yKEZvbGxvd01vZGU6OkZpeGVkLCBTb21lKHIiXC5cRElTUExBWTIiKSwgTm9uZSwgJm0pLnVud3JhcCgpLmlkLCByIlwuXERJU1BMQVkyIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGlja19tb25pdG9yX2ZvbGxvd191c2VzX2N1cnNvcl9tb25pdG9yKCkgewogICAgICAgIGxldCBtID0gbW9ucygpOwogICAgICAgIGFzc2VydF9lcSEocGlja19tb25pdG9yKEZvbGxvd01vZGU6OkZvbGxvdywgTm9uZSwgU29tZShyIlwuXERJU1BMQVkyIiksICZtKS51bndyYXAoKS5pZCwgciJcLlxESVNQTEFZMiIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHBpY2tfbW9uaXRvcl9wcmltYXJ5X2lnbm9yZXNfY3Vyc29yKCkgewogICAgICAgIGxldCBtID0gbW9ucygpOwogICAgICAgIGFzc2VydF9lcSEocGlja19tb25pdG9yKEZvbGxvd01vZGU6OlByaW1hcnksIE5vbmUsIFNvbWUociJcLlxESVNQTEFZMiIpLCAmbSkudW53cmFwKCkuaWQsIHIiXC5cRElTUExBWTEiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBwaWNrX21vbml0b3Jfd2l0aG91dF9wcmltYXJ5X3VzZXNfZmlyc3QoKSB7CiAgICAgICAgbGV0IG11dCBtID0gbW9ucygpOwogICAgICAgIG1bMF0ucHJpbWFyeSA9IGZhbHNlOwogICAgICAgIGFzc2VydF9lcSEocGlja19tb25pdG9yKEZvbGxvd01vZGU6OlByaW1hcnksIE5vbmUsIE5vbmUsICZtKS51bndyYXAoKS5pZCwgciJcLlxESVNQTEFZMSIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHBpY2tfbW9uaXRvcl9lbXB0eV9pc19ub25lKCkgewogICAgICAgIGFzc2VydCEocGlja19tb25pdG9yKEZvbGxvd01vZGU6OkZvbGxvdywgTm9uZSwgU29tZSgieCIpLCAmW10pLmlzX25vbmUoKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZnVsbHNjcmVlbl9yZXF1aXJlc19mdWxsX2NvdmVyX2FuZF9pZ25vcmVzX2Rlc2t0b3AoKSB7CiAgICAgICAgbGV0IG0gPSBSZWN0SSB7IGxlZnQ6IDAsIHRvcDogMCwgcmlnaHQ6IDE5MjAsIGJvdHRvbTogMTA4MCB9OwogICAgICAgIGFzc2VydCEoaXNfZnVsbHNjcmVlbihtLCBtLCAiQ2hyb21lX1dpZGdldFdpbl8xIikpOwogICAgICAgIGFzc2VydCEoIWlzX2Z1bGxzY3JlZW4obSwgbSwgIldvcmtlclciKSk7CiAgICAgICAgYXNzZXJ0ISghaXNfZnVsbHNjcmVlbihtLCBtLCAiUHJvZ21hbiIpKTsKICAgICAgICBhc3NlcnQhKCFpc19mdWxsc2NyZWVuKFJlY3RJIHsgYm90dG9tOiAxMDQwLCAuLm0gfSwgbSwgIkNocm9tZV9XaWRnZXRXaW5fMSIpKTsKICAgICAgICBsZXQgYmlnZ2VyID0gUmVjdEkgeyBsZWZ0OiAtOCwgdG9wOiAtOCwgcmlnaHQ6IDE5MjgsIGJvdHRvbTogMTA4OCB9OwogICAgICAgIGFzc2VydCEoaXNfZnVsbHNjcmVlbihiaWdnZXIsIG0sICJVbnJlYWxXaW5kb3ciKSk7CiAgICB9Cn0K
+//! Monitor enumeration (Win32) plus pure monitor selection and fullscreen detection.
+
+use windows::Win32::Foundation::{LPARAM, RECT};
+use windows::Win32::Graphics::Gdi::{EnumDisplayMonitors, GetMonitorInfoW, HDC, HMONITOR, MONITORINFOEXW};
+use windows::Win32::UI::HiDpi::{GetDpiForMonitor, MDT_EFFECTIVE_DPI};
+use windows::Win32::UI::WindowsAndMessaging::MONITORINFOF_PRIMARY;
+use windows::core::BOOL;
+
+use crate::config::FollowMode;
+use crate::layout::RectI;
+
+/// All connected monitors with their full rectangles and DPI scale.
+pub fn enumerate() -> Vec<MonitorInfo> {
+    unsafe extern "system" fn collect(h: HMONITOR, _: HDC, _: *mut RECT, data: LPARAM) -> BOOL {
+        let list = unsafe { &mut *(data.0 as *mut Vec<HMONITOR>) };
+        list.push(h);
+        BOOL(1)
+    }
+    let mut handles: Vec<HMONITOR> = Vec::new();
+    unsafe {
+        let _ = EnumDisplayMonitors(None, None, Some(collect), LPARAM(&mut handles as *mut _ as isize));
+    }
+    handles.into_iter().filter_map(info_for).collect()
+}
+
+/// Monitor info for one HMONITOR; `None` if Windows can't describe it.
+/// The work area of the monitor whose rectangle is `screen`, as it is now
+/// (bars along its edges left out); `None` when Windows can't say.
+pub fn work_area(screen: RectI) -> Option<RectI> {
+    use windows::Win32::Graphics::Gdi::{MONITOR_DEFAULTTONULL, MONITORINFO, MonitorFromRect};
+    let r = RECT { left: screen.left, top: screen.top, right: screen.right, bottom: screen.bottom };
+    unsafe {
+        let h = MonitorFromRect(&r, MONITOR_DEFAULTTONULL);
+        if h.is_invalid() {
+            return None;
+        }
+        let mut mi = MONITORINFO { cbSize: size_of::<MONITORINFO>() as u32, ..Default::default() };
+        if !GetMonitorInfoW(h, &mut mi).as_bool() {
+            return None;
+        }
+        let w = mi.rcWork;
+        Some(RectI { left: w.left, top: w.top, right: w.right, bottom: w.bottom })
+    }
+}
+
+pub fn info_for(h: HMONITOR) -> Option<MonitorInfo> {
+    unsafe {
+        let mut mi = MONITORINFOEXW::default();
+        mi.monitorInfo.cbSize = size_of::<MONITORINFOEXW>() as u32;
+        if !GetMonitorInfoW(h, &mut mi as *mut _ as *mut _).as_bool() {
+            return None;
+        }
+        let (mut dx, mut dy) = (96u32, 96u32);
+        let _ = GetDpiForMonitor(h, MDT_EFFECTIVE_DPI, &mut dx, &mut dy);
+        let r = mi.monitorInfo.rcMonitor;
+        let name_len = mi.szDevice.iter().position(|&c| c == 0).unwrap_or(mi.szDevice.len());
+        Some(MonitorInfo {
+            id: String::from_utf16_lossy(&mi.szDevice[..name_len]),
+            rect: RectI { left: r.left, top: r.top, right: r.right, bottom: r.bottom },
+            scale: dx as f32 / 96.0,
+            primary: mi.monitorInfo.dwFlags & MONITORINFOF_PRIMARY != 0,
+        })
+    }
+}
+
+#[derive(Clone, Debug, PartialEq)]
+pub struct MonitorInfo {
+    /// Device name, e.g. `\\.\DISPLAY1`.
+    pub id: String,
+    /// Full monitor rectangle (not the work area) in physical pixels.
+    pub rect: RectI,
+    /// DPI / 96.
+    pub scale: f32,
+    pub primary: bool,
+}
+
+/// Chooses the monitor for the island. Falls back to the primary, then the
+/// first monitor; `None` only when there are no monitors.
+pub fn pick_monitor<'a>(
+    mode: FollowMode,
+    fixed: Option<&str>,
+    cursor_monitor: Option<&str>,
+    monitors: &'a [MonitorInfo],
+) -> Option<&'a MonitorInfo> {
+    let by_id = |id: Option<&str>| id.and_then(|id| monitors.iter().find(|m| m.id == id));
+    let preferred = match mode {
+        FollowMode::Follow => by_id(cursor_monitor),
+        FollowMode::Fixed => by_id(fixed),
+        FollowMode::Primary => None,
+    };
+    preferred
+        .or_else(|| monitors.iter().find(|m| m.primary))
+        .or_else(|| monitors.first())
+}
+
+/// Window classes that cover the screen but are never "fullscreen apps".
+const NEVER_FULLSCREEN: [&str; 4] = ["Progman", "WorkerW", "Shell_TrayWnd", "Windows.UI.Core.CoreWindow"];
+
+/// The desktop's own window. It is behind everything, until "Show desktop"
+/// lifts it before the windows that can't be minimised (games).
+pub fn is_desktop(class_name: &str) -> bool {
+    matches!(class_name, "Progman" | "WorkerW")
+}
+
+/// True when a window covers the whole monitor and isn't the desktop or shell.
+pub fn is_fullscreen(window: RectI, monitor: RectI, class_name: &str) -> bool {
+    if NEVER_FULLSCREEN.contains(&class_name) {
+        return false;
+    }
+    window.left <= monitor.left
+        && window.top <= monitor.top
+        && window.right >= monitor.right
+        && window.bottom >= monitor.bottom
+}
+
+/// Whether Windows says a Direct3D game holds the screen exclusively. Such
+/// a game minimises when a window comes over it (#37), however it is framed.
+pub fn game_holds_screen() -> bool {
+    use windows::Win32::UI::Shell::{QUNS_RUNNING_D3D_FULL_SCREEN, SHQueryUserNotificationState};
+    // SAFETY: a plain query.
+    unsafe { SHQueryUserNotificationState() }.is_ok_and(|s| s == QUNS_RUNNING_D3D_FULL_SCREEN)
+}
+
+/// The monitor under the mouse cursor, if any.
+pub fn cursor_monitor() -> Option<MonitorInfo> {
+    use windows::Win32::Foundation::POINT;
+    use windows::Win32::Graphics::Gdi::{MONITOR_DEFAULTTONEAREST, MonitorFromPoint};
+    use windows::Win32::UI::WindowsAndMessaging::GetCursorPos;
+    unsafe {
+        let mut pt = POINT::default();
+        GetCursorPos(&mut pt).ok()?;
+        info_for(MonitorFromPoint(pt, MONITOR_DEFAULTTONEAREST))
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::config::FollowMode;
+    use crate::layout::RectI;
+
+    fn mons() -> Vec<MonitorInfo> {
+        vec![
+            MonitorInfo { id: r"\.\DISPLAY1".into(), rect: RectI { left: 0, top: 0, right: 1920, bottom: 1080 }, scale: 1.0, primary: true },
+            MonitorInfo { id: r"\.\DISPLAY2".into(), rect: RectI { left: 1920, top: 0, right: 4480, bottom: 1440 }, scale: 1.25, primary: false },
+        ]
+    }
+
+    #[test]
+    fn pick_monitor_falls_back_to_primary_when_fixed_missing() {
+        let m = mons();
+        let p = pick_monitor(FollowMode::Fixed, Some(r"\.\DISPLAY9"), None, &m).unwrap();
+        assert_eq!(p.id, r"\.\DISPLAY1");
+    }
+
+    #[test]
+    fn pick_monitor_fixed_uses_named_monitor() {
+        let m = mons();
+        assert_eq!(pick_monitor(FollowMode::Fixed, Some(r"\.\DISPLAY2"), None, &m).unwrap().id, r"\.\DISPLAY2");
+    }
+
+    #[test]
+    fn pick_monitor_follow_uses_cursor_monitor() {
+        let m = mons();
+        assert_eq!(pick_monitor(FollowMode::Follow, None, Some(r"\.\DISPLAY2"), &m).unwrap().id, r"\.\DISPLAY2");
+    }
+
+    #[test]
+    fn pick_monitor_primary_ignores_cursor() {
+        let m = mons();
+        assert_eq!(pick_monitor(FollowMode::Primary, None, Some(r"\.\DISPLAY2"), &m).unwrap().id, r"\.\DISPLAY1");
+    }
+
+    #[test]
+    fn pick_monitor_without_primary_uses_first() {
+        let mut m = mons();
+        m[0].primary = false;
+        assert_eq!(pick_monitor(FollowMode::Primary, None, None, &m).unwrap().id, r"\.\DISPLAY1");
+    }
+
+    #[test]
+    fn pick_monitor_empty_is_none() {
+        assert!(pick_monitor(FollowMode::Follow, None, Some("x"), &[]).is_none());
+    }
+
+    #[test]
+    fn fullscreen_requires_full_cover_and_ignores_desktop() {
+        let m = RectI { left: 0, top: 0, right: 1920, bottom: 1080 };
+        assert!(is_fullscreen(m, m, "Chrome_WidgetWin_1"));
+        assert!(!is_fullscreen(m, m, "WorkerW"));
+        assert!(!is_fullscreen(m, m, "Progman"));
+        assert!(!is_fullscreen(RectI { bottom: 1040, ..m }, m, "Chrome_WidgetWin_1"));
+        let bigger = RectI { left: -8, top: -8, right: 1928, bottom: 1088 };
+        assert!(is_fullscreen(bigger, m, "UnrealWindow"));
+    }
+}

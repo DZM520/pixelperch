@@ -1,1 +1,121 @@
-Ly8hIEtlZXBzIFdpbmRvd3MnIG93biB2b2x1bWUgYW5kIGJyaWdodG5lc3MgcG9wdXAgYXdheSB3aGlsZSB0aGUgbm90Y2gKLy8hIHNob3dzIHRoZSBzYW1lIHRoaW5nLgovLyEKLy8hIE1vc3Qgdm9sdW1lIGtleXMgbmV2ZXIgcmVhY2ggV2luZG93cyAoc2VlIGB2b2x1bWVfa2V5c2ApLCBidXQgYSBoZWFkc2V0LAovLyEgYSB0b3VjaHBhZCBnZXN0dXJlIG9yIHRoZSBicmlnaHRuZXNzIGtleXMgc3RpbGwgYnJpbmcgdXAgaXRzIHBvcHVwOiBhCi8vISBzbWFsbCBFeHBsb3JlciB3aW5kb3cgbmVhciB0aGUgYm90dG9tIG9mIHRoZSBzY3JlZW4uIEl0IGlzIGhpZGRlbiBhcyBpdAovLyEgY29tZXMsIGFuZCBvbmx5IHdoaWxlIHRoZSBub3RjaCBzaG93cyBhIGxldmVsIGl0c2VsZiwgc28gZXZlcnkgb3RoZXIgdXNlCi8vISBvZiB0aGF0IHdpbmRvdyAoYWVyb3BsYW5lIG1vZGUsIGZvciBvbmUpIHN0YXlzLgoKdXNlIHN0ZDo6Y2VsbDo6Q2VsbDsKdXNlIHN0ZDo6c3luYzo6YXRvbWljOjp7QXRvbWljVTY0LCBPcmRlcmluZ307Cgp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OntIV05ELCBSRUNUfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlN5c3RlbUluZm9ybWF0aW9uOjpHZXRUaWNrQ291bnQ2NDsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6QWNjZXNzaWJpbGl0eTo6e0hXSU5FVkVOVEhPT0ssIFNldFdpbkV2ZW50SG9vaywgVW5ob29rV2luRXZlbnR9Owp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpIaURwaTo6R2V0RHBpRm9yV2luZG93Owp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjp7CiAgICBFVkVOVF9PQkpFQ1RfU0hPVywgRmluZFdpbmRvd0V4VywgRmluZFdpbmRvd1csIEdldENsYXNzTmFtZVcsIEdldFdpbmRvd1JlY3QsIEdldFdpbmRvd1RocmVhZFByb2Nlc3NJZCwgSXNXaW5kb3dWaXNpYmxlLCBPQkpJRF9XSU5ET1csIFNXX0hJREUsCiAgICBTaG93V2luZG93QXN5bmMsIFdJTkVWRU5UX09VVE9GQ09OVEVYVCwKfTsKdXNlIHdpbmRvd3M6OmNvcmU6OntQQ1dTVFIsIHd9OwoKY29uc3QgQ0xBU1M6IFBDV1NUUiA9IHchKCJYYW1sRXhwbG9yZXJIb3N0SXNsYW5kV2luZG93Iik7Ci8vLyBXaW5kb3dzJyBwb3B1cCBpcyBzbWFsbGVyIHRoYW4gdGhpcyAoRElQKS4gVGhlIHNhbWUgY2xhc3MgYWxzbyBjYXJyaWVzCi8vLyBBbHQrVGFiIGFuZCBUYXNrIFZpZXcsIHdoaWNoIGFyZSBmYXIgbGFyZ2VyLgpjb25zdCBNQVhfVzogaTMyID0gNDIwOwpjb25zdCBNQVhfSDogaTMyID0gMTMwOwoKLy8vIFVudGlsIHdoZW4gKG1zKSB0aGUgbm90Y2ggc2hvd3MgYSBsZXZlbC4Kc3RhdGljIFVOVElMOiBBdG9taWNVNjQgPSBBdG9taWNVNjQ6Om5ldygwKTsKCnRocmVhZF9sb2NhbCEgewogICAgc3RhdGljIEhPT0s6IENlbGw8T3B0aW9uPEhXSU5FVkVOVEhPT0s+PiA9IGNvbnN0IHsgQ2VsbDo6bmV3KE5vbmUpIH07Cn0KCi8vLyBXaGV0aGVyIGEgd2luZG93IG9mIHRoYXQgY2xhc3MgYW5kIHNpemUgKHB4KSBpcyB0aGUgcG9wdXAuCmZuIGlzX3BvcHVwX3NpemUodzogaTMyLCBoOiBpMzIsIGRwaTogdTMyKSAtPiBib29sIHsKICAgIGxldCBkaXAgPSB8djogaTMyfCB2ICogOTYgLyBkcGkubWF4KDk2KSBhcyBpMzI7CiAgICB3ID4gMCAmJiBoID4gMCAmJiBkaXAodykgPD0gTUFYX1cgJiYgZGlwKGgpIDw9IE1BWF9ICn0KCmZuIHNoZWxsX3Byb2Nlc3MoKSAtPiB1MzIgewogICAgbGV0IG11dCBwaWQgPSAwOwogICAgdW5zYWZlIHsKICAgICAgICBpZiBsZXQgT2sodHJheSkgPSBGaW5kV2luZG93Vyh3ISgiU2hlbGxfVHJheVduZCIpLCBOb25lKSB7CiAgICAgICAgICAgIEdldFdpbmRvd1RocmVhZFByb2Nlc3NJZCh0cmF5LCBTb21lKCZtdXQgcGlkKSk7CiAgICAgICAgfQogICAgfQogICAgcGlkCn0KCi8vLyBXYXRjaGVzIGZvciBXaW5kb3dzJyBwb3B1cCAoYWdhaW4gYWZ0ZXIgRXhwbG9yZXIgcmVzdGFydGVkKS4KcHViIGZuIHdhdGNoKCkgewogICAgc3RvcCgpOwogICAgbGV0IHBpZCA9IHNoZWxsX3Byb2Nlc3MoKTsKICAgIGlmIHBpZCA9PSAwIHsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBsZXQgaG9vayA9IHVuc2FmZSB7IFNldFdpbkV2ZW50SG9vayhFVkVOVF9PQkpFQ1RfU0hPVywgRVZFTlRfT0JKRUNUX1NIT1csIE5vbmUsIFNvbWUob25fc2hvdyksIHBpZCwgMCwgV0lORVZFTlRfT1VUT0ZDT05URVhUKSB9OwogICAgSE9PSy5zZXQoKCFob29rLmlzX2ludmFsaWQoKSkudGhlbl9zb21lKGhvb2spKTsKfQoKcHViIGZuIHN0b3AoKSB7CiAgICBpZiBsZXQgU29tZShoKSA9IEhPT0sudGFrZSgpIHsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgXyA9IFVuaG9va1dpbkV2ZW50KGgpOwogICAgICAgIH0KICAgIH0KfQoKLy8vIFRoZSBub3RjaCBzaG93cyBhIGxldmVsIGZvciB0aGUgbmV4dCBgbXNgOiBXaW5kb3dzJyBwb3B1cCBnb2VzLgpwdWIgZm4ga2VlcF9hd2F5KG1zOiB1NjQpIHsKICAgIFVOVElMLnN0b3JlKHVuc2FmZSB7IEdldFRpY2tDb3VudDY0KCkgfSArIG1zLCBPcmRlcmluZzo6UmVsYXhlZCk7CiAgICBsZXQgcGlkID0gc2hlbGxfcHJvY2VzcygpOwogICAgbGV0IG11dCBhdCA9IE5vbmU7CiAgICAvLyBFeHBsb3JlciBoYXMgYSBoYW5kZnVsIG9mIHRoZXNlOyB0aGUgYm91bmQgb25seSBndWFyZHMgYWdhaW5zdCBhIGxvb3AuCiAgICBmb3IgXyBpbiAwLi42NCB7CiAgICAgICAgbGV0IE9rKGgpID0gKHVuc2FmZSB7IEZpbmRXaW5kb3dFeFcoTm9uZSwgYXQsIENMQVNTLCBOb25lKSB9KSBlbHNlIHsgYnJlYWsgfTsKICAgICAgICBoaWRlX2lmX3BvcHVwKGgsIHBpZCk7CiAgICAgICAgYXQgPSBTb21lKGgpOwogICAgfQp9CgpmbiBoaWRlX2lmX3BvcHVwKGg6IEhXTkQsIHBpZDogdTMyKSB7CiAgICBsZXQgKG11dCByLCBtdXQgb3duZXIpID0gKFJFQ1Q6OmRlZmF1bHQoKSwgMCk7CiAgICB1bnNhZmUgewogICAgICAgIEdldFdpbmRvd1RocmVhZFByb2Nlc3NJZChoLCBTb21lKCZtdXQgb3duZXIpKTsKICAgICAgICBpZiBvd25lciAhPSBwaWQgfHwgIUlzV2luZG93VmlzaWJsZShoKS5hc19ib29sKCkgfHwgR2V0V2luZG93UmVjdChoLCAmbXV0IHIpLmlzX2VycigpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBpZiBpc19wb3B1cF9zaXplKHIucmlnaHQgLSByLmxlZnQsIHIuYm90dG9tIC0gci50b3AsIEdldERwaUZvcldpbmRvdyhoKSkgewogICAgICAgICAgICBsZXQgXyA9IFNob3dXaW5kb3dBc3luYyhoLCBTV19ISURFKTsKICAgICAgICB9CiAgICB9Cn0KCnVuc2FmZSBleHRlcm4gInN5c3RlbSIgZm4gb25fc2hvdyhfaG9vazogSFdJTkVWRU5USE9PSywgX2V2ZW50OiB1MzIsIGh3bmQ6IEhXTkQsIG9iamVjdDogaTMyLCBjaGlsZDogaTMyLCBfdGhyZWFkOiB1MzIsIF90aW1lOiB1MzIpIHsKICAgIGlmIG9iamVjdCAhPSBPQkpJRF9XSU5ET1cuMCB8fCBjaGlsZCAhPSAwIHx8IHVuc2FmZSB7IEdldFRpY2tDb3VudDY0KCkgfSA+PSBVTlRJTC5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSB7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgbGV0IG11dCBidWYgPSBbMHUxNjsgNjRdOwogICAgbGV0IG4gPSB1bnNhZmUgeyBHZXRDbGFzc05hbWVXKGh3bmQsICZtdXQgYnVmKSB9IGFzIHVzaXplOwogICAgLy8gU0FGRVRZOiBDTEFTUyBpcyBhIHN0YXRpYyBzdHJpbmcgbGl0ZXJhbC4KICAgIGlmIGJ1ZlsuLm4ubWluKGJ1Zi5sZW4oKSldID09ICp1bnNhZmUgeyBDTEFTUy5hc193aWRlKCkgfSB7CiAgICAgICAgaGlkZV9pZl9wb3B1cChod25kLCBzaGVsbF9wcm9jZXNzKCkpOwogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBvbmx5X3RoZV9zbWFsbF9wb3B1cF9pc19oaWRkZW5fbmV2ZXJfYWx0X3RhYigpIHsKICAgICAgICAvLyBBcyBtZWFzdXJlZCBhdCAxMjUlLgogICAgICAgIGFzc2VydCEoaXNfcG9wdXBfc2l6ZSgyMTEsIDc2LCAxMjApKTsKICAgICAgICBhc3NlcnQhKCFpc19wb3B1cF9zaXplKDE5MjAsIDEwODAsIDEyMCkpOwogICAgICAgIGFzc2VydCEoIWlzX3BvcHVwX3NpemUoMCwgMCwgMTIwKSk7CiAgICAgICAgYXNzZXJ0IShpc19wb3B1cF9zaXplKDgwMCwgMjQwLCAxOTIpICYmICFpc19wb3B1cF9zaXplKDgwMCwgMzAwLCAxOTIpKTsKICAgIH0KfQo=
+//! Keeps Windows' own volume and brightness popup away while the notch
+//! shows the same thing.
+//!
+//! Most volume keys never reach Windows (see `volume_keys`), but a headset,
+//! a touchpad gesture or the brightness keys still bring up its popup: a
+//! small Explorer window near the bottom of the screen. It is hidden as it
+//! comes, and only while the notch shows a level itself, so every other use
+//! of that window (aeroplane mode, for one) stays.
+
+use std::cell::Cell;
+use std::sync::atomic::{AtomicU64, Ordering};
+
+use windows::Win32::Foundation::{HWND, RECT};
+use windows::Win32::System::SystemInformation::GetTickCount64;
+use windows::Win32::UI::Accessibility::{HWINEVENTHOOK, SetWinEventHook, UnhookWinEvent};
+use windows::Win32::UI::HiDpi::GetDpiForWindow;
+use windows::Win32::UI::WindowsAndMessaging::{
+    EVENT_OBJECT_SHOW, FindWindowExW, FindWindowW, GetClassNameW, GetWindowRect, GetWindowThreadProcessId, IsWindowVisible, OBJID_WINDOW, SW_HIDE,
+    ShowWindowAsync, WINEVENT_OUTOFCONTEXT,
+};
+use windows::core::{PCWSTR, w};
+
+const CLASS: PCWSTR = w!("XamlExplorerHostIslandWindow");
+/// Windows' popup is smaller than this (DIP). The same class also carries
+/// Alt+Tab and Task View, which are far larger.
+const MAX_W: i32 = 420;
+const MAX_H: i32 = 130;
+
+/// Until when (ms) the notch shows a level.
+static UNTIL: AtomicU64 = AtomicU64::new(0);
+
+thread_local! {
+    static HOOK: Cell<Option<HWINEVENTHOOK>> = const { Cell::new(None) };
+}
+
+/// Whether a window of that class and size (px) is the popup.
+fn is_popup_size(w: i32, h: i32, dpi: u32) -> bool {
+    let dip = |v: i32| v * 96 / dpi.max(96) as i32;
+    w > 0 && h > 0 && dip(w) <= MAX_W && dip(h) <= MAX_H
+}
+
+fn shell_process() -> u32 {
+    let mut pid = 0;
+    unsafe {
+        if let Ok(tray) = FindWindowW(w!("Shell_TrayWnd"), None) {
+            GetWindowThreadProcessId(tray, Some(&mut pid));
+        }
+    }
+    pid
+}
+
+/// Watches for Windows' popup (again after Explorer restarted).
+pub fn watch() {
+    stop();
+    let pid = shell_process();
+    if pid == 0 {
+        return;
+    }
+    let hook = unsafe { SetWinEventHook(EVENT_OBJECT_SHOW, EVENT_OBJECT_SHOW, None, Some(on_show), pid, 0, WINEVENT_OUTOFCONTEXT) };
+    HOOK.set((!hook.is_invalid()).then_some(hook));
+}
+
+pub fn stop() {
+    if let Some(h) = HOOK.take() {
+        unsafe {
+            let _ = UnhookWinEvent(h);
+        }
+    }
+}
+
+/// The notch shows a level for the next `ms`: Windows' popup goes.
+pub fn keep_away(ms: u64) {
+    UNTIL.store(unsafe { GetTickCount64() } + ms, Ordering::Relaxed);
+    let pid = shell_process();
+    let mut at = None;
+    // Explorer has a handful of these; the bound only guards against a loop.
+    for _ in 0..64 {
+        let Ok(h) = (unsafe { FindWindowExW(None, at, CLASS, None) }) else { break };
+        hide_if_popup(h, pid);
+        at = Some(h);
+    }
+}
+
+fn hide_if_popup(h: HWND, pid: u32) {
+    let (mut r, mut owner) = (RECT::default(), 0);
+    unsafe {
+        GetWindowThreadProcessId(h, Some(&mut owner));
+        if owner != pid || !IsWindowVisible(h).as_bool() || GetWindowRect(h, &mut r).is_err() {
+            return;
+        }
+        if is_popup_size(r.right - r.left, r.bottom - r.top, GetDpiForWindow(h)) {
+            let _ = ShowWindowAsync(h, SW_HIDE);
+        }
+    }
+}
+
+unsafe extern "system" fn on_show(_hook: HWINEVENTHOOK, _event: u32, hwnd: HWND, object: i32, child: i32, _thread: u32, _time: u32) {
+    if object != OBJID_WINDOW.0 || child != 0 || unsafe { GetTickCount64() } >= UNTIL.load(Ordering::Relaxed) {
+        return;
+    }
+    let mut buf = [0u16; 64];
+    let n = unsafe { GetClassNameW(hwnd, &mut buf) } as usize;
+    // SAFETY: CLASS is a static string literal.
+    if buf[..n.min(buf.len())] == *unsafe { CLASS.as_wide() } {
+        hide_if_popup(hwnd, shell_process());
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn only_the_small_popup_is_hidden_never_alt_tab() {
+        // As measured at 125%.
+        assert!(is_popup_size(211, 76, 120));
+        assert!(!is_popup_size(1920, 1080, 120));
+        assert!(!is_popup_size(0, 0, 120));
+        assert!(is_popup_size(800, 240, 192) && !is_popup_size(800, 300, 192));
+    }
+}

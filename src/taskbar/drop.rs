@@ -1,1 +1,289 @@
-Ly8hIEZpbGVzIGRyYWdnZWQgb250byB0aGUgZG9jazogZHJvcHBlZCBvbiBhbiBhcHAgdGhleSBvcGVuIHdpdGggaXQ7Ci8vISByZXN0aW5nIG9uIGEgcnVubmluZyBhcHAgYnJpbmdzIGl0cyB3aW5kb3cgZm9yd2FyZCwgdG8gZHJvcCB0aGVtIHRoZXJlOwovLyEgYSBwcm9ncmFtIG9yIHNob3J0Y3V0IGRyb3BwZWQgYmVzaWRlIHRoZSBhcHBzIGlzIHBpbm5lZC4KCnVzZSBzdGQ6OnN5bmM6OmF0b21pYzo6e0F0b21pY0Jvb2wsIE9yZGVyaW5nfTsKCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0hXTkQsIFBPSU5UTH07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OntDTFNDVFhfTE9DQUxfU0VSVkVSLCBDb0NyZWF0ZUluc3RhbmNlLCBEVkFTUEVDVF9DT05URU5ULCBGT1JNQVRFVEMsIElEYXRhT2JqZWN0LCBUWU1FRF9IR0xPQkFMfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06Ok9sZTo6ewogICAgQ0ZfSERST1AsIERST1BFRkZFQ1QsIERST1BFRkZFQ1RfQ09QWSwgRFJPUEVGRkVDVF9MSU5LLCBEUk9QRUZGRUNUX05PTkUsIElEcm9wVGFyZ2V0LCBJRHJvcFRhcmdldF9JbXBsLCBSZWdpc3RlckRyYWdEcm9wLCBSZWxlYXNlU3RnTWVkaXVtLAogICAgUmV2b2tlRHJhZ0Ryb3AsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpTeXN0ZW1TZXJ2aWNlczo6TU9ESUZJRVJLRVlTX0ZMQUdTOwp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpTaGVsbDo6Q29tbW9uOjpJVEVNSURMSVNUOwp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpTaGVsbDo6ewogICAgQXBwbGljYXRpb25BY3RpdmF0aW9uTWFuYWdlciwgSERST1AsIElBcHBsaWNhdGlvbkFjdGl2YXRpb25NYW5hZ2VyLCBJTENyZWF0ZUZyb21QYXRoVywgSUxGcmVlLCBTRUVfTUFTS19GTEFHX05PX1VJLCBTSENyZWF0ZVNoZWxsSXRlbUFycmF5RnJvbUlETGlzdHMsCiAgICBTSEVMTEVYRUNVVEVJTkZPVywgU2hlbGxFeGVjdXRlRXhXLAp9Owp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjpTV19TSE9XTk9STUFMOwp1c2Ugd2luZG93czo6Y29yZTo6e0hTVFJJTkcsIFBDV1NUUiwgUmVmLCBSZXN1bHQsIGltcGxlbWVudCwgd307Cgp1c2Ugc3VwZXI6OmJhcjo6QmFySGl0Owp1c2Ugc3VwZXI6OmJ1dHRvbnM6Om5vd19tczsKdXNlIHN1cGVyOjpoaWRlOjpQbGFjZTsKdXNlIHN1cGVyOjpwaW5zOjp7c2VsZiwgUGluVGFyZ2V0fTsKdXNlIHN1cGVyOjp0YXNrczo6R3JvdXA7CnVzZSBzdXBlcjo6e0hvc3QsIGVudGVyLCB3aW53YXRjaH07CnVzZSBjcmF0ZTo6Y2xpcGJvYXJkOjp3YXRjaDo6ZmlsZXNfaW47CnVzZSBjcmF0ZTo6bG9nOwoKLy8vIEhvdyBsb25nIGEgZHJhZyByZXN0cyBvbiBhIHJ1bm5pbmcgYXBwIGJlZm9yZSBpdHMgd2luZG93IGNvbWVzIChtcykuCmNvbnN0IFNQUklOR19NUzogdTY0ID0gNjAwOwoKLy8vIFdoYXQgYSBkcmFnIG92ZXIgdGhlIGRvY2sgaXMgb24sIGFuZCBzaW5jZSB3aGVuLgojW2Rlcml2ZShEZWZhdWx0KV0KcHViKHN1cGVyKSBzdHJ1Y3QgRHJhZ092ZXIgewogICAga2V5OiBTdHJpbmcsCiAgICBzaW5jZTogdTY0LAogICAgc3BydW5nOiBib29sLAp9CgovLy8gVGFrZXMgZHJhZ3Mgb3ZlciBvbmUgZG9jaydzIHdpbmRvdy4KI1tpbXBsZW1lbnQoSURyb3BUYXJnZXQpXQpzdHJ1Y3QgVGFyZ2V0IHsKICAgIGh3bmQ6IGlzaXplLAogICAgLy8vIFRoZSBkcmFnIGNhcnJpZXMgZmlsZXM7IHNvbWUgY291bGQgYmUgcGlubmVkLgogICAgaGFzX2ZpbGVzOiBBdG9taWNCb29sLAogICAgY2FuX3BpbjogQXRvbWljQm9vbCwKfQoKLy8vIFdoYXQgYSBkcmFnIGJyaW5ncy4KI1tkZXJpdmUoQ2xvbmUsIENvcHkpXQpzdHJ1Y3QgQ2FycmllZCB7CiAgICBmaWxlczogYm9vbCwKICAgIGNhbl9waW46IGJvb2wsCn0KCmZuIGhkcm9wX2Zvcm1hdCgpIC0+IEZPUk1BVEVUQyB7CiAgICBGT1JNQVRFVEMgeyBjZkZvcm1hdDogQ0ZfSERST1AuMCwgcHRkOiBzdGQ6OnB0cjo6bnVsbF9tdXQoKSwgZHdBc3BlY3Q6IERWQVNQRUNUX0NPTlRFTlQuMCwgbGluZGV4OiAtMSwgdHltZWQ6IFRZTUVEX0hHTE9CQUwuMCBhcyB1MzIgfQp9CgpwdWIgZm4gZHJvcHBlZF9maWxlcyhkYXRhOiAmSURhdGFPYmplY3QpIC0+IFZlYzxTdHJpbmc+IHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IE9rKG11dCBtKSA9IGRhdGEuR2V0RGF0YSgmaGRyb3BfZm9ybWF0KCkpIGVsc2UgeyByZXR1cm4gVmVjOjpuZXcoKSB9OwogICAgICAgIGxldCBmaWxlcyA9IGZpbGVzX2luKEhEUk9QKG0udS5oR2xvYmFsLjApKTsKICAgICAgICBSZWxlYXNlU3RnTWVkaXVtKCZtdXQgbSk7CiAgICAgICAgZmlsZXMKICAgIH0KfQoKaW1wbCBUYXJnZXQgewogICAgZm4gb3Zlcigmc2VsZiwgcHQ6ICZQT0lOVEwpIC0+IERST1BFRkZFQ1QgewogICAgICAgIGxldCBod25kID0gSFdORChzZWxmLmh3bmQgYXMgKm11dCBfKTsKICAgICAgICBsZXQgY2FycmllZCA9IENhcnJpZWQgeyBmaWxlczogc2VsZi5oYXNfZmlsZXMubG9hZChPcmRlcmluZzo6UmVsYXhlZCksIGNhbl9waW46IHNlbGYuY2FuX3Bpbi5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSB9OwogICAgICAgIGVudGVyKHxzbG90fCBzbG90LmFzX211dCgpLm1hcCh8aHwgaC5kcmFnX292ZXIoaHduZCwgcHQueCwgcHQueSwgY2FycmllZCkpKS5mbGF0dGVuKCkudW53cmFwX29yKERST1BFRkZFQ1RfTk9ORSkKICAgIH0KfQoKaW1wbCBJRHJvcFRhcmdldF9JbXBsIGZvciBUYXJnZXRfSW1wbCB7CiAgICBmbiBEcmFnRW50ZXIoJnNlbGYsIGRhdGE6IFJlZjxJRGF0YU9iamVjdD4sIF9rZXlzOiBNT0RJRklFUktFWVNfRkxBR1MsIHB0OiAmUE9JTlRMLCBlZmZlY3Q6ICptdXQgRFJPUEVGRkVDVCkgLT4gUmVzdWx0PCgpPiB7CiAgICAgICAgbGV0IGZpbGVzID0gZGF0YS5hc19yZWYoKS5tYXAoZHJvcHBlZF9maWxlcykudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICBzZWxmLmhhc19maWxlcy5zdG9yZSghZmlsZXMuaXNfZW1wdHkoKSwgT3JkZXJpbmc6OlJlbGF4ZWQpOwogICAgICAgIHNlbGYuY2FuX3Bpbi5zdG9yZShwaW5uYWJsZSgmZmlsZXMpLm5leHQoKS5pc19zb21lKCksIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgICAgICBzZWxmLnNldChlZmZlY3QsIHB0KTsKICAgICAgICBPaygoKSkKICAgIH0KCiAgICBmbiBEcmFnT3Zlcigmc2VsZiwgX2tleXM6IE1PRElGSUVSS0VZU19GTEFHUywgcHQ6ICZQT0lOVEwsIGVmZmVjdDogKm11dCBEUk9QRUZGRUNUKSAtPiBSZXN1bHQ8KCk+IHsKICAgICAgICBzZWxmLnNldChlZmZlY3QsIHB0KTsKICAgICAgICBPaygoKSkKICAgIH0KCiAgICBmbiBEcmFnTGVhdmUoJnNlbGYpIC0+IFJlc3VsdDwoKT4gewogICAgICAgIGxldCBod25kID0gSFdORChzZWxmLmh3bmQgYXMgKm11dCBfKTsKICAgICAgICBlbnRlcih8c2xvdHwgc2xvdC5pdGVyX211dCgpLmZvcl9lYWNoKHxofCBoLmRyYWdfbGVmdChod25kKSkpOwogICAgICAgIE9rKCgpKQogICAgfQoKICAgIGZuIERyb3AoJnNlbGYsIGRhdGE6IFJlZjxJRGF0YU9iamVjdD4sIF9rZXlzOiBNT0RJRklFUktFWVNfRkxBR1MsIHB0OiAmUE9JTlRMLCBlZmZlY3Q6ICptdXQgRFJPUEVGRkVDVCkgLT4gUmVzdWx0PCgpPiB7CiAgICAgICAgc2VsZi5zZXQoZWZmZWN0LCBwdCk7CiAgICAgICAgbGV0IGZpbGVzID0gZGF0YS5hc19yZWYoKS5tYXAoZHJvcHBlZF9maWxlcykudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICBsZXQgaHduZCA9IEhXTkQoc2VsZi5od25kIGFzICptdXQgXyk7CiAgICAgICAgZW50ZXIofHNsb3R8IHsKICAgICAgICAgICAgZm9yIGggaW4gc2xvdC5pdGVyX211dCgpIHsKICAgICAgICAgICAgICAgIGguZHJvcHBlZChod25kLCBwdC54LCBwdC55LCAmZmlsZXMpOwogICAgICAgICAgICAgICAgaC5kcmFnX2xlZnQoaHduZCk7CiAgICAgICAgICAgIH0KICAgICAgICB9KTsKICAgICAgICBPaygoKSkKICAgIH0KfQoKaW1wbCBUYXJnZXRfSW1wbCB7CiAgICAvLy8gV2hhdCBhIGRyb3AgaGVyZSB3b3VsZCBkbywgd2l0aGluIHdoYXQgdGhlIHNvdXJjZSBhbGxvd3MuCiAgICBmbiBzZXQoJnNlbGYsIGVmZmVjdDogKm11dCBEUk9QRUZGRUNULCBwdDogJlBPSU5UTCkgewogICAgICAgIGxldCB3YW50ID0gc2VsZi5vdmVyKHB0KTsKICAgICAgICAvLyBTQUZFVFk6IE9MRSBwYXNzZXMgYSB2YWxpZCBlZmZlY3QgZm9yIHRoZSBjYWxsIChjaGVja2VkIGFueXdheSkuCiAgICAgICAgaWYgbGV0IFNvbWUoZSkgPSB1bnNhZmUgeyBlZmZlY3QuYXNfbXV0KCkgfSB7CiAgICAgICAgICAgIGxldCBhbGxvd2VkID0gRFJPUEVGRkVDVChlLjAgJiB3YW50LjApOwogICAgICAgICAgICAqZSA9IGlmIGFsbG93ZWQuMCA9PSAwICYmIHdhbnQuMCAhPSAwIHsgRFJPUEVGRkVDVChlLjAgJiBEUk9QRUZGRUNUX0NPUFkuMCkgfSBlbHNlIHsgYWxsb3dlZCB9OwogICAgICAgIH0KICAgIH0KfQoKLy8vIExldHMgYGh3bmRgIHRha2UgZHJhZ3MuCnB1YihzdXBlcikgZm4gYWNjZXB0KGh3bmQ6IEhXTkQpIHsKICAgIGxldCB0YXJnZXQ6IElEcm9wVGFyZ2V0ID0gVGFyZ2V0IHsgaHduZDogaHduZC4wIGFzIGlzaXplLCBoYXNfZmlsZXM6IEF0b21pY0Jvb2w6Om5ldyhmYWxzZSksIGNhbl9waW46IEF0b21pY0Jvb2w6Om5ldyhmYWxzZSkgfS5pbnRvKCk7CiAgICBpZiBsZXQgRXJyKGUpID0gdW5zYWZlIHsgUmVnaXN0ZXJEcmFnRHJvcChod25kLCAmdGFyZ2V0KSB9IHsKICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJ0YXNrYmFyOiBubyBkcm9wczoge2V9IikpOwogICAgfQp9CgpwdWIoc3VwZXIpIGZuIHJlZnVzZShod25kOiBIV05EKSB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBfID0gUmV2b2tlRHJhZ0Ryb3AoaHduZCk7CiAgICB9Cn0KCi8vLyBPbmUgY29tbWFuZC1saW5lIGFyZ3VtZW50LCBxdW90ZWQgdGhlIHdheSBXaW5kb3dzIHByb2dyYW1zIHJlYWQgaXQuCmZuIHF1b3RlZChwYXRoOiAmc3RyKSAtPiBTdHJpbmcgewogICAgbGV0IHNsYXNoZXMgPSBwYXRoLmxlbigpIC0gcGF0aC50cmltX2VuZF9tYXRjaGVzKCdcXCcpLmxlbigpOwogICAgZm9ybWF0ISgiXCJ7cGF0aH17fVwiIiwgIlxcIi5yZXBlYXQoc2xhc2hlcykpCn0KCi8vLyBPbmx5IHdob2xlIHBhdGhzIGdvIG9uIGEgY29tbWFuZCBsaW5lOiBuZXZlciBhIHN3aXRjaCwgYSBxdW90ZSBvciBhCi8vLyBjb250cm9sIGNoYXJhY3Rlci4KZm4gc291bmQocGF0aDogJnN0cikgLT4gYm9vbCB7CiAgICBsZXQgd2hvbGUgPSBwYXRoLnN0YXJ0c193aXRoKHIiXFwiKSB8fCBwYXRoLmFzX2J5dGVzKCkuZ2V0KDEuLjMpID09IFNvbWUoJmIiOlxcIlsuLl0pOwogICAgd2hvbGUgJiYgIXBhdGguY2hhcnMoKS5hbnkofGN8IGMuaXNfY29udHJvbCgpIHx8IGMgPT0gJyInKQp9CgovLy8gVGhlIHByb2dyYW1zIGFuZCBzaG9ydGN1dHMgYW1vbmcgYGZpbGVzYCwgd2hpY2ggY2FuIGJlIHBpbm5lZC4KZm4gcGlubmFibGUoZmlsZXM6ICZbU3RyaW5nXSkgLT4gaW1wbCBJdGVyYXRvcjxJdGVtID0gJlN0cmluZz4gewogICAgZmlsZXMuaXRlcigpLmZpbHRlcih8ZnwgewogICAgICAgIGxldCBmID0gZi50b19sb3dlcmNhc2UoKTsKICAgICAgICBmLmVuZHNfd2l0aCgiLmV4ZSIpIHx8IGYuZW5kc193aXRoKCIubG5rIikKICAgIH0pCn0KCi8vLyBPcGVucyBgZmlsZXNgIHdpdGggYSBwcm9ncmFtIChvciBhIHNob3J0Y3V0IHRvIG9uZSkuCmZuIG9wZW5fd2l0aF9wcm9ncmFtKHByb2dyYW06ICZzdHIsIGZpbGVzOiAmW1N0cmluZ10pIC0+IGJvb2wgewogICAgbGV0IGFyZ3M6IFZlYzxTdHJpbmc+ID0gZmlsZXMuaXRlcigpLm1hcCh8ZnwgcXVvdGVkKGYpKS5jb2xsZWN0KCk7CiAgICBsZXQgKGZpbGUsIGFyZ3MpID0gKEhTVFJJTkc6OmZyb20ocHJvZ3JhbSksIEhTVFJJTkc6OmZyb20oYXJncy5qb2luKCIgIikpKTsKICAgIGxldCBtdXQgaW5mbyA9IFNIRUxMRVhFQ1VURUlORk9XIHsKICAgICAgICBjYlNpemU6IHNpemVfb2Y6OjxTSEVMTEVYRUNVVEVJTkZPVz4oKSBhcyB1MzIsCiAgICAgICAgZk1hc2s6IFNFRV9NQVNLX0ZMQUdfTk9fVUksCiAgICAgICAgbHBGaWxlOiBQQ1dTVFIoZmlsZS5hc19wdHIoKSksCiAgICAgICAgbHBQYXJhbWV0ZXJzOiBQQ1dTVFIoYXJncy5hc19wdHIoKSksCiAgICAgICAgblNob3c6IFNXX1NIT1dOT1JNQUwuMCwKICAgICAgICAuLkRlZmF1bHQ6OmRlZmF1bHQoKQogICAgfTsKICAgIHVuc2FmZSB7IFNoZWxsRXhlY3V0ZUV4VygmbXV0IGluZm8pIH0uaXNfb2soKQp9CgovLy8gT3BlbnMgYGZpbGVzYCB3aXRoIGEgcGFja2FnZWQgKFN0b3JlKSBhcHAuCmZuIG9wZW5fd2l0aF9hcHAoaWQ6ICZzdHIsIGZpbGVzOiAmW1N0cmluZ10pIC0+IFJlc3VsdDwoKT4gewogICAgdW5zYWZlIHsKICAgICAgICBsZXQgbGlzdHM6IFZlYzxfPiA9IGZpbGVzLml0ZXIoKS5tYXAofGZ8IElMQ3JlYXRlRnJvbVBhdGhXKCZIU1RSSU5HOjpmcm9tKGYuYXNfc3RyKCkpKSkuY29sbGVjdCgpOwogICAgICAgIGxldCByZWFsOiBWZWM8KmNvbnN0IElURU1JRExJU1Q+ID0gbGlzdHMuaXRlcigpLm1hcCh8cHwgKnAgYXMgKmNvbnN0IElURU1JRExJU1QpLmZpbHRlcih8cHwgIXAuaXNfbnVsbCgpKS5jb2xsZWN0KCk7CiAgICAgICAgbGV0IG9wZW5lZCA9IFNIQ3JlYXRlU2hlbGxJdGVtQXJyYXlGcm9tSURMaXN0cygmcmVhbCkuYW5kX3RoZW4ofGl0ZW1zfCB7CiAgICAgICAgICAgIGxldCBtOiBJQXBwbGljYXRpb25BY3RpdmF0aW9uTWFuYWdlciA9IENvQ3JlYXRlSW5zdGFuY2UoJkFwcGxpY2F0aW9uQWN0aXZhdGlvbk1hbmFnZXIsIE5vbmUsIENMU0NUWF9MT0NBTF9TRVJWRVIpPzsKICAgICAgICAgICAgbS5BY3RpdmF0ZUZvckZpbGUoJkhTVFJJTkc6OmZyb20oaWQpLCAmaXRlbXMsIHchKCJvcGVuIikpLm1hcCh8X3wgKCkpCiAgICAgICAgfSk7CiAgICAgICAgbGlzdHMuaW50b19pdGVyKCkuZm9yX2VhY2gofHB8IElMRnJlZShTb21lKHAgYXMgKmNvbnN0IF8pKSk7CiAgICAgICAgb3BlbmVkCiAgICB9Cn0KCmltcGwgSG9zdCB7CiAgICBmbiBkcmFnX292ZXIoJm11dCBzZWxmLCBod25kOiBIV05ELCB4OiBpMzIsIHk6IGkzMiwgY2FycmllZDogQ2FycmllZCkgLT4gRFJPUEVGRkVDVCB7CiAgICAgICAgbGV0IFNvbWUoaSkgPSBzZWxmLmJhcl9pbmRleChod25kKSBlbHNlIHsgcmV0dXJuIERST1BFRkZFQ1RfTk9ORSB9OwogICAgICAgIGlmIHNlbGYuYmFyc1tpXS5oaWRpbmcucGxhY2UoKSAhPSBQbGFjZTo6T3V0IHsKICAgICAgICAgICAgc2VsZi5jYWxsX291dChpKTsKICAgICAgICAgICAgcmV0dXJuIERST1BFRkZFQ1RfTk9ORTsKICAgICAgICB9CiAgICAgICAgbGV0ICh4LCB5KSA9ICh4IC0gc2VsZi5iYXJzW2ldLnJlY3QubGVmdCwgeSAtIHNlbGYuYmFyc1tpXS5yZWN0LnRvcCk7CiAgICAgICAgbGV0IHBhcnQgPSBzZWxmLmJhcnNbaV0uaGl0KHgsIHkpOwogICAgICAgIHNlbGYuc2V0X2hvdmVyKGksIHBhcnQpOwogICAgICAgIGxldCBTb21lKEJhckhpdDo6VGFzayhnKSkgPSBwYXJ0IGVsc2UgewogICAgICAgICAgICBzZWxmLm92ZXIgPSBEcmFnT3Zlcjo6ZGVmYXVsdCgpOwogICAgICAgICAgICByZXR1cm4gaWYgY2FycmllZC5jYW5fcGluIHsgRFJPUEVGRkVDVF9MSU5LIH0gZWxzZSB7IERST1BFRkZFQ1RfTk9ORSB9OwogICAgICAgIH07CiAgICAgICAgbGV0IFNvbWUoZ3JvdXApID0gc2VsZi5iYXJfZ3JvdXBzKGkpLmdldChnKS5jbG9uZWQoKSBlbHNlIHsgcmV0dXJuIERST1BFRkZFQ1RfTk9ORSB9OwogICAgICAgIHNlbGYuc3ByaW5nKCZncm91cCk7CiAgICAgICAgaWYgY2FycmllZC5maWxlcyB7IERST1BFRkZFQ1RfQ09QWSB9IGVsc2UgeyBEUk9QRUZGRUNUX05PTkUgfQogICAgfQoKICAgIC8vLyBBIGRyYWcgcmVzdGluZyBvbiBhIHJ1bm5pbmcgYXBwIGJyaW5ncyBpdHMgd2luZG93IGZvcndhcmQuCiAgICBmbiBzcHJpbmcoJm11dCBzZWxmLCBnOiAmR3JvdXApIHsKICAgICAgICBsZXQgbm93ID0gbm93X21zKCk7CiAgICAgICAgaWYgc2VsZi5vdmVyLmtleSAhPSBnLmtleSB7CiAgICAgICAgICAgIHNlbGYub3ZlciA9IERyYWdPdmVyIHsga2V5OiBnLmtleS5jbG9uZSgpLCBzaW5jZTogbm93LCBzcHJ1bmc6IGZhbHNlIH07CiAgICAgICAgfSBlbHNlIGlmICFzZWxmLm92ZXIuc3BydW5nICYmIG5vdy5zYXR1cmF0aW5nX3N1YihzZWxmLm92ZXIuc2luY2UpID49IFNQUklOR19NUyB7CiAgICAgICAgICAgIHNlbGYub3Zlci5zcHJ1bmcgPSB0cnVlOwogICAgICAgICAgICBpZiBsZXQgU29tZSh3KSA9IGcud2luZG93cy5maXJzdCgpIHsKICAgICAgICAgICAgICAgIHdpbndhdGNoOjphY3RpdmF0ZSgqdyk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZm4gZHJhZ19sZWZ0KCZtdXQgc2VsZiwgaHduZDogSFdORCkgewogICAgICAgIHNlbGYub3ZlciA9IERyYWdPdmVyOjpkZWZhdWx0KCk7CiAgICAgICAgaWYgbGV0IFNvbWUoaSkgPSBzZWxmLmJhcl9pbmRleChod25kKSB7CiAgICAgICAgICAgIHNlbGYuc2V0X2hvdmVyKGksIE5vbmUpOwogICAgICAgIH0KICAgIH0KCiAgICBmbiBkcm9wcGVkKCZtdXQgc2VsZiwgaHduZDogSFdORCwgeDogaTMyLCB5OiBpMzIsIGZpbGVzOiAmW1N0cmluZ10pIHsKICAgICAgICBsZXQgZmlsZXM6IFZlYzxTdHJpbmc+ID0gZmlsZXMuaXRlcigpLmZpbHRlcih8Znwgc291bmQoZikpLmNsb25lZCgpLmNvbGxlY3QoKTsKICAgICAgICBsZXQgU29tZShpKSA9IHNlbGYuYmFyX2luZGV4KGh3bmQpIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBpZiBmaWxlcy5pc19lbXB0eSgpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBtYXRjaCBzZWxmLmJhcnNbaV0uaGl0KHggLSBzZWxmLmJhcnNbaV0ucmVjdC5sZWZ0LCB5IC0gc2VsZi5iYXJzW2ldLnJlY3QudG9wKSB7CiAgICAgICAgICAgIFNvbWUoQmFySGl0OjpUYXNrKGcpKSA9PiB7CiAgICAgICAgICAgICAgICBpZiBsZXQgU29tZShncm91cCkgPSBzZWxmLmJhcl9ncm91cHMoaSkuZ2V0KGcpLmNsb25lZCgpCiAgICAgICAgICAgICAgICAgICAgJiYgIXNlbGYub3Blbl9maWxlcygmZ3JvdXAsICZmaWxlcykKICAgICAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgICAgICBsb2c6OmRlYnVnKCJ0YXNrYmFyOiBkcm9wcGVkIGZpbGVzIGZhaWxlZCB0byBvcGVuIik7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgXyA9PiB7CiAgICAgICAgICAgICAgICBsZXQgbGlzdCA9IHNlbGYuY2ZnLnBpbm5lZC5jbG9uZSgpLnVud3JhcF9vcl9kZWZhdWx0KCk7CiAgICAgICAgICAgICAgICBsZXQgbmV3ID0gcGlubmFibGUoJmZpbGVzKS5mb2xkKGxpc3QuY2xvbmUoKSwgfGwsIGZ8IHBpbnM6OnBpbm5lZF93aXRoKCZsLCBmKSk7CiAgICAgICAgICAgICAgICBpZiBuZXcgIT0gbGlzdCB7CiAgICAgICAgICAgICAgICAgICAgc2VsZi5zZXRfcGlubmVkKG5ldyk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZm4gb3Blbl9maWxlcygmc2VsZiwgZzogJkdyb3VwLCBmaWxlczogJltTdHJpbmddKSAtPiBib29sIHsKICAgICAgICBsZXQgcnVubmluZyA9IHNlbGYuZmlyc3Rfd2luZG93KGcpLm1hcCh8d3wgdy5leGUuY2xvbmUoKSkuZmlsdGVyKHxlfCAhZS5pc19lbXB0eSgpKTsKICAgICAgICBtYXRjaCBzZWxmLmxhdW5jaF9lbnRyeShnKS5tYXAofGV8IHBpbnM6OnBpbl90YXJnZXQoJmUpKSB7CiAgICAgICAgICAgIFNvbWUoUGluVGFyZ2V0OjpBcHAoaWQpKSBpZiBpZC5jb250YWlucygnIScpID0+IHBpbnM6OnZhbGlkX2FwcF9pZCgmaWQpICYmIG9wZW5fd2l0aF9hcHAoJmlkLCBmaWxlcykuaXNfb2soKSwKICAgICAgICAgICAgU29tZShQaW5UYXJnZXQ6OlBhdGgocCkpID0+IG9wZW5fd2l0aF9wcm9ncmFtKCZwLCBmaWxlcyksCiAgICAgICAgICAgIC8vIEEgZGVza3RvcCBhcHAga25vd24gYnkgaXRzIGlkOiB0aGUgcHJvZ3JhbSBiZWhpbmQgaXQuCiAgICAgICAgICAgIFNvbWUoUGluVGFyZ2V0OjpBcHAoaWQpKSA9PiB7CiAgICAgICAgICAgICAgICBsZXQgcHJvZ3JhbSA9IHJ1bm5pbmcub3JfZWxzZSh8fCBwaW5zOjprZXlzX2ZvcigmZm9ybWF0ISgic2hlbGw6QXBwc0ZvbGRlclxce2lkfSIpKS5leGUpLm9yX2Vsc2UofHwgcGluczo6cHJvZ3JhbV9vZl9hcHAoJmlkKSk7CiAgICAgICAgICAgICAgICBwcm9ncmFtLmlzX3NvbWVfYW5kKHxwfCBvcGVuX3dpdGhfcHJvZ3JhbSgmcCwgZmlsZXMpKQogICAgICAgICAgICB9CiAgICAgICAgICAgIE5vbmUgPT4gZmFsc2UsCiAgICAgICAgfQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBhX3BhdGhfc3RheXNfb25lX2FyZ3VtZW50KCkgewogICAgICAgIGFzc2VydF9lcSEocXVvdGVkKHIiQzpcbXkgZmlsZXNcYS50eHQiKSwgciMiIkM6XG15IGZpbGVzXGEudHh0IiIjKTsKICAgICAgICAvLyBBIHRyYWlsaW5nIGJhY2tzbGFzaCB3b3VsZCBzd2FsbG93IHRoZSBjbG9zaW5nIHF1b3RlLgogICAgICAgIGFzc2VydF9lcSEocXVvdGVkKHIiRDpcIiksIHIjIiJEOlxcIiIjKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvbmx5X3dob2xlX3BhdGhzX2FyZV9wYXNzZWRfdG9fcHJvZ3JhbXMoKSB7CiAgICAgICAgYXNzZXJ0IShzb3VuZChyIkM6XGEudHh0IikgJiYgc291bmQociJcXHNlcnZlclxzaGFyZVxhLnR4dCIpKTsKICAgICAgICBhc3NlcnQhKCFzb3VuZCgiLXN3aXRjaCIpICYmICFzb3VuZChyImEudHh0IikgJiYgIXNvdW5kKCJDOlxcYVwiIC9ldmlsIikgJiYgIXNvdW5kKCJDOlxcYVxuYiIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvbmx5X3Byb2dyYW1zX2FuZF9zaG9ydGN1dHNfY2FuX2JlX3Bpbm5lZCgpIHsKICAgICAgICBsZXQgZmlsZXMgPSBbciJDOlxhLkVYRSIudG9fc3RyaW5nKCksIHIiQzpcYi50eHQiLmludG8oKSwgciJDOlxjLmxuayIuaW50bygpXTsKICAgICAgICBhc3NlcnRfZXEhKHBpbm5hYmxlKCZmaWxlcykuY29sbGVjdDo6PFZlYzxfPj4oKSwgWyZmaWxlc1swXSwgJmZpbGVzWzJdXSk7CiAgICB9Cn0K
+//! Files dragged onto the dock: dropped on an app they open with it;
+//! resting on a running app brings its window forward, to drop them there;
+//! a program or shortcut dropped beside the apps is pinned.
+
+use std::sync::atomic::{AtomicBool, Ordering};
+
+use windows::Win32::Foundation::{HWND, POINTL};
+use windows::Win32::System::Com::{CLSCTX_LOCAL_SERVER, CoCreateInstance, DVASPECT_CONTENT, FORMATETC, IDataObject, TYMED_HGLOBAL};
+use windows::Win32::System::Ole::{
+    CF_HDROP, DROPEFFECT, DROPEFFECT_COPY, DROPEFFECT_LINK, DROPEFFECT_NONE, IDropTarget, IDropTarget_Impl, RegisterDragDrop, ReleaseStgMedium,
+    RevokeDragDrop,
+};
+use windows::Win32::System::SystemServices::MODIFIERKEYS_FLAGS;
+use windows::Win32::UI::Shell::Common::ITEMIDLIST;
+use windows::Win32::UI::Shell::{
+    ApplicationActivationManager, HDROP, IApplicationActivationManager, ILCreateFromPathW, ILFree, SEE_MASK_FLAG_NO_UI, SHCreateShellItemArrayFromIDLists,
+    SHELLEXECUTEINFOW, ShellExecuteExW,
+};
+use windows::Win32::UI::WindowsAndMessaging::SW_SHOWNORMAL;
+use windows::core::{HSTRING, PCWSTR, Ref, Result, implement, w};
+
+use super::bar::BarHit;
+use super::buttons::now_ms;
+use super::hide::Place;
+use super::pins::{self, PinTarget};
+use super::tasks::Group;
+use super::{Host, enter, winwatch};
+use crate::clipboard::watch::files_in;
+use crate::log;
+
+/// How long a drag rests on a running app before its window comes (ms).
+const SPRING_MS: u64 = 600;
+
+/// What a drag over the dock is on, and since when.
+#[derive(Default)]
+pub(super) struct DragOver {
+    key: String,
+    since: u64,
+    sprung: bool,
+}
+
+/// Takes drags over one dock's window.
+#[implement(IDropTarget)]
+struct Target {
+    hwnd: isize,
+    /// The drag carries files; some could be pinned.
+    has_files: AtomicBool,
+    can_pin: AtomicBool,
+}
+
+/// What a drag brings.
+#[derive(Clone, Copy)]
+struct Carried {
+    files: bool,
+    can_pin: bool,
+}
+
+fn hdrop_format() -> FORMATETC {
+    FORMATETC { cfFormat: CF_HDROP.0, ptd: std::ptr::null_mut(), dwAspect: DVASPECT_CONTENT.0, lindex: -1, tymed: TYMED_HGLOBAL.0 as u32 }
+}
+
+pub fn dropped_files(data: &IDataObject) -> Vec<String> {
+    unsafe {
+        let Ok(mut m) = data.GetData(&hdrop_format()) else { return Vec::new() };
+        let files = files_in(HDROP(m.u.hGlobal.0));
+        ReleaseStgMedium(&mut m);
+        files
+    }
+}
+
+impl Target {
+    fn over(&self, pt: &POINTL) -> DROPEFFECT {
+        let hwnd = HWND(self.hwnd as *mut _);
+        let carried = Carried { files: self.has_files.load(Ordering::Relaxed), can_pin: self.can_pin.load(Ordering::Relaxed) };
+        enter(|slot| slot.as_mut().map(|h| h.drag_over(hwnd, pt.x, pt.y, carried))).flatten().unwrap_or(DROPEFFECT_NONE)
+    }
+}
+
+impl IDropTarget_Impl for Target_Impl {
+    fn DragEnter(&self, data: Ref<IDataObject>, _keys: MODIFIERKEYS_FLAGS, pt: &POINTL, effect: *mut DROPEFFECT) -> Result<()> {
+        let files = data.as_ref().map(dropped_files).unwrap_or_default();
+        self.has_files.store(!files.is_empty(), Ordering::Relaxed);
+        self.can_pin.store(pinnable(&files).next().is_some(), Ordering::Relaxed);
+        self.set(effect, pt);
+        Ok(())
+    }
+
+    fn DragOver(&self, _keys: MODIFIERKEYS_FLAGS, pt: &POINTL, effect: *mut DROPEFFECT) -> Result<()> {
+        self.set(effect, pt);
+        Ok(())
+    }
+
+    fn DragLeave(&self) -> Result<()> {
+        let hwnd = HWND(self.hwnd as *mut _);
+        enter(|slot| slot.iter_mut().for_each(|h| h.drag_left(hwnd)));
+        Ok(())
+    }
+
+    fn Drop(&self, data: Ref<IDataObject>, _keys: MODIFIERKEYS_FLAGS, pt: &POINTL, effect: *mut DROPEFFECT) -> Result<()> {
+        self.set(effect, pt);
+        let files = data.as_ref().map(dropped_files).unwrap_or_default();
+        let hwnd = HWND(self.hwnd as *mut _);
+        enter(|slot| {
+            for h in slot.iter_mut() {
+                h.dropped(hwnd, pt.x, pt.y, &files);
+                h.drag_left(hwnd);
+            }
+        });
+        Ok(())
+    }
+}
+
+impl Target_Impl {
+    /// What a drop here would do, within what the source allows.
+    fn set(&self, effect: *mut DROPEFFECT, pt: &POINTL) {
+        let want = self.over(pt);
+        // SAFETY: OLE passes a valid effect for the call (checked anyway).
+        if let Some(e) = unsafe { effect.as_mut() } {
+            let allowed = DROPEFFECT(e.0 & want.0);
+            *e = if allowed.0 == 0 && want.0 != 0 { DROPEFFECT(e.0 & DROPEFFECT_COPY.0) } else { allowed };
+        }
+    }
+}
+
+/// Lets `hwnd` take drags.
+pub(super) fn accept(hwnd: HWND) {
+    let target: IDropTarget = Target { hwnd: hwnd.0 as isize, has_files: AtomicBool::new(false), can_pin: AtomicBool::new(false) }.into();
+    if let Err(e) = unsafe { RegisterDragDrop(hwnd, &target) } {
+        log::debug(&format!("taskbar: no drops: {e}"));
+    }
+}
+
+pub(super) fn refuse(hwnd: HWND) {
+    unsafe {
+        let _ = RevokeDragDrop(hwnd);
+    }
+}
+
+/// One command-line argument, quoted the way Windows programs read it.
+fn quoted(path: &str) -> String {
+    let slashes = path.len() - path.trim_end_matches('\\').len();
+    format!("\"{path}{}\"", "\\".repeat(slashes))
+}
+
+/// Only whole paths go on a command line: never a switch, a quote or a
+/// control character.
+fn sound(path: &str) -> bool {
+    let whole = path.starts_with(r"\\") || path.as_bytes().get(1..3) == Some(&b":\\"[..]);
+    whole && !path.chars().any(|c| c.is_control() || c == '"')
+}
+
+/// The programs and shortcuts among `files`, which can be pinned.
+fn pinnable(files: &[String]) -> impl Iterator<Item = &String> {
+    files.iter().filter(|f| {
+        let f = f.to_lowercase();
+        f.ends_with(".exe") || f.ends_with(".lnk")
+    })
+}
+
+/// Opens `files` with a program (or a shortcut to one).
+fn open_with_program(program: &str, files: &[String]) -> bool {
+    let args: Vec<String> = files.iter().map(|f| quoted(f)).collect();
+    let (file, args) = (HSTRING::from(program), HSTRING::from(args.join(" ")));
+    let mut info = SHELLEXECUTEINFOW {
+        cbSize: size_of::<SHELLEXECUTEINFOW>() as u32,
+        fMask: SEE_MASK_FLAG_NO_UI,
+        lpFile: PCWSTR(file.as_ptr()),
+        lpParameters: PCWSTR(args.as_ptr()),
+        nShow: SW_SHOWNORMAL.0,
+        ..Default::default()
+    };
+    unsafe { ShellExecuteExW(&mut info) }.is_ok()
+}
+
+/// Opens `files` with a packaged (Store) app.
+fn open_with_app(id: &str, files: &[String]) -> Result<()> {
+    unsafe {
+        let lists: Vec<_> = files.iter().map(|f| ILCreateFromPathW(&HSTRING::from(f.as_str()))).collect();
+        let real: Vec<*const ITEMIDLIST> = lists.iter().map(|p| *p as *const ITEMIDLIST).filter(|p| !p.is_null()).collect();
+        let opened = SHCreateShellItemArrayFromIDLists(&real).and_then(|items| {
+            let m: IApplicationActivationManager = CoCreateInstance(&ApplicationActivationManager, None, CLSCTX_LOCAL_SERVER)?;
+            m.ActivateForFile(&HSTRING::from(id), &items, w!("open")).map(|_| ())
+        });
+        lists.into_iter().for_each(|p| ILFree(Some(p as *const _)));
+        opened
+    }
+}
+
+impl Host {
+    fn drag_over(&mut self, hwnd: HWND, x: i32, y: i32, carried: Carried) -> DROPEFFECT {
+        let Some(i) = self.bar_index(hwnd) else { return DROPEFFECT_NONE };
+        if self.bars[i].hiding.place() != Place::Out {
+            self.call_out(i);
+            return DROPEFFECT_NONE;
+        }
+        let (x, y) = (x - self.bars[i].rect.left, y - self.bars[i].rect.top);
+        let part = self.bars[i].hit(x, y);
+        self.set_hover(i, part);
+        let Some(BarHit::Task(g)) = part else {
+            self.over = DragOver::default();
+            return if carried.can_pin { DROPEFFECT_LINK } else { DROPEFFECT_NONE };
+        };
+        let Some(group) = self.bar_groups(i).get(g).cloned() else { return DROPEFFECT_NONE };
+        self.spring(&group);
+        if carried.files { DROPEFFECT_COPY } else { DROPEFFECT_NONE }
+    }
+
+    /// A drag resting on a running app brings its window forward.
+    fn spring(&mut self, g: &Group) {
+        let now = now_ms();
+        if self.over.key != g.key {
+            self.over = DragOver { key: g.key.clone(), since: now, sprung: false };
+        } else if !self.over.sprung && now.saturating_sub(self.over.since) >= SPRING_MS {
+            self.over.sprung = true;
+            if let Some(w) = g.windows.first() {
+                winwatch::activate(*w);
+            }
+        }
+    }
+
+    fn drag_left(&mut self, hwnd: HWND) {
+        self.over = DragOver::default();
+        if let Some(i) = self.bar_index(hwnd) {
+            self.set_hover(i, None);
+        }
+    }
+
+    fn dropped(&mut self, hwnd: HWND, x: i32, y: i32, files: &[String]) {
+        let files: Vec<String> = files.iter().filter(|f| sound(f)).cloned().collect();
+        let Some(i) = self.bar_index(hwnd) else { return };
+        if files.is_empty() {
+            return;
+        }
+        match self.bars[i].hit(x - self.bars[i].rect.left, y - self.bars[i].rect.top) {
+            Some(BarHit::Task(g)) => {
+                if let Some(group) = self.bar_groups(i).get(g).cloned()
+                    && !self.open_files(&group, &files)
+                {
+                    log::debug("taskbar: dropped files failed to open");
+                }
+            }
+            _ => {
+                let list = self.cfg.pinned.clone().unwrap_or_default();
+                let new = pinnable(&files).fold(list.clone(), |l, f| pins::pinned_with(&l, f));
+                if new != list {
+                    self.set_pinned(new);
+                }
+            }
+        }
+    }
+
+    fn open_files(&self, g: &Group, files: &[String]) -> bool {
+        let running = self.first_window(g).map(|w| w.exe.clone()).filter(|e| !e.is_empty());
+        match self.launch_entry(g).map(|e| pins::pin_target(&e)) {
+            Some(PinTarget::App(id)) if id.contains('!') => pins::valid_app_id(&id) && open_with_app(&id, files).is_ok(),
+            Some(PinTarget::Path(p)) => open_with_program(&p, files),
+            // A desktop app known by its id: the program behind it.
+            Some(PinTarget::App(id)) => {
+                let program = running.or_else(|| pins::keys_for(&format!("shell:AppsFolder\\{id}")).exe).or_else(|| pins::program_of_app(&id));
+                program.is_some_and(|p| open_with_program(&p, files))
+            }
+            None => false,
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_path_stays_one_argument() {
+        assert_eq!(quoted(r"C:\my files\a.txt"), r#""C:\my files\a.txt""#);
+        // A trailing backslash would swallow the closing quote.
+        assert_eq!(quoted(r"D:\"), r#""D:\\""#);
+    }
+
+    #[test]
+    fn only_whole_paths_are_passed_to_programs() {
+        assert!(sound(r"C:\a.txt") && sound(r"\\server\share\a.txt"));
+        assert!(!sound("-switch") && !sound(r"a.txt") && !sound("C:\\a\" /evil") && !sound("C:\\a\nb"));
+    }
+
+    #[test]
+    fn only_programs_and_shortcuts_can_be_pinned() {
+        let files = [r"C:\a.EXE".to_string(), r"C:\b.txt".into(), r"C:\c.lnk".into()];
+        assert_eq!(pinnable(&files).collect::<Vec<_>>(), [&files[0], &files[2]]);
+    }
+}

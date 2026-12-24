@@ -1,1 +1,141 @@
-Ly8hIFRoZSBhcHBzIFdpbmRvd3Mga25vd3MgYW5kIGljb25zIGZvciByZXN1bHRzLCByZWFkIG9uIGEgdGhyZWFkIG9mIHRoZWlyCi8vISBvd247IGFuZCBzaG93aW5nIGEgZmlsZSBpbiBpdHMgZm9sZGVyLgoKdXNlIHN0ZDo6c3luYzo6bXBzYzo6e1JlY2VpdmVyLCBTZW5kZXIsIGNoYW5uZWx9OwoKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6e0NPSU5JVF9BUEFSVE1FTlRUSFJFQURFRCwgQ29Jbml0aWFsaXplRXgsIENvVGFza01lbUZyZWV9Owp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpTaGVsbDo6ewogICAgQkhJRF9FbnVtSXRlbXMsIElFbnVtU2hlbGxJdGVtcywgSVNoZWxsSXRlbSwgU0hDcmVhdGVJdGVtRnJvbVBhcnNpbmdOYW1lLCBTSEdldElETGlzdEZyb21PYmplY3QsIFNIT3BlbkZvbGRlckFuZFNlbGVjdEl0ZW1zLCBTSUdETiwKICAgIFNJR0ROX05PUk1BTERJU1BMQVksIFNJR0ROX1BBUkVOVFJFTEFUSVZFUEFSU0lORywKfTsKdXNlIHdpbmRvd3M6OmNvcmU6OntIU1RSSU5HLCBSZXN1bHQsIHd9OwoKdXNlIHN1cGVyOjp7QXBwSXRlbSwgTmV3c307CnVzZSBjcmF0ZTo6ZXZlbnRzOjp7QXBwRXZlbnQsIEV2ZW50U2VuZGVyfTsKdXNlIGNyYXRlOjpsb2c7CnVzZSBjcmF0ZTo6dGFza2Jhcjo6aWNvbnM6Omljb25fcGl4ZWxzOwp1c2UgY3JhdGU6OnRhc2tiYXI6OnBpbnM6OnZhbGlkX2FwcF9pZDsKCmVudW0gQXNrIHsKICAgIEFwcHMsCiAgICBJY29uIHsgb2Y6IFN0cmluZywgcHg6IGkzMiB9LAp9CgovLy8gQW5zd2VycyB3aXRoIGBOZXdzOjpBcHBzYCBhbmQgYE5ld3M6Okljb25gLgpwdWIgc3RydWN0IFNoZWxsKFNlbmRlcjxBc2s+KTsKCmltcGwgU2hlbGwgewogICAgcHViIGZuIHN0YXJ0KHR4OiBFdmVudFNlbmRlcikgLT4gU2hlbGwgewogICAgICAgIGxldCAoYXNrLCBhc2tlZCkgPSBjaGFubmVsKCk7CiAgICAgICAgbGV0IHNwYXduZWQgPSBzdGQ6OnRocmVhZDo6QnVpbGRlcjo6bmV3KCkubmFtZSgic2VhcmNoLXNoZWxsIi5pbnRvKCkpLnNwYXduKG1vdmUgfHwgcnVuKCZhc2tlZCwgJnR4KSk7CiAgICAgICAgaWYgbGV0IEVycihlKSA9IHNwYXduZWQgewogICAgICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJhcHAgc2VhcmNoIHRocmVhZCBmYWlsZWQ6IHtlfSIpKTsKICAgICAgICB9CiAgICAgICAgU2hlbGwoYXNrKQogICAgfQoKICAgIHB1YiBmbiBhcHBzKCZzZWxmKSB7CiAgICAgICAgbGV0IF8gPSBzZWxmLjAuc2VuZChBc2s6OkFwcHMpOwogICAgfQoKICAgIHB1YiBmbiBpY29uKCZzZWxmLCBvZjogJnN0ciwgcHg6IGkzMikgewogICAgICAgIGxldCBfID0gc2VsZi4wLnNlbmQoQXNrOjpJY29uIHsgb2Y6IG9mLmludG8oKSwgcHggfSk7CiAgICB9Cn0KCmZuIHJ1bihhc2tlZDogJlJlY2VpdmVyPEFzaz4sIHR4OiAmRXZlbnRTZW5kZXIpIHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IF8gPSBDb0luaXRpYWxpemVFeChOb25lLCBDT0lOSVRfQVBBUlRNRU5UVEhSRUFERUQpOwogICAgfQogICAgd2hpbGUgbGV0IE9rKGFzaykgPSBhc2tlZC5yZWN2KCkgewogICAgICAgIG1hdGNoIGFzayB7CiAgICAgICAgICAgIEFzazo6QXBwcyA9PiBtYXRjaCBhcHBzKCkgewogICAgICAgICAgICAgICAgT2sobGlzdCkgPT4gdHguc2VuZChBcHBFdmVudDo6U2VhcmNoKE5ld3M6OkFwcHMobGlzdCkpKSwKICAgICAgICAgICAgICAgIEVycihlKSA9PiBsb2c6OmRlYnVnKCZmb3JtYXQhKCJsaXN0aW5nIGFwcHMgZmFpbGVkOiB7ZX0iKSksCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIC8vIFdpdGhvdXQgYW4gaWNvbiB0aGUgcm93IGtlZXBzIGl0cyBwbGFpbiBnbHlwaC4KICAgICAgICAgICAgQXNrOjpJY29uIHsgb2YsIHB4IH0gPT4gewogICAgICAgICAgICAgICAgaWYgbGV0IE9rKCh3LCBoLCBwaXhlbHMpKSA9IGljb25fcGl4ZWxzKCZvZiwgcHgpIHsKICAgICAgICAgICAgICAgICAgICB0eC5zZW5kKEFwcEV2ZW50OjpTZWFyY2goTmV3czo6SWNvbiB7IG9mLCBzaXplOiAodywgaCksIHBpeGVscyB9KSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCmZuIG5hbWVfb2YoaXRlbTogJklTaGVsbEl0ZW0sIGtpbmQ6IFNJR0ROKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBwID0gaXRlbS5HZXREaXNwbGF5TmFtZShraW5kKS5vaygpPzsKICAgICAgICBsZXQgcyA9IHAudG9fc3RyaW5nKCkub2soKTsKICAgICAgICBDb1Rhc2tNZW1GcmVlKFNvbWUocC4wIGFzICpjb25zdCBfKSk7CiAgICAgICAgcy5maWx0ZXIofHN8ICFzLmlzX2VtcHR5KCkpCiAgICB9Cn0KCi8vLyBFdmVyeSBhcHAgaW4gV2luZG93cycgQXBwbGljYXRpb25zIGZvbGRlciAod2hhdCBTdGFydCBsaXN0cykuCmZuIGFwcHMoKSAtPiBSZXN1bHQ8VmVjPEFwcEl0ZW0+PiB7CiAgICBsZXQgbXV0IG91dCA9IFZlYzo6bmV3KCk7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBmb2xkZXI6IElTaGVsbEl0ZW0gPSBTSENyZWF0ZUl0ZW1Gcm9tUGFyc2luZ05hbWUodyEoInNoZWxsOkFwcHNGb2xkZXIiKSwgTm9uZSk/OwogICAgICAgIGxldCBpdGVtczogSUVudW1TaGVsbEl0ZW1zID0gZm9sZGVyLkJpbmRUb0hhbmRsZXIoTm9uZSwgJkJISURfRW51bUl0ZW1zKT87CiAgICAgICAgbG9vcCB7CiAgICAgICAgICAgIGxldCBtdXQgbmV4dCA9IFtOb25lXTsKICAgICAgICAgICAgbGV0IG11dCBnb3QgPSAwOwogICAgICAgICAgICBpdGVtcy5OZXh0KCZtdXQgbmV4dCwgU29tZSgmbXV0IGdvdCkpPzsKICAgICAgICAgICAgbGV0IFNvbWUoaXRlbSkgPSBuZXh0WzBdLnRha2UoKS5maWx0ZXIofF98IGdvdCA9PSAxKSBlbHNlIHsgYnJlYWsgfTsKICAgICAgICAgICAgbGV0IGJvdGggPSAobmFtZV9vZigmaXRlbSwgU0lHRE5fTk9STUFMRElTUExBWSksIG5hbWVfb2YoJml0ZW0sIFNJR0ROX1BBUkVOVFJFTEFUSVZFUEFSU0lORykpOwogICAgICAgICAgICBpZiBsZXQgKFNvbWUobmFtZSksIFNvbWUoaWQpKSA9IGJvdGggewogICAgICAgICAgICAgICAgaWYgdmFsaWRfYXBwX2lkKCZpZCkgewogICAgICAgICAgICAgICAgICAgIG91dC5wdXNoKEFwcEl0ZW0geyBuYW1lLCBpZCB9KTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIE9rKG91dCkKfQoKLy8vIFRoZSBhcHBzIFdpbmRvd3MgbGlzdHMsIGFzIChuYW1lLCBBcHBVc2VyTW9kZWxJRCk7IG5vbmUgaWYgdGhleSBjYW4ndAovLy8gYmUgcmVhZC4gQ2FsbCB3aXRoIENPTSBzdGFydGVkIG9uIHRoaXMgdGhyZWFkLgpwdWIgZm4gYXBwX2xpc3QoKSAtPiBWZWM8KFN0cmluZywgU3RyaW5nKT4gewogICAgbWF0Y2ggYXBwcygpIHsKICAgICAgICBPayhsaXN0KSA9PiBsaXN0LmludG9faXRlcigpLm1hcCh8YXwgKGEubmFtZSwgYS5pZCkpLmNvbGxlY3QoKSwKICAgICAgICBFcnIoZSkgPT4gewogICAgICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJsaXN0aW5nIGFwcHMgZmFpbGVkOiB7ZX0iKSk7CiAgICAgICAgICAgIFZlYzo6bmV3KCkKICAgICAgICB9CiAgICB9Cn0KCi8vLyBPcGVucyB0aGUgZm9sZGVyIGBwYXRoYCBpcyBpbiwgd2l0aCBpdCBzZWxlY3RlZC4KcHViIGZuIHNob3dfaW5fZm9sZGVyKHBhdGg6ICZzdHIpIHsKICAgIGxldCBzaG93biA9IHx8IC0+IFJlc3VsdDwoKT4gewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBpdGVtOiBJU2hlbGxJdGVtID0gU0hDcmVhdGVJdGVtRnJvbVBhcnNpbmdOYW1lKCZIU1RSSU5HOjpmcm9tKHBhdGgpLCBOb25lKT87CiAgICAgICAgICAgIGxldCBsaXN0ID0gU0hHZXRJRExpc3RGcm9tT2JqZWN0KCZpdGVtKT87CiAgICAgICAgICAgIGxldCBkb25lID0gU0hPcGVuRm9sZGVyQW5kU2VsZWN0SXRlbXMobGlzdCwgTm9uZSwgMCk7CiAgICAgICAgICAgIENvVGFza01lbUZyZWUoU29tZShsaXN0IGFzICpjb25zdCBfKSk7CiAgICAgICAgICAgIGRvbmUKICAgICAgICB9CiAgICB9OwogICAgaWYgbGV0IEVycihlKSA9IHNob3duKCkgewogICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoInNob3dpbmcgYSBmaWxlIGluIGl0cyBmb2xkZXIgZmFpbGVkOiB7ZX0iKSk7CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIC8vLyBMaXZlIGNoZWNrIChydW4gd2l0aCAtLWlnbm9yZWQpOiBXaW5kb3dzIGxpc3RzIGl0cyBhcHBzLiBDb3VudHMgb25seS4KICAgICNbdGVzdF0KICAgICNbaWdub3JlXQogICAgZm4gYXBwc19hcmVfbGlzdGVkX29uX3RoaXNfcGMoKSB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBDb0luaXRpYWxpemVFeChOb25lLCBDT0lOSVRfQVBBUlRNRU5UVEhSRUFERUQpOwogICAgICAgIH0KICAgICAgICBsZXQgdCA9IHN0ZDo6dGltZTo6SW5zdGFudDo6bm93KCk7CiAgICAgICAgbGV0IGxpc3QgPSBhcHBzKCkuZXhwZWN0KCJhcHBzIik7CiAgICAgICAgcHJpbnRsbiEoInt9IGFwcHMgaW4ge30gbXMiLCBsaXN0LmxlbigpLCB0LmVsYXBzZWQoKS5hc19taWxsaXMoKSk7CiAgICAgICAgYXNzZXJ0IShsaXN0LmxlbigpID4gMTApOwogICAgfQp9Cg==
+//! The apps Windows knows and icons for results, read on a thread of their
+//! own; and showing a file in its folder.
+
+use std::sync::mpsc::{Receiver, Sender, channel};
+
+use windows::Win32::System::Com::{COINIT_APARTMENTTHREADED, CoInitializeEx, CoTaskMemFree};
+use windows::Win32::UI::Shell::{
+    BHID_EnumItems, IEnumShellItems, IShellItem, SHCreateItemFromParsingName, SHGetIDListFromObject, SHOpenFolderAndSelectItems, SIGDN,
+    SIGDN_NORMALDISPLAY, SIGDN_PARENTRELATIVEPARSING,
+};
+use windows::core::{HSTRING, Result, w};
+
+use super::{AppItem, News};
+use crate::events::{AppEvent, EventSender};
+use crate::log;
+use crate::taskbar::icons::icon_pixels;
+use crate::taskbar::pins::valid_app_id;
+
+enum Ask {
+    Apps,
+    Icon { of: String, px: i32 },
+}
+
+/// Answers with `News::Apps` and `News::Icon`.
+pub struct Shell(Sender<Ask>);
+
+impl Shell {
+    pub fn start(tx: EventSender) -> Shell {
+        let (ask, asked) = channel();
+        let spawned = std::thread::Builder::new().name("search-shell".into()).spawn(move || run(&asked, &tx));
+        if let Err(e) = spawned {
+            log::debug(&format!("app search thread failed: {e}"));
+        }
+        Shell(ask)
+    }
+
+    pub fn apps(&self) {
+        let _ = self.0.send(Ask::Apps);
+    }
+
+    pub fn icon(&self, of: &str, px: i32) {
+        let _ = self.0.send(Ask::Icon { of: of.into(), px });
+    }
+}
+
+fn run(asked: &Receiver<Ask>, tx: &EventSender) {
+    unsafe {
+        let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
+    }
+    while let Ok(ask) = asked.recv() {
+        match ask {
+            Ask::Apps => match apps() {
+                Ok(list) => tx.send(AppEvent::Search(News::Apps(list))),
+                Err(e) => log::debug(&format!("listing apps failed: {e}")),
+            },
+            // Without an icon the row keeps its plain glyph.
+            Ask::Icon { of, px } => {
+                if let Ok((w, h, pixels)) = icon_pixels(&of, px) {
+                    tx.send(AppEvent::Search(News::Icon { of, size: (w, h), pixels }));
+                }
+            }
+        }
+    }
+}
+
+fn name_of(item: &IShellItem, kind: SIGDN) -> Option<String> {
+    unsafe {
+        let p = item.GetDisplayName(kind).ok()?;
+        let s = p.to_string().ok();
+        CoTaskMemFree(Some(p.0 as *const _));
+        s.filter(|s| !s.is_empty())
+    }
+}
+
+/// Every app in Windows' Applications folder (what Start lists).
+fn apps() -> Result<Vec<AppItem>> {
+    let mut out = Vec::new();
+    unsafe {
+        let folder: IShellItem = SHCreateItemFromParsingName(w!("shell:AppsFolder"), None)?;
+        let items: IEnumShellItems = folder.BindToHandler(None, &BHID_EnumItems)?;
+        loop {
+            let mut next = [None];
+            let mut got = 0;
+            items.Next(&mut next, Some(&mut got))?;
+            let Some(item) = next[0].take().filter(|_| got == 1) else { break };
+            let both = (name_of(&item, SIGDN_NORMALDISPLAY), name_of(&item, SIGDN_PARENTRELATIVEPARSING));
+            if let (Some(name), Some(id)) = both {
+                if valid_app_id(&id) {
+                    out.push(AppItem { name, id });
+                }
+            }
+        }
+    }
+    Ok(out)
+}
+
+/// The apps Windows lists, as (name, AppUserModelID); none if they can't
+/// be read. Call with COM started on this thread.
+pub fn app_list() -> Vec<(String, String)> {
+    match apps() {
+        Ok(list) => list.into_iter().map(|a| (a.name, a.id)).collect(),
+        Err(e) => {
+            log::debug(&format!("listing apps failed: {e}"));
+            Vec::new()
+        }
+    }
+}
+
+/// Opens the folder `path` is in, with it selected.
+pub fn show_in_folder(path: &str) {
+    let shown = || -> Result<()> {
+        unsafe {
+            let item: IShellItem = SHCreateItemFromParsingName(&HSTRING::from(path), None)?;
+            let list = SHGetIDListFromObject(&item)?;
+            let done = SHOpenFolderAndSelectItems(list, None, 0);
+            CoTaskMemFree(Some(list as *const _));
+            done
+        }
+    };
+    if let Err(e) = shown() {
+        log::debug(&format!("showing a file in its folder failed: {e}"));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Live check (run with --ignored): Windows lists its apps. Counts only.
+    #[test]
+    #[ignore]
+    fn apps_are_listed_on_this_pc() {
+        unsafe {
+            let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
+        }
+        let t = std::time::Instant::now();
+        let list = apps().expect("apps");
+        println!("{} apps in {} ms", list.len(), t.elapsed().as_millis());
+        assert!(list.len() > 10);
+    }
+}

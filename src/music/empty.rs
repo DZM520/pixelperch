@@ -1,1 +1,276 @@
-Ly8hIFRoZSBNdXNpYyB0YWIgd2hpbGUgbm90aGluZyBwbGF5czogYSByZWNvcmQgYXQgcmVzdCwgd2hhdCBwbGF5ZWQgbGFzdCwKLy8hIGFuZCB3aGVyZSB0byBzdGFydCBzb21ldGhpbmcuCgp1c2UgY3JhdGU6OmkxOG46Ont0ciwgdHJmfTsKdXNlIHdpbmRvd3M6OkZvdW5kYXRpb246Ok51bWVyaWNzOjpWZWN0b3IyOwp1c2Ugd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpEaXJlY3QyRDo6SUQyRDFCaXRtYXAxOwoKdXNlIGNyYXRlOjpjb25maWc6OlJnYmE7CnVzZSBjcmF0ZTo6bGF5b3V0OjpSZWN0RjsKdXNlIGNyYXRlOjptdXNpYzo6cGFuZWw6OmFwcF9uYW1lOwp1c2UgY3JhdGU6OnJlbmRlcjo6ZGV2aWNlOjpSZW5kZXJEZXZpY2U7CnVzZSBjcmF0ZTo6dGFza2Jhcjo6aWNvbnM6OntvcGVucywgc2hlbGxfaWNvbn07CnVzZSBjcmF0ZTo6dGFza2Jhcjo6cGluczsKdXNlIGNyYXRlOjp1aTo6YnJhbmQ6OntCcmFuZCwgQnJhbmRzfTsKdXNlIGNyYXRlOjp1aTo6aGl0Ojp7QWN0aW9uLCBIaXRSZWdpb259Owp1c2UgY3JhdGU6OnVpOjpwYWludGVyOjp7UGFpbnRlciwgVGV4dFN0eWxlfTsKCmNvbnN0IERJU0NfUjogZjMyID0gNzMuMDsKY29uc3QgTEFCRUxfUjogZjMyID0gMjcuMDsKY29uc3QgSE9MRV9SOiBmMzIgPSAzLjU7Ci8vLyBHcm9vdmVzLCBhcyBwYXJ0cyBvZiB0aGUgcmVjb3JkJ3MgcmFkaXVzLgpjb25zdCBHUk9PVkVTOiBbZjMyOyA2XSA9IFswLjQ2LCAwLjU1LCAwLjY0LCAwLjczLCAwLjgzLCAwLjkzXTsKY29uc3QgVklOWUw6IFJnYmEgPSBSZ2JhKDB4MTAsIDB4MTAsIDB4MTMsIDB4RjIpOwovLy8gRnJvbSB0aGUgcmVjb3JkJ3MgbWlkZGxlIHRvIHRoZSBhcm0gYmVzaWRlIGl0Lgpjb25zdCBBUk1fWDogZjMyID0gRElTQ19SICsgMTcuMDsKY29uc3QgVEVYVF9HQVA6IGYzMiA9IDIyLjA7Cgpjb25zdCBQSUxMX0g6IGYzMiA9IDMyLjA7CmNvbnN0IFBJTExfUEFEOiBmMzIgPSAxMS4wOwpjb25zdCBQSUxMX0lDT046IGYzMiA9IDE2LjA7CmNvbnN0IFBJTExfR0FQOiBmMzIgPSA4LjA7CmNvbnN0IFBJTExfQUxQSEE6IHU4ID0gMHgxQzsKY29uc3QgUElMTFM6IHVzaXplID0gMzsKY29uc3QgSUNPTl9QWDogaTMyID0gMzI7CmNvbnN0IEdMWVBIX0FQUDogY2hhciA9ICdcdXtFOEQ2fSc7CgovLy8gTXVzaWMgYXBwcywgYnkgdGhlIG5hbWVzIFdpbmRvd3MgZ2l2ZXMgdGhlbS4KY29uc3QgQVBQUzogWygmc3RyLCAmc3RyKTsgNF0gPSBbCiAgICAoIlNwb3RpZnkiLCByInNoZWxsOkFwcHNGb2xkZXJcU3BvdGlmeUFCLlNwb3RpZnlNdXNpY196cGRuZWtkcnpyZWEwIVNwb3RpZnkiKSwKICAgICgiU3BvdGlmeSIsIHIic2hlbGw6QXBwc0ZvbGRlclxTcG90aWZ5IiksCiAgICAoIkFwcGxlIE11c2ljIiwgciJzaGVsbDpBcHBzRm9sZGVyXEFwcGxlSW5jLkFwcGxlTXVzaWNXaW5fbnp5ajVjeDQwdHRxYSFBcHAiKSwKICAgICgiTWVkaWEgUGxheWVyIiwgciJzaGVsbDpBcHBzRm9sZGVyXE1pY3Jvc29mdC5adW5lTXVzaWNfOHdla3liM2Q4YmJ3ZSFNaWNyb3NvZnQuWnVuZU11c2ljIiksCl07CmNvbnN0IFlPVVRVQkVfTVVTSUM6ICZzdHIgPSAiaHR0cHM6Ly9tdXNpYy55b3V0dWJlLmNvbS8iOwpjb25zdCBZT1VUVUJFOiAmc3RyID0gImh0dHBzOi8vd3d3LnlvdXR1YmUuY29tLyI7CmNvbnN0IFNJVEVTOiBbKCZzdHIsICZzdHIpOyAyXSA9IFsoIllvdVR1YmUgTXVzaWMiLCBZT1VUVUJFX01VU0lDKSwgKCJZb3VUdWJlIiwgWU9VVFVCRSldOwpjb25zdCBBUFBTX0ZPTERFUjogJnN0ciA9ICJzaGVsbDpBcHBzRm9sZGVyXFwiOwoKLy8vIFNvbWV3aGVyZSB0byBzdGFydCBzb21ldGhpbmcuCnB1YiBzdHJ1Y3QgUGxhY2UgewogICAgbmFtZTogT3B0aW9uPFN0cmluZz4sCiAgICBwdWIgdGFyZ2V0OiBTdHJpbmcsCiAgICBpY29uOiBPcHRpb248SUQyRDFCaXRtYXAxPiwKfQoKLy8vIFdoYXQgdGhlIGZvbGxvd2VkIHBsYXllcidzIGJ1dHRvbiBvcGVuczogaXRzIEFwcGxpY2F0aW9ucyBmb2xkZXIgZW50cnksCi8vLyBvciBhIHBpbm5lZCBzaG9ydGN1dCBmb3IgdGhlIHNhbWUgcHJvZ3JhbS4gQSBwbGF5ZXIgbmFtZWQgb25seSBieSBpdHMgZXhlCi8vLyAoeXRtLXJzLmV4ZSkgaGFzIG5vIGVudHJ5IHRoZXJlOyBpdHMgcGluIGRvZXMuCmZuIHBsYXllcl90YXJnZXQocGxheWVyOiAmc3RyLCBwaW5uZWQ6ICZbU3RyaW5nXSwgdGhlcmU6IGltcGwgRm4oJnN0cikgLT4gYm9vbCkgLT4gT3B0aW9uPFN0cmluZz4gewogICAgaWYgcGxheWVyLmlzX2VtcHR5KCkgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgbGV0IGFwcCA9IGZvcm1hdCEoIntBUFBTX0ZPTERFUn17cGxheWVyfSIpOwogICAgaWYgdGhlcmUoJmFwcCkgewogICAgICAgIHJldHVybiBTb21lKGFwcCk7CiAgICB9CiAgICBpZiB0aGVyZShwbGF5ZXIpIHsKICAgICAgICByZXR1cm4gU29tZShwbGF5ZXIudG9fc3RyaW5nKCkpOwogICAgfQogICAgcGlubmVkLml0ZXIoKS5maW5kKHxlfCBzYW1lX3Byb2dyYW0oZSwgcGxheWVyKSAmJiB0aGVyZShlKSkuY2xvbmVkKCkKfQoKLy8vIFdoZXRoZXIgYSBwaW4gb3BlbnMgdGhlIHByb2dyYW0gYHBsYXllcmAgbmFtZXMsIGJ5IGFwcCBpZCBvciBleGUgbmFtZS4KZm4gc2FtZV9wcm9ncmFtKGVudHJ5OiAmc3RyLCBwbGF5ZXI6ICZzdHIpIC0+IGJvb2wgewogICAgbGV0IGsgPSBwaW5zOjprZXlzX2ZvcihlbnRyeSk7CiAgICBsZXQgbmFtZSA9IHxwOiAmc3RyfCBzdGQ6OnBhdGg6OlBhdGg6Om5ldyhwKS5maWxlX25hbWUoKS5tYXAofG58IG4udG9fc3RyaW5nX2xvc3N5KCkudG9fbG93ZXJjYXNlKCkpOwogICAgay5hdW1pZC5hc19kZXJlZigpLmlzX3NvbWVfYW5kKHxhfCBhLmVxX2lnbm9yZV9hc2NpaV9jYXNlKHBsYXllcikpCiAgICAgICAgfHwgbWF0Y2ggKGsuZXhlLmFzX2RlcmVmKCkuYW5kX3RoZW4obmFtZSksIG5hbWUocGxheWVyKSkgewogICAgICAgICAgICAoU29tZShhKSwgU29tZShiKSkgPT4gYSA9PSBiLAogICAgICAgICAgICBfID0+IGZhbHNlLAogICAgICAgIH0KfQoKLy8vIFdoYXQgdG8gb2ZmZXI6IHRoZSBwbGF5ZXIgdGhlIGlzbGFuZCBmb2xsb3dzIChvciBvbmUgbXVzaWMgYXBwIHRoYXQgaXMgb24KLy8vIHRoaXMgUEMpLCB0aGVuIHdlYnNpdGVzLCB3aGljaCB3b3JrIG9uIGV2ZXJ5IFBDLgpmbiBjaG9vc2UodGhlcmU6IGltcGwgRm4oJnN0cikgLT4gYm9vbCwgcGxheWVyOiAmc3RyLCBwaW5uZWQ6ICZbU3RyaW5nXSkgLT4gVmVjPChTdHJpbmcsIFN0cmluZyk+IHsKICAgIGxldCBmb2xsb3dlZCA9IHBsYXllcl90YXJnZXQocGxheWVyLCBwaW5uZWQsICZ0aGVyZSkubWFwKHx0fCAoYXBwX25hbWUocGxheWVyKSwgdCkpOwogICAgbGV0IGFwcCA9IGZvbGxvd2VkLm9yX2Vsc2UofHwgQVBQUy5pbnRvX2l0ZXIoKS5maW5kKHwoXywgdCl8IHRoZXJlKHQpKS5tYXAofChuLCB0KXwgKG4udG9fc3RyaW5nKCksIHQudG9fc3RyaW5nKCkpKSk7CiAgICBhcHAuaW50b19pdGVyKCkuY2hhaW4oU0lURVMuaXRlcigpLm1hcCh8KG4sIHQpfCAobi50b19zdHJpbmcoKSwgdC50b19zdHJpbmcoKSkpKS50YWtlKFBJTExTKS5jb2xsZWN0KCkKfQoKcHViIGZuIHBsYWNlcyhkZXY6ICZSZW5kZXJEZXZpY2UsIHBsYXllcjogJnN0ciwgcGlubmVkOiAmW1N0cmluZ10sIGljb25zX29ubHk6IGJvb2wpIC0+IFZlYzxQbGFjZT4gewogICAgY2hvb3NlKG9wZW5zLCBwbGF5ZXIsIHBpbm5lZCkKICAgICAgICAuaW50b19pdGVyKCkKICAgICAgICAubWFwKHwobmFtZSwgdGFyZ2V0KXwgUGxhY2UgewogICAgICAgICAgICBpY29uOiBpZiBsb2dvKCZ0YXJnZXQpLmlzX3NvbWUoKSB7IE5vbmUgfSBlbHNlIHsgc2hlbGxfaWNvbihkZXYsICZ0YXJnZXQsIElDT05fUFgpLm9rKCkgfSwKICAgICAgICAgICAgbmFtZTogKCFpY29uc19vbmx5KS50aGVuX3NvbWUobmFtZSksCiAgICAgICAgICAgIHRhcmdldCwKICAgICAgICB9KQogICAgICAgIC5jb2xsZWN0KCkKfQoKLy8vIEEgd2Vic2l0ZSdzIGxvZ287IGFwcHMgYnJpbmcgdGhlaXIgb3duIGljb24uCmZuIGxvZ28odGFyZ2V0OiAmc3RyKSAtPiBPcHRpb248QnJhbmQ+IHsKICAgIG1hdGNoIHRhcmdldCB7CiAgICAgICAgWU9VVFVCRV9NVVNJQyA9PiBTb21lKEJyYW5kOjpZb3VUdWJlTXVzaWMpLAogICAgICAgIFlPVVRVQkUgPT4gU29tZShCcmFuZDo6WW91VHViZSksCiAgICAgICAgXyA9PiBOb25lLAogICAgfQp9CgovLy8gV2hhdCBwbGF5ZWQgbGFzdCwgdW50aWwgdGhlIGFwcCBpcyBjbG9zZWQuCiNbZGVyaXZlKENsb25lKV0KcHViIHN0cnVjdCBMYXN0IHsKICAgIHB1YiB0aXRsZTogU3RyaW5nLAogICAgcHViIGFydGlzdDogU3RyaW5nLAogICAgcHViIGFydDogT3B0aW9uPElEMkQxQml0bWFwMT4sCn0KCmZuIHNlY29uZF9saW5lKGxhc3Q6IE9wdGlvbjwmTGFzdD4pIC0+IFN0cmluZyB7CiAgICBtYXRjaCBsYXN0IHsKICAgICAgICBTb21lKGwpIGlmICFsLnRpdGxlLmlzX2VtcHR5KCkgJiYgIWwuYXJ0aXN0LmlzX2VtcHR5KCkgPT4gdHJmKCJMYXN0OiB7fSDCtyB7fSIsICZbJmwudGl0bGUsICZsLmFydGlzdF0pLAogICAgICAgIFNvbWUobCkgaWYgIWwudGl0bGUuaXNfZW1wdHkoKSA9PiB0cmYoIkxhc3Q6IHt9IiwgJlsmbC50aXRsZV0pLAogICAgICAgIF8gPT4gdHIoIldoYXRldmVyIHlvdSBzdGFydCBzaG93cyB1cCBoZXJlIikuaW50bygpLAogICAgfQp9CgpmbiBhdChjeDogZjMyLCBjeTogZjMyLCByOiBmMzIsIHR1cm46IGYzMikgLT4gVmVjdG9yMiB7CiAgICBsZXQgYSA9IHR1cm4gKiBzdGQ6OmYzMjo6Y29uc3RzOjpUQVU7CiAgICBWZWN0b3IyIHsgeDogY3ggKyByICogYS5jb3MoKSwgeTogY3kgKyByICogYS5zaW4oKSB9Cn0KCmZuIGFyYyhjeDogZjMyLCBjeTogZjMyLCByOiBmMzIsIGZyb206IGYzMiwgdG86IGYzMikgLT4gVmVjPFZlY3RvcjI+IHsKICAgIGNvbnN0IFNURVBTOiB1c2l6ZSA9IDcyOwogICAgKDAuLj1TVEVQUykubWFwKHxpfCBhdChjeCwgY3ksIHIsIGZyb20gKyAodG8gLSBmcm9tKSAqIGkgYXMgZjMyIC8gU1RFUFMgYXMgZjMyKSkuY29sbGVjdCgpCn0KCi8vLyBBIHJlY29yZCwgaXRzIGxhYmVsIHRoZSBsYXN0IHRyYWNrJ3MgcGljdHVyZS4KZm4gZHJhd19yZWNvcmQocDogJm11dCBQYWludGVyLCBjeDogZjMyLCBjeTogZjMyLCBhcnQ6IE9wdGlvbjwmSUQyRDFCaXRtYXAxPikgewogICAgbGV0IHRoZW1lID0gcC50aGVtZS5jbG9uZSgpOwogICAgbGV0IGxpZ2h0ID0gfGE6IHU4fCBSZ2JhKHRoZW1lLnRleHQuMCwgdGhlbWUudGV4dC4xLCB0aGVtZS50ZXh0LjIsIGEpOwogICAgcC5jaXJjbGUoY3gsIGN5LCBESVNDX1IsIFZJTllMKTsKICAgIC8vIExpZ2h0IGZhbGxpbmcgYWNyb3NzIGl0LCBmcm9tIHR3byBzaWRlcy4KICAgIGZvciAoZnJvbSwgdG8sIGEpIGluIFsoMC42MCwgMC43MCwgMHgxMCksICgwLjYyLCAwLjY4LCAweDEwKSwgKDAuMTAsIDAuMjAsIDB4MEMpLCAoMC4xMiwgMC4xOCwgMHgwQyldIHsKICAgICAgICBsZXQgbXV0IHdlZGdlID0gYXJjKGN4LCBjeSwgRElTQ19SIC0gMS4wLCBmcm9tLCB0byk7CiAgICAgICAgd2VkZ2UucHVzaChWZWN0b3IyIHsgeDogY3gsIHk6IGN5IH0pOwogICAgICAgIHAuZmlsbF9wb2x5Z29uKCZ3ZWRnZSwgbGlnaHQoYSkpOwogICAgfQogICAgZm9yIGcgaW4gR1JPT1ZFUyB7CiAgICAgICAgcC5zdHJva2UoJmFyYyhjeCwgY3ksIERJU0NfUiAqIGcsIDAuMCwgMS4wKSwgMS4wLCBsaWdodCgweDEyKSk7CiAgICB9CiAgICBwLnN0cm9rZSgmYXJjKGN4LCBjeSwgRElTQ19SIC0gMC41LCAwLjAsIDEuMCksIDEuMCwgbGlnaHQoMHgyQSkpOwogICAgbGV0IGxhYmVsID0gUmVjdEYgeyB4OiBjeCAtIExBQkVMX1IsIHk6IGN5IC0gTEFCRUxfUiwgdzogMi4wICogTEFCRUxfUiwgaDogMi4wICogTEFCRUxfUiB9OwogICAgbWF0Y2ggYXJ0IHsKICAgICAgICBTb21lKGJtcCkgPT4gcC5pbWFnZShibXAsIGxhYmVsLCBMQUJFTF9SKSwKICAgICAgICBOb25lID0+IHsKICAgICAgICAgICAgcC5jaXJjbGUoY3gsIGN5LCBMQUJFTF9SLCB0aGVtZS5hY2NlbnQpOwogICAgICAgICAgICBwLnN0cm9rZSgmYXJjKGN4LCBjeSwgTEFCRUxfUiAqIDAuNjYsIDAuMCwgMS4wKSwgMS4wLCBSZ2JhKDAsIDAsIDAsIDB4MzgpKTsKICAgICAgICB9CiAgICB9CiAgICBwLmNpcmNsZShjeCwgY3ksIEhPTEVfUiwgVklOWUwpOwp9CgovLy8gVGhlIGFybSwgcHV0IGFzaWRlOiB0aGUgcmVjb3JkIGlzbid0IHBsYXlpbmcuCmZuIGRyYXdfYXJtKHA6ICZtdXQgUGFpbnRlciwgeDogZjMyLCBjeTogZjMyKSB7CiAgICBsZXQgdGhlbWUgPSBwLnRoZW1lLmNsb25lKCk7CiAgICBsZXQgbWV0YWwgPSBSZ2JhKHRoZW1lLnRleHQuMCwgdGhlbWUudGV4dC4xLCB0aGVtZS50ZXh0LjIsIDB4QjApOwogICAgbGV0ICh0b3AsIGJvdHRvbSkgPSAoY3kgLSBESVNDX1IgKyAxMi4wLCBjeSArIERJU0NfUiAtIDM0LjApOwogICAgcC5jaXJjbGUoeCwgdG9wLCA4LjAsIFJnYmEobWV0YWwuMCwgbWV0YWwuMSwgbWV0YWwuMiwgMHgzMCkpOwogICAgcC5zdHJva2UoJltWZWN0b3IyIHsgeCwgeTogdG9wIH0sIFZlY3RvcjIgeyB4LCB5OiBib3R0b20gfSwgVmVjdG9yMiB7IHg6IHggLSA1LjAsIHk6IGJvdHRvbSArIDE0LjAgfV0sIDIuNSwgbWV0YWwpOwogICAgcC5jaXJjbGUoeCwgdG9wLCAzLjUsIG1ldGFsKTsKICAgIHAuc3Ryb2tlKCZbVmVjdG9yMiB7IHg6IHggLSA1LjAsIHk6IGJvdHRvbSArIDE0LjAgfSwgVmVjdG9yMiB7IHg6IHggLSA4LjUsIHk6IGJvdHRvbSArIDI0LjAgfV0sIDYuMCwgbWV0YWwpOwp9CgpmbiBkcmF3X3BpbGxzKHA6ICZtdXQgUGFpbnRlciwgcjogUmVjdEYsIHBsYWNlczogJltQbGFjZV0sIGJyYW5kczogJm11dCBCcmFuZHMsIGhpdHM6ICZtdXQgVmVjPEhpdFJlZ2lvbj4pIHsKICAgIGxldCB0aGVtZSA9IHAudGhlbWUuY2xvbmUoKTsKICAgIGxldCBzdCA9IFRleHRTdHlsZSB7IHNpemU6IDEyLjUsIHdlaWdodDogNjAwLCBjb2xvcjogdGhlbWUudGV4dCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgbGV0IG11dCB4ID0gci54OwogICAgZm9yIChpLCBwbGFjZSkgaW4gcGxhY2VzLml0ZXIoKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgbGV0IGxhYmVsID0gcGxhY2UubmFtZS5hc19kZXJlZigpLm1hcCh8bnwgKG4sIHAudGV4dF93aWR0aChuLCAmc3QpLmNlaWwoKSArIDEuMCkpOwogICAgICAgIGxldCBwaWxsID0gUmVjdEYgeyB4LCB5OiByLnksIHc6IFBJTExfUEFEICogMi4wICsgUElMTF9JQ09OICsgbGFiZWwubWFwX29yKDAuMCwgfChfLCB3KXwgdyArIDcuMCksIGg6IFBJTExfSCB9OwogICAgICAgIGlmIHBpbGwueCArIHBpbGwudyA+IHIueCArIHIudyB7CiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KICAgICAgICBwLnJvdW5kX3JlY3QocGlsbCwgUElMTF9IIC8gMi4wLCBSZ2JhKHRoZW1lLnRleHQuMCwgdGhlbWUudGV4dC4xLCB0aGVtZS50ZXh0LjIsIFBJTExfQUxQSEEpKTsKICAgICAgICBsZXQgaWNvbiA9IFJlY3RGIHsgeDogeCArIFBJTExfUEFELCB5OiByLnkgKyAoUElMTF9IIC0gUElMTF9JQ09OKSAvIDIuMCwgdzogUElMTF9JQ09OLCBoOiBQSUxMX0lDT04gfTsKICAgICAgICBtYXRjaCAoJnBsYWNlLmljb24sIGxvZ28oJnBsYWNlLnRhcmdldCkpIHsKICAgICAgICAgICAgKFNvbWUoYm1wKSwgXykgPT4gcC5zY2FsZWRfaW1hZ2UoYm1wLCBpY29uKSwKICAgICAgICAgICAgKE5vbmUsIFNvbWUoYikpID0+IGJyYW5kcy5kcmF3KHAsIGIsIGljb24pLAogICAgICAgICAgICAoTm9uZSwgTm9uZSkgPT4gcC5pY29uKEdMWVBIX0FQUCwgaWNvbiwgMTMuMCwgdGhlbWUuc3VidGV4dCksCiAgICAgICAgfQogICAgICAgIGlmIGxldCBTb21lKChuYW1lLCB3KSkgPSBsYWJlbCB7CiAgICAgICAgICAgIHAudGV4dChuYW1lLCBSZWN0RiB7IHg6IGljb24ueCArIFBJTExfSUNPTiArIDcuMCwgdywgLi5waWxsIH0sICZzdCk7CiAgICAgICAgfQogICAgICAgIGhpdHMucHVzaChIaXRSZWdpb24geyByZWN0OiBwaWxsLCBhY3Rpb246IEFjdGlvbjo6TGlzdGVuKGkpLCBkcmFnOiBmYWxzZSB9KTsKICAgICAgICB4ICs9IHBpbGwudyArIFBJTExfR0FQOwogICAgfQp9CgpwdWIgZm4gZHJhdyhwOiAmbXV0IFBhaW50ZXIsIGFyZWE6IFJlY3RGLCBsYXN0OiBPcHRpb248Jkxhc3Q+LCBwbGFjZXM6ICZbUGxhY2VdLCBicmFuZHM6ICZtdXQgQnJhbmRzLCBoaXRzOiAmbXV0IFZlYzxIaXRSZWdpb24+KSB7CiAgICBsZXQgdGhlbWUgPSBwLnRoZW1lLmNsb25lKCk7CiAgICBsZXQgKGN4LCBjeSkgPSAoKGFyZWEueCArIDguMCArIERJU0NfUikucm91bmQoKSwgKGFyZWEueSArIGFyZWEuaCAvIDIuMCkucm91bmQoKSk7CiAgICBkcmF3X3JlY29yZChwLCBjeCwgY3ksIGxhc3QuYW5kX3RoZW4ofGx8IGwuYXJ0LmFzX3JlZigpKSk7CiAgICBkcmF3X2FybShwLCBjeCArIEFSTV9YLCBjeSk7CiAgICBsZXQgeCA9IGN4ICsgQVJNX1ggKyBURVhUX0dBUDsKICAgIGxldCB0ZXh0ID0gUmVjdEYgeyB4LCB5OiBjeSwgdzogYXJlYS54ICsgYXJlYS53IC0geCwgaDogMC4wIH07CiAgICBsZXQgdGl0bGUgPSBUZXh0U3R5bGUgeyBzaXplOiAyMC4wLCB3ZWlnaHQ6IDcwMCwgY29sb3I6IHRoZW1lLnRleHQsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIHAudGV4dCh0cigiTm90aGluZyBwbGF5aW5nIiksIFJlY3RGIHsgeTogY3kgLSA1Mi4wLCBoOiAyOC4wLCAuLnRleHQgfSwgJnRpdGxlKTsKICAgIGxldCBzdWIgPSBUZXh0U3R5bGUgeyBzaXplOiAxMi41LCBjb2xvcjogdGhlbWUuc3VidGV4dCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgcC50ZXh0KCZzZWNvbmRfbGluZShsYXN0KSwgUmVjdEYgeyB5OiBjeSAtIDIzLjAsIGg6IDE4LjAsIC4udGV4dCB9LCAmc3ViKTsKICAgIGRyYXdfcGlsbHMocCwgUmVjdEYgeyB5OiBjeSArIDEzLjAsIGg6IFBJTExfSCwgLi50ZXh0IH0sIHBsYWNlcywgYnJhbmRzLCBoaXRzKTsKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gb25lX2luc3RhbGxlZF9hcHBfdGhlbl93ZWJzaXRlcygpIHsKICAgICAgICBsZXQgbmFtZXMgPSB8dGhlcmU6IGZuKCZzdHIpIC0+IGJvb2wsIHBsYXllcjogJnN0cnwgY2hvb3NlKHRoZXJlLCBwbGF5ZXIsICZbXSkuaW50b19pdGVyKCkubWFwKHxwfCBwLjApLmNvbGxlY3Q6OjxWZWM8Xz4+KCk7CiAgICAgICAgYXNzZXJ0X2VxIShuYW1lcyh8X3wgdHJ1ZSwgIiIpLCBbIlNwb3RpZnkiLCAiWW91VHViZSBNdXNpYyIsICJZb3VUdWJlIl0pOwogICAgICAgIGFzc2VydF9lcSEobmFtZXMofHR8IHQuY29udGFpbnMoIlp1bmUiKSwgIiIpLCBbIk1lZGlhIFBsYXllciIsICJZb3VUdWJlIE11c2ljIiwgIllvdVR1YmUiXSk7CiAgICAgICAgYXNzZXJ0X2VxIShuYW1lcyh8X3wgZmFsc2UsICIiKSwgWyJZb3VUdWJlIE11c2ljIiwgIllvdVR1YmUiXSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2ZvbGxvd2VkX3BsYXllcl90YWtlc190aGVfYXBwX3Nsb3QoKSB7CiAgICAgICAgbGV0IG5hbWVzID0gfHRoZXJlOiBmbigmc3RyKSAtPiBib29sLCBwbGF5ZXI6ICZzdHJ8IGNob29zZSh0aGVyZSwgcGxheWVyLCAmW10pLmludG9faXRlcigpLm1hcCh8cHwgcC4wKS5jb2xsZWN0Ojo8VmVjPF8+PigpOwogICAgICAgIGxldCB6dW5lID0gIk1pY3Jvc29mdC5adW5lTXVzaWNfOHdla3liM2Q4YmJ3ZSFNaWNyb3NvZnQuWnVuZU11c2ljIjsKICAgICAgICBhc3NlcnRfZXEhKG5hbWVzKHxffCB0cnVlLCB6dW5lKSwgWyJNZWRpYSBQbGF5ZXIiLCAiWW91VHViZSBNdXNpYyIsICJZb3VUdWJlIl0pOwogICAgICAgIC8vIE9uZSB0aGF0IFdpbmRvd3MgZG9lc24ndCBrbm93IGlzIGxlZnQgb3V0OyB0aGUgdXN1YWwgYXBwIHRha2VzIGl0cyBwbGFjZS4KICAgICAgICBhc3NlcnRfZXEhKG5hbWVzKHx0fCB0LmNvbnRhaW5zKCJadW5lIiksICJHb25lLkFwcCFYIiksIFsiTWVkaWEgUGxheWVyIiwgIllvdVR1YmUgTXVzaWMiLCAiWW91VHViZSJdKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3BsYXllcl9uYW1lZF9ieV9pdHNfZXhlX2lzX2ZvdW5kX3Rocm91Z2hfaXRzX3BpbigpIHsKICAgICAgICBsZXQgZXhlID0gciJDOlxBcHBzXHl0bS1yc1x5dG0tcnMuZXhlIi50b19zdHJpbmcoKTsKICAgICAgICBsZXQgcGluID0gW2V4ZS5jbG9uZSgpXTsKICAgICAgICAvLyBObyBBcHBsaWNhdGlvbnMgZm9sZGVyIGVudHJ5IGZvciBpdCwgYnV0IHRoZSBwaW4gb3BlbnMgaXQuCiAgICAgICAgbGV0IG5hbWVzOiBWZWM8U3RyaW5nPiA9IGNob29zZSh8dHwgdCA9PSBleGUsICJ5dG0tcnMuZXhlIiwgJnBpbikuaW50b19pdGVyKCkubWFwKHxwfCBwLjApLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnRfZXEhKG5hbWVzLCBbIll0bS1ycyIsICJZb3VUdWJlIE11c2ljIiwgIllvdVR1YmUiXSk7CiAgICAgICAgLy8gV2l0aG91dCB0aGF0IHBpbiwgdGhlIHVzdWFsIGFwcCBpcyBvZmZlcmVkIGluc3RlYWQuCiAgICAgICAgbGV0IGZpcnN0ID0gY2hvb3NlKHx0fCB0ID09IGV4ZSwgInl0bS1ycy5leGUiLCAmW10pLmludG9faXRlcigpLm5leHQoKS5tYXAofHB8IHAuMCk7CiAgICAgICAgYXNzZXJ0X2VxIShmaXJzdC5hc19kZXJlZigpLCBTb21lKCJZb3VUdWJlIE11c2ljIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHNheXNfd2hhdF9wbGF5ZWRfbGFzdCgpIHsKICAgICAgICBsZXQgbGFzdCA9IHx0aXRsZTogJnN0ciwgYXJ0aXN0OiAmc3RyfCBMYXN0IHsgdGl0bGU6IHRpdGxlLmludG8oKSwgYXJ0aXN0OiBhcnRpc3QuaW50bygpLCBhcnQ6IE5vbmUgfTsKICAgICAgICBhc3NlcnRfZXEhKHNlY29uZF9saW5lKFNvbWUoJmxhc3QoIlNvbmciLCAiQmFuZCIpKSksICJMYXN0OiBTb25nIMK3IEJhbmQiKTsKICAgICAgICBhc3NlcnRfZXEhKHNlY29uZF9saW5lKFNvbWUoJmxhc3QoIlZpZGVvIiwgIiIpKSksICJMYXN0OiBWaWRlbyIpOwogICAgICAgIGFzc2VydF9lcSEoc2Vjb25kX2xpbmUoTm9uZSksICJXaGF0ZXZlciB5b3Ugc3RhcnQgc2hvd3MgdXAgaGVyZSIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfYnV0dG9uX3dpdGhvdXRfYV9uYW1lX2lzX29ubHlfaXRzX2ljb24oKSB7CiAgICAgICAgbGV0IHBsYWNlcyA9IHZlYyFbCiAgICAgICAgICAgIFBsYWNlIHsgbmFtZTogU29tZSgiWW91VHViZSBNdXNpYyIuaW50bygpKSwgdGFyZ2V0OiBZT1VUVUJFX01VU0lDLmludG8oKSwgaWNvbjogTm9uZSB9LAogICAgICAgICAgICBQbGFjZSB7IG5hbWU6IE5vbmUsIHRhcmdldDogWU9VVFVCRS5pbnRvKCksIGljb246IE5vbmUgfSwKICAgICAgICBdOwogICAgICAgIGxldCBtdXQgaGl0cyA9IFZlYzo6bmV3KCk7CiAgICAgICAgY3JhdGU6OnVpOjpwYWludGVyOjpzaG90Ojp0YWtlKCJtdXNpYy1waWxscyIsIDUyOCwgUElMTF9IIGFzIHUzMiwgfHB8IHsKICAgICAgICAgICAgZHJhd19waWxscyhwLCBSZWN0RiB7IHg6IDAuMCwgeTogMC4wLCB3OiA1MjguMCwgaDogUElMTF9IIH0sICZwbGFjZXMsICZtdXQgQnJhbmRzOjpkZWZhdWx0KCksICZtdXQgaGl0cykKICAgICAgICB9KTsKICAgICAgICBhc3NlcnRfZXEhKGhpdHNbMV0ucmVjdC53LCBQSUxMX1BBRCAqIDIuMCArIFBJTExfSUNPTik7CiAgICAgICAgYXNzZXJ0IShoaXRzWzBdLnJlY3QudyA+IGhpdHNbMV0ucmVjdC53KTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBldmVyeV9wbGFjZV9jYW5fYmVfY2xpY2tlZCgpIHsKICAgICAgICBsZXQgcGxhY2VzOiBWZWM8UGxhY2U+ID0gY2hvb3NlKHxffCB0cnVlLCAiIiwgJltdKS5pbnRvX2l0ZXIoKS5tYXAofChuYW1lLCB0YXJnZXQpfCBQbGFjZSB7IG5hbWU6IFNvbWUobmFtZSksIHRhcmdldCwgaWNvbjogTm9uZSB9KS5jb2xsZWN0KCk7CiAgICAgICAgbGV0IG11dCBoaXRzID0gVmVjOjpuZXcoKTsKICAgICAgICBjcmF0ZTo6dWk6OnBhaW50ZXI6OnNob3Q6OnRha2UoIm11c2ljLWVtcHR5IiwgNTI4LCAyMDIsIHxwfCBkcmF3KHAsIFJlY3RGIHsgeDogMC4wLCB5OiAwLjAsIHc6IDUyOC4wLCBoOiAyMDIuMCB9LCBOb25lLCAmcGxhY2VzLCAmbXV0IEJyYW5kczo6ZGVmYXVsdCgpLCAmbXV0IGhpdHMpKTsKICAgICAgICBhc3NlcnRfZXEhKGhpdHMuaXRlcigpLm1hcCh8aHwgaC5hY3Rpb24uY2xvbmUoKSkuY29sbGVjdDo6PFZlYzxfPj4oKSwgW0FjdGlvbjo6TGlzdGVuKDApLCBBY3Rpb246Okxpc3RlbigxKSwgQWN0aW9uOjpMaXN0ZW4oMildKTsKICAgIH0KfQo=
+//! The Music tab while nothing plays: a record at rest, what played last,
+//! and where to start something.
+
+use crate::i18n::{tr, trf};
+use windows::Foundation::Numerics::Vector2;
+use windows::Win32::Graphics::Direct2D::ID2D1Bitmap1;
+
+use crate::config::Rgba;
+use crate::layout::RectF;
+use crate::music::panel::app_name;
+use crate::render::device::RenderDevice;
+use crate::taskbar::icons::{opens, shell_icon};
+use crate::taskbar::pins;
+use crate::ui::brand::{Brand, Brands};
+use crate::ui::hit::{Action, HitRegion};
+use crate::ui::painter::{Painter, TextStyle};
+
+const DISC_R: f32 = 73.0;
+const LABEL_R: f32 = 27.0;
+const HOLE_R: f32 = 3.5;
+/// Grooves, as parts of the record's radius.
+const GROOVES: [f32; 6] = [0.46, 0.55, 0.64, 0.73, 0.83, 0.93];
+const VINYL: Rgba = Rgba(0x10, 0x10, 0x13, 0xF2);
+/// From the record's middle to the arm beside it.
+const ARM_X: f32 = DISC_R + 17.0;
+const TEXT_GAP: f32 = 22.0;
+
+const PILL_H: f32 = 32.0;
+const PILL_PAD: f32 = 11.0;
+const PILL_ICON: f32 = 16.0;
+const PILL_GAP: f32 = 8.0;
+const PILL_ALPHA: u8 = 0x1C;
+const PILLS: usize = 3;
+const ICON_PX: i32 = 32;
+const GLYPH_APP: char = '\u{E8D6}';
+
+/// Music apps, by the names Windows gives them.
+const APPS: [(&str, &str); 4] = [
+    ("Spotify", r"shell:AppsFolder\SpotifyAB.SpotifyMusic_zpdnekdrzrea0!Spotify"),
+    ("Spotify", r"shell:AppsFolder\Spotify"),
+    ("Apple Music", r"shell:AppsFolder\AppleInc.AppleMusicWin_nzyj5cx40ttqa!App"),
+    ("Media Player", r"shell:AppsFolder\Microsoft.ZuneMusic_8wekyb3d8bbwe!Microsoft.ZuneMusic"),
+];
+const YOUTUBE_MUSIC: &str = "https://music.youtube.com/";
+const YOUTUBE: &str = "https://www.youtube.com/";
+const SITES: [(&str, &str); 2] = [("YouTube Music", YOUTUBE_MUSIC), ("YouTube", YOUTUBE)];
+const APPS_FOLDER: &str = "shell:AppsFolder\\";
+
+/// Somewhere to start something.
+pub struct Place {
+    name: Option<String>,
+    pub target: String,
+    icon: Option<ID2D1Bitmap1>,
+}
+
+/// What the followed player's button opens: its Applications folder entry,
+/// or a pinned shortcut for the same program. A player named only by its exe
+/// (ytm-rs.exe) has no entry there; its pin does.
+fn player_target(player: &str, pinned: &[String], there: impl Fn(&str) -> bool) -> Option<String> {
+    if player.is_empty() {
+        return None;
+    }
+    let app = format!("{APPS_FOLDER}{player}");
+    if there(&app) {
+        return Some(app);
+    }
+    if there(player) {
+        return Some(player.to_string());
+    }
+    pinned.iter().find(|e| same_program(e, player) && there(e)).cloned()
+}
+
+/// Whether a pin opens the program `player` names, by app id or exe name.
+fn same_program(entry: &str, player: &str) -> bool {
+    let k = pins::keys_for(entry);
+    let name = |p: &str| std::path::Path::new(p).file_name().map(|n| n.to_string_lossy().to_lowercase());
+    k.aumid.as_deref().is_some_and(|a| a.eq_ignore_ascii_case(player))
+        || match (k.exe.as_deref().and_then(name), name(player)) {
+            (Some(a), Some(b)) => a == b,
+            _ => false,
+        }
+}
+
+/// What to offer: the player the island follows (or one music app that is on
+/// this PC), then websites, which work on every PC.
+fn choose(there: impl Fn(&str) -> bool, player: &str, pinned: &[String]) -> Vec<(String, String)> {
+    let followed = player_target(player, pinned, &there).map(|t| (app_name(player), t));
+    let app = followed.or_else(|| APPS.into_iter().find(|(_, t)| there(t)).map(|(n, t)| (n.to_string(), t.to_string())));
+    app.into_iter().chain(SITES.iter().map(|(n, t)| (n.to_string(), t.to_string()))).take(PILLS).collect()
+}
+
+pub fn places(dev: &RenderDevice, player: &str, pinned: &[String], icons_only: bool) -> Vec<Place> {
+    choose(opens, player, pinned)
+        .into_iter()
+        .map(|(name, target)| Place {
+            icon: if logo(&target).is_some() { None } else { shell_icon(dev, &target, ICON_PX).ok() },
+            name: (!icons_only).then_some(name),
+            target,
+        })
+        .collect()
+}
+
+/// A website's logo; apps bring their own icon.
+fn logo(target: &str) -> Option<Brand> {
+    match target {
+        YOUTUBE_MUSIC => Some(Brand::YouTubeMusic),
+        YOUTUBE => Some(Brand::YouTube),
+        _ => None,
+    }
+}
+
+/// What played last, until the app is closed.
+#[derive(Clone)]
+pub struct Last {
+    pub title: String,
+    pub artist: String,
+    pub art: Option<ID2D1Bitmap1>,
+}
+
+fn second_line(last: Option<&Last>) -> String {
+    match last {
+        Some(l) if !l.title.is_empty() && !l.artist.is_empty() => trf("Last: {} · {}", &[&l.title, &l.artist]),
+        Some(l) if !l.title.is_empty() => trf("Last: {}", &[&l.title]),
+        _ => tr("Whatever you start shows up here").into(),
+    }
+}
+
+fn at(cx: f32, cy: f32, r: f32, turn: f32) -> Vector2 {
+    let a = turn * std::f32::consts::TAU;
+    Vector2 { x: cx + r * a.cos(), y: cy + r * a.sin() }
+}
+
+fn arc(cx: f32, cy: f32, r: f32, from: f32, to: f32) -> Vec<Vector2> {
+    const STEPS: usize = 72;
+    (0..=STEPS).map(|i| at(cx, cy, r, from + (to - from) * i as f32 / STEPS as f32)).collect()
+}
+
+/// A record, its label the last track's picture.
+fn draw_record(p: &mut Painter, cx: f32, cy: f32, art: Option<&ID2D1Bitmap1>) {
+    let theme = p.theme.clone();
+    let light = |a: u8| Rgba(theme.text.0, theme.text.1, theme.text.2, a);
+    p.circle(cx, cy, DISC_R, VINYL);
+    // Light falling across it, from two sides.
+    for (from, to, a) in [(0.60, 0.70, 0x10), (0.62, 0.68, 0x10), (0.10, 0.20, 0x0C), (0.12, 0.18, 0x0C)] {
+        let mut wedge = arc(cx, cy, DISC_R - 1.0, from, to);
+        wedge.push(Vector2 { x: cx, y: cy });
+        p.fill_polygon(&wedge, light(a));
+    }
+    for g in GROOVES {
+        p.stroke(&arc(cx, cy, DISC_R * g, 0.0, 1.0), 1.0, light(0x12));
+    }
+    p.stroke(&arc(cx, cy, DISC_R - 0.5, 0.0, 1.0), 1.0, light(0x2A));
+    let label = RectF { x: cx - LABEL_R, y: cy - LABEL_R, w: 2.0 * LABEL_R, h: 2.0 * LABEL_R };
+    match art {
+        Some(bmp) => p.image(bmp, label, LABEL_R),
+        None => {
+            p.circle(cx, cy, LABEL_R, theme.accent);
+            p.stroke(&arc(cx, cy, LABEL_R * 0.66, 0.0, 1.0), 1.0, Rgba(0, 0, 0, 0x38));
+        }
+    }
+    p.circle(cx, cy, HOLE_R, VINYL);
+}
+
+/// The arm, put aside: the record isn't playing.
+fn draw_arm(p: &mut Painter, x: f32, cy: f32) {
+    let theme = p.theme.clone();
+    let metal = Rgba(theme.text.0, theme.text.1, theme.text.2, 0xB0);
+    let (top, bottom) = (cy - DISC_R + 12.0, cy + DISC_R - 34.0);
+    p.circle(x, top, 8.0, Rgba(metal.0, metal.1, metal.2, 0x30));
+    p.stroke(&[Vector2 { x, y: top }, Vector2 { x, y: bottom }, Vector2 { x: x - 5.0, y: bottom + 14.0 }], 2.5, metal);
+    p.circle(x, top, 3.5, metal);
+    p.stroke(&[Vector2 { x: x - 5.0, y: bottom + 14.0 }, Vector2 { x: x - 8.5, y: bottom + 24.0 }], 6.0, metal);
+}
+
+fn draw_pills(p: &mut Painter, r: RectF, places: &[Place], brands: &mut Brands, hits: &mut Vec<HitRegion>) {
+    let theme = p.theme.clone();
+    let st = TextStyle { size: 12.5, weight: 600, color: theme.text, ..TextStyle::default() };
+    let mut x = r.x;
+    for (i, place) in places.iter().enumerate() {
+        let label = place.name.as_deref().map(|n| (n, p.text_width(n, &st).ceil() + 1.0));
+        let pill = RectF { x, y: r.y, w: PILL_PAD * 2.0 + PILL_ICON + label.map_or(0.0, |(_, w)| w + 7.0), h: PILL_H };
+        if pill.x + pill.w > r.x + r.w {
+            break;
+        }
+        p.round_rect(pill, PILL_H / 2.0, Rgba(theme.text.0, theme.text.1, theme.text.2, PILL_ALPHA));
+        let icon = RectF { x: x + PILL_PAD, y: r.y + (PILL_H - PILL_ICON) / 2.0, w: PILL_ICON, h: PILL_ICON };
+        match (&place.icon, logo(&place.target)) {
+            (Some(bmp), _) => p.scaled_image(bmp, icon),
+            (None, Some(b)) => brands.draw(p, b, icon),
+            (None, None) => p.icon(GLYPH_APP, icon, 13.0, theme.subtext),
+        }
+        if let Some((name, w)) = label {
+            p.text(name, RectF { x: icon.x + PILL_ICON + 7.0, w, ..pill }, &st);
+        }
+        hits.push(HitRegion { rect: pill, action: Action::Listen(i), drag: false });
+        x += pill.w + PILL_GAP;
+    }
+}
+
+pub fn draw(p: &mut Painter, area: RectF, last: Option<&Last>, places: &[Place], brands: &mut Brands, hits: &mut Vec<HitRegion>) {
+    let theme = p.theme.clone();
+    let (cx, cy) = ((area.x + 8.0 + DISC_R).round(), (area.y + area.h / 2.0).round());
+    draw_record(p, cx, cy, last.and_then(|l| l.art.as_ref()));
+    draw_arm(p, cx + ARM_X, cy);
+    let x = cx + ARM_X + TEXT_GAP;
+    let text = RectF { x, y: cy, w: area.x + area.w - x, h: 0.0 };
+    let title = TextStyle { size: 20.0, weight: 700, color: theme.text, ..TextStyle::default() };
+    p.text(tr("Nothing playing"), RectF { y: cy - 52.0, h: 28.0, ..text }, &title);
+    let sub = TextStyle { size: 12.5, color: theme.subtext, ..TextStyle::default() };
+    p.text(&second_line(last), RectF { y: cy - 23.0, h: 18.0, ..text }, &sub);
+    draw_pills(p, RectF { y: cy + 13.0, h: PILL_H, ..text }, places, brands, hits);
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn one_installed_app_then_websites() {
+        let names = |there: fn(&str) -> bool, player: &str| choose(there, player, &[]).into_iter().map(|p| p.0).collect::<Vec<_>>();
+        assert_eq!(names(|_| true, ""), ["Spotify", "YouTube Music", "YouTube"]);
+        assert_eq!(names(|t| t.contains("Zune"), ""), ["Media Player", "YouTube Music", "YouTube"]);
+        assert_eq!(names(|_| false, ""), ["YouTube Music", "YouTube"]);
+    }
+
+    #[test]
+    fn the_followed_player_takes_the_app_slot() {
+        let names = |there: fn(&str) -> bool, player: &str| choose(there, player, &[]).into_iter().map(|p| p.0).collect::<Vec<_>>();
+        let zune = "Microsoft.ZuneMusic_8wekyb3d8bbwe!Microsoft.ZuneMusic";
+        assert_eq!(names(|_| true, zune), ["Media Player", "YouTube Music", "YouTube"]);
+        // One that Windows doesn't know is left out; the usual app takes its place.
+        assert_eq!(names(|t| t.contains("Zune"), "Gone.App!X"), ["Media Player", "YouTube Music", "YouTube"]);
+    }
+
+    #[test]
+    fn a_player_named_by_its_exe_is_found_through_its_pin() {
+        let exe = r"C:\Apps\ytm-rs\ytm-rs.exe".to_string();
+        let pin = [exe.clone()];
+        // No Applications folder entry for it, but the pin opens it.
+        let names: Vec<String> = choose(|t| t == exe, "ytm-rs.exe", &pin).into_iter().map(|p| p.0).collect();
+        assert_eq!(names, ["Ytm-rs", "YouTube Music", "YouTube"]);
+        // Without that pin, the usual app is offered instead.
+        let first = choose(|t| t == exe, "ytm-rs.exe", &[]).into_iter().next().map(|p| p.0);
+        assert_eq!(first.as_deref(), Some("YouTube Music"));
+    }
+
+    #[test]
+    fn says_what_played_last() {
+        let last = |title: &str, artist: &str| Last { title: title.into(), artist: artist.into(), art: None };
+        assert_eq!(second_line(Some(&last("Song", "Band"))), "Last: Song · Band");
+        assert_eq!(second_line(Some(&last("Video", ""))), "Last: Video");
+        assert_eq!(second_line(None), "Whatever you start shows up here");
+    }
+
+    #[test]
+    fn a_button_without_a_name_is_only_its_icon() {
+        let places = vec![
+            Place { name: Some("YouTube Music".into()), target: YOUTUBE_MUSIC.into(), icon: None },
+            Place { name: None, target: YOUTUBE.into(), icon: None },
+        ];
+        let mut hits = Vec::new();
+        crate::ui::painter::shot::take("music-pills", 528, PILL_H as u32, |p| {
+            draw_pills(p, RectF { x: 0.0, y: 0.0, w: 528.0, h: PILL_H }, &places, &mut Brands::default(), &mut hits)
+        });
+        assert_eq!(hits[1].rect.w, PILL_PAD * 2.0 + PILL_ICON);
+        assert!(hits[0].rect.w > hits[1].rect.w);
+    }
+
+    #[test]
+    fn every_place_can_be_clicked() {
+        let places: Vec<Place> = choose(|_| true, "", &[]).into_iter().map(|(name, target)| Place { name: Some(name), target, icon: None }).collect();
+        let mut hits = Vec::new();
+        crate::ui::painter::shot::take("music-empty", 528, 202, |p| draw(p, RectF { x: 0.0, y: 0.0, w: 528.0, h: 202.0 }, None, &places, &mut Brands::default(), &mut hits));
+        assert_eq!(hits.iter().map(|h| h.action.clone()).collect::<Vec<_>>(), [Action::Listen(0), Action::Listen(1), Action::Listen(2)]);
+    }
+}

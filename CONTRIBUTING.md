@@ -1,1 +1,66 @@
-IyBDb250cmlidXRpbmcgdG8gUGl4ZWxQZXJjaAoKVGhhbmtzIGZvciB3YW50aW5nIHRvIGhlbHAhIEJ1ZyByZXBvcnRzLCBpZGVhcywgdHJhbnNsYXRpb25zIGFuZCBjb2RlIGFyZSBhbGwKd2VsY29tZS4KCiMjIEJlZm9yZSB5b3Ugc3RhcnQKCi0gKipGb3VuZCBhIGJ1Zz8qKiBbT3BlbiBhbiBpc3N1ZV0oaHR0cHM6Ly9naXRodWIuY29tL1JvdmVyMTIxOC9QaXhlbFBlcmNoL2lzc3Vlcy9uZXcvY2hvb3NlKQogIHdpdGggd2hhdCB5b3UgZGlkLCB3aGF0IGhhcHBlbmVkLCBhbmQgeW91ciBQaXhlbFBlcmNoIGFuZCBXaW5kb3dzIHZlcnNpb25zLgotICoqSGF2ZSBhbiBpZGVhIG9yIGEgcXVlc3Rpb24/KiogU3RhcnQgYQogIFtkaXNjdXNzaW9uXShodHRwczovL2dpdGh1Yi5jb20vUm92ZXIxMjE4L1BpeGVsUGVyY2gvZGlzY3Vzc2lvbnMpIGZpcnN0LgotICoqV2FudCB0byBjaGFuZ2Ugc29tZXRoaW5nIGJpZz8qKiBPcGVuIGFuIGlzc3VlIG9yIGEgZGlzY3Vzc2lvbiBiZWZvcmUgeW91CiAgd3JpdGUgdGhlIGNvZGUsIHNvIHdlIGNhbiBhZ3JlZSBvbiB0aGUgaWRlYSBmaXJzdC4gUGl4ZWxQZXJjaCB0cmllcyB0byBzdGF5CiAgc21hbGwgYW5kIGZhc3QsIGFuZCBmZWF0dXJlcyB0aGF0IGJyZWFrIHdoZW5ldmVyIFdpbmRvd3MgdXBkYXRlcyBhcmUKICB1bmxpa2VseSB0byBiZSB0YWtlbi4KLSAqKkZvdW5kIGEgc2VjdXJpdHkgcHJvYmxlbT8qKiBEb24ndCBvcGVuIGFuIGlzc3VlOyBzZWUgW1NFQ1VSSVRZLm1kXShTRUNVUklUWS5tZCkuCgojIyBCdWlsZGluZwoKWW91IG5lZWQgV2luZG93cyAxMSwgW1J1c3RdKGh0dHBzOi8vcnVzdHVwLnJzKSBhbmQgdGhlIFZpc3VhbCBTdHVkaW8gQysrIGJ1aWxkCnRvb2xzLgoKYGBgcG93ZXJzaGVsbApnaXQgY2xvbmUgaHR0cHM6Ly9naXRodWIuY29tL1JvdmVyMTIxOC9QaXhlbFBlcmNoCmNkIFBpeGVsUGVyY2gKY2FyZ28gdGVzdApjYXJnbyBidWlsZCAtLXJlbGVhc2UKYGBgCgpgdGFyZ2V0XHJlbGVhc2VccGl4ZWxwZXJjaC5leGVgIGlzIHRoZSBhcHAuIEhvdyB0aGUgY29kZSBpcyBwdXQgdG9nZXRoZXIgaXMgaW4KW0NMQVVERS5tZF0oQ0xBVURFLm1kKSwgd3JpdHRlbiBmb3IgcGVvcGxlIGFzIHdlbGwgYXMgZm9yIGNvZGluZyBhZ2VudHMuCgojIyBNYWtpbmcgYSBjaGFuZ2UKCi0gS2VlcCBlYWNoIHB1bGwgcmVxdWVzdCB0byBvbmUgZml4IG9yIG9uZSBmZWF0dXJlLgotIGBjYXJnbyB0ZXN0YCBtdXN0IHBhc3MuIEFkZCB0ZXN0cyBmb3Igd2hhdCB5b3UgY2hhbmdlOiB3b3JrIG91dCBwb3NpdGlvbnMKICBhbmQgZGVjaXNpb25zIGluIHBsYWluIGZ1bmN0aW9ucyBhbmQgdGVzdCB0aG9zZS4KLSBLZWVwIHRoZSBzdHlsZSBvZiB0aGUgY29kZSBhcm91bmQgeW91LiBDb21tZW50cyBhcmUgc2hvcnQsIHBsYWluIEVuZ2xpc2gKICB0aGF0IHNheXMgKndoeSouCi0gU29tZSBmaWxlcyBoYXZlIENSTEYgbGluZSBlbmRpbmdzIGFuZCBzb21lIExGLiBLZWVwIHdoYXQgdGhlIGZpbGUgaGFzLCBhbmQKICBkb24ndCByZWZvcm1hdCB3aG9sZSBmaWxlcy4KLSBDb21taXQgbWVzc2FnZXMgc3RhcnQgd2l0aCBgZmVhdDpgLCBgZml4OmAsIGBkb2NzOmAsIGB0ZXN0OmAsIGBjaG9yZTpgIG9yCiAgYHJlZmFjdG9yOmAuCi0gQ29tbWl0IG1lc3NhZ2VzIGRvbid0IG5hbWUgQUkgdG9vbHMgYXMgY28tYXV0aG9ycy4gSWYgeW91ciB0b29sIGFkZHMgYQogIGBDby1BdXRob3JlZC1CeWAgbGluZSBmb3IgaXRzZWxmLCByZW1vdmUgaXQgYmVmb3JlIHlvdSBwdXNoLgotIE5ldmVyIHB1dCBhbnl0aGluZyBmcm9tIHlvdXIgb3duIFBDIChuYW1lcywgZmlsZXMsIFdpLUZpIG5ldHdvcmtzLCB3aW5kb3cKICB0aXRsZXMpIGludG8gc2NyZWVuc2hvdHMsIHRlc3RzIG9yIGxvZ3MuCgojIyBUcmFuc2xhdGlvbnMKClRoZSB3b3JkcyBQaXhlbFBlcmNoIHNob3dzIGFyZSBpbiBgc3JjXGkxOG5cbGFuZ2AsIG9uZSBmaWxlIHBlciBsYW5ndWFnZS4gRWFjaApsaW5lIGlzIHRoZSBFbmdsaXNoIHRleHQsIGEgVGFiLCBhbmQgdGhlIHRyYW5zbGF0aW9uLiBXaGVuZXZlciB5b3UgYWRkIG9yIGNoYW5nZQpFbmdsaXNoIHRleHQgaW4gdGhlIGNvZGUsIGFkZCBhIGxpbmUgdG8gZXZlcnkgbGFuZ3VhZ2UgZmlsZSwgdGhlbiB1cGRhdGUgdGhlCmxpc3Qgb2YgdGV4dHM6CgpgYGBwb3dlcnNoZWxsCiRlbnY6TlBfV1JJVEVfS0VZUyA9ICIxIjsgY2FyZ28gdGVzdCBrZXlzX3R4dApgYGAKClRvIGZpeCBhIHRyYW5zbGF0aW9uLCBjaGFuZ2UgdGhlIHRleHQgYWZ0ZXIgdGhlIFRhYi4gSWYgeW91IHNwZWFrIGEgbGFuZ3VhZ2UKUGl4ZWxQZXJjaCBkb2Vzbid0IGhhdmUgeWV0LCBvcGVuIGFuIGlzc3VlIGFuZCB3ZSdsbCB3b3JrIGl0IG91dCB0b2dldGhlci4KCiMjIENvZGUgb2YgY29uZHVjdAoKUGxlYXNlIGJlIGtpbmQgYW5kIHBhdGllbnQgd2l0aCBldmVyeW9uZSBoZXJlLiBTZWUKW0NPREVfT0ZfQ09ORFVDVC5tZF0oQ09ERV9PRl9DT05EVUNULm1kKS4K
+# Contributing to PixelPerch
+
+Thanks for wanting to help! Bug reports, ideas, translations and code are all
+welcome.
+
+## Before you start
+
+- **Found a bug?** [Open an issue](https://github.com/Rover1218/PixelPerch/issues/new/choose)
+  with what you did, what happened, and your PixelPerch and Windows versions.
+- **Have an idea or a question?** Start a
+  [discussion](https://github.com/Rover1218/PixelPerch/discussions) first.
+- **Want to change something big?** Open an issue or a discussion before you
+  write the code, so we can agree on the idea first. PixelPerch tries to stay
+  small and fast, and features that break whenever Windows updates are
+  unlikely to be taken.
+- **Found a security problem?** Don't open an issue; see [SECURITY.md](SECURITY.md).
+
+## Building
+
+You need Windows 11, [Rust](https://rustup.rs) and the Visual Studio C++ build
+tools.
+
+```powershell
+git clone https://github.com/Rover1218/PixelPerch
+cd PixelPerch
+cargo test
+cargo build --release
+```
+
+`target\release\pixelperch.exe` is the app. How the code is put together is in
+[CLAUDE.md](CLAUDE.md), written for people as well as for coding agents.
+
+## Making a change
+
+- Keep each pull request to one fix or one feature.
+- `cargo test` must pass. Add tests for what you change: work out positions
+  and decisions in plain functions and test those.
+- Keep the style of the code around you. Comments are short, plain English
+  that says *why*.
+- Some files have CRLF line endings and some LF. Keep what the file has, and
+  don't reformat whole files.
+- Commit messages start with `feat:`, `fix:`, `docs:`, `test:`, `chore:` or
+  `refactor:`.
+- Commit messages don't name AI tools as co-authors. If your tool adds a
+  `Co-Authored-By` line for itself, remove it before you push.
+- Never put anything from your own PC (names, files, Wi-Fi networks, window
+  titles) into screenshots, tests or logs.
+
+## Translations
+
+The words PixelPerch shows are in `src\i18n\lang`, one file per language. Each
+line is the English text, a Tab, and the translation. Whenever you add or change
+English text in the code, add a line to every language file, then update the
+list of texts:
+
+```powershell
+$env:NP_WRITE_KEYS = "1"; cargo test keys_txt
+```
+
+To fix a translation, change the text after the Tab. If you speak a language
+PixelPerch doesn't have yet, open an issue and we'll work it out together.
+
+## Code of conduct
+
+Please be kind and patient with everyone here. See
+[CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md).

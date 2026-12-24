@@ -1,1 +1,70 @@
-Ly8hIFdoYXQgaXMgZGlmZmVyZW50IGluIHRoZSBjb3B5IGZyb20gdGhlIE1pY3Jvc29mdCBTdG9yZSAoYC0tZmVhdHVyZXMgc3RvcmVgLAovLyEgbWFkZSBieSBzY3JpcHRzL3N0b3JlLnBzMSkuIFdpbmRvd3MgaW5zdGFsbHMsIHVwZGF0ZXMgYW5kIHJlbW92ZXMgdGhhdCBvbmUsCi8vISBzbyBpdCBoYXMgbm8gc2V0dXAgYW5kIG5vIHVwZGF0ZXI7IGFuZCBpdHMgZm9sZGVyIGlzIHJlYWQtb25seSwgc28gaXRzIGZpbGVzCi8vISBhcmUgZWxzZXdoZXJlLgoKdXNlIHN0ZDo6cGF0aDo6UGF0aEJ1ZjsKdXNlIHN0ZDo6c3luYzo6T25jZUxvY2s7Cgp1c2Ugd2luZG93czo6QXBwbGljYXRpb25Nb2RlbDo6e1N0YXJ0dXBUYXNrLCBTdGFydHVwVGFza1N0YXRlfTsKdXNlIHdpbmRvd3M6OlN0b3JhZ2U6OkFwcGxpY2F0aW9uRGF0YTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlJlY292ZXJ5Ojp7UkVTVEFSVF9OT19DUkFTSCwgUkVTVEFSVF9OT19IQU5HLCBSRVNUQVJUX05PX1JFQk9PVCwgUmVnaXN0ZXJBcHBsaWNhdGlvblJlc3RhcnR9Owp1c2Ugd2luZG93czo6Y29yZTo6e0hTVFJJTkcsIFJlc3VsdH07Cgp1c2UgY3JhdGU6OmxvZzsKCnB1YiBjb25zdCBTVE9SRTogYm9vbCA9IGNmZyEoZmVhdHVyZSA9ICJzdG9yZSIpOwoKLy8vIEFzIGluIHBhY2thZ2Uvc3RvcmUvQXBweE1hbmlmZXN0LnhtbC4KY29uc3QgVEFTSzogJnN0ciA9ICJQaXhlbFBlcmNoIjsKCi8vLyBXaGVyZSB0aGlzIGNvcHkga2VlcHMgaXRzIGZpbGVzOiBhIGZvbGRlciBXaW5kb3dzIG1hZGUgZm9yIGl0LCBhbmQgdGFrZXMKLy8vIGF3YXkgd2l0aCBpdC4gTm9uZTogYmVzaWRlIHRoZSBleGUsIGFzIHVzdWFsLgpwdWIgZm4gZm9sZGVyKCkgLT4gT3B0aW9uPFBhdGhCdWY+IHsKICAgIHN0YXRpYyBGT1VORDogT25jZUxvY2s8T3B0aW9uPFBhdGhCdWY+PiA9IE9uY2VMb2NrOjpuZXcoKTsKICAgIGlmICFTVE9SRSB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBsZXQgb3duID0gfHwgU29tZShQYXRoQnVmOjpmcm9tKEFwcGxpY2F0aW9uRGF0YTo6Q3VycmVudCgpLm9rKCk/LkxvY2FsRm9sZGVyKCkub2soKT8uUGF0aCgpLm9rKCk/LnRvX29zX3N0cmluZygpKSk7CiAgICBGT1VORC5nZXRfb3JfaW5pdChvd24pLmNsb25lKCkKfQoKLy8vIFdpbmRvd3MnIG93biBsaXN0IG9mIHdoYXQgc3RhcnRzIGF0IHNpZ24taW4uIFdoYXQgdGhlIHVzZXIgc3dpdGNoZWQgb2ZmCi8vLyB0aGVyZSBzdGF5cyBvZmYuCnB1YiBmbiBzdGFydF93aXRoX3dpbmRvd3Mob246IGJvb2wpIHsKICAgIGNyYXRlOjpuZXQ6OnNwYXduKCJzdGFydHVwIiwgbW92ZSB8fCB7CiAgICAgICAgaWYgbGV0IEVycihlKSA9IHNldF9zdGFydHVwKG9uKSB7CiAgICAgICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoInN0YXJ0IHdpdGggd2luZG93cyBmYWlsZWQ6IHtlfSIpKTsKICAgICAgICB9CiAgICB9KTsKfQoKZm4gc2V0X3N0YXJ0dXAob246IGJvb2wpIC0+IFJlc3VsdDwoKT4gewogICAgbGV0IHRhc2sgPSBTdGFydHVwVGFzazo6R2V0QXN5bmMoJkhTVFJJTkc6OmZyb20oVEFTSykpPy5qb2luKCk/OwogICAgbWF0Y2ggKG9uLCB0YXNrLlN0YXRlKCk/KSB7CiAgICAgICAgKHRydWUsIFN0YXJ0dXBUYXNrU3RhdGU6OkRpc2FibGVkKSA9PiB0YXNrLlJlcXVlc3RFbmFibGVBc3luYygpPy5qb2luKCkubWFwKGRyb3ApLAogICAgICAgIChmYWxzZSwgU3RhcnR1cFRhc2tTdGF0ZTo6RW5hYmxlZCkgPT4gdGFzay5EaXNhYmxlKCksCiAgICAgICAgXyA9PiBPaygoKSksCiAgICB9Cn0KCi8vLyBUaGUgU3RvcmUgY2xvc2VzIHRoZSBhcHAgdG8gdXBkYXRlIGl0OyB0aGlzIG9wZW5zIGl0IGFnYWluIGFmdGVyd2FyZHMuCnB1YiBmbiBjb21lX2JhY2tfYWZ0ZXJfdXBkYXRlcygpIHsKICAgIGlmICFTVE9SRSB7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgaWYgbGV0IEVycihlKSA9IHVuc2FmZSB7IFJlZ2lzdGVyQXBwbGljYXRpb25SZXN0YXJ0KE5vbmUsIFJFU1RBUlRfTk9fQ1JBU0ggfCBSRVNUQVJUX05PX0hBTkcgfCBSRVNUQVJUX05PX1JFQk9PVCkgfSB7CiAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgicmVzdGFydCBhZnRlciB1cGRhdGVzIG5vdCBzZXQ6IHtlfSIpKTsKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX21hbmlmZXN0X25hbWVzX3RoZV9zYW1lX3N0YXJ0dXBfdGFzaygpIHsKICAgICAgICBsZXQgbSA9IGluY2x1ZGVfc3RyISgiLi4vcGFja2FnZS9zdG9yZS9BcHB4TWFuaWZlc3QueG1sIik7CiAgICAgICAgYXNzZXJ0IShtLmNvbnRhaW5zKCZmb3JtYXQhKCJUYXNrSWQ9XCJ7VEFTS31cIiIpKSk7CiAgICB9Cn0K
+//! What is different in the copy from the Microsoft Store (`--features store`,
+//! made by scripts/store.ps1). Windows installs, updates and removes that one,
+//! so it has no setup and no updater; and its folder is read-only, so its files
+//! are elsewhere.
+
+use std::path::PathBuf;
+use std::sync::OnceLock;
+
+use windows::ApplicationModel::{StartupTask, StartupTaskState};
+use windows::Storage::ApplicationData;
+use windows::Win32::System::Recovery::{RESTART_NO_CRASH, RESTART_NO_HANG, RESTART_NO_REBOOT, RegisterApplicationRestart};
+use windows::core::{HSTRING, Result};
+
+use crate::log;
+
+pub const STORE: bool = cfg!(feature = "store");
+
+/// As in package/store/AppxManifest.xml.
+const TASK: &str = "PixelPerch";
+
+/// Where this copy keeps its files: a folder Windows made for it, and takes
+/// away with it. None: beside the exe, as usual.
+pub fn folder() -> Option<PathBuf> {
+    static FOUND: OnceLock<Option<PathBuf>> = OnceLock::new();
+    if !STORE {
+        return None;
+    }
+    let own = || Some(PathBuf::from(ApplicationData::Current().ok()?.LocalFolder().ok()?.Path().ok()?.to_os_string()));
+    FOUND.get_or_init(own).clone()
+}
+
+/// Windows' own list of what starts at sign-in. What the user switched off
+/// there stays off.
+pub fn start_with_windows(on: bool) {
+    crate::net::spawn("startup", move || {
+        if let Err(e) = set_startup(on) {
+            log::debug(&format!("start with windows failed: {e}"));
+        }
+    });
+}
+
+fn set_startup(on: bool) -> Result<()> {
+    let task = StartupTask::GetAsync(&HSTRING::from(TASK))?.join()?;
+    match (on, task.State()?) {
+        (true, StartupTaskState::Disabled) => task.RequestEnableAsync()?.join().map(drop),
+        (false, StartupTaskState::Enabled) => task.Disable(),
+        _ => Ok(()),
+    }
+}
+
+/// The Store closes the app to update it; this opens it again afterwards.
+pub fn come_back_after_updates() {
+    if !STORE {
+        return;
+    }
+    if let Err(e) = unsafe { RegisterApplicationRestart(None, RESTART_NO_CRASH | RESTART_NO_HANG | RESTART_NO_REBOOT) } {
+        log::debug(&format!("restart after updates not set: {e}"));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_manifest_names_the_same_startup_task() {
+        let m = include_str!("../package/store/AppxManifest.xml");
+        assert!(m.contains(&format!("TaskId=\"{TASK}\"")));
+    }
+}

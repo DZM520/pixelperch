@@ -1,1 +1,138 @@
-Ly8hIFRoZSBub3RpZmljYXRpb25zIFdpbmRvd3MgY3VycmVudGx5IGhvbGRzLCBncm91cGVkIGJ5IGFwcC4NCg0KdXNlIHN0ZDo6Y29sbGVjdGlvbnM6Okhhc2hTZXQ7DQoNCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0NCnB1YiBzdHJ1Y3QgTm90aWZJdGVtIHsNCiAgICBwdWIgaWQ6IHUzMiwNCiAgICBwdWIgYXVtaWQ6IFN0cmluZywNCiAgICBwdWIgYXBwOiBTdHJpbmcsDQogICAgcHViIHRpdGxlOiBTdHJpbmcsDQogICAgcHViIGJvZHk6IFN0cmluZywNCiAgICBwdWIgYXRfbXM6IGk2NCwNCn0NCg0KI1tkZXJpdmUoRGVmYXVsdCldDQpwdWIgc3RydWN0IE5vdGlmU3RvcmUgew0KICAgIHB1YiBpdGVtczogVmVjPE5vdGlmSXRlbT4sDQp9DQoNCmltcGwgTm90aWZTdG9yZSB7DQogICAgLy8vIEFkZHMgb3IgcmVmcmVzaGVzIGFuIGl0ZW07IHRydWUgd2hlbiBXaW5kb3dzIGhhZCBub3Qgc2hvd24gaXQgYmVmb3JlLg0KICAgIHB1YiBmbiB1cHNlcnQoJm11dCBzZWxmLCBuOiBOb3RpZkl0ZW0pIC0+IGJvb2wgew0KICAgICAgICBtYXRjaCBzZWxmLml0ZW1zLml0ZXJfbXV0KCkuZmluZCh8aXwgaS5pZCA9PSBuLmlkKSB7DQogICAgICAgICAgICBTb21lKGkpID0+IHsNCiAgICAgICAgICAgICAgICAqaSA9IG47DQogICAgICAgICAgICAgICAgZmFsc2UNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIE5vbmUgPT4gew0KICAgICAgICAgICAgICAgIHNlbGYuaXRlbXMucHVzaChuKTsNCiAgICAgICAgICAgICAgICB0cnVlDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwdWIgZm4gcmVtb3ZlKCZtdXQgc2VsZiwgaWQ6IHUzMikgew0KICAgICAgICBzZWxmLml0ZW1zLnJldGFpbih8aXwgaS5pZCAhPSBpZCk7DQogICAgfQ0KDQogICAgLy8vIEVtcHRpZXMgdGhlIGxpc3QsIHJldHVybmluZyB0aGUgaWRzIHRoYXQgd2VyZSBpbiBpdC4NCiAgICBwdWIgZm4gY2xlYXIoJm11dCBzZWxmKSAtPiBWZWM8dTMyPiB7DQogICAgICAgIHNlbGYuaXRlbXMuZHJhaW4oLi4pLm1hcCh8aXwgaS5pZCkuY29sbGVjdCgpDQogICAgfQ0KDQogICAgLy8vIEl0ZW1zIHBlciBhcHAsIG5ld2VzdCBmaXJzdDsgYXBwcyBvcmRlcmVkIGJ5IHRoZWlyIG5ld2VzdCBpdGVtLg0KICAgIHB1YiBmbiBncm91cGVkKCZzZWxmKSAtPiBWZWM8KFN0cmluZywgVmVjPCZOb3RpZkl0ZW0+KT4gew0KICAgICAgICBsZXQgbXV0IHNvcnRlZDogVmVjPCZOb3RpZkl0ZW0+ID0gc2VsZi5pdGVtcy5pdGVyKCkuY29sbGVjdCgpOw0KICAgICAgICBzb3J0ZWQuc29ydF9ieSh8YSwgYnwgYi5hdF9tcy5jbXAoJmEuYXRfbXMpLnRoZW4oYi5pZC5jbXAoJmEuaWQpKSk7DQogICAgICAgIGxldCBtdXQgb3V0OiBWZWM8KFN0cmluZywgVmVjPCZOb3RpZkl0ZW0+KT4gPSBWZWM6Om5ldygpOw0KICAgICAgICBmb3IgaSBpbiBzb3J0ZWQgew0KICAgICAgICAgICAgbWF0Y2ggb3V0Lml0ZXJfbXV0KCkuZmluZCh8KGFwcCwgXyl8ICphcHAgPT0gaS5hcHApIHsNCiAgICAgICAgICAgICAgICBTb21lKChfLCB2KSkgPT4gdi5wdXNoKGkpLA0KICAgICAgICAgICAgICAgIE5vbmUgPT4gb3V0LnB1c2goKGkuYXBwLmNsb25lKCksIHZlYyFbaV0pKSwNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBvdXQNCiAgICB9DQoNCiAgICAvLy8gRHJvcHMgaXRlbXMgV2luZG93cyBubyBsb25nZXIgaGFzIChkaXNtaXNzZWQgZWxzZXdoZXJlKS4NCiAgICBwdWIgZm4gc3luYygmbXV0IHNlbGYsIGN1cnJlbnRfaWRzOiAmSGFzaFNldDx1MzI+KSB7DQogICAgICAgIHNlbGYuaXRlbXMucmV0YWluKHxpfCBjdXJyZW50X2lkcy5jb250YWlucygmaS5pZCkpOw0KICAgIH0NCn0NCg0KLy8vIFRoZSBtdXRlZCBsaXN0IHdpdGggYGFwcGAgYWRkZWQgKHVubGVzcyBpdCBpcyBhbHJlYWR5IHRoZXJlKS4NCnB1YiBmbiBtdXRlZF93aXRoKG11dGVkOiAmW1N0cmluZ10sIGFwcDogJnN0cikgLT4gVmVjPFN0cmluZz4gew0KICAgIGxldCBtdXQgb3V0ID0gbXV0ZWQudG9fdmVjKCk7DQogICAgaWYgIWlzX211dGVkKGFwcCwgbXV0ZWQpIHsNCiAgICAgICAgb3V0LnB1c2goYXBwLnRvX3N0cmluZygpKTsNCiAgICB9DQogICAgb3V0DQp9DQoNCi8vLyBXaGV0aGVyIG5vdGlmaWNhdGlvbnMgZnJvbSBgYXBwYCBhcmUgbXV0ZWQgKGV4YWN0IG5hbWUsIGFueSBjYXNlKS4NCnB1YiBmbiBpc19tdXRlZChhcHA6ICZzdHIsIG11dGVkOiAmW1N0cmluZ10pIC0+IGJvb2wgew0KICAgIG11dGVkLml0ZXIoKS5hbnkofG18IG0uZXFfaWdub3JlX2FzY2lpX2Nhc2UoYXBwKSkNCn0NCg0KI1tjZmcodGVzdCldDQptb2QgdGVzdHMgew0KICAgIHVzZSBzdXBlcjo6KjsNCg0KICAgIGZuIG4oaWQ6IHUzMiwgYXBwOiAmc3RyLCBhdDogaTY0KSAtPiBOb3RpZkl0ZW0gew0KICAgICAgICBOb3RpZkl0ZW0geyBpZCwgYXVtaWQ6IGZvcm1hdCEoInthcHB9LmlkIiksIGFwcDogYXBwLmludG8oKSwgdGl0bGU6IGZvcm1hdCEoInR7aWR9IiksIGJvZHk6IFN0cmluZzo6bmV3KCksIGF0X21zOiBhdCB9DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHVwc2VydF9yZXBvcnRzX25ld19vbmx5X29uY2UoKSB7DQogICAgICAgIGxldCBtdXQgcyA9IE5vdGlmU3RvcmU6OmRlZmF1bHQoKTsNCiAgICAgICAgYXNzZXJ0IShzLnVwc2VydChuKDEsICJNYWlsIiwgMTApKSk7DQogICAgICAgIGFzc2VydCEoIXMudXBzZXJ0KG4oMSwgIk1haWwiLCAxMCkpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLml0ZW1zLmxlbigpLCAxKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gZ3JvdXBlZF9vcmRlcnNfYXBwc19ieV9uZXdlc3QoKSB7DQogICAgICAgIGxldCBtdXQgcyA9IE5vdGlmU3RvcmU6OmRlZmF1bHQoKTsNCiAgICAgICAgZm9yIHggaW4gW24oMSwgIk1haWwiLCAxMCksIG4oMiwgIkNoYXQiLCAzMCksIG4oMywgIk1haWwiLCAyMCldIHsNCiAgICAgICAgICAgIHMudXBzZXJ0KHgpOw0KICAgICAgICB9DQogICAgICAgIGxldCBnID0gcy5ncm91cGVkKCk7DQogICAgICAgIGFzc2VydF9lcSEoZy5pdGVyKCkubWFwKHwoYSwgXyl8IGEuYXNfc3RyKCkpLmNvbGxlY3Q6OjxWZWM8Xz4+KCksIFsiQ2hhdCIsICJNYWlsIl0pOw0KICAgICAgICBhc3NlcnRfZXEhKGdbMV0uMS5pdGVyKCkubWFwKHxpfCBpLmlkKS5jb2xsZWN0Ojo8VmVjPF8+PigpLCBbMywgMV0pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBzeW5jX2Ryb3BzX21pc3NpbmcoKSB7DQogICAgICAgIGxldCBtdXQgcyA9IE5vdGlmU3RvcmU6OmRlZmF1bHQoKTsNCiAgICAgICAgcy51cHNlcnQobigxLCAiTWFpbCIsIDEwKSk7DQogICAgICAgIHMudXBzZXJ0KG4oMiwgIk1haWwiLCAyMCkpOw0KICAgICAgICBzLnN5bmMoJkhhc2hTZXQ6OmZyb20oWzJdKSk7DQogICAgICAgIGFzc2VydF9lcSEocy5pdGVtcy5pdGVyKCkubWFwKHxpfCBpLmlkKS5jb2xsZWN0Ojo8VmVjPF8+PigpLCBbMl0pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBjbGVhcl9yZXR1cm5zX2V2ZXJ5X2lkKCkgew0KICAgICAgICBsZXQgbXV0IHMgPSBOb3RpZlN0b3JlOjpkZWZhdWx0KCk7DQogICAgICAgIHMudXBzZXJ0KG4oMSwgIk1haWwiLCAxMCkpOw0KICAgICAgICBzLnVwc2VydChuKDIsICJDaGF0IiwgMjApKTsNCiAgICAgICAgbGV0IG11dCBpZHMgPSBzLmNsZWFyKCk7DQogICAgICAgIGlkcy5zb3J0KCk7DQogICAgICAgIGFzc2VydF9lcSEoaWRzLCBbMSwgMl0pOw0KICAgICAgICBhc3NlcnQhKHMuaXRlbXMuaXNfZW1wdHkoKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIG11dGluZ19hZGRzX2FuX2FwcF9vbmNlKCkgew0KICAgICAgICBsZXQgbSA9IG11dGVkX3dpdGgoJlsiTWFpbCIudG9fc3RyaW5nKCldLCAibWFpbCIpOw0KICAgICAgICBhc3NlcnRfZXEhKG0sIFsiTWFpbCJdKTsNCiAgICAgICAgYXNzZXJ0X2VxIShtdXRlZF93aXRoKCZtLCAiVGVhbXMiKSwgWyJNYWlsIiwgIlRlYW1zIl0pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBtdXRlZF9tYXRjaF9pc19jYXNlX2luc2Vuc2l0aXZlKCkgew0KICAgICAgICBsZXQgbXV0ZWQgPSBbIldoYXRzQXBwIi50b19zdHJpbmcoKV07DQogICAgICAgIGFzc2VydCEoaXNfbXV0ZWQoIndoYXRzYXBwIiwgJm11dGVkKSk7DQogICAgICAgIGFzc2VydCEoIWlzX211dGVkKCJXaGF0c0FwcCBCZXRhIiwgJm11dGVkKSk7DQogICAgfQ0KfQ0K
+//! The notifications Windows currently holds, grouped by app.
+
+use std::collections::HashSet;
+
+#[derive(Clone, Debug, PartialEq)]
+pub struct NotifItem {
+    pub id: u32,
+    pub aumid: String,
+    pub app: String,
+    pub title: String,
+    pub body: String,
+    pub at_ms: i64,
+}
+
+#[derive(Default)]
+pub struct NotifStore {
+    pub items: Vec<NotifItem>,
+}
+
+impl NotifStore {
+    /// Adds or refreshes an item; true when Windows had not shown it before.
+    pub fn upsert(&mut self, n: NotifItem) -> bool {
+        match self.items.iter_mut().find(|i| i.id == n.id) {
+            Some(i) => {
+                *i = n;
+                false
+            }
+            None => {
+                self.items.push(n);
+                true
+            }
+        }
+    }
+
+    pub fn remove(&mut self, id: u32) {
+        self.items.retain(|i| i.id != id);
+    }
+
+    /// Empties the list, returning the ids that were in it.
+    pub fn clear(&mut self) -> Vec<u32> {
+        self.items.drain(..).map(|i| i.id).collect()
+    }
+
+    /// Items per app, newest first; apps ordered by their newest item.
+    pub fn grouped(&self) -> Vec<(String, Vec<&NotifItem>)> {
+        let mut sorted: Vec<&NotifItem> = self.items.iter().collect();
+        sorted.sort_by(|a, b| b.at_ms.cmp(&a.at_ms).then(b.id.cmp(&a.id)));
+        let mut out: Vec<(String, Vec<&NotifItem>)> = Vec::new();
+        for i in sorted {
+            match out.iter_mut().find(|(app, _)| *app == i.app) {
+                Some((_, v)) => v.push(i),
+                None => out.push((i.app.clone(), vec![i])),
+            }
+        }
+        out
+    }
+
+    /// Drops items Windows no longer has (dismissed elsewhere).
+    pub fn sync(&mut self, current_ids: &HashSet<u32>) {
+        self.items.retain(|i| current_ids.contains(&i.id));
+    }
+}
+
+/// The muted list with `app` added (unless it is already there).
+pub fn muted_with(muted: &[String], app: &str) -> Vec<String> {
+    let mut out = muted.to_vec();
+    if !is_muted(app, muted) {
+        out.push(app.to_string());
+    }
+    out
+}
+
+/// Whether notifications from `app` are muted (exact name, any case).
+pub fn is_muted(app: &str, muted: &[String]) -> bool {
+    muted.iter().any(|m| m.eq_ignore_ascii_case(app))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn n(id: u32, app: &str, at: i64) -> NotifItem {
+        NotifItem { id, aumid: format!("{app}.id"), app: app.into(), title: format!("t{id}"), body: String::new(), at_ms: at }
+    }
+
+    #[test]
+    fn upsert_reports_new_only_once() {
+        let mut s = NotifStore::default();
+        assert!(s.upsert(n(1, "Mail", 10)));
+        assert!(!s.upsert(n(1, "Mail", 10)));
+        assert_eq!(s.items.len(), 1);
+    }
+
+    #[test]
+    fn grouped_orders_apps_by_newest() {
+        let mut s = NotifStore::default();
+        for x in [n(1, "Mail", 10), n(2, "Chat", 30), n(3, "Mail", 20)] {
+            s.upsert(x);
+        }
+        let g = s.grouped();
+        assert_eq!(g.iter().map(|(a, _)| a.as_str()).collect::<Vec<_>>(), ["Chat", "Mail"]);
+        assert_eq!(g[1].1.iter().map(|i| i.id).collect::<Vec<_>>(), [3, 1]);
+    }
+
+    #[test]
+    fn sync_drops_missing() {
+        let mut s = NotifStore::default();
+        s.upsert(n(1, "Mail", 10));
+        s.upsert(n(2, "Mail", 20));
+        s.sync(&HashSet::from([2]));
+        assert_eq!(s.items.iter().map(|i| i.id).collect::<Vec<_>>(), [2]);
+    }
+
+    #[test]
+    fn clear_returns_every_id() {
+        let mut s = NotifStore::default();
+        s.upsert(n(1, "Mail", 10));
+        s.upsert(n(2, "Chat", 20));
+        let mut ids = s.clear();
+        ids.sort();
+        assert_eq!(ids, [1, 2]);
+        assert!(s.items.is_empty());
+    }
+
+    #[test]
+    fn muting_adds_an_app_once() {
+        let m = muted_with(&["Mail".to_string()], "mail");
+        assert_eq!(m, ["Mail"]);
+        assert_eq!(muted_with(&m, "Teams"), ["Mail", "Teams"]);
+    }
+
+    #[test]
+    fn muted_match_is_case_insensitive() {
+        let muted = ["WhatsApp".to_string()];
+        assert!(is_muted("whatsapp", &muted));
+        assert!(!is_muted("WhatsApp Beta", &muted));
+    }
+}

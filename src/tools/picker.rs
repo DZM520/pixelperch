@@ -1,1 +1,300 @@
-Ly8hIFBpY2tpbmcgd2hhdCBhIHNjcmVlbnNob3Qgc2hvd3M6IHRoZSBzY3JlZW4gc3RhbmRzIHN0aWxsIGFuZCBkYXJrLCBhbmQKLy8hIHRoZSBwYXJ0IHVuZGVyIHRoZSBwb2ludGVyIChhIHdpbmRvdywgb3IgdGhlIGFyZWEgZHJhZ2dlZCkgaXMgYnJpZ2h0LgoKdXNlIHN0ZDo6c3luYzo6T25jZTsKCnVzZSB3aW5kb3dzOjpGb3VuZGF0aW9uOjpOdW1lcmljczo6VmVjdG9yMjsKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7SFdORCwgTFBBUkFNLCBMUkVTVUxULCBQT0lOVCwgV1BBUkFNfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6RGlyZWN0MkQ6OklEMkQxQml0bWFwMTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkxpYnJhcnlMb2FkZXI6OkdldE1vZHVsZUhhbmRsZVc7CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OklucHV0OjpLZXlib2FyZEFuZE1vdXNlOjp7U2V0Rm9jdXMsIFZLX0VTQ0FQRSwgVktfUkVUVVJOfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6ewogICAgQ3JlYXRlV2luZG93RXhXLCBEZWZXaW5kb3dQcm9jVywgRGVzdHJveVdpbmRvdywgR1dMUF9VU0VSREFUQSwgR2V0Q3Vyc29yUG9zLCBHZXRGb3JlZ3JvdW5kV2luZG93LCBHZXRXaW5kb3dMb25nUHRyVywgSFdORF9UT1BNT1NULCBJRENfQ1JPU1MsIExvYWRDdXJzb3JXLAogICAgUG9zdE1lc3NhZ2VXLCBSZWdpc3RlckNsYXNzRXhXLCBTV1BfU0hPV1dJTkRPVywgU2V0Rm9yZWdyb3VuZFdpbmRvdywgU2V0V2luZG93TG9uZ1B0clcsIFNldFdpbmRvd1BvcywgV0FfSU5BQ1RJVkUsIFdNX0FDVElWQVRFLCBXTV9LRVlET1dOLCBXTV9MQlVUVE9ORE9XTiwKICAgIFdNX0xCVVRUT05VUCwgV01fTU9VU0VNT1ZFLCBXTV9SQlVUVE9OVVAsIFdORENMQVNTRVhXLCBXU19FWF9OT1JFRElSRUNUSU9OQklUTUFQLCBXU19FWF9UT09MV0lORE9XLCBXU19FWF9UT1BNT1NULCBXU19QT1BVUCwKfTsKdXNlIHdpbmRvd3M6OmNvcmU6OntQQ1dTVFIsIFJlc3VsdCwgd307Cgp1c2Ugc3VwZXI6OmNhcHR1cmU6OntTaG90LCB3aW5kb3dzIGFzIG9wZW5fd2luZG93c307CnVzZSBjcmF0ZTo6Y29uZmlnOjp7QmFja2Ryb3AsIFJnYmEsIFRoZW1lfTsKdXNlIGNyYXRlOjpldmVudHM6OldNX0FQUF9QSUNLRVI7CnVzZSBjcmF0ZTo6bGF5b3V0Ojp7UmVjdEYsIFJlY3RJfTsKdXNlIGNyYXRlOjptb25pdG9yczo6e3NlbGYsIE1vbml0b3JJbmZvfTsKdXNlIGNyYXRlOjpyZW5kZXI6OmRldmljZTo6UmVuZGVyRGV2aWNlOwp1c2UgY3JhdGU6OnJlbmRlcjo6aW1hZ2U6OnVwbG9hZF9wYmdyYTsKdXNlIGNyYXRlOjpyZW5kZXI6OmlzbGFuZDo6SXNsYW5kVmlzdWFsOwp1c2UgY3JhdGU6OnVpOjpwYWludGVyOjp7QWxpZ24sIFRleHRDYWNoZSwgVGV4dFN0eWxlLCBkcmF3X29ufTsKCmNvbnN0IENMQVNTOiBQQ1dTVFIgPSB3ISgiUGl4ZWxQZXJjaFBpY2tlciIpOwpjb25zdCBISU5UOiAmc3RyID0gayEoIkRyYWcgb3ZlciBhbiBhcmVhLCBvciBjbGljayBhIHdpbmRvdyAgwrcgIEVudGVyIHRha2VzIGV2ZXJ5dGhpbmcgIMK3ICBFc2MiKTsKCi8vLyBMZXNzIG1vdmVtZW50IHRoYW4gdGhpcyAocHgpIGlzIGEgY2xpY2ssIG5vdCBhbiBhcmVhLgpjb25zdCBDTElDSzogaTMyID0gNDsKY29uc3QgU0hBREU6IFJnYmEgPSBSZ2JhKDAsIDAsIDAsIDB4NzMpOwpjb25zdCBQSUxMOiBSZ2JhID0gUmdiYSgweDFDLCAweDFDLCAweDFFLCAweEU2KTsKY29uc3QgV0hJVEU6IFJnYmEgPSBSZ2JhKDB4RkYsIDB4RkYsIDB4RkYsIDB4RkYpOwovLy8gU2l6ZXMgaW4gRElQLgpjb25zdCBMSU5FOiBmMzIgPSAxLjU7CmNvbnN0IFBJTExfSDogZjMyID0gMzIuMDsKY29uc3QgTEFCRUxfSDogZjMyID0gMjQuMDsKCi8vLyBXaGF0IHRoZSBwaWNrZXIncyB3aW5kb3cgdGVsbHMgdGhlIGlzbGFuZCdzLgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcpXQpwdWIgZW51bSBTaWduYWwgewogICAgTW92ZSA9IDEsCiAgICBEb3duLAogICAgVXAsCiAgICBFdmVyeXRoaW5nLAogICAgQ2FuY2VsLAp9CgppbXBsIFNpZ25hbCB7CiAgICBwdWIgZm4gZnJvbV9pZChpZDogdXNpemUpIC0+IE9wdGlvbjxTaWduYWw+IHsKICAgICAgICBbU2lnbmFsOjpNb3ZlLCBTaWduYWw6OkRvd24sIFNpZ25hbDo6VXAsIFNpZ25hbDo6RXZlcnl0aGluZywgU2lnbmFsOjpDYW5jZWxdLmludG9faXRlcigpLmZpbmQofHN8ICpzIGFzIHVzaXplID09IGlkKQogICAgfQp9CgovLy8gSG93IHBpY2tpbmcgZW5kZWQuCnB1YiBlbnVtIFBpY2tlZCB7CiAgICBOb3RoaW5nLAogICAgUGFydChTaG90KSwKfQoKLy8vIFdoYXQgd291bGQgYmUgdGFrZW4gd2l0aCB0aGUgcG9pbnRlciBhdCBgYXRgLCBwcmVzc2VkIGF0IGBmcm9tYC4KZm4gcGFydChmcm9tOiBPcHRpb248KGkzMiwgaTMyKT4sIGF0OiAoaTMyLCBpMzIpLCB3aW5kb3dzOiAmW1JlY3RJXSwgc2NyZWVuczogJltSZWN0SV0sIGFsbDogUmVjdEkpIC0+IFJlY3RJIHsKICAgIGlmIGxldCBTb21lKGYpID0gZnJvbS5maWx0ZXIofGZ8IChmLjAgLSBhdC4wKS5hYnMoKSA+PSBDTElDSyB8fCAoZi4xIC0gYXQuMSkuYWJzKCkgPj0gQ0xJQ0spIHsKICAgICAgICAvLyBCb3RoIGVuZHMgYXJlIGluIGl0OiB0aGUgbGFzdCByb3cgYW5kIGNvbHVtbiBjYW4gYmUgcmVhY2hlZC4KICAgICAgICByZXR1cm4gUmVjdEkgeyBsZWZ0OiBmLjAubWluKGF0LjApLCB0b3A6IGYuMS5taW4oYXQuMSksIHJpZ2h0OiBmLjAubWF4KGF0LjApICsgMSwgYm90dG9tOiBmLjEubWF4KGF0LjEpICsgMSB9OwogICAgfQogICAgd2luZG93cy5pdGVyKCkuY2hhaW4oc2NyZWVucykuZmluZCh8cnwgci5jb250YWlucyhhdC4wLCBhdC4xKSkuY29waWVkKCkudW53cmFwX29yKGFsbCkKfQoKZm4gcmVnaXN0ZXJfY2xhc3MoKSB7CiAgICBzdGF0aWMgT05DRTogT25jZSA9IE9uY2U6Om5ldygpOwogICAgT05DRS5jYWxsX29uY2UofHwgdW5zYWZlIHsKICAgICAgICBsZXQgT2soaW5zdGFuY2UpID0gR2V0TW9kdWxlSGFuZGxlVyhOb25lKSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgbGV0IHdjID0gV05EQ0xBU1NFWFcgewogICAgICAgICAgICBjYlNpemU6IHNpemVfb2Y6OjxXTkRDTEFTU0VYVz4oKSBhcyB1MzIsCiAgICAgICAgICAgIGxwZm5XbmRQcm9jOiBTb21lKHduZHByb2MpLAogICAgICAgICAgICBoSW5zdGFuY2U6IGluc3RhbmNlLmludG8oKSwKICAgICAgICAgICAgaEN1cnNvcjogTG9hZEN1cnNvclcoTm9uZSwgSURDX0NST1NTKS51bndyYXBfb3JfZGVmYXVsdCgpLAogICAgICAgICAgICBscHN6Q2xhc3NOYW1lOiBDTEFTUywKICAgICAgICAgICAgLi5EZWZhdWx0OjpkZWZhdWx0KCkKICAgICAgICB9OwogICAgICAgIFJlZ2lzdGVyQ2xhc3NFeFcoJndjKTsKICAgIH0pOwp9Cgp1bnNhZmUgZXh0ZXJuICJzeXN0ZW0iIGZuIHduZHByb2MoaHduZDogSFdORCwgbXNnOiB1MzIsIHdwOiBXUEFSQU0sIGxwOiBMUEFSQU0pIC0+IExSRVNVTFQgewogICAgbGV0IHNpZ25hbCA9IG1hdGNoIG1zZyB7CiAgICAgICAgV01fTU9VU0VNT1ZFID0+IFNvbWUoU2lnbmFsOjpNb3ZlKSwKICAgICAgICBXTV9MQlVUVE9ORE9XTiA9PiBTb21lKFNpZ25hbDo6RG93biksCiAgICAgICAgV01fTEJVVFRPTlVQID0+IFNvbWUoU2lnbmFsOjpVcCksCiAgICAgICAgV01fUkJVVFRPTlVQID0+IFNvbWUoU2lnbmFsOjpDYW5jZWwpLAogICAgICAgIFdNX0tFWURPV04gaWYgd3AuMCBhcyB1MTYgPT0gVktfRVNDQVBFLjAgPT4gU29tZShTaWduYWw6OkNhbmNlbCksCiAgICAgICAgV01fS0VZRE9XTiBpZiB3cC4wIGFzIHUxNiA9PSBWS19SRVRVUk4uMCA9PiBTb21lKFNpZ25hbDo6RXZlcnl0aGluZyksCiAgICAgICAgLy8gQW5vdGhlciB3aW5kb3cgY2FtZSB0byB0aGUgZnJvbnQuCiAgICAgICAgV01fQUNUSVZBVEUgaWYgd3AuMCBhcyB1MzIgJiAweEZGRkYgPT0gV0FfSU5BQ1RJVkUgPT4gU29tZShTaWduYWw6OkNhbmNlbCksCiAgICAgICAgXyA9PiBOb25lLAogICAgfTsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IFNvbWUocykgPSBzaWduYWwgZWxzZSB7IHJldHVybiBEZWZXaW5kb3dQcm9jVyhod25kLCBtc2csIHdwLCBscCkgfTsKICAgICAgICBsZXQgaXNsYW5kID0gR2V0V2luZG93TG9uZ1B0clcoaHduZCwgR1dMUF9VU0VSREFUQSk7CiAgICAgICAgaWYgaXNsYW5kICE9IDAgewogICAgICAgICAgICBsZXQgXyA9IFBvc3RNZXNzYWdlVyhTb21lKEhXTkQoaXNsYW5kIGFzICptdXQgXykpLCBXTV9BUFBfUElDS0VSLCBXUEFSQU0ocyBhcyB1c2l6ZSksIGxwKTsKICAgICAgICB9CiAgICB9CiAgICBMUkVTVUxUKDApCn0KCnB1YiBzdHJ1Y3QgUGlja2VyIHsKICAgIGh3bmQ6IEhXTkQsCiAgICB2aXN1YWw6IElzbGFuZFZpc3VhbCwKICAgIHNob3Q6IFNob3QsCiAgICBwaWN0dXJlOiBJRDJEMUJpdG1hcDEsCiAgICB3aW5kb3dzOiBWZWM8UmVjdEk+LAogICAgc2NyZWVuczogVmVjPE1vbml0b3JJbmZvPiwKICAgIGZyb206IE9wdGlvbjwoaTMyLCBpMzIpPiwKICAgIGF0OiAoaTMyLCBpMzIpLAogICAgLy8vIFdoYXQgaXMgYnJpZ2h0IG5vdywgYW5kIHdoZXRoZXIgYW4gYXJlYSBpcyBiZWluZyBkcmFnZ2VkLgogICAgc2hvd246IE9wdGlvbjwoUmVjdEksIGJvb2wpPiwKICAgIC8vLyBUaGUgd2luZG93IHRoYXQgaGFkIHRoZSBrZXlib2FyZCBiZWZvcmUuCiAgICBwcmV2OiBIV05ELAp9CgppbXBsIFBpY2tlciB7CiAgICBwdWIgZm4gb3BlbihzaG90OiBTaG90LCBpc2xhbmQ6IEhXTkQsIGRldjogJlJlbmRlckRldmljZSwgdGV4dDogJlRleHRDYWNoZSwgdGhlbWU6ICZUaGVtZSkgLT4gUmVzdWx0PFBpY2tlcj4gewogICAgICAgIHJlZ2lzdGVyX2NsYXNzKCk7CiAgICAgICAgbGV0IGFsbCA9IHNob3QuYXQ7CiAgICAgICAgbGV0IHdpbmRvd3MgPSBvcGVuX3dpbmRvd3MoKTsKICAgICAgICBsZXQgcGljdHVyZSA9IHVwbG9hZF9wYmdyYShkZXYsIGFsbC53aWR0aCgpIGFzIHUzMiwgYWxsLmhlaWdodCgpIGFzIHUzMiwgJnNob3QucHgpPzsKICAgICAgICBsZXQgKHcsIGgpID0gKGFsbC53aWR0aCgpLCBhbGwuaGVpZ2h0KCkpOwogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBtdXQgcHQgPSBQT0lOVDo6ZGVmYXVsdCgpOwogICAgICAgICAgICBHZXRDdXJzb3JQb3MoJm11dCBwdCk/OwogICAgICAgICAgICBsZXQgZXggPSBXU19FWF9UT09MV0lORE9XIHwgV1NfRVhfVE9QTU9TVCB8IFdTX0VYX05PUkVESVJFQ1RJT05CSVRNQVA7CiAgICAgICAgICAgIGxldCBpbnN0YW5jZSA9IEdldE1vZHVsZUhhbmRsZVcoTm9uZSk/LmludG8oKTsKICAgICAgICAgICAgbGV0IGh3bmQgPSBDcmVhdGVXaW5kb3dFeFcoZXgsIENMQVNTLCB3ISgiUGl4ZWxQZXJjaCBzY3JlZW5zaG90IiksIFdTX1BPUFVQLCBhbGwubGVmdCwgYWxsLnRvcCwgdywgaCwgTm9uZSwgTm9uZSwgU29tZShpbnN0YW5jZSksIE5vbmUpPzsKICAgICAgICAgICAgbGV0IHZpc3VhbCA9IElzbGFuZFZpc3VhbDo6bmV3KGRldiwgaHduZCkuaW5zcGVjdF9lcnIofF98IHsKICAgICAgICAgICAgICAgIGxldCBfID0gRGVzdHJveVdpbmRvdyhod25kKTsKICAgICAgICAgICAgfSk/OwogICAgICAgICAgICBsZXQgcHJldiA9IEdldEZvcmVncm91bmRXaW5kb3coKTsKICAgICAgICAgICAgLy8gRnJvbSBoZXJlIG9uIGRyb3BwaW5nIGl0IGRlc3Ryb3lzIHRoZSB3aW5kb3cuCiAgICAgICAgICAgIGxldCBtdXQgcCA9CiAgICAgICAgICAgICAgICBQaWNrZXIgeyBod25kLCB2aXN1YWwsIHNob3QsIHBpY3R1cmUsIHdpbmRvd3MsIHNjcmVlbnM6IG1vbml0b3JzOjplbnVtZXJhdGUoKSwgZnJvbTogTm9uZSwgYXQ6IChwdC54LCBwdC55KSwgc2hvd246IE5vbmUsIHByZXYgfTsKICAgICAgICAgICAgbGV0IHNpemUgPSBWZWN0b3IyIHsgeDogdyBhcyBmMzIsIHk6IGggYXMgZjMyIH07CiAgICAgICAgICAgIHAudmlzdWFsLnNldF90aGVtZSgmVGhlbWUgeyBiYWNrZHJvcDogQmFja2Ryb3A6OlNvbGlkLCB0aW50OiBSZ2JhKDAsIDAsIDAsIDB4RkYpLCAuLnRoZW1lLmNsb25lKCkgfSk/OwogICAgICAgICAgICBwLnZpc3VhbC5yZXNpemVfY29udGVudChkZXYsIHNpemUueCwgc2l6ZS55KT87CiAgICAgICAgICAgIHAudmlzdWFsLnNldF9zaGFwZShzaXplLCBWZWN0b3IyIHsgeDogMC4wLCB5OiAwLjAgfSwgMC4wLCBOb25lLCAwLjAsIGZhbHNlKT87CiAgICAgICAgICAgIHAuZHJhdyhkZXYsIHRleHQsIHRoZW1lKT87CiAgICAgICAgICAgIFNldFdpbmRvd1Bvcyhod25kLCBTb21lKEhXTkRfVE9QTU9TVCksIGFsbC5sZWZ0LCBhbGwudG9wLCB3LCBoLCBTV1BfU0hPV1dJTkRPVyk/OwogICAgICAgICAgICBsZXQgXyA9IFNldEZvcmVncm91bmRXaW5kb3coaHduZCk7CiAgICAgICAgICAgIGxldCBfID0gU2V0Rm9jdXMoU29tZShod25kKSk7CiAgICAgICAgICAgIC8vIExhc3Q6IHdoYXQgaGFwcGVuZWQgd2hpbGUgaXQgb3BlbmVkIGRvZXNuJ3QgY291bnQuCiAgICAgICAgICAgIFNldFdpbmRvd0xvbmdQdHJXKGh3bmQsIEdXTFBfVVNFUkRBVEEsIGlzbGFuZC4wIGFzIGlzaXplKTsKICAgICAgICAgICAgT2socCkKICAgICAgICB9CiAgICB9CgogICAgZm4gcGFydCgmc2VsZikgLT4gUmVjdEkgewogICAgICAgIGxldCBzY3JlZW5zOiBWZWM8UmVjdEk+ID0gc2VsZi5zY3JlZW5zLml0ZXIoKS5tYXAofG18IG0ucmVjdCkuY29sbGVjdCgpOwogICAgICAgIHBhcnQoc2VsZi5mcm9tLCBzZWxmLmF0LCAmc2VsZi53aW5kb3dzLCAmc2NyZWVucywgc2VsZi5zaG90LmF0KQogICAgfQoKICAgIC8vLyBgU29tZWAgb25jZSBzb21ldGhpbmcgKG9yIG5vdGhpbmcpIHdhcyBwaWNrZWQuCiAgICBwdWIgZm4gb25fc2lnbmFsKCZtdXQgc2VsZiwgczogU2lnbmFsLCBscDogTFBBUkFNLCBkZXY6ICZSZW5kZXJEZXZpY2UsIHRleHQ6ICZUZXh0Q2FjaGUsIHRoZW1lOiAmVGhlbWUpIC0+IE9wdGlvbjxQaWNrZWQ+IHsKICAgICAgICBsZXQgaGVyZSA9ICgobHAuMCAmIDB4RkZGRikgYXMgaTE2IGFzIGkzMiArIHNlbGYuc2hvdC5hdC5sZWZ0LCAoKGxwLjAgPj4gMTYpICYgMHhGRkZGKSBhcyBpMTYgYXMgaTMyICsgc2VsZi5zaG90LmF0LnRvcCk7CiAgICAgICAgbWF0Y2ggcyB7CiAgICAgICAgICAgIFNpZ25hbDo6Q2FuY2VsID0+IHJldHVybiBTb21lKFBpY2tlZDo6Tm90aGluZyksCiAgICAgICAgICAgIFNpZ25hbDo6RXZlcnl0aGluZyA9PiByZXR1cm4gc2VsZi50YWtlKHNlbGYuc2hvdC5hdCksCiAgICAgICAgICAgIFNpZ25hbDo6RG93biA9PiAoc2VsZi5mcm9tLCBzZWxmLmF0KSA9IChTb21lKGhlcmUpLCBoZXJlKSwKICAgICAgICAgICAgLy8gUHJlc3NlZCBiZWZvcmUgdGhlIHBpY2tlciB3YXMgdGhlcmU6IG5vdCBtZWFudCBmb3IgaXQuCiAgICAgICAgICAgIFNpZ25hbDo6VXAgaWYgc2VsZi5mcm9tLmlzX25vbmUoKSA9PiB7fQogICAgICAgICAgICBTaWduYWw6OlVwID0+IHsKICAgICAgICAgICAgICAgIHNlbGYuYXQgPSBoZXJlOwogICAgICAgICAgICAgICAgcmV0dXJuIHNlbGYudGFrZShzZWxmLnBhcnQoKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgU2lnbmFsOjpNb3ZlID0+IHsKICAgICAgICAgICAgICAgIC8vIFdoZXJlIGl0IGlzIGJ5IG5vdzogbW92ZXMgdGhhdCB3YWl0ZWQgYXJlIHNraXBwZWQuCiAgICAgICAgICAgICAgICBsZXQgbXV0IHB0ID0gUE9JTlQ6OmRlZmF1bHQoKTsKICAgICAgICAgICAgICAgIGlmIHVuc2FmZSB7IEdldEN1cnNvclBvcygmbXV0IHB0KSB9LmlzX29rKCkgewogICAgICAgICAgICAgICAgICAgIHNlbGYuYXQgPSAocHQueCwgcHQueSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgaWYgbGV0IEVycihlKSA9IHNlbGYuZHJhdyhkZXYsIHRleHQsIHRoZW1lKSB7CiAgICAgICAgICAgIGNyYXRlOjpsb2c6OmRlYnVnKCZmb3JtYXQhKCJwaWNrZXIgcmVkcmF3IGZhaWxlZDoge2V9IikpOwogICAgICAgIH0KICAgICAgICBOb25lCiAgICB9CgogICAgZm4gdGFrZSgmc2VsZiwgcjogUmVjdEkpIC0+IE9wdGlvbjxQaWNrZWQ+IHsKICAgICAgICBTb21lKHNlbGYuc2hvdC5jdXQocikubWFwX29yKFBpY2tlZDo6Tm90aGluZywgUGlja2VkOjpQYXJ0KSkKICAgIH0KCiAgICBmbiBkcmF3KCZtdXQgc2VsZiwgZGV2OiAmUmVuZGVyRGV2aWNlLCB0ZXh0OiAmVGV4dENhY2hlLCB0aGVtZTogJlRoZW1lKSAtPiBSZXN1bHQ8KCk+IHsKICAgICAgICBsZXQgcGFydCA9IHNlbGYucGFydCgpOwogICAgICAgIGxldCBkcmFnZ2luZyA9IHNlbGYuZnJvbS5pc19zb21lKCk7CiAgICAgICAgaWYgc2VsZi5zaG93biA9PSBTb21lKChwYXJ0LCBkcmFnZ2luZykpIHsKICAgICAgICAgICAgcmV0dXJuIE9rKCgpKTsKICAgICAgICB9CiAgICAgICAgc2VsZi5zaG93biA9IFNvbWUoKHBhcnQsIGRyYWdnaW5nKSk7CiAgICAgICAgbGV0IGFsbCA9IHNlbGYuc2hvdC5hdDsKICAgICAgICBsZXQgc2NyZWVuID0gc2VsZi5zY3JlZW5zLml0ZXIoKS5maW5kKHxtfCBtLnJlY3QuY29udGFpbnMoc2VsZi5hdC4wLCBzZWxmLmF0LjEpKTsKICAgICAgICBsZXQgKHMsIHNyKSA9IHNjcmVlbi5tYXBfb3IoKDEuMCwgYWxsKSwgfG18IChtLnNjYWxlLCBtLnJlY3QpKTsKICAgICAgICBsZXQgbG9jYWwgPSB8cjogUmVjdEl8IFJlY3RGIHsgeDogKHIubGVmdCAtIGFsbC5sZWZ0KSBhcyBmMzIsIHk6IChyLnRvcCAtIGFsbC50b3ApIGFzIGYzMiwgdzogci53aWR0aCgpIGFzIGYzMiwgaDogci5oZWlnaHQoKSBhcyBmMzIgfTsKICAgICAgICBsZXQgKGZ1bGwsIGJyaWdodCwgc3IpID0gKGxvY2FsKGFsbCksIGxvY2FsKHBhcnQpLCBsb2NhbChzcikpOwogICAgICAgIGxldCBwaWN0dXJlID0gJnNlbGYucGljdHVyZTsKICAgICAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiAxMy4wICogcywgd2VpZ2h0OiA2MDAsIGNvbG9yOiBXSElURSwgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgICAgICAvLyBEcmF3biBpbiBweDogdGhlIHNjcmVlbnMgbWF5IGRpZmZlciBpbiBzY2FsZS4KICAgICAgICBkcmF3X29uKHNlbGYudmlzdWFsLmNvbnRlbnRfc3VyZmFjZSgpLCAmZGV2LmR3cml0ZSwgdGV4dCwgdGhlbWUsIDEuMCwgfHB8IHsKICAgICAgICAgICAgcC5zY2FsZWRfaW1hZ2UocGljdHVyZSwgZnVsbCk7CiAgICAgICAgICAgIHAucm91bmRfcmVjdChmdWxsLCAwLjAsIFNIQURFKTsKICAgICAgICAgICAgbGV0IGxpbmUgPSAoTElORSAqIHMpLnJvdW5kKCkubWF4KDEuMCk7CiAgICAgICAgICAgIGxldCBlZGdlID0gUmVjdEYgeyB4OiBicmlnaHQueCAtIGxpbmUsIHk6IGJyaWdodC55IC0gbGluZSwgdzogYnJpZ2h0LncgKyAyLjAgKiBsaW5lLCBoOiBicmlnaHQuaCArIDIuMCAqIGxpbmUgfTsKICAgICAgICAgICAgcC5yb3VuZF9yZWN0KGVkZ2UsIDAuMCwgdGhlbWUuYWNjZW50KTsKICAgICAgICAgICAgcC5wdXNoX2NsaXAoYnJpZ2h0KTsKICAgICAgICAgICAgcC5zY2FsZWRfaW1hZ2UocGljdHVyZSwgZnVsbCk7CiAgICAgICAgICAgIHAucG9wX2NsaXAoKTsKICAgICAgICAgICAgbGV0IHNpemUgPSBmb3JtYXQhKCJ7fSDDlyB7fSIsIHBhcnQud2lkdGgoKSwgcGFydC5oZWlnaHQoKSk7CiAgICAgICAgICAgIGxldCB3ID0gcC50ZXh0X3dpZHRoKCZzaXplLCAmc3QpICsgMjAuMCAqIHM7CiAgICAgICAgICAgIGxldCBsYWJlbCA9IGxhYmVsX3BsYWNlKGJyaWdodCwgKHcsIExBQkVMX0ggKiBzKSwgOC4wICogcywgc3IpOwogICAgICAgICAgICBwLnJvdW5kX3JlY3QobGFiZWwsIGxhYmVsLmggLyAyLjAsIFBJTEwpOwogICAgICAgICAgICBwLnRleHQoJnNpemUsIGxhYmVsLCAmc3QpOwogICAgICAgICAgICBpZiAhZHJhZ2dpbmcgewogICAgICAgICAgICAgICAgbGV0IHcgPSBwLnRleHRfd2lkdGgoY3JhdGU6OmkxOG46OnRyKEhJTlQpLCAmc3QpICsgMzYuMCAqIHM7CiAgICAgICAgICAgICAgICBsZXQgcGlsbCA9IFJlY3RGIHsgeDogc3IueCArIChzci53IC0gdykgLyAyLjAsIHk6IHNyLnkgKyBzci5oICogMC44MiwgdywgaDogUElMTF9IICogcyB9OwogICAgICAgICAgICAgICAgcC5yb3VuZF9yZWN0KHBpbGwsIHBpbGwuaCAvIDIuMCwgUElMTCk7CiAgICAgICAgICAgICAgICBwLnRleHQoY3JhdGU6OmkxOG46OnRyKEhJTlQpLCBwaWxsLCAmc3QpOwogICAgICAgICAgICB9CiAgICAgICAgfSkKICAgIH0KfQoKLy8vIFdoZXJlIHRoZSBzaXplIGdvZXM6IHVuZGVyIHRoZSBwYXJ0J3MgcmlnaHQgZW5kLCBvciBpbnNpZGUgaXQgd2hlbiB0aGVyZQovLy8gaXMgbm8gcm9vbSBiZWxvdy4KZm4gbGFiZWxfcGxhY2UocGFydDogUmVjdEYsIHNpemU6IChmMzIsIGYzMiksIGdhcDogZjMyLCBzY3JlZW46IFJlY3RGKSAtPiBSZWN0RiB7CiAgICBsZXQgYmVsb3cgPSBwYXJ0LnkgKyBwYXJ0LmggKyBnYXA7CiAgICBsZXQgeSA9IGlmIGJlbG93ICsgc2l6ZS4xIDw9IHNjcmVlbi55ICsgc2NyZWVuLmggeyBiZWxvdyB9IGVsc2UgeyBwYXJ0LnkgKyBwYXJ0LmggLSBnYXAgLSBzaXplLjEgfTsKICAgIGxldCB4ID0gKHBhcnQueCArIHBhcnQudyAtIHNpemUuMCkubWluKHNjcmVlbi54ICsgc2NyZWVuLncgLSBnYXAgLSBzaXplLjApLm1heChzY3JlZW4ueCArIGdhcCk7CiAgICBSZWN0RiB7IHgsIHk6IHkubWF4KHNjcmVlbi55KSwgdzogc2l6ZS4wLCBoOiBzaXplLjEgfQp9CgppbXBsIERyb3AgZm9yIFBpY2tlciB7CiAgICBmbiBkcm9wKCZtdXQgc2VsZikgewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIC8vIE5vdGhpbmcgaXQgc2F5cyBmcm9tIG5vdyBvbiBjb3VudHMuCiAgICAgICAgICAgIFNldFdpbmRvd0xvbmdQdHJXKHNlbGYuaHduZCwgR1dMUF9VU0VSREFUQSwgMCk7CiAgICAgICAgICAgIC8vIFRoZSBrZXlib2FyZCBnb2VzIGJhY2ssIHVubGVzcyB0aGUgdXNlciBoYXMgbW92ZWQgb24uCiAgICAgICAgICAgIGlmIEdldEZvcmVncm91bmRXaW5kb3coKSA9PSBzZWxmLmh3bmQgJiYgIXNlbGYucHJldi5pc19pbnZhbGlkKCkgewogICAgICAgICAgICAgICAgbGV0IF8gPSBTZXRGb3JlZ3JvdW5kV2luZG93KHNlbGYucHJldik7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgbGV0IF8gPSBEZXN0cm95V2luZG93KHNlbGYuaHduZCk7CiAgICAgICAgfQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICBjb25zdCBmbiByKGxlZnQ6IGkzMiwgdG9wOiBpMzIsIHJpZ2h0OiBpMzIsIGJvdHRvbTogaTMyKSAtPiBSZWN0SSB7CiAgICAgICAgUmVjdEkgeyBsZWZ0LCB0b3AsIHJpZ2h0LCBib3R0b20gfQogICAgfQogICAgY29uc3QgU0NSRUVOOiBSZWN0SSA9IHIoMCwgMCwgMTkyMCwgMTA4MCk7CgogICAgI1t0ZXN0XQogICAgZm4gYV9jbGlja190YWtlc190aGVfZnJvbnRfd2luZG93X29yX3RoZV9zY3JlZW4oKSB7CiAgICAgICAgbGV0IHdpbmRvd3MgPSBbcigxMDAsIDEwMCwgNTAwLCA0MDApLCByKDAsIDAsIDkwMCwgOTAwKV07CiAgICAgICAgbGV0IGF0ID0gfHgsIHl8IHBhcnQoU29tZSgoeCwgeSkpLCAoeCArIDEsIHkpLCAmd2luZG93cywgJltTQ1JFRU5dLCBTQ1JFRU4pOwogICAgICAgIGFzc2VydF9lcSEoYXQoMjAwLCAyMDApLCB3aW5kb3dzWzBdKTsKICAgICAgICBhc3NlcnRfZXEhKGF0KDUwLCA1MCksIHdpbmRvd3NbMV0pOwogICAgICAgIGFzc2VydF9lcSEoYXQoMTUwMCwgNTApLCBTQ1JFRU4pOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfZHJhZ190YWtlc190aGVfYXJlYV9pbl9hbnlfZGlyZWN0aW9uKCkgewogICAgICAgIGxldCBkcmFnID0gfGEsIGJ8IHBhcnQoU29tZShhKSwgYiwgJltTQ1JFRU5dLCAmW1NDUkVFTl0sIFNDUkVFTik7CiAgICAgICAgYXNzZXJ0X2VxIShkcmFnKCgxMCwgMjApLCAoMTEwLCA3MCkpLCByKDEwLCAyMCwgMTExLCA3MSkpOwogICAgICAgIGFzc2VydF9lcSEoZHJhZygoMTEwLCA3MCksICgxMCwgMjApKSwgcigxMCwgMjAsIDExMSwgNzEpKTsKICAgICAgICAvLyBUbyB0aGUgdmVyeSBsYXN0IHBpeGVsLgogICAgICAgIGFzc2VydF9lcSEoZHJhZygoMCwgMCksICgxOTE5LCAxMDc5KSksIFNDUkVFTik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX3NpemVfc3RheXNfb25fdGhlX3NjcmVlbigpIHsKICAgICAgICBsZXQgc2NyZWVuID0gUmVjdEYgeyB4OiAwLjAsIHk6IDAuMCwgdzogMTkyMC4wLCBoOiAxMDgwLjAgfTsKICAgICAgICBsZXQgbCA9IGxhYmVsX3BsYWNlKFJlY3RGIHsgeDogMTAuMCwgeTogMTAuMCwgdzogMzAwLjAsIGg6IDIwMC4wIH0sICg4MC4wLCAyNC4wKSwgOC4wLCBzY3JlZW4pOwogICAgICAgIGFzc2VydF9lcSEoKGwueCwgbC55KSwgKDIzMC4wLCAyMTguMCkpOwogICAgICAgIGxldCBsID0gbGFiZWxfcGxhY2Uoc2NyZWVuLCAoODAuMCwgMjQuMCksIDguMCwgc2NyZWVuKTsKICAgICAgICBhc3NlcnQhKGwueSArIGwuaCA8PSAxMDgwLjAgJiYgbC54ICsgbC53IDw9IDE5MjAuMCk7CiAgICAgICAgbGV0IHRpbnkgPSBsYWJlbF9wbGFjZShSZWN0RiB7IHg6IDAuMCwgeTogMC4wLCB3OiA1LjAsIGg6IDUuMCB9LCAoODAuMCwgMjQuMCksIDguMCwgc2NyZWVuKTsKICAgICAgICBhc3NlcnQhKHRpbnkueCA+PSAwLjApOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHNpZ25hbHNfY29tZV9iYWNrX2Zyb21fdGhlaXJfbnVtYmVycygpIHsKICAgICAgICBhc3NlcnRfZXEhKFNpZ25hbDo6ZnJvbV9pZChTaWduYWw6OlVwIGFzIHVzaXplKSwgU29tZShTaWduYWw6OlVwKSk7CiAgICAgICAgYXNzZXJ0X2VxIShTaWduYWw6OmZyb21faWQoMCksIE5vbmUpOwogICAgfQp9Cg==
+//! Picking what a screenshot shows: the screen stands still and dark, and
+//! the part under the pointer (a window, or the area dragged) is bright.
+
+use std::sync::Once;
+
+use windows::Foundation::Numerics::Vector2;
+use windows::Win32::Foundation::{HWND, LPARAM, LRESULT, POINT, WPARAM};
+use windows::Win32::Graphics::Direct2D::ID2D1Bitmap1;
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
+use windows::Win32::UI::Input::KeyboardAndMouse::{SetFocus, VK_ESCAPE, VK_RETURN};
+use windows::Win32::UI::WindowsAndMessaging::{
+    CreateWindowExW, DefWindowProcW, DestroyWindow, GWLP_USERDATA, GetCursorPos, GetForegroundWindow, GetWindowLongPtrW, HWND_TOPMOST, IDC_CROSS, LoadCursorW,
+    PostMessageW, RegisterClassExW, SWP_SHOWWINDOW, SetForegroundWindow, SetWindowLongPtrW, SetWindowPos, WA_INACTIVE, WM_ACTIVATE, WM_KEYDOWN, WM_LBUTTONDOWN,
+    WM_LBUTTONUP, WM_MOUSEMOVE, WM_RBUTTONUP, WNDCLASSEXW, WS_EX_NOREDIRECTIONBITMAP, WS_EX_TOOLWINDOW, WS_EX_TOPMOST, WS_POPUP,
+};
+use windows::core::{PCWSTR, Result, w};
+
+use super::capture::{Shot, windows as open_windows};
+use crate::config::{Backdrop, Rgba, Theme};
+use crate::events::WM_APP_PICKER;
+use crate::layout::{RectF, RectI};
+use crate::monitors::{self, MonitorInfo};
+use crate::render::device::RenderDevice;
+use crate::render::image::upload_pbgra;
+use crate::render::island::IslandVisual;
+use crate::ui::painter::{Align, TextCache, TextStyle, draw_on};
+
+const CLASS: PCWSTR = w!("PixelPerchPicker");
+const HINT: &str = k!("Drag over an area, or click a window  ·  Enter takes everything  ·  Esc");
+
+/// Less movement than this (px) is a click, not an area.
+const CLICK: i32 = 4;
+const SHADE: Rgba = Rgba(0, 0, 0, 0x73);
+const PILL: Rgba = Rgba(0x1C, 0x1C, 0x1E, 0xE6);
+const WHITE: Rgba = Rgba(0xFF, 0xFF, 0xFF, 0xFF);
+/// Sizes in DIP.
+const LINE: f32 = 1.5;
+const PILL_H: f32 = 32.0;
+const LABEL_H: f32 = 24.0;
+
+/// What the picker's window tells the island's.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Signal {
+    Move = 1,
+    Down,
+    Up,
+    Everything,
+    Cancel,
+}
+
+impl Signal {
+    pub fn from_id(id: usize) -> Option<Signal> {
+        [Signal::Move, Signal::Down, Signal::Up, Signal::Everything, Signal::Cancel].into_iter().find(|s| *s as usize == id)
+    }
+}
+
+/// How picking ended.
+pub enum Picked {
+    Nothing,
+    Part(Shot),
+}
+
+/// What would be taken with the pointer at `at`, pressed at `from`.
+fn part(from: Option<(i32, i32)>, at: (i32, i32), windows: &[RectI], screens: &[RectI], all: RectI) -> RectI {
+    if let Some(f) = from.filter(|f| (f.0 - at.0).abs() >= CLICK || (f.1 - at.1).abs() >= CLICK) {
+        // Both ends are in it: the last row and column can be reached.
+        return RectI { left: f.0.min(at.0), top: f.1.min(at.1), right: f.0.max(at.0) + 1, bottom: f.1.max(at.1) + 1 };
+    }
+    windows.iter().chain(screens).find(|r| r.contains(at.0, at.1)).copied().unwrap_or(all)
+}
+
+fn register_class() {
+    static ONCE: Once = Once::new();
+    ONCE.call_once(|| unsafe {
+        let Ok(instance) = GetModuleHandleW(None) else { return };
+        let wc = WNDCLASSEXW {
+            cbSize: size_of::<WNDCLASSEXW>() as u32,
+            lpfnWndProc: Some(wndproc),
+            hInstance: instance.into(),
+            hCursor: LoadCursorW(None, IDC_CROSS).unwrap_or_default(),
+            lpszClassName: CLASS,
+            ..Default::default()
+        };
+        RegisterClassExW(&wc);
+    });
+}
+
+unsafe extern "system" fn wndproc(hwnd: HWND, msg: u32, wp: WPARAM, lp: LPARAM) -> LRESULT {
+    let signal = match msg {
+        WM_MOUSEMOVE => Some(Signal::Move),
+        WM_LBUTTONDOWN => Some(Signal::Down),
+        WM_LBUTTONUP => Some(Signal::Up),
+        WM_RBUTTONUP => Some(Signal::Cancel),
+        WM_KEYDOWN if wp.0 as u16 == VK_ESCAPE.0 => Some(Signal::Cancel),
+        WM_KEYDOWN if wp.0 as u16 == VK_RETURN.0 => Some(Signal::Everything),
+        // Another window came to the front.
+        WM_ACTIVATE if wp.0 as u32 & 0xFFFF == WA_INACTIVE => Some(Signal::Cancel),
+        _ => None,
+    };
+    unsafe {
+        let Some(s) = signal else { return DefWindowProcW(hwnd, msg, wp, lp) };
+        let island = GetWindowLongPtrW(hwnd, GWLP_USERDATA);
+        if island != 0 {
+            let _ = PostMessageW(Some(HWND(island as *mut _)), WM_APP_PICKER, WPARAM(s as usize), lp);
+        }
+    }
+    LRESULT(0)
+}
+
+pub struct Picker {
+    hwnd: HWND,
+    visual: IslandVisual,
+    shot: Shot,
+    picture: ID2D1Bitmap1,
+    windows: Vec<RectI>,
+    screens: Vec<MonitorInfo>,
+    from: Option<(i32, i32)>,
+    at: (i32, i32),
+    /// What is bright now, and whether an area is being dragged.
+    shown: Option<(RectI, bool)>,
+    /// The window that had the keyboard before.
+    prev: HWND,
+}
+
+impl Picker {
+    pub fn open(shot: Shot, island: HWND, dev: &RenderDevice, text: &TextCache, theme: &Theme) -> Result<Picker> {
+        register_class();
+        let all = shot.at;
+        let windows = open_windows();
+        let picture = upload_pbgra(dev, all.width() as u32, all.height() as u32, &shot.px)?;
+        let (w, h) = (all.width(), all.height());
+        unsafe {
+            let mut pt = POINT::default();
+            GetCursorPos(&mut pt)?;
+            let ex = WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOREDIRECTIONBITMAP;
+            let instance = GetModuleHandleW(None)?.into();
+            let hwnd = CreateWindowExW(ex, CLASS, w!("PixelPerch screenshot"), WS_POPUP, all.left, all.top, w, h, None, None, Some(instance), None)?;
+            let visual = IslandVisual::new(dev, hwnd).inspect_err(|_| {
+                let _ = DestroyWindow(hwnd);
+            })?;
+            let prev = GetForegroundWindow();
+            // From here on dropping it destroys the window.
+            let mut p =
+                Picker { hwnd, visual, shot, picture, windows, screens: monitors::enumerate(), from: None, at: (pt.x, pt.y), shown: None, prev };
+            let size = Vector2 { x: w as f32, y: h as f32 };
+            p.visual.set_theme(&Theme { backdrop: Backdrop::Solid, tint: Rgba(0, 0, 0, 0xFF), ..theme.clone() })?;
+            p.visual.resize_content(dev, size.x, size.y)?;
+            p.visual.set_shape(size, Vector2 { x: 0.0, y: 0.0 }, 0.0, None, 0.0, false)?;
+            p.draw(dev, text, theme)?;
+            SetWindowPos(hwnd, Some(HWND_TOPMOST), all.left, all.top, w, h, SWP_SHOWWINDOW)?;
+            let _ = SetForegroundWindow(hwnd);
+            let _ = SetFocus(Some(hwnd));
+            // Last: what happened while it opened doesn't count.
+            SetWindowLongPtrW(hwnd, GWLP_USERDATA, island.0 as isize);
+            Ok(p)
+        }
+    }
+
+    fn part(&self) -> RectI {
+        let screens: Vec<RectI> = self.screens.iter().map(|m| m.rect).collect();
+        part(self.from, self.at, &self.windows, &screens, self.shot.at)
+    }
+
+    /// `Some` once something (or nothing) was picked.
+    pub fn on_signal(&mut self, s: Signal, lp: LPARAM, dev: &RenderDevice, text: &TextCache, theme: &Theme) -> Option<Picked> {
+        let here = ((lp.0 & 0xFFFF) as i16 as i32 + self.shot.at.left, ((lp.0 >> 16) & 0xFFFF) as i16 as i32 + self.shot.at.top);
+        match s {
+            Signal::Cancel => return Some(Picked::Nothing),
+            Signal::Everything => return self.take(self.shot.at),
+            Signal::Down => (self.from, self.at) = (Some(here), here),
+            // Pressed before the picker was there: not meant for it.
+            Signal::Up if self.from.is_none() => {}
+            Signal::Up => {
+                self.at = here;
+                return self.take(self.part());
+            }
+            Signal::Move => {
+                // Where it is by now: moves that waited are skipped.
+                let mut pt = POINT::default();
+                if unsafe { GetCursorPos(&mut pt) }.is_ok() {
+                    self.at = (pt.x, pt.y);
+                }
+            }
+        }
+        if let Err(e) = self.draw(dev, text, theme) {
+            crate::log::debug(&format!("picker redraw failed: {e}"));
+        }
+        None
+    }
+
+    fn take(&self, r: RectI) -> Option<Picked> {
+        Some(self.shot.cut(r).map_or(Picked::Nothing, Picked::Part))
+    }
+
+    fn draw(&mut self, dev: &RenderDevice, text: &TextCache, theme: &Theme) -> Result<()> {
+        let part = self.part();
+        let dragging = self.from.is_some();
+        if self.shown == Some((part, dragging)) {
+            return Ok(());
+        }
+        self.shown = Some((part, dragging));
+        let all = self.shot.at;
+        let screen = self.screens.iter().find(|m| m.rect.contains(self.at.0, self.at.1));
+        let (s, sr) = screen.map_or((1.0, all), |m| (m.scale, m.rect));
+        let local = |r: RectI| RectF { x: (r.left - all.left) as f32, y: (r.top - all.top) as f32, w: r.width() as f32, h: r.height() as f32 };
+        let (full, bright, sr) = (local(all), local(part), local(sr));
+        let picture = &self.picture;
+        let st = TextStyle { size: 13.0 * s, weight: 600, color: WHITE, align: Align::Center, ..TextStyle::default() };
+        // Drawn in px: the screens may differ in scale.
+        draw_on(self.visual.content_surface(), &dev.dwrite, text, theme, 1.0, |p| {
+            p.scaled_image(picture, full);
+            p.round_rect(full, 0.0, SHADE);
+            let line = (LINE * s).round().max(1.0);
+            let edge = RectF { x: bright.x - line, y: bright.y - line, w: bright.w + 2.0 * line, h: bright.h + 2.0 * line };
+            p.round_rect(edge, 0.0, theme.accent);
+            p.push_clip(bright);
+            p.scaled_image(picture, full);
+            p.pop_clip();
+            let size = format!("{} × {}", part.width(), part.height());
+            let w = p.text_width(&size, &st) + 20.0 * s;
+            let label = label_place(bright, (w, LABEL_H * s), 8.0 * s, sr);
+            p.round_rect(label, label.h / 2.0, PILL);
+            p.text(&size, label, &st);
+            if !dragging {
+                let w = p.text_width(crate::i18n::tr(HINT), &st) + 36.0 * s;
+                let pill = RectF { x: sr.x + (sr.w - w) / 2.0, y: sr.y + sr.h * 0.82, w, h: PILL_H * s };
+                p.round_rect(pill, pill.h / 2.0, PILL);
+                p.text(crate::i18n::tr(HINT), pill, &st);
+            }
+        })
+    }
+}
+
+/// Where the size goes: under the part's right end, or inside it when there
+/// is no room below.
+fn label_place(part: RectF, size: (f32, f32), gap: f32, screen: RectF) -> RectF {
+    let below = part.y + part.h + gap;
+    let y = if below + size.1 <= screen.y + screen.h { below } else { part.y + part.h - gap - size.1 };
+    let x = (part.x + part.w - size.0).min(screen.x + screen.w - gap - size.0).max(screen.x + gap);
+    RectF { x, y: y.max(screen.y), w: size.0, h: size.1 }
+}
+
+impl Drop for Picker {
+    fn drop(&mut self) {
+        unsafe {
+            // Nothing it says from now on counts.
+            SetWindowLongPtrW(self.hwnd, GWLP_USERDATA, 0);
+            // The keyboard goes back, unless the user has moved on.
+            if GetForegroundWindow() == self.hwnd && !self.prev.is_invalid() {
+                let _ = SetForegroundWindow(self.prev);
+            }
+            let _ = DestroyWindow(self.hwnd);
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const fn r(left: i32, top: i32, right: i32, bottom: i32) -> RectI {
+        RectI { left, top, right, bottom }
+    }
+    const SCREEN: RectI = r(0, 0, 1920, 1080);
+
+    #[test]
+    fn a_click_takes_the_front_window_or_the_screen() {
+        let windows = [r(100, 100, 500, 400), r(0, 0, 900, 900)];
+        let at = |x, y| part(Some((x, y)), (x + 1, y), &windows, &[SCREEN], SCREEN);
+        assert_eq!(at(200, 200), windows[0]);
+        assert_eq!(at(50, 50), windows[1]);
+        assert_eq!(at(1500, 50), SCREEN);
+    }
+
+    #[test]
+    fn a_drag_takes_the_area_in_any_direction() {
+        let drag = |a, b| part(Some(a), b, &[SCREEN], &[SCREEN], SCREEN);
+        assert_eq!(drag((10, 20), (110, 70)), r(10, 20, 111, 71));
+        assert_eq!(drag((110, 70), (10, 20)), r(10, 20, 111, 71));
+        // To the very last pixel.
+        assert_eq!(drag((0, 0), (1919, 1079)), SCREEN);
+    }
+
+    #[test]
+    fn the_size_stays_on_the_screen() {
+        let screen = RectF { x: 0.0, y: 0.0, w: 1920.0, h: 1080.0 };
+        let l = label_place(RectF { x: 10.0, y: 10.0, w: 300.0, h: 200.0 }, (80.0, 24.0), 8.0, screen);
+        assert_eq!((l.x, l.y), (230.0, 218.0));
+        let l = label_place(screen, (80.0, 24.0), 8.0, screen);
+        assert!(l.y + l.h <= 1080.0 && l.x + l.w <= 1920.0);
+        let tiny = label_place(RectF { x: 0.0, y: 0.0, w: 5.0, h: 5.0 }, (80.0, 24.0), 8.0, screen);
+        assert!(tiny.x >= 0.0);
+    }
+
+    #[test]
+    fn signals_come_back_from_their_numbers() {
+        assert_eq!(Signal::from_id(Signal::Up as usize), Some(Signal::Up));
+        assert_eq!(Signal::from_id(0), None);
+    }
+}

@@ -1,1 +1,339 @@
-Ly8hIFRoZSBwcmV2aWV3J3Mgd2luZG93OiBnbGFzcyBpbiB0aGUgbWlkZGxlIG9mIHRoZSBzY3JlZW4sIG5ldmVyIHRha2luZwovLyEgdGhlIGtleWJvYXJkLgoKdXNlIHN0ZDo6c3luYzo6T25jZTsKCnVzZSB3aW5kb3dzOjpGb3VuZGF0aW9uOjpOdW1lcmljczo6VmVjdG9yMjsKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7SFdORCwgTFBBUkFNLCBMUkVTVUxULCBSRUNULCBXUEFSQU19Owp1c2Ugd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpEaXJlY3QyRDo6SUQyRDFCaXRtYXAxOwp1c2Ugd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpEd206OntEV01XQV9VU0VfSE9TVEJBQ0tEUk9QQlJVU0gsIER3bVNldFdpbmRvd0F0dHJpYnV0ZX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6R3JhcGhpY3M6OkdkaTo6e01PTklUT1JfREVGQVVMVFRPTkVBUkVTVCwgTW9uaXRvckZyb21XaW5kb3d9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6TGlicmFyeUxvYWRlcjo6R2V0TW9kdWxlSGFuZGxlVzsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6ewogICAgQ3JlYXRlV2luZG93RXhXLCBEZWZXaW5kb3dQcm9jVywgRGVzdHJveVdpbmRvdywgR1dMUF9VU0VSREFUQSwgR2V0Q2xpZW50UmVjdCwgR2V0V2luZG93TG9uZ1B0clcsIEhXTkRfVE9QTU9TVCwgSURDX0FSUk9XLCBMb2FkQ3Vyc29yVywgTUFfTk9BQ1RJVkFURSwKICAgIFBvc3RNZXNzYWdlVywgUmVnaXN0ZXJDbGFzc0V4VywgU1dQX05PQUNUSVZBVEUsIFNXUF9TSE9XV0lORE9XLCBTZXRXaW5kb3dMb25nUHRyVywgU2V0V2luZG93UG9zLCBXTV9MQlVUVE9OVVAsIFdNX01PVVNFQUNUSVZBVEUsIFdNX01PVVNFV0hFRUwsCiAgICBXTkRDTEFTU0VYVywgV1NfRVhfTk9BQ1RJVkFURSwgV1NfRVhfTk9SRURJUkVDVElPTkJJVE1BUCwgV1NfRVhfVE9PTFdJTkRPVywgV1NfRVhfVE9QTU9TVCwgV1NfUE9QVVAsCn07CnVzZSB3aW5kb3dzOjpjb3JlOjp7Qk9PTCwgUENXU1RSLCBSZXN1bHQsIHd9OwoKdXNlIHN1cGVyOjpTaWduYWw7CnVzZSBzdXBlcjo6Y29udGVudDo6e0JvZHksIExvYWRlZH07CnVzZSBzdXBlcjo6aGFuZGxlcjo6U2hvd247CnVzZSBjcmF0ZTo6Y29uZmlnOjp7UmdiYSwgVGhlbWV9Owp1c2UgY3JhdGU6OmV2ZW50czo6V01fQVBQX1BSRVZJRVc7CnVzZSBjcmF0ZTo6bGF5b3V0OjpSZWN0RjsKdXNlIGNyYXRlOjpsb2c7CnVzZSBjcmF0ZTo6bW9uaXRvcnM6OntzZWxmLCBNb25pdG9ySW5mb307CnVzZSBjcmF0ZTo6cmVuZGVyOjpkZXZpY2U6OlJlbmRlckRldmljZTsKdXNlIGNyYXRlOjpyZW5kZXI6OmltYWdlOjp1cGxvYWRfcGJncmE7CnVzZSBjcmF0ZTo6cmVuZGVyOjppc2xhbmQ6OklzbGFuZFZpc3VhbDsKdXNlIGNyYXRlOjp1aTo6cGFpbnRlcjo6e0FsaWduLCBQYWludGVyLCBUZXh0Q2FjaGUsIFRleHRTdHlsZSwgZHJhd19vbn07Cgpjb25zdCBDTEFTUzogUENXU1RSID0gdyEoIlBpeGVsUGVyY2hQcmV2aWV3Iik7CgovLy8gU2l6ZXMgaW4gRElQLgpjb25zdCBSQURJVVM6IGYzMiA9IDE4LjA7CmNvbnN0IEhFQUQ6IGYzMiA9IDUyLjA7CmNvbnN0IFBBRDogZjMyID0gMTIuMDsKY29uc3QgQlVUVE9OOiBmMzIgPSAzNi4wOwovLy8gQSBwaWN0dXJlIG5ldmVyIGdldHMgbW9yZSBvZiB0aGUgc2NyZWVuIHRoYW4gdGhpcywgbm9yIGxlc3Mgcm9vbSB0aGFuIHRoYXQuCmNvbnN0IFNIQVJFOiBmMzIgPSAwLjc4Owpjb25zdCBMRUFTVDogKGYzMiwgZjMyKSA9ICg0MDAuMCwgMTgwLjApOwpjb25zdCBURVhUX1BBR0U6IChmMzIsIGYzMikgPSAoNzgwLjAsIDYyMC4wKTsKY29uc3QgSUNPTl9QQUdFOiAoZjMyLCBmMzIpID0gKDQwMC4wLCAxOTAuMCk7Ci8vLyBSb29tIGZvciBhIHBhZ2Ugb3IgYSB2aWRlbyBzaG93biBieSBpdHMgaGFuZGxlci4KY29uc3QgRE9DX1BBR0U6IChmMzIsIGYzMikgPSAoOTYwLjAsIDcyMC4wKTsKY29uc3QgSUNPTjogZjMyID0gMTI4LjA7CmNvbnN0IExJTkVfSDogZjMyID0gMTguMDsKY29uc3QgVEVYVDogZjMyID0gMTMuMDsKLy8vIEhvdyBmYXIgb25lIG5vdGNoIG9mIHRoZSB3aGVlbCBnb2VzLgpjb25zdCBXSEVFTF9MSU5FUzogaTMyID0gMzsKY29uc3QgREVOU0U6IHU4ID0gMHhGNjsKY29uc3QgVEFCOiAmc3RyID0gIiAgICAiOwoKY29uc3QgR0xZUEhfT1BFTjogY2hhciA9ICdcdXtFOEE3fSc7CmNvbnN0IEdMWVBIX0NMT1NFOiBjaGFyID0gJ1x1e0U3MTF9JzsKCi8vLyBUaGUgYm9keSdzIHNpemUgKERJUCkgZm9yIGEgZmlsZSBvbiBhIHNjcmVlbiBvZiBgc2NyZWVuYCBESVAuCmZuIGJvZHlfc2l6ZShib2R5OiAmQm9keSwgc2NyZWVuOiAoZjMyLCBmMzIpLCBzY2FsZTogZjMyKSAtPiAoZjMyLCBmMzIpIHsKICAgIGxldCBtb3N0ID0gKHNjcmVlbi4wICogU0hBUkUsIHNjcmVlbi4xICogU0hBUkUgLSBIRUFEKTsKICAgIG1hdGNoIGJvZHkgewogICAgICAgIEJvZHk6OlBpY3R1cmUocCkgPT4gewogICAgICAgICAgICBsZXQgb3duID0gKHAuc2l6ZS4wLm1heCgxKSBhcyBmMzIgLyBzY2FsZSwgcC5zaXplLjEubWF4KDEpIGFzIGYzMiAvIHNjYWxlKTsKICAgICAgICAgICAgbGV0IGsgPSAobW9zdC4wIC8gb3duLjApLm1pbihtb3N0LjEgLyBvd24uMSkubWluKDEuMCk7CiAgICAgICAgICAgICgob3duLjAgKiBrKS5yb3VuZCgpLCAob3duLjEgKiBrKS5yb3VuZCgpKQogICAgICAgIH0KICAgICAgICBCb2R5OjpUZXh0KF8pID0+IChURVhUX1BBR0UuMC5taW4obW9zdC4wKSwgVEVYVF9QQUdFLjEubWluKG1vc3QuMSkpLAogICAgICAgIEJvZHk6Okljb24oXykgPT4gSUNPTl9QQUdFLAogICAgICAgIEJvZHk6OkhhbmRsZXIoLi4pID0+IChET0NfUEFHRS4wLm1pbihtb3N0LjApLCBET0NfUEFHRS4xLm1pbihtb3N0LjEpKSwKICAgIH0KfQoKLy8vIGB0ZXh0YCBpbiBsaW5lcyBvZiBhdCBtb3N0IGBjb2xzYCBjaGFyYWN0ZXJzLgpmbiBsaW5lcyh0ZXh0OiAmc3RyLCBjb2xzOiB1c2l6ZSkgLT4gVmVjPFN0cmluZz4gewogICAgbGV0IGNvbHMgPSBjb2xzLm1heCg4KTsKICAgIGxldCBtdXQgb3V0ID0gVmVjOjpuZXcoKTsKICAgIGZvciBsaW5lIGluIHRleHQubGluZXMoKSB7CiAgICAgICAgbGV0IGxpbmUgPSBsaW5lLnJlcGxhY2UoJ1x0JywgVEFCKTsKICAgICAgICBsZXQgY2hhcnM6IFZlYzxjaGFyPiA9IGxpbmUuY2hhcnMoKS5maWx0ZXIofGN8ICFjLmlzX2NvbnRyb2woKSkuY29sbGVjdCgpOwogICAgICAgIGlmIGNoYXJzLmlzX2VtcHR5KCkgewogICAgICAgICAgICBvdXQucHVzaChTdHJpbmc6Om5ldygpKTsKICAgICAgICB9CiAgICAgICAgb3V0LmV4dGVuZChjaGFycy5jaHVua3MoY29scykubWFwKHxjfCBjLml0ZXIoKS5jb2xsZWN0Ojo8U3RyaW5nPigpKSk7CiAgICB9CiAgICBvdXQKfQoKLy8vIFRoZSB0aGVtZSB3aXRoIGEgdGhpY2tlciB0aW50OiB3aGF0IGlzIGJlaGluZCBtdXN0IG5vdCBzaG93IHRocm91Z2ggdGhlCi8vLyB3b3JkcyBvZiBhIHRleHQuCmZuIGRlbnNlKHRoZW1lOiAmVGhlbWUpIC0+IFRoZW1lIHsKICAgIGxldCB0ID0gdGhlbWUudGludDsKICAgIFRoZW1lIHsgdGludDogUmdiYSh0LjAsIHQuMSwgdC4yLCB0LjMubWF4KERFTlNFKSksIC4udGhlbWUuY2xvbmUoKSB9Cn0KCi8vLyBUaGUgaGVhZGVyJ3MgYnV0dG9ucyBmb3IgYSB3aW5kb3cgYHdgIERJUCB3aWRlOiBvcGVuLCBjbG9zZS4KZm4gYnV0dG9ucyh3OiBmMzIpIC0+IFtSZWN0RjsgMl0gewogICAgbGV0IHkgPSAoSEVBRCAtIEJVVFRPTikgLyAyLjA7CiAgICBsZXQgY2xvc2UgPSBSZWN0RiB7IHg6IHcgLSBQQUQgLSBCVVRUT04gKyA0LjAsIHksIHc6IEJVVFRPTiwgaDogQlVUVE9OIH07CiAgICBbUmVjdEYgeyB4OiBjbG9zZS54IC0gQlVUVE9OLCAuLmNsb3NlIH0sIGNsb3NlXQp9CgpmbiByZWdpc3Rlcl9jbGFzcygpIHsKICAgIHN0YXRpYyBPTkNFOiBPbmNlID0gT25jZTo6bmV3KCk7CiAgICBPTkNFLmNhbGxfb25jZSh8fCB1bnNhZmUgewogICAgICAgIGxldCBPayhpbnN0YW5jZSkgPSBHZXRNb2R1bGVIYW5kbGVXKE5vbmUpIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBsZXQgd2MgPSBXTkRDTEFTU0VYVyB7CiAgICAgICAgICAgIGNiU2l6ZTogc2l6ZV9vZjo6PFdORENMQVNTRVhXPigpIGFzIHUzMiwKICAgICAgICAgICAgbHBmblduZFByb2M6IFNvbWUod25kcHJvYyksCiAgICAgICAgICAgIGhJbnN0YW5jZTogaW5zdGFuY2UuaW50bygpLAogICAgICAgICAgICBoQ3Vyc29yOiBMb2FkQ3Vyc29yVyhOb25lLCBJRENfQVJST1cpLnVud3JhcF9vcl9kZWZhdWx0KCksCiAgICAgICAgICAgIGxwc3pDbGFzc05hbWU6IENMQVNTLAogICAgICAgICAgICAuLkRlZmF1bHQ6OmRlZmF1bHQoKQogICAgICAgIH07CiAgICAgICAgUmVnaXN0ZXJDbGFzc0V4Vygmd2MpOwogICAgfSk7Cn0KCi8vLyBDbGlja3MgYW5kIHRoZSB3aGVlbCBnbyB0byB0aGUgaXNsYW5kJ3Mgd2luZG93LCB3aGljaCBvd25zIGV2ZXJ5dGhpbmcuCnVuc2FmZSBleHRlcm4gInN5c3RlbSIgZm4gd25kcHJvYyhod25kOiBIV05ELCBtc2c6IHUzMiwgd3A6IFdQQVJBTSwgbHA6IExQQVJBTSkgLT4gTFJFU1VMVCB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBzYXkgPSB8czogU2lnbmFsLCBsOiBpc2l6ZXwgewogICAgICAgICAgICBsZXQgaXNsYW5kID0gSFdORChHZXRXaW5kb3dMb25nUHRyVyhod25kLCBHV0xQX1VTRVJEQVRBKSBhcyAqbXV0IF8pOwogICAgICAgICAgICBsZXQgXyA9IFBvc3RNZXNzYWdlVyhTb21lKGlzbGFuZCksIFdNX0FQUF9QUkVWSUVXLCBXUEFSQU0ocyBhcyB1c2l6ZSksIExQQVJBTShsKSk7CiAgICAgICAgfTsKICAgICAgICBtYXRjaCBtc2cgewogICAgICAgICAgICBXTV9NT1VTRUFDVElWQVRFID0+IExSRVNVTFQoTUFfTk9BQ1RJVkFURSBhcyBpc2l6ZSksCiAgICAgICAgICAgIFdNX0xCVVRUT05VUCA9PiB7CiAgICAgICAgICAgICAgICBsZXQgbXV0IHIgPSBEZWZhdWx0OjpkZWZhdWx0KCk7CiAgICAgICAgICAgICAgICBsZXQgXyA9IEdldENsaWVudFJlY3QoaHduZCwgJm11dCByKTsKICAgICAgICAgICAgICAgIGxldCBzY2FsZSA9IHdpbmRvd3M6OldpbjMyOjpVSTo6SGlEcGk6OkdldERwaUZvcldpbmRvdyhod25kKS5tYXgoOTYpIGFzIGYzMiAvIDk2LjA7CiAgICAgICAgICAgICAgICBsZXQgKHgsIHkpID0gKChscC4wICYgMHhGRkZGKSBhcyBpMTYgYXMgZjMyIC8gc2NhbGUsICgobHAuMCA+PiAxNikgJiAweEZGRkYpIGFzIGkxNiBhcyBmMzIgLyBzY2FsZSk7CiAgICAgICAgICAgICAgICBsZXQgW29wZW4sIGNsb3NlXSA9IGJ1dHRvbnMoci5yaWdodCBhcyBmMzIgLyBzY2FsZSk7CiAgICAgICAgICAgICAgICBpZiBjbG9zZS5jb250YWlucyh4LCB5KSB7CiAgICAgICAgICAgICAgICAgICAgc2F5KFNpZ25hbDo6Q2xvc2UsIDApOwogICAgICAgICAgICAgICAgfSBlbHNlIGlmIG9wZW4uY29udGFpbnMoeCwgeSkgewogICAgICAgICAgICAgICAgICAgIHNheShTaWduYWw6Ok9wZW4sIDApOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgTFJFU1VMVCgwKQogICAgICAgICAgICB9CiAgICAgICAgICAgIFdNX01PVVNFV0hFRUwgPT4gewogICAgICAgICAgICAgICAgc2F5KFNpZ25hbDo6V2hlZWwsICgod3AuMCA+PiAxNikgJiAweEZGRkYpIGFzIGkxNiBhcyBpc2l6ZSk7CiAgICAgICAgICAgICAgICBMUkVTVUxUKDApCiAgICAgICAgICAgIH0KICAgICAgICAgICAgXyA9PiBEZWZXaW5kb3dQcm9jVyhod25kLCBtc2csIHdwLCBscCksCiAgICAgICAgfQogICAgfQp9CgpwdWIgc3RydWN0IFByZXZpZXdXaW5kb3cgewogICAgaHduZDogSFdORCwKICAgIHZpc3VhbDogSXNsYW5kVmlzdWFsLAogICAgZmlsZTogTG9hZGVkLAogICAgcGljdHVyZTogT3B0aW9uPElEMkQxQml0bWFwMT4sCiAgICBsaW5lczogVmVjPFN0cmluZz4sCiAgICAvLy8gVGhlIGZpcnN0IGxpbmUgb24gdmlldy4KICAgIHRvcDogdXNpemUsCiAgICBzaXplOiAoZjMyLCBmMzIpLAogICAgc2NhbGU6IGYzMiwKICAgIC8vLyBUaGUgZmlsZSBhcyBpdHMgcHJldmlldyBoYW5kbGVyIHNob3dzIGl0LCB3aGlsZSBvbmUgZG9lcy4KICAgIHNob3duOiBPcHRpb248U2hvd24+LAp9CgppbXBsIFByZXZpZXdXaW5kb3cgewogICAgcHViIGZuIG9wZW4oZmlsZTogTG9hZGVkLCBleHBsb3JlcjogSFdORCwgaXNsYW5kOiBIV05ELCBkZXY6ICZSZW5kZXJEZXZpY2UsIHRleHQ6ICZUZXh0Q2FjaGUsIHRoZW1lOiAmVGhlbWUpIC0+IFJlc3VsdDxQcmV2aWV3V2luZG93PiB7CiAgICAgICAgcmVnaXN0ZXJfY2xhc3MoKTsKICAgICAgICBsZXQgZXggPSBXU19FWF9UT09MV0lORE9XIHwgV1NfRVhfVE9QTU9TVCB8IFdTX0VYX05PQUNUSVZBVEUgfCBXU19FWF9OT1JFRElSRUNUSU9OQklUTUFQOwogICAgICAgIGxldCBod25kID0KICAgICAgICAgICAgdW5zYWZlIHsgQ3JlYXRlV2luZG93RXhXKGV4LCBDTEFTUywgdyEoIlBpeGVsUGVyY2ggcHJldmlldyIpLCBXU19QT1BVUCwgMCwgMCwgMTYsIDE2LCBOb25lLCBOb25lLCBTb21lKEdldE1vZHVsZUhhbmRsZVcoTm9uZSk/LmludG8oKSksIE5vbmUpPyB9OwogICAgICAgIGxldCBvbiA9IEJPT0woMSk7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgU2V0V2luZG93TG9uZ1B0clcoaHduZCwgR1dMUF9VU0VSREFUQSwgaXNsYW5kLjAgYXMgaXNpemUpOwogICAgICAgICAgICBsZXQgXyA9IER3bVNldFdpbmRvd0F0dHJpYnV0ZShod25kLCBEV01XQV9VU0VfSE9TVEJBQ0tEUk9QQlJVU0gsICgmb24gYXMgKmNvbnN0IEJPT0wpLmNhc3QoKSwgc2l6ZV9vZjo6PEJPT0w+KCkgYXMgdTMyKTsKICAgICAgICB9CiAgICAgICAgbGV0IHZpc3VhbCA9IElzbGFuZFZpc3VhbDo6bmV3KGRldiwgaHduZCkuaW5zcGVjdF9lcnIofF98IHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBfID0gRGVzdHJveVdpbmRvdyhod25kKTsKICAgICAgICB9KT87CiAgICAgICAgLy8gRnJvbSBoZXJlIG9uIGRyb3BwaW5nIGl0IGRlc3Ryb3lzIHRoZSB3aW5kb3cuCiAgICAgICAgbGV0IG11dCB3ID0gUHJldmlld1dpbmRvdyB7IGh3bmQsIHZpc3VhbCwgZmlsZSwgcGljdHVyZTogTm9uZSwgbGluZXM6IFZlYzo6bmV3KCksIHRvcDogMCwgc2l6ZTogTEVBU1QsIHNjYWxlOiAxLjAsIHNob3duOiBOb25lIH07CiAgICAgICAgdy52aXN1YWwuc2V0X3RoZW1lKCZkZW5zZSh0aGVtZSkpPzsKICAgICAgICB3LnJlZnJlc2goZXhwbG9yZXIsIGRldiwgdGV4dCwgdGhlbWUpPzsKICAgICAgICBsZXQgbWlkZGxlID0gVmVjdG9yMiB7IHg6IHcuc2l6ZS4wICogdy5zY2FsZSAvIDIuMCwgeTogdy5zaXplLjEgKiB3LnNjYWxlIC8gMi4wIH07CiAgICAgICAgdy52aXN1YWwucG9wKG1pZGRsZSwgdHJ1ZSk/OwogICAgICAgIE9rKHcpCiAgICB9CgogICAgcHViIGZuIGZpbGUoJnNlbGYpIC0+ICZMb2FkZWQgewogICAgICAgICZzZWxmLmZpbGUKICAgIH0KCiAgICAvLy8gU2hvd3MgYW5vdGhlciBmaWxlIGluIHRoZSBzYW1lIHdpbmRvdy4KICAgIHB1YiBmbiBzaG93KCZtdXQgc2VsZiwgZmlsZTogTG9hZGVkLCBleHBsb3JlcjogSFdORCwgZGV2OiAmUmVuZGVyRGV2aWNlLCB0ZXh0OiAmVGV4dENhY2hlLCB0aGVtZTogJlRoZW1lKSAtPiBSZXN1bHQ8KCk+IHsKICAgICAgICBzZWxmLmZpbGUgPSBmaWxlOwogICAgICAgIHNlbGYucmVmcmVzaChleHBsb3JlciwgZGV2LCB0ZXh0LCB0aGVtZSkKICAgIH0KCiAgICBmbiByZWZyZXNoKCZtdXQgc2VsZiwgZXhwbG9yZXI6IEhXTkQsIGRldjogJlJlbmRlckRldmljZSwgdGV4dDogJlRleHRDYWNoZSwgdGhlbWU6ICZUaGVtZSkgLT4gUmVzdWx0PCgpPiB7CiAgICAgICAgbGV0IG1vbjogTW9uaXRvckluZm8gPSBtb25pdG9yczo6aW5mb19mb3IodW5zYWZlIHsgTW9uaXRvckZyb21XaW5kb3coZXhwbG9yZXIsIE1PTklUT1JfREVGQVVMVFRPTkVBUkVTVCkgfSkub2tfb3JfZWxzZSh3aW5kb3dzOjpjb3JlOjpFcnJvcjo6ZW1wdHkpPzsKICAgICAgICAvLyBUaGUgbGFzdCBmaWxlJ3MgaGFuZGxlciBnb2VzIGJlZm9yZSBhbnl0aGluZyBlbHNlIGlzIGRyYXduLgogICAgICAgIHNlbGYuc2hvd24gPSBOb25lOwogICAgICAgIGxldCBzID0gbW9uLnNjYWxlOwogICAgICAgIHNlbGYuc2NhbGUgPSBzOwogICAgICAgIGxldCAoYncsIGJoKSA9IGJvZHlfc2l6ZSgmc2VsZi5maWxlLmJvZHksIChtb24ucmVjdC53aWR0aCgpIGFzIGYzMiAvIHMsIG1vbi5yZWN0LmhlaWdodCgpIGFzIGYzMiAvIHMpLCBzKTsKICAgICAgICBzZWxmLnNpemUgPSAoYncubWF4KExFQVNULjApICsgMi4wICogUEFELCBiaC5tYXgoTEVBU1QuMSkgKyBIRUFEICsgUEFEKTsKICAgICAgICBzZWxmLnBpY3R1cmUgPSBtYXRjaCAmc2VsZi5maWxlLmJvZHkgewogICAgICAgICAgICBCb2R5OjpQaWN0dXJlKHApIHwgQm9keTo6SWNvbihTb21lKHApKSB8IEJvZHk6OkhhbmRsZXIoXywgU29tZShwKSkgPT4gU29tZSh1cGxvYWRfcGJncmEoZGV2LCBwLnNpemUuMCwgcC5zaXplLjEsICZwLmRhdGEpPyksCiAgICAgICAgICAgIEJvZHk6OlRleHQoXykgfCBCb2R5OjpJY29uKE5vbmUpIHwgQm9keTo6SGFuZGxlcihfLCBOb25lKSA9PiBOb25lLAogICAgICAgIH07CiAgICAgICAgc2VsZi50b3AgPSAwOwogICAgICAgIHNlbGYubGluZXMgPSBWZWM6Om5ldygpOwogICAgICAgIGxldCAodywgaCkgPSAoKHNlbGYuc2l6ZS4wICogcykucm91bmQoKSwgKHNlbGYuc2l6ZS4xICogcykucm91bmQoKSk7CiAgICAgICAgc2VsZi52aXN1YWwucmVzaXplX2NvbnRlbnQoZGV2LCB3LCBoKT87CiAgICAgICAgc2VsZi52aXN1YWwuc2V0X3NoYXBlKFZlY3RvcjIgeyB4OiB3LCB5OiBoIH0sIFZlY3RvcjIgeyB4OiAwLjAsIHk6IDAuMCB9LCBSQURJVVMgKiBzLCBOb25lLCAwLjAsIGZhbHNlKT87CiAgICAgICAgc2VsZi5kcmF3KGRldiwgdGV4dCwgdGhlbWUpPzsKICAgICAgICBsZXQgKHgsIHkpID0gKG1vbi5yZWN0LmxlZnQgKyAobW9uLnJlY3Qud2lkdGgoKSAtIHcgYXMgaTMyKSAvIDIsIG1vbi5yZWN0LnRvcCArIChtb24ucmVjdC5oZWlnaHQoKSAtIGggYXMgaTMyKSAvIDIpOwogICAgICAgIHVuc2FmZSB7IFNldFdpbmRvd1BvcyhzZWxmLmh3bmQsIFNvbWUoSFdORF9UT1BNT1NUKSwgeCwgeSwgdyBhcyBpMzIsIGggYXMgaTMyLCBTV1BfTk9BQ1RJVkFURSB8IFNXUF9TSE9XV0lORE9XKT8gfTsKICAgICAgICBpZiBsZXQgQm9keTo6SGFuZGxlcihjbHNpZCwgXykgPSAmc2VsZi5maWxlLmJvZHkgewogICAgICAgICAgICBsZXQgYiA9IHNlbGYuYm9keV9yZWN0KCk7CiAgICAgICAgICAgIGxldCBhdCA9IHx2OiBmMzJ8ICh2ICogcykucm91bmQoKSBhcyBpMzI7CiAgICAgICAgICAgIGxldCByID0gUkVDVCB7IGxlZnQ6IHggKyBhdChiLngpLCB0b3A6IHkgKyBhdChiLnkpLCByaWdodDogeCArIGF0KGIueCArIGIudyksIGJvdHRvbTogeSArIGF0KGIueSArIGIuaCkgfTsKICAgICAgICAgICAgLy8gRmFpbGluZywgaXRzIHRodW1ibmFpbCBzdGF5cyBhbmQgdGhlIG9wZW4gYnV0dG9uIHN0aWxsIHdvcmtzLgogICAgICAgICAgICBzZWxmLnNob3duID0gU29tZShTaG93bjo6b3BlbigqY2xzaWQsIHNlbGYuZmlsZS5wYXRoLmNsb25lKCksIHIpKTsKICAgICAgICB9CiAgICAgICAgT2soKCkpCiAgICB9CgogICAgZm4gYm9keV9yZWN0KCZzZWxmKSAtPiBSZWN0RiB7CiAgICAgICAgUmVjdEYgeyB4OiBQQUQsIHk6IEhFQUQsIHc6IHNlbGYuc2l6ZS4wIC0gMi4wICogUEFELCBoOiBzZWxmLnNpemUuMSAtIEhFQUQgLSBQQUQgfQogICAgfQoKICAgIC8vLyBMaW5lcyBvZiB0ZXh0IHRoYXQgZml0LgogICAgZm4gcGFnZSgmc2VsZikgLT4gdXNpemUgewogICAgICAgICgoc2VsZi5ib2R5X3JlY3QoKS5oIC0gMi4wICogUEFEKSAvIExJTkVfSCkuZmxvb3IoKS5tYXgoMS4wKSBhcyB1c2l6ZQogICAgfQoKICAgIHB1YiBmbiBzY3JvbGwoJm11dCBzZWxmLCBkZWx0YTogaTMyLCBkZXY6ICZSZW5kZXJEZXZpY2UsIHRleHQ6ICZUZXh0Q2FjaGUsIHRoZW1lOiAmVGhlbWUpIHsKICAgICAgICBsZXQgYnkgPSAtKGRlbHRhLnNpZ251bSgpICogV0hFRUxfTElORVMgKiAoZGVsdGEuYWJzKCkgLyAxMjApLm1heCgxKSk7CiAgICAgICAgbGV0IGxhc3QgPSBzZWxmLmxpbmVzLmxlbigpLnNhdHVyYXRpbmdfc3ViKHNlbGYucGFnZSgpKTsKICAgICAgICBsZXQgdG9wID0gc2VsZi50b3Auc2F0dXJhdGluZ19hZGRfc2lnbmVkKGJ5IGFzIGlzaXplKS5taW4obGFzdCk7CiAgICAgICAgaWYgdG9wID09IHNlbGYudG9wIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBzZWxmLnRvcCA9IHRvcDsKICAgICAgICBpZiBsZXQgRXJyKGUpID0gc2VsZi5kcmF3KGRldiwgdGV4dCwgdGhlbWUpIHsKICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgicHJldmlldyByZWRyYXcgZmFpbGVkOiB7ZX0iKSk7CiAgICAgICAgfQogICAgfQoKICAgIGZuIGRyYXcoJm11dCBzZWxmLCBkZXY6ICZSZW5kZXJEZXZpY2UsIHRleHQ6ICZUZXh0Q2FjaGUsIHRoZW1lOiAmVGhlbWUpIC0+IFJlc3VsdDwoKT4gewogICAgICAgIGxldCBib2R5ID0gc2VsZi5ib2R5X3JlY3QoKTsKICAgICAgICBsZXQgbW9ubyA9IFRleHRTdHlsZSB7IHNpemU6IFRFWFQsIGNvbG9yOiB0aGVtZS50ZXh0LCBtb25vOiB0cnVlLCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICAgICAgbGV0IChwYWdlLCB0b3ApID0gKHNlbGYucGFnZSgpLCBzZWxmLnRvcCk7CiAgICAgICAgbGV0IFByZXZpZXdXaW5kb3cgeyB2aXN1YWwsIGZpbGUsIHBpY3R1cmUsIGxpbmVzOiBzaG93biwgc2l6ZSwgc2NhbGUsIC4uIH0gPSBzZWxmOwogICAgICAgIGRyYXdfb24odmlzdWFsLmNvbnRlbnRfc3VyZmFjZSgpLCAmZGV2LmR3cml0ZSwgdGV4dCwgdGhlbWUsICpzY2FsZSwgfHB8IHsKICAgICAgICAgICAgZHJhd19oZWFkKHAsIHNpemUuMCwgZmlsZSwgdGhlbWUpOwogICAgICAgICAgICBtYXRjaCAoJmZpbGUuYm9keSwgJipwaWN0dXJlKSB7CiAgICAgICAgICAgICAgICAoQm9keTo6UGljdHVyZShweCkgfCBCb2R5OjpIYW5kbGVyKF8sIFNvbWUocHgpKSwgU29tZShibXApKSA9PiBwLmltYWdlKGJtcCwgZml0dGVkKHB4LnNpemUsIGJvZHksICpzY2FsZSksIDEwLjApLAogICAgICAgICAgICAgICAgKEJvZHk6Okljb24oXyksIFNvbWUoYm1wKSkgPT4gcC5zY2FsZWRfaW1hZ2UoYm1wLCBSZWN0RiB7IHg6IGJvZHkueCArIChib2R5LncgLSBJQ09OKSAvIDIuMCwgeTogYm9keS55ICsgKGJvZHkuaCAtIElDT04pIC8gMi4wLCB3OiBJQ09OLCBoOiBJQ09OIH0pLAogICAgICAgICAgICAgICAgKEJvZHk6OlRleHQodCksIF8pID0+IHsKICAgICAgICAgICAgICAgICAgICBwLnJvdW5kX3JlY3QoYm9keSwgMTAuMCwgUmdiYSh0aGVtZS50ZXh0LjAsIHRoZW1lLnRleHQuMSwgdGhlbWUudGV4dC4yLCAweDBFKSk7CiAgICAgICAgICAgICAgICAgICAgbGV0IGlubmVyID0gYm9keS5pbnNldChQQUQpOwogICAgICAgICAgICAgICAgICAgIGlmIHNob3duLmlzX2VtcHR5KCkgewogICAgICAgICAgICAgICAgICAgICAgICBsZXQgb25lID0gcC50ZXh0X3dpZHRoKCIwMDAwMDAwMDAwIiwgJm1vbm8pIC8gMTAuMDsKICAgICAgICAgICAgICAgICAgICAgICAgKnNob3duID0gbGluZXModCwgKGlubmVyLncgLyBvbmUubWF4KDEuMCkpLmZsb29yKCkgYXMgdXNpemUpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBmb3IgKGssIGwpIGluIHNob3duLml0ZXIoKS5za2lwKHRvcCkudGFrZShwYWdlKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgICAgICAgICAgICAgICAgIHAudGV4dChsLCBSZWN0RiB7IHk6IGlubmVyLnkgKyBrIGFzIGYzMiAqIExJTkVfSCwgaDogTElORV9ILCAuLmlubmVyIH0sICZtb25vKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBfID0+IHt9CiAgICAgICAgICAgIH0KICAgICAgICB9KQogICAgfQp9CgovLy8gQSBwaWN0dXJlIGluIHRoZSBtaWRkbGUgb2YgYHJgLCBubyBsYXJnZXIgdGhhbiBpdCBpcy4KZm4gZml0dGVkKHB4OiAodTMyLCB1MzIpLCByOiBSZWN0Riwgc2NhbGU6IGYzMikgLT4gUmVjdEYgewogICAgbGV0IG93biA9IChweC4wLm1heCgxKSBhcyBmMzIgLyBzY2FsZSwgcHguMS5tYXgoMSkgYXMgZjMyIC8gc2NhbGUpOwogICAgbGV0IGsgPSAoci53IC8gb3duLjApLm1pbihyLmggLyBvd24uMSkubWluKDEuMCk7CiAgICBsZXQgKHcsIGgpID0gKG93bi4wICogaywgb3duLjEgKiBrKTsKICAgIFJlY3RGIHsgeDogci54ICsgKHIudyAtIHcpIC8gMi4wLCB5OiByLnkgKyAoci5oIC0gaCkgLyAyLjAsIHcsIGggfQp9CgpmbiBkcmF3X2hlYWQocDogJm11dCBQYWludGVyLCB3OiBmMzIsIGZpbGU6ICZMb2FkZWQsIHRoZW1lOiAmVGhlbWUpIHsKICAgIGxldCBbb3BlbiwgY2xvc2VdID0gYnV0dG9ucyh3KTsKICAgIGxldCB4ID0gUEFEICsgNi4wOwogICAgbGV0IHJvb20gPSBvcGVuLnggLSB4IC0gOC4wOwogICAgcC50ZXh0KCZmaWxlLm5hbWUsIFJlY3RGIHsgeCwgeTogOC4wLCB3OiByb29tLCBoOiAyMC4wIH0sICZUZXh0U3R5bGUgeyBzaXplOiAxNC4wLCB3ZWlnaHQ6IDYwMCwgY29sb3I6IHRoZW1lLnRleHQsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfSk7CiAgICBwLnRleHQoJmZpbGUuZmFjdHMsIFJlY3RGIHsgeCwgeTogMjcuMCwgdzogcm9vbSwgaDogMTYuMCB9LCAmVGV4dFN0eWxlIHsgc2l6ZTogMTEuNSwgY29sb3I6IHRoZW1lLnN1YnRleHQsIGFsaWduOiBBbGlnbjo6TGVmdCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9KTsKICAgIHAuaWNvbihHTFlQSF9PUEVOLCBvcGVuLCAxNC4wLCB0aGVtZS50ZXh0KTsKICAgIHAuaWNvbihHTFlQSF9DTE9TRSwgY2xvc2UsIDEzLjAsIHRoZW1lLnRleHQpOwp9CgppbXBsIERyb3AgZm9yIFByZXZpZXdXaW5kb3cgewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICAvLyBUaGUgaGFuZGxlciBpcyB1bmxvYWRlZCBiZWZvcmUgaXRzIHdpbmRvdydzIG93bmVyIGdvZXMuCiAgICAgICAgc2VsZi5zaG93biA9IE5vbmU7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBEZXN0cm95V2luZG93KHNlbGYuaHduZCk7CiAgICAgICAgfQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6c3VwZXI6OmNvbnRlbnQ6OlBpeGVsczsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICBjb25zdCBTQ1JFRU46IChmMzIsIGYzMikgPSAoMTUzNi4wLCA4NjQuMCk7CgogICAgZm4gcGljdHVyZSh3OiB1MzIsIGg6IHUzMikgLT4gQm9keSB7CiAgICAgICAgQm9keTo6UGljdHVyZShQaXhlbHMgeyBzaXplOiAodywgaCksIGRhdGE6IFZlYzo6bmV3KCkgfSkKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBwaWN0dXJlc19rZWVwX3RoZWlyX3NoYXBlX2FuZF9maXRfdGhlX3NjcmVlbigpIHsKICAgICAgICBsZXQgKHcsIGgpID0gYm9keV9zaXplKCZwaWN0dXJlKDQwMDAsIDMwMDApLCBTQ1JFRU4sIDEuMjUpOwogICAgICAgIGFzc2VydCEodyA8PSBTQ1JFRU4uMCAqIFNIQVJFICYmIGggKyBIRUFEIDw9IFNDUkVFTi4xICogU0hBUkUgKyAxLjApOwogICAgICAgIGFzc2VydCEoKHcgLyBoIC0gNC4wIC8gMy4wKS5hYnMoKSA8IDAuMDEpOwogICAgICAgIC8vIEEgc21hbGwgb25lIGlzbid0IGJsb3duIHVwLgogICAgICAgIGFzc2VydF9lcSEoYm9keV9zaXplKCZwaWN0dXJlKDEyNSwgNTApLCBTQ1JFRU4sIDEuMjUpLCAoMTAwLjAsIDQwLjApKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3NtYWxsX3BpY3R1cmVfc2l0c19pbl90aGVfbWlkZGxlKCkgewogICAgICAgIGxldCByID0gZml0dGVkKCgxMjUsIDUwKSwgUmVjdEYgeyB4OiAwLjAsIHk6IDAuMCwgdzogMzAwLjAsIGg6IDE0MC4wIH0sIDEuMjUpOwogICAgICAgIGFzc2VydF9lcSEociwgUmVjdEYgeyB4OiAxMDAuMCwgeTogNTAuMCwgdzogMTAwLjAsIGg6IDQwLjAgfSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gbG9uZ19saW5lc19nb19vbl9iZWxvd19hbmRfZW1wdHlfb25lc19zdGF5KCkgewogICAgICAgIGFzc2VydF9lcSEobGluZXMoIjAxMjM0NTY3ODlhYlxuXG54XHR5IiwgMTApLCBbIjAxMjM0NTY3ODkiLCAiYWIiLCAiIiwgInggICAgeSJdKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfYnV0dG9uc19hcmVfaW5zaWRlX3RoZV9oZWFkZXIoKSB7CiAgICAgICAgbGV0IFtvcGVuLCBjbG9zZV0gPSBidXR0b25zKDQyNC4wKTsKICAgICAgICBhc3NlcnQhKG9wZW4ueCArIG9wZW4udyA8PSBjbG9zZS54ICYmIGNsb3NlLnggKyBjbG9zZS53IDw9IDQyNC4wKTsKICAgICAgICBhc3NlcnQhKG9wZW4ueSA+PSAwLjAgJiYgb3Blbi55ICsgb3Blbi5oIDw9IEhFQUQpOwogICAgfQp9Cg==
+//! The preview's window: glass in the middle of the screen, never taking
+//! the keyboard.
+
+use std::sync::Once;
+
+use windows::Foundation::Numerics::Vector2;
+use windows::Win32::Foundation::{HWND, LPARAM, LRESULT, RECT, WPARAM};
+use windows::Win32::Graphics::Direct2D::ID2D1Bitmap1;
+use windows::Win32::Graphics::Dwm::{DWMWA_USE_HOSTBACKDROPBRUSH, DwmSetWindowAttribute};
+use windows::Win32::Graphics::Gdi::{MONITOR_DEFAULTTONEAREST, MonitorFromWindow};
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
+use windows::Win32::UI::WindowsAndMessaging::{
+    CreateWindowExW, DefWindowProcW, DestroyWindow, GWLP_USERDATA, GetClientRect, GetWindowLongPtrW, HWND_TOPMOST, IDC_ARROW, LoadCursorW, MA_NOACTIVATE,
+    PostMessageW, RegisterClassExW, SWP_NOACTIVATE, SWP_SHOWWINDOW, SetWindowLongPtrW, SetWindowPos, WM_LBUTTONUP, WM_MOUSEACTIVATE, WM_MOUSEWHEEL,
+    WNDCLASSEXW, WS_EX_NOACTIVATE, WS_EX_NOREDIRECTIONBITMAP, WS_EX_TOOLWINDOW, WS_EX_TOPMOST, WS_POPUP,
+};
+use windows::core::{BOOL, PCWSTR, Result, w};
+
+use super::Signal;
+use super::content::{Body, Loaded};
+use super::handler::Shown;
+use crate::config::{Rgba, Theme};
+use crate::events::WM_APP_PREVIEW;
+use crate::layout::RectF;
+use crate::log;
+use crate::monitors::{self, MonitorInfo};
+use crate::render::device::RenderDevice;
+use crate::render::image::upload_pbgra;
+use crate::render::island::IslandVisual;
+use crate::ui::painter::{Align, Painter, TextCache, TextStyle, draw_on};
+
+const CLASS: PCWSTR = w!("PixelPerchPreview");
+
+/// Sizes in DIP.
+const RADIUS: f32 = 18.0;
+const HEAD: f32 = 52.0;
+const PAD: f32 = 12.0;
+const BUTTON: f32 = 36.0;
+/// A picture never gets more of the screen than this, nor less room than that.
+const SHARE: f32 = 0.78;
+const LEAST: (f32, f32) = (400.0, 180.0);
+const TEXT_PAGE: (f32, f32) = (780.0, 620.0);
+const ICON_PAGE: (f32, f32) = (400.0, 190.0);
+/// Room for a page or a video shown by its handler.
+const DOC_PAGE: (f32, f32) = (960.0, 720.0);
+const ICON: f32 = 128.0;
+const LINE_H: f32 = 18.0;
+const TEXT: f32 = 13.0;
+/// How far one notch of the wheel goes.
+const WHEEL_LINES: i32 = 3;
+const DENSE: u8 = 0xF6;
+const TAB: &str = "    ";
+
+const GLYPH_OPEN: char = '\u{E8A7}';
+const GLYPH_CLOSE: char = '\u{E711}';
+
+/// The body's size (DIP) for a file on a screen of `screen` DIP.
+fn body_size(body: &Body, screen: (f32, f32), scale: f32) -> (f32, f32) {
+    let most = (screen.0 * SHARE, screen.1 * SHARE - HEAD);
+    match body {
+        Body::Picture(p) => {
+            let own = (p.size.0.max(1) as f32 / scale, p.size.1.max(1) as f32 / scale);
+            let k = (most.0 / own.0).min(most.1 / own.1).min(1.0);
+            ((own.0 * k).round(), (own.1 * k).round())
+        }
+        Body::Text(_) => (TEXT_PAGE.0.min(most.0), TEXT_PAGE.1.min(most.1)),
+        Body::Icon(_) => ICON_PAGE,
+        Body::Handler(..) => (DOC_PAGE.0.min(most.0), DOC_PAGE.1.min(most.1)),
+    }
+}
+
+/// `text` in lines of at most `cols` characters.
+fn lines(text: &str, cols: usize) -> Vec<String> {
+    let cols = cols.max(8);
+    let mut out = Vec::new();
+    for line in text.lines() {
+        let line = line.replace('\t', TAB);
+        let chars: Vec<char> = line.chars().filter(|c| !c.is_control()).collect();
+        if chars.is_empty() {
+            out.push(String::new());
+        }
+        out.extend(chars.chunks(cols).map(|c| c.iter().collect::<String>()));
+    }
+    out
+}
+
+/// The theme with a thicker tint: what is behind must not show through the
+/// words of a text.
+fn dense(theme: &Theme) -> Theme {
+    let t = theme.tint;
+    Theme { tint: Rgba(t.0, t.1, t.2, t.3.max(DENSE)), ..theme.clone() }
+}
+
+/// The header's buttons for a window `w` DIP wide: open, close.
+fn buttons(w: f32) -> [RectF; 2] {
+    let y = (HEAD - BUTTON) / 2.0;
+    let close = RectF { x: w - PAD - BUTTON + 4.0, y, w: BUTTON, h: BUTTON };
+    [RectF { x: close.x - BUTTON, ..close }, close]
+}
+
+fn register_class() {
+    static ONCE: Once = Once::new();
+    ONCE.call_once(|| unsafe {
+        let Ok(instance) = GetModuleHandleW(None) else { return };
+        let wc = WNDCLASSEXW {
+            cbSize: size_of::<WNDCLASSEXW>() as u32,
+            lpfnWndProc: Some(wndproc),
+            hInstance: instance.into(),
+            hCursor: LoadCursorW(None, IDC_ARROW).unwrap_or_default(),
+            lpszClassName: CLASS,
+            ..Default::default()
+        };
+        RegisterClassExW(&wc);
+    });
+}
+
+/// Clicks and the wheel go to the island's window, which owns everything.
+unsafe extern "system" fn wndproc(hwnd: HWND, msg: u32, wp: WPARAM, lp: LPARAM) -> LRESULT {
+    unsafe {
+        let say = |s: Signal, l: isize| {
+            let island = HWND(GetWindowLongPtrW(hwnd, GWLP_USERDATA) as *mut _);
+            let _ = PostMessageW(Some(island), WM_APP_PREVIEW, WPARAM(s as usize), LPARAM(l));
+        };
+        match msg {
+            WM_MOUSEACTIVATE => LRESULT(MA_NOACTIVATE as isize),
+            WM_LBUTTONUP => {
+                let mut r = Default::default();
+                let _ = GetClientRect(hwnd, &mut r);
+                let scale = windows::Win32::UI::HiDpi::GetDpiForWindow(hwnd).max(96) as f32 / 96.0;
+                let (x, y) = ((lp.0 & 0xFFFF) as i16 as f32 / scale, ((lp.0 >> 16) & 0xFFFF) as i16 as f32 / scale);
+                let [open, close] = buttons(r.right as f32 / scale);
+                if close.contains(x, y) {
+                    say(Signal::Close, 0);
+                } else if open.contains(x, y) {
+                    say(Signal::Open, 0);
+                }
+                LRESULT(0)
+            }
+            WM_MOUSEWHEEL => {
+                say(Signal::Wheel, ((wp.0 >> 16) & 0xFFFF) as i16 as isize);
+                LRESULT(0)
+            }
+            _ => DefWindowProcW(hwnd, msg, wp, lp),
+        }
+    }
+}
+
+pub struct PreviewWindow {
+    hwnd: HWND,
+    visual: IslandVisual,
+    file: Loaded,
+    picture: Option<ID2D1Bitmap1>,
+    lines: Vec<String>,
+    /// The first line on view.
+    top: usize,
+    size: (f32, f32),
+    scale: f32,
+    /// The file as its preview handler shows it, while one does.
+    shown: Option<Shown>,
+}
+
+impl PreviewWindow {
+    pub fn open(file: Loaded, explorer: HWND, island: HWND, dev: &RenderDevice, text: &TextCache, theme: &Theme) -> Result<PreviewWindow> {
+        register_class();
+        let ex = WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOACTIVATE | WS_EX_NOREDIRECTIONBITMAP;
+        let hwnd =
+            unsafe { CreateWindowExW(ex, CLASS, w!("PixelPerch preview"), WS_POPUP, 0, 0, 16, 16, None, None, Some(GetModuleHandleW(None)?.into()), None)? };
+        let on = BOOL(1);
+        unsafe {
+            SetWindowLongPtrW(hwnd, GWLP_USERDATA, island.0 as isize);
+            let _ = DwmSetWindowAttribute(hwnd, DWMWA_USE_HOSTBACKDROPBRUSH, (&on as *const BOOL).cast(), size_of::<BOOL>() as u32);
+        }
+        let visual = IslandVisual::new(dev, hwnd).inspect_err(|_| unsafe {
+            let _ = DestroyWindow(hwnd);
+        })?;
+        // From here on dropping it destroys the window.
+        let mut w = PreviewWindow { hwnd, visual, file, picture: None, lines: Vec::new(), top: 0, size: LEAST, scale: 1.0, shown: None };
+        w.visual.set_theme(&dense(theme))?;
+        w.refresh(explorer, dev, text, theme)?;
+        let middle = Vector2 { x: w.size.0 * w.scale / 2.0, y: w.size.1 * w.scale / 2.0 };
+        w.visual.pop(middle, true)?;
+        Ok(w)
+    }
+
+    pub fn file(&self) -> &Loaded {
+        &self.file
+    }
+
+    /// Shows another file in the same window.
+    pub fn show(&mut self, file: Loaded, explorer: HWND, dev: &RenderDevice, text: &TextCache, theme: &Theme) -> Result<()> {
+        self.file = file;
+        self.refresh(explorer, dev, text, theme)
+    }
+
+    fn refresh(&mut self, explorer: HWND, dev: &RenderDevice, text: &TextCache, theme: &Theme) -> Result<()> {
+        let mon: MonitorInfo = monitors::info_for(unsafe { MonitorFromWindow(explorer, MONITOR_DEFAULTTONEAREST) }).ok_or_else(windows::core::Error::empty)?;
+        // The last file's handler goes before anything else is drawn.
+        self.shown = None;
+        let s = mon.scale;
+        self.scale = s;
+        let (bw, bh) = body_size(&self.file.body, (mon.rect.width() as f32 / s, mon.rect.height() as f32 / s), s);
+        self.size = (bw.max(LEAST.0) + 2.0 * PAD, bh.max(LEAST.1) + HEAD + PAD);
+        self.picture = match &self.file.body {
+            Body::Picture(p) | Body::Icon(Some(p)) | Body::Handler(_, Some(p)) => Some(upload_pbgra(dev, p.size.0, p.size.1, &p.data)?),
+            Body::Text(_) | Body::Icon(None) | Body::Handler(_, None) => None,
+        };
+        self.top = 0;
+        self.lines = Vec::new();
+        let (w, h) = ((self.size.0 * s).round(), (self.size.1 * s).round());
+        self.visual.resize_content(dev, w, h)?;
+        self.visual.set_shape(Vector2 { x: w, y: h }, Vector2 { x: 0.0, y: 0.0 }, RADIUS * s, None, 0.0, false)?;
+        self.draw(dev, text, theme)?;
+        let (x, y) = (mon.rect.left + (mon.rect.width() - w as i32) / 2, mon.rect.top + (mon.rect.height() - h as i32) / 2);
+        unsafe { SetWindowPos(self.hwnd, Some(HWND_TOPMOST), x, y, w as i32, h as i32, SWP_NOACTIVATE | SWP_SHOWWINDOW)? };
+        if let Body::Handler(clsid, _) = &self.file.body {
+            let b = self.body_rect();
+            let at = |v: f32| (v * s).round() as i32;
+            let r = RECT { left: x + at(b.x), top: y + at(b.y), right: x + at(b.x + b.w), bottom: y + at(b.y + b.h) };
+            // Failing, its thumbnail stays and the open button still works.
+            self.shown = Some(Shown::open(*clsid, self.file.path.clone(), r));
+        }
+        Ok(())
+    }
+
+    fn body_rect(&self) -> RectF {
+        RectF { x: PAD, y: HEAD, w: self.size.0 - 2.0 * PAD, h: self.size.1 - HEAD - PAD }
+    }
+
+    /// Lines of text that fit.
+    fn page(&self) -> usize {
+        ((self.body_rect().h - 2.0 * PAD) / LINE_H).floor().max(1.0) as usize
+    }
+
+    pub fn scroll(&mut self, delta: i32, dev: &RenderDevice, text: &TextCache, theme: &Theme) {
+        let by = -(delta.signum() * WHEEL_LINES * (delta.abs() / 120).max(1));
+        let last = self.lines.len().saturating_sub(self.page());
+        let top = self.top.saturating_add_signed(by as isize).min(last);
+        if top == self.top {
+            return;
+        }
+        self.top = top;
+        if let Err(e) = self.draw(dev, text, theme) {
+            log::debug(&format!("preview redraw failed: {e}"));
+        }
+    }
+
+    fn draw(&mut self, dev: &RenderDevice, text: &TextCache, theme: &Theme) -> Result<()> {
+        let body = self.body_rect();
+        let mono = TextStyle { size: TEXT, color: theme.text, mono: true, ..TextStyle::default() };
+        let (page, top) = (self.page(), self.top);
+        let PreviewWindow { visual, file, picture, lines: shown, size, scale, .. } = self;
+        draw_on(visual.content_surface(), &dev.dwrite, text, theme, *scale, |p| {
+            draw_head(p, size.0, file, theme);
+            match (&file.body, &*picture) {
+                (Body::Picture(px) | Body::Handler(_, Some(px)), Some(bmp)) => p.image(bmp, fitted(px.size, body, *scale), 10.0),
+                (Body::Icon(_), Some(bmp)) => p.scaled_image(bmp, RectF { x: body.x + (body.w - ICON) / 2.0, y: body.y + (body.h - ICON) / 2.0, w: ICON, h: ICON }),
+                (Body::Text(t), _) => {
+                    p.round_rect(body, 10.0, Rgba(theme.text.0, theme.text.1, theme.text.2, 0x0E));
+                    let inner = body.inset(PAD);
+                    if shown.is_empty() {
+                        let one = p.text_width("0000000000", &mono) / 10.0;
+                        *shown = lines(t, (inner.w / one.max(1.0)).floor() as usize);
+                    }
+                    for (k, l) in shown.iter().skip(top).take(page).enumerate() {
+                        p.text(l, RectF { y: inner.y + k as f32 * LINE_H, h: LINE_H, ..inner }, &mono);
+                    }
+                }
+                _ => {}
+            }
+        })
+    }
+}
+
+/// A picture in the middle of `r`, no larger than it is.
+fn fitted(px: (u32, u32), r: RectF, scale: f32) -> RectF {
+    let own = (px.0.max(1) as f32 / scale, px.1.max(1) as f32 / scale);
+    let k = (r.w / own.0).min(r.h / own.1).min(1.0);
+    let (w, h) = (own.0 * k, own.1 * k);
+    RectF { x: r.x + (r.w - w) / 2.0, y: r.y + (r.h - h) / 2.0, w, h }
+}
+
+fn draw_head(p: &mut Painter, w: f32, file: &Loaded, theme: &Theme) {
+    let [open, close] = buttons(w);
+    let x = PAD + 6.0;
+    let room = open.x - x - 8.0;
+    p.text(&file.name, RectF { x, y: 8.0, w: room, h: 20.0 }, &TextStyle { size: 14.0, weight: 600, color: theme.text, ..TextStyle::default() });
+    p.text(&file.facts, RectF { x, y: 27.0, w: room, h: 16.0 }, &TextStyle { size: 11.5, color: theme.subtext, align: Align::Left, ..TextStyle::default() });
+    p.icon(GLYPH_OPEN, open, 14.0, theme.text);
+    p.icon(GLYPH_CLOSE, close, 13.0, theme.text);
+}
+
+impl Drop for PreviewWindow {
+    fn drop(&mut self) {
+        // The handler is unloaded before its window's owner goes.
+        self.shown = None;
+        unsafe {
+            let _ = DestroyWindow(self.hwnd);
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::super::content::Pixels;
+    use super::*;
+
+    const SCREEN: (f32, f32) = (1536.0, 864.0);
+
+    fn picture(w: u32, h: u32) -> Body {
+        Body::Picture(Pixels { size: (w, h), data: Vec::new() })
+    }
+
+    #[test]
+    fn pictures_keep_their_shape_and_fit_the_screen() {
+        let (w, h) = body_size(&picture(4000, 3000), SCREEN, 1.25);
+        assert!(w <= SCREEN.0 * SHARE && h + HEAD <= SCREEN.1 * SHARE + 1.0);
+        assert!((w / h - 4.0 / 3.0).abs() < 0.01);
+        // A small one isn't blown up.
+        assert_eq!(body_size(&picture(125, 50), SCREEN, 1.25), (100.0, 40.0));
+    }
+
+    #[test]
+    fn a_small_picture_sits_in_the_middle() {
+        let r = fitted((125, 50), RectF { x: 0.0, y: 0.0, w: 300.0, h: 140.0 }, 1.25);
+        assert_eq!(r, RectF { x: 100.0, y: 50.0, w: 100.0, h: 40.0 });
+    }
+
+    #[test]
+    fn long_lines_go_on_below_and_empty_ones_stay() {
+        assert_eq!(lines("0123456789ab\n\nx\ty", 10), ["0123456789", "ab", "", "x    y"]);
+    }
+
+    #[test]
+    fn the_buttons_are_inside_the_header() {
+        let [open, close] = buttons(424.0);
+        assert!(open.x + open.w <= close.x && close.x + close.w <= 424.0);
+        assert!(open.y >= 0.0 && open.y + open.h <= HEAD);
+    }
+}

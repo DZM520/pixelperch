@@ -1,1 +1,240 @@
-Ly8hIFBERiwgV29yZCwgRXhjZWwgYW5kIFBvd2VyUG9pbnQgZmlsZXMgaW50byBvdGhlciBmb3JtYXRzLiBUaGUgd29yayBpcyBkb25lCi8vISBvbiBhIGNvcHkgaW4gYSBmb2xkZXIgb2Ygb3VyIG93biwgYnkgdGhlIE9mZmljZSBvbiB0aGlzIFBDIG9yIGJ5IFdpbmRvd3MuCgp1c2Ugc3RkOjppbzo6UmVhZDsKdXNlIHN0ZDo6cGF0aDo6e1BhdGgsIFBhdGhCdWZ9Owp1c2Ugc3RkOjpzeW5jOjpBcmM7CnVzZSBzdGQ6OnN5bmM6OmF0b21pYzo6e0F0b21pY0Jvb2wsIEF0b21pY1UzMiwgT3JkZXJpbmd9Owp1c2Ugc3RkOjpzeW5jOjptcHNjOjp7UmVjdlRpbWVvdXRFcnJvciwgY2hhbm5lbH07CnVzZSBzdGQ6OnRpbWU6OntEdXJhdGlvbiwgSW5zdGFudH07Cgp1c2Ugc3VwZXI6OmNvbnZlcnQ6OntLaW5kLCBUbywgY2Fubm90LCBlbmRpbmdfb2Z9Owp1c2Ugc3VwZXI6Om9mZmljZTo6TWFkZTsKdXNlIHN1cGVyOjp7bGlicmUsIG9mZmljZSwgcGFnZXN9Owp1c2UgY3JhdGU6OmNvbmZpZzo6ZGF0YV9kaXI7CnVzZSBjcmF0ZTo6bG9nOwp1c2UgY3JhdGU6Om5ldDsKCi8vLyBIb3cgb2Z0ZW4gYSBydW5uaW5nIGpvYiBsb29rcyB3aGV0aGVyIGl0IHNob3VsZCBzdG9wLgpjb25zdCBMT09LOiBEdXJhdGlvbiA9IER1cmF0aW9uOjpmcm9tX21pbGxpcygxMDApOwovLy8gQW4gT2ZmaWNlIHRoYXQgdGFrZXMgbG9uZ2VyIGlzIHN0dWNrLgpjb25zdCBMSU1JVDogRHVyYXRpb24gPSBEdXJhdGlvbjo6ZnJvbV9zZWNzKDEwICogNjApOwovLy8gQW4gT2ZmaWNlIHRoYXQgd2FzIGVuZGVkIGlzIGdvbmUgYnkgdGhlbi4KY29uc3QgR09JTkc6IER1cmF0aW9uID0gRHVyYXRpb246OmZyb21fc2VjcygyKTsKLy8vIE9mZmljZSBkb2Vzbid0IHNheSBob3cgZmFyIGl0IGlzOiB0aGUgYmFyIGdldHMgc2xvd2VyIGFuZCB3YWl0cyBoZXJlLgpjb25zdCBORUFSTFk6IGYzMiA9IDAuOTU7CmNvbnN0IFVTVUFMX1NFQ1M6IGYzMiA9IDEwLjA7CgovLy8gV2hhdCBvbiB0aGlzIFBDIGNhbiBjb252ZXJ0IGRvY3VtZW50cy4KI1tkZXJpdmUoQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRXEsIERlYnVnKV0KcHViIGVudW0gRW5naW5lIHsKICAgIE9mZmljZSwKICAgIExpYnJlLAp9CgovLy8gVGhlIG9uZSB0byB1c2UgZm9yIGBraW5kYDsgTm9uZTogdGhlcmUgaXMgbm9uZSwgb3IgaXQgbmVlZHMgbm9uZS4KcHViIGZuIGVuZ2luZShraW5kOiBLaW5kKSAtPiBPcHRpb248RW5naW5lPiB7CiAgICBpZiBvZmZpY2U6OmNhbihraW5kKSB7CiAgICAgICAgU29tZShFbmdpbmU6Ok9mZmljZSkKICAgIH0gZWxzZSB7CiAgICAgICAgbGlicmU6OmNhbihraW5kKS50aGVuX3NvbWUoRW5naW5lOjpMaWJyZSkKICAgIH0KfQoKLy8vIEEgZm9sZGVyIHRvIHdvcmsgaW47IGl0IGdvZXMgd2hlbiB0aGUgd29yayBpcyBkb25lLgpwdWIgc3RydWN0IFdvcmtEaXIoUGF0aEJ1Zik7CgppbXBsIFdvcmtEaXIgewogICAgcHViIGZuIG5ldygpIC0+IHN0ZDo6aW86OlJlc3VsdDxXb3JrRGlyPiB7CiAgICAgICAgc3RhdGljIENPVU5UOiBBdG9taWNVMzIgPSBBdG9taWNVMzI6Om5ldygwKTsKICAgICAgICBsZXQgYWxsID0gZGF0YV9kaXIoKS5qb2luKCJ3b3JrIik7CiAgICAgICAgLy8gTGVmdCBieSBhIGpvYiB0aGF0IHdhcyBjdXQgc2hvcnQuIFRoZXJlIGlzIG9uZSBqb2IgYXQgYSB0aW1lLgogICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJmFsbCk7CiAgICAgICAgbGV0IGRpciA9IGFsbC5qb2luKGZvcm1hdCEoInt9LXt9Iiwgc3RkOjpwcm9jZXNzOjppZCgpLCBDT1VOVC5mZXRjaF9hZGQoMSwgT3JkZXJpbmc6OlJlbGF4ZWQpKSk7CiAgICAgICAgZm9yIGQgaW4gWyJpbiIsICJvdXQiLCAicGFnZXMiXSB7CiAgICAgICAgICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKGRpci5qb2luKGQpKT87CiAgICAgICAgfQogICAgICAgIE9rKFdvcmtEaXIoZGlyKSkKICAgIH0KCiAgICBmbiBhdCgmc2VsZiwgbmFtZTogJnN0cikgLT4gUGF0aEJ1ZiB7CiAgICAgICAgc2VsZi4wLmpvaW4obmFtZSkKICAgIH0KfQoKaW1wbCBEcm9wIGZvciBXb3JrRGlyIHsKICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7CiAgICAgICAgLy8gQSBjbG9zZWQgT2ZmaWNlIGNhbiBob2xkIGl0cyBmaWxlcyBmb3IgYSBtb21lbnQuCiAgICAgICAgZm9yIF8gaW4gMC4uMTAgewogICAgICAgICAgICBpZiBzdGQ6OmZzOjpyZW1vdmVfZGlyX2FsbCgmc2VsZi4wKS5pc19vaygpIHsKICAgICAgICAgICAgICAgIHJldHVybjsKICAgICAgICAgICAgfQogICAgICAgICAgICBzdGQ6OnRocmVhZDo6c2xlZXAoTE9PSyk7CiAgICAgICAgfQogICAgICAgIGxvZzo6ZGVidWcoImNvbnZlcnQ6IHRoZSB3b3JrIGZvbGRlciBpcyBzdGlsbCBpbiB1c2UiKTsKICAgIH0KfQoKY29uc3QgQk9NOiAmW3U4XSA9ICZbMHhFRiwgMHhCQiwgMHhCRl07CgovLy8gUGxhaW4gdGV4dCBpbiBVVEYtOCB3aXRob3V0IHRoZSBtYXJrIHRoYXQgc2F5cyBzbyBpcyByZWFkIGFzIHNvbWV0aGluZwovLy8gZWxzZSBieSBPZmZpY2U6IHdvcmRzIHRoYXQgYXJlbid0IEVuZ2xpc2ggY29tZSBvdXQgZ2FyYmxlZC4KZm4gbmVlZHNfbWFyayh0ZXh0OiAmW3U4XSkgLT4gYm9vbCB7CiAgICAhdGV4dC5zdGFydHNfd2l0aChCT00pICYmICF0ZXh0LmlzX2FzY2lpKCkgJiYgc3RkOjpzdHI6OmZyb21fdXRmOCh0ZXh0KS5pc19vaygpCn0KCi8vLyBXaGF0IG91ciBjb3B5IGlzIGNhbGxlZDogbGlrZSB0aGUgb3JpZ2luYWwsIGFzIGl0IG1heSBiZSBwcmludGVkIG9uIHRoZQovLy8gcGFnZXMsIHVubGVzcyBPZmZpY2Ugd291bGQgdHJpcCBvdmVyIHRoYXQuCmZuIGNvcHlfbmFtZShmaWxlOiAmUGF0aCkgLT4gU3RyaW5nIHsKICAgIGNvbnN0IExPTkdFU1Q6IHVzaXplID0gODA7CiAgICBsZXQgbmFtZSA9IGZpbGUuZmlsZV9uYW1lKCkudW53cmFwX29yX2RlZmF1bHQoKS50b19zdHJpbmdfbG9zc3koKTsKICAgIGlmIG5hbWUuY2hhcnMoKS5jb3VudCgpIDw9IExPTkdFU1QgJiYgIW5hbWUuY29udGFpbnMoWydbJywgJ10nLCAnJScsICcjJ10pIHsgbmFtZS5pbnRvX293bmVkKCkgfSBlbHNlIHsgZm9ybWF0ISgiZG9jdW1lbnQue30iLCBlbmRpbmdfb2YoJm5hbWUpKSB9Cn0KCi8vLyBPdXIgY29weSBvZiBgZmlsZWA6IHRoZSBvcmlnaW5hbCBpcyBvbmx5IGV2ZXIgcmVhZC4KZm4gY29weShmaWxlOiAmUGF0aCwgZGlyOiAmUGF0aCkgLT4gc3RkOjppbzo6UmVzdWx0PFBhdGhCdWY+IHsKICAgIGxldCB0byA9IGRpci5qb2luKGNvcHlfbmFtZShmaWxlKSk7CiAgICBzdGQ6OmZzOjpjb3B5KGZpbGUsICZ0byk/OwogICAgbGV0IG11dCByaWdodHMgPSBzdGQ6OmZzOjptZXRhZGF0YSgmdG8pPy5wZXJtaXNzaW9ucygpOwogICAgaWYgcmlnaHRzLnJlYWRvbmx5KCkgewogICAgICAgICNbYWxsb3coY2xpcHB5OjpwZXJtaXNzaW9uc19zZXRfcmVhZG9ubHlfZmFsc2UpXQogICAgICAgIHJpZ2h0cy5zZXRfcmVhZG9ubHkoZmFsc2UpOwogICAgICAgIHN0ZDo6ZnM6OnNldF9wZXJtaXNzaW9ucygmdG8sIHJpZ2h0cyk/OwogICAgfQogICAgaWYgbWF0Y2hlcyEoZW5kaW5nX29mKCZ0by50b19zdHJpbmdfbG9zc3koKSkuYXNfc3RyKCksICJjc3YiIHwgInR4dCIpIHsKICAgICAgICBsZXQgdGV4dCA9IHN0ZDo6ZnM6OnJlYWQoJnRvKT87CiAgICAgICAgaWYgbmVlZHNfbWFyaygmdGV4dCkgewogICAgICAgICAgICBzdGQ6OmZzOjp3cml0ZSgmdG8sIFtCT00sICZ0ZXh0XS5jb25jYXQoKSk/OwogICAgICAgIH0KICAgIH0KICAgIE9rKHRvKQp9CgovLy8gQW4gT2ZmaWNlIGZpbGUgd2l0aCBhIHBhc3N3b3JkOiBub3QgdGhlIHVzdWFsIHBhY2thZ2UsIGJ1dCBhbiBvbGQtc3R5bGUKLy8vIGNvbnRhaW5lciB3aXRoIHRoZSBwYWNrYWdlIGxvY2tlZCBpbnNpZGUuCmZuIGxvY2tlZChmaWxlOiAmUGF0aCkgLT4gYm9vbCB7CiAgICBjb25zdCBPTERfU1RZTEU6IFt1ODsgNF0gPSBbMHhEMCwgMHhDRiwgMHgxMSwgMHhFMF07CiAgICBpZiAhbWF0Y2hlcyEoZW5kaW5nX29mKCZmaWxlLnRvX3N0cmluZ19sb3NzeSgpKS5hc19zdHIoKSwgImRvY3giIHwgImRvY20iIHwgImRvdHgiIHwgInhsc3giIHwgInhsc20iIHwgInhsc2IiIHwgInBwdHgiIHwgInBwdG0iIHwgInBwc3giKSB7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogICAgbGV0IG11dCBzdGFydCA9IFswdTg7IDRdOwogICAgbGV0IGhlYWQgPSBzdGQ6OmZzOjpGaWxlOjpvcGVuKGZpbGUpLmFuZF90aGVuKHxtdXQgZnwgZi5yZWFkX2V4YWN0KCZtdXQgc3RhcnQpKTsKICAgIGlmIGhlYWQuaXNfZXJyKCkgfHwgc3RhcnQgIT0gT0xEX1NUWUxFIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICBsZXQgaW5zaWRlOiBWZWM8dTg+ID0gIkVuY3J5cHRlZFBhY2thZ2UiLmVuY29kZV91dGYxNigpLmZsYXRfbWFwKHUxNjo6dG9fbGVfYnl0ZXMpLmNvbGxlY3QoKTsKICAgIHN0ZDo6ZnM6OnJlYWQoZmlsZSkuaXNfb2tfYW5kKHxifCBiLndpbmRvd3MoaW5zaWRlLmxlbigpKS5hbnkofHd8IHcgPT0gaW5zaWRlKSkKfQoKZm4gc29fZmFyKHQ6IER1cmF0aW9uKSAtPiBmMzIgewogICAgTkVBUkxZICogKDEuMCAtICgtdC5hc19zZWNzX2YzMigpIC8gVVNVQUxfU0VDUykuZXhwKCkpCn0KCi8vLyBMZXRzIE1pY3Jvc29mdCBPZmZpY2UgZG8gaXQsIGFuZCBlbmRzIGl0IHdoZW4gaXQgc2hvdWxkIHN0b3AuCmZuIGJ5X29mZmljZShraW5kOiBLaW5kLCBmaWxlOiAmUGF0aCwgdG86IFRvLCBvdXQ6ICZQYXRoLCBzdG9wOiAmQXRvbWljQm9vbCwgcHJvZ3Jlc3M6ICZkeW4gRm4oZjMyKSkgLT4gUmVzdWx0PFZlYzxNYWRlPiwgU3RyaW5nPiB7CiAgICBsZXQgKHBpZCwgaGFsdCkgPSAoQXJjOjpuZXcoQXRvbWljVTMyOjpuZXcoMCkpLCBBcmM6Om5ldyhBdG9taWNCb29sOjpuZXcoZmFsc2UpKSk7CiAgICBsZXQgKHR4LCByeCkgPSBjaGFubmVsKCk7CiAgICBsZXQgKGZpbGUsIG91dCwgYXRfd29yaywgaGFsdGVkKSA9IChmaWxlLnRvX3BhdGhfYnVmKCksIG91dC50b19wYXRoX2J1ZigpLCBwaWQuY2xvbmUoKSwgaGFsdC5jbG9uZSgpKTsKICAgIG5ldDo6c3Bhd24oIm9mZmljZSIsIG1vdmUgfHwgewogICAgICAgIGxldCBkb25lID0gb2ZmaWNlOjptYWtlKGtpbmQsICZmaWxlLCB0bywgJm91dCwgJmF0X3dvcmssICZoYWx0ZWQpOwogICAgICAgIGxldCBfID0gdHguc2VuZChkb25lLm1hcF9lcnIofGV8IGUudG9fc3RyaW5nKCkpKTsKICAgIH0pOwogICAgbGV0IHNpbmNlID0gSW5zdGFudDo6bm93KCk7CiAgICBsb29wIHsKICAgICAgICBsZXQgc3RvcHBlZCA9IHN0b3AubG9hZChPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgaWYgc3RvcHBlZCB8fCBzaW5jZS5lbGFwc2VkKCkgPiBMSU1JVCB7CiAgICAgICAgICAgIGhhbHQuc3RvcmUodHJ1ZSwgT3JkZXJpbmc6OlJlbGF4ZWQpOwogICAgICAgICAgICBvZmZpY2U6OmVuZChwaWQubG9hZChPcmRlcmluZzo6UmVsYXhlZCkpOwogICAgICAgICAgICBsZXQgXyA9IHJ4LnJlY3ZfdGltZW91dChHT0lORyk7CiAgICAgICAgICAgIHJldHVybiBFcnIoaWYgc3RvcHBlZCB7IFN0cmluZzo6bmV3KCkgfSBlbHNlIHsgY3JhdGU6OmkxOG46OnRyKCJPZmZpY2UgdG9vayB0b28gbG9uZyIpLmludG8oKSB9KTsKICAgICAgICB9CiAgICAgICAgbWF0Y2ggcngucmVjdl90aW1lb3V0KExPT0spIHsKICAgICAgICAgICAgT2soZG9uZSkgPT4gcmV0dXJuIGRvbmUubWFwX2Vycih8ZXwgY2Fubm90KGshKCJPZmZpY2UgY291bGRuJ3QgY29udmVydCB0aGF0IGZpbGUiKSwgZSkpLAogICAgICAgICAgICBFcnIoUmVjdlRpbWVvdXRFcnJvcjo6VGltZW91dCkgPT4gcHJvZ3Jlc3Moc29fZmFyKHNpbmNlLmVsYXBzZWQoKSkpLAogICAgICAgICAgICBFcnIoZSkgPT4gcmV0dXJuIEVycihjYW5ub3QoayEoIk9mZmljZSBjb3VsZG4ndCBiZSBzdGFydGVkIiksIGUpKSwKICAgICAgICB9CiAgICB9Cn0KCi8vLyBNYWtlcyBgdG9gIG91dCBvZiBgZmlsZWAsIGludG8gYHdvcmtgLiBBbiBlbXB0eSBlcnJvciBtZWFucyBpdCB3YXMgc3RvcHBlZC4KcHViIGZuIG1ha2UoZmlsZTogJlBhdGgsIGtpbmQ6IEtpbmQsIHRvOiBUbywgd29yazogJldvcmtEaXIsIHN0b3A6ICZBdG9taWNCb29sLCBwcm9ncmVzczogJmR5biBGbihmMzIpKSAtPiBSZXN1bHQ8VmVjPE1hZGU+LCBTdHJpbmc+IHsKICAgIGxldCBvd24gPSBjb3B5KGZpbGUsICZ3b3JrLmF0KCJpbiIpKS5tYXBfZXJyKHxlfCBjYW5ub3QoayEoIlRoYXQgZmlsZSBjYW4ndCBiZSByZWFkIiksIGUpKT87CiAgICBpZiBsb2NrZWQoJm93bikgewogICAgICAgIHJldHVybiBFcnIoY3JhdGU6OmkxOG46OnRyKHBhZ2VzOjpMT0NLRUQpLmludG8oKSk7CiAgICB9CiAgICBsZXQgcGljdHVyZXMgPSBtYXRjaGVzISh0bywgVG86OkpwZyB8IFRvOjpQbmcpOwogICAgbGV0IGRyYXduID0gfHBkZjogJlBhdGgsIHByb2dyZXNzOiAmZHluIEZuKGYzMil8IHsKICAgICAgICBsZXQgbWFkZSA9IHBhZ2VzOjpkcmF3KHBkZiwgdG8sICZ3b3JrLmF0KCJwYWdlcyIpLCBzdG9wLCBwcm9ncmVzcyk/OwogICAgICAgIE9rKG1hZGUuaW50b19pdGVyKCkubWFwKHxwfCAocCwgU3RyaW5nOjpuZXcoKSkpLmNvbGxlY3QoKSkKICAgIH07CiAgICBpZiBraW5kID09IEtpbmQ6OlBkZiB7CiAgICAgICAgaWYgcGljdHVyZXMgewogICAgICAgICAgICByZXR1cm4gZHJhd24oJm93biwgcHJvZ3Jlc3MpOwogICAgICAgIH0KICAgICAgICBwYWdlczo6Y2hlY2soJm93bik/OwogICAgfQogICAgLy8gUGljdHVyZXMgb2Ygb3RoZXIgZmlsZXMgYXJlIG1hZGUgb2YgdGhlIFBERi4KICAgIGxldCAoZmlyc3QsIHNoYXJlKSA9IGlmIHBpY3R1cmVzIHsgKFRvOjpQZGYsIDAuNykgfSBlbHNlIHsgKHRvLCAxLjApIH07CiAgICBsZXQgcGFydCA9IHxwOiBmMzJ8IHByb2dyZXNzKHAgKiBzaGFyZSk7CiAgICBsZXQgb3V0ID0gd29yay5hdCgib3V0Iik7CiAgICBsZXQgbWFkZSA9IG1hdGNoIGVuZ2luZShraW5kKS5va19vcihjcmF0ZTo6aTE4bjo6dHIoIlRoaXMgbmVlZHMgTWljcm9zb2Z0IE9mZmljZSBvciBMaWJyZU9mZmljZSIpKT8gewogICAgICAgIEVuZ2luZTo6T2ZmaWNlID0+IGJ5X29mZmljZShraW5kLCAmb3duLCBmaXJzdCwgJm91dCwgc3RvcCwgJnBhcnQpPywKICAgICAgICBFbmdpbmU6OkxpYnJlID0+IGxpYnJlOjptYWtlKGtpbmQsICZvd24sIGZpcnN0LCAmb3V0LCAmd29yay5hdCgic2V0dGluZ3MiKSwgc3RvcCwgTElNSVQsICZ8dHwgcGFydChzb19mYXIodCkpKT8sCiAgICB9OwogICAgaWYgbWFkZS5pdGVyKCkuYW55KHwoZiwgXyl8IHN0ZDo6ZnM6Om1ldGFkYXRhKGYpLm1hcF9vcih0cnVlLCB8bXwgbS5sZW4oKSA9PSAwKSkgewogICAgICAgIHJldHVybiBFcnIoY2Fubm90KGshKCJOb3RoaW5nIGNhbWUgb3V0IG9mIHRoYXQgZmlsZSIpLCAiYSBmaWxlIGlzIG1pc3Npbmcgb3IgZW1wdHkiKSk7CiAgICB9CiAgICBtYXRjaCBtYWRlLmZpcnN0KCkgewogICAgICAgIFNvbWUoKHBkZiwgXykpIGlmIHBpY3R1cmVzID0+IGRyYXduKHBkZiwgJnxwfCBwcm9ncmVzcyhzaGFyZSArIHAgKiAoMS4wIC0gc2hhcmUpKSksCiAgICAgICAgXyA9PiBPayhtYWRlKSwKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gb25seV90ZXh0X3RoYXRfd291bGRfYmVfZ2FyYmxlZF9nZXRzX3RoZV9tYXJrKCkgewogICAgICAgIGFzc2VydCEobmVlZHNfbWFyaygi4Kaa4Ka+LDEwIi5hc19ieXRlcygpKSk7CiAgICAgICAgYXNzZXJ0ISghbmVlZHNfbWFyayhiInRlYSwxMCIpKTsKICAgICAgICBhc3NlcnQhKCFuZWVkc19tYXJrKCZbQk9NLCAi4Kaa4Ka+Ii5hc19ieXRlcygpXS5jb25jYXQoKSkpOwogICAgICAgIC8vIE5vdCBVVEYtODogbGVmdCB0byBPZmZpY2UuCiAgICAgICAgYXNzZXJ0ISghbmVlZHNfbWFyaygmW2InYScsIDB4RTksIGInLCddKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX29yaWdpbmFsX3N0YXlzX2FzX2l0X2lzX2FuZF90aGVfd29ya19mb2xkZXJfZ29lcygpIHsKICAgICAgICBsZXQgZGlyID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKCJucC1kb2Mte30iLCBzdGQ6OnByb2Nlc3M6OmlkKCkpKTsKICAgICAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyX2FsbCgmZGlyKS51bndyYXAoKTsKICAgICAgICBsZXQgZmlsZSA9IGRpci5qb2luKCJhLmNzdiIpOwogICAgICAgIHN0ZDo6ZnM6OndyaXRlKCZmaWxlLCAi4Kaa4Ka+LDEwIikudW53cmFwKCk7CiAgICAgICAgbGV0IG11dCByaWdodHMgPSBzdGQ6OmZzOjptZXRhZGF0YSgmZmlsZSkudW53cmFwKCkucGVybWlzc2lvbnMoKTsKICAgICAgICByaWdodHMuc2V0X3JlYWRvbmx5KHRydWUpOwogICAgICAgIHN0ZDo6ZnM6OnNldF9wZXJtaXNzaW9ucygmZmlsZSwgcmlnaHRzLmNsb25lKCkpLnVud3JhcCgpOwogICAgICAgIGxldCB3b3JrID0gV29ya0Rpcjo6bmV3KCkudW53cmFwKCk7CiAgICAgICAgbGV0IG93biA9IGNvcHkoJmZpbGUsICZ3b3JrLmF0KCJpbiIpKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKHN0ZDo6ZnM6OnJlYWQoJm93bikudW53cmFwKCkuc3RhcnRzX3dpdGgoQk9NKSk7CiAgICAgICAgYXNzZXJ0X2VxIShzdGQ6OmZzOjpyZWFkKCZmaWxlKS51bndyYXAoKSwgIuCmmuCmviwxMCIuYXNfYnl0ZXMoKSk7CiAgICAgICAgbGV0IGF0ID0gd29yay4wLmNsb25lKCk7CiAgICAgICAgZHJvcCh3b3JrKTsKICAgICAgICBhc3NlcnQhKCFhdC5leGlzdHMoKSk7CiAgICAgICAgI1thbGxvdyhjbGlwcHk6OnBlcm1pc3Npb25zX3NldF9yZWFkb25seV9mYWxzZSldCiAgICAgICAgcmlnaHRzLnNldF9yZWFkb25seShmYWxzZSk7CiAgICAgICAgc3RkOjpmczo6c2V0X3Blcm1pc3Npb25zKCZmaWxlLCByaWdodHMpLnVud3JhcCgpOwogICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJmRpcik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gbmFtZXNfb2ZmaWNlX3dvdWxkX3RyaXBfb3Zlcl9hcmVudF91c2VkKCkgewogICAgICAgIGFzc2VydF9lcSEoY29weV9uYW1lKFBhdGg6Om5ldyhyIkQ6XEJ1ZGdldCAyMDI2Lnhsc3giKSksICJCdWRnZXQgMjAyNi54bHN4Iik7CiAgICAgICAgYXNzZXJ0X2VxIShjb3B5X25hbWUoUGF0aDo6bmV3KHIiRDpcYVsxXS54bHN4IikpLCAiZG9jdW1lbnQueGxzeCIpOwogICAgICAgIGFzc2VydF9lcSEoY29weV9uYW1lKFBhdGg6Om5ldygmZm9ybWF0IShyIkQ6XHt9LmRvY3giLCAieCIucmVwZWF0KDIwMCkpKSksICJkb2N1bWVudC5kb2N4Iik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2Jhcl9nb2VzX29uX2J1dF9uZXZlcl9yZWFjaGVzX3RoZV9lbmRfYnlfaXRzZWxmKCkgewogICAgICAgIGxldCBhdCA9IHxzfCBzb19mYXIoRHVyYXRpb246OmZyb21fc2VjcyhzKSk7CiAgICAgICAgYXNzZXJ0IShhdCgwKSA8IDAuMDEgJiYgYXQoNSkgPiAwLjMgJiYgYXQoNSkgPCBhdCgyMCkgJiYgYXQoNjAwKSA8PSBORUFSTFkpOwogICAgfQp9Cg==
+//! PDF, Word, Excel and PowerPoint files into other formats. The work is done
+//! on a copy in a folder of our own, by the Office on this PC or by Windows.
+
+use std::io::Read;
+use std::path::{Path, PathBuf};
+use std::sync::Arc;
+use std::sync::atomic::{AtomicBool, AtomicU32, Ordering};
+use std::sync::mpsc::{RecvTimeoutError, channel};
+use std::time::{Duration, Instant};
+
+use super::convert::{Kind, To, cannot, ending_of};
+use super::office::Made;
+use super::{libre, office, pages};
+use crate::config::data_dir;
+use crate::log;
+use crate::net;
+
+/// How often a running job looks whether it should stop.
+const LOOK: Duration = Duration::from_millis(100);
+/// An Office that takes longer is stuck.
+const LIMIT: Duration = Duration::from_secs(10 * 60);
+/// An Office that was ended is gone by then.
+const GOING: Duration = Duration::from_secs(2);
+/// Office doesn't say how far it is: the bar gets slower and waits here.
+const NEARLY: f32 = 0.95;
+const USUAL_SECS: f32 = 10.0;
+
+/// What on this PC can convert documents.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Engine {
+    Office,
+    Libre,
+}
+
+/// The one to use for `kind`; None: there is none, or it needs none.
+pub fn engine(kind: Kind) -> Option<Engine> {
+    if office::can(kind) {
+        Some(Engine::Office)
+    } else {
+        libre::can(kind).then_some(Engine::Libre)
+    }
+}
+
+/// A folder to work in; it goes when the work is done.
+pub struct WorkDir(PathBuf);
+
+impl WorkDir {
+    pub fn new() -> std::io::Result<WorkDir> {
+        static COUNT: AtomicU32 = AtomicU32::new(0);
+        let all = data_dir().join("work");
+        // Left by a job that was cut short. There is one job at a time.
+        let _ = std::fs::remove_dir_all(&all);
+        let dir = all.join(format!("{}-{}", std::process::id(), COUNT.fetch_add(1, Ordering::Relaxed)));
+        for d in ["in", "out", "pages"] {
+            std::fs::create_dir_all(dir.join(d))?;
+        }
+        Ok(WorkDir(dir))
+    }
+
+    fn at(&self, name: &str) -> PathBuf {
+        self.0.join(name)
+    }
+}
+
+impl Drop for WorkDir {
+    fn drop(&mut self) {
+        // A closed Office can hold its files for a moment.
+        for _ in 0..10 {
+            if std::fs::remove_dir_all(&self.0).is_ok() {
+                return;
+            }
+            std::thread::sleep(LOOK);
+        }
+        log::debug("convert: the work folder is still in use");
+    }
+}
+
+const BOM: &[u8] = &[0xEF, 0xBB, 0xBF];
+
+/// Plain text in UTF-8 without the mark that says so is read as something
+/// else by Office: words that aren't English come out garbled.
+fn needs_mark(text: &[u8]) -> bool {
+    !text.starts_with(BOM) && !text.is_ascii() && std::str::from_utf8(text).is_ok()
+}
+
+/// What our copy is called: like the original, as it may be printed on the
+/// pages, unless Office would trip over that.
+fn copy_name(file: &Path) -> String {
+    const LONGEST: usize = 80;
+    let name = file.file_name().unwrap_or_default().to_string_lossy();
+    if name.chars().count() <= LONGEST && !name.contains(['[', ']', '%', '#']) { name.into_owned() } else { format!("document.{}", ending_of(&name)) }
+}
+
+/// Our copy of `file`: the original is only ever read.
+fn copy(file: &Path, dir: &Path) -> std::io::Result<PathBuf> {
+    let to = dir.join(copy_name(file));
+    std::fs::copy(file, &to)?;
+    let mut rights = std::fs::metadata(&to)?.permissions();
+    if rights.readonly() {
+        #[allow(clippy::permissions_set_readonly_false)]
+        rights.set_readonly(false);
+        std::fs::set_permissions(&to, rights)?;
+    }
+    if matches!(ending_of(&to.to_string_lossy()).as_str(), "csv" | "txt") {
+        let text = std::fs::read(&to)?;
+        if needs_mark(&text) {
+            std::fs::write(&to, [BOM, &text].concat())?;
+        }
+    }
+    Ok(to)
+}
+
+/// An Office file with a password: not the usual package, but an old-style
+/// container with the package locked inside.
+fn locked(file: &Path) -> bool {
+    const OLD_STYLE: [u8; 4] = [0xD0, 0xCF, 0x11, 0xE0];
+    if !matches!(ending_of(&file.to_string_lossy()).as_str(), "docx" | "docm" | "dotx" | "xlsx" | "xlsm" | "xlsb" | "pptx" | "pptm" | "ppsx") {
+        return false;
+    }
+    let mut start = [0u8; 4];
+    let head = std::fs::File::open(file).and_then(|mut f| f.read_exact(&mut start));
+    if head.is_err() || start != OLD_STYLE {
+        return false;
+    }
+    let inside: Vec<u8> = "EncryptedPackage".encode_utf16().flat_map(u16::to_le_bytes).collect();
+    std::fs::read(file).is_ok_and(|b| b.windows(inside.len()).any(|w| w == inside))
+}
+
+fn so_far(t: Duration) -> f32 {
+    NEARLY * (1.0 - (-t.as_secs_f32() / USUAL_SECS).exp())
+}
+
+/// Lets Microsoft Office do it, and ends it when it should stop.
+fn by_office(kind: Kind, file: &Path, to: To, out: &Path, stop: &AtomicBool, progress: &dyn Fn(f32)) -> Result<Vec<Made>, String> {
+    let (pid, halt) = (Arc::new(AtomicU32::new(0)), Arc::new(AtomicBool::new(false)));
+    let (tx, rx) = channel();
+    let (file, out, at_work, halted) = (file.to_path_buf(), out.to_path_buf(), pid.clone(), halt.clone());
+    net::spawn("office", move || {
+        let done = office::make(kind, &file, to, &out, &at_work, &halted);
+        let _ = tx.send(done.map_err(|e| e.to_string()));
+    });
+    let since = Instant::now();
+    loop {
+        let stopped = stop.load(Ordering::Relaxed);
+        if stopped || since.elapsed() > LIMIT {
+            halt.store(true, Ordering::Relaxed);
+            office::end(pid.load(Ordering::Relaxed));
+            let _ = rx.recv_timeout(GOING);
+            return Err(if stopped { String::new() } else { crate::i18n::tr("Office took too long").into() });
+        }
+        match rx.recv_timeout(LOOK) {
+            Ok(done) => return done.map_err(|e| cannot(k!("Office couldn't convert that file"), e)),
+            Err(RecvTimeoutError::Timeout) => progress(so_far(since.elapsed())),
+            Err(e) => return Err(cannot(k!("Office couldn't be started"), e)),
+        }
+    }
+}
+
+/// Makes `to` out of `file`, into `work`. An empty error means it was stopped.
+pub fn make(file: &Path, kind: Kind, to: To, work: &WorkDir, stop: &AtomicBool, progress: &dyn Fn(f32)) -> Result<Vec<Made>, String> {
+    let own = copy(file, &work.at("in")).map_err(|e| cannot(k!("That file can't be read"), e))?;
+    if locked(&own) {
+        return Err(crate::i18n::tr(pages::LOCKED).into());
+    }
+    let pictures = matches!(to, To::Jpg | To::Png);
+    let drawn = |pdf: &Path, progress: &dyn Fn(f32)| {
+        let made = pages::draw(pdf, to, &work.at("pages"), stop, progress)?;
+        Ok(made.into_iter().map(|p| (p, String::new())).collect())
+    };
+    if kind == Kind::Pdf {
+        if pictures {
+            return drawn(&own, progress);
+        }
+        pages::check(&own)?;
+    }
+    // Pictures of other files are made of the PDF.
+    let (first, share) = if pictures { (To::Pdf, 0.7) } else { (to, 1.0) };
+    let part = |p: f32| progress(p * share);
+    let out = work.at("out");
+    let made = match engine(kind).ok_or(crate::i18n::tr("This needs Microsoft Office or LibreOffice"))? {
+        Engine::Office => by_office(kind, &own, first, &out, stop, &part)?,
+        Engine::Libre => libre::make(kind, &own, first, &out, &work.at("settings"), stop, LIMIT, &|t| part(so_far(t)))?,
+    };
+    if made.iter().any(|(f, _)| std::fs::metadata(f).map_or(true, |m| m.len() == 0)) {
+        return Err(cannot(k!("Nothing came out of that file"), "a file is missing or empty"));
+    }
+    match made.first() {
+        Some((pdf, _)) if pictures => drawn(pdf, &|p| progress(share + p * (1.0 - share))),
+        _ => Ok(made),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn only_text_that_would_be_garbled_gets_the_mark() {
+        assert!(needs_mark("চা,10".as_bytes()));
+        assert!(!needs_mark(b"tea,10"));
+        assert!(!needs_mark(&[BOM, "চা".as_bytes()].concat()));
+        // Not UTF-8: left to Office.
+        assert!(!needs_mark(&[b'a', 0xE9, b',']));
+    }
+
+    #[test]
+    fn the_original_stays_as_it_is_and_the_work_folder_goes() {
+        let dir = std::env::temp_dir().join(format!("np-doc-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let file = dir.join("a.csv");
+        std::fs::write(&file, "চা,10").unwrap();
+        let mut rights = std::fs::metadata(&file).unwrap().permissions();
+        rights.set_readonly(true);
+        std::fs::set_permissions(&file, rights.clone()).unwrap();
+        let work = WorkDir::new().unwrap();
+        let own = copy(&file, &work.at("in")).unwrap();
+        assert!(std::fs::read(&own).unwrap().starts_with(BOM));
+        assert_eq!(std::fs::read(&file).unwrap(), "চা,10".as_bytes());
+        let at = work.0.clone();
+        drop(work);
+        assert!(!at.exists());
+        #[allow(clippy::permissions_set_readonly_false)]
+        rights.set_readonly(false);
+        std::fs::set_permissions(&file, rights).unwrap();
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn names_office_would_trip_over_arent_used() {
+        assert_eq!(copy_name(Path::new(r"D:\Budget 2026.xlsx")), "Budget 2026.xlsx");
+        assert_eq!(copy_name(Path::new(r"D:\a[1].xlsx")), "document.xlsx");
+        assert_eq!(copy_name(Path::new(&format!(r"D:\{}.docx", "x".repeat(200)))), "document.docx");
+    }
+
+    #[test]
+    fn the_bar_goes_on_but_never_reaches_the_end_by_itself() {
+        let at = |s| so_far(Duration::from_secs(s));
+        assert!(at(0) < 0.01 && at(5) > 0.3 && at(5) < at(20) && at(600) <= NEARLY);
+    }
+}

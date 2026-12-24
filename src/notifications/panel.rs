@@ -1,1 +1,537 @@
-Ly8hIFRoZSBOb3RpZmljYXRpb25zIHRhYjogd2hhdCBXaW5kb3dzJyBub3RpZmljYXRpb24gY2VudHJlIGhvbGRzLCBncm91cGVkCi8vISBieSBhcHAuIENsaWNrIG9wZW5zIHRoZSBhcHAsIMOXIGRpc21pc3NlcyAoaW4gV2luZG93cyB0b28pLgoKdXNlIHN0ZDo6Y29sbGVjdGlvbnM6OntIYXNoTWFwLCBIYXNoU2V0fTsKCnVzZSBzdXBlcjo6d2luZG93c19zZXR0aW5nczo6e3NlbGYsIEFsbG93ZWR9Owp1c2Ugc3RkOjp0aW1lOjp7U3lzdGVtVGltZSwgVU5JWF9FUE9DSH07Cgp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6U3lzdGVtSW5mb3JtYXRpb246OkdldFRpY2tDb3VudDY0OwoKdXNlIHN1cGVyOjpsaXN0ZW5lcjo6e0xpc3RlbmVyLCBoYXNfcGFja2FnZV9pZGVudGl0eX07CnVzZSBzdXBlcjo6c3RvcmU6OntOb3RpZkl0ZW0sIE5vdGlmU3RvcmUsIGlzX211dGVkLCBtdXRlZF93aXRofTsKdXNlIHN1cGVyOjpzd2lwZTo6e0xpZnQsIFN3aXBlfTsKdXNlIGNyYXRlOjpjbGlwYm9hcmQ6OnBhbmVsOjpyZWxhdGl2ZV90aW1lOwp1c2UgY3JhdGU6OmNvbmZpZzo6UmdiYTsKdXNlIGNyYXRlOjpldmVudHM6OkFwcEV2ZW50Owp1c2UgY3JhdGU6OmkxOG46OnRyOwp1c2UgY3JhdGU6OmxheW91dDo6UmVjdEY7CnVzZSBjcmF0ZTo6cGFuZWxzOjp7Q3R4LCBQYW5lbCwgUGFuZWxJZCwgU3RyaXBJbmRpY2F0b3J9Owp1c2UgY3JhdGU6OnBvcHVwczo6UG9wdXBLaW5kOwp1c2UgY3JhdGU6OnNldHVwOjppZGVudGl0eTo6e3NlbGYsIE91dGNvbWV9Owp1c2UgY3JhdGU6OnVpOjpoaXQ6OntBY3Rpb24sIEhpdFJlZ2lvbn07CnVzZSBjcmF0ZTo6dWk6OnBhaW50ZXI6OntBbGlnbiwgUGFpbnRlciwgVGV4dFN0eWxlfTsKCmNvbnN0IEhFQURfSDogZjMyID0gMjQuMDsKY29uc3QgR1JPVVBfSDogZjMyID0gMjIuMDsKY29uc3QgSVRFTV9IOiBmMzIgPSA1NC4wOwpjb25zdCBHQVA6IGYzMiA9IDYuMDsKY29uc3QgV0hFRUxfU1RFUDogZjMyID0gNDguMDsKY29uc3QgQ0xFQVJfQ09ORklSTV9NUzogdTY0ID0gMzAwMDsKY29uc3QgREFOR0VSOiBSZ2JhID0gUmdiYSgweEZGLCAweDQ1LCAweDNBLCAweEZGKTsKY29uc3QgR0xZUEhfQkVMTDogY2hhciA9ICdcdXtFQThGfSc7CmNvbnN0IEdMWVBIX0NMT1NFOiBjaGFyID0gJ1x1e0U3MTF9JzsKY29uc3QgR0xZUEhfRE9UOiBjaGFyID0gJ1x1e0U5MUZ9JzsKY29uc3QgR0xZUEhfTVVURTogY2hhciA9ICdcdXtFN0VEfSc7CgojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBlbnVtIE5vdGlmQWN0aW9uIHsKICAgIE9wZW4odTMyKSwKICAgIERpc21pc3ModTMyKSwKICAgIERpc21pc3NBbGwsCiAgICAvLy8gTmV2ZXIgcG9wIHVwIHRoaXMgaXRlbSdzIGFwcCBhZ2Fpbi4KICAgIE11dGUodTMyKSwKICAgIC8vLyBHZXQgdGhlIGlkZW50aXR5IFdpbmRvd3MgYXNrcyBmb3IuCiAgICBTZXRVcCwKfQoKLy8vIFdoZXJlIHRoZSBwYW5lbCBzdGFuZHMgd2l0aCBXaW5kb3dzLgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBEZWJ1ZyldCmVudW0gQWNjZXNzIHsKICAgIC8vLyBUaGUgZXhlIGhhcyBubyBwYWNrYWdlIGlkZW50aXR5IHlldC4KICAgIE5vSWRlbnRpdHksCiAgICAvLy8gSXQgaXMgZ2V0dGluZyBvbmUuCiAgICBTZXR0aW5nVXAsCiAgICBXYWl0aW5nLAogICAgRGVuaWVkLAogICAgQWxsb3dlZCwKfQoKLy8vIEl0ZW1zIHRoYXQgc2hvdWxkIHBvcCB1cDogbmV3IHNpbmNlIHRoZSBsYXN0IGxpc3QsIG5vdCBtdXRlZCwgYW5kIG9ubHkKLy8vIGFmdGVyIHRoZSBmaXJzdCBsaXN0ICh3aGF0IHdhcyBhbHJlYWR5IHRoZXJlIGF0IHN0YXJ0IGlzbid0IG5ld3MpLgovLy8gYGJhbm5lcmA6IHdoZXRoZXIgV2luZG93cyBsZXRzIHRoZSBpdGVtJ3MgYXBwIHNob3cgYmFubmVycy4KcHViIGZuIG5ld19wb3B1cHM8J2E+KGtub3duOiAmSGFzaFNldDx1MzI+LCBpdGVtczogJidhIFtOb3RpZkl0ZW1dLCBtdXRlZDogJltTdHJpbmddLCBwcmltZWQ6IGJvb2wsIGJhbm5lcjogJmR5biBGbigmTm90aWZJdGVtKSAtPiBib29sKSAtPiBWZWM8JidhIE5vdGlmSXRlbT4gewogICAgaWYgIXByaW1lZCB7CiAgICAgICAgcmV0dXJuIFZlYzo6bmV3KCk7CiAgICB9CiAgICBpdGVtcy5pdGVyKCkuZmlsdGVyKHxpfCAha25vd24uY29udGFpbnMoJmkuaWQpICYmICFpc19tdXRlZCgmaS5hcHAsIG11dGVkKSAmJiBiYW5uZXIoaSkpLmNvbGxlY3QoKQp9CgovLy8gVGhlIGJhZGdlIG9uIHRoZSBjbG9zZWQgaXNsYW5kIGNvdW50cyBhdCBtb3N0IHRoaXMgbWFueSAoIzczKS4KY29uc3QgQkFER0VfTU9TVDogdXNpemUgPSA5OwoKLy8vIFVucmVhZCBub3RpZmljYXRpb25zIGFmdGVyIGBmcmVzaGAgbmV3IG9uZXM6IHRoZXkgYWRkIHVwIHdoaWxlIHRoZSB0YWIKLy8vIGlzIGNsb3NlZCwgYW5kIGFyZSBhbGwgc2VlbiB3aGlsZSBpdCBpcyBvcGVuLgpmbiB1bnJlYWRfYWZ0ZXIodW5yZWFkOiB1c2l6ZSwgZnJlc2g6IHVzaXplLCBvcGVuOiBib29sKSAtPiB1c2l6ZSB7CiAgICBpZiBvcGVuIHsgMCB9IGVsc2UgeyB1bnJlYWQgKyBmcmVzaCB9Cn0KCi8vLyBUaGUgc21hbGwgY291bnQgb24gdGhlIGNsb3NlZCBpc2xhbmQ7IG5vbmUgd2hpbGUgYWxsIGFyZSByZWFkLgpmbiB1bnJlYWRfYmFkZ2UobjogdXNpemUpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgIG1hdGNoIG4gewogICAgICAgIDAgPT4gTm9uZSwKICAgICAgICBuIGlmIG4gPiBCQURHRV9NT1NUID0+IFNvbWUoZm9ybWF0ISgie0JBREdFX01PU1R9KyIpKSwKICAgICAgICBuID0+IFNvbWUobi50b19zdHJpbmcoKSksCiAgICB9Cn0KCi8vLyBBIGNhcmQgaW4gdmlldyBhcyBsYXN0IGRyYXduOiBhbGwgb2YgaXQsIGFuZCB0aGUgcGFydCB0aGUgbGlzdCBzaG93cy4KI1tkZXJpdmUoQ2xvbmUsIENvcHksIERlYnVnLCBQYXJ0aWFsRXEpXQpzdHJ1Y3QgQ2FyZCB7CiAgICBpZDogdTMyLAogICAgd2hvbGU6IFJlY3RGLAogICAgc2VlbjogUmVjdEYsCn0KCi8vLyBUaGUgY2FyZCBhIHByZXNzIGF0IChgeGAsIGB5YCkgbWF5IHN3aXBlOiBpbiBpdHMgc2hvd24gcGFydCwgYW5kIG5vdCBvbgovLy8gaXRzIGJ1dHRvbnMgKHBsYWNlZCBieSB0aGUgd2hvbGUgY2FyZCwgc2Nyb2xsZWQgcGFydGx5IG91dCBvZiB2aWV3IG9yIG5vdCkuCmZuIGNhcmRfYXQoY2FyZHM6ICZbQ2FyZF0sIHg6IGYzMiwgeTogZjMyKSAtPiBPcHRpb248Q2FyZD4gewogICAgY2FyZHMuaXRlcigpLmNvcGllZCgpLmZpbmQofGN8IGMuc2Vlbi5jb250YWlucyh4LCB5KSAmJiAhY2FyZF9idXR0b25zKGMud2hvbGUpLml0ZXIoKS5hbnkofGJ8IGIuY29udGFpbnMoeCwgeSkpKQp9CgovLy8gQSBjYXJkJ3MgbXV0ZSBhbmQgY2xvc2UgYnV0dG9ucywgYXQgaXRzIHRvcCByaWdodC4KZm4gY2FyZF9idXR0b25zKHI6IFJlY3RGKSAtPiBbUmVjdEY7IDJdIHsKICAgIGxldCBhdCA9IHxmcm9tX3JpZ2h0OiBmMzJ8IFJlY3RGIHsgeDogci54ICsgci53IC0gZnJvbV9yaWdodCwgeTogci55ICsgNC4wLCB3OiAyNi4wLCBoOiAyNi4wIH07CiAgICBbYXQoNTguMCksIGF0KDMwLjApXQp9CgovLy8gVG90YWwgaGVpZ2h0IG9mIHRoZSBncm91cGVkIGxpc3QuCnB1YiBmbiBsaXN0X2hlaWdodChncm91cHM6ICZbKFN0cmluZywgVmVjPCZOb3RpZkl0ZW0+KV0pIC0+IGYzMiB7CiAgICBncm91cHMuaXRlcigpLm1hcCh8KF8sIHYpfCBHUk9VUF9IICsgdi5sZW4oKSBhcyBmMzIgKiAoSVRFTV9IICsgR0FQKSkuc3VtKCkKfQoKLy8vIFRoZSBzZW5kaW5nIGFwcCdzIHBpY3R1cmUgaW4gYSBub3RpZmljYXRpb24ncyByb3cgKERJUCkuCmNvbnN0IEFQUF9JQ09OOiBmMzIgPSAyOC4wOwovLy8gU2hvd24gdW50aWwgdGhlIGFwcCdzIHBpY3R1cmUgaXMgcmVhZHksIG9yIHdoZW4gaXQgaGFzIG5vbmUuCmNvbnN0IEdMWVBIX05PVEU6IGNoYXIgPSAnXHV7RUE4Rn0nOwoKcHViIHN0cnVjdCBOb3RpZlBhbmVsIHsKICAgIHN0b3JlOiBOb3RpZlN0b3JlLAogICAgYWNjZXNzOiBBY2Nlc3MsCiAgICBsaXN0ZW5lcjogT3B0aW9uPExpc3RlbmVyPiwKICAgIHByaW1lZDogYm9vbCwKICAgIC8vLyBOZXcgbm90aWZpY2F0aW9ucyBzaW5jZSB0aGUgdGFiIHdhcyBsYXN0IG9wZW4uCiAgICB1bnJlYWQ6IHVzaXplLAogICAgaXNfb3BlbjogYm9vbCwKICAgIHNjcm9sbDogZjMyLAogICAgY2xlYXJfYXJtZWQ6IE9wdGlvbjx1NjQ+LAogICAgcG9wdXBzOiBWZWM8UG9wdXBLaW5kPiwKICAgIC8vLyBBIGNhcmQgYmVpbmcgcHJlc3NlZCBvciBzd2lwZWQgKCM3MykuCiAgICBzd2lwZTogT3B0aW9uPFN3aXBlPiwKICAgIC8vLyBUaGUgY2FyZHMgaW4gdmlldyBhcyBsYXN0IGRyYXduLCB0byBmaW5kIHRoZSBvbmUgcHJlc3NlZC4KICAgIGNhcmRzOiBWZWM8Q2FyZD4sCn0KCmltcGwgTm90aWZQYW5lbCB7CiAgICBwdWIgZm4gbmV3KGN0eF90eDogJmNyYXRlOjpldmVudHM6OkV2ZW50U2VuZGVyKSAtPiBTZWxmIHsKICAgICAgICBsZXQgaWRlbnRpdHkgPSBoYXNfcGFja2FnZV9pZGVudGl0eSgpOwogICAgICAgIGlmIGlkZW50aXR5IHsKICAgICAgICAgICAgY3JhdGU6OnVpOjphcHBfaWNvbnM6OnN0YXJ0KGN0eF90eC5jbG9uZSgpKTsKICAgICAgICB9CiAgICAgICAgTm90aWZQYW5lbCB7CiAgICAgICAgICAgIHN0b3JlOiBOb3RpZlN0b3JlOjpkZWZhdWx0KCksCiAgICAgICAgICAgIGFjY2VzczogaWYgaWRlbnRpdHkgeyBBY2Nlc3M6OldhaXRpbmcgfSBlbHNlIHsgQWNjZXNzOjpOb0lkZW50aXR5IH0sCiAgICAgICAgICAgIGxpc3RlbmVyOiBpZGVudGl0eS50aGVuKHx8IExpc3RlbmVyOjpzdGFydChjdHhfdHguY2xvbmUoKSkpLAogICAgICAgICAgICBwcmltZWQ6IGZhbHNlLAogICAgICAgICAgICB1bnJlYWQ6IDAsCiAgICAgICAgICAgIGlzX29wZW46IGZhbHNlLAogICAgICAgICAgICBzY3JvbGw6IDAuMCwKICAgICAgICAgICAgY2xlYXJfYXJtZWQ6IE5vbmUsCiAgICAgICAgICAgIHBvcHVwczogVmVjOjpuZXcoKSwKICAgICAgICAgICAgc3dpcGU6IE5vbmUsCiAgICAgICAgICAgIGNhcmRzOiBWZWM6Om5ldygpLAogICAgICAgIH0KICAgIH0KCiAgICBmbiB0YWtlX2xpc3QoJm11dCBzZWxmLCBpdGVtczogJltOb3RpZkl0ZW1dLCBjdHg6ICZDdHgpIHsKICAgICAgICAvLyBXaGF0IHdhcyB0dXJuZWQgb2ZmIGluIFdpbmRvd3Mgc3RheXMgb2ZmIGhlcmUgdG9vLgogICAgICAgIGxldCBtdXQgbG9va2VkOiBIYXNoTWFwPFN0cmluZywgQWxsb3dlZD4gPSBIYXNoTWFwOjpuZXcoKTsKICAgICAgICBsZXQgbXV0IGFsbG93ZWQgPSB8aTogJk5vdGlmSXRlbXwgKmxvb2tlZC5lbnRyeShpLmF1bWlkLmNsb25lKCkpLm9yX2luc2VydF93aXRoKHx8IHdpbmRvd3Nfc2V0dGluZ3M6OmZvcl9hcHAoJmkuYXVtaWQpKTsKICAgICAgICBsZXQga2VwdDogVmVjPE5vdGlmSXRlbT4gPSBpdGVtcy5pdGVyKCkuZmlsdGVyKHxpfCBhbGxvd2VkKGkpICE9IEFsbG93ZWQ6Ok5vdGhpbmcpLmNsb25lZCgpLmNvbGxlY3QoKTsKICAgICAgICBsZXQgd2l0aG91dCA9IGN0eC5jZmcubm90aWZpY2F0aW9ucy53aXRob3V0X2Jhbm5lcnM7CiAgICAgICAgbGV0IGJhbm5lcnM6IEhhc2hTZXQ8dTMyPiA9IGtlcHQuaXRlcigpLmZpbHRlcih8aXwgd2luZG93c19zZXR0aW5nczo6cG9wcyhhbGxvd2VkKGkpLCB3aXRob3V0KSkubWFwKHxpfCBpLmlkKS5jb2xsZWN0KCk7CiAgICAgICAgbGV0IGl0ZW1zID0gJmtlcHRbLi5dOwogICAgICAgIGxldCBrbm93bjogSGFzaFNldDx1MzI+ID0gc2VsZi5zdG9yZS5pdGVtcy5pdGVyKCkubWFwKHxpfCBpLmlkKS5jb2xsZWN0KCk7CiAgICAgICAgbGV0IGZyZXNoID0gbmV3X3BvcHVwcygma25vd24sIGl0ZW1zLCAmY3R4LmNmZy5ub3RpZmljYXRpb25zLm11dGVkX2FwcHMsIHNlbGYucHJpbWVkLCAmfGl8IGJhbm5lcnMuY29udGFpbnMoJmkuaWQpKTsKICAgICAgICBpZiBjdHguY2ZnLnBvcHVwcy5ub3RpZmljYXRpb25zIHsKICAgICAgICAgICAgc2VsZi5wb3B1cHMuZXh0ZW5kKGZyZXNoLml0ZXIoKS5tYXAofGl8IFBvcHVwS2luZDo6Tm90aWZpY2F0aW9uIHsgYXBwOiBpLmFwcC5jbG9uZSgpLCB0aXRsZTogaS50aXRsZS5jbG9uZSgpLCBhdW1pZDogaS5hdW1pZC5jbG9uZSgpIH0pKTsKICAgICAgICB9CiAgICAgICAgc2VsZi51bnJlYWQgPSB1bnJlYWRfYWZ0ZXIoc2VsZi51bnJlYWQsIGZyZXNoLmxlbigpLCBzZWxmLmlzX29wZW4pOwogICAgICAgIGxldCBpZHM6IEhhc2hTZXQ8dTMyPiA9IGl0ZW1zLml0ZXIoKS5tYXAofGl8IGkuaWQpLmNvbGxlY3QoKTsKICAgICAgICBzZWxmLnN0b3JlLnN5bmMoJmlkcyk7CiAgICAgICAgZm9yIGkgaW4gaXRlbXMgewogICAgICAgICAgICBzZWxmLnN0b3JlLnVwc2VydChpLmNsb25lKCkpOwogICAgICAgIH0KICAgICAgICBzZWxmLnByaW1lZCA9IHRydWU7CiAgICB9CgogICAgLy8vIE9wZW5zIHRoZSBhcHAgdGhhdCBzZW50IGBpZGAsIHdoaWNoIGlzIHRoZW4gcmVhZDogaXQgbGVhdmVzIHRoZSBsaXN0LAogICAgLy8vIGFzIGluIFdpbmRvd3MnIG5vdGlmaWNhdGlvbiBjZW50cmUgKCM3MykuCiAgICBmbiBvcGVuKCZtdXQgc2VsZiwgaWQ6IHUzMikgewogICAgICAgIGlmIGxldCBTb21lKGkpID0gc2VsZi5zdG9yZS5pdGVtcy5pdGVyKCkuZmluZCh8aXwgaS5pZCA9PSBpZCkgewogICAgICAgICAgICAvLyBDaGVja2VkIGFuZCBvcGVuZWQgYXMgYSBzaGVsbCBpdGVtLCBuZXZlciBhcyBhbgogICAgICAgICAgICAvLyBleHBsb3Jlci5leGUgY29tbWFuZCBsaW5lLgogICAgICAgICAgICBpZiAhaS5hdW1pZC5pc19lbXB0eSgpIHsKICAgICAgICAgICAgICAgIGNyYXRlOjp0YXNrYmFyOjpwaW5zOjpsYXVuY2hfYXBwKCZpLmF1bWlkKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBzZWxmLmRpc21pc3MoaWQpOwogICAgfQoKICAgIGZuIGRpc21pc3MoJm11dCBzZWxmLCBpZDogdTMyKSB7CiAgICAgICAgc2VsZi5zdG9yZS5yZW1vdmUoaWQpOwogICAgICAgIGlmIGxldCBTb21lKGwpID0gJnNlbGYubGlzdGVuZXIgewogICAgICAgICAgICBsLmRpc21pc3MoaWQpOwogICAgICAgIH0KICAgIH0KCiAgICBmbiBkcmF3X21lc3NhZ2UoJnNlbGYsIHA6ICZtdXQgUGFpbnRlciwgcjogUmVjdEYsIHRpdGxlOiAmc3RyLCBzdWI6ICZzdHIpIHsKICAgICAgICBsZXQgdGhlbWUgPSBwLnRoZW1lLmNsb25lKCk7CiAgICAgICAgbGV0IG1pZCA9IHIueSArIHIuaCAvIDIuMDsKICAgICAgICBwLmljb24oR0xZUEhfQkVMTCwgUmVjdEYgeyB5OiBtaWQgLSA0Ni4wLCBoOiAzMC4wLCAuLnIgfSwgMjIuMCwgdGhlbWUuc3VidGV4dCk7CiAgICAgICAgbGV0IHQgPSBUZXh0U3R5bGUgeyBzaXplOiAxNC4wLCB3ZWlnaHQ6IDcwMCwgY29sb3I6IHRoZW1lLnRleHQsIGFsaWduOiBBbGlnbjo6Q2VudGVyLCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICAgICAgcC50ZXh0KHRpdGxlLCBSZWN0RiB7IHk6IG1pZCAtIDEwLjAsIGg6IDIwLjAsIC4uciB9LCAmdCk7CiAgICAgICAgbGV0IHMgPSBUZXh0U3R5bGUgeyBzaXplOiAxMi4wLCBjb2xvcjogdGhlbWUuc3VidGV4dCwgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgICAgICBwLnRleHQoc3ViLCBSZWN0RiB7IHk6IG1pZCArIDEyLjAsIGg6IDE4LjAsIC4uciB9LCAmcyk7CiAgICB9CgogICAgZm4gZHJhd19oZWFkKCZzZWxmLCBwOiAmbXV0IFBhaW50ZXIsIHI6IFJlY3RGLCBjb3VudDogdXNpemUsIGhpdHM6ICZtdXQgVmVjPEhpdFJlZ2lvbj4pIHsKICAgICAgICBsZXQgdGhlbWUgPSBwLnRoZW1lLmNsb25lKCk7CiAgICAgICAgbGV0IHQgPSBUZXh0U3R5bGUgeyBzaXplOiAxMy4wLCB3ZWlnaHQ6IDcwMCwgY29sb3I6IHRoZW1lLnRleHQsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgICAgICBsZXQgdGl0bGUgPSB0cigiTm90aWZpY2F0aW9ucyIpOwogICAgICAgIGxldCB0dyA9IHAudGV4dF93aWR0aCh0aXRsZSwgJnQpLmNlaWwoKS5taW4oci53ICogMC41KTsKICAgICAgICBwLnRleHQodGl0bGUsIFJlY3RGIHsgdzogdHcgKyAyLjAsIC4uciB9LCAmdCk7CiAgICAgICAgbGV0IGMgPSBUZXh0U3R5bGUgeyBzaXplOiAxMi4wLCBjb2xvcjogdGhlbWUuc3VidGV4dCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgICAgIHAudGV4dCgmY291bnQudG9fc3RyaW5nKCksIFJlY3RGIHsgeDogci54ICsgKHR3ICsgOC4wKS5tYXgoMTA0LjApLCB3OiA0MC4wLCAuLnIgfSwgJmMpOwogICAgICAgIGlmIGNvdW50ID09IDAgewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGxldCBhcm1lZCA9IHNlbGYuY2xlYXJfYXJtZWQuaXNfc29tZV9hbmQofHR8IHRpY2tfbXMoKS5zYXR1cmF0aW5nX3N1Yih0KSA8PSBDTEVBUl9DT05GSVJNX01TKTsKICAgICAgICBsZXQgKGxhYmVsLCBsZWFzdCwgZmcsIGJnKSA9IGlmIGFybWVkIHsKICAgICAgICAgICAgKHRyKCJDbGVhciBhbGw/IiksIDg0LjAsIERBTkdFUiwgUmdiYShEQU5HRVIuMCwgREFOR0VSLjEsIERBTkdFUi4yLCAweDMzKSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAodHIoIkNsZWFyIGFsbCIpLCA3Mi4wLCB0aGVtZS5zdWJ0ZXh0LCBSZ2JhKHRoZW1lLnRleHQuMCwgdGhlbWUudGV4dC4xLCB0aGVtZS50ZXh0LjIsIDB4MTQpKQogICAgICAgIH07CiAgICAgICAgbGV0IHN0ID0gVGV4dFN0eWxlIHsgc2l6ZTogMTEuNSwgd2VpZ2h0OiA2MDAsIGNvbG9yOiBmZywgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgICAgICBsZXQgdyA9IChwLnRleHRfd2lkdGgobGFiZWwsICZzdCkuY2VpbCgpICsgMjIuMCkubWF4KGxlYXN0KTsKICAgICAgICBsZXQgYiA9IFJlY3RGIHsgeDogci54ICsgci53IC0gdywgdywgLi5yIH07CiAgICAgICAgcC5yb3VuZF9yZWN0KGIsIHIuaCAvIDIuMCwgYmcpOwogICAgICAgIHAudGV4dChsYWJlbCwgYiwgJnN0KTsKICAgICAgICBoaXRzLnB1c2goSGl0UmVnaW9uIHsgcmVjdDogYiwgYWN0aW9uOiBBY3Rpb246Ok5vdGlmKE5vdGlmQWN0aW9uOjpEaXNtaXNzQWxsKSwgZHJhZzogZmFsc2UgfSk7CiAgICB9CgogICAgZm4gZHJhd19pdGVtKCZzZWxmLCBwOiAmbXV0IFBhaW50ZXIsIHI6IFJlY3RGLCBpdDogJk5vdGlmSXRlbSwgbm93OiBpNjQsIGhpdHM6ICZtdXQgVmVjPEhpdFJlZ2lvbj4pIHsKICAgICAgICBsZXQgdGhlbWUgPSBwLnRoZW1lLmNsb25lKCk7CiAgICAgICAgLy8gQSBjYXJkIGJlaW5nIHN3aXBlZCBmb2xsb3dzIHRoZSBwb2ludGVyLgogICAgICAgIGxldCByID0gbWF0Y2ggc2VsZi5zd2lwZS5maWx0ZXIofHN8IHMuaWQoKSA9PSBpdC5pZCkgewogICAgICAgICAgICBTb21lKHMpID0+IFJlY3RGIHsgeDogci54ICsgcy5vZmZzZXQoKSwgLi5yIH0sCiAgICAgICAgICAgIE5vbmUgPT4gciwKICAgICAgICB9OwogICAgICAgIHAucm91bmRfcmVjdChyLCAxMi4wLCBSZ2JhKHRoZW1lLnRleHQuMCwgdGhlbWUudGV4dC4xLCB0aGVtZS50ZXh0LjIsIDB4MTIpKTsKICAgICAgICBoaXRzLnB1c2goSGl0UmVnaW9uIHsgcmVjdDogciwgYWN0aW9uOiBBY3Rpb246Ok5vdGlmKE5vdGlmQWN0aW9uOjpPcGVuKGl0LmlkKSksIGRyYWc6IGZhbHNlIH0pOwogICAgICAgIC8vIFRoZSBhcHAncyBvd24gcGljdHVyZSBzYXlzIHdobyBzZW50IGl0ICgjMjQpLgogICAgICAgIGxldCBwaWMgPSBSZWN0RiB7IHg6IHIueCArIDEyLjAsIHk6IHIueSArIChyLmggLSBBUFBfSUNPTikgLyAyLjAsIHc6IEFQUF9JQ09OLCBoOiBBUFBfSUNPTiB9OwogICAgICAgIG1hdGNoIGNyYXRlOjp1aTo6YXBwX2ljb25zOjpnZXQoJml0LmF1bWlkKSB7CiAgICAgICAgICAgIFNvbWUoYm1wKSA9PiBwLnNjYWxlZF9pbWFnZSgmYm1wLCBwaWMpLAogICAgICAgICAgICBOb25lID0+IHAuaWNvbihHTFlQSF9OT1RFLCBwaWMsIDE2LjAsIHRoZW1lLnN1YnRleHQpLAogICAgICAgIH0KICAgICAgICBsZXQgeCA9IHBpYy54ICsgcGljLncgKyAxMC4wOwogICAgICAgIGxldCB3ID0gci54ICsgci53IC0gOTQuMCAtIHg7CiAgICAgICAgbGV0IHRpdGxlID0gVGV4dFN0eWxlIHsgc2l6ZTogMTIuNSwgd2VpZ2h0OiA3MDAsIGNvbG9yOiB0aGVtZS50ZXh0LCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICAgICAgcC50ZXh0KCZpdC50aXRsZSwgUmVjdEYgeyB4LCB5OiByLnkgKyA4LjAsIHcsIGg6IDE4LjAgfSwgJnRpdGxlKTsKICAgICAgICBsZXQgYm9keSA9IFRleHRTdHlsZSB7IHNpemU6IDEyLjAsIGNvbG9yOiB0aGVtZS5zdWJ0ZXh0LCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICAgICAgbGV0IGxpbmUgPSBpdC5ib2R5LmxpbmVzKCkubmV4dCgpLnVud3JhcF9vcigiIik7CiAgICAgICAgcC50ZXh0KGxpbmUsIFJlY3RGIHsgeCwgeTogci55ICsgMjguMCwgdywgaDogMTguMCB9LCAmYm9keSk7CiAgICAgICAgbGV0IGFnZSA9IFRleHRTdHlsZSB7IHNpemU6IDExLjAsIGNvbG9yOiB0aGVtZS5zdWJ0ZXh0LCBhbGlnbjogQWxpZ246OlJpZ2h0LCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICAgICAgcC50ZXh0KCZyZWxhdGl2ZV90aW1lKG5vdywgaXQuYXRfbXMpLCBSZWN0RiB7IHg6IHIueCArIHIudyAtIDk0LjAsIHk6IHIueSArIDguMCwgdzogMzAuMCwgaDogMTguMCB9LCAmYWdlKTsKICAgICAgICBsZXQgW211dGUsIGNsb3NlXSA9IGNhcmRfYnV0dG9ucyhyKTsKICAgICAgICBwLmljb24oR0xZUEhfTVVURSwgbXV0ZSwgMTEuMCwgdGhlbWUuc3VidGV4dCk7CiAgICAgICAgaGl0cy5wdXNoKEhpdFJlZ2lvbiB7IHJlY3Q6IG11dGUsIGFjdGlvbjogQWN0aW9uOjpOb3RpZihOb3RpZkFjdGlvbjo6TXV0ZShpdC5pZCkpLCBkcmFnOiBmYWxzZSB9KTsKICAgICAgICBwLmljb24oR0xZUEhfQ0xPU0UsIGNsb3NlLCAxMC4wLCB0aGVtZS5zdWJ0ZXh0KTsKICAgICAgICBoaXRzLnB1c2goSGl0UmVnaW9uIHsgcmVjdDogY2xvc2UsIGFjdGlvbjogQWN0aW9uOjpOb3RpZihOb3RpZkFjdGlvbjo6RGlzbWlzcyhpdC5pZCkpLCBkcmFnOiBmYWxzZSB9KTsKICAgIH0KfQoKaW1wbCBQYW5lbCBmb3IgTm90aWZQYW5lbCB7CiAgICBmbiBpZCgmc2VsZikgLT4gUGFuZWxJZCB7CiAgICAgICAgUGFuZWxJZDo6Tm90aWZpY2F0aW9ucwogICAgfQoKICAgIGZuIG9uX29wZW4oJm11dCBzZWxmLCBfY3R4OiAmbXV0IEN0eCkgewogICAgICAgIHNlbGYuaXNfb3BlbiA9IHRydWU7CiAgICAgICAgc2VsZi51bnJlYWQgPSAwOwogICAgfQoKICAgIGZuIG9uX2Nsb3NlKCZtdXQgc2VsZiwgX2N0eDogJm11dCBDdHgpIHsKICAgICAgICBzZWxmLmlzX29wZW4gPSBmYWxzZTsKICAgICAgICBzZWxmLmNsZWFyX2FybWVkID0gTm9uZTsKICAgICAgICBzZWxmLnN3aXBlID0gTm9uZTsKICAgIH0KCiAgICBmbiBkcmF3KCZtdXQgc2VsZiwgcDogJm11dCBQYWludGVyLCBhcmVhOiBSZWN0RiwgaGl0czogJm11dCBWZWM8SGl0UmVnaW9uPikgewogICAgICAgIC8vIE9ubHkgd2hhdCB0aGlzIGRyYXdpbmcgc2hvd3MgY2FuIGJlIHByZXNzZWQuCiAgICAgICAgc2VsZi5jYXJkcy5jbGVhcigpOwogICAgICAgIG1hdGNoIHNlbGYuYWNjZXNzIHsKICAgICAgICAgICAgQWNjZXNzOjpOb0lkZW50aXR5ID0+IHsKICAgICAgICAgICAgICAgIHNlbGYuZHJhd19tZXNzYWdlKHAsIFJlY3RGIHsgaDogYXJlYS5oIC0gNDAuMCwgLi5hcmVhIH0sIHRyKCJOb3RpZmljYXRpb25zIG5lZWQgeW91ciBwZXJtaXNzaW9uIiksIHRyKCJXaW5kb3dzIGFza3Mgb25jZTsgUGl4ZWxQZXJjaCB0aGVuIHJlc3RhcnRzIikpOwogICAgICAgICAgICAgICAgbGV0IGFjY2VudCA9IHAudGhlbWUuYWNjZW50OwogICAgICAgICAgICAgICAgbGV0IGluayA9IFJnYmEoMHgxMCwgMHgxMCwgMHgxMiwgMHhGRik7CiAgICAgICAgICAgICAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiAxMi41LCB3ZWlnaHQ6IDcwMCwgY29sb3I6IGluaywgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgICAgICAgICAgICAgIGxldCBsYWJlbCA9IHRyKCJTZXQgdXAiKTsKICAgICAgICAgICAgICAgIGxldCBidyA9IChwLnRleHRfd2lkdGgobGFiZWwsICZzdCkuY2VpbCgpICsgMjguMCkubWF4KDkyLjApOwogICAgICAgICAgICAgICAgbGV0IGIgPSBSZWN0RiB7IHg6IGFyZWEueCArIChhcmVhLncgLSBidykgLyAyLjAsIHk6IGFyZWEueSArIGFyZWEuaCAvIDIuMCArIDI0LjAsIHc6IGJ3LCBoOiAzMC4wIH07CiAgICAgICAgICAgICAgICBwLnJvdW5kX3JlY3QoYiwgMTUuMCwgYWNjZW50KTsKICAgICAgICAgICAgICAgIHAudGV4dChsYWJlbCwgYiwgJnN0KTsKICAgICAgICAgICAgICAgIGhpdHMucHVzaChIaXRSZWdpb24geyByZWN0OiBiLCBhY3Rpb246IEFjdGlvbjo6Tm90aWYoTm90aWZBY3Rpb246OlNldFVwKSwgZHJhZzogZmFsc2UgfSk7CiAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgIH0KICAgICAgICAgICAgQWNjZXNzOjpTZXR0aW5nVXAgPT4gewogICAgICAgICAgICAgICAgcmV0dXJuIHNlbGYuZHJhd19tZXNzYWdlKHAsIGFyZWEsIHRyKCJTZXR0aW5nIHVwIiksIHRyKCJTYXkgWWVzIHdoZW4gV2luZG93cyBhc2tzIikpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIEFjY2Vzczo6RGVuaWVkID0+IHsKICAgICAgICAgICAgICAgIHJldHVybiBzZWxmLmRyYXdfbWVzc2FnZShwLCBhcmVhLCB0cigiTm90aWZpY2F0aW9uIGFjY2VzcyBpcyBvZmYiKSwgdHIoIkFsbG93IGl0IGluIFdpbmRvd3MgU2V0dGluZ3Mg4oC6IFByaXZhY3kgJiBzZWN1cml0eSDigLogTm90aWZpY2F0aW9ucyIpKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBBY2Nlc3M6OldhaXRpbmcgfCBBY2Nlc3M6OkFsbG93ZWQgPT4ge30KICAgICAgICB9CiAgICAgICAgbGV0IGdyb3VwcyA9IHNlbGYuc3RvcmUuZ3JvdXBlZCgpOwogICAgICAgIHNlbGYuZHJhd19oZWFkKHAsIFJlY3RGIHsgaDogSEVBRF9ILCAuLmFyZWEgfSwgc2VsZi5zdG9yZS5pdGVtcy5sZW4oKSwgaGl0cyk7CiAgICAgICAgbGV0IGxpc3QgPSBSZWN0RiB7IHk6IGFyZWEueSArIEhFQURfSCArIDguMCwgaDogYXJlYS5oIC0gSEVBRF9IIC0gOC4wLCAuLmFyZWEgfTsKICAgICAgICBpZiBncm91cHMuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgIHJldHVybiBzZWxmLmRyYXdfbWVzc2FnZShwLCBsaXN0LCB0cigiWW91J3JlIGFsbCBjYXVnaHQgdXAiKSwgdHIoIk5ldyBub3RpZmljYXRpb25zIGZyb20geW91ciBhcHBzIHNob3cgdXAgaGVyZSIpKTsKICAgICAgICB9CiAgICAgICAgc2VsZi5zY3JvbGwgPSBzZWxmLnNjcm9sbC5jbGFtcCgwLjAsIChsaXN0X2hlaWdodCgmZ3JvdXBzKSAtIGxpc3QuaCkubWF4KDAuMCkpOwogICAgICAgIGNyYXRlOjp1aTo6c2Nyb2xsOjpyZXBvcnQobGlzdCwgc2VsZi5zY3JvbGwsIGxpc3RfaGVpZ2h0KCZncm91cHMpLCBmYWxzZSk7CiAgICAgICAgbGV0IG5vdyA9IG5vd191bml4X21zKCk7CiAgICAgICAgbGV0IHRoZW1lID0gcC50aGVtZS5jbG9uZSgpOwogICAgICAgIHAucHVzaF9jbGlwKGxpc3QpOwogICAgICAgIGxldCBtdXQgeSA9IGxpc3QueSAtIHNlbGYuc2Nyb2xsOwogICAgICAgIGZvciAoYXBwLCBpdGVtcykgaW4gJmdyb3VwcyB7CiAgICAgICAgICAgIGxldCBzdCA9IFRleHRTdHlsZSB7IHNpemU6IDExLjUsIHdlaWdodDogNjAwLCBjb2xvcjogdGhlbWUuc3VidGV4dCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgICAgICAgICBwLnRleHQoYXBwLCBSZWN0RiB7IHg6IGxpc3QueCArIDQuMCwgeSwgdzogbGlzdC53IC0gOC4wLCBoOiBHUk9VUF9IIH0sICZzdCk7CiAgICAgICAgICAgIHkgKz0gR1JPVVBfSDsKICAgICAgICAgICAgZm9yIGl0IGluIGl0ZW1zIHsKICAgICAgICAgICAgICAgIGxldCByID0gUmVjdEYgeyB4OiBsaXN0LngsIHksIHc6IGxpc3QudywgaDogSVRFTV9IIH07CiAgICAgICAgICAgICAgICBpZiByLnkgKyByLmggPj0gbGlzdC55ICYmIHIueSA8PSBsaXN0LnkgKyBsaXN0LmggewogICAgICAgICAgICAgICAgICAgIHNlbGYuZHJhd19pdGVtKHAsIHIsIGl0LCBub3csIGhpdHMpOwogICAgICAgICAgICAgICAgICAgIGxldCBzZWVuID0gUmVjdEYgeyB5OiByLnkubWF4KGxpc3QueSksIGg6IChyLnkgKyByLmgpLm1pbihsaXN0LnkgKyBsaXN0LmgpIC0gci55Lm1heChsaXN0LnkpLCAuLnIgfTsKICAgICAgICAgICAgICAgICAgICBzZWxmLmNhcmRzLnB1c2goQ2FyZCB7IGlkOiBpdC5pZCwgd2hvbGU6IHIsIHNlZW4gfSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB5ICs9IElURU1fSCArIEdBUDsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBwLnBvcF9jbGlwKCk7CiAgICAgICAgLy8gUm93cyBzY3JvbGxlZCBvdXQgb2YgdmlldyBtdXN0IG5vdCB0YWtlIGNsaWNrcy4KICAgICAgICBoaXRzLnJldGFpbih8aHwgIW1hdGNoZXMhKGguYWN0aW9uLCBBY3Rpb246Ok5vdGlmKE5vdGlmQWN0aW9uOjpPcGVuKF8pIHwgTm90aWZBY3Rpb246OkRpc21pc3MoXykgfCBOb3RpZkFjdGlvbjo6TXV0ZShfKSkpCiAgICAgICAgICAgIHx8IChoLnJlY3QueSArIGgucmVjdC5oID4gbGlzdC55ICYmIGgucmVjdC55IDwgbGlzdC55ICsgbGlzdC5oKSk7CiAgICB9CgogICAgZm4gb25fYWN0aW9uKCZtdXQgc2VsZiwgYTogJkFjdGlvbiwgY3R4OiAmbXV0IEN0eCkgLT4gYm9vbCB7CiAgICAgICAgbGV0IEFjdGlvbjo6Tm90aWYoYSkgPSBhIGVsc2UgeyByZXR1cm4gZmFsc2UgfTsKICAgICAgICBtYXRjaCAqYSB7CiAgICAgICAgICAgIE5vdGlmQWN0aW9uOjpPcGVuKGlkKSA9PiBzZWxmLm9wZW4oaWQpLAogICAgICAgICAgICBOb3RpZkFjdGlvbjo6RGlzbWlzcyhpZCkgPT4gc2VsZi5kaXNtaXNzKGlkKSwKICAgICAgICAgICAgTm90aWZBY3Rpb246Ok11dGUoaWQpID0+IHsKICAgICAgICAgICAgICAgIGxldCBTb21lKGFwcCkgPSBzZWxmLnN0b3JlLml0ZW1zLml0ZXIoKS5maW5kKHxpfCBpLmlkID09IGlkKS5tYXAofGl8IGkuYXBwLmNsb25lKCkpIGVsc2UgeyByZXR1cm4gZmFsc2UgfTsKICAgICAgICAgICAgICAgIGxldCBsaXN0ID0gbXV0ZWRfd2l0aCgmY3R4LmNmZy5ub3RpZmljYXRpb25zLm11dGVkX2FwcHMsICZhcHApOwogICAgICAgICAgICAgICAgaWYgbGV0IEVycihlKSA9IGNyYXRlOjpzZXR0aW5nczo6ZWRpdDo6c2F2ZV9rZXkoIm5vdGlmaWNhdGlvbnMiLCAibXV0ZWRfYXBwcyIsICZjcmF0ZTo6c2V0dGluZ3M6OmVkaXQ6OnRvbWxfYXJyYXkoJmxpc3QpKSB7CiAgICAgICAgICAgICAgICAgICAgY3JhdGU6OmxvZzo6ZGVidWcoJmZvcm1hdCEoIm11dGUgZmFpbGVkOiB7ZX0iKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTm90aWZBY3Rpb246OlNldFVwID0+IHsKICAgICAgICAgICAgICAgIHNlbGYuYWNjZXNzID0gQWNjZXNzOjpTZXR0aW5nVXA7CiAgICAgICAgICAgICAgICBsZXQgdHggPSBjdHgudHguY2xvbmUoKTsKICAgICAgICAgICAgICAgIGNyYXRlOjpuZXQ6OnNwYXduKCJpZGVudGl0eSIsIG1vdmUgfHwgewogICAgICAgICAgICAgICAgICAgIGxldCBleGUgPSBzdGQ6OmVudjo6Y3VycmVudF9leGUoKS51bndyYXBfb3JfZGVmYXVsdCgpOwogICAgICAgICAgICAgICAgICAgIHR4LnNlbmQoQXBwRXZlbnQ6OklkZW50aXR5KGlkZW50aXR5OjpyZWdpc3RlcihleGUucGFyZW50KCkudW53cmFwX29yKCZleGUpLCB0cnVlKSkpOwogICAgICAgICAgICAgICAgfSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTm90aWZBY3Rpb246OkRpc21pc3NBbGwgPT4gewogICAgICAgICAgICAgICAgbGV0IGFybWVkID0gc2VsZi5jbGVhcl9hcm1lZC5pc19zb21lX2FuZCh8dHwgdGlja19tcygpLnNhdHVyYXRpbmdfc3ViKHQpIDw9IENMRUFSX0NPTkZJUk1fTVMpOwogICAgICAgICAgICAgICAgaWYgIWFybWVkIHsKICAgICAgICAgICAgICAgICAgICBzZWxmLmNsZWFyX2FybWVkID0gU29tZSh0aWNrX21zKCkpOwogICAgICAgICAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgc2VsZi5jbGVhcl9hcm1lZCA9IE5vbmU7CiAgICAgICAgICAgICAgICBzZWxmLnN0b3JlLmNsZWFyKCk7CiAgICAgICAgICAgICAgICBpZiBsZXQgU29tZShsKSA9ICZzZWxmLmxpc3RlbmVyIHsKICAgICAgICAgICAgICAgICAgICBsLmRpc21pc3NfYWxsKCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdHJ1ZQogICAgfQoKICAgIGZuIG9uX2V2ZW50KCZtdXQgc2VsZiwgZTogJkFwcEV2ZW50LCBjdHg6ICZtdXQgQ3R4KSAtPiBib29sIHsKICAgICAgICBtYXRjaCBlIHsKICAgICAgICAgICAgQXBwRXZlbnQ6Ok5vdGlmaWNhdGlvbkFjY2VzcyhvaykgPT4gewogICAgICAgICAgICAgICAgc2VsZi5hY2Nlc3MgPSBpZiAqb2sgeyBBY2Nlc3M6OkFsbG93ZWQgfSBlbHNlIHsgQWNjZXNzOjpEZW5pZWQgfTsKICAgICAgICAgICAgICAgIHRydWUKICAgICAgICAgICAgfQogICAgICAgICAgICBBcHBFdmVudDo6SWRlbnRpdHkoaG93KSBpZiAqaG93ICE9IE91dGNvbWU6OkRvbmUgPT4gewogICAgICAgICAgICAgICAgc2VsZi5hY2Nlc3MgPSBBY2Nlc3M6Ok5vSWRlbnRpdHk7CiAgICAgICAgICAgICAgICB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgQXBwRXZlbnQ6Ok5vdGlmaWNhdGlvbnMoaXRlbXMpIGlmIGN0eC5jZmcubm90aWZpY2F0aW9ucy5lbmFibGVkID0+IHsKICAgICAgICAgICAgICAgIHNlbGYuYWNjZXNzID0gQWNjZXNzOjpBbGxvd2VkOwogICAgICAgICAgICAgICAgc2VsZi50YWtlX2xpc3QoaXRlbXMsIGN0eCk7CiAgICAgICAgICAgICAgICB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgXyA9PiBmYWxzZSwKICAgICAgICB9CiAgICB9CgogICAgZm4gc21vb3RoX3doZWVsKCZzZWxmKSAtPiBib29sIHsKICAgICAgICB0cnVlCiAgICB9CgogICAgZm4gc2V0X3Njcm9sbCgmbXV0IHNlbGYsIHY6IGYzMikgewogICAgICAgIHNlbGYuc2Nyb2xsID0gdjsKICAgIH0KCiAgICBmbiBvbl93aGVlbCgmbXV0IHNlbGYsIGRlbHRhOiBpMzIpIC0+IGJvb2wgewogICAgICAgIHNlbGYuc2Nyb2xsIC09IGRlbHRhIGFzIGYzMiAvIDEyMC4wICogV0hFRUxfU1RFUDsKICAgICAgICB0cnVlCiAgICB9CgogICAgZm4gb25fdmlzaWJpbGl0eSgmbXV0IHNlbGYsIHZpc2libGU6IGJvb2wpIHsKICAgICAgICBpZiBsZXQgU29tZShsKSA9ICZzZWxmLmxpc3RlbmVyIHsKICAgICAgICAgICAgbC5zZXRfYWN0aXZlKHZpc2libGUpOwogICAgICAgIH0KICAgIH0KCiAgICBmbiB0YWtlX3BvcHVwcygmbXV0IHNlbGYpIC0+IFZlYzxQb3B1cEtpbmQ+IHsKICAgICAgICBzdGQ6Om1lbTo6dGFrZSgmbXV0IHNlbGYucG9wdXBzKQogICAgfQoKICAgIC8vLyBBIHByZXNzIG9uIGEgY2FyZCwgbm90IG9uIGl0cyBidXR0b25zLCBtYXkgYmVjb21lIGEgc3dpcGUgKCM3MykuCiAgICBmbiBvbl9wcmVzcygmbXV0IHNlbGYsIHg6IGYzMiwgeTogZjMyLCBfY3R4OiAmbXV0IEN0eCkgLT4gYm9vbCB7CiAgICAgICAgc2VsZi5zd2lwZSA9IGNhcmRfYXQoJnNlbGYuY2FyZHMsIHgsIHkpLm1hcCh8Y3wgU3dpcGU6OnN0YXJ0KGMuaWQsIHgsIHksIGMud2hvbGUudywgc2VsZi5zY3JvbGwpKTsKICAgICAgICBzZWxmLnN3aXBlLmlzX3NvbWUoKQogICAgfQoKICAgIGZuIG9uX3ByZXNzX21vdmUoJm11dCBzZWxmLCB4OiBmMzIsIHk6IGYzMikgewogICAgICAgIGlmIGxldCBTb21lKHMpID0gJm11dCBzZWxmLnN3aXBlIHsKICAgICAgICAgICAgcy5tb3ZlX3RvKHgsIHkpOwogICAgICAgICAgICBpZiBsZXQgU29tZSh0bykgPSBzLnNjcm9sbCgpIHsKICAgICAgICAgICAgICAgIHNlbGYuc2Nyb2xsID0gdG87CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZm4gb25fcHJlc3NfZW5kKCZtdXQgc2VsZiwgbGV0X2dvOiBib29sLCBfY3R4OiAmbXV0IEN0eCkgLT4gYm9vbCB7CiAgICAgICAgbGV0IFNvbWUocykgPSBzZWxmLnN3aXBlLnRha2UoKSBlbHNlIHsgcmV0dXJuIGZhbHNlIH07CiAgICAgICAgaWYgbGV0X2dvIHsKICAgICAgICAgICAgbWF0Y2ggcy5lbmQoKSB7CiAgICAgICAgICAgICAgICBMaWZ0OjpUYXAoaWQpID0+IHNlbGYub3BlbihpZCksCiAgICAgICAgICAgICAgICBMaWZ0OjpEaXNtaXNzKGlkKSA9PiBzZWxmLmRpc21pc3MoaWQpLAogICAgICAgICAgICAgICAgTGlmdDo6QmFjayA9PiB7fQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHRydWUKICAgIH0KCiAgICBmbiBzdHJpcF9pbmRpY2F0b3IoJnNlbGYpIC0+IE9wdGlvbjxTdHJpcEluZGljYXRvcj4gewogICAgICAgIHVucmVhZF9iYWRnZShzZWxmLnVucmVhZCkubWFwKHxufCBTdHJpcEluZGljYXRvciB7IGdseXBoOiBHTFlQSF9ET1QsIGNvbG9yOiBEQU5HRVIsIGJhZGdlOiBTb21lKG4pIH0pCiAgICB9Cn0KCmZuIG5vd191bml4X21zKCkgLT4gaTY0IHsKICAgIFN5c3RlbVRpbWU6Om5vdygpLmR1cmF0aW9uX3NpbmNlKFVOSVhfRVBPQ0gpLm1hcF9vcigwLCB8ZHwgZC5hc19taWxsaXMoKSBhcyBpNjQpCn0KCmZuIHRpY2tfbXMoKSAtPiB1NjQgewogICAgdW5zYWZlIHsgR2V0VGlja0NvdW50NjQoKSB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIG4oaWQ6IHUzMiwgYXBwOiAmc3RyKSAtPiBOb3RpZkl0ZW0gewogICAgICAgIE5vdGlmSXRlbSB7IGlkLCBhdW1pZDogU3RyaW5nOjpuZXcoKSwgYXBwOiBhcHAuaW50bygpLCB0aXRsZTogInQiLmludG8oKSwgYm9keTogU3RyaW5nOjpuZXcoKSwgYXRfbXM6IGlkIGFzIGk2NCB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9wcmVzc19vbl9hX2hhbGZfaGlkZGVuX2NhcmRzX2J1dHRvbnNfaXNfbm90X2Ffc3dpcGUoKSB7CiAgICAgICAgLy8gVGhlIGNhcmQncyB0b3AgaXMgc2Nyb2xsZWQgdW5kZXIgdGhlIGhlYWRlcjsgaXRzIGJ1dHRvbnMgYXJlIHdoZXJlCiAgICAgICAgLy8gdGhlIHdob2xlIGNhcmQgcHV0cyB0aGVtLCBub3Qgd2hlcmUgaXRzIHZpc2libGUgcGFydCBzdGFydHMuCiAgICAgICAgbGV0IHdob2xlID0gUmVjdEYgeyB4OiAwLjAsIHk6IDgwLjAsIHc6IDQwMC4wLCBoOiA2MC4wIH07CiAgICAgICAgbGV0IHNlZW4gPSBSZWN0RiB7IHk6IDEwMC4wLCBoOiA0MC4wLCAuLndob2xlIH07CiAgICAgICAgbGV0IGNhcmRzID0gW0NhcmQgeyBpZDogNywgd2hvbGUsIHNlZW4gfV07CiAgICAgICAgbGV0IFttdXRlLCBjbG9zZV0gPSBjYXJkX2J1dHRvbnMod2hvbGUpOwogICAgICAgIGFzc2VydCEoY2xvc2UueSArIGNsb3NlLmggPiBzZWVuLnksICJ0aGUgY2xvc2UgYnV0dG9uIHN0aWxsIHNob3dzIik7CiAgICAgICAgYXNzZXJ0X2VxIShjYXJkX2F0KCZjYXJkcywgY2xvc2UueCArIDUuMCwgc2Vlbi55ICsgMi4wKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShjYXJkX2F0KCZjYXJkcywgbXV0ZS54ICsgNS4wLCBzZWVuLnkgKyAyLjApLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGNhcmRfYXQoJmNhcmRzLCA1MC4wLCAxMjAuMCkubWFwKHxjfCBjLmlkKSwgU29tZSg3KSk7CiAgICAgICAgYXNzZXJ0X2VxIShjYXJkX2F0KCZjYXJkcywgNTAuMCwgODUuMCksIE5vbmUsICJoaWRkZW4gdW5kZXIgdGhlIGhlYWRlciIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG5ld19ub3RpZmljYXRpb25zX2FkZF91cF91bnRpbF90aGVfdGFiX2lzX29wZW5lZCgpIHsKICAgICAgICBhc3NlcnRfZXEhKHVucmVhZF9hZnRlcigwLCAyLCBmYWxzZSksIDIpOwogICAgICAgIGFzc2VydF9lcSEodW5yZWFkX2FmdGVyKDIsIDEsIGZhbHNlKSwgMyk7CiAgICAgICAgYXNzZXJ0X2VxISh1bnJlYWRfYWZ0ZXIoMywgNCwgdHJ1ZSksIDAsICJzZWVuIHdoaWxlIHRoZSB0YWIgaXMgb3BlbiIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV91bnJlYWRfYmFkZ2VfaXNfYV9zbWFsbF9udW1iZXIoKSB7CiAgICAgICAgLy8gIzczOiBhIGNvdW50IGluc3RlYWQgb2YgYSBiaWcgcmVkIGRvdC4KICAgICAgICBhc3NlcnRfZXEhKHVucmVhZF9iYWRnZSgwKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxISh1bnJlYWRfYmFkZ2UoMykuYXNfZGVyZWYoKSwgU29tZSgiMyIpKTsKICAgICAgICBhc3NlcnRfZXEhKHVucmVhZF9iYWRnZSg5KS5hc19kZXJlZigpLCBTb21lKCI5IikpOwogICAgICAgIGFzc2VydF9lcSEodW5yZWFkX2JhZGdlKDEyKS5hc19kZXJlZigpLCBTb21lKCI5KyIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBub3RoaW5nX3BvcHNfdXBfZm9yX3RoZV9maXJzdF9saXN0KCkgewogICAgICAgIGxldCBpdGVtcyA9IFtuKDEsICJNYWlsIildOwogICAgICAgIGFzc2VydCEobmV3X3BvcHVwcygmSGFzaFNldDo6bmV3KCksICZpdGVtcywgJltdLCBmYWxzZSwgJnxffCB0cnVlKS5pc19lbXB0eSgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvbmx5X25ld191bm11dGVkX2l0ZW1zX3BvcF91cCgpIHsKICAgICAgICBsZXQgaXRlbXMgPSBbbigxLCAiTWFpbCIpLCBuKDIsICJNYWlsIiksIG4oMywgIlNwYW0iKV07CiAgICAgICAgbGV0IGdvdCA9IG5ld19wb3B1cHMoJkhhc2hTZXQ6OmZyb20oWzFdKSwgJml0ZW1zLCAmWyJzcGFtIi50b19zdHJpbmcoKV0sIHRydWUsICZ8X3wgdHJ1ZSk7CiAgICAgICAgYXNzZXJ0X2VxIShnb3QuaXRlcigpLm1hcCh8aXwgaS5pZCkuY29sbGVjdDo6PFZlYzxfPj4oKSwgWzJdKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhcHBzX3dpdGhvdXRfYmFubmVyc19pbl93aW5kb3dzX2RvX25vdF9wb3BfdXAoKSB7CiAgICAgICAgbGV0IGl0ZW1zID0gW24oMSwgIk1haWwiKSwgbigyLCAiQ2hhdCIpXTsKICAgICAgICBsZXQgZ290ID0gbmV3X3BvcHVwcygmSGFzaFNldDo6bmV3KCksICZpdGVtcywgJltdLCB0cnVlLCAmfGk6ICZOb3RpZkl0ZW18IGkuYXBwICE9ICJDaGF0Iik7CiAgICAgICAgYXNzZXJ0X2VxIShnb3QuaXRlcigpLm1hcCh8aXwgaS5pZCkuY29sbGVjdDo6PFZlYzxfPj4oKSwgWzFdKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBsaXN0X2hlaWdodF9jb3VudHNfaGVhZGVyc19hbmRfcm93cygpIHsKICAgICAgICBsZXQgKGEsIGIpID0gKG4oMSwgIkEiKSwgbigyLCAiQSIpKTsKICAgICAgICBsZXQgZyA9IHZlYyFbKCJBIi50b19zdHJpbmcoKSwgdmVjIVsmYSwgJmJdKV07CiAgICAgICAgYXNzZXJ0X2VxIShsaXN0X2hlaWdodCgmZyksIEdST1VQX0ggKyAyLjAgKiAoSVRFTV9IICsgR0FQKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgI1tpZ25vcmUgPSAiYSBwaWN0dXJlIGZvciB0aGUgUkVBRE1FIl0KICAgIGZuIHBpY3R1cmVfbm90aWZpY2F0aW9ucygpIHsKICAgICAgICBsZXQgKHR4LCBfcngpID0gY3JhdGU6OmV2ZW50czo6RXZlbnRTZW5kZXI6Om5ldyhEZWZhdWx0OjpkZWZhdWx0KCkpOwogICAgICAgIGxldCBtdXQgcGFuZWwgPSBOb3RpZlBhbmVsOjpuZXcoJnR4KTsKICAgICAgICBwYW5lbC5hY2Nlc3MgPSBBY2Nlc3M6OkFsbG93ZWQ7CiAgICAgICAgbGV0IG5vdyA9IHN0ZDo6dGltZTo6U3lzdGVtVGltZTo6bm93KCkuZHVyYXRpb25fc2luY2Uoc3RkOjp0aW1lOjpVTklYX0VQT0NIKS51bndyYXAoKS5hc19taWxsaXMoKSBhcyBpNjQ7CiAgICAgICAgbGV0IGl0ZW0gPSB8aWQsIGFwcDogJnN0ciwgdGl0bGU6ICZzdHIsIGJvZHk6ICZzdHJ8IE5vdGlmSXRlbSB7IHRpdGxlOiB0aXRsZS5pbnRvKCksIGJvZHk6IGJvZHkuaW50bygpLCBhdF9tczogbm93IC0gaWQgYXMgaTY0ICogMjQwXzAwMCwgLi5uKGlkLCBhcHApIH07CiAgICAgICAgcGFuZWwuc3RvcmUuaXRlbXMgPSB2ZWMhWwogICAgICAgICAgICBpdGVtKDEsICJNYWlsIiwgIllvdXIgdGlja2V0cyBmb3IgU2F0dXJkYXkiLCAiVHdvIHNlYXRzLCByb3cgRi4gRG9vcnMgb3BlbiBhdCAxOTozMC4iKSwKICAgICAgICAgICAgaXRlbSgyLCAiTWFpbCIsICJCb29rIGNsdWIiLCAiU2hhbGwgd2UgdGFrZSB0aGUgb25lIGFib3V0IHRoZSBsaWdodGhvdXNlIG5leHQ/IiksCiAgICAgICAgICAgIGl0ZW0oMywgIkNhbGVuZGFyIiwgIkRlbnRpc3QiLCAiVG9tb3Jyb3cgYXQgMTA6MTUiKSwKICAgICAgICBdOwogICAgICAgIGNyYXRlOjp1aTo6cGFpbnRlcjo6c2hvdDo6dGFiKFBhbmVsSWQ6Ok5vdGlmaWNhdGlvbnMsIHxwLCBhcmVhLCBoaXRzfCBwYW5lbC5kcmF3KHAsIGFyZWEsIGhpdHMpKTsKICAgIH0KfQo=
+//! The Notifications tab: what Windows' notification centre holds, grouped
+//! by app. Click opens the app, × dismisses (in Windows too).
+
+use std::collections::{HashMap, HashSet};
+
+use super::windows_settings::{self, Allowed};
+use std::time::{SystemTime, UNIX_EPOCH};
+
+use windows::Win32::System::SystemInformation::GetTickCount64;
+
+use super::listener::{Listener, has_package_identity};
+use super::store::{NotifItem, NotifStore, is_muted, muted_with};
+use super::swipe::{Lift, Swipe};
+use crate::clipboard::panel::relative_time;
+use crate::config::Rgba;
+use crate::events::AppEvent;
+use crate::i18n::tr;
+use crate::layout::RectF;
+use crate::panels::{Ctx, Panel, PanelId, StripIndicator};
+use crate::popups::PopupKind;
+use crate::setup::identity::{self, Outcome};
+use crate::ui::hit::{Action, HitRegion};
+use crate::ui::painter::{Align, Painter, TextStyle};
+
+const HEAD_H: f32 = 24.0;
+const GROUP_H: f32 = 22.0;
+const ITEM_H: f32 = 54.0;
+const GAP: f32 = 6.0;
+const WHEEL_STEP: f32 = 48.0;
+const CLEAR_CONFIRM_MS: u64 = 3000;
+const DANGER: Rgba = Rgba(0xFF, 0x45, 0x3A, 0xFF);
+const GLYPH_BELL: char = '\u{EA8F}';
+const GLYPH_CLOSE: char = '\u{E711}';
+const GLYPH_DOT: char = '\u{E91F}';
+const GLYPH_MUTE: char = '\u{E7ED}';
+
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum NotifAction {
+    Open(u32),
+    Dismiss(u32),
+    DismissAll,
+    /// Never pop up this item's app again.
+    Mute(u32),
+    /// Get the identity Windows asks for.
+    SetUp,
+}
+
+/// Where the panel stands with Windows.
+#[derive(Clone, Copy, PartialEq, Debug)]
+enum Access {
+    /// The exe has no package identity yet.
+    NoIdentity,
+    /// It is getting one.
+    SettingUp,
+    Waiting,
+    Denied,
+    Allowed,
+}
+
+/// Items that should pop up: new since the last list, not muted, and only
+/// after the first list (what was already there at start isn't news).
+/// `banner`: whether Windows lets the item's app show banners.
+pub fn new_popups<'a>(known: &HashSet<u32>, items: &'a [NotifItem], muted: &[String], primed: bool, banner: &dyn Fn(&NotifItem) -> bool) -> Vec<&'a NotifItem> {
+    if !primed {
+        return Vec::new();
+    }
+    items.iter().filter(|i| !known.contains(&i.id) && !is_muted(&i.app, muted) && banner(i)).collect()
+}
+
+/// The badge on the closed island counts at most this many (#73).
+const BADGE_MOST: usize = 9;
+
+/// Unread notifications after `fresh` new ones: they add up while the tab
+/// is closed, and are all seen while it is open.
+fn unread_after(unread: usize, fresh: usize, open: bool) -> usize {
+    if open { 0 } else { unread + fresh }
+}
+
+/// The small count on the closed island; none while all are read.
+fn unread_badge(n: usize) -> Option<String> {
+    match n {
+        0 => None,
+        n if n > BADGE_MOST => Some(format!("{BADGE_MOST}+")),
+        n => Some(n.to_string()),
+    }
+}
+
+/// A card in view as last drawn: all of it, and the part the list shows.
+#[derive(Clone, Copy, Debug, PartialEq)]
+struct Card {
+    id: u32,
+    whole: RectF,
+    seen: RectF,
+}
+
+/// The card a press at (`x`, `y`) may swipe: in its shown part, and not on
+/// its buttons (placed by the whole card, scrolled partly out of view or not).
+fn card_at(cards: &[Card], x: f32, y: f32) -> Option<Card> {
+    cards.iter().copied().find(|c| c.seen.contains(x, y) && !card_buttons(c.whole).iter().any(|b| b.contains(x, y)))
+}
+
+/// A card's mute and close buttons, at its top right.
+fn card_buttons(r: RectF) -> [RectF; 2] {
+    let at = |from_right: f32| RectF { x: r.x + r.w - from_right, y: r.y + 4.0, w: 26.0, h: 26.0 };
+    [at(58.0), at(30.0)]
+}
+
+/// Total height of the grouped list.
+pub fn list_height(groups: &[(String, Vec<&NotifItem>)]) -> f32 {
+    groups.iter().map(|(_, v)| GROUP_H + v.len() as f32 * (ITEM_H + GAP)).sum()
+}
+
+/// The sending app's picture in a notification's row (DIP).
+const APP_ICON: f32 = 28.0;
+/// Shown until the app's picture is ready, or when it has none.
+const GLYPH_NOTE: char = '\u{EA8F}';
+
+pub struct NotifPanel {
+    store: NotifStore,
+    access: Access,
+    listener: Option<Listener>,
+    primed: bool,
+    /// New notifications since the tab was last open.
+    unread: usize,
+    is_open: bool,
+    scroll: f32,
+    clear_armed: Option<u64>,
+    popups: Vec<PopupKind>,
+    /// A card being pressed or swiped (#73).
+    swipe: Option<Swipe>,
+    /// The cards in view as last drawn, to find the one pressed.
+    cards: Vec<Card>,
+}
+
+impl NotifPanel {
+    pub fn new(ctx_tx: &crate::events::EventSender) -> Self {
+        let identity = has_package_identity();
+        if identity {
+            crate::ui::app_icons::start(ctx_tx.clone());
+        }
+        NotifPanel {
+            store: NotifStore::default(),
+            access: if identity { Access::Waiting } else { Access::NoIdentity },
+            listener: identity.then(|| Listener::start(ctx_tx.clone())),
+            primed: false,
+            unread: 0,
+            is_open: false,
+            scroll: 0.0,
+            clear_armed: None,
+            popups: Vec::new(),
+            swipe: None,
+            cards: Vec::new(),
+        }
+    }
+
+    fn take_list(&mut self, items: &[NotifItem], ctx: &Ctx) {
+        // What was turned off in Windows stays off here too.
+        let mut looked: HashMap<String, Allowed> = HashMap::new();
+        let mut allowed = |i: &NotifItem| *looked.entry(i.aumid.clone()).or_insert_with(|| windows_settings::for_app(&i.aumid));
+        let kept: Vec<NotifItem> = items.iter().filter(|i| allowed(i) != Allowed::Nothing).cloned().collect();
+        let without = ctx.cfg.notifications.without_banners;
+        let banners: HashSet<u32> = kept.iter().filter(|i| windows_settings::pops(allowed(i), without)).map(|i| i.id).collect();
+        let items = &kept[..];
+        let known: HashSet<u32> = self.store.items.iter().map(|i| i.id).collect();
+        let fresh = new_popups(&known, items, &ctx.cfg.notifications.muted_apps, self.primed, &|i| banners.contains(&i.id));
+        if ctx.cfg.popups.notifications {
+            self.popups.extend(fresh.iter().map(|i| PopupKind::Notification { app: i.app.clone(), title: i.title.clone(), aumid: i.aumid.clone() }));
+        }
+        self.unread = unread_after(self.unread, fresh.len(), self.is_open);
+        let ids: HashSet<u32> = items.iter().map(|i| i.id).collect();
+        self.store.sync(&ids);
+        for i in items {
+            self.store.upsert(i.clone());
+        }
+        self.primed = true;
+    }
+
+    /// Opens the app that sent `id`, which is then read: it leaves the list,
+    /// as in Windows' notification centre (#73).
+    fn open(&mut self, id: u32) {
+        if let Some(i) = self.store.items.iter().find(|i| i.id == id) {
+            // Checked and opened as a shell item, never as an
+            // explorer.exe command line.
+            if !i.aumid.is_empty() {
+                crate::taskbar::pins::launch_app(&i.aumid);
+            }
+        }
+        self.dismiss(id);
+    }
+
+    fn dismiss(&mut self, id: u32) {
+        self.store.remove(id);
+        if let Some(l) = &self.listener {
+            l.dismiss(id);
+        }
+    }
+
+    fn draw_message(&self, p: &mut Painter, r: RectF, title: &str, sub: &str) {
+        let theme = p.theme.clone();
+        let mid = r.y + r.h / 2.0;
+        p.icon(GLYPH_BELL, RectF { y: mid - 46.0, h: 30.0, ..r }, 22.0, theme.subtext);
+        let t = TextStyle { size: 14.0, weight: 700, color: theme.text, align: Align::Center, ..TextStyle::default() };
+        p.text(title, RectF { y: mid - 10.0, h: 20.0, ..r }, &t);
+        let s = TextStyle { size: 12.0, color: theme.subtext, align: Align::Center, ..TextStyle::default() };
+        p.text(sub, RectF { y: mid + 12.0, h: 18.0, ..r }, &s);
+    }
+
+    fn draw_head(&self, p: &mut Painter, r: RectF, count: usize, hits: &mut Vec<HitRegion>) {
+        let theme = p.theme.clone();
+        let t = TextStyle { size: 13.0, weight: 700, color: theme.text, ..TextStyle::default() };
+        let title = tr("Notifications");
+        let tw = p.text_width(title, &t).ceil().min(r.w * 0.5);
+        p.text(title, RectF { w: tw + 2.0, ..r }, &t);
+        let c = TextStyle { size: 12.0, color: theme.subtext, ..TextStyle::default() };
+        p.text(&count.to_string(), RectF { x: r.x + (tw + 8.0).max(104.0), w: 40.0, ..r }, &c);
+        if count == 0 {
+            return;
+        }
+        let armed = self.clear_armed.is_some_and(|t| tick_ms().saturating_sub(t) <= CLEAR_CONFIRM_MS);
+        let (label, least, fg, bg) = if armed {
+            (tr("Clear all?"), 84.0, DANGER, Rgba(DANGER.0, DANGER.1, DANGER.2, 0x33))
+        } else {
+            (tr("Clear all"), 72.0, theme.subtext, Rgba(theme.text.0, theme.text.1, theme.text.2, 0x14))
+        };
+        let st = TextStyle { size: 11.5, weight: 600, color: fg, align: Align::Center, ..TextStyle::default() };
+        let w = (p.text_width(label, &st).ceil() + 22.0).max(least);
+        let b = RectF { x: r.x + r.w - w, w, ..r };
+        p.round_rect(b, r.h / 2.0, bg);
+        p.text(label, b, &st);
+        hits.push(HitRegion { rect: b, action: Action::Notif(NotifAction::DismissAll), drag: false });
+    }
+
+    fn draw_item(&self, p: &mut Painter, r: RectF, it: &NotifItem, now: i64, hits: &mut Vec<HitRegion>) {
+        let theme = p.theme.clone();
+        // A card being swiped follows the pointer.
+        let r = match self.swipe.filter(|s| s.id() == it.id) {
+            Some(s) => RectF { x: r.x + s.offset(), ..r },
+            None => r,
+        };
+        p.round_rect(r, 12.0, Rgba(theme.text.0, theme.text.1, theme.text.2, 0x12));
+        hits.push(HitRegion { rect: r, action: Action::Notif(NotifAction::Open(it.id)), drag: false });
+        // The app's own picture says who sent it (#24).
+        let pic = RectF { x: r.x + 12.0, y: r.y + (r.h - APP_ICON) / 2.0, w: APP_ICON, h: APP_ICON };
+        match crate::ui::app_icons::get(&it.aumid) {
+            Some(bmp) => p.scaled_image(&bmp, pic),
+            None => p.icon(GLYPH_NOTE, pic, 16.0, theme.subtext),
+        }
+        let x = pic.x + pic.w + 10.0;
+        let w = r.x + r.w - 94.0 - x;
+        let title = TextStyle { size: 12.5, weight: 700, color: theme.text, ..TextStyle::default() };
+        p.text(&it.title, RectF { x, y: r.y + 8.0, w, h: 18.0 }, &title);
+        let body = TextStyle { size: 12.0, color: theme.subtext, ..TextStyle::default() };
+        let line = it.body.lines().next().unwrap_or("");
+        p.text(line, RectF { x, y: r.y + 28.0, w, h: 18.0 }, &body);
+        let age = TextStyle { size: 11.0, color: theme.subtext, align: Align::Right, ..TextStyle::default() };
+        p.text(&relative_time(now, it.at_ms), RectF { x: r.x + r.w - 94.0, y: r.y + 8.0, w: 30.0, h: 18.0 }, &age);
+        let [mute, close] = card_buttons(r);
+        p.icon(GLYPH_MUTE, mute, 11.0, theme.subtext);
+        hits.push(HitRegion { rect: mute, action: Action::Notif(NotifAction::Mute(it.id)), drag: false });
+        p.icon(GLYPH_CLOSE, close, 10.0, theme.subtext);
+        hits.push(HitRegion { rect: close, action: Action::Notif(NotifAction::Dismiss(it.id)), drag: false });
+    }
+}
+
+impl Panel for NotifPanel {
+    fn id(&self) -> PanelId {
+        PanelId::Notifications
+    }
+
+    fn on_open(&mut self, _ctx: &mut Ctx) {
+        self.is_open = true;
+        self.unread = 0;
+    }
+
+    fn on_close(&mut self, _ctx: &mut Ctx) {
+        self.is_open = false;
+        self.clear_armed = None;
+        self.swipe = None;
+    }
+
+    fn draw(&mut self, p: &mut Painter, area: RectF, hits: &mut Vec<HitRegion>) {
+        // Only what this drawing shows can be pressed.
+        self.cards.clear();
+        match self.access {
+            Access::NoIdentity => {
+                self.draw_message(p, RectF { h: area.h - 40.0, ..area }, tr("Notifications need your permission"), tr("Windows asks once; PixelPerch then restarts"));
+                let accent = p.theme.accent;
+                let ink = Rgba(0x10, 0x10, 0x12, 0xFF);
+                let st = TextStyle { size: 12.5, weight: 700, color: ink, align: Align::Center, ..TextStyle::default() };
+                let label = tr("Set up");
+                let bw = (p.text_width(label, &st).ceil() + 28.0).max(92.0);
+                let b = RectF { x: area.x + (area.w - bw) / 2.0, y: area.y + area.h / 2.0 + 24.0, w: bw, h: 30.0 };
+                p.round_rect(b, 15.0, accent);
+                p.text(label, b, &st);
+                hits.push(HitRegion { rect: b, action: Action::Notif(NotifAction::SetUp), drag: false });
+                return;
+            }
+            Access::SettingUp => {
+                return self.draw_message(p, area, tr("Setting up"), tr("Say Yes when Windows asks"));
+            }
+            Access::Denied => {
+                return self.draw_message(p, area, tr("Notification access is off"), tr("Allow it in Windows Settings › Privacy & security › Notifications"));
+            }
+            Access::Waiting | Access::Allowed => {}
+        }
+        let groups = self.store.grouped();
+        self.draw_head(p, RectF { h: HEAD_H, ..area }, self.store.items.len(), hits);
+        let list = RectF { y: area.y + HEAD_H + 8.0, h: area.h - HEAD_H - 8.0, ..area };
+        if groups.is_empty() {
+            return self.draw_message(p, list, tr("You're all caught up"), tr("New notifications from your apps show up here"));
+        }
+        self.scroll = self.scroll.clamp(0.0, (list_height(&groups) - list.h).max(0.0));
+        crate::ui::scroll::report(list, self.scroll, list_height(&groups), false);
+        let now = now_unix_ms();
+        let theme = p.theme.clone();
+        p.push_clip(list);
+        let mut y = list.y - self.scroll;
+        for (app, items) in &groups {
+            let st = TextStyle { size: 11.5, weight: 600, color: theme.subtext, ..TextStyle::default() };
+            p.text(app, RectF { x: list.x + 4.0, y, w: list.w - 8.0, h: GROUP_H }, &st);
+            y += GROUP_H;
+            for it in items {
+                let r = RectF { x: list.x, y, w: list.w, h: ITEM_H };
+                if r.y + r.h >= list.y && r.y <= list.y + list.h {
+                    self.draw_item(p, r, it, now, hits);
+                    let seen = RectF { y: r.y.max(list.y), h: (r.y + r.h).min(list.y + list.h) - r.y.max(list.y), ..r };
+                    self.cards.push(Card { id: it.id, whole: r, seen });
+                }
+                y += ITEM_H + GAP;
+            }
+        }
+        p.pop_clip();
+        // Rows scrolled out of view must not take clicks.
+        hits.retain(|h| !matches!(h.action, Action::Notif(NotifAction::Open(_) | NotifAction::Dismiss(_) | NotifAction::Mute(_)))
+            || (h.rect.y + h.rect.h > list.y && h.rect.y < list.y + list.h));
+    }
+
+    fn on_action(&mut self, a: &Action, ctx: &mut Ctx) -> bool {
+        let Action::Notif(a) = a else { return false };
+        match *a {
+            NotifAction::Open(id) => self.open(id),
+            NotifAction::Dismiss(id) => self.dismiss(id),
+            NotifAction::Mute(id) => {
+                let Some(app) = self.store.items.iter().find(|i| i.id == id).map(|i| i.app.clone()) else { return false };
+                let list = muted_with(&ctx.cfg.notifications.muted_apps, &app);
+                if let Err(e) = crate::settings::edit::save_key("notifications", "muted_apps", &crate::settings::edit::toml_array(&list)) {
+                    crate::log::debug(&format!("mute failed: {e}"));
+                }
+            }
+            NotifAction::SetUp => {
+                self.access = Access::SettingUp;
+                let tx = ctx.tx.clone();
+                crate::net::spawn("identity", move || {
+                    let exe = std::env::current_exe().unwrap_or_default();
+                    tx.send(AppEvent::Identity(identity::register(exe.parent().unwrap_or(&exe), true)));
+                });
+            }
+            NotifAction::DismissAll => {
+                let armed = self.clear_armed.is_some_and(|t| tick_ms().saturating_sub(t) <= CLEAR_CONFIRM_MS);
+                if !armed {
+                    self.clear_armed = Some(tick_ms());
+                    return true;
+                }
+                self.clear_armed = None;
+                self.store.clear();
+                if let Some(l) = &self.listener {
+                    l.dismiss_all();
+                }
+            }
+        }
+        true
+    }
+
+    fn on_event(&mut self, e: &AppEvent, ctx: &mut Ctx) -> bool {
+        match e {
+            AppEvent::NotificationAccess(ok) => {
+                self.access = if *ok { Access::Allowed } else { Access::Denied };
+                true
+            }
+            AppEvent::Identity(how) if *how != Outcome::Done => {
+                self.access = Access::NoIdentity;
+                true
+            }
+            AppEvent::Notifications(items) if ctx.cfg.notifications.enabled => {
+                self.access = Access::Allowed;
+                self.take_list(items, ctx);
+                true
+            }
+            _ => false,
+        }
+    }
+
+    fn smooth_wheel(&self) -> bool {
+        true
+    }
+
+    fn set_scroll(&mut self, v: f32) {
+        self.scroll = v;
+    }
+
+    fn on_wheel(&mut self, delta: i32) -> bool {
+        self.scroll -= delta as f32 / 120.0 * WHEEL_STEP;
+        true
+    }
+
+    fn on_visibility(&mut self, visible: bool) {
+        if let Some(l) = &self.listener {
+            l.set_active(visible);
+        }
+    }
+
+    fn take_popups(&mut self) -> Vec<PopupKind> {
+        std::mem::take(&mut self.popups)
+    }
+
+    /// A press on a card, not on its buttons, may become a swipe (#73).
+    fn on_press(&mut self, x: f32, y: f32, _ctx: &mut Ctx) -> bool {
+        self.swipe = card_at(&self.cards, x, y).map(|c| Swipe::start(c.id, x, y, c.whole.w, self.scroll));
+        self.swipe.is_some()
+    }
+
+    fn on_press_move(&mut self, x: f32, y: f32) {
+        if let Some(s) = &mut self.swipe {
+            s.move_to(x, y);
+            if let Some(to) = s.scroll() {
+                self.scroll = to;
+            }
+        }
+    }
+
+    fn on_press_end(&mut self, let_go: bool, _ctx: &mut Ctx) -> bool {
+        let Some(s) = self.swipe.take() else { return false };
+        if let_go {
+            match s.end() {
+                Lift::Tap(id) => self.open(id),
+                Lift::Dismiss(id) => self.dismiss(id),
+                Lift::Back => {}
+            }
+        }
+        true
+    }
+
+    fn strip_indicator(&self) -> Option<StripIndicator> {
+        unread_badge(self.unread).map(|n| StripIndicator { glyph: GLYPH_DOT, color: DANGER, badge: Some(n) })
+    }
+}
+
+fn now_unix_ms() -> i64 {
+    SystemTime::now().duration_since(UNIX_EPOCH).map_or(0, |d| d.as_millis() as i64)
+}
+
+fn tick_ms() -> u64 {
+    unsafe { GetTickCount64() }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn n(id: u32, app: &str) -> NotifItem {
+        NotifItem { id, aumid: String::new(), app: app.into(), title: "t".into(), body: String::new(), at_ms: id as i64 }
+    }
+
+    #[test]
+    fn a_press_on_a_half_hidden_cards_buttons_is_not_a_swipe() {
+        // The card's top is scrolled under the header; its buttons are where
+        // the whole card puts them, not where its visible part starts.
+        let whole = RectF { x: 0.0, y: 80.0, w: 400.0, h: 60.0 };
+        let seen = RectF { y: 100.0, h: 40.0, ..whole };
+        let cards = [Card { id: 7, whole, seen }];
+        let [mute, close] = card_buttons(whole);
+        assert!(close.y + close.h > seen.y, "the close button still shows");
+        assert_eq!(card_at(&cards, close.x + 5.0, seen.y + 2.0), None);
+        assert_eq!(card_at(&cards, mute.x + 5.0, seen.y + 2.0), None);
+        assert_eq!(card_at(&cards, 50.0, 120.0).map(|c| c.id), Some(7));
+        assert_eq!(card_at(&cards, 50.0, 85.0), None, "hidden under the header");
+    }
+
+    #[test]
+    fn new_notifications_add_up_until_the_tab_is_opened() {
+        assert_eq!(unread_after(0, 2, false), 2);
+        assert_eq!(unread_after(2, 1, false), 3);
+        assert_eq!(unread_after(3, 4, true), 0, "seen while the tab is open");
+    }
+
+    #[test]
+    fn the_unread_badge_is_a_small_number() {
+        // #73: a count instead of a big red dot.
+        assert_eq!(unread_badge(0), None);
+        assert_eq!(unread_badge(3).as_deref(), Some("3"));
+        assert_eq!(unread_badge(9).as_deref(), Some("9"));
+        assert_eq!(unread_badge(12).as_deref(), Some("9+"));
+    }
+
+    #[test]
+    fn nothing_pops_up_for_the_first_list() {
+        let items = [n(1, "Mail")];
+        assert!(new_popups(&HashSet::new(), &items, &[], false, &|_| true).is_empty());
+    }
+
+    #[test]
+    fn only_new_unmuted_items_pop_up() {
+        let items = [n(1, "Mail"), n(2, "Mail"), n(3, "Spam")];
+        let got = new_popups(&HashSet::from([1]), &items, &["spam".to_string()], true, &|_| true);
+        assert_eq!(got.iter().map(|i| i.id).collect::<Vec<_>>(), [2]);
+    }
+
+    #[test]
+    fn apps_without_banners_in_windows_do_not_pop_up() {
+        let items = [n(1, "Mail"), n(2, "Chat")];
+        let got = new_popups(&HashSet::new(), &items, &[], true, &|i: &NotifItem| i.app != "Chat");
+        assert_eq!(got.iter().map(|i| i.id).collect::<Vec<_>>(), [1]);
+    }
+
+    #[test]
+    fn list_height_counts_headers_and_rows() {
+        let (a, b) = (n(1, "A"), n(2, "A"));
+        let g = vec![("A".to_string(), vec![&a, &b])];
+        assert_eq!(list_height(&g), GROUP_H + 2.0 * (ITEM_H + GAP));
+    }
+
+    #[test]
+    #[ignore = "a picture for the README"]
+    fn picture_notifications() {
+        let (tx, _rx) = crate::events::EventSender::new(Default::default());
+        let mut panel = NotifPanel::new(&tx);
+        panel.access = Access::Allowed;
+        let now = std::time::SystemTime::now().duration_since(std::time::UNIX_EPOCH).unwrap().as_millis() as i64;
+        let item = |id, app: &str, title: &str, body: &str| NotifItem { title: title.into(), body: body.into(), at_ms: now - id as i64 * 240_000, ..n(id, app) };
+        panel.store.items = vec![
+            item(1, "Mail", "Your tickets for Saturday", "Two seats, row F. Doors open at 19:30."),
+            item(2, "Mail", "Book club", "Shall we take the one about the lighthouse next?"),
+            item(3, "Calendar", "Dentist", "Tomorrow at 10:15"),
+        ];
+        crate::ui::painter::shot::tab(PanelId::Notifications, |p, area, hits| panel.draw(p, area, hits));
+    }
+}

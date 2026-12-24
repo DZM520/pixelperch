@@ -1,1 +1,138 @@
-Ly8hIFRoZSBiYXIgY2xvY2s6IGl0cyB0ZXh0IGFuZCB3aGVuIHRvIHJlZHJhdyBpdCBuZXh0Lg0KDQp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OlNZU1RFTVRJTUU7DQp1c2Ugd2luZG93czo6V2luMzI6Okdsb2JhbGl6YXRpb246OntEQVRFX0xPTkdEQVRFLCBEQVRFX1NIT1JUREFURSwgRU5VTV9EQVRFX0ZPUk1BVFNfRkxBR1MsIEdldERhdGVGb3JtYXRFeCwgR2V0VGltZUZvcm1hdEV4LCBUSU1FX0ZPUk1BVF9GTEFHUywgVElNRV9OT1NFQ09ORFMsIFRJTUVfTk9USU1FTUFSS0VSfTsNCnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpTeXN0ZW1JbmZvcm1hdGlvbjo6R2V0TG9jYWxUaW1lOw0KdXNlIHdpbmRvd3M6OmNvcmU6OntIU1RSSU5HLCBQQ1dTVFJ9Ow0KDQpjb25zdCBNSU5VVEVfTVM6IHUzMiA9IDYwXzAwMDsNCg0KLy8vIE1pbGxpc2Vjb25kcyBmcm9tIGBzZWM6bXNgIHBhc3QgdGhlIG1pbnV0ZSB0byB0aGUgbmV4dCBtaW51dGUgKDEuLj02MDAwMCkuDQpwdWIgZm4gbXNfdG9fbmV4dF9taW51dGUoc2VjOiB1MTYsIG1zOiB1MTYpIC0+IHUzMiB7DQogICAgbGV0IGludG8gPSB1MzI6OmZyb20oc2VjLm1pbig1OSkpICogMV8wMDAgKyB1MzI6OmZyb20obXMubWluKDk5OSkpOw0KICAgIE1JTlVURV9NUyAtIGludG8NCn0NCg0KLy8vIE1pbGxpc2Vjb25kcyB1bnRpbCB0aGUgY2xvY2sgbmV4dCBjaGFuZ2VzLg0KcHViIGZuIGRlbGF5X25vdygpIC0+IHUzMiB7DQogICAgbGV0IHQgPSB1bnNhZmUgeyBHZXRMb2NhbFRpbWUoKSB9Ow0KICAgIG1zX3RvX25leHRfbWludXRlKHQud1NlY29uZCwgdC53TWlsbGlzZWNvbmRzKQ0KfQ0KDQovLy8gKHRpbWUsIGRhdGUpIGluIHRoZSB1c2VyJ3Mgb3duIGZvcm1hdHMsIGUuZy4gKCI4OjQ1IFBNIiwgIjEyLzYvMjAyNiIpLg0KcHViIGZuIGNsb2NrX3RleHQoKSAtPiAoU3RyaW5nLCBTdHJpbmcpIHsNCiAgICAodGltZV90ZXh0KFRJTUVfTk9TRUNPTkRTKSwgZGF0ZV90ZXh0KCkpDQp9DQoNCi8vLyBUaGUgbmFycm93IGJhcidzIGNsb2NrLCBhcyBXaW5kb3dzIHNob3dzIGl0IHRoZXJlOiAoIjg6NDUiLCAiMTIvNiIpLg0KcHViIGZuIGNsb2NrX3RleHRfc2hvcnQoKSAtPiAoU3RyaW5nLCBTdHJpbmcpIHsNCiAgICBsZXQgeWVhciA9IHVuc2FmZSB7IEdldExvY2FsVGltZSgpIH0ud1llYXI7DQogICAgKHRpbWVfdGV4dChUSU1FX05PU0VDT05EUyB8IFRJTUVfTk9USU1FTUFSS0VSKSwgc3RyaXBfeWVhcigmZGF0ZV90ZXh0KCksIHllYXIpKQ0KfQ0KDQovLy8gQSB0aW1lIG9mIGRheSAobWludXRlcyBmcm9tIG1pZG5pZ2h0KSBpbiB0aGUgdXNlcidzIGZvcm1hdC4NCnB1YiBmbiB0aW1lX29mKG1pbnV0ZTogdTE2KSAtPiBTdHJpbmcgew0KICAgIGxldCB0ID0gU1lTVEVNVElNRSB7IHdIb3VyOiBtaW51dGUgLyA2MCAlIDI0LCB3TWludXRlOiBtaW51dGUgJSA2MCwgLi5EZWZhdWx0OjpkZWZhdWx0KCkgfTsNCiAgICBsZXQgbXV0IGJ1ZiA9IFswdTE2OyA2NF07DQogICAgbGV0IG4gPSB1bnNhZmUgeyBHZXRUaW1lRm9ybWF0RXgoUENXU1RSOjpudWxsKCksIFRJTUVfTk9TRUNPTkRTLCBTb21lKCZ0KSwgUENXU1RSOjpudWxsKCksIFNvbWUoJm11dCBidWYpKSB9Ow0KICAgIHdpZGVfdG9fc3RyaW5nKCZidWYsIG4pDQp9DQoNCi8vIEEgbnVsbCBsb2NhbGUgbmFtZSBpcyBMT0NBTEVfTkFNRV9VU0VSX0RFRkFVTFQuDQpmbiB0aW1lX3RleHQoZmxhZ3M6IFRJTUVfRk9STUFUX0ZMQUdTKSAtPiBTdHJpbmcgew0KICAgIGxldCBtdXQgYnVmID0gWzB1MTY7IDY0XTsNCiAgICBsZXQgbiA9IHVuc2FmZSB7IEdldFRpbWVGb3JtYXRFeChQQ1dTVFI6Om51bGwoKSwgZmxhZ3MsIE5vbmUsIFBDV1NUUjo6bnVsbCgpLCBTb21lKCZtdXQgYnVmKSkgfTsNCiAgICB3aWRlX3RvX3N0cmluZygmYnVmLCBuKQ0KfQ0KDQpmbiBkYXRlX3RleHQoKSAtPiBTdHJpbmcgew0KICAgIGxldCBtdXQgYnVmID0gWzB1MTY7IDY0XTsNCiAgICBsZXQgbiA9IHVuc2FmZSB7IEdldERhdGVGb3JtYXRFeChQQ1dTVFI6Om51bGwoKSwgREFURV9TSE9SVERBVEUsIE5vbmUsIFBDV1NUUjo6bnVsbCgpLCBTb21lKCZtdXQgYnVmKSwgUENXU1RSOjpudWxsKCkpIH07DQogICAgd2lkZV90b19zdHJpbmcoJmJ1ZiwgbikNCn0NCg0KLy8vIFRvZGF5J3MgbW9udGggYW5kIGRheSwgdGhlbiBpdHMgd2Vla2RheSwgZWFjaCBzaG9ydCAoIjcgRGVjIiwgIk1vbiI7DQovLy8gQ2hpbmVzZTogIjEy5pyIMjHml6UiLCAi5ZGo5LiAIikuDQpwdWIgZm4gZGF5X3BhcnRzKCkgLT4gKFN0cmluZywgU3RyaW5nKSB7DQogICAgbGV0IGxhbmcgPSBjcmF0ZTo6aTE4bjo6Y3VycmVudCgpOw0KICAgIChkYXRlX3BpY3R1cmUoZGF5X3BpY3R1cmUobGFuZykpLCBkYXRlX3BpY3R1cmUod2Vla2RheV9waWN0dXJlKCkpKQ0KfQ0KDQpmbiBkYXRlX3BpY3R1cmUocGljdHVyZTogJnN0cikgLT4gU3RyaW5nIHsNCiAgICBsZXQgbXV0IGJ1ZiA9IFswdTE2OyA2NF07DQogICAgbGV0IHBpY3R1cmUgPSBIU1RSSU5HOjpmcm9tKHBpY3R1cmUpOw0KICAgIGxldCBuID0gdW5zYWZlIHsgR2V0RGF0ZUZvcm1hdEV4KFBDV1NUUjo6bnVsbCgpLCBFTlVNX0RBVEVfRk9STUFUU19GTEFHUygwKSwgTm9uZSwgJnBpY3R1cmUsIFNvbWUoJm11dCBidWYpLCBQQ1dTVFI6Om51bGwoKSkgfTsNCiAgICB3aWRlX3RvX3N0cmluZygmYnVmLCBuKQ0KfQ0KDQovLy8gVGhlIG1vbnRoLWFuZC1kYXkgcGljdHVyZSBmb3IgdGhlIGlzbGFuZCdzIGRheSBsaW5lLiBDaGluZXNlIHB1dHMgdGhlDQovLy8gbW9udGggYmVmb3JlIHRoZSBkYXkgKCIxMuaciDIx5pelIiksIG5vdCBXaW5kb3dzJyBgZCBNTU1gIG9yZGVyICgiMjEgMTLmnIgiKTsNCi8vLyBvdGhlciBsYW5ndWFnZXMga2VlcCB0aGVpciBvd24gc2hvcnQgbW9udGggbmFtZXMuDQpmbiBkYXlfcGljdHVyZShsYW5nOiBjcmF0ZTo6aTE4bjo6TGFuZykgLT4gJidzdGF0aWMgc3RyIHsNCiAgICBtYXRjaCBsYW5nIHsNCiAgICAgICAgY3JhdGU6OmkxOG46Okxhbmc6OlpoQ24gPT4gIk3mnIhk5pelIiwNCiAgICAgICAgXyA9PiAiZCBNTU0iLA0KICAgIH0NCn0NCg0KLy8vIFRoZSB3ZWVrZGF5IHBpY3R1cmUgc2hvd24gYmV0d2VlbiB0aGUgZGF0ZSBhbmQgdGhlIHRpbWUgKCLlkajkuIAiKS4NCmZuIHdlZWtkYXlfcGljdHVyZSgpIC0+ICYnc3RhdGljIHN0ciB7DQogICAgImRkZCINCn0NCg0KLy8vIFRvZGF5IGluIHRoZSB1c2VyJ3MgbG9uZyBmb3JtYXQgKCJNb25kYXksIERlY2VtYmVyIDcsIDIwMjYiKSwgZm9yIHRoZQ0KLy8vIGNsb2NrJ3MgdGlwLg0KcHViIGZuIGxvbmdfZGF0ZSgpIC0+IFN0cmluZyB7DQogICAgbGV0IG11dCBidWYgPSBbMHUxNjsgMTI4XTsNCiAgICBsZXQgbiA9IHVuc2FmZSB7IEdldERhdGVGb3JtYXRFeChQQ1dTVFI6Om51bGwoKSwgREFURV9MT05HREFURSwgTm9uZSwgUENXU1RSOjpudWxsKCksIFNvbWUoJm11dCBidWYpLCBQQ1dTVFI6Om51bGwoKSkgfTsNCiAgICB3aWRlX3RvX3N0cmluZygmYnVmLCBuKQ0KfQ0KDQovLy8gQSBzaG9ydCBkYXRlIHdpdGhvdXQgaXRzIHllYXIgKGZvdXIgZGlnaXRzLCBvciB0d28pLCB3aGVyZXZlciB0aGUNCi8vLyB1c2VyJ3MgZm9ybWF0IHB1dHMgaXQsIGFuZCB3aXRob3V0IHRoZSBzZXBhcmF0b3IgbmV4dCB0byBpdC4NCnB1YiBmbiBzdHJpcF95ZWFyKGRhdGU6ICZzdHIsIHllYXI6IHUxNikgLT4gU3RyaW5nIHsNCiAgICBsZXQgbm90X3BhcnQgPSB8YzogY2hhcnwgIWMuaXNfYWxwaGFudW1lcmljKCk7DQogICAgZm9yIHkgaW4gW3llYXIudG9fc3RyaW5nKCksIGZvcm1hdCEoIns6MDJ9IiwgeWVhciAlIDEwMCldIHsNCiAgICAgICAgaWYgbGV0IFNvbWUocmVzdCkgPSBkYXRlLnN0cmlwX3N1ZmZpeCh5LmFzX3N0cigpKSB7DQogICAgICAgICAgICByZXR1cm4gcmVzdC50cmltX2VuZF9tYXRjaGVzKG5vdF9wYXJ0KS50b19zdHJpbmcoKTsNCiAgICAgICAgfQ0KICAgICAgICBpZiBsZXQgU29tZShyZXN0KSA9IGRhdGUuc3RyaXBfcHJlZml4KHkuYXNfc3RyKCkpIHsNCiAgICAgICAgICAgIHJldHVybiByZXN0LnRyaW1fc3RhcnRfbWF0Y2hlcyhub3RfcGFydCkudG9fc3RyaW5nKCk7DQogICAgICAgIH0NCiAgICB9DQogICAgZGF0ZS50b19zdHJpbmcoKQ0KfQ0KDQovLy8gVGhlIHRleHQgR2V0VGltZUZvcm1hdEV4L0dldERhdGVGb3JtYXRFeCB3cm90ZSAoYG5gIGNvdW50cyB0aGUgdHJhaWxpbmcgbnVsKS4NCmZuIHdpZGVfdG9fc3RyaW5nKGJ1ZjogJlt1MTZdLCBuOiBpMzIpIC0+IFN0cmluZyB7DQogICAgbGV0IGxlbiA9IHVzaXplOjp0cnlfZnJvbShuKS51bndyYXBfb3IoMCkuc2F0dXJhdGluZ19zdWIoMSkubWluKGJ1Zi5sZW4oKSk7DQogICAgU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZidWZbLi5sZW5dKQ0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIG5leHRfbWludXRlX2RlbGF5X2NvdW50c190b190aGVfdG9wX29mX3RoZV9taW51dGUoKSB7DQogICAgICAgIGFzc2VydF9lcSEobXNfdG9fbmV4dF9taW51dGUoMTUsIDI1MCksIDQ0Xzc1MCk7DQogICAgICAgIGFzc2VydF9lcSEobXNfdG9fbmV4dF9taW51dGUoNTksIDk5OSksIDEpOw0KICAgICAgICBhc3NlcnRfZXEhKG1zX3RvX25leHRfbWludXRlKDAsIDApLCA2MF8wMDApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBzaG9ydF9kYXRlX2Ryb3BzX3RoZV95ZWFyX2luX2FueV9vcmRlcigpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShzdHJpcF95ZWFyKCIxMi82LzIwMjYiLCAyMDI2KSwgIjEyLzYiKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzdHJpcF95ZWFyKCIwNi0xMi0yMDI2IiwgMjAyNiksICIwNi0xMiIpOw0KICAgICAgICBhc3NlcnRfZXEhKHN0cmlwX3llYXIoIjIwMjYtMTItMDYiLCAyMDI2KSwgIjEyLTA2Iik7DQogICAgICAgIGFzc2VydF9lcSEoc3RyaXBfeWVhcigiNi4xMi4yNiIsIDIwMjYpLCAiNi4xMiIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBjaGluZXNlX2RheV9saW5lX3B1dHNfdGhlX21vbnRoX2JlZm9yZV90aGVfZGF5X2FwYXJ0X2Zyb21fdGhlX3dlZWtkYXkoKSB7DQogICAgICAgIGFzc2VydF9lcSEoZGF5X3BpY3R1cmUoY3JhdGU6OmkxOG46Okxhbmc6OlpoQ24pLCAiTeaciGTml6UiKTsNCiAgICAgICAgYXNzZXJ0X2VxIShkYXlfcGljdHVyZShjcmF0ZTo6aTE4bjo6TGFuZzo6RW4pLCAiZCBNTU0iKTsNCiAgICAgICAgYXNzZXJ0X2VxIShkYXlfcGljdHVyZShjcmF0ZTo6aTE4bjo6TGFuZzo6SmEpLCAiZCBNTU0iKTsNCiAgICAgICAgYXNzZXJ0X2VxISh3ZWVrZGF5X3BpY3R1cmUoKSwgImRkZCIpOw0KICAgIH0NCn0NCg==
+//! The bar clock: its text and when to redraw it next.
+
+use windows::Win32::Foundation::SYSTEMTIME;
+use windows::Win32::Globalization::{DATE_LONGDATE, DATE_SHORTDATE, ENUM_DATE_FORMATS_FLAGS, GetDateFormatEx, GetTimeFormatEx, TIME_FORMAT_FLAGS, TIME_NOSECONDS, TIME_NOTIMEMARKER};
+use windows::Win32::System::SystemInformation::GetLocalTime;
+use windows::core::{HSTRING, PCWSTR};
+
+const MINUTE_MS: u32 = 60_000;
+
+/// Milliseconds from `sec:ms` past the minute to the next minute (1..=60000).
+pub fn ms_to_next_minute(sec: u16, ms: u16) -> u32 {
+    let into = u32::from(sec.min(59)) * 1_000 + u32::from(ms.min(999));
+    MINUTE_MS - into
+}
+
+/// Milliseconds until the clock next changes.
+pub fn delay_now() -> u32 {
+    let t = unsafe { GetLocalTime() };
+    ms_to_next_minute(t.wSecond, t.wMilliseconds)
+}
+
+/// (time, date) in the user's own formats, e.g. ("8:45 PM", "12/6/2026").
+pub fn clock_text() -> (String, String) {
+    (time_text(TIME_NOSECONDS), date_text())
+}
+
+/// The narrow bar's clock, as Windows shows it there: ("8:45", "12/6").
+pub fn clock_text_short() -> (String, String) {
+    let year = unsafe { GetLocalTime() }.wYear;
+    (time_text(TIME_NOSECONDS | TIME_NOTIMEMARKER), strip_year(&date_text(), year))
+}
+
+/// A time of day (minutes from midnight) in the user's format.
+pub fn time_of(minute: u16) -> String {
+    let t = SYSTEMTIME { wHour: minute / 60 % 24, wMinute: minute % 60, ..Default::default() };
+    let mut buf = [0u16; 64];
+    let n = unsafe { GetTimeFormatEx(PCWSTR::null(), TIME_NOSECONDS, Some(&t), PCWSTR::null(), Some(&mut buf)) };
+    wide_to_string(&buf, n)
+}
+
+// A null locale name is LOCALE_NAME_USER_DEFAULT.
+fn time_text(flags: TIME_FORMAT_FLAGS) -> String {
+    let mut buf = [0u16; 64];
+    let n = unsafe { GetTimeFormatEx(PCWSTR::null(), flags, None, PCWSTR::null(), Some(&mut buf)) };
+    wide_to_string(&buf, n)
+}
+
+fn date_text() -> String {
+    let mut buf = [0u16; 64];
+    let n = unsafe { GetDateFormatEx(PCWSTR::null(), DATE_SHORTDATE, None, PCWSTR::null(), Some(&mut buf), PCWSTR::null()) };
+    wide_to_string(&buf, n)
+}
+
+/// Today's month and day, then its weekday, each short ("7 Dec", "Mon";
+/// Chinese: "12月21日", "周一").
+pub fn day_parts() -> (String, String) {
+    let lang = crate::i18n::current();
+    (date_picture(day_picture(lang)), date_picture(weekday_picture()))
+}
+
+fn date_picture(picture: &str) -> String {
+    let mut buf = [0u16; 64];
+    let picture = HSTRING::from(picture);
+    let n = unsafe { GetDateFormatEx(PCWSTR::null(), ENUM_DATE_FORMATS_FLAGS(0), None, &picture, Some(&mut buf), PCWSTR::null()) };
+    wide_to_string(&buf, n)
+}
+
+/// The month-and-day picture for the island's day line. Chinese puts the
+/// month before the day ("12月21日"), not Windows' `d MMM` order ("21 12月");
+/// other languages keep their own short month names.
+fn day_picture(lang: crate::i18n::Lang) -> &'static str {
+    match lang {
+        crate::i18n::Lang::ZhCn => "M月d日",
+        _ => "d MMM",
+    }
+}
+
+/// The weekday picture shown between the date and the time ("周一").
+fn weekday_picture() -> &'static str {
+    "ddd"
+}
+
+/// Today in the user's long format ("Monday, December 7, 2026"), for the
+/// clock's tip.
+pub fn long_date() -> String {
+    let mut buf = [0u16; 128];
+    let n = unsafe { GetDateFormatEx(PCWSTR::null(), DATE_LONGDATE, None, PCWSTR::null(), Some(&mut buf), PCWSTR::null()) };
+    wide_to_string(&buf, n)
+}
+
+/// A short date without its year (four digits, or two), wherever the
+/// user's format puts it, and without the separator next to it.
+pub fn strip_year(date: &str, year: u16) -> String {
+    let not_part = |c: char| !c.is_alphanumeric();
+    for y in [year.to_string(), format!("{:02}", year % 100)] {
+        if let Some(rest) = date.strip_suffix(y.as_str()) {
+            return rest.trim_end_matches(not_part).to_string();
+        }
+        if let Some(rest) = date.strip_prefix(y.as_str()) {
+            return rest.trim_start_matches(not_part).to_string();
+        }
+    }
+    date.to_string()
+}
+
+/// The text GetTimeFormatEx/GetDateFormatEx wrote (`n` counts the trailing nul).
+fn wide_to_string(buf: &[u16], n: i32) -> String {
+    let len = usize::try_from(n).unwrap_or(0).saturating_sub(1).min(buf.len());
+    String::from_utf16_lossy(&buf[..len])
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn next_minute_delay_counts_to_the_top_of_the_minute() {
+        assert_eq!(ms_to_next_minute(15, 250), 44_750);
+        assert_eq!(ms_to_next_minute(59, 999), 1);
+        assert_eq!(ms_to_next_minute(0, 0), 60_000);
+    }
+
+    #[test]
+    fn short_date_drops_the_year_in_any_order() {
+        assert_eq!(strip_year("12/6/2026", 2026), "12/6");
+        assert_eq!(strip_year("06-12-2026", 2026), "06-12");
+        assert_eq!(strip_year("2026-12-06", 2026), "12-06");
+        assert_eq!(strip_year("6.12.26", 2026), "6.12");
+    }
+
+    #[test]
+    fn chinese_day_line_puts_the_month_before_the_day_apart_from_the_weekday() {
+        assert_eq!(day_picture(crate::i18n::Lang::ZhCn), "M月d日");
+        assert_eq!(day_picture(crate::i18n::Lang::En), "d MMM");
+        assert_eq!(day_picture(crate::i18n::Lang::Ja), "d MMM");
+        assert_eq!(weekday_picture(), "ddd");
+    }
+}

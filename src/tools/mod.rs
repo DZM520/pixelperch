@@ -1,1 +1,31 @@
-Ly8hIFRoZSBUb29scyB0YWI6IHNjcmVlbnNob3RzLCBhbmQgZmlsZXMgaW50byBvdGhlciBmb3JtYXRzLgoKcHViIG1vZCBjYXB0dXJlOwpwdWIgbW9kIGNob29zZTsKcHViIG1vZCBjb252ZXJ0OwpwdWIgbW9kIGRvY3VtZW50czsKcHViIG1vZCBsaWJyZTsKcHViIG1vZCBtZWRpYTsKcHViIG1vZCBvZmZpY2U7CnB1YiBtb2QgcGFnZXM7CnB1YiBtb2QgcGFuZWw7CnB1YiBtb2QgcGRmOwpwdWIgbW9kIHBpY2tlcjsKCnVzZSBjYXB0dXJlOjp7U2F2ZWQsIFRodW1ifTsKCi8vLyBOZXdzIGZyb20gdGhlIGJhY2tncm91bmQsIHRoZSBwaWNrZXIgYW5kIGRyb3BzLgojW2Rlcml2ZShEZWJ1ZyldCnB1YiBlbnVtIE5ld3MgewogICAgLy8vIEZpbGVzIGFyZSBiZWluZyBkcmFnZ2VkIG92ZXIgdGhlIGlzbGFuZC4KICAgIERyYWdJbiwKICAgIC8vLyBGaWxlcyB0byBjb252ZXJ0LgogICAgRmlsZXMoVmVjPFN0cmluZz4pLAogICAgLy8vIFRoZSBsYXN0IHNjcmVlbnNob3RzLCB0aGUgbmV3ZXN0IGZpcnN0LgogICAgU2hvdHMoVmVjPFRodW1iPiksCiAgICAvLy8gQSBzY3JlZW5zaG90IHdhcyB0YWtlbiAob3Igd2h5IGl0IGNvdWxkbid0IGJlKS4KICAgIFNob3QoUmVzdWx0PFNhdmVkLCBTdHJpbmc+KSwKICAgIC8vLyBIb3cgZmFyIGpvYiBudW1iZXIgYGpvYmAgaXMgKDAuLj0xKS4KICAgIFByb2dyZXNzIHsgam9iOiB1NjQsIHBhcnQ6IGYzMiB9LAogICAgQ29udmVydGVkIHsgam9iOiB1NjQsIG91dGNvbWU6IGNvbnZlcnQ6Ok91dGNvbWUgfSwKfQo=
+//! The Tools tab: screenshots, and files into other formats.
+
+pub mod capture;
+pub mod choose;
+pub mod convert;
+pub mod documents;
+pub mod libre;
+pub mod media;
+pub mod office;
+pub mod pages;
+pub mod panel;
+pub mod pdf;
+pub mod picker;
+
+use capture::{Saved, Thumb};
+
+/// News from the background, the picker and drops.
+#[derive(Debug)]
+pub enum News {
+    /// Files are being dragged over the island.
+    DragIn,
+    /// Files to convert.
+    Files(Vec<String>),
+    /// The last screenshots, the newest first.
+    Shots(Vec<Thumb>),
+    /// A screenshot was taken (or why it couldn't be).
+    Shot(Result<Saved, String>),
+    /// How far job number `job` is (0..=1).
+    Progress { job: u64, part: f32 },
+    Converted { job: u64, outcome: convert::Outcome },
+}

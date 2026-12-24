@@ -1,1 +1,69 @@
-Ly8hIExvZ29zIG9mIHRoZSBzZXJ2aWNlcyB0aGUgaXNsYW5kIHBvaW50cyB0byAoc2VlIHJlcy9icmFuZHMvTElDRU5TRS50eHQpLgoKdXNlIHN0ZDo6Y29sbGVjdGlvbnM6Okhhc2hNYXA7Cgp1c2Ugd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpEaXJlY3QyRDo6SUQyRDFTdmdEb2N1bWVudDsKCnVzZSBjcmF0ZTo6Y29uZmlnOjpSZ2JhOwp1c2UgY3JhdGU6OmxheW91dDo6UmVjdEY7CnVzZSBjcmF0ZTo6dWk6OnBhaW50ZXI6OlBhaW50ZXI7CgptYWNyb19ydWxlcyEgYnJhbmRzIHsKICAgICgkKCRuYW1lOmlkZW50ICRmaWxlOmxpdGVyYWwpLCogJCgsKT8pID0+IHsKICAgICAgICAjW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgSGFzaCwgRGVidWcpXQogICAgICAgIHB1YiBlbnVtIEJyYW5kIHsgJCgkbmFtZSksKiB9CgogICAgICAgIGltcGwgQnJhbmQgewogICAgICAgICAgICAjW2NmZyh0ZXN0KV0KICAgICAgICAgICAgY29uc3QgQUxMOiAmW0JyYW5kXSA9ICZbJChCcmFuZDo6JG5hbWUpLCpdOwoKICAgICAgICAgICAgZm4gc3ZnKHNlbGYpIC0+ICYnc3RhdGljIHN0ciB7CiAgICAgICAgICAgICAgICBtYXRjaCBzZWxmIHsgJChCcmFuZDo6JG5hbWUgPT4gaW5jbHVkZV9zdHIhKGNvbmNhdCEoIi4uLy4uL3Jlcy9icmFuZHMvIiwgJGZpbGUsICIuc3ZnIikpKSwqIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH07Cn0KCmJyYW5kcyEgewogICAgQ2hhdEdwdCAiY2hhdGdwdCIsIENsYXVkZSAiY2xhdWRlIiwgR2VtaW5pICJnZW1pbmkiLCBQZXJwbGV4aXR5ICJwZXJwbGV4aXR5IiwgQ29waWxvdCAiY29waWxvdCIsIEdyb2sgImdyb2siLCBEZWVwU2VlayAiZGVlcHNlZWsiLAogICAgTWV0YUFpICJtZXRhYWkiLCBNaXN0cmFsICJtaXN0cmFsIiwgUXdlbiAicXdlbiIsIEtpbWkgImtpbWkiLCBOb3RlYm9va0xtICJub3RlYm9va2xtIiwgUG9lICJwb2UiLCBIdWdnaW5nRmFjZSAiaHVnZ2luZ2ZhY2UiLAogICAgWW91VHViZSAieW91dHViZSIsIFlvdVR1YmVNdXNpYyAieW91dHViZW11c2ljIiwKfQoKLy8vIFRoZSBsb2dvcyBkcmF3biBzbyBmYXIsIHJlYWR5IHRvIGJlIGRyYXduIGFnYWluLiBPbmUtY29sb3VyZWQgb25lcyB0YWtlCi8vLyB0aGUgdGV4dCdzIGNvbG91ci4KI1tkZXJpdmUoRGVmYXVsdCldCnB1YiBzdHJ1Y3QgQnJhbmRzKEhhc2hNYXA8KEJyYW5kLCBSZ2JhKSwgT3B0aW9uPElEMkQxU3ZnRG9jdW1lbnQ+Pik7CgppbXBsIEJyYW5kcyB7CiAgICBwdWIgZm4gZHJhdygmbXV0IHNlbGYsIHA6ICZtdXQgUGFpbnRlciwgYnJhbmQ6IEJyYW5kLCByOiBSZWN0RikgewogICAgICAgIGxldCBjID0gcC50aGVtZS50ZXh0OwogICAgICAgIGxldCByZWFkeSA9IHNlbGYuMC5lbnRyeSgoYnJhbmQsIGMpKS5vcl9pbnNlcnRfd2l0aCh8fCB7CiAgICAgICAgICAgIGxldCBzdmcgPSBicmFuZC5zdmcoKS5yZXBsYWNlKCJjdXJyZW50Q29sb3IiLCAmZm9ybWF0ISgiI3s6MDJ4fXs6MDJ4fXs6MDJ4fSIsIGMuMCwgYy4xLCBjLjIpKTsKICAgICAgICAgICAgcC5sb2FkX3N2Zygmc3ZnKS5pbnNwZWN0X2Vycih8ZXwgY3JhdGU6OmxvZzo6ZGVidWcoJmZvcm1hdCEoImxvZ28ge2JyYW5kOj99OiB7ZX0iKSkpLm9rKCkKICAgICAgICB9KTsKICAgICAgICBpZiBsZXQgU29tZShkb2MpID0gcmVhZHkgewogICAgICAgICAgICBwLnN2Zyhkb2MsIHIpOwogICAgICAgIH0KICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CiAgICB1c2UgY3JhdGU6OnVpOjpwYWludGVyOjpzaG90OwoKICAgICNbdGVzdF0KICAgIGZuIHdpbmRvd3NfY2FuX2RyYXdfZXZlcnlfbG9nbygpIHsKICAgICAgICBjb25zdCBTSVpFOiB1MzIgPSA0ODsKICAgICAgICBsZXQgZGV2ID0gc2hvdDo6ZGV2aWNlKCk7CiAgICAgICAgZm9yIGIgaW4gQnJhbmQ6OkFMTCB7CiAgICAgICAgICAgIGxldCBweCA9IHNob3Q6OmRyYXduKCZkZXYsIChTSVpFLCBTSVpFKSwgMS4wLCAoMCwgMCksIFJnYmEoMCwgMCwgMCwgMCksIHxwfCB7CiAgICAgICAgICAgICAgICBhc3NlcnQhKHAubG9hZF9zdmcoYi5zdmcoKSkuaXNfb2soKSwgIntiOj99Iik7CiAgICAgICAgICAgICAgICBCcmFuZHM6OmRlZmF1bHQoKS5kcmF3KHAsICpiLCBSZWN0RiB7IHg6IDAuMCwgeTogMC4wLCB3OiBTSVpFIGFzIGYzMiwgaDogU0laRSBhcyBmMzIgfSk7CiAgICAgICAgICAgIH0pOwogICAgICAgICAgICBsZXQgY292ZXJlZCA9IHB4LmNodW5rc19leGFjdCg0KS5maWx0ZXIofHB8IHBbM10gPiAxMjgpLmNvdW50KCk7CiAgICAgICAgICAgIGFzc2VydCEoY292ZXJlZCA+IChTSVpFICogU0laRSAvIDEwKSBhcyB1c2l6ZSwgIntiOj99OiB7Y292ZXJlZH0iKTsKICAgICAgICB9CiAgICB9Cn0K
+//! Logos of the services the island points to (see res/brands/LICENSE.txt).
+
+use std::collections::HashMap;
+
+use windows::Win32::Graphics::Direct2D::ID2D1SvgDocument;
+
+use crate::config::Rgba;
+use crate::layout::RectF;
+use crate::ui::painter::Painter;
+
+macro_rules! brands {
+    ($($name:ident $file:literal),* $(,)?) => {
+        #[derive(Clone, Copy, PartialEq, Eq, Hash, Debug)]
+        pub enum Brand { $($name),* }
+
+        impl Brand {
+            #[cfg(test)]
+            const ALL: &[Brand] = &[$(Brand::$name),*];
+
+            fn svg(self) -> &'static str {
+                match self { $(Brand::$name => include_str!(concat!("../../res/brands/", $file, ".svg"))),* }
+            }
+        }
+    };
+}
+
+brands! {
+    ChatGpt "chatgpt", Claude "claude", Gemini "gemini", Perplexity "perplexity", Copilot "copilot", Grok "grok", DeepSeek "deepseek",
+    MetaAi "metaai", Mistral "mistral", Qwen "qwen", Kimi "kimi", NotebookLm "notebooklm", Poe "poe", HuggingFace "huggingface",
+    YouTube "youtube", YouTubeMusic "youtubemusic",
+}
+
+/// The logos drawn so far, ready to be drawn again. One-coloured ones take
+/// the text's colour.
+#[derive(Default)]
+pub struct Brands(HashMap<(Brand, Rgba), Option<ID2D1SvgDocument>>);
+
+impl Brands {
+    pub fn draw(&mut self, p: &mut Painter, brand: Brand, r: RectF) {
+        let c = p.theme.text;
+        let ready = self.0.entry((brand, c)).or_insert_with(|| {
+            let svg = brand.svg().replace("currentColor", &format!("#{:02x}{:02x}{:02x}", c.0, c.1, c.2));
+            p.load_svg(&svg).inspect_err(|e| crate::log::debug(&format!("logo {brand:?}: {e}"))).ok()
+        });
+        if let Some(doc) = ready {
+            p.svg(doc, r);
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::ui::painter::shot;
+
+    #[test]
+    fn windows_can_draw_every_logo() {
+        const SIZE: u32 = 48;
+        let dev = shot::device();
+        for b in Brand::ALL {
+            let px = shot::drawn(&dev, (SIZE, SIZE), 1.0, (0, 0), Rgba(0, 0, 0, 0), |p| {
+                assert!(p.load_svg(b.svg()).is_ok(), "{b:?}");
+                Brands::default().draw(p, *b, RectF { x: 0.0, y: 0.0, w: SIZE as f32, h: SIZE as f32 });
+            });
+            let covered = px.chunks_exact(4).filter(|p| p[3] > 128).count();
+            assert!(covered > (SIZE * SIZE / 10) as usize, "{b:?}: {covered}");
+        }
+    }
+}

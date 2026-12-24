@@ -1,1 +1,307 @@
-Ly8hIFR1Y2tpbmcgdGhlIGRvY2sgYXdheTogaW50byBpdHMgZWRnZSB3aGlsZSBhIG1heGltaXNlZCB3aW5kb3cgKG9yIG9uZQovLyEgc25hcHBlZCB1bmRlciBpdCkgaGFzIHRoZSBzY3JlZW4sIGFuZCBhbHRvZ2V0aGVyIGZvciBhIGZ1bGxzY3JlZW4gYXBwLgovLyEgUHVzaGluZyB0aGUgcG9pbnRlciBhZ2FpbnN0IHRoZSBlZGdlIGJyaW5ncyBhIHR1Y2tlZCBkb2NrIGJhY2s7IGl0IGdvZXMKLy8hIGFnYWluIG9uY2UgdGhlIHBvaW50ZXIgaGFzIGxlZnQgaXQuCi8vIQovLyEgV2luZG93IGV2ZW50cyBkcml2ZSBpdC4gVGhlIG9ubHkgdGltZXIgcnVucyB3aGlsZSBhIGRvY2sgaXMgb3V0IG92ZXIgYQovLyEgd2luZG93LCB0byBub3RpY2UgdGhlIHBvaW50ZXIgbGVhdmluZy4KCnVzZSBjcmF0ZTo6Y29uZmlnOjpCYXJIaWRlOwp1c2UgY3JhdGU6OmxheW91dDo6UmVjdEk7CnVzZSBjcmF0ZTo6bW9uaXRvcnM6Ontpc19kZXNrdG9wLCBpc19mdWxsc2NyZWVufTsKCnVzZSBzdXBlcjo6Z2VvbWV0cnk6OlNpZGU7CgovLy8gV2hhdCBoYXMgYSBkb2NrJ3Mgc2NyZWVuLgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcsIERlZmF1bHQpXQpwdWIgZW51bSBDb3ZlciB7CiAgICAvLy8gTm90aGluZyB0aGF0IG1pbmRzIHRoZSBkb2NrLgogICAgI1tkZWZhdWx0XQogICAgQ2xlYXIsCiAgICAvLy8gQSB3aW5kb3cgd2FudHMgdGhlIGRvY2sncyBzcGFjZS4KICAgIFdpbmRvdywKICAgIC8vLyBBIGZ1bGxzY3JlZW4gYXBwIG9yIGdhbWUuCiAgICBGdWxsc2NyZWVuLAp9CgovLy8gV2hlcmUgdGhlIGRvY2sgaXMuCiNbZGVyaXZlKENsb25lLCBDb3B5LCBQYXJ0aWFsRXEsIEVxLCBEZWJ1ZywgRGVmYXVsdCldCnB1YiBlbnVtIFBsYWNlIHsKICAgICNbZGVmYXVsdF0KICAgIE91dCwKICAgIC8vLyBJbnNpZGUgaXRzIGVkZ2UsIGxpc3RlbmluZyBmb3IgdGhlIHBvaW50ZXIgdGhlcmUuCiAgICBUdWNrZWQsCiAgICAvLy8gTm90IG9uIHNjcmVlbiBhdCBhbGwuCiAgICBHb25lLAp9CgovLy8gQSB3aW5kb3cgb24gdGhlIGRvY2sncyBzY3JlZW4uCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIHN0cnVjdCBTZWVuIHsKICAgIHB1YiByZWN0OiBSZWN0SSwKICAgIHB1YiBtYXhpbWlzZWQ6IGJvb2wsCiAgICAvLy8gU25hcHBlZCB0byBhIHNpZGUgb3IgY29ybmVyLgogICAgcHViIHNuYXBwZWQ6IGJvb2wsCiAgICAvLy8gSGFzIGEgcmVzaXphYmxlIGJvcmRlciBvciBhIHRpdGxlIGJhciwgZXZlbiBvbmUgaXQgZHJhd3MgaXRzZWxmLgogICAgcHViIGZyYW1lZDogYm9vbCwKICAgIHB1YiBjbGFzczogU3RyaW5nLAp9CgovLy8gV2hhdCBjb3ZlcnMgYSBzY3JlZW4gc2hvd2luZyBgd2luZG93c2AgKGZyb250IG9uZSBmaXJzdCkgd2hvc2UgZG9jawovLy8gbGllcyBvbiBgZG9ja2A7IGBnYW1lYCB3aGVuIFdpbmRvd3Mgc2F5cyBhIERpcmVjdDNEIGdhbWUgaG9sZHMgdGhlCi8vLyBzY3JlZW4gZXhjbHVzaXZlbHkuCnB1YiBmbiBjb3Zlcl9vZih3aW5kb3dzOiAmW1NlZW5dLCBzY3JlZW46IFJlY3RJLCBkb2NrOiBSZWN0SSwgbW9kZTogQmFySGlkZSwgZ2FtZTogYm9vbCkgLT4gQ292ZXIgewogICAgLy8gQSBtYXhpbWlzZWQgd2luZG93IG9ubHkgd2FudHMgcm9vbSwgZXZlbiBvbmUgdGhhdCBpcyBleGFjdGx5IHRoZQogICAgLy8gc2NyZWVuIChhcHBzIGRyYXdpbmcgdGhlaXIgb3duIHRpdGxlIGJhciBhcmUsIG92ZXIgYSB0dWNrZWQgZG9jayk7CiAgICAvLyBvbmUgd2l0aCBubyBmcmFtZSBhdCBhbGwgdGhhdCBpcyBleGFjdGx5IHRoZSBzY3JlZW4gaXMgYSBib3JkZXJsZXNzCiAgICAvLyBnYW1lLCBhbmQgc28gaXMgYW55IHRoYXQgY292ZXJzIGl0IHdoaWxlIFdpbmRvd3Mgc2F5cyBhIGdhbWUgaGFzIGl0LgogICAgbGV0IGZpbGxzID0gfHc6ICZTZWVufCBpc19mdWxsc2NyZWVuKHcucmVjdCwgc2NyZWVuLCAmdy5jbGFzcykgJiYgKCF3Lm1heGltaXNlZCB8fCAoIXcuZnJhbWVkICYmIHcucmVjdCA9PSBzY3JlZW4pIHx8IGdhbWUpOwogICAgLy8gV2hhdCBpcyBiZWhpbmQgdGhlIGRlc2t0b3AgY2FuJ3QgYmUgc2Vlbi4KICAgIGxldCB3aW5kb3dzID0gd2luZG93cy5zcGxpdCh8d3wgaXNfZGVza3RvcCgmdy5jbGFzcykpLm5leHQoKS51bndyYXBfb3JfZGVmYXVsdCgpOwogICAgaWYgd2luZG93cy5maXJzdCgpLmlzX3NvbWVfYW5kKGZpbGxzKSB7CiAgICAgICAgcmV0dXJuIENvdmVyOjpGdWxsc2NyZWVuOwogICAgfQogICAgbGV0IHRvdWNoZXMgPSB8cjogUmVjdEl8IHIubGVmdCA8IGRvY2sucmlnaHQgJiYgci5yaWdodCA+IGRvY2subGVmdCAmJiByLnRvcCA8IGRvY2suYm90dG9tICYmIHIuYm90dG9tID4gZG9jay50b3A7CiAgICBsZXQgd2FudHNfcm9vbSA9IHx3OiAmU2Vlbnwgdy5tYXhpbWlzZWQgfHwgZmlsbHModykgfHwgKHcuc25hcHBlZCAmJiB0b3VjaGVzKHcucmVjdCkpOwogICAgbWF0Y2ggbW9kZSB7CiAgICAgICAgQmFySGlkZTo6QWx3YXlzID0+IENvdmVyOjpXaW5kb3csCiAgICAgICAgQmFySGlkZTo6TWF4aW1pemVkIGlmIHdpbmRvd3MuaXRlcigpLmFueSh3YW50c19yb29tKSA9PiBDb3Zlcjo6V2luZG93LAogICAgICAgIEJhckhpZGU6Ok1heGltaXplZCB8IEJhckhpZGU6Ok9mZiA9PiBDb3Zlcjo6Q2xlYXIsCiAgICB9Cn0KCi8vLyBIb3cgbWFueSBsb29rcyBpbiBhIHJvdyBtdXN0IGZpbmQgdGhlIHBvaW50ZXIgYXdheSBiZWZvcmUgdGhlIGRvY2sgZ29lcy4KY29uc3QgQVdBWV9MT09LUzogdTMyID0gMjsKCi8vLyBPbmUgZG9jaydzIGhpZGluZy4KI1tkZXJpdmUoQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRGVidWcsIERlZmF1bHQpXQpwdWIgc3RydWN0IEhpZGluZyB7CiAgICBjb3ZlcjogQ292ZXIsCiAgICAvLy8gQnJvdWdodCBvdXQgb3ZlciB0aGUgd2luZG93IGJ5IHRoZSBwb2ludGVyLgogICAgY2FsbGVkOiBib29sLAogICAgYXdheTogdTMyLAogICAgLy8vIFN0YXJ0IG9yIFNlYXJjaCBpcyBvcGVuOiB0aGUgZG9jayBpcyBvdXQgd2l0aCBpdCwgYXMgV2luZG93cycgb3duCiAgICAvLy8gdGFza2JhciBpcywgZXZlbiBvdmVyIGEgZ2FtZS4KICAgIHBhbmVsOiBib29sLAp9CgppbXBsIEhpZGluZyB7CiAgICBwdWIgZm4gcGxhY2UoJnNlbGYpIC0+IFBsYWNlIHsKICAgICAgICBpZiBzZWxmLnBhbmVsIHsKICAgICAgICAgICAgcmV0dXJuIFBsYWNlOjpPdXQ7CiAgICAgICAgfQogICAgICAgIG1hdGNoIHNlbGYuY292ZXIgewogICAgICAgICAgICBDb3Zlcjo6Q2xlYXIgPT4gUGxhY2U6Ok91dCwKICAgICAgICAgICAgQ292ZXI6OldpbmRvdyBpZiBzZWxmLmNhbGxlZCA9PiBQbGFjZTo6T3V0LAogICAgICAgICAgICBDb3Zlcjo6V2luZG93ID0+IFBsYWNlOjpUdWNrZWQsCiAgICAgICAgICAgIENvdmVyOjpGdWxsc2NyZWVuID0+IFBsYWNlOjpHb25lLAogICAgICAgIH0KICAgIH0KCiAgICAvLy8gV2hldGhlciB0aGUgZG9jayBpcyBvdXQgb3ZlciBhIHdpbmRvdywgYW5kIHNvIG11c3Qgbm90aWNlIHRoZQogICAgLy8vIHBvaW50ZXIgbGVhdmluZy4KICAgIHB1YiBmbiB3YXRjaGluZygmc2VsZikgLT4gYm9vbCB7CiAgICAgICAgc2VsZi5jb3ZlciA9PSBDb3Zlcjo6V2luZG93ICYmIHNlbGYuY2FsbGVkICYmICFzZWxmLnBhbmVsCiAgICB9CgogICAgLy8vIFRoZSB3aW5kb3dzIGNoYW5nZWQuIEEgZG9jayBpbiB1c2UgKGBidXN5YDogdGhlIHBvaW50ZXIgaXMgb24gaXQsIG9yCiAgICAvLy8gYSBtZW51IG9mIGl0IGlzIG9wZW4pIGlzbid0IHB1bGxlZCBhd2F5IGZyb20gdW5kZXIgdGhlIHBvaW50ZXIuCiAgICBwdWIgZm4gc2V0X2NvdmVyKHNlbGYsIGNvdmVyOiBDb3ZlciwgYnVzeTogYm9vbCkgLT4gSGlkaW5nIHsKICAgICAgICBpZiBjb3ZlciA9PSBzZWxmLmNvdmVyIHsKICAgICAgICAgICAgcmV0dXJuIHNlbGY7CiAgICAgICAgfQogICAgICAgIEhpZGluZyB7IGNvdmVyLCBjYWxsZWQ6IGNvdmVyID09IENvdmVyOjpXaW5kb3cgJiYgYnVzeSwgYXdheTogMCwgLi5zZWxmIH0KICAgIH0KCiAgICAvLy8gU3RhcnQgb3IgU2VhcmNoIG9wZW5lZCBvciBjbG9zZWQuIENsb3NpbmcgaXQgd2l0aCB0aGUgcG9pbnRlciBvbiB0aGUKICAgIC8vLyBkb2NrIChgYnVzeWApIGxlYXZlcyB0aGUgZG9jayBvdXQgb3ZlciBhIHdpbmRvdyB1bnRpbCB0aGUgcG9pbnRlciBnb2VzLgogICAgcHViIGZuIHNldF9wYW5lbChzZWxmLCBvcGVuOiBib29sLCBidXN5OiBib29sKSAtPiBIaWRpbmcgewogICAgICAgIGlmIG9wZW4gPT0gc2VsZi5wYW5lbCB7CiAgICAgICAgICAgIHJldHVybiBzZWxmOwogICAgICAgIH0KICAgICAgICBsZXQgY2FsbGVkID0gaWYgb3BlbiB7IHNlbGYuY2FsbGVkIH0gZWxzZSB7IHNlbGYuY292ZXIgPT0gQ292ZXI6OldpbmRvdyAmJiBidXN5IH07CiAgICAgICAgSGlkaW5nIHsgcGFuZWw6IG9wZW4sIGNhbGxlZCwgYXdheTogMCwgLi5zZWxmIH0KICAgIH0KCiAgICAvLy8gVGhlIHBvaW50ZXIgcHVzaGVkIGFnYWluc3QgdGhlIGVkZ2UuCiAgICBwdWIgZm4gY2FsbChzZWxmKSAtPiBIaWRpbmcgewogICAgICAgIEhpZGluZyB7IGNhbGxlZDogc2VsZi5jb3ZlciA9PSBDb3Zlcjo6V2luZG93LCBhd2F5OiAwLCAuLnNlbGYgfQogICAgfQoKICAgIC8vLyBBIGxvb2sgYXQgdGhlIHBvaW50ZXIgd2hpbGUgdGhlIGRvY2sgaXMgb3V0IG92ZXIgYSB3aW5kb3cuCiAgICBwdWIgZm4gbG9vayhzZWxmLCBidXN5OiBib29sKSAtPiBIaWRpbmcgewogICAgICAgIGxldCBhd2F5ID0gaWYgYnVzeSB7IDAgfSBlbHNlIHsgc2VsZi5hd2F5ICsgMSB9OwogICAgICAgIEhpZGluZyB7IGF3YXksIGNhbGxlZDogc2VsZi5jYWxsZWQgJiYgYXdheSA8IEFXQVlfTE9PS1MsIC4uc2VsZiB9CiAgICB9Cn0KCi8vLyBUaGUgc3RyaXAgb2YgYSB0dWNrZWQgZG9jaydzIHdpbmRvdyAocGh5c2ljYWwgcHgpOiBgdGAgdGhpY2ssIGFnYWluc3QgdGhlCi8vLyBzY3JlZW4ncyBlZGdlLiBBdCB0aGUgYm90dG9tIGl0IGlzIHRoZSB3aG9sZSBlZGdlLCBhcyB3aXRoIFdpbmRvd3MnIG93bgovLy8gdGFza2JhcjsgYXQgdGhlIG90aGVycyBpdCBpcyBvbmx5IGFzIGxvbmcgYXMgdGhlIGRvY2ssIGFzIHdpbmRvd3MgaGF2ZQovLy8gdGhlaXIgY2xvc2UgYnV0dG9uIGFuZCB0YWJzIGluIHRoZSBjb3JuZXJzIHRoZXJlLgpwdWIgZm4gc3RyaXBfcmVjdChkb2NrOiBSZWN0SSwgc2NyZWVuOiBSZWN0SSwgdDogaTMyLCBzaWRlOiBTaWRlKSAtPiBSZWN0SSB7CiAgICBtYXRjaCBzaWRlIHsKICAgICAgICBTaWRlOjpMZWZ0ID0+IFJlY3RJIHsgbGVmdDogc2NyZWVuLmxlZnQsIHJpZ2h0OiBzY3JlZW4ubGVmdCArIHQsIC4uZG9jayB9LAogICAgICAgIFNpZGU6OlJpZ2h0ID0+IFJlY3RJIHsgbGVmdDogc2NyZWVuLnJpZ2h0IC0gdCwgcmlnaHQ6IHNjcmVlbi5yaWdodCwgLi5kb2NrIH0sCiAgICAgICAgU2lkZTo6VG9wID0+IFJlY3RJIHsgdG9wOiBzY3JlZW4udG9wLCBib3R0b206IHNjcmVlbi50b3AgKyB0LCAuLmRvY2sgfSwKICAgICAgICBTaWRlOjpCb3R0b20gPT4gUmVjdEkgeyB0b3A6IHNjcmVlbi5ib3R0b20gLSB0LCAuLnNjcmVlbiB9LAogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICBjb25zdCBTQ1JFRU46IFJlY3RJID0gUmVjdEkgeyBsZWZ0OiAwLCB0b3A6IDAsIHJpZ2h0OiAxOTIwLCBib3R0b206IDEwODAgfTsKICAgIGNvbnN0IERPQ0s6IFJlY3RJID0gUmVjdEkgeyBsZWZ0OiAwLCB0b3A6IDMxMCwgcmlnaHQ6IDUwLCBib3R0b206IDc3MCB9OwoKICAgIGZuIHdpbihyZWN0OiBSZWN0SSwgbWF4aW1pc2VkOiBib29sLCBzbmFwcGVkOiBib29sKSAtPiBTZWVuIHsKICAgICAgICBTZWVuIHsgcmVjdCwgbWF4aW1pc2VkLCBzbmFwcGVkLCBmcmFtZWQ6IHRydWUsIGNsYXNzOiAiQXBwIi5pbnRvKCkgfQogICAgfQoKICAgIGZuIGNvdmVyKHdpbmRvd3M6ICZbU2Vlbl0sIG1vZGU6IEJhckhpZGUpIC0+IENvdmVyIHsKICAgICAgICBjb3Zlcl9vZih3aW5kb3dzLCBTQ1JFRU4sIERPQ0ssIG1vZGUsIGZhbHNlKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfZ2FtZV93aW5kb3dzX3NheXNfaG9sZHNfdGhlX3NjcmVlbl9yZW1vdmVzX3RoZV9kb2NrX2V2ZW5fd2l0aF9hX2ZyYW1lKCkgewogICAgICAgIC8vIE9sZGVyIGdhbWVzOiBtYXhpbWlzZWQsIHdpdGggYSBmcmFtZSwgZXhhY3RseSB0aGUgc2NyZWVuICgjMzcpLgogICAgICAgIGxldCBnYW1lID0gd2luKFNDUkVFTiwgdHJ1ZSwgZmFsc2UpOwogICAgICAgIGFzc2VydF9lcSEoY292ZXJfb2YoJltnYW1lLmNsb25lKCldLCBTQ1JFRU4sIERPQ0ssIEJhckhpZGU6Ok1heGltaXplZCwgZmFsc2UpLCBDb3Zlcjo6V2luZG93KTsKICAgICAgICBhc3NlcnRfZXEhKGNvdmVyX29mKCZbZ2FtZS5jbG9uZSgpXSwgU0NSRUVOLCBET0NLLCBCYXJIaWRlOjpNYXhpbWl6ZWQsIHRydWUpLCBDb3Zlcjo6RnVsbHNjcmVlbik7CiAgICAgICAgYXNzZXJ0X2VxIShjb3Zlcl9vZigmW2dhbWVdLCBTQ1JFRU4sIERPQ0ssIEJhckhpZGU6Ok9mZiwgdHJ1ZSksIENvdmVyOjpGdWxsc2NyZWVuKTsKICAgICAgICAvLyBBIGdhbWUgb24gYW5vdGhlciBzY3JlZW4gZG9lc24ndCBzZW5kIHRoaXMgb25lJ3MgZG9jayBhd2F5LgogICAgICAgIGxldCBzbWFsbCA9IHdpbihSZWN0SSB7IGxlZnQ6IDEwMCwgdG9wOiAxMDAsIHJpZ2h0OiA4MDAsIGJvdHRvbTogNjAwIH0sIGZhbHNlLCBmYWxzZSk7CiAgICAgICAgYXNzZXJ0X2VxIShjb3Zlcl9vZigmW3NtYWxsXSwgU0NSRUVOLCBET0NLLCBCYXJIaWRlOjpPZmYsIHRydWUpLCBDb3Zlcjo6Q2xlYXIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfbWF4aW1pc2VkX3dpbmRvd19jb3ZlcnNfdGhlX2RvY2tfZXZlbl9iZWhpbmRfYV9zbWFsbF9vbmUoKSB7CiAgICAgICAgLy8gTWF4aW1pc2VkIHdpbmRvd3MgaGFuZyBhIGZldyBwaXhlbHMgb3ZlciB0aGUgc2NyZWVuLgogICAgICAgIGxldCBtYXggPSB3aW4oUmVjdEkgeyBsZWZ0OiAtOCwgdG9wOiAtOCwgcmlnaHQ6IDE5MjgsIGJvdHRvbTogMTA4OCB9LCB0cnVlLCBmYWxzZSk7CiAgICAgICAgbGV0IHNtYWxsID0gd2luKFJlY3RJIHsgbGVmdDogNDAwLCB0b3A6IDIwMCwgcmlnaHQ6IDkwMCwgYm90dG9tOiA2MDAgfSwgZmFsc2UsIGZhbHNlKTsKICAgICAgICBhc3NlcnRfZXEhKGNvdmVyKCZbc21hbGwuY2xvbmUoKV0sIEJhckhpZGU6Ok1heGltaXplZCksIENvdmVyOjpDbGVhcik7CiAgICAgICAgYXNzZXJ0X2VxIShjb3ZlcigmW3NtYWxsLCBtYXguY2xvbmUoKV0sIEJhckhpZGU6Ok1heGltaXplZCksIENvdmVyOjpXaW5kb3cpOwogICAgICAgIGFzc2VydF9lcSEoY292ZXIoJlttYXhdLCBCYXJIaWRlOjpPZmYpLCBDb3Zlcjo6Q2xlYXIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfYm9yZGVybGVzc19nYW1lX21heGltaXNlZF90b19leGFjdGx5X3RoZV9zY3JlZW5fcmVtb3Zlc190aGVfZG9ja19pbl9ldmVyeV9tb2RlKCkgewogICAgICAgIC8vIE5vIGZyYW1lIGF0IGFsbDogaXQgaXMgdGhlIHdob2xlIHNjcmVlbiwgYXMgYSBnYW1lIGlzLgogICAgICAgIGxldCBnYW1lID0gU2VlbiB7IGZyYW1lZDogZmFsc2UsIC4ud2luKFNDUkVFTiwgdHJ1ZSwgZmFsc2UpIH07CiAgICAgICAgZm9yIG1vZGUgaW4gW0JhckhpZGU6Ok9mZiwgQmFySGlkZTo6TWF4aW1pemVkLCBCYXJIaWRlOjpBbHdheXNdIHsKICAgICAgICAgICAgYXNzZXJ0X2VxIShjb3ZlcigmW2dhbWUuY2xvbmUoKV0sIG1vZGUpLCBDb3Zlcjo6RnVsbHNjcmVlbiwgInttb2RlOj99Iik7CiAgICAgICAgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFuX2FwcF9kcmF3aW5nX2l0c19vd25fdGl0bGVfYmFyX21heGltaXNlZF9vdmVyX2FfdHVja2VkX2RvY2tfb25seV93YW50c19yb29tKCkgewogICAgICAgIC8vIFZTIENvZGUgYW5kIHRoZSBsaWtlIGtlZXAgYSByZXNpemFibGUgZnJhbWUgYnV0IGhhbmcgbm90aGluZyBvdmVyCiAgICAgICAgLy8gdGhlIGVkZ2VzOiBleGFjdGx5IHRoZSBzY3JlZW4gb25jZSB0aGUgZG9jayB0dWNrcy4gQ291bnRpbmcgdGhhdCBhcwogICAgICAgIC8vIGZ1bGxzY3JlZW4gc2VudCB0aGUgZG9jayBhd2F5IGFuZCBiYWNrLCBvdmVyIGFuZCBvdmVyLgogICAgICAgIGxldCBjb2RlID0gd2luKFNDUkVFTiwgdHJ1ZSwgZmFsc2UpOwogICAgICAgIGFzc2VydF9lcSEoY292ZXIoJltjb2RlLmNsb25lKCldLCBCYXJIaWRlOjpNYXhpbWl6ZWQpLCBDb3Zlcjo6V2luZG93KTsKICAgICAgICBhc3NlcnRfZXEhKGNvdmVyKCZbY29kZV0sIEJhckhpZGU6Ok9mZiksIENvdmVyOjpDbGVhcik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV93aW5kb3dfc25hcHBlZF9vdmVyX3RoZV9kb2NrX2NvdmVyc19pdF9hbmRfb25lX2Jlc2lkZV9pdF9kb2VzX25vdCgpIHsKICAgICAgICBsZXQgbGVmdCA9IHdpbihSZWN0SSB7IGxlZnQ6IDAsIHRvcDogMCwgcmlnaHQ6IDk2MCwgYm90dG9tOiAxMDgwIH0sIGZhbHNlLCB0cnVlKTsKICAgICAgICBsZXQgcmlnaHQgPSB3aW4oUmVjdEkgeyBsZWZ0OiA5NjAsIHRvcDogMCwgcmlnaHQ6IDE5MjAsIGJvdHRvbTogMTA4MCB9LCBmYWxzZSwgdHJ1ZSk7CiAgICAgICAgYXNzZXJ0X2VxIShjb3ZlcigmW2xlZnRdLCBCYXJIaWRlOjpNYXhpbWl6ZWQpLCBDb3Zlcjo6V2luZG93KTsKICAgICAgICBhc3NlcnRfZXEhKGNvdmVyKCZbcmlnaHRdLCBCYXJIaWRlOjpNYXhpbWl6ZWQpLCBDb3Zlcjo6Q2xlYXIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfZnVsbHNjcmVlbl9hcHBfaW5fZnJvbnRfcmVtb3Zlc190aGVfZG9ja19pbl9ldmVyeV9tb2RlKCkgewogICAgICAgIGxldCBmdWxsID0gd2luKFNDUkVFTiwgZmFsc2UsIGZhbHNlKTsKICAgICAgICBsZXQgc21hbGwgPSB3aW4oUmVjdEkgeyBsZWZ0OiA0MDAsIHRvcDogMjAwLCByaWdodDogOTAwLCBib3R0b206IDYwMCB9LCBmYWxzZSwgZmFsc2UpOwogICAgICAgIGZvciBtb2RlIGluIFtCYXJIaWRlOjpPZmYsIEJhckhpZGU6Ok1heGltaXplZCwgQmFySGlkZTo6QWx3YXlzXSB7CiAgICAgICAgICAgIGFzc2VydF9lcSEoY292ZXIoJltmdWxsLmNsb25lKCksIHNtYWxsLmNsb25lKCldLCBtb2RlKSwgQ292ZXI6OkZ1bGxzY3JlZW4pOwogICAgICAgIH0KICAgICAgICAvLyBXaXRoIGFub3RoZXIgd2luZG93IGluIGZyb250IG9mIGl0LCB0aGUgcGVyc29uIGlzIHVzaW5nIHRoYXQgb25lLgogICAgICAgIGFzc2VydF9lcSEoY292ZXIoJltzbWFsbC5jbG9uZSgpLCBmdWxsLmNsb25lKCldLCBCYXJIaWRlOjpPZmYpLCBDb3Zlcjo6Q2xlYXIpOwogICAgICAgIGFzc2VydF9lcSEoY292ZXIoJltzbWFsbCwgZnVsbF0sIEJhckhpZGU6Ok1heGltaXplZCksIENvdmVyOjpXaW5kb3cpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFsd2F5c19jb3ZlcnNfYW5fZW1wdHlfc2NyZWVuKCkgewogICAgICAgIGFzc2VydF9lcSEoY292ZXIoJltdLCBCYXJIaWRlOjpBbHdheXMpLCBDb3Zlcjo6V2luZG93KTsKICAgICAgICBhc3NlcnRfZXEhKGNvdmVyKCZbXSwgQmFySGlkZTo6TWF4aW1pemVkKSwgQ292ZXI6OkNsZWFyKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX2NvdmVyZWRfZG9ja190dWNrc19jb21lc193aGVuX2NhbGxlZF9hbmRfZ29lc19vbmNlX2xlZnQoKSB7CiAgICAgICAgbGV0IGggPSBIaWRpbmc6OmRlZmF1bHQoKTsKICAgICAgICBhc3NlcnRfZXEhKGgucGxhY2UoKSwgUGxhY2U6Ok91dCk7CiAgICAgICAgbGV0IGggPSBoLnNldF9jb3ZlcihDb3Zlcjo6V2luZG93LCBmYWxzZSk7CiAgICAgICAgYXNzZXJ0X2VxISgoaC5wbGFjZSgpLCBoLndhdGNoaW5nKCkpLCAoUGxhY2U6OlR1Y2tlZCwgZmFsc2UpKTsKICAgICAgICBsZXQgaCA9IGguY2FsbCgpOwogICAgICAgIGFzc2VydF9lcSEoKGgucGxhY2UoKSwgaC53YXRjaGluZygpKSwgKFBsYWNlOjpPdXQsIHRydWUpKTsKICAgICAgICAvLyBPbmUgbG9vayBhd2F5LCBiYWNrIG9uIGl0LCB0aGVuIGF3YXkgZm9yIGdvb2QuCiAgICAgICAgbGV0IGggPSBoLmxvb2soZmFsc2UpLmxvb2sodHJ1ZSkubG9vayhmYWxzZSk7CiAgICAgICAgYXNzZXJ0X2VxIShoLnBsYWNlKCksIFBsYWNlOjpPdXQpOwogICAgICAgIGxldCBoID0gaC5sb29rKGZhbHNlKTsKICAgICAgICBhc3NlcnRfZXEhKChoLnBsYWNlKCksIGgud2F0Y2hpbmcoKSksIChQbGFjZTo6VHVja2VkLCBmYWxzZSkpOwogICAgICAgIC8vIFRoZSB3aW5kb3cgZ29lczogdGhlIGRvY2sgaXMgc2ltcGx5IG91dC4KICAgICAgICBsZXQgaCA9IGguY2FsbCgpLnNldF9jb3ZlcihDb3Zlcjo6Q2xlYXIsIGZhbHNlKTsKICAgICAgICBhc3NlcnRfZXEhKChoLnBsYWNlKCksIGgud2F0Y2hpbmcoKSksIChQbGFjZTo6T3V0LCBmYWxzZSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfZG9ja19pbl91c2Vfc3RheXNfdW50aWxfaXRfaXNfbGVmdF9hbmRfd2luZG93X2V2ZW50c19kb19ub3RfaHVycnlfaXQoKSB7CiAgICAgICAgbGV0IGggPSBIaWRpbmc6OmRlZmF1bHQoKS5zZXRfY292ZXIoQ292ZXI6OldpbmRvdywgdHJ1ZSk7CiAgICAgICAgYXNzZXJ0X2VxISgoaC5wbGFjZSgpLCBoLndhdGNoaW5nKCkpLCAoUGxhY2U6Ok91dCwgdHJ1ZSkpOwogICAgICAgIC8vIFRoZSBzYW1lIHdpbmRvdyBtb3ZpbmcgYWdhaW4gY2hhbmdlcyBub3RoaW5nLgogICAgICAgIGFzc2VydF9lcSEoaC5zZXRfY292ZXIoQ292ZXI6OldpbmRvdywgZmFsc2UpLCBoKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBub3RoaW5nX2JlaGluZF90aGVfbGlmdGVkX2Rlc2t0b3BfaGlkZXNfdGhlX2RvY2soKSB7CiAgICAgICAgbGV0IGRlc2t0b3AgPSBTZWVuIHsgY2xhc3M6ICJXb3JrZXJXIi5pbnRvKCksIC4ud2luKFNDUkVFTiwgZmFsc2UsIGZhbHNlKSB9OwogICAgICAgIGxldCBnYW1lID0gd2luKFNDUkVFTiwgZmFsc2UsIGZhbHNlKTsKICAgICAgICBhc3NlcnRfZXEhKGNvdmVyKCZbZGVza3RvcC5jbG9uZSgpLCBnYW1lLmNsb25lKCldLCBCYXJIaWRlOjpNYXhpbWl6ZWQpLCBDb3Zlcjo6Q2xlYXIpOwogICAgICAgIGFzc2VydF9lcSEoY292ZXIoJltnYW1lLCBkZXNrdG9wXSwgQmFySGlkZTo6TWF4aW1pemVkKSwgQ292ZXI6OkZ1bGxzY3JlZW4pOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfZnVsbHNjcmVlbl9hcHBfY2Fubm90X2JlX2ludGVycnVwdGVkKCkgewogICAgICAgIGxldCBoID0gSGlkaW5nOjpkZWZhdWx0KCkuc2V0X2NvdmVyKENvdmVyOjpGdWxsc2NyZWVuLCB0cnVlKTsKICAgICAgICBhc3NlcnRfZXEhKChoLnBsYWNlKCksIGguY2FsbCgpLnBsYWNlKCkpLCAoUGxhY2U6OkdvbmUsIFBsYWNlOjpHb25lKSk7CiAgICAgICAgLy8gQmFjayB0byBhIG1heGltaXNlZCB3aW5kb3c6IHR1Y2tlZCwgbm90IG91dC4KICAgICAgICBhc3NlcnRfZXEhKGguc2V0X2NvdmVyKENvdmVyOjpXaW5kb3csIGZhbHNlKS5wbGFjZSgpLCBQbGFjZTo6VHVja2VkKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBzdGFydF9vcl9zZWFyY2hfYnJpbmdzX3RoZV9kb2NrX291dF9ldmVuX292ZXJfYV9nYW1lKCkgewogICAgICAgIGZvciBjb3ZlciBpbiBbQ292ZXI6OldpbmRvdywgQ292ZXI6OkZ1bGxzY3JlZW5dIHsKICAgICAgICAgICAgbGV0IGggPSBIaWRpbmc6OmRlZmF1bHQoKS5zZXRfY292ZXIoY292ZXIsIGZhbHNlKTsKICAgICAgICAgICAgYXNzZXJ0X25lIShoLnBsYWNlKCksIFBsYWNlOjpPdXQsICJ7Y292ZXI6P30iKTsKICAgICAgICAgICAgbGV0IG9wZW4gPSBoLnNldF9wYW5lbCh0cnVlLCBmYWxzZSk7CiAgICAgICAgICAgIGFzc2VydF9lcSEob3Blbi5wbGFjZSgpLCBQbGFjZTo6T3V0LCAie2NvdmVyOj99Iik7CiAgICAgICAgICAgIC8vIFRoZSB3aW5kb3dzIGNoYW5naW5nIHVuZGVyIFN0YXJ0IGtlZXAgaXQgb3V0LgogICAgICAgICAgICBhc3NlcnRfZXEhKG9wZW4uc2V0X2NvdmVyKENvdmVyOjpXaW5kb3csIGZhbHNlKS5wbGFjZSgpLCBQbGFjZTo6T3V0LCAie2NvdmVyOj99Iik7CiAgICAgICAgICAgIC8vIENsb3NlZCB3aXRoIHRoZSBwb2ludGVyIGF3YXk6IHRoZSBkb2NrIGdvZXMgYmFjay4KICAgICAgICAgICAgYXNzZXJ0X2VxIShvcGVuLnNldF9wYW5lbChmYWxzZSwgZmFsc2UpLnBsYWNlKCksIGgucGxhY2UoKSwgIntjb3Zlcjo/fSIpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjbG9zaW5nX3N0YXJ0X3dpdGhfdGhlX3BvaW50ZXJfb25fdGhlX2RvY2tfa2VlcHNfaXRfb3V0X292ZXJfYV93aW5kb3coKSB7CiAgICAgICAgbGV0IGggPSBIaWRpbmc6OmRlZmF1bHQoKS5zZXRfY292ZXIoQ292ZXI6OldpbmRvdywgZmFsc2UpLnNldF9wYW5lbCh0cnVlLCBmYWxzZSk7CiAgICAgICAgbGV0IGNsb3NlZCA9IGguc2V0X3BhbmVsKGZhbHNlLCB0cnVlKTsKICAgICAgICBhc3NlcnRfZXEhKChjbG9zZWQucGxhY2UoKSwgY2xvc2VkLndhdGNoaW5nKCkpLCAoUGxhY2U6Ok91dCwgdHJ1ZSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9zdHJpcF9saWVzX29uX3RoZV9zY3JlZW5fZWRnZV9iZXNpZGVfdGhlX2RvY2soKSB7CiAgICAgICAgYXNzZXJ0X2VxIShzdHJpcF9yZWN0KERPQ0ssIFNDUkVFTiwgMiwgU2lkZTo6TGVmdCksIFJlY3RJIHsgcmlnaHQ6IDIsIC4uRE9DSyB9KTsKICAgICAgICAvLyBBbiBpc2xhbmQgZG9jayBmbG9hdHMgb2ZmIHRoZSBlZGdlOyBpdHMgc3RyaXAgZG9lc24ndC4KICAgICAgICBsZXQgcmlnaHQgPSBSZWN0SSB7IGxlZnQ6IDE4NjAsIHRvcDogMzEwLCByaWdodDogMTkxMCwgYm90dG9tOiA3NzAgfTsKICAgICAgICBhc3NlcnRfZXEhKHN0cmlwX3JlY3QocmlnaHQsIFNDUkVFTiwgMiwgU2lkZTo6UmlnaHQpLCBSZWN0SSB7IGxlZnQ6IDE5MTgsIHJpZ2h0OiAxOTIwLCAuLnJpZ2h0IH0pOwogICAgICAgIGxldCBib3R0b20gPSBSZWN0SSB7IGxlZnQ6IDcwMCwgdG9wOiAxMDMwLCByaWdodDogMTIwMCwgYm90dG9tOiAxMDgwIH07CiAgICAgICAgYXNzZXJ0X2VxIShzdHJpcF9yZWN0KGJvdHRvbSwgU0NSRUVOLCAyLCBTaWRlOjpCb3R0b20pLCBSZWN0SSB7IHRvcDogMTA3OCwgLi5TQ1JFRU4gfSk7CiAgICAgICAgbGV0IHRvcCA9IFJlY3RJIHsgbGVmdDogNzAwLCB0b3A6IDAsIHJpZ2h0OiAxMjAwLCBib3R0b206IDUwIH07CiAgICAgICAgYXNzZXJ0X2VxIShzdHJpcF9yZWN0KHRvcCwgU0NSRUVOLCAyLCBTaWRlOjpUb3ApLCBSZWN0SSB7IGJvdHRvbTogMiwgLi50b3AgfSk7CiAgICB9Cn0K
+//! Tucking the dock away: into its edge while a maximised window (or one
+//! snapped under it) has the screen, and altogether for a fullscreen app.
+//! Pushing the pointer against the edge brings a tucked dock back; it goes
+//! again once the pointer has left it.
+//!
+//! Window events drive it. The only timer runs while a dock is out over a
+//! window, to notice the pointer leaving.
+
+use crate::config::BarHide;
+use crate::layout::RectI;
+use crate::monitors::{is_desktop, is_fullscreen};
+
+use super::geometry::Side;
+
+/// What has a dock's screen.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Default)]
+pub enum Cover {
+    /// Nothing that minds the dock.
+    #[default]
+    Clear,
+    /// A window wants the dock's space.
+    Window,
+    /// A fullscreen app or game.
+    Fullscreen,
+}
+
+/// Where the dock is.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Default)]
+pub enum Place {
+    #[default]
+    Out,
+    /// Inside its edge, listening for the pointer there.
+    Tucked,
+    /// Not on screen at all.
+    Gone,
+}
+
+/// A window on the dock's screen.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Seen {
+    pub rect: RectI,
+    pub maximised: bool,
+    /// Snapped to a side or corner.
+    pub snapped: bool,
+    /// Has a resizable border or a title bar, even one it draws itself.
+    pub framed: bool,
+    pub class: String,
+}
+
+/// What covers a screen showing `windows` (front one first) whose dock
+/// lies on `dock`; `game` when Windows says a Direct3D game holds the
+/// screen exclusively.
+pub fn cover_of(windows: &[Seen], screen: RectI, dock: RectI, mode: BarHide, game: bool) -> Cover {
+    // A maximised window only wants room, even one that is exactly the
+    // screen (apps drawing their own title bar are, over a tucked dock);
+    // one with no frame at all that is exactly the screen is a borderless
+    // game, and so is any that covers it while Windows says a game has it.
+    let fills = |w: &Seen| is_fullscreen(w.rect, screen, &w.class) && (!w.maximised || (!w.framed && w.rect == screen) || game);
+    // What is behind the desktop can't be seen.
+    let windows = windows.split(|w| is_desktop(&w.class)).next().unwrap_or_default();
+    if windows.first().is_some_and(fills) {
+        return Cover::Fullscreen;
+    }
+    let touches = |r: RectI| r.left < dock.right && r.right > dock.left && r.top < dock.bottom && r.bottom > dock.top;
+    let wants_room = |w: &Seen| w.maximised || fills(w) || (w.snapped && touches(w.rect));
+    match mode {
+        BarHide::Always => Cover::Window,
+        BarHide::Maximized if windows.iter().any(wants_room) => Cover::Window,
+        BarHide::Maximized | BarHide::Off => Cover::Clear,
+    }
+}
+
+/// How many looks in a row must find the pointer away before the dock goes.
+const AWAY_LOOKS: u32 = 2;
+
+/// One dock's hiding.
+#[derive(Clone, Copy, PartialEq, Debug, Default)]
+pub struct Hiding {
+    cover: Cover,
+    /// Brought out over the window by the pointer.
+    called: bool,
+    away: u32,
+    /// Start or Search is open: the dock is out with it, as Windows' own
+    /// taskbar is, even over a game.
+    panel: bool,
+}
+
+impl Hiding {
+    pub fn place(&self) -> Place {
+        if self.panel {
+            return Place::Out;
+        }
+        match self.cover {
+            Cover::Clear => Place::Out,
+            Cover::Window if self.called => Place::Out,
+            Cover::Window => Place::Tucked,
+            Cover::Fullscreen => Place::Gone,
+        }
+    }
+
+    /// Whether the dock is out over a window, and so must notice the
+    /// pointer leaving.
+    pub fn watching(&self) -> bool {
+        self.cover == Cover::Window && self.called && !self.panel
+    }
+
+    /// The windows changed. A dock in use (`busy`: the pointer is on it, or
+    /// a menu of it is open) isn't pulled away from under the pointer.
+    pub fn set_cover(self, cover: Cover, busy: bool) -> Hiding {
+        if cover == self.cover {
+            return self;
+        }
+        Hiding { cover, called: cover == Cover::Window && busy, away: 0, ..self }
+    }
+
+    /// Start or Search opened or closed. Closing it with the pointer on the
+    /// dock (`busy`) leaves the dock out over a window until the pointer goes.
+    pub fn set_panel(self, open: bool, busy: bool) -> Hiding {
+        if open == self.panel {
+            return self;
+        }
+        let called = if open { self.called } else { self.cover == Cover::Window && busy };
+        Hiding { panel: open, called, away: 0, ..self }
+    }
+
+    /// The pointer pushed against the edge.
+    pub fn call(self) -> Hiding {
+        Hiding { called: self.cover == Cover::Window, away: 0, ..self }
+    }
+
+    /// A look at the pointer while the dock is out over a window.
+    pub fn look(self, busy: bool) -> Hiding {
+        let away = if busy { 0 } else { self.away + 1 };
+        Hiding { away, called: self.called && away < AWAY_LOOKS, ..self }
+    }
+}
+
+/// The strip of a tucked dock's window (physical px): `t` thick, against the
+/// screen's edge. At the bottom it is the whole edge, as with Windows' own
+/// taskbar; at the others it is only as long as the dock, as windows have
+/// their close button and tabs in the corners there.
+pub fn strip_rect(dock: RectI, screen: RectI, t: i32, side: Side) -> RectI {
+    match side {
+        Side::Left => RectI { left: screen.left, right: screen.left + t, ..dock },
+        Side::Right => RectI { left: screen.right - t, right: screen.right, ..dock },
+        Side::Top => RectI { top: screen.top, bottom: screen.top + t, ..dock },
+        Side::Bottom => RectI { top: screen.bottom - t, ..screen },
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const SCREEN: RectI = RectI { left: 0, top: 0, right: 1920, bottom: 1080 };
+    const DOCK: RectI = RectI { left: 0, top: 310, right: 50, bottom: 770 };
+
+    fn win(rect: RectI, maximised: bool, snapped: bool) -> Seen {
+        Seen { rect, maximised, snapped, framed: true, class: "App".into() }
+    }
+
+    fn cover(windows: &[Seen], mode: BarHide) -> Cover {
+        cover_of(windows, SCREEN, DOCK, mode, false)
+    }
+
+    #[test]
+    fn a_game_windows_says_holds_the_screen_removes_the_dock_even_with_a_frame() {
+        // Older games: maximised, with a frame, exactly the screen (#37).
+        let game = win(SCREEN, true, false);
+        assert_eq!(cover_of(&[game.clone()], SCREEN, DOCK, BarHide::Maximized, false), Cover::Window);
+        assert_eq!(cover_of(&[game.clone()], SCREEN, DOCK, BarHide::Maximized, true), Cover::Fullscreen);
+        assert_eq!(cover_of(&[game], SCREEN, DOCK, BarHide::Off, true), Cover::Fullscreen);
+        // A game on another screen doesn't send this one's dock away.
+        let small = win(RectI { left: 100, top: 100, right: 800, bottom: 600 }, false, false);
+        assert_eq!(cover_of(&[small], SCREEN, DOCK, BarHide::Off, true), Cover::Clear);
+    }
+
+    #[test]
+    fn a_maximised_window_covers_the_dock_even_behind_a_small_one() {
+        // Maximised windows hang a few pixels over the screen.
+        let max = win(RectI { left: -8, top: -8, right: 1928, bottom: 1088 }, true, false);
+        let small = win(RectI { left: 400, top: 200, right: 900, bottom: 600 }, false, false);
+        assert_eq!(cover(&[small.clone()], BarHide::Maximized), Cover::Clear);
+        assert_eq!(cover(&[small, max.clone()], BarHide::Maximized), Cover::Window);
+        assert_eq!(cover(&[max], BarHide::Off), Cover::Clear);
+    }
+
+    #[test]
+    fn a_borderless_game_maximised_to_exactly_the_screen_removes_the_dock_in_every_mode() {
+        // No frame at all: it is the whole screen, as a game is.
+        let game = Seen { framed: false, ..win(SCREEN, true, false) };
+        for mode in [BarHide::Off, BarHide::Maximized, BarHide::Always] {
+            assert_eq!(cover(&[game.clone()], mode), Cover::Fullscreen, "{mode:?}");
+        }
+    }
+
+    #[test]
+    fn an_app_drawing_its_own_title_bar_maximised_over_a_tucked_dock_only_wants_room() {
+        // VS Code and the like keep a resizable frame but hang nothing over
+        // the edges: exactly the screen once the dock tucks. Counting that as
+        // fullscreen sent the dock away and back, over and over.
+        let code = win(SCREEN, true, false);
+        assert_eq!(cover(&[code.clone()], BarHide::Maximized), Cover::Window);
+        assert_eq!(cover(&[code], BarHide::Off), Cover::Clear);
+    }
+
+    #[test]
+    fn a_window_snapped_over_the_dock_covers_it_and_one_beside_it_does_not() {
+        let left = win(RectI { left: 0, top: 0, right: 960, bottom: 1080 }, false, true);
+        let right = win(RectI { left: 960, top: 0, right: 1920, bottom: 1080 }, false, true);
+        assert_eq!(cover(&[left], BarHide::Maximized), Cover::Window);
+        assert_eq!(cover(&[right], BarHide::Maximized), Cover::Clear);
+    }
+
+    #[test]
+    fn a_fullscreen_app_in_front_removes_the_dock_in_every_mode() {
+        let full = win(SCREEN, false, false);
+        let small = win(RectI { left: 400, top: 200, right: 900, bottom: 600 }, false, false);
+        for mode in [BarHide::Off, BarHide::Maximized, BarHide::Always] {
+            assert_eq!(cover(&[full.clone(), small.clone()], mode), Cover::Fullscreen);
+        }
+        // With another window in front of it, the person is using that one.
+        assert_eq!(cover(&[small.clone(), full.clone()], BarHide::Off), Cover::Clear);
+        assert_eq!(cover(&[small, full], BarHide::Maximized), Cover::Window);
+    }
+
+    #[test]
+    fn always_covers_an_empty_screen() {
+        assert_eq!(cover(&[], BarHide::Always), Cover::Window);
+        assert_eq!(cover(&[], BarHide::Maximized), Cover::Clear);
+    }
+
+    #[test]
+    fn a_covered_dock_tucks_comes_when_called_and_goes_once_left() {
+        let h = Hiding::default();
+        assert_eq!(h.place(), Place::Out);
+        let h = h.set_cover(Cover::Window, false);
+        assert_eq!((h.place(), h.watching()), (Place::Tucked, false));
+        let h = h.call();
+        assert_eq!((h.place(), h.watching()), (Place::Out, true));
+        // One look away, back on it, then away for good.
+        let h = h.look(false).look(true).look(false);
+        assert_eq!(h.place(), Place::Out);
+        let h = h.look(false);
+        assert_eq!((h.place(), h.watching()), (Place::Tucked, false));
+        // The window goes: the dock is simply out.
+        let h = h.call().set_cover(Cover::Clear, false);
+        assert_eq!((h.place(), h.watching()), (Place::Out, false));
+    }
+
+    #[test]
+    fn a_dock_in_use_stays_until_it_is_left_and_window_events_do_not_hurry_it() {
+        let h = Hiding::default().set_cover(Cover::Window, true);
+        assert_eq!((h.place(), h.watching()), (Place::Out, true));
+        // The same window moving again changes nothing.
+        assert_eq!(h.set_cover(Cover::Window, false), h);
+    }
+
+    #[test]
+    fn nothing_behind_the_lifted_desktop_hides_the_dock() {
+        let desktop = Seen { class: "WorkerW".into(), ..win(SCREEN, false, false) };
+        let game = win(SCREEN, false, false);
+        assert_eq!(cover(&[desktop.clone(), game.clone()], BarHide::Maximized), Cover::Clear);
+        assert_eq!(cover(&[game, desktop], BarHide::Maximized), Cover::Fullscreen);
+    }
+
+    #[test]
+    fn a_fullscreen_app_cannot_be_interrupted() {
+        let h = Hiding::default().set_cover(Cover::Fullscreen, true);
+        assert_eq!((h.place(), h.call().place()), (Place::Gone, Place::Gone));
+        // Back to a maximised window: tucked, not out.
+        assert_eq!(h.set_cover(Cover::Window, false).place(), Place::Tucked);
+    }
+
+    #[test]
+    fn start_or_search_brings_the_dock_out_even_over_a_game() {
+        for cover in [Cover::Window, Cover::Fullscreen] {
+            let h = Hiding::default().set_cover(cover, false);
+            assert_ne!(h.place(), Place::Out, "{cover:?}");
+            let open = h.set_panel(true, false);
+            assert_eq!(open.place(), Place::Out, "{cover:?}");
+            // The windows changing under Start keep it out.
+            assert_eq!(open.set_cover(Cover::Window, false).place(), Place::Out, "{cover:?}");
+            // Closed with the pointer away: the dock goes back.
+            assert_eq!(open.set_panel(false, false).place(), h.place(), "{cover:?}");
+        }
+    }
+
+    #[test]
+    fn closing_start_with_the_pointer_on_the_dock_keeps_it_out_over_a_window() {
+        let h = Hiding::default().set_cover(Cover::Window, false).set_panel(true, false);
+        let closed = h.set_panel(false, true);
+        assert_eq!((closed.place(), closed.watching()), (Place::Out, true));
+    }
+
+    #[test]
+    fn the_strip_lies_on_the_screen_edge_beside_the_dock() {
+        assert_eq!(strip_rect(DOCK, SCREEN, 2, Side::Left), RectI { right: 2, ..DOCK });
+        // An island dock floats off the edge; its strip doesn't.
+        let right = RectI { left: 1860, top: 310, right: 1910, bottom: 770 };
+        assert_eq!(strip_rect(right, SCREEN, 2, Side::Right), RectI { left: 1918, right: 1920, ..right });
+        let bottom = RectI { left: 700, top: 1030, right: 1200, bottom: 1080 };
+        assert_eq!(strip_rect(bottom, SCREEN, 2, Side::Bottom), RectI { top: 1078, ..SCREEN });
+        let top = RectI { left: 700, top: 0, right: 1200, bottom: 50 };
+        assert_eq!(strip_rect(top, SCREEN, 2, Side::Top), RectI { bottom: 2, ..top });
+    }
+}

@@ -1,1 +1,413 @@
-Ly8hIFRoZSBTZXR0aW5ncyB3aW5kb3cncyBjb250cm9scyBpbiBXaW5kb3dzIDExJ3Mgb3duIHN0eWxlIChXaW5VSSAzKToKLy8hIHNldHRpbmdzIGNhcmRzLCB0b2dnbGUgc3dpdGNoZXMsIHNlZ21lbnRlZCBjaG9pY2VzLCBzbGlkZXJzLCBidXR0b25zIGFuZAovLyEgdGhlIHNpZGViYXIncyBpY29uIHRpbGVzLiBFYWNoIG9uZSBsaWdodHMgdXAgdW5kZXIgdGhlIHBvaW50ZXIgYW5kIGRpbXMgYQovLyEgbGl0dGxlIHdoaWxlIHByZXNzZWQuCgp1c2UgY3JhdGU6OmNvbmZpZzo6UmdiYTsKdXNlIGNyYXRlOjpsYXlvdXQ6OlJlY3RGOwp1c2UgY3JhdGU6OnVpOjpwYWludGVyOjp7QWxpZ24sIFBhaW50ZXIsIFRleHRTdHlsZX07CgpwdWIgY29uc3QgV0hJVEU6IFJnYmEgPSBSZ2JhKDB4RkYsIDB4RkYsIDB4RkYsIDB4RkYpOwoKLy8vIFdoaXRlIGF0IGBhYDogb24gZGFyayBnbGFzcywgdGhlIGhpZ2hlciB0aGUgYnJpZ2h0ZXIuCnB1YiBmbiBmYWludChhOiB1OCkgLT4gUmdiYSB7CiAgICBSZ2JhKDB4RkYsIDB4RkYsIDB4RkYsIGEpCn0KCi8vLyBIb3cgYSBjb250cm9sIGxvb2tzOiBhcyBpdCBpcywgdW5kZXIgdGhlIHBvaW50ZXIsIG9yIHByZXNzZWQuCiNbZGVyaXZlKENsb25lLCBDb3B5LCBQYXJ0aWFsRXEsIEVxLCBEZWJ1ZywgRGVmYXVsdCldCnB1YiBlbnVtIExvb2sgewogICAgI1tkZWZhdWx0XQogICAgSWRsZSwKICAgIEhvdmVyLAogICAgUHJlc3NlZCwKfQoKLy8vIFdoZXJlIHRoZSBtb3VzZSBpcywgYW5kIHdoZXRoZXIgaXRzIGJ1dHRvbiBpcyBkb3duLgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBEZWJ1ZywgRGVmYXVsdCldCnB1YiBzdHJ1Y3QgUG9pbnRlciB7CiAgICBwdWIgYXQ6IE9wdGlvbjwoZjMyLCBmMzIpPiwKICAgIHB1YiBkb3duOiBib29sLAp9CgppbXBsIFBvaW50ZXIgewogICAgLy8vIEhvdyBzb21ldGhpbmcgYXQgYHJgIGxvb2tzIHdpdGggdGhlIHBvaW50ZXIgd2hlcmUgaXQgaXMuCiAgICBwdWIgZm4gbG9vaygmc2VsZiwgcjogUmVjdEYpIC0+IExvb2sgewogICAgICAgIG1hdGNoIHNlbGYuYXQgewogICAgICAgICAgICBTb21lKCh4LCB5KSkgaWYgeCA+PSByLnggJiYgeCA8PSByLnggKyByLncgJiYgeSA+PSByLnkgJiYgeSA8PSByLnkgKyByLmggPT4gewogICAgICAgICAgICAgICAgaWYgc2VsZi5kb3duIHsgTG9vazo6UHJlc3NlZCB9IGVsc2UgeyBMb29rOjpIb3ZlciB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgXyA9PiBMb29rOjpJZGxlLAogICAgICAgIH0KICAgIH0KfQoKLy8vIENvcm5lcnM6IGNhcmRzLCB0aGUgY29udHJvbHMgaW4gdGhlbSwgYW5kIHRoZSBwYXJ0cyBvZiB0aG9zZSBjb250cm9scwovLy8gKFdpbmRvd3MnIG93bjogNCBweCBmb3IgY29udHJvbHMsIGEgbGl0dGxlIG1vcmUgZm9yIGNhcmRzKS4KcHViIGNvbnN0IFJfQ0FSRDogZjMyID0gNi4wOwpwdWIgY29uc3QgUl9DT05UUk9MOiBmMzIgPSA0LjA7CnB1YiBjb25zdCBSX0lOTkVSOiBmMzIgPSAzLjA7Ci8vLyBGcm9tIGEgY2FyZCdzIGVkZ2UgdG8gd2hhdCBpcyBpbiBpdC4KcHViIGNvbnN0IElOU0VUOiBmMzIgPSAxOC4wOwoKLy8vIEEgY2FyZCdzIGxheWVyIG92ZXIgdGhlIHdpbmRvdywgYW5kIGl0cyBmaW5lIGRhcmtlciBlZGdlLgpjb25zdCBDQVJEX0ZJTEw6IFJnYmEgPSBSZ2JhKDB4RkYsIDB4RkYsIDB4RkYsIDB4MEQpOwpjb25zdCBDQVJEX0VER0U6IFJnYmEgPSBSZ2JhKDAsIDAsIDAsIDB4MzgpOwovLy8gVGhlIGtub2Igb2YgYSBzd2l0Y2ggdGhhdCBpcyBvbjogdGV4dCBvbiB0aGUgYWNjZW50IGNvbG91ci4KY29uc3QgSU5LOiBSZ2JhID0gUmdiYSgwLCAwLCAwLCAweEZGKTsKLy8vIEEgc2xpZGVyJ3MgdGh1bWIuCmNvbnN0IFRIVU1COiBSZ2JhID0gUmdiYSgweDQ1LCAweDQ1LCAweDQ1LCAweEZGKTsKCi8vLyBXaGl0ZSBhdCBgYWAsIGJyaWdodGVyIHVuZGVyIHRoZSBwb2ludGVyIGFuZCBhIGxpdHRsZSBsZXNzIHNvIHdoaWxlIHByZXNzZWQuCnB1YiBmbiBsaXQoYTogdTgsIGxvb2s6IExvb2spIC0+IFJnYmEgewogICAgZmFpbnQobWF0Y2ggbG9vayB7CiAgICAgICAgTG9vazo6SWRsZSA9PiBhLAogICAgICAgIExvb2s6OkhvdmVyID0+IGEuc2F0dXJhdGluZ19hZGQoMHgwQSksCiAgICAgICAgTG9vazo6UHJlc3NlZCA9PiBhLnNhdHVyYXRpbmdfYWRkKDB4MDQpLAogICAgfSkKfQoKLy8vIEEgc2V0dGluZ3MgY2FyZDogYSBsaWdodGVyIGxheWVyIG92ZXIgdGhlIHdpbmRvdyB3aXRoIGEgZmluZSBkYXJrZXIgZWRnZS4KcHViIGZuIGNhcmQocDogJm11dCBQYWludGVyLCByOiBSZWN0RikgewogICAgcC5yb3VuZF9yZWN0KHIsIFJfQ0FSRCwgQ0FSRF9GSUxMKTsKICAgIHAucm91bmRfcmVjdF9zdHJva2UociwgUl9DQVJELCAxLjAsIENBUkRfRURHRSk7Cn0KCi8vLyBBIGNhcmQgdW5kZXIgdGhlIHBvaW50ZXIsIG92ZXIgaXRzIHVzdWFsIGxheWVyLiBQcmVzc2VkIGxvb2tzIHRoZSBzYW1lOgovLy8gYSB3aG9sZSBjYXJkIGNoYW5naW5nIHNoYWRlIHVuZGVyIGEgY2xpY2sgcmVhZHMgYXMgYSBibGluazsgdGhlIHN3aXRjaAovLy8gb24gaXQgc2hvd3MgdGhlIHByZXNzIGluc3RlYWQuCnB1YiBmbiBjYXJkX2xpdChwOiAmbXV0IFBhaW50ZXIsIHI6IFJlY3RGLCBsb29rOiBMb29rKSB7CiAgICBpZiBsb29rICE9IExvb2s6OklkbGUgewogICAgICAgIHAucm91bmRfcmVjdChyLCBSX0NBUkQsIGZhaW50KDB4MDYpKTsKICAgIH0KfQoKLy8vIEEgdGhpbiBsaW5lIGJldHdlZW4gdGhlIHJvd3Mgb2YgYSBjYXJkLgpwdWIgZm4gaGFpcmxpbmUocDogJm11dCBQYWludGVyLCB4OiBmMzIsIHk6IGYzMiwgdzogZjMyKSB7CiAgICBwLnJvdW5kX3JlY3QoUmVjdEYgeyB4LCB5LCB3LCBoOiAxLjAgfSwgMC4wLCBmYWludCgweDEwKSk7Cn0KCi8vLyBBIHBhZ2UncyBpY29uOiBpdHMgZ2x5cGggaW4gd2hpdGUgb24gaXRzIG93biBjb2xvdXIuCnB1YiBmbiB0aWxlKHA6ICZtdXQgUGFpbnRlciwgcjogUmVjdEYsIGNvbG91cjogUmdiYSwgZ2x5cGg6IGNoYXIpIHsKICAgIGxldCByYWRpdXMgPSByLmggKiAwLjM7CiAgICBwLnJvdW5kX3JlY3QociwgcmFkaXVzLCBjb2xvdXIpOwogICAgcC5zaGVlbihyLCByYWRpdXMsIFdISVRFLCAweDQwKTsKICAgIHAuaWNvbihnbHlwaCwgciwgci5oICogMC41NCwgV0hJVEUpOwp9CgpwdWIgY29uc3QgU1dJVENIX1c6IGYzMiA9IDQwLjA7CmNvbnN0IFNXSVRDSF9IOiBmMzIgPSAyMC4wOwoKLy8vIEFuIG9uL29mZiBzd2l0Y2ggd2l0aCBpdHMgcmlnaHQgZWRnZSBhdCBgcmlnaHRgOyByZXR1cm5zIGl0cyByZWN0LgpwdWIgZm4gc3dpdGNoKHA6ICZtdXQgUGFpbnRlciwgcmlnaHQ6IGYzMiwgY3k6IGYzMiwgb246IGJvb2wpIC0+IFJlY3RGIHsKICAgIHN3aXRjaF9hcyhwLCByaWdodCwgY3ksIG9uLCBMb29rOjpJZGxlKQp9CgovLy8gSG93IGxvbmcgYSBmbGlwcGVkIHN3aXRjaCB0YWtlcyB0byBzbGlkZSBhY3Jvc3MuCnB1YiBjb25zdCBTV0lUQ0hfTVM6IHU2NCA9IDE4MDsKCi8vLyBIb3cgZmFyIGEgc3dpdGNoIGZsaXBwZWQgYG1zYCBhZ28gaGFzIHNsaWQgdG93YXJkIGl0cyBuZXcgc2lkZSwgZnJvbSAwCi8vLyB0byAxOiBmYXN0IGF0IGZpcnN0LCBlYXNpbmcgaW50byBwbGFjZS4KcHViIGZuIHNsaWRlKG1zOiB1NjQpIC0+IGYzMiB7CiAgICBsZXQgdCA9IChtcyBhcyBmMzIgLyBTV0lUQ0hfTVMgYXMgZjMyKS5taW4oMS4wKTsKICAgIDEuMCAtICgxLjAgLSB0KS5wb3dpKDMpCn0KCi8vLyBgYWAgdG8gYGJgLCBgdGAgb2YgdGhlIHdheS4KZm4gbWlkKGE6IGYzMiwgYjogZjMyLCB0OiBmMzIpIC0+IGYzMiB7CiAgICBhICsgKGIgLSBhKSAqIHQKfQoKLy8vIGBhYCB0byBgYmAsIGB0YCBvZiB0aGUgd2F5LCBjaGFubmVsIGJ5IGNoYW5uZWwuCmZuIGJsZW5kKGE6IFJnYmEsIGI6IFJnYmEsIHQ6IGYzMikgLT4gUmdiYSB7CiAgICBsZXQgYyA9IHx4OiB1OCwgeTogdTh8IG1pZCh4IGFzIGYzMiwgeSBhcyBmMzIsIHQpLnJvdW5kKCkgYXMgdTg7CiAgICBSZ2JhKGMoYS4wLCBiLjApLCBjKGEuMSwgYi4xKSwgYyhhLjIsIGIuMiksIGMoYS4zLCBiLjMpKQp9CgovLy8gYGNgIHdpdGggaXRzIGFscGhhIHNjYWxlZCBieSBgdGAuCmZuIGZhZGUoYzogUmdiYSwgdDogZjMyKSAtPiBSZ2JhIHsKICAgIFJnYmEoYy4wLCBjLjEsIGMuMiwgKGMuMyBhcyBmMzIgKiB0KS5yb3VuZCgpIGFzIHU4KQp9CgovLy8gVGhlIHNhbWUsIGxvb2tpbmcgYXMgYGxvb2tgIHNheXMuCnB1YiBmbiBzd2l0Y2hfYXMocDogJm11dCBQYWludGVyLCByaWdodDogZjMyLCBjeTogZjMyLCBvbjogYm9vbCwgbG9vazogTG9vaykgLT4gUmVjdEYgewogICAgc3dpdGNoX2F0KHAsIHJpZ2h0LCBjeSwgaWYgb24geyAxLjAgfSBlbHNlIHsgMC4wIH0sIGxvb2spCn0KCi8vLyBBIHN3aXRjaCBgb25gIG9mIHRoZSB3YXkgZnJvbSBvZmYgKDApIHRvIG9uICgxKSwgZm9yIHRoZSBzbGlkZSBiZXR3ZWVuOgovLy8gV2luZG93cycgdG9nZ2xlIHN3aXRjaCwgYW4gb3V0bGluZWQgdHJhY2sgdGhhdCBmaWxscyB3aXRoIHRoZSBhY2NlbnQuCnB1YiBmbiBzd2l0Y2hfYXQocDogJm11dCBQYWludGVyLCByaWdodDogZjMyLCBjeTogZjMyLCBvbjogZjMyLCBsb29rOiBMb29rKSAtPiBSZWN0RiB7CiAgICBsZXQgb24gPSBvbi5jbGFtcCgwLjAsIDEuMCk7CiAgICBsZXQgdCA9IFJlY3RGIHsgeDogcmlnaHQgLSBTV0lUQ0hfVywgeTogY3kgLSBTV0lUQ0hfSCAvIDIuMCwgdzogU1dJVENIX1csIGg6IFNXSVRDSF9IIH07CiAgICBsZXQgciA9IFNXSVRDSF9IIC8gMi4wOwogICAgLy8gVGhlIG9mZiB0cmFjayBmYWRlcyBvdXQgYXMgdGhlIGFjY2VudCBmYWRlcyBpbi4KICAgIGlmIG9uIDwgMS4wIHsKICAgICAgICBsZXQgZmlsbCA9IG1hdGNoIGxvb2sgewogICAgICAgICAgICBMb29rOjpJZGxlID0+IDB4MDYsCiAgICAgICAgICAgIExvb2s6OkhvdmVyID0+IDB4MEYsCiAgICAgICAgICAgIExvb2s6OlByZXNzZWQgPT4gMHgwQSwKICAgICAgICB9OwogICAgICAgIHAucm91bmRfcmVjdCh0LCByLCBmYWRlKGZhaW50KGZpbGwpLCAxLjAgLSBvbikpOwogICAgICAgIHAucm91bmRfcmVjdF9zdHJva2UodCwgciwgMS4wLCBmYWRlKGZhaW50KGlmIGxvb2sgPT0gTG9vazo6SWRsZSB7IDB4OUUgfSBlbHNlIHsgMHhDNSB9KSwgMS4wIC0gb24pKTsKICAgIH0KICAgIGlmIG9uID4gMC4wIHsKICAgICAgICBsZXQgYWNjZW50ID0gcC50aGVtZS5hY2NlbnQ7CiAgICAgICAgbGV0IGZpbGwgPSBtYXRjaCBsb29rIHsKICAgICAgICAgICAgTG9vazo6SWRsZSA9PiBhY2NlbnQsCiAgICAgICAgICAgIExvb2s6OkhvdmVyID0+IGJsZW5kKGFjY2VudCwgV0hJVEUsIDAuMSksCiAgICAgICAgICAgIExvb2s6OlByZXNzZWQgPT4gYmxlbmQoYWNjZW50LCBSZ2JhKDAsIDAsIDAsIDB4RkYpLCAwLjIpLAogICAgICAgIH07CiAgICAgICAgcC5yb3VuZF9yZWN0KHQsIHIsIGZhZGUoZmlsbCwgb24pKTsKICAgIH0KICAgIGxldCAoaywga3IpID0ga25vYih0LCBvbiwgbG9vayk7CiAgICBsZXQgb2ZmID0gZmFpbnQoaWYgbG9vayA9PSBMb29rOjpJZGxlIHsgMHhDNSB9IGVsc2UgeyAweEU2IH0pOwogICAgcC5yb3VuZF9yZWN0KGssIGtyLCBibGVuZChvZmYsIElOSywgb24pKTsKICAgIHQKfQoKLy8vIFRoZSB3b3JkcyBiZXNpZGUgYSBzd2l0Y2gsICJPbiIgb3IgIk9mZiIsIGFzIFdpbmRvd3MnIFNldHRpbmdzIHNob3dzIHRoZW0uCi8vLyBUaGV5IGdldCB0aGUgd2lkdGggdGhleSBuZWVkOiAiRGVzYWN0aXZhZG8iIGlzIHdpZGVyIHRoYW4gYSBmaXhlZCA2MC4KcHViIGZuIHN3aXRjaF93b3JkcyhwOiAmbXV0IFBhaW50ZXIsIHJpZ2h0OiBmMzIsIGN5OiBmMzIsIHdvcmRzOiAmc3RyKSB7CiAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiAxNC4wLCBjb2xvcjogV0hJVEUsIGFsaWduOiBBbGlnbjo6UmlnaHQsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIGxldCB3ID0gcC50ZXh0X3dpZHRoKHdvcmRzLCAmc3QpLmNlaWwoKSArIDEuMDsKICAgIHAudGV4dCh3b3JkcywgUmVjdEYgeyB4OiByaWdodCAtIFNXSVRDSF9XIC0gU1dJVENIX1dPUkRTX0dBUCAtIHcsIHk6IGN5IC0gMTAuMCwgdywgaDogMjAuMCB9LCAmc3QpOwp9CgovLy8gQmV0d2VlbiBhIHN3aXRjaCBhbmQgaXRzIHdvcmRzLgpwdWIgY29uc3QgU1dJVENIX1dPUkRTX0dBUDogZjMyID0gMTIuMDsKCi8vLyBBIHN3aXRjaCdzIGtub2Igb24gYHRyYWNrYCwgYG9uYCBvZiB0aGUgd2F5IGFjcm9zcywgYW5kIGl0cyByYWRpdXM6IHRoZQovLy8gc2FtZSBzaXplIGF0IGVpdGhlciBlbmQsIGEgbGl0dGxlIGJpZ2dlciB1bmRlciB0aGUgcG9pbnRlciwgc3RyZXRjaGluZwovLy8gdG93YXJkIHRoZSBtaWRkbGUgd2hpbGUgcHJlc3NlZC4KZm4ga25vYih0cmFjazogUmVjdEYsIG9uOiBmMzIsIGxvb2s6IExvb2spIC0+IChSZWN0RiwgZjMyKSB7CiAgICBsZXQgciA9IHRyYWNrLmggLyAyLjA7CiAgICBsZXQga3IgPSBpZiBsb29rID09IExvb2s6OklkbGUgeyA2LjAgfSBlbHNlIHsgNy4wIH07CiAgICBsZXQgc3RyZXRjaCA9IGlmIGxvb2sgPT0gTG9vazo6UHJlc3NlZCB7IDMuMCB9IGVsc2UgeyAwLjAgfTsKICAgIGxldCBsZWZ0ID0gdHJhY2sueCArIHIgLSBrcjsKICAgIGxldCByaWdodCA9IHRyYWNrLnggKyB0cmFjay53IC0gciAtIGtyIC0gc3RyZXRjaDsKICAgIGxldCBjeSA9IHRyYWNrLnkgKyByOwogICAgKFJlY3RGIHsgeDogbWlkKGxlZnQsIHJpZ2h0LCBvbiksIHk6IGN5IC0ga3IsIHc6IDIuMCAqIGtyICsgc3RyZXRjaCwgaDogMi4wICoga3IgfSwga3IpCn0KCmNvbnN0IFNFR19IOiBmMzIgPSAzNC4wOwovLy8gQmV0d2VlbiB0aGUgY29udHJvbCdzIGVkZ2UgYW5kIGl0cyBzZWdtZW50cy4KY29uc3QgU0VHX1BBRDogZjMyID0gMy4wOwovLy8gUm9vbSBvbiBlYWNoIHNpZGUgb2YgYSBzZWdtZW50J3Mgd29yZHMuCmNvbnN0IFNFR19ST09NOiBmMzIgPSAxNC4wOwoKZm4gc2VnX3N0eWxlKG9uOiBib29sKSAtPiBUZXh0U3R5bGUgewogICAgVGV4dFN0eWxlIHsgc2l6ZTogMTMuMCwgd2VpZ2h0OiBpZiBvbiB7IDYwMCB9IGVsc2UgeyA0MDAgfSwgY29sb3I6IGlmIG9uIHsgV0hJVEUgfSBlbHNlIHsgZmFpbnQoMHhDOCkgfSwgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfQp9CgpmbiBzZWdtZW50X3dpZHRocyhwOiAmUGFpbnRlciwgbGFiZWxzOiAmWyZzdHJdKSAtPiBWZWM8ZjMyPiB7CiAgICAvLyBNZWFzdXJlZCBpbiBib2xkLCBzbyBhIHNlZ21lbnQgZG9lc24ndCBjaGFuZ2Ugc2l6ZSB3aGVuIGNob3Nlbi4KICAgIGxhYmVscy5pdGVyKCkubWFwKHxsfCBwLnRleHRfd2lkdGgobCwgJnNlZ19zdHlsZSh0cnVlKSkuY2VpbCgpICsgMi4wICogU0VHX1JPT00pLmNvbGxlY3QoKQp9CgovLy8gSG93IHdpZGUgYHNlZ21lbnRzYCBkcmF3cyB0aGVzZS4KcHViIGZuIHNlZ21lbnRzX3dpZHRoKHA6ICZQYWludGVyLCBsYWJlbHM6ICZbJnN0cl0pIC0+IGYzMiB7CiAgICBzZWdtZW50X3dpZHRocyhwLCBsYWJlbHMpLml0ZXIoKS5zdW06OjxmMzI+KCkgKyAyLjAgKiBTRUdfUEFECn0KCi8vLyBBIHNlZ21lbnRlZCBjb250cm9sIGZyb20gYHhgLCBjZW50cmVkIG9uIGBjeWAsIHdpdGggYGNob3NlbmAgcmFpc2VkOwovLy8gcmV0dXJucyB3aGVyZSBlYWNoIHNlZ21lbnQgaXMuCnB1YiBmbiBzZWdtZW50cyhwOiAmbXV0IFBhaW50ZXIsIHB0cjogJlBvaW50ZXIsIHg6IGYzMiwgY3k6IGYzMiwgbGFiZWxzOiAmWyZzdHJdLCBjaG9zZW46IE9wdGlvbjx1c2l6ZT4pIC0+IFZlYzxSZWN0Rj4gewogICAgbGV0IHdpZHRocyA9IHNlZ21lbnRfd2lkdGhzKHAsIGxhYmVscyk7CiAgICBsZXQgYmcgPSBSZWN0RiB7IHgsIHk6IGN5IC0gU0VHX0ggLyAyLjAsIHc6IHdpZHRocy5pdGVyKCkuc3VtOjo8ZjMyPigpICsgMi4wICogU0VHX1BBRCwgaDogU0VHX0ggfTsKICAgIHAucm91bmRfcmVjdChiZywgUl9DT05UUk9MLCBmYWludCgweDBCKSk7CiAgICBwLnJvdW5kX3JlY3Rfc3Ryb2tlKGJnLCBSX0NPTlRST0wsIDEuMCwgZmFpbnQoMHgxMikpOwogICAgbGV0IG11dCBzeCA9IGJnLnggKyBTRUdfUEFEOwogICAgbGV0IG11dCBvdXQgPSBWZWM6OndpdGhfY2FwYWNpdHkobGFiZWxzLmxlbigpKTsKICAgIGZvciAoaSwgKGxhYmVsLCB3KSkgaW4gbGFiZWxzLml0ZXIoKS56aXAod2lkdGhzKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgbGV0IHMgPSBSZWN0RiB7IHg6IHN4LCB5OiBiZy55ICsgU0VHX1BBRCwgdywgaDogU0VHX0ggLSAyLjAgKiBTRUdfUEFEIH07CiAgICAgICAgbGV0IG9uID0gY2hvc2VuID09IFNvbWUoaSk7CiAgICAgICAgbGV0IGxvb2sgPSBwdHIubG9vayhzKTsKICAgICAgICBpZiBvbiB7CiAgICAgICAgICAgIHJhaXNlZChwLCBzLCBsb29rKTsKICAgICAgICB9IGVsc2UgaWYgbG9vayAhPSBMb29rOjpJZGxlIHsKICAgICAgICAgICAgcC5yb3VuZF9yZWN0KHMsIFJfSU5ORVIsIGxpdCgweDAwLCBsb29rKSk7CiAgICAgICAgfQogICAgICAgIC8vIEEgbGl0dGxlIGFib3ZlIHRoZSBtaWRkbGUsIHNvIHRoZSBjaG9zZW4gb25lJ3MgYmFyIGNsZWFycyBpdHMgd29yZHMuCiAgICAgICAgcC50ZXh0KGxhYmVsLCBSZWN0RiB7IHk6IHMueSAtIFNFR19MSUZULCAuLnMgfSwgJnNlZ19zdHlsZShvbikpOwogICAgICAgIG91dC5wdXNoKHMpOwogICAgICAgIHN4ICs9IHc7CiAgICB9CiAgICBvdXQKfQoKLy8vIEEgY2hvc2VuIHNlZ21lbnQ6IGEgbGlnaHRlciBsYXllciB3aXRoIGEgc2hvcnQgYWNjZW50IGJhciB1bmRlciBpdHMKLy8vIHdvcmRzLCBsaWtlIFdpbmRvd3MnIHNlbGVjdG9yIGJhci4KZm4gcmFpc2VkKHA6ICZtdXQgUGFpbnRlciwgczogUmVjdEYsIGxvb2s6IExvb2spIHsKICAgIGxldCBmaWxsID0gbWF0Y2ggbG9vayB7CiAgICAgICAgTG9vazo6SWRsZSA9PiAweDEyLAogICAgICAgIExvb2s6OkhvdmVyID0+IDB4MTgsCiAgICAgICAgTG9vazo6UHJlc3NlZCA9PiAweDBDLAogICAgfTsKICAgIHAucm91bmRfcmVjdChzLCBSX0lOTkVSLCBmYWludChmaWxsKSk7CiAgICBsZXQgYmFyID0gUmVjdEYgeyB4OiBzLnggKyAocy53IC0gU0VHX0JBUl9XKSAvIDIuMCwgeTogcy55ICsgcy5oIC0gU0VHX0JBUl9IIC0gMS4wLCB3OiBTRUdfQkFSX1csIGg6IFNFR19CQVJfSCB9OwogICAgcC5yb3VuZF9yZWN0KGJhciwgU0VHX0JBUl9IIC8gMi4wLCBwLnRoZW1lLmFjY2VudCk7Cn0KCi8vLyBUaGUgYWNjZW50IGJhciB1bmRlciBhIGNob3NlbiBzZWdtZW50Lgpjb25zdCBTRUdfQkFSX1c6IGYzMiA9IDE2LjA7CmNvbnN0IFNFR19CQVJfSDogZjMyID0gMy4wOwovLy8gSG93IGZhciBhIHNlZ21lbnQncyB3b3JkcyBzaXQgYWJvdmUgaXRzIG1pZGRsZS4KY29uc3QgU0VHX0xJRlQ6IGYzMiA9IDIuMDsKCi8vLyBSYWRpdXMgb2YgYSBzbGlkZXIncyB0aHVtYiwgYW5kIG9mIHRoZSBkb3QgaW4gaXQuCmNvbnN0IFRIVU1CX1I6IGYzMiA9IDEwLjA7CgovLy8gQSBzbGlkZXIgYWxvbmcgYHRyYWNrYCBhdCBgZnJhY2AgKDAuLj0xKS4KcHViIGZuIHNsaWRlcihwOiAmbXV0IFBhaW50ZXIsIHRyYWNrOiBSZWN0RiwgZnJhYzogZjMyLCBsb29rOiBMb29rKSB7CiAgICBsZXQgYWNjZW50ID0gcC50aGVtZS5hY2NlbnQ7CiAgICBsZXQgY3kgPSB0cmFjay55ICsgdHJhY2suaCAvIDIuMDsKICAgIGxldCBiYXIgPSBSZWN0RiB7IHg6IHRyYWNrLngsIHk6IGN5IC0gMi4wLCB3OiB0cmFjay53LCBoOiA0LjAgfTsKICAgIHAucm91bmRfcmVjdChiYXIsIDIuMCwgZmFpbnQoMHg2MCkpOwogICAgbGV0IHggPSB0cmFjay54ICsgdHJhY2sudyAqIGZyYWMuY2xhbXAoMC4wLCAxLjApOwogICAgcC5yb3VuZF9yZWN0KFJlY3RGIHsgdzogKHggLSB0cmFjay54KS5tYXgoNC4wKSwgLi5iYXIgfSwgMi4wLCBhY2NlbnQpOwogICAgcC5jaXJjbGUoeCwgY3ksIFRIVU1CX1IsIFRIVU1CKTsKICAgIGxldCByaW5nID0gUmVjdEYgeyB4OiB4IC0gVEhVTUJfUiwgeTogY3kgLSBUSFVNQl9SLCB3OiAyLjAgKiBUSFVNQl9SLCBoOiAyLjAgKiBUSFVNQl9SIH07CiAgICBwLnJvdW5kX3JlY3Rfc3Ryb2tlKHJpbmcsIFRIVU1CX1IsIDEuMCwgZmFpbnQoMHgxNCkpOwogICAgbGV0IGRvdCA9IG1hdGNoIGxvb2sgewogICAgICAgIExvb2s6OklkbGUgPT4gNS4wLAogICAgICAgIExvb2s6OkhvdmVyID0+IDYuMCwKICAgICAgICBMb29rOjpQcmVzc2VkID0+IDQuMCwKICAgIH07CiAgICBwLmNpcmNsZSh4LCBjeSwgZG90LCBhY2NlbnQpOwp9Cgpjb25zdCBCVVRUT05fSDogZjMyID0gMzAuMDsKLy8vIFJvb20gb24gZWFjaCBzaWRlIG9mIGEgYnV0dG9uJ3Mgd29yZHMuCmNvbnN0IEJVVFRPTl9ST09NOiBmMzIgPSAxNi4wOwoKLy8vIEEgYnV0dG9uIGF0IChgeGAsIGB5YCk7IHJldHVybnMgd2hlcmUgaXQgaXMuCnB1YiBmbiBidXR0b24ocDogJm11dCBQYWludGVyLCBwdHI6ICZQb2ludGVyLCB4OiBmMzIsIHk6IGYzMiwgbGFiZWw6ICZzdHIpIC0+IFJlY3RGIHsKICAgIGxldCBzdCA9IFRleHRTdHlsZSB7IHNpemU6IDEzLjAsIGNvbG9yOiBXSElURSwgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIGxldCBiID0gUmVjdEYgeyB4LCB5LCB3OiBwLnRleHRfd2lkdGgobGFiZWwsICZzdCkuY2VpbCgpICsgMi4wICogQlVUVE9OX1JPT00sIGg6IEJVVFRPTl9IIH07CiAgICBsZXQgbG9vayA9IHB0ci5sb29rKGIpOwogICAgbGV0IGZpbGwgPSBtYXRjaCBsb29rIHsKICAgICAgICBMb29rOjpJZGxlID0+IDB4MEYsCiAgICAgICAgTG9vazo6SG92ZXIgPT4gMHgxNSwKICAgICAgICBMb29rOjpQcmVzc2VkID0+IDB4MDgsCiAgICB9OwogICAgcC5yb3VuZF9yZWN0KGIsIFJfQ09OVFJPTCwgZmFpbnQoZmlsbCkpOwogICAgcC5yb3VuZF9yZWN0X3N0cm9rZShiLCBSX0NPTlRST0wsIDEuMCwgZmFpbnQoMHgxMikpOwogICAgbGV0IHdvcmRzID0gaWYgbG9vayA9PSBMb29rOjpQcmVzc2VkIHsgVGV4dFN0eWxlIHsgY29sb3I6IGZhaW50KDB4QzgpLCAuLnN0IH0gfSBlbHNlIHsgc3QgfTsKICAgIHAudGV4dChsYWJlbCwgYiwgJndvcmRzKTsKICAgIGIKfQoKLy8vIFRoZSBjb2xvdXIgb2YgdGhlIHVzZXIncyBvd24gZW50cmllcywgc28gdGhleSBzdGFuZCBhcGFydCBmcm9tIHRoZQovLy8gYnVpbHQtaW4gb25lcyBpbiB0aGUgYWNjZW50IGNvbG91ci4KcHViIGNvbnN0IE9XTjogUmdiYSA9IFJnYmEoMHg4QSwgMHg2QywgMHhGMCwgMHhGRik7CgovLy8gQSBjaG9pY2UgYW1vbmcgbWFueSwgYXMgYSBjaGlwIG9mIGEgZ3JpZDogYG5hbWVgLCBhbmQgdW5kZXIgaXQgYHN1YmAKLy8vIGlmIGFueTsgdGhlIGNob3NlbiBvbmUgaXMgaW4gdGhlIGFjY2VudCBjb2xvdXIgd2l0aCBhIGNoZWNrIG1hcmsuCnB1YiBmbiBjaGlwKHA6ICZtdXQgUGFpbnRlciwgcHRyOiAmUG9pbnRlciwgcjogUmVjdEYsIG5hbWU6ICZzdHIsIHN1YjogT3B0aW9uPCZzdHI+LCBvbjogYm9vbCkgewogICAgY2hpcF9hcyhwLCBwdHIsIHIsIG5hbWUsIHN1Yiwgb24udGhlbl9zb21lKHAudGhlbWUuYWNjZW50KSwgb24pCn0KCi8vLyBUaGUgdXNlcidzIG93biBlbnRyeTogbWFya2VkIGluIGl0cyBvd24gY29sb3VyLCB3aXRob3V0IGEgY2hlY2sgbWFyawovLy8gKHRoZSDDlyBiZXNpZGUgaXQgdGFrZXMgaXQgYXdheSkuCnB1YiBmbiBvd25fY2hpcChwOiAmbXV0IFBhaW50ZXIsIHB0cjogJlBvaW50ZXIsIHI6IFJlY3RGLCBuYW1lOiAmc3RyLCBzdWI6IE9wdGlvbjwmc3RyPikgewogICAgY2hpcF9hcyhwLCBwdHIsIHIsIG5hbWUsIHN1YiwgU29tZShPV04pLCBmYWxzZSkKfQoKZm4gY2hpcF9hcyhwOiAmbXV0IFBhaW50ZXIsIHB0cjogJlBvaW50ZXIsIHI6IFJlY3RGLCBuYW1lOiAmc3RyLCBzdWI6IE9wdGlvbjwmc3RyPiwgdG9uZTogT3B0aW9uPFJnYmE+LCB0aWNrOiBib29sKSB7CiAgICBsZXQgbG9vayA9IHB0ci5sb29rKHIpOwogICAgbGV0IG1hcmtlZCA9IHRvbmUuaXNfc29tZSgpOwogICAgbWF0Y2ggdG9uZSB7CiAgICAgICAgU29tZSh0KSA9PiB7CiAgICAgICAgICAgIHAucm91bmRfcmVjdChyLCBSX0NPTlRST0wsIFJnYmEodC4wLCB0LjEsIHQuMiwgaWYgbG9vayA9PSBMb29rOjpQcmVzc2VkIHsgMHgyMCB9IGVsc2UgeyAweDJDIH0pKTsKICAgICAgICAgICAgcC5yb3VuZF9yZWN0X3N0cm9rZShyLCBSX0NPTlRST0wsIDEuNSwgdCk7CiAgICAgICAgfQogICAgICAgIE5vbmUgPT4gewogICAgICAgICAgICBwLnJvdW5kX3JlY3QociwgUl9DT05UUk9MLCBsaXQoMHgwQiwgbG9vaykpOwogICAgICAgICAgICBwLnJvdW5kX3JlY3Rfc3Ryb2tlKHIsIFJfQ09OVFJPTCwgMS4wLCBmYWludChpZiBsb29rID09IExvb2s6OklkbGUgeyAweDEwIH0gZWxzZSB7IDB4MjAgfSkpOwogICAgICAgIH0KICAgIH0KICAgIC8vIFRoZSBjaGVjayBtYXJrIHNpdHMgYXQgdGhlIGVuZCBvZiB0aGUgbGFzdCBsaW5lLCB3aGljaCBsZWF2ZXMgaXQgcm9vbS4KICAgIGxldCBjaGVjayA9IGlmIHRpY2sgeyAyMi4wIH0gZWxzZSB7IDAuMCB9OwogICAgbGV0IHdvcmRzID0gUmVjdEYgeyB4OiByLnggKyAxMi4wLCB3OiByLncgLSAyNC4wLCAuLnIgfTsKICAgIGxldCBzaG9ydCA9IFJlY3RGIHsgdzogd29yZHMudyAtIGNoZWNrLCAuLndvcmRzIH07CiAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiAxMi41LCB3ZWlnaHQ6IGlmIG1hcmtlZCB7IDYwMCB9IGVsc2UgeyA0MDAgfSwgY29sb3I6IGlmIG1hcmtlZCB7IFdISVRFIH0gZWxzZSB7IGZhaW50KDB4REMpIH0sIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIG1hdGNoIHN1YiB7CiAgICAgICAgU29tZShzdWIpID0+IHsKICAgICAgICAgICAgcC50ZXh0KG5hbWUsIFJlY3RGIHsgeTogci55ICsgci5oIC8gMi4wIC0gMTYuMCwgaDogMTcuMCwgLi5zaG9ydCB9LCAmc3QpOwogICAgICAgICAgICBsZXQgc21hbGwgPSBUZXh0U3R5bGUgeyBzaXplOiAxMS4wLCBjb2xvcjogZmFpbnQoMHg5NiksIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgICAgICAgICAgbGV0IGxpbmUgPSBSZWN0RiB7IHk6IHIueSArIHIuaCAvIDIuMCArIDEuMCwgaDogMTUuMCwgLi5zaG9ydCB9OwogICAgICAgICAgICBwLnRleHQoc3ViLCBsaW5lLCAmc21hbGwpOwogICAgICAgIH0KICAgICAgICBOb25lID0+IHAudGV4dChuYW1lLCBzaG9ydCwgJnN0KSwKICAgIH0KICAgIGlmIHRpY2sKICAgICAgICAmJiBsZXQgU29tZSh0KSA9IHRvbmUKICAgIHsKICAgICAgICBwLmljb24oJ1x1e0U3M0V9JywgdGlja19jZWxsKHIpLCAxMi4wLCB0KTsKICAgIH0KfQoKLy8vIFdoZXJlIGEgY2hvc2VuIGNhcmQncyBjaGVjayBtYXJrIGdvZXM6IGF0IGl0cyBlbmQsIGhhbGZ3YXkgZG93bi4KZm4gdGlja19jZWxsKHI6IFJlY3RGKSAtPiBSZWN0RiB7CiAgICBSZWN0RiB7IHg6IHIueCArIHIudyAtIDMwLjAsIHc6IDIyLjAsIC4uciB9Cn0KCi8vLyBBIHNtYWxsIHJvdW5kIMOXIGluIGByYCB0aGF0IGxpZ2h0cyB1cCB1bmRlciB0aGUgcG9pbnRlci4KcHViIGZuIGNyb3NzKHA6ICZtdXQgUGFpbnRlciwgcHRyOiAmUG9pbnRlciwgcjogUmVjdEYsIHNpemU6IGYzMikgewogICAgbGV0IGxvb2sgPSBwdHIubG9vayhyKTsKICAgIGlmIGxvb2sgIT0gTG9vazo6SWRsZSB7CiAgICAgICAgcC5jaXJjbGUoci54ICsgci53IC8gMi4wLCByLnkgKyByLmggLyAyLjAsIHIuaC5taW4oci53KSAvIDIuMCAtIDMuMCwgbGl0KDB4MTAsIGxvb2spKTsKICAgIH0KICAgIHAuaWNvbignXHV7RTcxMX0nLCByLCBzaXplLCBmYWludChpZiBsb29rID09IExvb2s6OklkbGUgeyAweEE4IH0gZWxzZSB7IDB4RkYgfSkpOwp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICBjb25zdCBSOiBSZWN0RiA9IFJlY3RGIHsgeDogMTAuMCwgeTogMTAuMCwgdzogNDAuMCwgaDogMjAuMCB9OwoKICAgICNbdGVzdF0KICAgIGZuIGFfc3dpdGNoX3NsaWRlc19xdWlja2x5X3RoZW5fZWFzZXNfaW50b19wbGFjZSgpIHsKICAgICAgICBhc3NlcnRfZXEhKHNsaWRlKDApLCAwLjApOwogICAgICAgIGFzc2VydF9lcSEoc2xpZGUoU1dJVENIX01TKSwgMS4wKTsKICAgICAgICBhc3NlcnRfZXEhKHNsaWRlKFNXSVRDSF9NUyAqIDQpLCAxLjApOwogICAgICAgIGFzc2VydCEoc2xpZGUoU1dJVENIX01TIC8gMikgPiAwLjcsICJtb3N0IG9mIHRoZSB3YXkgYnkgaGFsZndheSIpOwogICAgICAgIGxldCBzdGVwczogVmVjPGYzMj4gPSAoMC4uPVNXSVRDSF9NUykubWFwKHNsaWRlKS5jb2xsZWN0KCk7CiAgICAgICAgYXNzZXJ0IShzdGVwcy53aW5kb3dzKDIpLmFsbCh8d3wgd1sxXSA+PSB3WzBdKSwgIm5ldmVyIHNsaWRlcyBiYWNrIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9zd2l0Y2hfa25vYl90cmF2ZWxzX2Zyb21fdGhlX2xlZnRfZW5kX3RvX3RoZV9yaWdodCgpIHsKICAgICAgICBsZXQgdHJhY2sgPSBSZWN0RiB7IHg6IDAuMCwgeTogMC4wLCB3OiBTV0lUQ0hfVywgaDogU1dJVENIX0ggfTsKICAgICAgICBsZXQgKG9mZiwgXykgPSBrbm9iKHRyYWNrLCAwLjAsIExvb2s6OklkbGUpOwogICAgICAgIGxldCAob24sIGtyKSA9IGtub2IodHJhY2ssIDEuMCwgTG9vazo6SWRsZSk7CiAgICAgICAgbGV0IChoYWxmLCBfKSA9IGtub2IodHJhY2ssIDAuNSwgTG9vazo6SWRsZSk7CiAgICAgICAgbGV0IHIgPSBTV0lUQ0hfSCAvIDIuMDsKICAgICAgICBhc3NlcnRfZXEhKG9mZi54LCByIC0gb2ZmLncgLyAyLjAsICJvZmY6IGNlbnRyZWQgb24gdGhlIGxlZnQgZW5kIik7CiAgICAgICAgYXNzZXJ0X2VxIShvbi54ICsgb24udywgU1dJVENIX1cgLSByICsga3IsICJvbjogY2VudHJlZCBvbiB0aGUgcmlnaHQgZW5kIik7CiAgICAgICAgYXNzZXJ0IShvZmYueCA8IGhhbGYueCAmJiBoYWxmLnggPCBvbi54KTsKICAgICAgICAvLyBXaW5kb3dzJyBrbm9iIGlzIHRoZSBzYW1lIHNpemUgYXQgZWl0aGVyIGVuZCwgYmlnZ2VyIHVuZGVyIHRoZSBwb2ludGVyLgogICAgICAgIGFzc2VydF9lcSEob2ZmLncsIG9uLncpOwogICAgICAgIGFzc2VydCEoa25vYih0cmFjaywgMC4wLCBMb29rOjpIb3ZlcikuMC53ID4gb2ZmLncpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfY2hvc2VuX2NhcmRzX3RpY2tfc2l0c19oYWxmd2F5X2Rvd25fYXRfaXRzX2VuZCgpIHsKICAgICAgICBsZXQgY2FyZCA9IFJlY3RGIHsgeDogMC4wLCB5OiAxMDAuMCwgdzogMjQwLjAsIGg6IDQ4LjAgfTsKICAgICAgICBsZXQgdCA9IHRpY2tfY2VsbChjYXJkKTsKICAgICAgICBhc3NlcnRfZXEhKHQueSArIHQuaCAvIDIuMCwgY2FyZC55ICsgY2FyZC5oIC8gMi4wKTsKICAgICAgICBhc3NlcnQhKHQueCArIHQudyA8PSBjYXJkLnggKyBjYXJkLncpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfY29udHJvbF9saWdodHNfdW5kZXJfdGhlX3BvaW50ZXJfYW5kX2RpbXNfd2hpbGVfcHJlc3NlZCgpIHsKICAgICAgICBhc3NlcnRfZXEhKFBvaW50ZXI6OmRlZmF1bHQoKS5sb29rKFIpLCBMb29rOjpJZGxlKTsKICAgICAgICBhc3NlcnRfZXEhKFBvaW50ZXIgeyBhdDogU29tZSgoNS4wLCAxNS4wKSksIGRvd246IGZhbHNlIH0ubG9vayhSKSwgTG9vazo6SWRsZSk7CiAgICAgICAgYXNzZXJ0X2VxIShQb2ludGVyIHsgYXQ6IFNvbWUoKDUuMCwgMTUuMCkpLCBkb3duOiB0cnVlIH0ubG9vayhSKSwgTG9vazo6SWRsZSk7CiAgICAgICAgYXNzZXJ0X2VxIShQb2ludGVyIHsgYXQ6IFNvbWUoKDMwLjAsIDE1LjApKSwgZG93bjogZmFsc2UgfS5sb29rKFIpLCBMb29rOjpIb3Zlcik7CiAgICAgICAgYXNzZXJ0X2VxIShQb2ludGVyIHsgYXQ6IFNvbWUoKDMwLjAsIDE1LjApKSwgZG93bjogdHJ1ZSB9Lmxvb2soUiksIExvb2s6OlByZXNzZWQpOwogICAgICAgIC8vIFRoZSBlZGdlcyBjb3VudCwgYXMgdGhleSBkbyBmb3IgYSBwcmVzcy4KICAgICAgICBhc3NlcnRfZXEhKFBvaW50ZXIgeyBhdDogU29tZSgoNTAuMCwgMzAuMCkpLCBkb3duOiBmYWxzZSB9Lmxvb2soUiksIExvb2s6OkhvdmVyKTsKICAgIH0KfQo=
+//! The Settings window's controls in Windows 11's own style (WinUI 3):
+//! settings cards, toggle switches, segmented choices, sliders, buttons and
+//! the sidebar's icon tiles. Each one lights up under the pointer and dims a
+//! little while pressed.
+
+use crate::config::Rgba;
+use crate::layout::RectF;
+use crate::ui::painter::{Align, Painter, TextStyle};
+
+pub const WHITE: Rgba = Rgba(0xFF, 0xFF, 0xFF, 0xFF);
+
+/// White at `a`: on dark glass, the higher the brighter.
+pub fn faint(a: u8) -> Rgba {
+    Rgba(0xFF, 0xFF, 0xFF, a)
+}
+
+/// How a control looks: as it is, under the pointer, or pressed.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Default)]
+pub enum Look {
+    #[default]
+    Idle,
+    Hover,
+    Pressed,
+}
+
+/// Where the mouse is, and whether its button is down.
+#[derive(Clone, Copy, PartialEq, Debug, Default)]
+pub struct Pointer {
+    pub at: Option<(f32, f32)>,
+    pub down: bool,
+}
+
+impl Pointer {
+    /// How something at `r` looks with the pointer where it is.
+    pub fn look(&self, r: RectF) -> Look {
+        match self.at {
+            Some((x, y)) if x >= r.x && x <= r.x + r.w && y >= r.y && y <= r.y + r.h => {
+                if self.down { Look::Pressed } else { Look::Hover }
+            }
+            _ => Look::Idle,
+        }
+    }
+}
+
+/// Corners: cards, the controls in them, and the parts of those controls
+/// (Windows' own: 4 px for controls, a little more for cards).
+pub const R_CARD: f32 = 6.0;
+pub const R_CONTROL: f32 = 4.0;
+pub const R_INNER: f32 = 3.0;
+/// From a card's edge to what is in it.
+pub const INSET: f32 = 18.0;
+
+/// A card's layer over the window, and its fine darker edge.
+const CARD_FILL: Rgba = Rgba(0xFF, 0xFF, 0xFF, 0x0D);
+const CARD_EDGE: Rgba = Rgba(0, 0, 0, 0x38);
+/// The knob of a switch that is on: text on the accent colour.
+const INK: Rgba = Rgba(0, 0, 0, 0xFF);
+/// A slider's thumb.
+const THUMB: Rgba = Rgba(0x45, 0x45, 0x45, 0xFF);
+
+/// White at `a`, brighter under the pointer and a little less so while pressed.
+pub fn lit(a: u8, look: Look) -> Rgba {
+    faint(match look {
+        Look::Idle => a,
+        Look::Hover => a.saturating_add(0x0A),
+        Look::Pressed => a.saturating_add(0x04),
+    })
+}
+
+/// A settings card: a lighter layer over the window with a fine darker edge.
+pub fn card(p: &mut Painter, r: RectF) {
+    p.round_rect(r, R_CARD, CARD_FILL);
+    p.round_rect_stroke(r, R_CARD, 1.0, CARD_EDGE);
+}
+
+/// A card under the pointer, over its usual layer. Pressed looks the same:
+/// a whole card changing shade under a click reads as a blink; the switch
+/// on it shows the press instead.
+pub fn card_lit(p: &mut Painter, r: RectF, look: Look) {
+    if look != Look::Idle {
+        p.round_rect(r, R_CARD, faint(0x06));
+    }
+}
+
+/// A thin line between the rows of a card.
+pub fn hairline(p: &mut Painter, x: f32, y: f32, w: f32) {
+    p.round_rect(RectF { x, y, w, h: 1.0 }, 0.0, faint(0x10));
+}
+
+/// A page's icon: its glyph in white on its own colour.
+pub fn tile(p: &mut Painter, r: RectF, colour: Rgba, glyph: char) {
+    let radius = r.h * 0.3;
+    p.round_rect(r, radius, colour);
+    p.sheen(r, radius, WHITE, 0x40);
+    p.icon(glyph, r, r.h * 0.54, WHITE);
+}
+
+pub const SWITCH_W: f32 = 40.0;
+const SWITCH_H: f32 = 20.0;
+
+/// An on/off switch with its right edge at `right`; returns its rect.
+pub fn switch(p: &mut Painter, right: f32, cy: f32, on: bool) -> RectF {
+    switch_as(p, right, cy, on, Look::Idle)
+}
+
+/// How long a flipped switch takes to slide across.
+pub const SWITCH_MS: u64 = 180;
+
+/// How far a switch flipped `ms` ago has slid toward its new side, from 0
+/// to 1: fast at first, easing into place.
+pub fn slide(ms: u64) -> f32 {
+    let t = (ms as f32 / SWITCH_MS as f32).min(1.0);
+    1.0 - (1.0 - t).powi(3)
+}
+
+/// `a` to `b`, `t` of the way.
+fn mid(a: f32, b: f32, t: f32) -> f32 {
+    a + (b - a) * t
+}
+
+/// `a` to `b`, `t` of the way, channel by channel.
+fn blend(a: Rgba, b: Rgba, t: f32) -> Rgba {
+    let c = |x: u8, y: u8| mid(x as f32, y as f32, t).round() as u8;
+    Rgba(c(a.0, b.0), c(a.1, b.1), c(a.2, b.2), c(a.3, b.3))
+}
+
+/// `c` with its alpha scaled by `t`.
+fn fade(c: Rgba, t: f32) -> Rgba {
+    Rgba(c.0, c.1, c.2, (c.3 as f32 * t).round() as u8)
+}
+
+/// The same, looking as `look` says.
+pub fn switch_as(p: &mut Painter, right: f32, cy: f32, on: bool, look: Look) -> RectF {
+    switch_at(p, right, cy, if on { 1.0 } else { 0.0 }, look)
+}
+
+/// A switch `on` of the way from off (0) to on (1), for the slide between:
+/// Windows' toggle switch, an outlined track that fills with the accent.
+pub fn switch_at(p: &mut Painter, right: f32, cy: f32, on: f32, look: Look) -> RectF {
+    let on = on.clamp(0.0, 1.0);
+    let t = RectF { x: right - SWITCH_W, y: cy - SWITCH_H / 2.0, w: SWITCH_W, h: SWITCH_H };
+    let r = SWITCH_H / 2.0;
+    // The off track fades out as the accent fades in.
+    if on < 1.0 {
+        let fill = match look {
+            Look::Idle => 0x06,
+            Look::Hover => 0x0F,
+            Look::Pressed => 0x0A,
+        };
+        p.round_rect(t, r, fade(faint(fill), 1.0 - on));
+        p.round_rect_stroke(t, r, 1.0, fade(faint(if look == Look::Idle { 0x9E } else { 0xC5 }), 1.0 - on));
+    }
+    if on > 0.0 {
+        let accent = p.theme.accent;
+        let fill = match look {
+            Look::Idle => accent,
+            Look::Hover => blend(accent, WHITE, 0.1),
+            Look::Pressed => blend(accent, Rgba(0, 0, 0, 0xFF), 0.2),
+        };
+        p.round_rect(t, r, fade(fill, on));
+    }
+    let (k, kr) = knob(t, on, look);
+    let off = faint(if look == Look::Idle { 0xC5 } else { 0xE6 });
+    p.round_rect(k, kr, blend(off, INK, on));
+    t
+}
+
+/// The words beside a switch, "On" or "Off", as Windows' Settings shows them.
+/// They get the width they need: "Desactivado" is wider than a fixed 60.
+pub fn switch_words(p: &mut Painter, right: f32, cy: f32, words: &str) {
+    let st = TextStyle { size: 14.0, color: WHITE, align: Align::Right, ..TextStyle::default() };
+    let w = p.text_width(words, &st).ceil() + 1.0;
+    p.text(words, RectF { x: right - SWITCH_W - SWITCH_WORDS_GAP - w, y: cy - 10.0, w, h: 20.0 }, &st);
+}
+
+/// Between a switch and its words.
+pub const SWITCH_WORDS_GAP: f32 = 12.0;
+
+/// A switch's knob on `track`, `on` of the way across, and its radius: the
+/// same size at either end, a little bigger under the pointer, stretching
+/// toward the middle while pressed.
+fn knob(track: RectF, on: f32, look: Look) -> (RectF, f32) {
+    let r = track.h / 2.0;
+    let kr = if look == Look::Idle { 6.0 } else { 7.0 };
+    let stretch = if look == Look::Pressed { 3.0 } else { 0.0 };
+    let left = track.x + r - kr;
+    let right = track.x + track.w - r - kr - stretch;
+    let cy = track.y + r;
+    (RectF { x: mid(left, right, on), y: cy - kr, w: 2.0 * kr + stretch, h: 2.0 * kr }, kr)
+}
+
+const SEG_H: f32 = 34.0;
+/// Between the control's edge and its segments.
+const SEG_PAD: f32 = 3.0;
+/// Room on each side of a segment's words.
+const SEG_ROOM: f32 = 14.0;
+
+fn seg_style(on: bool) -> TextStyle {
+    TextStyle { size: 13.0, weight: if on { 600 } else { 400 }, color: if on { WHITE } else { faint(0xC8) }, align: Align::Center, ..TextStyle::default() }
+}
+
+fn segment_widths(p: &Painter, labels: &[&str]) -> Vec<f32> {
+    // Measured in bold, so a segment doesn't change size when chosen.
+    labels.iter().map(|l| p.text_width(l, &seg_style(true)).ceil() + 2.0 * SEG_ROOM).collect()
+}
+
+/// How wide `segments` draws these.
+pub fn segments_width(p: &Painter, labels: &[&str]) -> f32 {
+    segment_widths(p, labels).iter().sum::<f32>() + 2.0 * SEG_PAD
+}
+
+/// A segmented control from `x`, centred on `cy`, with `chosen` raised;
+/// returns where each segment is.
+pub fn segments(p: &mut Painter, ptr: &Pointer, x: f32, cy: f32, labels: &[&str], chosen: Option<usize>) -> Vec<RectF> {
+    let widths = segment_widths(p, labels);
+    let bg = RectF { x, y: cy - SEG_H / 2.0, w: widths.iter().sum::<f32>() + 2.0 * SEG_PAD, h: SEG_H };
+    p.round_rect(bg, R_CONTROL, faint(0x0B));
+    p.round_rect_stroke(bg, R_CONTROL, 1.0, faint(0x12));
+    let mut sx = bg.x + SEG_PAD;
+    let mut out = Vec::with_capacity(labels.len());
+    for (i, (label, w)) in labels.iter().zip(widths).enumerate() {
+        let s = RectF { x: sx, y: bg.y + SEG_PAD, w, h: SEG_H - 2.0 * SEG_PAD };
+        let on = chosen == Some(i);
+        let look = ptr.look(s);
+        if on {
+            raised(p, s, look);
+        } else if look != Look::Idle {
+            p.round_rect(s, R_INNER, lit(0x00, look));
+        }
+        // A little above the middle, so the chosen one's bar clears its words.
+        p.text(label, RectF { y: s.y - SEG_LIFT, ..s }, &seg_style(on));
+        out.push(s);
+        sx += w;
+    }
+    out
+}
+
+/// A chosen segment: a lighter layer with a short accent bar under its
+/// words, like Windows' selector bar.
+fn raised(p: &mut Painter, s: RectF, look: Look) {
+    let fill = match look {
+        Look::Idle => 0x12,
+        Look::Hover => 0x18,
+        Look::Pressed => 0x0C,
+    };
+    p.round_rect(s, R_INNER, faint(fill));
+    let bar = RectF { x: s.x + (s.w - SEG_BAR_W) / 2.0, y: s.y + s.h - SEG_BAR_H - 1.0, w: SEG_BAR_W, h: SEG_BAR_H };
+    p.round_rect(bar, SEG_BAR_H / 2.0, p.theme.accent);
+}
+
+/// The accent bar under a chosen segment.
+const SEG_BAR_W: f32 = 16.0;
+const SEG_BAR_H: f32 = 3.0;
+/// How far a segment's words sit above its middle.
+const SEG_LIFT: f32 = 2.0;
+
+/// Radius of a slider's thumb, and of the dot in it.
+const THUMB_R: f32 = 10.0;
+
+/// A slider along `track` at `frac` (0..=1).
+pub fn slider(p: &mut Painter, track: RectF, frac: f32, look: Look) {
+    let accent = p.theme.accent;
+    let cy = track.y + track.h / 2.0;
+    let bar = RectF { x: track.x, y: cy - 2.0, w: track.w, h: 4.0 };
+    p.round_rect(bar, 2.0, faint(0x60));
+    let x = track.x + track.w * frac.clamp(0.0, 1.0);
+    p.round_rect(RectF { w: (x - track.x).max(4.0), ..bar }, 2.0, accent);
+    p.circle(x, cy, THUMB_R, THUMB);
+    let ring = RectF { x: x - THUMB_R, y: cy - THUMB_R, w: 2.0 * THUMB_R, h: 2.0 * THUMB_R };
+    p.round_rect_stroke(ring, THUMB_R, 1.0, faint(0x14));
+    let dot = match look {
+        Look::Idle => 5.0,
+        Look::Hover => 6.0,
+        Look::Pressed => 4.0,
+    };
+    p.circle(x, cy, dot, accent);
+}
+
+const BUTTON_H: f32 = 30.0;
+/// Room on each side of a button's words.
+const BUTTON_ROOM: f32 = 16.0;
+
+/// A button at (`x`, `y`); returns where it is.
+pub fn button(p: &mut Painter, ptr: &Pointer, x: f32, y: f32, label: &str) -> RectF {
+    let st = TextStyle { size: 13.0, color: WHITE, align: Align::Center, ..TextStyle::default() };
+    let b = RectF { x, y, w: p.text_width(label, &st).ceil() + 2.0 * BUTTON_ROOM, h: BUTTON_H };
+    let look = ptr.look(b);
+    let fill = match look {
+        Look::Idle => 0x0F,
+        Look::Hover => 0x15,
+        Look::Pressed => 0x08,
+    };
+    p.round_rect(b, R_CONTROL, faint(fill));
+    p.round_rect_stroke(b, R_CONTROL, 1.0, faint(0x12));
+    let words = if look == Look::Pressed { TextStyle { color: faint(0xC8), ..st } } else { st };
+    p.text(label, b, &words);
+    b
+}
+
+/// The colour of the user's own entries, so they stand apart from the
+/// built-in ones in the accent colour.
+pub const OWN: Rgba = Rgba(0x8A, 0x6C, 0xF0, 0xFF);
+
+/// A choice among many, as a chip of a grid: `name`, and under it `sub`
+/// if any; the chosen one is in the accent colour with a check mark.
+pub fn chip(p: &mut Painter, ptr: &Pointer, r: RectF, name: &str, sub: Option<&str>, on: bool) {
+    chip_as(p, ptr, r, name, sub, on.then_some(p.theme.accent), on)
+}
+
+/// The user's own entry: marked in its own colour, without a check mark
+/// (the × beside it takes it away).
+pub fn own_chip(p: &mut Painter, ptr: &Pointer, r: RectF, name: &str, sub: Option<&str>) {
+    chip_as(p, ptr, r, name, sub, Some(OWN), false)
+}
+
+fn chip_as(p: &mut Painter, ptr: &Pointer, r: RectF, name: &str, sub: Option<&str>, tone: Option<Rgba>, tick: bool) {
+    let look = ptr.look(r);
+    let marked = tone.is_some();
+    match tone {
+        Some(t) => {
+            p.round_rect(r, R_CONTROL, Rgba(t.0, t.1, t.2, if look == Look::Pressed { 0x20 } else { 0x2C }));
+            p.round_rect_stroke(r, R_CONTROL, 1.5, t);
+        }
+        None => {
+            p.round_rect(r, R_CONTROL, lit(0x0B, look));
+            p.round_rect_stroke(r, R_CONTROL, 1.0, faint(if look == Look::Idle { 0x10 } else { 0x20 }));
+        }
+    }
+    // The check mark sits at the end of the last line, which leaves it room.
+    let check = if tick { 22.0 } else { 0.0 };
+    let words = RectF { x: r.x + 12.0, w: r.w - 24.0, ..r };
+    let short = RectF { w: words.w - check, ..words };
+    let st = TextStyle { size: 12.5, weight: if marked { 600 } else { 400 }, color: if marked { WHITE } else { faint(0xDC) }, ..TextStyle::default() };
+    match sub {
+        Some(sub) => {
+            p.text(name, RectF { y: r.y + r.h / 2.0 - 16.0, h: 17.0, ..short }, &st);
+            let small = TextStyle { size: 11.0, color: faint(0x96), ..TextStyle::default() };
+            let line = RectF { y: r.y + r.h / 2.0 + 1.0, h: 15.0, ..short };
+            p.text(sub, line, &small);
+        }
+        None => p.text(name, short, &st),
+    }
+    if tick
+        && let Some(t) = tone
+    {
+        p.icon('\u{E73E}', tick_cell(r), 12.0, t);
+    }
+}
+
+/// Where a chosen card's check mark goes: at its end, halfway down.
+fn tick_cell(r: RectF) -> RectF {
+    RectF { x: r.x + r.w - 30.0, w: 22.0, ..r }
+}
+
+/// A small round × in `r` that lights up under the pointer.
+pub fn cross(p: &mut Painter, ptr: &Pointer, r: RectF, size: f32) {
+    let look = ptr.look(r);
+    if look != Look::Idle {
+        p.circle(r.x + r.w / 2.0, r.y + r.h / 2.0, r.h.min(r.w) / 2.0 - 3.0, lit(0x10, look));
+    }
+    p.icon('\u{E711}', r, size, faint(if look == Look::Idle { 0xA8 } else { 0xFF }));
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const R: RectF = RectF { x: 10.0, y: 10.0, w: 40.0, h: 20.0 };
+
+    #[test]
+    fn a_switch_slides_quickly_then_eases_into_place() {
+        assert_eq!(slide(0), 0.0);
+        assert_eq!(slide(SWITCH_MS), 1.0);
+        assert_eq!(slide(SWITCH_MS * 4), 1.0);
+        assert!(slide(SWITCH_MS / 2) > 0.7, "most of the way by halfway");
+        let steps: Vec<f32> = (0..=SWITCH_MS).map(slide).collect();
+        assert!(steps.windows(2).all(|w| w[1] >= w[0]), "never slides back");
+    }
+
+    #[test]
+    fn a_switch_knob_travels_from_the_left_end_to_the_right() {
+        let track = RectF { x: 0.0, y: 0.0, w: SWITCH_W, h: SWITCH_H };
+        let (off, _) = knob(track, 0.0, Look::Idle);
+        let (on, kr) = knob(track, 1.0, Look::Idle);
+        let (half, _) = knob(track, 0.5, Look::Idle);
+        let r = SWITCH_H / 2.0;
+        assert_eq!(off.x, r - off.w / 2.0, "off: centred on the left end");
+        assert_eq!(on.x + on.w, SWITCH_W - r + kr, "on: centred on the right end");
+        assert!(off.x < half.x && half.x < on.x);
+        // Windows' knob is the same size at either end, bigger under the pointer.
+        assert_eq!(off.w, on.w);
+        assert!(knob(track, 0.0, Look::Hover).0.w > off.w);
+    }
+
+    #[test]
+    fn a_chosen_cards_tick_sits_halfway_down_at_its_end() {
+        let card = RectF { x: 0.0, y: 100.0, w: 240.0, h: 48.0 };
+        let t = tick_cell(card);
+        assert_eq!(t.y + t.h / 2.0, card.y + card.h / 2.0);
+        assert!(t.x + t.w <= card.x + card.w);
+    }
+
+    #[test]
+    fn a_control_lights_under_the_pointer_and_dims_while_pressed() {
+        assert_eq!(Pointer::default().look(R), Look::Idle);
+        assert_eq!(Pointer { at: Some((5.0, 15.0)), down: false }.look(R), Look::Idle);
+        assert_eq!(Pointer { at: Some((5.0, 15.0)), down: true }.look(R), Look::Idle);
+        assert_eq!(Pointer { at: Some((30.0, 15.0)), down: false }.look(R), Look::Hover);
+        assert_eq!(Pointer { at: Some((30.0, 15.0)), down: true }.look(R), Look::Pressed);
+        // The edges count, as they do for a press.
+        assert_eq!(Pointer { at: Some((50.0, 30.0)), down: false }.look(R), Look::Hover);
+    }
+}

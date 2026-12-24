@@ -1,1 +1,81 @@
-Ly8hIFdpbmRvd3MnIHNldHRpbmdzIHBhZ2VzLCB1bmRlciB0aGVpciBuYW1lcyBhbmQgd2hhdCBwZW9wbGUgY2FsbCB0aGVtLgoKcHViIHN0cnVjdCBQYWdlIHsKICAgIC8vLyBJbiBFbmdsaXNoOiBzaG93biB3aXRoIGB0cmAsIGFuZCBmb3VuZCBieSBlaXRoZXIuCiAgICBwdWIgbmFtZTogJidzdGF0aWMgc3RyLAogICAgLy8vIE90aGVyIHdvcmRzIGZvciBpdCwgd2l0aCBjb21tYXMgYmV0d2Vlbi4KICAgIHB1YiBhbHNvOiAmJ3N0YXRpYyBzdHIsCiAgICBwdWIgYWRkcmVzczogJidzdGF0aWMgc3RyLAp9Cgpjb25zdCBmbiBwYWdlKG5hbWU6ICYnc3RhdGljIHN0ciwgYWxzbzogJidzdGF0aWMgc3RyLCBhZGRyZXNzOiAmJ3N0YXRpYyBzdHIpIC0+IFBhZ2UgewogICAgUGFnZSB7IG5hbWUsIGFsc28sIGFkZHJlc3MgfQp9CgpwdWIgY29uc3QgUEFHRVM6ICZbUGFnZV0gPSAmWwogICAgcGFnZShrISgiU2V0dGluZ3MiKSwgIndpbmRvd3Mgc2V0dGluZ3MsY29udHJvbCBwYW5lbCIsICJtcy1zZXR0aW5nczoiKSwKICAgIHBhZ2UoayEoIkRpc3BsYXkiKSwgInNjcmVlbixyZXNvbHV0aW9uLHNjYWxlLG1vbml0b3IiLCAibXMtc2V0dGluZ3M6ZGlzcGxheSIpLAogICAgcGFnZShrISgiTmlnaHQgbGlnaHQiKSwgImJsdWUgbGlnaHQsd2FybSIsICJtcy1zZXR0aW5nczpuaWdodGxpZ2h0IiksCiAgICBwYWdlKGshKCJTb3VuZCIpLCAidm9sdW1lLHNwZWFrZXJzLGF1ZGlvLG91dHB1dCIsICJtcy1zZXR0aW5nczpzb3VuZCIpLAogICAgcGFnZShrISgiTWljcm9waG9uZSIpLCAibWljLGlucHV0LHJlY29yZGluZyIsIGNyYXRlOjp0YXNrYmFyOjp0cmF5OjpNSUNfU0VUVElOR1MpLAogICAgcGFnZShrISgiVm9sdW1lIG1peGVyIiksICJhcHAgdm9sdW1lIiwgIm1zLXNldHRpbmdzOmFwcHMtdm9sdW1lIiksCiAgICBwYWdlKGshKCJOb3RpZmljYXRpb25zIiksICJkbyBub3QgZGlzdHVyYixmb2N1cyIsICJtcy1zZXR0aW5nczpub3RpZmljYXRpb25zIiksCiAgICBwYWdlKGshKCJQb3dlciBhbmQgYmF0dGVyeSIpLCAic2xlZXAsZW5lcmd5IHNhdmVyLHBvd2VyIG1vZGUiLCAibXMtc2V0dGluZ3M6cG93ZXJzbGVlcCIpLAogICAgcGFnZShrISgiU3RvcmFnZSIpLCAiZGlzayBzcGFjZSxmcmVlIHVwLGNsZWFuIiwgIm1zLXNldHRpbmdzOnN0b3JhZ2VzZW5zZSIpLAogICAgcGFnZShrISgiTXVsdGl0YXNraW5nIiksICJzbmFwLGRlc2t0b3BzLGFsdCB0YWIiLCAibXMtc2V0dGluZ3M6bXVsdGl0YXNraW5nIiksCiAgICBwYWdlKGshKCJDbGlwYm9hcmQgc2V0dGluZ3MiKSwgImNsaXBib2FyZCBoaXN0b3J5IiwgIm1zLXNldHRpbmdzOmNsaXBib2FyZCIpLAogICAgcGFnZShrISgiUmVtb3RlIERlc2t0b3AiKSwgInJkcCIsICJtcy1zZXR0aW5nczpyZW1vdGVkZXNrdG9wIiksCiAgICBwYWdlKGshKCJBYm91dCB0aGlzIFBDIiksICJwYyBuYW1lLHZlcnNpb24scmFtLHByb2Nlc3NvcixzcGVjcyIsICJtcy1zZXR0aW5nczphYm91dCIpLAogICAgcGFnZShrISgiQmx1ZXRvb3RoIGFuZCBkZXZpY2VzIiksICJibHVldG9vdGgsaGVhZHBob25lcyxwYWlyIiwgIm1zLXNldHRpbmdzOmJsdWV0b290aCIpLAogICAgcGFnZShrISgiUHJpbnRlcnMgYW5kIHNjYW5uZXJzIiksICJwcmludCxzY2FuIiwgIm1zLXNldHRpbmdzOnByaW50ZXJzIiksCiAgICBwYWdlKGshKCJNb3VzZSIpLCAicG9pbnRlciBzcGVlZCxzY3JvbGwiLCAibXMtc2V0dGluZ3M6bW91c2V0b3VjaHBhZCIpLAogICAgcGFnZShrISgiVG91Y2hwYWQiKSwgImdlc3R1cmVzLHRyYWNrcGFkIiwgIm1zLXNldHRpbmdzOmRldmljZXMtdG91Y2hwYWQiKSwKICAgIHBhZ2UoayEoIlR5cGluZyIpLCAia2V5Ym9hcmQsYXV0b2NvcnJlY3QiLCAibXMtc2V0dGluZ3M6dHlwaW5nIiksCiAgICBwYWdlKGshKCJDYW1lcmEiKSwgIndlYmNhbSIsICJtcy1zZXR0aW5nczpjYW1lcmEiKSwKICAgIHBhZ2UoayEoIk5ldHdvcmsgYW5kIGludGVybmV0IiksICJpbnRlcm5ldCxldGhlcm5ldCIsICJtcy1zZXR0aW5nczpuZXR3b3JrLXN0YXR1cyIpLAogICAgcGFnZShrISgiV2ktRmkiKSwgIndpZmksd2lyZWxlc3MiLCAibXMtc2V0dGluZ3M6bmV0d29yay13aWZpIiksCiAgICBwYWdlKGshKCJWUE4iKSwgIiIsICJtcy1zZXR0aW5nczpuZXR3b3JrLXZwbiIpLAogICAgcGFnZShrISgiTW9iaWxlIGhvdHNwb3QiKSwgInRldGhlcmluZyxzaGFyZSBpbnRlcm5ldCIsICJtcy1zZXR0aW5nczpuZXR3b3JrLW1vYmlsZWhvdHNwb3QiKSwKICAgIHBhZ2UoayEoIkFpcnBsYW5lIG1vZGUiKSwgImZsaWdodCBtb2RlIiwgIm1zLXNldHRpbmdzOm5ldHdvcmstYWlycGxhbmVtb2RlIiksCiAgICBwYWdlKGshKCJEYXRhIHVzYWdlIiksICIiLCAibXMtc2V0dGluZ3M6ZGF0YXVzYWdlIiksCiAgICBwYWdlKGshKCJCYWNrZ3JvdW5kIiksICJ3YWxscGFwZXIsZGVza3RvcCBwaWN0dXJlIiwgIm1zLXNldHRpbmdzOnBlcnNvbmFsaXphdGlvbi1iYWNrZ3JvdW5kIiksCiAgICBwYWdlKGshKCJDb2xvcnMiKSwgImRhcmsgbW9kZSxsaWdodCBtb2RlLGFjY2VudCx0cmFuc3BhcmVuY3kiLCAibXMtc2V0dGluZ3M6Y29sb3JzIiksCiAgICBwYWdlKGshKCJUaGVtZXMiKSwgImRlc2t0b3AgaWNvbnMiLCAibXMtc2V0dGluZ3M6dGhlbWVzIiksCiAgICBwYWdlKGshKCJMb2NrIHNjcmVlbiIpLCAic2NyZWVuIHNhdmVyIiwgIm1zLXNldHRpbmdzOmxvY2tzY3JlZW4iKSwKICAgIHBhZ2UoayEoIlN0YXJ0IHNldHRpbmdzIiksICJzdGFydCBtZW51IiwgIm1zLXNldHRpbmdzOnBlcnNvbmFsaXphdGlvbi1zdGFydCIpLAogICAgcGFnZShrISgiVGFza2JhciBzZXR0aW5ncyIpLCAidGFza2JhciIsICJtcy1zZXR0aW5nczp0YXNrYmFyIiksCiAgICBwYWdlKGshKCJGb250cyIpLCAidHlwZWZhY2UiLCAibXMtc2V0dGluZ3M6Zm9udHMiKSwKICAgIHBhZ2UoayEoIkluc3RhbGxlZCBhcHBzIiksICJ1bmluc3RhbGwscmVtb3ZlIGFwcCxwcm9ncmFtcyIsICJtcy1zZXR0aW5nczphcHBzZmVhdHVyZXMiKSwKICAgIHBhZ2UoayEoIkRlZmF1bHQgYXBwcyIpLCAiZGVmYXVsdCBicm93c2VyLG9wZW4gd2l0aCIsICJtcy1zZXR0aW5nczpkZWZhdWx0YXBwcyIpLAogICAgcGFnZShrISgiU3RhcnR1cCBhcHBzIiksICJhdXRvc3RhcnQsb3BlbiBhdCBzaWduIGluIiwgIm1zLXNldHRpbmdzOnN0YXJ0dXBhcHBzIiksCiAgICBwYWdlKGshKCJZb3VyIGluZm8iKSwgImFjY291bnQscHJvZmlsZSBwaWN0dXJlIiwgIm1zLXNldHRpbmdzOnlvdXJpbmZvIiksCiAgICBwYWdlKGshKCJTaWduLWluIG9wdGlvbnMiKSwgInBhc3N3b3JkLHBpbixmaW5nZXJwcmludCxmYWNlIiwgIm1zLXNldHRpbmdzOnNpZ25pbm9wdGlvbnMiKSwKICAgIHBhZ2UoayEoIkRhdGUgYW5kIHRpbWUiKSwgImNsb2NrLHRpbWUgem9uZSIsICJtcy1zZXR0aW5nczpkYXRlYW5kdGltZSIpLAogICAgcGFnZShrISgiTGFuZ3VhZ2UgYW5kIHJlZ2lvbiIpLCAia2V5Ym9hcmQgbGFuZ3VhZ2UiLCAibXMtc2V0dGluZ3M6cmVnaW9ubGFuZ3VhZ2UiKSwKICAgIHBhZ2UoayEoIkdhbWUgTW9kZSIpLCAiZ2FtaW5nIiwgIm1zLXNldHRpbmdzOmdhbWluZy1nYW1lbW9kZSIpLAogICAgcGFnZShrISgiQWNjZXNzaWJpbGl0eSIpLCAiZWFzZSBvZiBhY2Nlc3MiLCAibXMtc2V0dGluZ3M6ZWFzZW9mYWNjZXNzIiksCiAgICBwYWdlKGshKCJUZXh0IHNpemUiKSwgImJpZ2dlciB0ZXh0IiwgIm1zLXNldHRpbmdzOmVhc2VvZmFjY2Vzcy1kaXNwbGF5IiksCiAgICBwYWdlKGshKCJNYWduaWZpZXIiKSwgInpvb20iLCAibXMtc2V0dGluZ3M6ZWFzZW9mYWNjZXNzLW1hZ25pZmllciIpLAogICAgcGFnZShrISgiUHJpdmFjeSBhbmQgc2VjdXJpdHkiKSwgInBlcm1pc3Npb25zIiwgIm1zLXNldHRpbmdzOnByaXZhY3kiKSwKICAgIHBhZ2UoayEoIldpbmRvd3MgU2VjdXJpdHkiKSwgInZpcnVzLGFudGl2aXJ1cyxkZWZlbmRlcixmaXJld2FsbCIsICJ3aW5kb3dzZGVmZW5kZXI6IiksCiAgICBwYWdlKGshKCJMb2NhdGlvbiIpLCAiZ3BzIiwgIm1zLXNldHRpbmdzOnByaXZhY3ktbG9jYXRpb24iKSwKICAgIHBhZ2UoayEoIldpbmRvd3MgVXBkYXRlIiksICJ1cGRhdGVzIiwgIm1zLXNldHRpbmdzOndpbmRvd3N1cGRhdGUiKSwKICAgIHBhZ2UoayEoIlJlY292ZXJ5IiksICJyZXNldCB0aGlzIHBjIiwgIm1zLXNldHRpbmdzOnJlY292ZXJ5IiksCiAgICBwYWdlKGshKCJUcm91Ymxlc2hvb3QiKSwgImZpeCBwcm9ibGVtcyIsICJtcy1zZXR0aW5nczp0cm91Ymxlc2hvb3QiKSwKICAgIHBhZ2UoayEoIkFjdGl2YXRpb24iKSwgInByb2R1Y3Qga2V5LGxpY2Vuc2UiLCAibXMtc2V0dGluZ3M6YWN0aXZhdGlvbiIpLApdOwoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gZXZlcnlfcGFnZV9oYXNfYV9uYW1lX2FuZF9hbl9hZGRyZXNzX29mX2l0c19vd24oKSB7CiAgICAgICAgbGV0IG11dCBzZWVuID0gc3RkOjpjb2xsZWN0aW9uczo6SGFzaFNldDo6bmV3KCk7CiAgICAgICAgZm9yIHAgaW4gUEFHRVMgewogICAgICAgICAgICBhc3NlcnQhKCFwLm5hbWUuaXNfZW1wdHkoKSAmJiBwLmFkZHJlc3MuY29udGFpbnMoJzonKSwgInt9IiwgcC5uYW1lKTsKICAgICAgICAgICAgYXNzZXJ0IShzZWVuLmluc2VydChwLmFkZHJlc3MpLCAie30gdHdpY2UiLCBwLmFkZHJlc3MpOwogICAgICAgICAgICBhc3NlcnQhKHAuYWxzby5pc19lbXB0eSgpIHx8IHAuYWxzby5zcGxpdCgnLCcpLmFsbCh8d3wgIXcudHJpbSgpLmlzX2VtcHR5KCkgJiYgdy50cmltKCkgPT0gdyksICJ7fSIsIHAubmFtZSk7CiAgICAgICAgfQogICAgfQp9Cg==
+//! Windows' settings pages, under their names and what people call them.
+
+pub struct Page {
+    /// In English: shown with `tr`, and found by either.
+    pub name: &'static str,
+    /// Other words for it, with commas between.
+    pub also: &'static str,
+    pub address: &'static str,
+}
+
+const fn page(name: &'static str, also: &'static str, address: &'static str) -> Page {
+    Page { name, also, address }
+}
+
+pub const PAGES: &[Page] = &[
+    page(k!("Settings"), "windows settings,control panel", "ms-settings:"),
+    page(k!("Display"), "screen,resolution,scale,monitor", "ms-settings:display"),
+    page(k!("Night light"), "blue light,warm", "ms-settings:nightlight"),
+    page(k!("Sound"), "volume,speakers,audio,output", "ms-settings:sound"),
+    page(k!("Microphone"), "mic,input,recording", crate::taskbar::tray::MIC_SETTINGS),
+    page(k!("Volume mixer"), "app volume", "ms-settings:apps-volume"),
+    page(k!("Notifications"), "do not disturb,focus", "ms-settings:notifications"),
+    page(k!("Power and battery"), "sleep,energy saver,power mode", "ms-settings:powersleep"),
+    page(k!("Storage"), "disk space,free up,clean", "ms-settings:storagesense"),
+    page(k!("Multitasking"), "snap,desktops,alt tab", "ms-settings:multitasking"),
+    page(k!("Clipboard settings"), "clipboard history", "ms-settings:clipboard"),
+    page(k!("Remote Desktop"), "rdp", "ms-settings:remotedesktop"),
+    page(k!("About this PC"), "pc name,version,ram,processor,specs", "ms-settings:about"),
+    page(k!("Bluetooth and devices"), "bluetooth,headphones,pair", "ms-settings:bluetooth"),
+    page(k!("Printers and scanners"), "print,scan", "ms-settings:printers"),
+    page(k!("Mouse"), "pointer speed,scroll", "ms-settings:mousetouchpad"),
+    page(k!("Touchpad"), "gestures,trackpad", "ms-settings:devices-touchpad"),
+    page(k!("Typing"), "keyboard,autocorrect", "ms-settings:typing"),
+    page(k!("Camera"), "webcam", "ms-settings:camera"),
+    page(k!("Network and internet"), "internet,ethernet", "ms-settings:network-status"),
+    page(k!("Wi-Fi"), "wifi,wireless", "ms-settings:network-wifi"),
+    page(k!("VPN"), "", "ms-settings:network-vpn"),
+    page(k!("Mobile hotspot"), "tethering,share internet", "ms-settings:network-mobilehotspot"),
+    page(k!("Airplane mode"), "flight mode", "ms-settings:network-airplanemode"),
+    page(k!("Data usage"), "", "ms-settings:datausage"),
+    page(k!("Background"), "wallpaper,desktop picture", "ms-settings:personalization-background"),
+    page(k!("Colors"), "dark mode,light mode,accent,transparency", "ms-settings:colors"),
+    page(k!("Themes"), "desktop icons", "ms-settings:themes"),
+    page(k!("Lock screen"), "screen saver", "ms-settings:lockscreen"),
+    page(k!("Start settings"), "start menu", "ms-settings:personalization-start"),
+    page(k!("Taskbar settings"), "taskbar", "ms-settings:taskbar"),
+    page(k!("Fonts"), "typeface", "ms-settings:fonts"),
+    page(k!("Installed apps"), "uninstall,remove app,programs", "ms-settings:appsfeatures"),
+    page(k!("Default apps"), "default browser,open with", "ms-settings:defaultapps"),
+    page(k!("Startup apps"), "autostart,open at sign in", "ms-settings:startupapps"),
+    page(k!("Your info"), "account,profile picture", "ms-settings:yourinfo"),
+    page(k!("Sign-in options"), "password,pin,fingerprint,face", "ms-settings:signinoptions"),
+    page(k!("Date and time"), "clock,time zone", "ms-settings:dateandtime"),
+    page(k!("Language and region"), "keyboard language", "ms-settings:regionlanguage"),
+    page(k!("Game Mode"), "gaming", "ms-settings:gaming-gamemode"),
+    page(k!("Accessibility"), "ease of access", "ms-settings:easeofaccess"),
+    page(k!("Text size"), "bigger text", "ms-settings:easeofaccess-display"),
+    page(k!("Magnifier"), "zoom", "ms-settings:easeofaccess-magnifier"),
+    page(k!("Privacy and security"), "permissions", "ms-settings:privacy"),
+    page(k!("Windows Security"), "virus,antivirus,defender,firewall", "windowsdefender:"),
+    page(k!("Location"), "gps", "ms-settings:privacy-location"),
+    page(k!("Windows Update"), "updates", "ms-settings:windowsupdate"),
+    page(k!("Recovery"), "reset this pc", "ms-settings:recovery"),
+    page(k!("Troubleshoot"), "fix problems", "ms-settings:troubleshoot"),
+    page(k!("Activation"), "product key,license", "ms-settings:activation"),
+];
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn every_page_has_a_name_and_an_address_of_its_own() {
+        let mut seen = std::collections::HashSet::new();
+        for p in PAGES {
+            assert!(!p.name.is_empty() && p.address.contains(':'), "{}", p.name);
+            assert!(seen.insert(p.address), "{} twice", p.address);
+            assert!(p.also.is_empty() || p.also.split(',').all(|w| !w.trim().is_empty() && w.trim() == w), "{}", p.name);
+        }
+    }
+}

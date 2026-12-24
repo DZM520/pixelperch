@@ -1,1 +1,6 @@
-cHViIG1vZCBkcmFnb3V0OwpwdWIgbW9kIGltYWdpbmc7CnB1YiBtb2QgcGFuZWw7CnB1YiBtb2Qgc2VjcmV0OwpwdWIgbW9kIHN0b3JlOwpwdWIgbW9kIHdhdGNoOwo=
+pub mod dragout;
+pub mod imaging;
+pub mod panel;
+pub mod secret;
+pub mod store;
+pub mod watch;

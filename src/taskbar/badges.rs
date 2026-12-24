@@ -1,1 +1,140 @@
-Ly8hIEhvdyBtYW55IG5vdGlmaWNhdGlvbnMgYW4gYXBwIGhhcyB0aGF0IHRoZSBwZXJzb24gaGFzbid0IHNlZW46IGNvdW50ZWQKLy8hIGZyb20gdGhlIG9uZXMgdGhlIG5vdGNoIGFscmVhZHkgbWlycm9ycywgdW50aWwgdGhleSBnbyBhd2F5IGluIFdpbmRvd3MKLy8hIG9yIHRoZSBhcHAgaXMgYnJvdWdodCB0byB0aGUgZnJvbnQuCgp1c2Ugc3RkOjpjb2xsZWN0aW9uczo6SGFzaE1hcDsKCnVzZSBjcmF0ZTo6bm90aWZpY2F0aW9uczo6c3RvcmU6Ok5vdGlmSXRlbTsKCi8vLyBUaGUgaGlnaGVzdCBudW1iZXIgYSBiYWRnZSBzcGVsbHMgb3V0Lgpjb25zdCBNQVhfU0hPV046IHVzaXplID0gOTk7CgojW2Rlcml2ZShEZWZhdWx0KV0KcHViIHN0cnVjdCBCYWRnZXMgewogICAgLy8vIE5vdGlmaWNhdGlvbiBpZCB0byAobG93ZXJjYXNlIGFwcCBpZCwgYWxyZWFkeSBzZWVuKS4KICAgIGl0ZW1zOiBIYXNoTWFwPHUzMiwgKFN0cmluZywgYm9vbCk+LAp9CgppbXBsIEJhZGdlcyB7CiAgICAvLy8gV2luZG93cycgbm90aWZpY2F0aW9ucyBjaGFuZ2VkLgogICAgcHViIGZuIHVwZGF0ZSgmbXV0IHNlbGYsIGFsbDogJltOb3RpZkl0ZW1dKSB7CiAgICAgICAgbGV0IG11dCBuZXh0ID0gSGFzaE1hcDo6d2l0aF9jYXBhY2l0eShhbGwubGVuKCkpOwogICAgICAgIGZvciBuIGluIGFsbC5pdGVyKCkuZmlsdGVyKHxufCAhbi5hdW1pZC5pc19lbXB0eSgpKSB7CiAgICAgICAgICAgIGxldCBhcHAgPSBuLmF1bWlkLnRvX2xvd2VyY2FzZSgpOwogICAgICAgICAgICBsZXQgc2VlbiA9IHNlbGYuaXRlbXMuZ2V0KCZuLmlkKS5pc19zb21lX2FuZCh8KG9sZCwgc2Vlbil8IG9sZCA9PSAmYXBwICYmICpzZWVuKTsKICAgICAgICAgICAgbmV4dC5pbnNlcnQobi5pZCwgKGFwcCwgc2VlbikpOwogICAgICAgIH0KICAgICAgICBzZWxmLml0ZW1zID0gbmV4dDsKICAgIH0KCiAgICAvLy8gVGhlIGFwcCB3aXRoIHRoZXNlIGlkcyAobG93ZXIgY2FzZSkgaXMgaW4gZnJvbnQ6IGFsbCBvZiBpdHMgYXJlIHNlZW4uCiAgICBwdWIgZm4gc2F3KCZtdXQgc2VsZiwgYXBwX2lkczogJltTdHJpbmddKSB7CiAgICAgICAgZm9yIChhcHAsIHNlZW4pIGluIHNlbGYuaXRlbXMudmFsdWVzX211dCgpIHsKICAgICAgICAgICAgaWYgYXBwX2lkcy5jb250YWlucyhhcHApIHsKICAgICAgICAgICAgICAgICpzZWVuID0gdHJ1ZTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBwdWIgZm4gY291bnQoJnNlbGYsIGFwcF9pZHM6ICZbU3RyaW5nXSkgLT4gdXNpemUgewogICAgICAgIHNlbGYuaXRlbXMudmFsdWVzKCkuZmlsdGVyKHwoYXBwLCBzZWVuKXwgISpzZWVuICYmIGFwcF9pZHMuY29udGFpbnMoYXBwKSkuY291bnQoKQogICAgfQp9CgovLy8gV2hhdCBhIGJhZGdlIHNheXM7IG5vdGhpbmcgZm9yIG5vbmUuCnB1YiBmbiBsYWJlbChuOiB1c2l6ZSkgLT4gT3B0aW9uPFN0cmluZz4gewogICAgbWF0Y2ggbiB7CiAgICAgICAgMCA9PiBOb25lLAogICAgICAgIG4gaWYgbiA+IE1BWF9TSE9XTiA9PiBTb21lKGZvcm1hdCEoIntNQVhfU0hPV059KyIpKSwKICAgICAgICBuID0+IFNvbWUobi50b19zdHJpbmcoKSksCiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIG5vdGUoaWQ6IHUzMiwgYXVtaWQ6ICZzdHIpIC0+IE5vdGlmSXRlbSB7CiAgICAgICAgTm90aWZJdGVtIHsgaWQsIGF1bWlkOiBhdW1pZC5pbnRvKCksIGFwcDogU3RyaW5nOjpuZXcoKSwgdGl0bGU6IFN0cmluZzo6bmV3KCksIGJvZHk6IFN0cmluZzo6bmV3KCksIGF0X21zOiAwIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB1bnNlZW5fbm90aWZpY2F0aW9uc19hcmVfY291bnRlZF9wZXJfYXBwX2luX2FueV9jYXNlKCkgewogICAgICAgIGxldCBtdXQgYiA9IEJhZGdlczo6ZGVmYXVsdCgpOwogICAgICAgIGIudXBkYXRlKCZbbm90ZSgxLCAiQ2hhdC5BcHAhTWFpbiIpLCBub3RlKDIsICJjaGF0LmFwcCFtYWluIiksIG5vdGUoMywgIk1haWwiKV0pOwogICAgICAgIGxldCBjaGF0ID0gWyJjaGF0LmFwcCFtYWluIi50b19zdHJpbmcoKV07CiAgICAgICAgYXNzZXJ0X2VxISgoYi5jb3VudCgmY2hhdCksIGIuY291bnQoJlsibWFpbCIuaW50bygpXSksIGIuY291bnQoJlsieCIuaW50bygpXSkpLCAoMiwgMSwgMCkpOwogICAgICAgIC8vIE9wZW5pbmcgaXQgY2xlYXJzIHRoZW07IGEgbmV3IG9uZSBjb3VudHMgZnJvbSBvbmUgYWdhaW4uCiAgICAgICAgYi5zYXcoJmNoYXQpOwogICAgICAgIGFzc2VydF9lcSEoYi5jb3VudCgmY2hhdCksIDApOwogICAgICAgIGIudXBkYXRlKCZbbm90ZSgxLCAiY2hhdC5hcHAhbWFpbiIpLCBub3RlKDQsICJjaGF0LmFwcCFtYWluIildKTsKICAgICAgICBhc3NlcnRfZXEhKGIuY291bnQoJmNoYXQpLCAxKTsKICAgICAgICBiLnVwZGF0ZSgmW10pOwogICAgICAgIGFzc2VydF9lcSEoYi5jb3VudCgmY2hhdCksIDApOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfYmFkZ2Vfc3RheXNfc2hvcnQoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShsYWJlbCgwKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShsYWJlbCg3KS5hc19kZXJlZigpLCBTb21lKCI3IikpOwogICAgICAgIGFzc2VydF9lcSEobGFiZWwoMjUwKS5hc19kZXJlZigpLCBTb21lKCI5OSsiKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcmV1c2VkX3dpbmRvd3NfaWRzX2RvX25vdF9oaWRlX2Fub3RoZXJfYXBwc19ub3RpZmljYXRpb24oKSB7CiAgICAgICAgbGV0IG11dCBiID0gQmFkZ2VzOjpkZWZhdWx0KCk7CiAgICAgICAgYi51cGRhdGUoJltub3RlKDcsICJtYWlsIildKTsKICAgICAgICBiLnNhdygmWyJtYWlsIi5pbnRvKCldKTsKICAgICAgICBiLnVwZGF0ZSgmW25vdGUoNywgImNoYXQiKV0pOwogICAgICAgIGFzc2VydF9lcSEoYi5jb3VudCgmWyJjaGF0Ii5pbnRvKCldKSwgMSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZHVwbGljYXRlX3JlY29yZHNfYW5kX2FsaWFzZXNfZG9fbm90X2luZmxhdGVfYmFkZ2VzKCkgewogICAgICAgIGxldCBtdXQgYiA9IEJhZGdlczo6ZGVmYXVsdCgpOwogICAgICAgIGIudXBkYXRlKCZbbm90ZSgxLCAiTWFpbCIpLCBub3RlKDEsICJNQUlMIiksIG5vdGUoMiwgIm1haWwiKV0pOwogICAgICAgIGFzc2VydF9lcSEoYi5jb3VudCgmWyJtYWlsIi5pbnRvKCksICJtYWlsIi5pbnRvKCldKSwgMik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdW5rbm93bl9hcHBfaWRzX2RvX25vdF9tYXRjaF9hbl9lbXB0eV93aW5kb3dfaWQoKSB7CiAgICAgICAgbGV0IG11dCBiID0gQmFkZ2VzOjpkZWZhdWx0KCk7CiAgICAgICAgYi51cGRhdGUoJltub3RlKDEsICIiKSwgbm90ZSgyLCAiTWFpbCIpXSk7CiAgICAgICAgYXNzZXJ0X2VxIShiLmNvdW50KCZbIiIuaW50bygpLCAibWFpbCIuaW50bygpXSksIDEpOwogICAgICAgIGIuc2F3KCZbIiIuaW50bygpXSk7CiAgICAgICAgYXNzZXJ0X2VxIShiLmNvdW50KCZbIm1haWwiLmludG8oKV0pLCAxKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZWZyZXNoaW5nX2Ffc2Vlbl9pdGVtX3JldGFpbnNfaXRzX3N0YXRlX2FmdGVyX2FfY2FzZV9jaGFuZ2UoKSB7CiAgICAgICAgbGV0IG11dCBiID0gQmFkZ2VzOjpkZWZhdWx0KCk7CiAgICAgICAgYi51cGRhdGUoJltub3RlKDEsICJNYWlsIildKTsKICAgICAgICBiLnNhdygmWyJtYWlsIi5pbnRvKCldKTsKICAgICAgICBsZXQgbXV0IGNoYW5nZWQgPSBub3RlKDEsICJNQUlMIik7CiAgICAgICAgY2hhbmdlZC50aXRsZSA9ICJVcGRhdGVkIi5pbnRvKCk7CiAgICAgICAgYi51cGRhdGUoJltjaGFuZ2VkXSk7CiAgICAgICAgYXNzZXJ0X2VxIShiLmNvdW50KCZbIm1haWwiLmludG8oKV0pLCAwKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvcGVuaW5nX2FfZ3JvdXBfb25seV9jbGVhcnNfbm90aWZpY2F0aW9uc19mb3JfaXRzX293bl9pZHMoKSB7CiAgICAgICAgbGV0IG11dCBiID0gQmFkZ2VzOjpkZWZhdWx0KCk7CiAgICAgICAgbGV0IGdyb3VwID0gWyJjbGllbnQiLmludG8oKSwgImNsaWVudCFtYWlsIi5pbnRvKCldOwogICAgICAgIGIudXBkYXRlKCZbbm90ZSgxLCAiY2xpZW50IiksIG5vdGUoMiwgIkNsaWVudCFNYWlsIiksIG5vdGUoMywgIm90aGVyIildKTsKICAgICAgICBhc3NlcnRfZXEhKGIuY291bnQoJmdyb3VwKSwgMik7CiAgICAgICAgYi5zYXcoJmdyb3VwKTsKICAgICAgICBhc3NlcnRfZXEhKGIuY291bnQoJmdyb3VwKSwgMCk7CiAgICAgICAgYXNzZXJ0X2VxIShiLmNvdW50KCZbIm90aGVyIi5pbnRvKCldKSwgMSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYW5faWRfY2FuX2JlX3VucmVhZF9hZ2Fpbl9hZnRlcl9pdF9sZWF2ZXNfdGhlX3NuYXBzaG90KCkgewogICAgICAgIGxldCBtdXQgYiA9IEJhZGdlczo6ZGVmYXVsdCgpOwogICAgICAgIGxldCBtYWlsID0gWyJtYWlsIi5pbnRvKCldOwogICAgICAgIGIudXBkYXRlKCZbbm90ZSgyLCAibWFpbCIpXSk7CiAgICAgICAgYi5zYXcoJm1haWwpOwogICAgICAgIGIudXBkYXRlKCZbbm90ZSgzLCAiY2hhdCIpXSk7CiAgICAgICAgYi51cGRhdGUoJltub3RlKDIsICJtYWlsIiksIG5vdGUoMywgImNoYXQiKV0pOwogICAgICAgIGFzc2VydF9lcSEoYi5jb3VudCgmbWFpbCksIDEpOwogICAgfQp9Cg==
+//! How many notifications an app has that the person hasn't seen: counted
+//! from the ones the notch already mirrors, until they go away in Windows
+//! or the app is brought to the front.
+
+use std::collections::HashMap;
+
+use crate::notifications::store::NotifItem;
+
+/// The highest number a badge spells out.
+const MAX_SHOWN: usize = 99;
+
+#[derive(Default)]
+pub struct Badges {
+    /// Notification id to (lowercase app id, already seen).
+    items: HashMap<u32, (String, bool)>,
+}
+
+impl Badges {
+    /// Windows' notifications changed.
+    pub fn update(&mut self, all: &[NotifItem]) {
+        let mut next = HashMap::with_capacity(all.len());
+        for n in all.iter().filter(|n| !n.aumid.is_empty()) {
+            let app = n.aumid.to_lowercase();
+            let seen = self.items.get(&n.id).is_some_and(|(old, seen)| old == &app && *seen);
+            next.insert(n.id, (app, seen));
+        }
+        self.items = next;
+    }
+
+    /// The app with these ids (lower case) is in front: all of its are seen.
+    pub fn saw(&mut self, app_ids: &[String]) {
+        for (app, seen) in self.items.values_mut() {
+            if app_ids.contains(app) {
+                *seen = true;
+            }
+        }
+    }
+
+    pub fn count(&self, app_ids: &[String]) -> usize {
+        self.items.values().filter(|(app, seen)| !*seen && app_ids.contains(app)).count()
+    }
+}
+
+/// What a badge says; nothing for none.
+pub fn label(n: usize) -> Option<String> {
+    match n {
+        0 => None,
+        n if n > MAX_SHOWN => Some(format!("{MAX_SHOWN}+")),
+        n => Some(n.to_string()),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn note(id: u32, aumid: &str) -> NotifItem {
+        NotifItem { id, aumid: aumid.into(), app: String::new(), title: String::new(), body: String::new(), at_ms: 0 }
+    }
+
+    #[test]
+    fn unseen_notifications_are_counted_per_app_in_any_case() {
+        let mut b = Badges::default();
+        b.update(&[note(1, "Chat.App!Main"), note(2, "chat.app!main"), note(3, "Mail")]);
+        let chat = ["chat.app!main".to_string()];
+        assert_eq!((b.count(&chat), b.count(&["mail".into()]), b.count(&["x".into()])), (2, 1, 0));
+        // Opening it clears them; a new one counts from one again.
+        b.saw(&chat);
+        assert_eq!(b.count(&chat), 0);
+        b.update(&[note(1, "chat.app!main"), note(4, "chat.app!main")]);
+        assert_eq!(b.count(&chat), 1);
+        b.update(&[]);
+        assert_eq!(b.count(&chat), 0);
+    }
+
+    #[test]
+    fn a_badge_stays_short() {
+        assert_eq!(label(0), None);
+        assert_eq!(label(7).as_deref(), Some("7"));
+        assert_eq!(label(250).as_deref(), Some("99+"));
+    }
+
+    #[test]
+    fn reused_windows_ids_do_not_hide_another_apps_notification() {
+        let mut b = Badges::default();
+        b.update(&[note(7, "mail")]);
+        b.saw(&["mail".into()]);
+        b.update(&[note(7, "chat")]);
+        assert_eq!(b.count(&["chat".into()]), 1);
+    }
+
+    #[test]
+    fn duplicate_records_and_aliases_do_not_inflate_badges() {
+        let mut b = Badges::default();
+        b.update(&[note(1, "Mail"), note(1, "MAIL"), note(2, "mail")]);
+        assert_eq!(b.count(&["mail".into(), "mail".into()]), 2);
+    }
+
+    #[test]
+    fn unknown_app_ids_do_not_match_an_empty_window_id() {
+        let mut b = Badges::default();
+        b.update(&[note(1, ""), note(2, "Mail")]);
+        assert_eq!(b.count(&["".into(), "mail".into()]), 1);
+        b.saw(&["".into()]);
+        assert_eq!(b.count(&["mail".into()]), 1);
+    }
+
+    #[test]
+    fn refreshing_a_seen_item_retains_its_state_after_a_case_change() {
+        let mut b = Badges::default();
+        b.update(&[note(1, "Mail")]);
+        b.saw(&["mail".into()]);
+        let mut changed = note(1, "MAIL");
+        changed.title = "Updated".into();
+        b.update(&[changed]);
+        assert_eq!(b.count(&["mail".into()]), 0);
+    }
+
+    #[test]
+    fn opening_a_group_only_clears_notifications_for_its_own_ids() {
+        let mut b = Badges::default();
+        let group = ["client".into(), "client!mail".into()];
+        b.update(&[note(1, "client"), note(2, "Client!Mail"), note(3, "other")]);
+        assert_eq!(b.count(&group), 2);
+        b.saw(&group);
+        assert_eq!(b.count(&group), 0);
+        assert_eq!(b.count(&["other".into()]), 1);
+    }
+
+    #[test]
+    fn an_id_can_be_unread_again_after_it_leaves_the_snapshot() {
+        let mut b = Badges::default();
+        let mail = ["mail".into()];
+        b.update(&[note(2, "mail")]);
+        b.saw(&mail);
+        b.update(&[note(3, "chat")]);
+        b.update(&[note(2, "mail"), note(3, "chat")]);
+        assert_eq!(b.count(&mail), 1);
+    }
+}

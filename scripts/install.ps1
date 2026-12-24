@@ -1,1 +1,24 @@
-IyBCdWlsZHMgYSByZWxlYXNlIGFuZCBpbnN0YWxscyBpdCBpbiB0aGlzIHByb2plY3QncyBhcHAgZm9sZGVyLCBhcyB0aGUgc2V0dXAKIyBkb2VzIG9uIG90aGVyIFBDcy4gWW91ciBzZXR0aW5ncyBzdGF5LiBBbGwgdGVtcCBhbmQgYnVpbGQgZmlsZXMgc3RheSBpbiB0aGUKIyBwcm9qZWN0J3MgZm9sZGVyLgpwYXJhbSgpCiRFcnJvckFjdGlvblByZWZlcmVuY2UgPSAnU3RvcCcKJHJvb3QgPSBTcGxpdC1QYXRoICRQU1NjcmlwdFJvb3QgLVBhcmVudAokZW52OlRFTVAgPSBKb2luLVBhdGggJHJvb3QgJy50bXAnOyAkZW52OlRNUCA9ICRlbnY6VEVNUAojIFRoZSBvd25lcidzIFJ1c3Q7IGVsc2V3aGVyZSB0aGUgdXN1YWwgb25lIGlzIHVzZWQuCmlmIChUZXN0LVBhdGggJ0U6XFJ1c3RcY2FyZ29cYmluJykgewogICAgJGVudjpSVVNUVVBfSE9NRSA9ICdFOlxSdXN0XHJ1c3R1cCc7ICRlbnY6Q0FSR09fSE9NRSA9ICdFOlxSdXN0XGNhcmdvJwogICAgJGVudjpQYXRoID0gIkU6XFJ1c3RcY2FyZ29cYmluOyRlbnY6UGF0aCIKfQpOZXctSXRlbSAtSXRlbVR5cGUgRGlyZWN0b3J5IC1Gb3JjZSAkZW52OlRFTVAgfCBPdXQtTnVsbAoKUHVzaC1Mb2NhdGlvbiAkcm9vdAp0cnkgewogICAgY2FyZ28gYnVpbGQgLS1yZWxlYXNlCiAgICBpZiAoJExBU1RFWElUQ09ERSAtbmUgMCkgeyB0aHJvdyAiY2FyZ28gYnVpbGQgZmFpbGVkIiB9Cn0gZmluYWxseSB7IFBvcC1Mb2NhdGlvbiB9CgokYXBwRGlyID0gSm9pbi1QYXRoICRyb290ICdhcHAnCiRzZXR1cCA9IFN0YXJ0LVByb2Nlc3MgKEpvaW4tUGF0aCAkcm9vdCAndGFyZ2V0XHJlbGVhc2VccGl4ZWxwZXJjaC5leGUnKSAtQXJndW1lbnRMaXN0ICctLWluc3RhbGwtdG8nLCAiYCIkYXBwRGlyYCIiIC1QYXNzVGhydSAtV2FpdDokZmFsc2UKaWYgKC1ub3QgJHNldHVwLldhaXRGb3JFeGl0KDYwMDAwKSAtb3IgJHNldHVwLkV4aXRDb2RlIC1uZSAwKSB7IHRocm93ICJpbnN0YWxsaW5nIGZhaWxlZCIgfQpXcml0ZS1Ib3N0ICJJbnN0YWxsZWQgdG8gJGFwcERpclxwaXhlbHBlcmNoLmV4ZSIK
+# Builds a release and installs it in this project's app folder, as the setup
+# does on other PCs. Your settings stay. All temp and build files stay in the
+# project's folder.
+param()
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot -Parent
+$env:TEMP = Join-Path $root '.tmp'; $env:TMP = $env:TEMP
+# The owner's Rust; elsewhere the usual one is used.
+if (Test-Path 'E:\Rust\cargo\bin') {
+    $env:RUSTUP_HOME = 'E:\Rust\rustup'; $env:CARGO_HOME = 'E:\Rust\cargo'
+    $env:Path = "E:\Rust\cargo\bin;$env:Path"
+}
+New-Item -ItemType Directory -Force $env:TEMP | Out-Null
+
+Push-Location $root
+try {
+    cargo build --release
+    if ($LASTEXITCODE -ne 0) { throw "cargo build failed" }
+} finally { Pop-Location }
+
+$appDir = Join-Path $root 'app'
+$setup = Start-Process (Join-Path $root 'target\release\pixelperch.exe') -ArgumentList '--install-to', "`"$appDir`"" -PassThru -Wait:$false
+if (-not $setup.WaitForExit(60000) -or $setup.ExitCode -ne 0) { throw "installing failed" }
+Write-Host "Installed to $appDir\pixelperch.exe"

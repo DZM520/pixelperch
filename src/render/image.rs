@@ -1,1 +1,294 @@
-Ly8hIEFsYnVtIGFydCBhbmQgYXBwIGljb25zOiBkZWNvZGUgb25jZSB3aXRoIFdJQywgc2NhbGUgZG93biwgdXBsb2FkIGFzIGEgRDJEIGJpdG1hcCwgYW5kCi8vISBwaWNrIGFuIGFjY2VudCBjb2xvdXIgZnJvbSBpdC4KCnVzZSB3aW5kb3dzOjpXaW4zMjo6R3JhcGhpY3M6OkRpcmVjdDJEOjpDb21tb246OntEMkRfU0laRV9VLCBEMkQxX0FMUEhBX01PREVfUFJFTVVMVElQTElFRCwgRDJEMV9QSVhFTF9GT1JNQVR9Owp1c2Ugd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpEaXJlY3QyRDo6ewogICAgRDJEMV9CSVRNQVBfT1BUSU9OU19OT05FLCBEMkQxX0JJVE1BUF9QUk9QRVJUSUVTMSwgRDJEMV9ERVZJQ0VfQ09OVEVYVF9PUFRJT05TX05PTkUsIElEMkQxQml0bWFwMSwKfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6RHhnaTo6Q29tbW9uOjpEWEdJX0ZPUk1BVF9COEc4UjhBOF9VTk9STTsKdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6SW1hZ2luZzo6ewogICAgQ0xTSURfV0lDSW1hZ2luZ0ZhY3RvcnksIEdVSURfQ29udGFpbmVyRm9ybWF0SnBlZywgR1VJRF9XSUNQaXhlbEZvcm1hdDI0YnBwQkdSLCBHVUlEX1dJQ1BpeGVsRm9ybWF0MzJicHBQQkdSQSwgSVdJQ0ltYWdpbmdGYWN0b3J5LAogICAgV0lDQml0bWFwRGl0aGVyVHlwZU5vbmUsIFdJQ0JpdG1hcEVuY29kZXJOb0NhY2hlLCBXSUNSZWN0LAogICAgV0lDQml0bWFwSW50ZXJwb2xhdGlvbk1vZGVGYW50LCBXSUNCaXRtYXBJbnRlcnBvbGF0aW9uTW9kZUhpZ2hRdWFsaXR5Q3ViaWMsIFdJQ0JpdG1hcFBhbGV0dGVUeXBlTWVkaWFuQ3V0LAogICAgV0lDRGVjb2RlTWV0YWRhdGFDYWNoZU9uRGVtYW5kLAp9Owp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OkdFTkVSSUNfV1JJVEU7CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OlN0cnVjdHVyZWRTdG9yYWdlOjpQUk9QQkFHMjsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6e0NMU0NUWF9JTlBST0NfU0VSVkVSLCBDb0NyZWF0ZUluc3RhbmNlfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlZhcmlhbnQ6OlZBUklBTlQ7CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3RvcmFnZTo6RmlsZVN5c3RlbTo6RklMRV9GTEFHU19BTkRfQVRUUklCVVRFUzsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6U2hlbGw6OntTSEZJTEVJTkZPVywgU0hHRklfSUNPTiwgU0hHRklfTEFSR0VJQ09OLCBTSEdldEZpbGVJbmZvV307CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OntEZXN0cm95SWNvbiwgSElDT059Owp1c2Ugd2luZG93czo6Y29yZTo6UmVzdWx0OwoKdXNlIGNyYXRlOjpjb25maWc6OlJnYmE7CnVzZSBjcmF0ZTo6cmVuZGVyOjpkZXZpY2U6OlJlbmRlckRldmljZTsKCi8vLyBCZWxvdyB0aGlzIGF2ZXJhZ2Ugc2F0dXJhdGlvbiB0aGUgYXJ0IGNvdW50cyBhcyBncmV5IChubyBhY2NlbnQpLgpjb25zdCBNSU5fU0FUVVJBVElPTjogZjMyID0gMC4xODsKY29uc3QgQUNDRU5UX01JTl9TOiBmMzIgPSAwLjU1Owpjb25zdCBBQ0NFTlRfTUlOX1Y6IGYzMiA9IDAuOTI7Ci8vLyBIaWdoIGVub3VnaCB0aGF0IGEgd2FsbHBhcGVyIHNob3dzIG5vIGJsb2Nrcy4KY29uc3QgSlBFR19RVUFMSVRZOiBmMzIgPSAwLjkzOwoKcHViIGZuIHJnYl90b19oc3YocjogZjMyLCBnOiBmMzIsIGI6IGYzMikgLT4gKGYzMiwgZjMyLCBmMzIpIHsKICAgIGxldCBtYXggPSByLm1heChnKS5tYXgoYik7CiAgICBsZXQgbWluID0gci5taW4oZykubWluKGIpOwogICAgbGV0IGQgPSBtYXggLSBtaW47CiAgICBsZXQgaCA9IGlmIGQgPT0gMC4wIHsKICAgICAgICAwLjAKICAgIH0gZWxzZSBpZiBtYXggPT0gciB7CiAgICAgICAgNjAuMCAqICgoKGcgLSBiKSAvIGQpLnJlbV9ldWNsaWQoNi4wKSkKICAgIH0gZWxzZSBpZiBtYXggPT0gZyB7CiAgICAgICAgNjAuMCAqICgoYiAtIHIpIC8gZCArIDIuMCkKICAgIH0gZWxzZSB7CiAgICAgICAgNjAuMCAqICgociAtIGcpIC8gZCArIDQuMCkKICAgIH07CiAgICAoaCwgaWYgbWF4ID09IDAuMCB7IDAuMCB9IGVsc2UgeyBkIC8gbWF4IH0sIG1heCkKfQoKcHViIGZuIGhzdl90b19yZ2IoaDogZjMyLCBzOiBmMzIsIHY6IGYzMikgLT4gKGYzMiwgZjMyLCBmMzIpIHsKICAgIGxldCBjID0gdiAqIHM7CiAgICBsZXQgeCA9IGMgKiAoMS4wIC0gKChoIC8gNjAuMCkucmVtX2V1Y2xpZCgyLjApIC0gMS4wKS5hYnMoKSk7CiAgICBsZXQgbSA9IHYgLSBjOwogICAgbGV0IChyLCBnLCBiKSA9IG1hdGNoIGggYXMgdTMyIHsKICAgICAgICAwLi49NTkgPT4gKGMsIHgsIDAuMCksCiAgICAgICAgNjAuLj0xMTkgPT4gKHgsIGMsIDAuMCksCiAgICAgICAgMTIwLi49MTc5ID0+ICgwLjAsIGMsIHgpLAogICAgICAgIDE4MC4uPTIzOSA9PiAoMC4wLCB4LCBjKSwKICAgICAgICAyNDAuLj0yOTkgPT4gKHgsIDAuMCwgYyksCiAgICAgICAgXyA9PiAoYywgMC4wLCB4KSwKICAgIH07CiAgICAociArIG0sIGcgKyBtLCBiICsgbSkKfQoKLy8vIEEgYnJpZ2h0LCBzYXR1cmF0ZWQgYWNjZW50IGZyb20gQkdSQSBwaXhlbHMsIG9yIE5vbmUgZm9yIGdyZXkvZGFyayBhcnQuCi8vLyBFYWNoIHBpeGVsIGNvdW50cyBieSBpdHMgc2F0dXJhdGlvbiBzcXVhcmVkLCBzbyBjb2xvdXJmdWwgcGFydHMgd2luIG92ZXIKLy8vIGdyZXkgYmFja2dyb3VuZHMuCnB1YiBmbiBhY2NlbnRfZnJvbV9waXhlbHMoYmdyYTogJlt1OF0pIC0+IE9wdGlvbjxSZ2JhPiB7CiAgICBsZXQgKG11dCBzciwgbXV0IHNnLCBtdXQgc2IsIG11dCBzdywgbXV0IHNhdF9zdW0sIG11dCBuKSA9ICgwZjMyLCAwZjMyLCAwZjMyLCAwZjMyLCAwZjMyLCAwZjMyKTsKICAgIGZvciBweCBpbiBiZ3JhLmNodW5rc19leGFjdCg0KSB7CiAgICAgICAgbGV0IChiLCBnLCByKSA9IChweFswXSBhcyBmMzIgLyAyNTUuMCwgcHhbMV0gYXMgZjMyIC8gMjU1LjAsIHB4WzJdIGFzIGYzMiAvIDI1NS4wKTsKICAgICAgICBsZXQgKF8sIHMsIHYpID0gcmdiX3RvX2hzdihyLCBnLCBiKTsKICAgICAgICBsZXQgdyA9IHMgKiBzICogdjsKICAgICAgICBzciArPSByICogdzsKICAgICAgICBzZyArPSBnICogdzsKICAgICAgICBzYiArPSBiICogdzsKICAgICAgICBzdyArPSB3OwogICAgICAgIHNhdF9zdW0gKz0gczsKICAgICAgICBuICs9IDEuMDsKICAgIH0KICAgIGlmIG4gPT0gMC4wIHx8IHN3ID09IDAuMCB8fCBzYXRfc3VtIC8gbiA8IE1JTl9TQVRVUkFUSU9OIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIGxldCAoaCwgcywgdikgPSByZ2JfdG9faHN2KHNyIC8gc3csIHNnIC8gc3csIHNiIC8gc3cpOwogICAgbGV0IChyLCBnLCBiKSA9IGhzdl90b19yZ2IoaCwgcy5tYXgoQUNDRU5UX01JTl9TKSwgdi5tYXgoQUNDRU5UX01JTl9WKSk7CiAgICBsZXQgdG84ID0gfGM6IGYzMnwgKGMuY2xhbXAoMC4wLCAxLjApICogMjU1LjApLnJvdW5kKCkgYXMgdTg7CiAgICBTb21lKFJnYmEodG84KHIpLCB0bzgoZyksIHRvOChiKSwgMHhGRikpCn0KCi8vLyBEZWNvZGVkIGFydCByZWFkeSB0byBkcmF3LgpwdWIgc3RydWN0IEFydCB7CiAgICBwdWIgYml0bWFwOiBJRDJEMUJpdG1hcDEsCiAgICBwdWIgYWNjZW50OiBPcHRpb248UmdiYT4sCn0KCi8vLyBEZWNvZGVzIGVuY29kZWQgaW1hZ2UgYnl0ZXMsIHNjYWxlcyB0byBmaXQgYG1heF9weGAgc3F1YXJlLCBhbmQgdXBsb2FkcwovLy8gdG8gdGhlIEQyRCBkZXZpY2UgKGJpdG1hcHMgYXJlIGRldmljZS13aWRlLCBzbyBhbnkgc3VyZmFjZSBjYW4gZHJhdyBpdCkuCnB1YiBmbiBkZWNvZGVfYXJ0KGRldjogJlJlbmRlckRldmljZSwgYnl0ZXM6ICZbdThdLCBtYXhfcHg6IHUzMikgLT4gUmVzdWx0PEFydD4gewogICAgbGV0ICh3LCBoLCBweCkgPSBkZWNvZGVfcGl4ZWxzKGJ5dGVzLCBtYXhfcHgpPzsKICAgIE9rKEFydCB7IGJpdG1hcDogdXBsb2FkX3BiZ3JhKGRldiwgdywgaCwgJnB4KT8sIGFjY2VudDogYWNjZW50X2Zyb21fcGl4ZWxzKCZweCkgfSkKfQoKLy8vIEVuY29kZWQgaW1hZ2UgYnl0ZXMgYXMgcHJlbXVsdGlwbGllZCBCR1JBLCBzY2FsZWQgdG8gZml0IGBtYXhfcHhgIHNxdWFyZToKLy8vICh3aWR0aCwgaGVpZ2h0LCBwaXhlbHMpLiBXb3JrcyBvbiBhbnkgQ09NIHRocmVhZC4KcHViIGZuIGRlY29kZV9waXhlbHMoYnl0ZXM6ICZbdThdLCBtYXhfcHg6IHUzMikgLT4gUmVzdWx0PCh1MzIsIHUzMiwgVmVjPHU4Pik+IHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IHdpYzogSVdJQ0ltYWdpbmdGYWN0b3J5ID0gQ29DcmVhdGVJbnN0YW5jZSgmQ0xTSURfV0lDSW1hZ2luZ0ZhY3RvcnksIE5vbmUsIENMU0NUWF9JTlBST0NfU0VSVkVSKT87CiAgICAgICAgbGV0IHN0cmVhbSA9IHdpYy5DcmVhdGVTdHJlYW0oKT87CiAgICAgICAgc3RyZWFtLkluaXRpYWxpemVGcm9tTWVtb3J5KGJ5dGVzKT87CiAgICAgICAgbGV0IGRlY29kZXIgPSB3aWMuQ3JlYXRlRGVjb2RlckZyb21TdHJlYW0oJnN0cmVhbSwgc3RkOjpwdHI6Om51bGwoKSwgV0lDRGVjb2RlTWV0YWRhdGFDYWNoZU9uRGVtYW5kKT87CiAgICAgICAgbGV0IGZyYW1lID0gZGVjb2Rlci5HZXRGcmFtZSgwKT87CiAgICAgICAgbGV0IChtdXQgdywgbXV0IGgpID0gKDB1MzIsIDB1MzIpOwogICAgICAgIGZyYW1lLkdldFNpemUoJm11dCB3LCAmbXV0IGgpPzsKICAgICAgICBsZXQgc2NhbGUgPSAobWF4X3B4IGFzIGYzMiAvIHcubWF4KGgpLm1heCgxKSBhcyBmMzIpLm1pbigxLjApOwogICAgICAgIGxldCAodHcsIHRoKSA9ICgoKHcgYXMgZjMyICogc2NhbGUpIGFzIHUzMikubWF4KDEpLCAoKGggYXMgZjMyICogc2NhbGUpIGFzIHUzMikubWF4KDEpKTsKICAgICAgICBsZXQgc2NhbGVyID0gd2ljLkNyZWF0ZUJpdG1hcFNjYWxlcigpPzsKICAgICAgICBzY2FsZXIuSW5pdGlhbGl6ZSgmZnJhbWUsIHR3LCB0aCwgV0lDQml0bWFwSW50ZXJwb2xhdGlvbk1vZGVGYW50KT87CiAgICAgICAgbGV0IGNvbnYgPSB3aWMuQ3JlYXRlRm9ybWF0Q29udmVydGVyKCk/OwogICAgICAgIGNvbnYuSW5pdGlhbGl6ZSgmc2NhbGVyLCAmR1VJRF9XSUNQaXhlbEZvcm1hdDMyYnBwUEJHUkEsIFdJQ0JpdG1hcERpdGhlclR5cGVOb25lLCBOb25lLCAwLjAsIFdJQ0JpdG1hcFBhbGV0dGVUeXBlTWVkaWFuQ3V0KT87CiAgICAgICAgbGV0IHN0cmlkZSA9IHR3ICogNDsKICAgICAgICBsZXQgbXV0IHB4ID0gdmVjIVswdTg7IChzdHJpZGUgKiB0aCkgYXMgdXNpemVdOwogICAgICAgIGNvbnYuQ29weVBpeGVscyhzdGQ6OnB0cjo6bnVsbCgpLCBzdHJpZGUsICZtdXQgcHgpPzsKICAgICAgICBPaygodHcsIHRoLCBweCkpCiAgICB9Cn0KCi8vLyBUaGUgcGFydCBvZiBhIGB3YMOXYGhgIHBpY3R1cmUgdG8ga2VlcCBzbyB0aGF0IGl0IGhhcyB0aGUgc2hhcGUgb2YgYHRvYDoKLy8vIHRoZSBtaWRkbGUsIGFzIGxhcmdlIGFzIGZpdHMgKHgsIHksIHdpZHRoLCBoZWlnaHQpLgpmbiBtaWRkbGUoKHcsIGgpOiAodTMyLCB1MzIpLCB0bzogKHUzMiwgdTMyKSkgLT4gKHUzMiwgdTMyLCB1MzIsIHUzMikgewogICAgbGV0ICh0dywgdGgpID0gKHU2NDo6ZnJvbSh0by4wLm1heCgxKSksIHU2NDo6ZnJvbSh0by4xLm1heCgxKSkpOwogICAgbGV0IGZpdF93ID0gKHU2NDo6ZnJvbShoKSAqIHR3IC8gdGgpLmNsYW1wKDEsIHU2NDo6ZnJvbSh3Lm1heCgxKSkpIGFzIHUzMjsKICAgIGxldCBmaXRfaCA9ICh1NjQ6OmZyb20odykgKiB0aCAvIHR3KS5jbGFtcCgxLCB1NjQ6OmZyb20oaC5tYXgoMSkpKSBhcyB1MzI7CiAgICAoKHcgLSBmaXRfdy5taW4odykpIC8gMiwgKGggLSBmaXRfaC5taW4oaCkpIC8gMiwgZml0X3csIGZpdF9oKQp9CgovLy8gQ3V0cyBhbiBlbmNvZGVkIHBpY3R1cmUgdG8gZXhhY3RseSBgdG9gIHBpeGVscyBhbmQgc2F2ZXMgaXQgYXMgYSBKUEVHLgpwdWIgZm4gc2F2ZV9jdXQoYnl0ZXM6ICZbdThdLCB0bzogKHUzMiwgdTMyKSwgZmlsZTogJnN0ZDo6cGF0aDo6UGF0aCkgLT4gUmVzdWx0PCgpPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCB3aWM6IElXSUNJbWFnaW5nRmFjdG9yeSA9IENvQ3JlYXRlSW5zdGFuY2UoJkNMU0lEX1dJQ0ltYWdpbmdGYWN0b3J5LCBOb25lLCBDTFNDVFhfSU5QUk9DX1NFUlZFUik/OwogICAgICAgIGxldCBzdHJlYW0gPSB3aWMuQ3JlYXRlU3RyZWFtKCk/OwogICAgICAgIHN0cmVhbS5Jbml0aWFsaXplRnJvbU1lbW9yeShieXRlcyk/OwogICAgICAgIGxldCBkZWNvZGVyID0gd2ljLkNyZWF0ZURlY29kZXJGcm9tU3RyZWFtKCZzdHJlYW0sIHN0ZDo6cHRyOjpudWxsKCksIFdJQ0RlY29kZU1ldGFkYXRhQ2FjaGVPbkRlbWFuZCk/OwogICAgICAgIGxldCBmcmFtZSA9IGRlY29kZXIuR2V0RnJhbWUoMCk/OwogICAgICAgIGxldCAobXV0IHcsIG11dCBoKSA9ICgwdTMyLCAwdTMyKTsKICAgICAgICBmcmFtZS5HZXRTaXplKCZtdXQgdywgJm11dCBoKT87CiAgICAgICAgbGV0ICh4LCB5LCBjdywgY2gpID0gbWlkZGxlKCh3LCBoKSwgdG8pOwogICAgICAgIGxldCBjdXQgPSB3aWMuQ3JlYXRlQml0bWFwQ2xpcHBlcigpPzsKICAgICAgICBjdXQuSW5pdGlhbGl6ZSgmZnJhbWUsICZXSUNSZWN0IHsgWDogeCBhcyBpMzIsIFk6IHkgYXMgaTMyLCBXaWR0aDogY3cgYXMgaTMyLCBIZWlnaHQ6IGNoIGFzIGkzMiB9KT87CiAgICAgICAgbGV0IGNvbnYgPSB3aWMuQ3JlYXRlRm9ybWF0Q29udmVydGVyKCk/OwogICAgICAgIGNvbnYuSW5pdGlhbGl6ZSgmY3V0LCAmR1VJRF9XSUNQaXhlbEZvcm1hdDI0YnBwQkdSLCBXSUNCaXRtYXBEaXRoZXJUeXBlTm9uZSwgTm9uZSwgMC4wLCBXSUNCaXRtYXBQYWxldHRlVHlwZU1lZGlhbkN1dCk/OwogICAgICAgIGxldCBzY2FsZXIgPSB3aWMuQ3JlYXRlQml0bWFwU2NhbGVyKCk/OwogICAgICAgIHNjYWxlci5Jbml0aWFsaXplKCZjb252LCB0by4wLCB0by4xLCBXSUNCaXRtYXBJbnRlcnBvbGF0aW9uTW9kZUZhbnQpPzsKCiAgICAgICAgbGV0IG91dCA9IHdpYy5DcmVhdGVTdHJlYW0oKT87CiAgICAgICAgb3V0LkluaXRpYWxpemVGcm9tRmlsZW5hbWUoJndpbmRvd3M6OmNvcmU6OkhTVFJJTkc6OmZyb20oZmlsZSksIEdFTkVSSUNfV1JJVEUuMCk/OwogICAgICAgIGxldCBlbmNvZGVyID0gd2ljLkNyZWF0ZUVuY29kZXIoJkdVSURfQ29udGFpbmVyRm9ybWF0SnBlZywgc3RkOjpwdHI6Om51bGwoKSk/OwogICAgICAgIGVuY29kZXIuSW5pdGlhbGl6ZSgmb3V0LCBXSUNCaXRtYXBFbmNvZGVyTm9DYWNoZSk/OwogICAgICAgIGxldCAobXV0IHBhZ2UsIG11dCBvcHRpb25zKSA9IChOb25lLCBOb25lKTsKICAgICAgICBlbmNvZGVyLkNyZWF0ZU5ld0ZyYW1lKCZtdXQgcGFnZSwgJm11dCBvcHRpb25zKT87CiAgICAgICAgbGV0IHBhZ2UgPSBwYWdlLm9rX29yX2Vsc2Uod2luZG93czo6Y29yZTo6RXJyb3I6OmZyb21fdGhyZWFkKT87CiAgICAgICAgaWYgbGV0IFNvbWUobykgPSAmb3B0aW9ucyB7CiAgICAgICAgICAgIGxldCBtdXQgbmFtZSA9IHdpbmRvd3M6OmNvcmU6OnchKCJJbWFnZVF1YWxpdHkiKS5hc193aWRlKCkuaXRlcigpLmNvcGllZCgpLmNoYWluKFswXSkuY29sbGVjdDo6PFZlYzx1MTY+PigpOwogICAgICAgICAgICBsZXQgcXVhbGl0eSA9IFBST1BCQUcyIHsgcHN0ck5hbWU6IHdpbmRvd3M6OmNvcmU6OlBXU1RSKG5hbWUuYXNfbXV0X3B0cigpKSwgLi5EZWZhdWx0OjpkZWZhdWx0KCkgfTsKICAgICAgICAgICAgby5Xcml0ZSgxLCAmcXVhbGl0eSwgJlZBUklBTlQ6OmZyb20oSlBFR19RVUFMSVRZKSk/OwogICAgICAgIH0KICAgICAgICBwYWdlLkluaXRpYWxpemUob3B0aW9ucy5hc19yZWYoKSk/OwogICAgICAgIHBhZ2UuU2V0U2l6ZSh0by4wLCB0by4xKT87CiAgICAgICAgcGFnZS5TZXRQaXhlbEZvcm1hdCgmbXV0IEdVSURfV0lDUGl4ZWxGb3JtYXQyNGJwcEJHUi5jbG9uZSgpKT87CiAgICAgICAgcGFnZS5Xcml0ZVNvdXJjZSgmc2NhbGVyLCBzdGQ6OnB0cjo6bnVsbCgpKT87CiAgICAgICAgcGFnZS5Db21taXQoKT87CiAgICAgICAgZW5jb2Rlci5Db21taXQoKQogICAgfQp9CgovLy8gVXBsb2FkcyBwcmVtdWx0aXBsaWVkIEJHUkEgcGl4ZWxzIGFzIGEgZGV2aWNlLXdpZGUgRDJEIGJpdG1hcC4KcHViKGNyYXRlKSBmbiB1cGxvYWRfcGJncmEoZGV2OiAmUmVuZGVyRGV2aWNlLCB3OiB1MzIsIGg6IHUzMiwgcHg6ICZbdThdKSAtPiBSZXN1bHQ8SUQyRDFCaXRtYXAxPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBjdHggPSBkZXYuZDJkLkNyZWF0ZURldmljZUNvbnRleHQoRDJEMV9ERVZJQ0VfQ09OVEVYVF9PUFRJT05TX05PTkUpPzsKICAgICAgICBsZXQgcHJvcHMgPSBEMkQxX0JJVE1BUF9QUk9QRVJUSUVTMSB7CiAgICAgICAgICAgIHBpeGVsRm9ybWF0OiBEMkQxX1BJWEVMX0ZPUk1BVCB7IGZvcm1hdDogRFhHSV9GT1JNQVRfQjhHOFI4QThfVU5PUk0sIGFscGhhTW9kZTogRDJEMV9BTFBIQV9NT0RFX1BSRU1VTFRJUExJRUQgfSwKICAgICAgICAgICAgZHBpWDogOTYuMCwKICAgICAgICAgICAgZHBpWTogOTYuMCwKICAgICAgICAgICAgYml0bWFwT3B0aW9uczogRDJEMV9CSVRNQVBfT1BUSU9OU19OT05FLAogICAgICAgICAgICBjb2xvckNvbnRleHQ6IHN0ZDo6bWVtOjpNYW51YWxseURyb3A6Om5ldyhOb25lKSwKICAgICAgICB9OwogICAgICAgIGN0eC5DcmVhdGVCaXRtYXAoRDJEX1NJWkVfVSB7IHdpZHRoOiB3LCBoZWlnaHQ6IGggfSwgU29tZShweC5hc19wdHIoKSBhcyAqY29uc3QgXyksIHcgKiA0LCAmcHJvcHMpCiAgICB9Cn0KCi8vLyBUaGUgZXhlJ3Mgc2hlbGwgaWNvbiAoMzIgcHgsIHNvIGl0IHN0YXlzIHNoYXJwIG9uIGhpZ2gtRFBJIHNjcmVlbnMpLgpwdWIgZm4gZXhlX2ljb24oZGV2OiAmUmVuZGVyRGV2aWNlLCBwYXRoOiAmc3RyKSAtPiBSZXN1bHQ8SUQyRDFCaXRtYXAxPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBtdXQgaW5mbyA9IFNIRklMRUlORk9XOjpkZWZhdWx0KCk7CiAgICAgICAgbGV0IHdpZGUgPSB3aW5kb3dzOjpjb3JlOjpIU1RSSU5HOjpmcm9tKHBhdGgpOwogICAgICAgIGxldCBvayA9IFNIR2V0RmlsZUluZm9XKAogICAgICAgICAgICAmd2lkZSwKICAgICAgICAgICAgRklMRV9GTEFHU19BTkRfQVRUUklCVVRFUygwKSwKICAgICAgICAgICAgU29tZSgmbXV0IGluZm8pLAogICAgICAgICAgICBzaXplX29mOjo8U0hGSUxFSU5GT1c+KCkgYXMgdTMyLAogICAgICAgICAgICBTSEdGSV9JQ09OIHwgU0hHRklfTEFSR0VJQ09OLAogICAgICAgICk7CiAgICAgICAgaWYgb2sgPT0gMCB8fCBpbmZvLmhJY29uLmlzX2ludmFsaWQoKSB7CiAgICAgICAgICAgIHJldHVybiBFcnIod2luZG93czo6Y29yZTo6RXJyb3I6OmZyb21fdGhyZWFkKCkpOwogICAgICAgIH0KICAgICAgICBsZXQgcmVzdWx0ID0gaWNvbl9iaXRtYXAoZGV2LCBpbmZvLmhJY29uLCB1MzI6Ok1BWCk7CiAgICAgICAgbGV0IF8gPSBEZXN0cm95SWNvbihpbmZvLmhJY29uKTsKICAgICAgICByZXN1bHQKICAgIH0KfQoKLy8vIEFuIGljb24gYXMgYSBiaXRtYXAgYXQgaXRzIG93biBwaXhlbCBzaXplLCBvciBzaHJ1bmsgKHNtb290aGx5KSB0bwovLy8gYG1heF9weGAgd2hlbiBpdCBpcyBsYXJnZXIuIFRoZSBpY29uIHN0YXlzIHRoZSBjYWxsZXIncy4KcHViIGZuIGljb25fYml0bWFwKGRldjogJlJlbmRlckRldmljZSwgaWNvbjogSElDT04sIG1heF9weDogdTMyKSAtPiBSZXN1bHQ8SUQyRDFCaXRtYXAxPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCB3aWM6IElXSUNJbWFnaW5nRmFjdG9yeSA9IENvQ3JlYXRlSW5zdGFuY2UoJkNMU0lEX1dJQ0ltYWdpbmdGYWN0b3J5LCBOb25lLCBDTFNDVFhfSU5QUk9DX1NFUlZFUik/OwogICAgICAgIGxldCBzcmMgPSB3aWMuQ3JlYXRlQml0bWFwRnJvbUhJQ09OKGljb24pPzsKICAgICAgICBsZXQgKG11dCB3LCBtdXQgaCkgPSAoMHUzMiwgMHUzMik7CiAgICAgICAgc3JjLkdldFNpemUoJm11dCB3LCAmbXV0IGgpPzsKICAgICAgICBsZXQgY29udiA9IHdpYy5DcmVhdGVGb3JtYXRDb252ZXJ0ZXIoKT87CiAgICAgICAgY29udi5Jbml0aWFsaXplKCZzcmMsICZHVUlEX1dJQ1BpeGVsRm9ybWF0MzJicHBQQkdSQSwgV0lDQml0bWFwRGl0aGVyVHlwZU5vbmUsIE5vbmUsIDAuMCwgV0lDQml0bWFwUGFsZXR0ZVR5cGVNZWRpYW5DdXQpPzsKICAgICAgICBpZiB3Lm1heChoKSA8PSBtYXhfcHggewogICAgICAgICAgICBsZXQgbXV0IHB4ID0gdmVjIVswdTg7ICh3ICogaCAqIDQpIGFzIHVzaXplXTsKICAgICAgICAgICAgY29udi5Db3B5UGl4ZWxzKHN0ZDo6cHRyOjpudWxsKCksIHcgKiA0LCAmbXV0IHB4KT87CiAgICAgICAgICAgIHJldHVybiB1cGxvYWRfcGJncmEoZGV2LCB3LCBoLCAmcHgpOwogICAgICAgIH0KICAgICAgICBsZXQgKHN3LCBzaCkgPSAoKHcgKiBtYXhfcHggLyB3Lm1heChoKSkubWF4KDEpLCAoaCAqIG1heF9weCAvIHcubWF4KGgpKS5tYXgoMSkpOwogICAgICAgIGxldCBzY2FsZXIgPSB3aWMuQ3JlYXRlQml0bWFwU2NhbGVyKCk/OwogICAgICAgIHNjYWxlci5Jbml0aWFsaXplKCZjb252LCBzdywgc2gsIFdJQ0JpdG1hcEludGVycG9sYXRpb25Nb2RlSGlnaFF1YWxpdHlDdWJpYyk/OwogICAgICAgIGxldCBtdXQgcHggPSB2ZWMhWzB1ODsgKHN3ICogc2ggKiA0KSBhcyB1c2l6ZV07CiAgICAgICAgc2NhbGVyLkNvcHlQaXhlbHMoc3RkOjpwdHI6Om51bGwoKSwgc3cgKiA0LCAmbXV0IHB4KT87CiAgICAgICAgdXBsb2FkX3BiZ3JhKGRldiwgc3csIHNoLCAmcHgpCiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIGZpbGwoYjogdTgsIGc6IHU4LCByOiB1OCwgbjogdXNpemUpIC0+IFZlYzx1OD4gewogICAgICAgIFtiLCBnLCByLCAyNTVdLnJlcGVhdChuKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHZpdmlkX2FydF9naXZlc19hX2JyaWdodF9hY2NlbnRfb2ZfdGhlX3NhbWVfaHVlKCkgewogICAgICAgIGxldCBjID0gYWNjZW50X2Zyb21fcGl4ZWxzKCZmaWxsKDIwLCAyMCwgMTYwLCA2NCkpLmV4cGVjdCgicmVkIGFydCBoYXMgYW4gYWNjZW50Iik7CiAgICAgICAgYXNzZXJ0IShjLjAgPiAyMDAgJiYgYy4xIDwgMTIwICYmIGMuMiA8IDEyMCwgIntjOj99Iik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gY3V0dGluZ19rZWVwc190aGVfbWlkZGxlX2luX3RoZV9zY3JlZW5zX3NoYXBlKCkgewogICAgICAgIGFzc2VydF9lcSEobWlkZGxlKCgzODQwLCAyMTYwKSwgKDE5MjAsIDEwODApKSwgKDAsIDAsIDM4NDAsIDIxNjApKTsKICAgICAgICAvLyBUb28gd2lkZTogdGhlIHNpZGVzIGdvLiBUb28gdGFsbDogdG9wIGFuZCBib3R0b20uCiAgICAgICAgYXNzZXJ0X2VxIShtaWRkbGUoKDM0NDAsIDE0NDApLCAoMTkyMCwgMTA4MCkpLCAoNDQwLCAwLCAyNTYwLCAxNDQwKSk7CiAgICAgICAgYXNzZXJ0X2VxIShtaWRkbGUoKDE5MjAsIDEyMDApLCAoMTkyMCwgMTA4MCkpLCAoMCwgNjAsIDE5MjAsIDEwODApKTsKICAgICAgICBhc3NlcnRfZXEhKG1pZGRsZSgoMSwgMSksICgxOTIwLCAxMDgwKSksICgwLCAwLCAxLCAxKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9jdXRfcGljdHVyZV9pc19zYXZlZF9hdF90aGVfc2NyZWVuc19zaXplKCkgewogICAgICAgIHVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OntDT0lOSVRfTVVMVElUSFJFQURFRCwgQ29Jbml0aWFsaXplRXh9OwogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBfID0gQ29Jbml0aWFsaXplRXgoTm9uZSwgQ09JTklUX01VTFRJVEhSRUFERUQpOwogICAgICAgIH0KICAgICAgICAvLyBBIDMww5czMCB3aGl0ZSBiaXRtYXAgZmlsZSwgY3V0IHRvIDE2w5c5LgogICAgICAgIGxldCAobiwgaGVhZCkgPSAoMzB1MzIsIDU0dTMyKTsKICAgICAgICBsZXQgbXV0IGJtcCA9IGIiQk0iLnRvX3ZlYygpOwogICAgICAgIGZvciB2IGluIFtoZWFkICsgbiAqIG4gKiA0LCAwLCBoZWFkLCA0MCwgbiwgbl0gewogICAgICAgICAgICBibXAuZXh0ZW5kKHYudG9fbGVfYnl0ZXMoKSk7CiAgICAgICAgfQogICAgICAgIGJtcC5leHRlbmQoWzEsIDAsIDMyLCAwXSk7CiAgICAgICAgYm1wLmV4dGVuZChbMHU4OyAyNF0pOwogICAgICAgIGJtcC5leHRlbmQodmVjIVsweEZGOyAobiAqIG4gKiA0KSBhcyB1c2l6ZV0pOwogICAgICAgIGxldCBmaWxlID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKCJwaXhlbHBlcmNoLWN1dC17fS5qcGciLCBzdGQ6OnByb2Nlc3M6OmlkKCkpKTsKICAgICAgICBzYXZlX2N1dCgmYm1wLCAoMTYsIDkpLCAmZmlsZSkuZXhwZWN0KCJzYXZlZCIpOwogICAgICAgIGxldCBnb3QgPSBkZWNvZGVfcGl4ZWxzKCZzdGQ6OmZzOjpyZWFkKCZmaWxlKS51bndyYXAoKSwgMTAwKS51bndyYXAoKTsKICAgICAgICBzdGQ6OmZzOjpyZW1vdmVfZmlsZSgmZmlsZSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxISgoZ290LjAsIGdvdC4xKSwgKDE2LCA5KSk7CiAgICAgICAgYXNzZXJ0IShnb3QuMi5pdGVyKCkuYWxsKHxjfCAqYyA+IDI1MCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGdyZXlfYXJ0X2dpdmVzX25vX2FjY2VudCgpIHsKICAgICAgICBhc3NlcnRfZXEhKGFjY2VudF9mcm9tX3BpeGVscygmZmlsbCgxMjgsIDEyOCwgMTI4LCA2NCkpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGFjY2VudF9mcm9tX3BpeGVscygmW10pLCBOb25lKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjb2xvdXJmdWxfcGl4ZWxzX291dHdlaWdoX2FfZ3JleV9iYWNrZ3JvdW5kKCkgewogICAgICAgIGxldCBtdXQgcHggPSBmaWxsKDIwMCwgMjAwLCAyMDAsIDkwKTsKICAgICAgICBweC5leHRlbmQoZmlsbCgyMjAsIDYwLCAxMCwgMzApKTsgLy8gYmx1ZS1pc2gKICAgICAgICBsZXQgYyA9IGFjY2VudF9mcm9tX3BpeGVscygmcHgpLmV4cGVjdCgiYWNjZW50Iik7CiAgICAgICAgYXNzZXJ0IShjLjIgPiBjLjAsICJibHVlIHdpbnM6IHtjOj99Iik7CiAgICB9Cn0K
+//! Album art and app icons: decode once with WIC, scale down, upload as a D2D bitmap, and
+//! pick an accent colour from it.
+
+use windows::Win32::Graphics::Direct2D::Common::{D2D_SIZE_U, D2D1_ALPHA_MODE_PREMULTIPLIED, D2D1_PIXEL_FORMAT};
+use windows::Win32::Graphics::Direct2D::{
+    D2D1_BITMAP_OPTIONS_NONE, D2D1_BITMAP_PROPERTIES1, D2D1_DEVICE_CONTEXT_OPTIONS_NONE, ID2D1Bitmap1,
+};
+use windows::Win32::Graphics::Dxgi::Common::DXGI_FORMAT_B8G8R8A8_UNORM;
+use windows::Win32::Graphics::Imaging::{
+    CLSID_WICImagingFactory, GUID_ContainerFormatJpeg, GUID_WICPixelFormat24bppBGR, GUID_WICPixelFormat32bppPBGRA, IWICImagingFactory,
+    WICBitmapDitherTypeNone, WICBitmapEncoderNoCache, WICRect,
+    WICBitmapInterpolationModeFant, WICBitmapInterpolationModeHighQualityCubic, WICBitmapPaletteTypeMedianCut,
+    WICDecodeMetadataCacheOnDemand,
+};
+use windows::Win32::Foundation::GENERIC_WRITE;
+use windows::Win32::System::Com::StructuredStorage::PROPBAG2;
+use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, CoCreateInstance};
+use windows::Win32::System::Variant::VARIANT;
+use windows::Win32::Storage::FileSystem::FILE_FLAGS_AND_ATTRIBUTES;
+use windows::Win32::UI::Shell::{SHFILEINFOW, SHGFI_ICON, SHGFI_LARGEICON, SHGetFileInfoW};
+use windows::Win32::UI::WindowsAndMessaging::{DestroyIcon, HICON};
+use windows::core::Result;
+
+use crate::config::Rgba;
+use crate::render::device::RenderDevice;
+
+/// Below this average saturation the art counts as grey (no accent).
+const MIN_SATURATION: f32 = 0.18;
+const ACCENT_MIN_S: f32 = 0.55;
+const ACCENT_MIN_V: f32 = 0.92;
+/// High enough that a wallpaper shows no blocks.
+const JPEG_QUALITY: f32 = 0.93;
+
+pub fn rgb_to_hsv(r: f32, g: f32, b: f32) -> (f32, f32, f32) {
+    let max = r.max(g).max(b);
+    let min = r.min(g).min(b);
+    let d = max - min;
+    let h = if d == 0.0 {
+        0.0
+    } else if max == r {
+        60.0 * (((g - b) / d).rem_euclid(6.0))
+    } else if max == g {
+        60.0 * ((b - r) / d + 2.0)
+    } else {
+        60.0 * ((r - g) / d + 4.0)
+    };
+    (h, if max == 0.0 { 0.0 } else { d / max }, max)
+}
+
+pub fn hsv_to_rgb(h: f32, s: f32, v: f32) -> (f32, f32, f32) {
+    let c = v * s;
+    let x = c * (1.0 - ((h / 60.0).rem_euclid(2.0) - 1.0).abs());
+    let m = v - c;
+    let (r, g, b) = match h as u32 {
+        0..=59 => (c, x, 0.0),
+        60..=119 => (x, c, 0.0),
+        120..=179 => (0.0, c, x),
+        180..=239 => (0.0, x, c),
+        240..=299 => (x, 0.0, c),
+        _ => (c, 0.0, x),
+    };
+    (r + m, g + m, b + m)
+}
+
+/// A bright, saturated accent from BGRA pixels, or None for grey/dark art.
+/// Each pixel counts by its saturation squared, so colourful parts win over
+/// grey backgrounds.
+pub fn accent_from_pixels(bgra: &[u8]) -> Option<Rgba> {
+    let (mut sr, mut sg, mut sb, mut sw, mut sat_sum, mut n) = (0f32, 0f32, 0f32, 0f32, 0f32, 0f32);
+    for px in bgra.chunks_exact(4) {
+        let (b, g, r) = (px[0] as f32 / 255.0, px[1] as f32 / 255.0, px[2] as f32 / 255.0);
+        let (_, s, v) = rgb_to_hsv(r, g, b);
+        let w = s * s * v;
+        sr += r * w;
+        sg += g * w;
+        sb += b * w;
+        sw += w;
+        sat_sum += s;
+        n += 1.0;
+    }
+    if n == 0.0 || sw == 0.0 || sat_sum / n < MIN_SATURATION {
+        return None;
+    }
+    let (h, s, v) = rgb_to_hsv(sr / sw, sg / sw, sb / sw);
+    let (r, g, b) = hsv_to_rgb(h, s.max(ACCENT_MIN_S), v.max(ACCENT_MIN_V));
+    let to8 = |c: f32| (c.clamp(0.0, 1.0) * 255.0).round() as u8;
+    Some(Rgba(to8(r), to8(g), to8(b), 0xFF))
+}
+
+/// Decoded art ready to draw.
+pub struct Art {
+    pub bitmap: ID2D1Bitmap1,
+    pub accent: Option<Rgba>,
+}
+
+/// Decodes encoded image bytes, scales to fit `max_px` square, and uploads
+/// to the D2D device (bitmaps are device-wide, so any surface can draw it).
+pub fn decode_art(dev: &RenderDevice, bytes: &[u8], max_px: u32) -> Result<Art> {
+    let (w, h, px) = decode_pixels(bytes, max_px)?;
+    Ok(Art { bitmap: upload_pbgra(dev, w, h, &px)?, accent: accent_from_pixels(&px) })
+}
+
+/// Encoded image bytes as premultiplied BGRA, scaled to fit `max_px` square:
+/// (width, height, pixels). Works on any COM thread.
+pub fn decode_pixels(bytes: &[u8], max_px: u32) -> Result<(u32, u32, Vec<u8>)> {
+    unsafe {
+        let wic: IWICImagingFactory = CoCreateInstance(&CLSID_WICImagingFactory, None, CLSCTX_INPROC_SERVER)?;
+        let stream = wic.CreateStream()?;
+        stream.InitializeFromMemory(bytes)?;
+        let decoder = wic.CreateDecoderFromStream(&stream, std::ptr::null(), WICDecodeMetadataCacheOnDemand)?;
+        let frame = decoder.GetFrame(0)?;
+        let (mut w, mut h) = (0u32, 0u32);
+        frame.GetSize(&mut w, &mut h)?;
+        let scale = (max_px as f32 / w.max(h).max(1) as f32).min(1.0);
+        let (tw, th) = (((w as f32 * scale) as u32).max(1), ((h as f32 * scale) as u32).max(1));
+        let scaler = wic.CreateBitmapScaler()?;
+        scaler.Initialize(&frame, tw, th, WICBitmapInterpolationModeFant)?;
+        let conv = wic.CreateFormatConverter()?;
+        conv.Initialize(&scaler, &GUID_WICPixelFormat32bppPBGRA, WICBitmapDitherTypeNone, None, 0.0, WICBitmapPaletteTypeMedianCut)?;
+        let stride = tw * 4;
+        let mut px = vec![0u8; (stride * th) as usize];
+        conv.CopyPixels(std::ptr::null(), stride, &mut px)?;
+        Ok((tw, th, px))
+    }
+}
+
+/// The part of a `w`×`h` picture to keep so that it has the shape of `to`:
+/// the middle, as large as fits (x, y, width, height).
+fn middle((w, h): (u32, u32), to: (u32, u32)) -> (u32, u32, u32, u32) {
+    let (tw, th) = (u64::from(to.0.max(1)), u64::from(to.1.max(1)));
+    let fit_w = (u64::from(h) * tw / th).clamp(1, u64::from(w.max(1))) as u32;
+    let fit_h = (u64::from(w) * th / tw).clamp(1, u64::from(h.max(1))) as u32;
+    ((w - fit_w.min(w)) / 2, (h - fit_h.min(h)) / 2, fit_w, fit_h)
+}
+
+/// Cuts an encoded picture to exactly `to` pixels and saves it as a JPEG.
+pub fn save_cut(bytes: &[u8], to: (u32, u32), file: &std::path::Path) -> Result<()> {
+    unsafe {
+        let wic: IWICImagingFactory = CoCreateInstance(&CLSID_WICImagingFactory, None, CLSCTX_INPROC_SERVER)?;
+        let stream = wic.CreateStream()?;
+        stream.InitializeFromMemory(bytes)?;
+        let decoder = wic.CreateDecoderFromStream(&stream, std::ptr::null(), WICDecodeMetadataCacheOnDemand)?;
+        let frame = decoder.GetFrame(0)?;
+        let (mut w, mut h) = (0u32, 0u32);
+        frame.GetSize(&mut w, &mut h)?;
+        let (x, y, cw, ch) = middle((w, h), to);
+        let cut = wic.CreateBitmapClipper()?;
+        cut.Initialize(&frame, &WICRect { X: x as i32, Y: y as i32, Width: cw as i32, Height: ch as i32 })?;
+        let conv = wic.CreateFormatConverter()?;
+        conv.Initialize(&cut, &GUID_WICPixelFormat24bppBGR, WICBitmapDitherTypeNone, None, 0.0, WICBitmapPaletteTypeMedianCut)?;
+        let scaler = wic.CreateBitmapScaler()?;
+        scaler.Initialize(&conv, to.0, to.1, WICBitmapInterpolationModeFant)?;
+
+        let out = wic.CreateStream()?;
+        out.InitializeFromFilename(&windows::core::HSTRING::from(file), GENERIC_WRITE.0)?;
+        let encoder = wic.CreateEncoder(&GUID_ContainerFormatJpeg, std::ptr::null())?;
+        encoder.Initialize(&out, WICBitmapEncoderNoCache)?;
+        let (mut page, mut options) = (None, None);
+        encoder.CreateNewFrame(&mut page, &mut options)?;
+        let page = page.ok_or_else(windows::core::Error::from_thread)?;
+        if let Some(o) = &options {
+            let mut name = windows::core::w!("ImageQuality").as_wide().iter().copied().chain([0]).collect::<Vec<u16>>();
+            let quality = PROPBAG2 { pstrName: windows::core::PWSTR(name.as_mut_ptr()), ..Default::default() };
+            o.Write(1, &quality, &VARIANT::from(JPEG_QUALITY))?;
+        }
+        page.Initialize(options.as_ref())?;
+        page.SetSize(to.0, to.1)?;
+        page.SetPixelFormat(&mut GUID_WICPixelFormat24bppBGR.clone())?;
+        page.WriteSource(&scaler, std::ptr::null())?;
+        page.Commit()?;
+        encoder.Commit()
+    }
+}
+
+/// Uploads premultiplied BGRA pixels as a device-wide D2D bitmap.
+pub(crate) fn upload_pbgra(dev: &RenderDevice, w: u32, h: u32, px: &[u8]) -> Result<ID2D1Bitmap1> {
+    unsafe {
+        let ctx = dev.d2d.CreateDeviceContext(D2D1_DEVICE_CONTEXT_OPTIONS_NONE)?;
+        let props = D2D1_BITMAP_PROPERTIES1 {
+            pixelFormat: D2D1_PIXEL_FORMAT { format: DXGI_FORMAT_B8G8R8A8_UNORM, alphaMode: D2D1_ALPHA_MODE_PREMULTIPLIED },
+            dpiX: 96.0,
+            dpiY: 96.0,
+            bitmapOptions: D2D1_BITMAP_OPTIONS_NONE,
+            colorContext: std::mem::ManuallyDrop::new(None),
+        };
+        ctx.CreateBitmap(D2D_SIZE_U { width: w, height: h }, Some(px.as_ptr() as *const _), w * 4, &props)
+    }
+}
+
+/// The exe's shell icon (32 px, so it stays sharp on high-DPI screens).
+pub fn exe_icon(dev: &RenderDevice, path: &str) -> Result<ID2D1Bitmap1> {
+    unsafe {
+        let mut info = SHFILEINFOW::default();
+        let wide = windows::core::HSTRING::from(path);
+        let ok = SHGetFileInfoW(
+            &wide,
+            FILE_FLAGS_AND_ATTRIBUTES(0),
+            Some(&mut info),
+            size_of::<SHFILEINFOW>() as u32,
+            SHGFI_ICON | SHGFI_LARGEICON,
+        );
+        if ok == 0 || info.hIcon.is_invalid() {
+            return Err(windows::core::Error::from_thread());
+        }
+        let result = icon_bitmap(dev, info.hIcon, u32::MAX);
+        let _ = DestroyIcon(info.hIcon);
+        result
+    }
+}
+
+/// An icon as a bitmap at its own pixel size, or shrunk (smoothly) to
+/// `max_px` when it is larger. The icon stays the caller's.
+pub fn icon_bitmap(dev: &RenderDevice, icon: HICON, max_px: u32) -> Result<ID2D1Bitmap1> {
+    unsafe {
+        let wic: IWICImagingFactory = CoCreateInstance(&CLSID_WICImagingFactory, None, CLSCTX_INPROC_SERVER)?;
+        let src = wic.CreateBitmapFromHICON(icon)?;
+        let (mut w, mut h) = (0u32, 0u32);
+        src.GetSize(&mut w, &mut h)?;
+        let conv = wic.CreateFormatConverter()?;
+        conv.Initialize(&src, &GUID_WICPixelFormat32bppPBGRA, WICBitmapDitherTypeNone, None, 0.0, WICBitmapPaletteTypeMedianCut)?;
+        if w.max(h) <= max_px {
+            let mut px = vec![0u8; (w * h * 4) as usize];
+            conv.CopyPixels(std::ptr::null(), w * 4, &mut px)?;
+            return upload_pbgra(dev, w, h, &px);
+        }
+        let (sw, sh) = ((w * max_px / w.max(h)).max(1), (h * max_px / w.max(h)).max(1));
+        let scaler = wic.CreateBitmapScaler()?;
+        scaler.Initialize(&conv, sw, sh, WICBitmapInterpolationModeHighQualityCubic)?;
+        let mut px = vec![0u8; (sw * sh * 4) as usize];
+        scaler.CopyPixels(std::ptr::null(), sw * 4, &mut px)?;
+        upload_pbgra(dev, sw, sh, &px)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn fill(b: u8, g: u8, r: u8, n: usize) -> Vec<u8> {
+        [b, g, r, 255].repeat(n)
+    }
+
+    #[test]
+    fn vivid_art_gives_a_bright_accent_of_the_same_hue() {
+        let c = accent_from_pixels(&fill(20, 20, 160, 64)).expect("red art has an accent");
+        assert!(c.0 > 200 && c.1 < 120 && c.2 < 120, "{c:?}");
+    }
+
+    #[test]
+    fn cutting_keeps_the_middle_in_the_screens_shape() {
+        assert_eq!(middle((3840, 2160), (1920, 1080)), (0, 0, 3840, 2160));
+        // Too wide: the sides go. Too tall: top and bottom.
+        assert_eq!(middle((3440, 1440), (1920, 1080)), (440, 0, 2560, 1440));
+        assert_eq!(middle((1920, 1200), (1920, 1080)), (0, 60, 1920, 1080));
+        assert_eq!(middle((1, 1), (1920, 1080)), (0, 0, 1, 1));
+    }
+
+    #[test]
+    fn a_cut_picture_is_saved_at_the_screens_size() {
+        use windows::Win32::System::Com::{COINIT_MULTITHREADED, CoInitializeEx};
+        unsafe {
+            let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+        }
+        // A 30×30 white bitmap file, cut to 16×9.
+        let (n, head) = (30u32, 54u32);
+        let mut bmp = b"BM".to_vec();
+        for v in [head + n * n * 4, 0, head, 40, n, n] {
+            bmp.extend(v.to_le_bytes());
+        }
+        bmp.extend([1, 0, 32, 0]);
+        bmp.extend([0u8; 24]);
+        bmp.extend(vec![0xFF; (n * n * 4) as usize]);
+        let file = std::env::temp_dir().join(format!("pixelperch-cut-{}.jpg", std::process::id()));
+        save_cut(&bmp, (16, 9), &file).expect("saved");
+        let got = decode_pixels(&std::fs::read(&file).unwrap(), 100).unwrap();
+        std::fs::remove_file(&file).unwrap();
+        assert_eq!((got.0, got.1), (16, 9));
+        assert!(got.2.iter().all(|c| *c > 250));
+    }
+
+    #[test]
+    fn grey_art_gives_no_accent() {
+        assert_eq!(accent_from_pixels(&fill(128, 128, 128, 64)), None);
+        assert_eq!(accent_from_pixels(&[]), None);
+    }
+
+    #[test]
+    fn colourful_pixels_outweigh_a_grey_background() {
+        let mut px = fill(200, 200, 200, 90);
+        px.extend(fill(220, 60, 10, 30)); // blue-ish
+        let c = accent_from_pixels(&px).expect("accent");
+        assert!(c.2 > c.0, "blue wins: {c:?}");
+    }
+}

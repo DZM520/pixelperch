@@ -1,1 +1,8 @@
-Ly8hIFRoZSBTZXR0aW5ncyB3aW5kb3c6IGV2ZXJ5IGNvbmZpZyBvcHRpb24gYXMgYSBzd2l0Y2gsIGNob2ljZSBvciBzbGlkZXIuCgpwdWIgbW9kIGFwcHM7CnB1YiBtb2QgY2FsZW5kYXJzOwpwdWIgbW9kIGVkaXQ7CnB1YiBtb2QgbW9kZWw7CnB1YiBtb2Qgd2lkZ2V0czsKcHViIG1vZCB3aW5kb3c7Cg==
+//! The Settings window: every config option as a switch, choice or slider.
+
+pub mod apps;
+pub mod calendars;
+pub mod edit;
+pub mod model;
+pub mod widgets;
+pub mod window;

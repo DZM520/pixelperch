@@ -1,1 +1,30 @@
-IyBPbmx5IHdoZW4gc29tZXRoaW5nIGluIHBhY2thZ2VcY29udGVudCBjaGFuZ2VzOiBtYWtlcyB0aGUgc21hbGwgcGFja2FnZQojIHRoYXQgZ2l2ZXMgdGhlIGFwcCBpdHMgaWRlbnRpdHksIGZvciBub3RpZmljYXRpb25zLiBSYWlzZSB0aGUgdmVyc2lvbiBpbgojIHBhY2thZ2VcY29udGVudFxBcHB4TWFuaWZlc3QueG1sIGFuZCBpbiBzcmNcc2V0dXBcaWRlbnRpdHkucnMgZmlyc3QuCiMKIyAgIHBvd2Vyc2hlbGwgLUV4ZWN1dGlvblBvbGljeSBCeXBhc3MgLUZpbGUgc2NyaXB0c1xtYWtlLXBhY2thZ2UucHMxCiMKIyBFdmVyeSBQQyB3aXRoIFBpeGVsUGVyY2ggdHJ1c3RzIHRoZSBwYWNrYWdlJ3MgY2VydGlmaWNhdGUuIEl0cyBrZXkgaXMgbWFkZQojIGhlcmUsIHNpZ25zIHRoaXMgb25lIHBhY2thZ2UgYW5kIGlzIGRlc3Ryb3llZCBhZ2Fpbiwgc28gbm9ib2R5IGNhbiBldmVyIHNpZ24KIyBhbnl0aGluZyBlbHNlIHdpdGggaXQuIFRoZSBwcmljZTogYSBuZXcgcGFja2FnZSBoYXMgYSBuZXcgY2VydGlmaWNhdGUsIGFuZAojIGV2ZXJ5Ym9keSBoYXMgdG8gc2F5IFllcyB0byBpdCBvbmNlIG1vcmUuCiRFcnJvckFjdGlvblByZWZlcmVuY2UgPSAnU3RvcCcKJHJvb3QgPSBTcGxpdC1QYXRoICRQU1NjcmlwdFJvb3QKJGtpdHMgPSBAKCdFOlxXaW5kb3dzIEtpdHNcMTBcYmluJywgJ0M6XFByb2dyYW0gRmlsZXMgKHg4NilcV2luZG93cyBLaXRzXDEwXGJpbicpIHwgV2hlcmUtT2JqZWN0IHsgVGVzdC1QYXRoICRfIH0KJGJpbiA9ICRraXRzIHwgRm9yRWFjaC1PYmplY3QgeyBHZXQtQ2hpbGRJdGVtICRfIC1EaXJlY3RvcnkgfSB8IFdoZXJlLU9iamVjdCB7IFRlc3QtUGF0aCAoSm9pbi1QYXRoICRfLkZ1bGxOYW1lICd4NjRcbWFrZWFwcHguZXhlJykgfSB8CiAgICBTb3J0LU9iamVjdCB7IFt2ZXJzaW9uXSRfLk5hbWUgfSAtRGVzY2VuZGluZyB8IFNlbGVjdC1PYmplY3QgLUZpcnN0IDEKaWYgKC1ub3QgJGJpbikgeyB0aHJvdyAnV2luZG93cyBTREsgKG1ha2VhcHB4LmV4ZSkgbm90IGZvdW5kJyB9CiRtc2l4ID0gSm9pbi1QYXRoICRyb290ICdwYWNrYWdlXHBpeGVscGVyY2gubXNpeCcKJiAoSm9pbi1QYXRoICRiaW4uRnVsbE5hbWUgJ3g2NFxtYWtlYXBweC5leGUnKSBwYWNrIC9kIChKb2luLVBhdGggJHJvb3QgJ3BhY2thZ2VcY29udGVudCcpIC9wICRtc2l4IC9udiAvbyB8IE91dC1OdWxsCmlmICgkTEFTVEVYSVRDT0RFIC1uZSAwKSB7IHRocm93ICdtYWtlYXBweCBmYWlsZWQnIH0KCiRjZXJ0ID0gTmV3LVNlbGZTaWduZWRDZXJ0aWZpY2F0ZSAtVHlwZSBDdXN0b20gLVN1YmplY3QgJ0NOPVBpeGVsUGVyY2ggRGV2JyAtS2V5VXNhZ2UgRGlnaXRhbFNpZ25hdHVyZSAtS2V5RXhwb3J0UG9saWN5IE5vbkV4cG9ydGFibGUgLUZyaWVuZGx5TmFtZSAnUGl4ZWxQZXJjaCcgYAogICAgLU5vdEFmdGVyIChHZXQtRGF0ZSkuQWRkWWVhcnMoMjApIC1DZXJ0U3RvcmVMb2NhdGlvbiBDZXJ0OlxDdXJyZW50VXNlclxNeSAtVGV4dEV4dGVuc2lvbiBAKCcyLjUuMjkuMzc9e3RleHR9MS4zLjYuMS41LjUuNy4zLjMnLCAnMi41LjI5LjE5PXt0ZXh0fScpCnRyeSB7CiAgICAmIChKb2luLVBhdGggJGJpbi5GdWxsTmFtZSAneDY0XHNpZ250b29sLmV4ZScpIHNpZ24gL2ZkIFNIQTI1NiAvc2hhMSAkY2VydC5UaHVtYnByaW50IC9zIE15ICRtc2l4IHwgT3V0LU51bGwKICAgIGlmICgkTEFTVEVYSVRDT0RFIC1uZSAwKSB7IHRocm93ICdzaWdudG9vbCBmYWlsZWQnIH0KICAgIEV4cG9ydC1DZXJ0aWZpY2F0ZSAtQ2VydCAkY2VydCAtRmlsZVBhdGggKEpvaW4tUGF0aCAkcm9vdCAncGFja2FnZVxwaXhlbHBlcmNoLmNlcicpIHwgT3V0LU51bGwKfSBmaW5hbGx5IHsKICAgIFJlbW92ZS1JdGVtICJDZXJ0OlxDdXJyZW50VXNlclxNeVwkKCRjZXJ0LlRodW1icHJpbnQpIiAtRGVsZXRlS2V5Cn0KIlBhY2thZ2UgYW5kIGNlcnRpZmljYXRlIGFyZSBpbiBwYWNrYWdlXDsgdGhlIGtleSBpcyBnb25lLiIK
+# Only when something in package\content changes: makes the small package
+# that gives the app its identity, for notifications. Raise the version in
+# package\content\AppxManifest.xml and in src\setup\identity.rs first.
+#
+#   powershell -ExecutionPolicy Bypass -File scripts\make-package.ps1
+#
+# Every PC with PixelPerch trusts the package's certificate. Its key is made
+# here, signs this one package and is destroyed again, so nobody can ever sign
+# anything else with it. The price: a new package has a new certificate, and
+# everybody has to say Yes to it once more.
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot
+$kits = @('E:\Windows Kits\10\bin', 'C:\Program Files (x86)\Windows Kits\10\bin') | Where-Object { Test-Path $_ }
+$bin = $kits | ForEach-Object { Get-ChildItem $_ -Directory } | Where-Object { Test-Path (Join-Path $_.FullName 'x64\makeappx.exe') } |
+    Sort-Object { [version]$_.Name } -Descending | Select-Object -First 1
+if (-not $bin) { throw 'Windows SDK (makeappx.exe) not found' }
+$msix = Join-Path $root 'package\pixelperch.msix'
+& (Join-Path $bin.FullName 'x64\makeappx.exe') pack /d (Join-Path $root 'package\content') /p $msix /nv /o | Out-Null
+if ($LASTEXITCODE -ne 0) { throw 'makeappx failed' }
+
+$cert = New-SelfSignedCertificate -Type Custom -Subject 'CN=PixelPerch Dev' -KeyUsage DigitalSignature -KeyExportPolicy NonExportable -FriendlyName 'PixelPerch' `
+    -NotAfter (Get-Date).AddYears(20) -CertStoreLocation Cert:\CurrentUser\My -TextExtension @('2.5.29.37={text}1.3.6.1.5.5.7.3.3', '2.5.29.19={text}')
+try {
+    & (Join-Path $bin.FullName 'x64\signtool.exe') sign /fd SHA256 /sha1 $cert.Thumbprint /s My $msix | Out-Null
+    if ($LASTEXITCODE -ne 0) { throw 'signtool failed' }
+    Export-Certificate -Cert $cert -FilePath (Join-Path $root 'package\pixelperch.cer') | Out-Null
+} finally {
+    Remove-Item "Cert:\CurrentUser\My\$($cert.Thumbprint)" -DeleteKey
+}
+"Package and certificate are in package\; the key is gone."

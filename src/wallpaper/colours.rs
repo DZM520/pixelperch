@@ -1,1 +1,134 @@
-Ly8hIENvbG91cnMgZm9yIHRoZSBpc2xhbmQgdGFrZW4gZnJvbSB0aGUgZGVza3RvcCdzIHBpY3R1cmUuCgp1c2Ugc3RkOjpwYXRoOjpQYXRoOwp1c2Ugc3RkOjpzeW5jOjpNdXRleDsKdXNlIHN0ZDo6dGltZTo6e0R1cmF0aW9uLCBTeXN0ZW1UaW1lfTsKCnVzZSBzdXBlcjo6ZGVzazsKdXNlIGNyYXRlOjpjb25maWc6OntzZWxmLCBCYWNrZHJvcCwgUmdiYSwgVGhlbWV9Owp1c2UgY3JhdGU6OmV2ZW50czo6e0FwcEV2ZW50LCBFdmVudFNlbmRlcn07CnVzZSBjcmF0ZTo6bmV0Owp1c2UgY3JhdGU6OnJlbmRlcjo6aW1hZ2U6OntkZWNvZGVfcGl4ZWxzLCBoc3ZfdG9fcmdiLCByZ2JfdG9faHN2fTsKCi8vLyBUaGUgcGljdHVyZSBpcyBsb29rZWQgYXQgdGhpcyBzbWFsbC4KY29uc3QgTE9PS19QWDogdTMyID0gNjQ7Ci8vLyBIdWVzIGFyZSBwdXQgaW50byB0aGlzIG1hbnkgYm94ZXM7IHRoZSBmdWxsZXN0IG9uZSB3aW5zLgpjb25zdCBCT1hFUzogdXNpemUgPSAyNDsKLy8vIExlc3MgY29sb3VyIHRoYW4gdGhpcyBpbiBhbGwgKDAuLj0xKTogYSBncmV5IHBpY3R1cmUuCmNvbnN0IEdSRVk6IGYzMiA9IDAuMDI7Ci8vLyBUaGUgYWNjZW50IGlzIGF0IGxlYXN0IHRoaXMgbGlnaHQgKDAuLj0yNTUpLCBzbyBkYXJrIHdvcmRzIHJlYWQgb24gaXQuCmNvbnN0IEFDQ0VOVF9MSUdIVDogZjMyID0gMTUwLjA7Ci8vLyBXaW5kb3dzIGdvZXMgb24gdGVsbGluZyBvZiB0aGUgb2xkIHBpY3R1cmUgZm9yIGEgbW9tZW50Lgpjb25zdCBBRlRFUl9DSEFOR0U6IER1cmF0aW9uID0gRHVyYXRpb246OmZyb21fbWlsbGlzKDE1MDApOwovLy8gSG93IHNlZS10aHJvdWdoIHRoZSBpc2xhbmQgc3RheXMuCmNvbnN0IFRJTlRfQUxQSEE6IHU4ID0gMHhCODsKCi8vLyBUaGUgcGljdHVyZSBsb29rZWQgYXQgbGFzdCwgYW5kIHdoZW4gaXQgd2FzIHdyaXR0ZW4uCnN0YXRpYyBTRUVOOiBNdXRleDxPcHRpb248KFN0cmluZywgT3B0aW9uPFN5c3RlbVRpbWU+KT4+ID0gTXV0ZXg6Om5ldyhOb25lKTsKCi8vLyBUaGUgaHVlIChkZWdyZWVzKSB0aGVyZSBpcyBtb3N0IG9mLCBhbmQgaG93IHNhdHVyYXRlZCBpdCBpcyB0aGVyZS4KZm4gbWFpbl9odWUoYmdyYTogJlt1OF0pIC0+IE9wdGlvbjwoZjMyLCBmMzIpPiB7CiAgICBsZXQgbXV0IGJveGVzID0gWygwZjMyLCAwZjMyLCAwZjMyLCAwZjMyKTsgQk9YRVNdOwogICAgbGV0IG11dCBuID0gMGYzMjsKICAgIGZvciBweCBpbiBiZ3JhLmNodW5rc19leGFjdCg0KSB7CiAgICAgICAgbGV0IChoLCBzLCB2KSA9IHJnYl90b19oc3YoZjMyOjpmcm9tKHB4WzJdKSAvIDI1NS4wLCBmMzI6OmZyb20ocHhbMV0pIC8gMjU1LjAsIGYzMjo6ZnJvbShweFswXSkgLyAyNTUuMCk7CiAgICAgICAgbGV0IHcgPSBzICogdjsKICAgICAgICBsZXQgYiA9ICZtdXQgYm94ZXNbKGggLyAzNjAuMCAqIEJPWEVTIGFzIGYzMikgYXMgdXNpemUgJSBCT1hFU107CiAgICAgICAgbGV0IGEgPSBoLnRvX3JhZGlhbnMoKTsKICAgICAgICAqYiA9IChiLjAgKyB3LCBiLjEgKyBhLnNpbigpICogdywgYi4yICsgYS5jb3MoKSAqIHcsIGIuMyArIHMgKiB3KTsKICAgICAgICBuICs9IDEuMDsKICAgIH0KICAgIGxldCB0b3RhbDogZjMyID0gYm94ZXMuaXRlcigpLm1hcCh8YnwgYi4wKS5zdW0oKTsKICAgIGlmIG4gPT0gMC4wIHx8IHRvdGFsIC8gbiA8IEdSRVkgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgLy8gV2l0aCBpdHMgbmVpZ2hib3Vycywgc28gYSBjb2xvdXIgb24gdGhlIGVkZ2Ugb2YgdHdvIGJveGVzIGlzbid0IGhhbHZlZC4KICAgIGxldCBhcm91bmQgPSB8aTogdXNpemV8IHsKICAgICAgICBbQk9YRVMgLSAxLCAwLCAxXS5pdGVyKCkubWFwKHxkfCBib3hlc1soaSArIGQpICUgQk9YRVNdKS5mb2xkKCgwLjAsIDAuMCwgMC4wLCAwLjApLCB8YSwgYnwgKGEuMCArIGIuMCwgYS4xICsgYi4xLCBhLjIgKyBiLjIsIGEuMyArIGIuMykpCiAgICB9OwogICAgbGV0IGJlc3QgPSAoMC4uQk9YRVMpLm1hcChhcm91bmQpLm1heF9ieSh8YSwgYnwgYS4wLnRvdGFsX2NtcCgmYi4wKSk/OwogICAgU29tZSgoYmVzdC4xLmF0YW4yKGJlc3QuMikudG9fZGVncmVlcygpLnJlbV9ldWNsaWQoMzYwLjApLCBiZXN0LjMgLyBiZXN0LjApKQp9CgpmbiByZ2IoaDogZjMyLCBzOiBmMzIsIHY6IGYzMiwgYTogdTgpIC0+IFJnYmEgewogICAgbGV0IChyLCBnLCBiKSA9IGhzdl90b19yZ2IoaCwgcywgdik7CiAgICBsZXQgdG84ID0gfGM6IGYzMnwgKGMuY2xhbXAoMC4wLCAxLjApICogMjU1LjApLnJvdW5kKCkgYXMgdTg7CiAgICBSZ2JhKHRvOChyKSwgdG84KGcpLCB0bzgoYiksIGEpCn0KCmZuIGxpZ2h0bmVzcyhjOiBSZ2JhKSAtPiBmMzIgewogICAgMC4yOTkgKiBmMzI6OmZyb20oYy4wKSArIDAuNTg3ICogZjMyOjpmcm9tKGMuMSkgKyAwLjExNCAqIGYzMjo6ZnJvbShjLjIpCn0KCi8vLyBBIGRhcmsgaXNsYW5kIGluIHRoZSBwaWN0dXJlJ3Mgb3duIGNvbG91ci4KZm4gdGhlbWVfb2YoYmdyYTogJlt1OF0pIC0+IFRoZW1lIHsKICAgIGxldCBnbGFzcyA9IHx0aW50LCBhY2NlbnR8IFRoZW1lIHsgYmFja2Ryb3A6IEJhY2tkcm9wOjpHbGFzcywgdGludCwgYWNjZW50LCAuLlRoZW1lOjpkZWZhdWx0KCkgfTsKICAgIGxldCBTb21lKChodWUsIHMpKSA9IG1haW5faHVlKGJncmEpIGVsc2UgewogICAgICAgIHJldHVybiBnbGFzcyhSZ2JhKDB4MUUsIDB4MUUsIDB4MjEsIFRJTlRfQUxQSEEpLCBSZ2JhKDB4RTQsIDB4RTQsIDB4RUEsIDB4RkYpKTsKICAgIH07CiAgICAvLyBQYWxlciB1bnRpbCBpdCBpcyBsaWdodCBlbm91Z2ggKHB1cmUgYmx1ZSBpcyBkYXJrIGF0IGl0cyBicmlnaHRlc3QpLgogICAgbGV0IHBhbGUgPSB8aTogaTMyfCByZ2IoaHVlLCAocy5jbGFtcCgwLjQ1LCAwLjc1KSAtIDAuMDUgKiBpIGFzIGYzMikubWF4KDAuMCksIDEuMCwgMHhGRik7CiAgICBsZXQgYWNjZW50ID0gKDAuLikubWFwKHBhbGUpLmZpbmQofGN8IGxpZ2h0bmVzcygqYykgPj0gQUNDRU5UX0xJR0hUKS51bndyYXBfb3IoUmdiYSgweEZGLCAweEZGLCAweEZGLCAweEZGKSk7CiAgICBnbGFzcyhyZ2IoaHVlLCBzLmNsYW1wKDAuMywgMC42KSwgMC4xNywgVElOVF9BTFBIQSksIGFjY2VudCkKfQoKLy8vIExvb2tzIGF0IHRoZSBkZXNrdG9wJ3MgcGljdHVyZSBpbiB0aGUgYmFja2dyb3VuZDsgdGVsbHMgd2hlbiBpdHMgY29sb3VycwovLy8gYXJlIG90aGVycy4gYGNoYW5nZWRgOiBXaW5kb3dzIGhhcyBqdXN0IHNhaWQgdGhlcmUgaXMgYSBuZXcgb25lLgpwdWIgZm4gbG9vayhjaGFuZ2VkOiBib29sLCB0eDogRXZlbnRTZW5kZXIpIHsKICAgIG5ldDo6c3Bhd24oImNvbG91cnMiLCBtb3ZlIHx8IHsKICAgICAgICBpZiBjaGFuZ2VkIHsKICAgICAgICAgICAgc3RkOjp0aHJlYWQ6OnNsZWVwKEFGVEVSX0NIQU5HRSk7CiAgICAgICAgfQogICAgICAgIGxldCBtdXQgc2VlbiA9IFNFRU4ubG9jaygpLnVud3JhcF9vcl9lbHNlKHxlfCBlLmludG9faW5uZXIoKSk7CiAgICAgICAgbGV0IFNvbWUocGF0aCkgPSBkZXNrOjpub3coKS51bndyYXBfb3JfZGVmYXVsdCgpLmludG9faXRlcigpLm1hcCh8c3wgcy5wYXRoKS5maW5kKHxwfCAhcC5pc19lbXB0eSgpKSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgbGV0IG5vdyA9IChwYXRoLmNsb25lKCksIHN0ZDo6ZnM6Om1ldGFkYXRhKFBhdGg6Om5ldygmcGF0aCkpLmFuZF90aGVuKHxtfCBtLm1vZGlmaWVkKCkpLm9rKCkpOwogICAgICAgIGlmIHNlZW4uYXNfcmVmKCkgPT0gU29tZSgmbm93KSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgbGV0IFNvbWUoKF8sIF8sIHB4KSkgPSBzdGQ6OmZzOjpyZWFkKCZwYXRoKS5vaygpLmFuZF90aGVuKHxifCBkZWNvZGVfcGl4ZWxzKCZiLCBMT09LX1BYKS5vaygpKSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgKnNlZW4gPSBTb21lKG5vdyk7CiAgICAgICAgaWYgY29uZmlnOjpzZXRfd2FsbHBhcGVyX3RoZW1lKHRoZW1lX29mKCZweCkpIHsKICAgICAgICAgICAgdHguc2VuZChBcHBFdmVudDo6V2FsbHBhcGVyQ29sb3Vycyk7CiAgICAgICAgfQogICAgfSk7Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIGZpbGwocjogdTgsIGc6IHU4LCBiOiB1OCwgbjogdXNpemUpIC0+IFZlYzx1OD4gewogICAgICAgIFtiLCBnLCByLCAyNTVdLnJlcGVhdChuKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9pc2xhbmRfdGFrZXNfdGhlX2NvbG91cl90aGVyZV9pc19tb3N0X29mKCkgewogICAgICAgIGxldCBweCA9IFtmaWxsKDIwMCwgMTEwLCAzMCwgMzApLCBmaWxsKDIwLCA5MCwgMjAwLCA3MCldLmNvbmNhdCgpOwogICAgICAgIGxldCB0ID0gdGhlbWVfb2YoJnB4KTsKICAgICAgICBhc3NlcnQhKHQudGludC4yID4gdC50aW50LjAgJiYgdC5hY2NlbnQuMiA+IHQuYWNjZW50LjAsICJ7dDo/fSIpOwogICAgICAgIC8vIERhcmsgZW5vdWdoIGZvciB3aGl0ZSB3b3Jkcywgd2l0aCBhbiBhY2NlbnQgZGFyayB3b3JkcyByZWFkIG9uLgogICAgICAgIGFzc2VydCEobGlnaHRuZXNzKHQudGludCkgPCA2MC4wICYmIGxpZ2h0bmVzcyh0LmFjY2VudCkgPj0gQUNDRU5UX0xJR0hUKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBldmVyeV9odWVfZ2l2ZXNfcmVhZGFibGVfY29sb3VycygpIHsKICAgICAgICBmb3IgaCBpbiAwLi4zNjAgewogICAgICAgICAgICBsZXQgYyA9IHJnYihoIGFzIGYzMiwgMS4wLCAxLjAsIDI1NSk7CiAgICAgICAgICAgIGxldCB0ID0gdGhlbWVfb2YoJmZpbGwoYy4wLCBjLjEsIGMuMiwgMTYpKTsKICAgICAgICAgICAgYXNzZXJ0IShsaWdodG5lc3ModC50aW50KSA8IDYwLjAgJiYgbGlnaHRuZXNzKHQuYWNjZW50KSA+PSBBQ0NFTlRfTElHSFQsICJ7aH06IHt0Oj99Iik7CiAgICAgICAgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHJlZHNfb25fYm90aF9zaWRlc19vZl96ZXJvX3N0YXlfcmVkKCkgewogICAgICAgIGxldCB0ID0gdGhlbWVfb2YoJltmaWxsKDIyMCwgMjAsIDQwLCAxMCksIGZpbGwoMjIwLCA0MCwgMjAsIDEwKV0uY29uY2F0KCkpOwogICAgICAgIGFzc2VydCEodC5hY2NlbnQuMCA+IHQuYWNjZW50LjEgJiYgdC5hY2NlbnQuMCA+IHQuYWNjZW50LjIgJiYgdC5hY2NlbnQuMS5hYnNfZGlmZih0LmFjY2VudC4yKSA8IDEyLCAie3Q6P30iKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX2dyZXlfcGljdHVyZV9naXZlc19ncmV5KCkgewogICAgICAgIGxldCB0ID0gdGhlbWVfb2YoJmZpbGwoOTAsIDkwLCA5MCwgMTYpKTsKICAgICAgICBhc3NlcnQhKHQudGludC4wLmFic19kaWZmKHQudGludC4yKSA8IDYgJiYgdC5hY2NlbnQuMC5hYnNfZGlmZih0LmFjY2VudC4yKSA8IDgpOwogICAgICAgIGFzc2VydF9lcSEodGhlbWVfb2YoJltdKS50aW50LCB0LnRpbnQpOwogICAgfQp9Cg==
+//! Colours for the island taken from the desktop's picture.
+
+use std::path::Path;
+use std::sync::Mutex;
+use std::time::{Duration, SystemTime};
+
+use super::desk;
+use crate::config::{self, Backdrop, Rgba, Theme};
+use crate::events::{AppEvent, EventSender};
+use crate::net;
+use crate::render::image::{decode_pixels, hsv_to_rgb, rgb_to_hsv};
+
+/// The picture is looked at this small.
+const LOOK_PX: u32 = 64;
+/// Hues are put into this many boxes; the fullest one wins.
+const BOXES: usize = 24;
+/// Less colour than this in all (0..=1): a grey picture.
+const GREY: f32 = 0.02;
+/// The accent is at least this light (0..=255), so dark words read on it.
+const ACCENT_LIGHT: f32 = 150.0;
+/// Windows goes on telling of the old picture for a moment.
+const AFTER_CHANGE: Duration = Duration::from_millis(1500);
+/// How see-through the island stays.
+const TINT_ALPHA: u8 = 0xB8;
+
+/// The picture looked at last, and when it was written.
+static SEEN: Mutex<Option<(String, Option<SystemTime>)>> = Mutex::new(None);
+
+/// The hue (degrees) there is most of, and how saturated it is there.
+fn main_hue(bgra: &[u8]) -> Option<(f32, f32)> {
+    let mut boxes = [(0f32, 0f32, 0f32, 0f32); BOXES];
+    let mut n = 0f32;
+    for px in bgra.chunks_exact(4) {
+        let (h, s, v) = rgb_to_hsv(f32::from(px[2]) / 255.0, f32::from(px[1]) / 255.0, f32::from(px[0]) / 255.0);
+        let w = s * v;
+        let b = &mut boxes[(h / 360.0 * BOXES as f32) as usize % BOXES];
+        let a = h.to_radians();
+        *b = (b.0 + w, b.1 + a.sin() * w, b.2 + a.cos() * w, b.3 + s * w);
+        n += 1.0;
+    }
+    let total: f32 = boxes.iter().map(|b| b.0).sum();
+    if n == 0.0 || total / n < GREY {
+        return None;
+    }
+    // With its neighbours, so a colour on the edge of two boxes isn't halved.
+    let around = |i: usize| {
+        [BOXES - 1, 0, 1].iter().map(|d| boxes[(i + d) % BOXES]).fold((0.0, 0.0, 0.0, 0.0), |a, b| (a.0 + b.0, a.1 + b.1, a.2 + b.2, a.3 + b.3))
+    };
+    let best = (0..BOXES).map(around).max_by(|a, b| a.0.total_cmp(&b.0))?;
+    Some((best.1.atan2(best.2).to_degrees().rem_euclid(360.0), best.3 / best.0))
+}
+
+fn rgb(h: f32, s: f32, v: f32, a: u8) -> Rgba {
+    let (r, g, b) = hsv_to_rgb(h, s, v);
+    let to8 = |c: f32| (c.clamp(0.0, 1.0) * 255.0).round() as u8;
+    Rgba(to8(r), to8(g), to8(b), a)
+}
+
+fn lightness(c: Rgba) -> f32 {
+    0.299 * f32::from(c.0) + 0.587 * f32::from(c.1) + 0.114 * f32::from(c.2)
+}
+
+/// A dark island in the picture's own colour.
+fn theme_of(bgra: &[u8]) -> Theme {
+    let glass = |tint, accent| Theme { backdrop: Backdrop::Glass, tint, accent, ..Theme::default() };
+    let Some((hue, s)) = main_hue(bgra) else {
+        return glass(Rgba(0x1E, 0x1E, 0x21, TINT_ALPHA), Rgba(0xE4, 0xE4, 0xEA, 0xFF));
+    };
+    // Paler until it is light enough (pure blue is dark at its brightest).
+    let pale = |i: i32| rgb(hue, (s.clamp(0.45, 0.75) - 0.05 * i as f32).max(0.0), 1.0, 0xFF);
+    let accent = (0..).map(pale).find(|c| lightness(*c) >= ACCENT_LIGHT).unwrap_or(Rgba(0xFF, 0xFF, 0xFF, 0xFF));
+    glass(rgb(hue, s.clamp(0.3, 0.6), 0.17, TINT_ALPHA), accent)
+}
+
+/// Looks at the desktop's picture in the background; tells when its colours
+/// are others. `changed`: Windows has just said there is a new one.
+pub fn look(changed: bool, tx: EventSender) {
+    net::spawn("colours", move || {
+        if changed {
+            std::thread::sleep(AFTER_CHANGE);
+        }
+        let mut seen = SEEN.lock().unwrap_or_else(|e| e.into_inner());
+        let Some(path) = desk::now().unwrap_or_default().into_iter().map(|s| s.path).find(|p| !p.is_empty()) else { return };
+        let now = (path.clone(), std::fs::metadata(Path::new(&path)).and_then(|m| m.modified()).ok());
+        if seen.as_ref() == Some(&now) {
+            return;
+        }
+        let Some((_, _, px)) = std::fs::read(&path).ok().and_then(|b| decode_pixels(&b, LOOK_PX).ok()) else { return };
+        *seen = Some(now);
+        if config::set_wallpaper_theme(theme_of(&px)) {
+            tx.send(AppEvent::WallpaperColours);
+        }
+    });
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn fill(r: u8, g: u8, b: u8, n: usize) -> Vec<u8> {
+        [b, g, r, 255].repeat(n)
+    }
+
+    #[test]
+    fn the_island_takes_the_colour_there_is_most_of() {
+        let px = [fill(200, 110, 30, 30), fill(20, 90, 200, 70)].concat();
+        let t = theme_of(&px);
+        assert!(t.tint.2 > t.tint.0 && t.accent.2 > t.accent.0, "{t:?}");
+        // Dark enough for white words, with an accent dark words read on.
+        assert!(lightness(t.tint) < 60.0 && lightness(t.accent) >= ACCENT_LIGHT);
+    }
+
+    #[test]
+    fn every_hue_gives_readable_colours() {
+        for h in 0..360 {
+            let c = rgb(h as f32, 1.0, 1.0, 255);
+            let t = theme_of(&fill(c.0, c.1, c.2, 16));
+            assert!(lightness(t.tint) < 60.0 && lightness(t.accent) >= ACCENT_LIGHT, "{h}: {t:?}");
+        }
+    }
+
+    #[test]
+    fn reds_on_both_sides_of_zero_stay_red() {
+        let t = theme_of(&[fill(220, 20, 40, 10), fill(220, 40, 20, 10)].concat());
+        assert!(t.accent.0 > t.accent.1 && t.accent.0 > t.accent.2 && t.accent.1.abs_diff(t.accent.2) < 12, "{t:?}");
+    }
+
+    #[test]
+    fn a_grey_picture_gives_grey() {
+        let t = theme_of(&fill(90, 90, 90, 16));
+        assert!(t.tint.0.abs_diff(t.tint.2) < 6 && t.accent.0.abs_diff(t.accent.2) < 8);
+        assert_eq!(theme_of(&[]).tint, t.tint);
+    }
+}

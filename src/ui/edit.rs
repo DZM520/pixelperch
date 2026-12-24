@@ -1,1 +1,345 @@
-Ly8hIFRleHQgYmVpbmcgd3JpdHRlbjogdHlwaW5nLCBzZWxlY3RpbmcsIHVuZG9pbmcgKHB1cmU7IGB0ZXh0Ym94YCBkcmF3cyBpdCkuCgp1c2Ugc3RkOjpvcHM6OlJhbmdlOwoKLy8vIENoYXJhY3RlcnMgYSB0ZXh0IGNhbiBoYXZlLgpwdWIgY29uc3QgTUFYX1RFWFQ6IHVzaXplID0gMjBfMDAwOwovLy8gU3RlcHMgdGhhdCBjYW4gYmUgdW5kb25lLgpjb25zdCBNQVhfVU5ETzogdXNpemUgPSAxMDA7CgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIERlZmF1bHQsIFBhcnRpYWxFcSldCnB1YiBzdHJ1Y3QgVGV4dCB7CiAgICB0ZXh0OiBTdHJpbmcsCiAgICAvLy8gV2hlcmUgdGhlIG5leHQgY2hhcmFjdGVyIGdvZXMsIGFuZCB3aGVyZSB0aGUgc2VsZWN0aW9uIGJlZ2FuIChieXRlcykuCiAgICBjYXJldDogdXNpemUsCiAgICBhbmNob3I6IHVzaXplLAogICAgLy8vIFRoZSB0ZXh0IGFuZCB0aGUgY2FyZXQgYmVmb3JlIGVhY2ggc3RlcC4KICAgIGJlZm9yZTogVmVjPChTdHJpbmcsIHVzaXplKT4sCiAgICAvLy8gVGhlIGxhc3Qgc3RlcCB3YXMgdHlwaW5nIGEgd29yZCdzIGxldHRlcjogdGhlIG5leHQgb25lIGpvaW5zIGl0LgogICAgaW5fd29yZDogYm9vbCwKfQoKaW1wbCBUZXh0IHsKICAgIHB1YiBmbiBuZXcodGV4dDogJnN0cikgLT4gVGV4dCB7CiAgICAgICAgVGV4dCB7IHRleHQ6IHRleHQuaW50bygpLCBjYXJldDogdGV4dC5sZW4oKSwgYW5jaG9yOiB0ZXh0LmxlbigpLCAuLlRleHQ6OmRlZmF1bHQoKSB9CiAgICB9CgogICAgcHViIGZuIGFzX3N0cigmc2VsZikgLT4gJnN0ciB7CiAgICAgICAgJnNlbGYudGV4dAogICAgfQoKICAgIHB1YiBmbiBjYXJldCgmc2VsZikgLT4gdXNpemUgewogICAgICAgIHNlbGYuY2FyZXQKICAgIH0KCiAgICBwdWIgZm4gc2VsZWN0aW9uKCZzZWxmKSAtPiBSYW5nZTx1c2l6ZT4gewogICAgICAgIHNlbGYuY2FyZXQubWluKHNlbGYuYW5jaG9yKS4uc2VsZi5jYXJldC5tYXgoc2VsZi5hbmNob3IpCiAgICB9CgogICAgcHViIGZuIHNlbGVjdGVkKCZzZWxmKSAtPiAmc3RyIHsKICAgICAgICAmc2VsZi50ZXh0W3NlbGYuc2VsZWN0aW9uKCldCiAgICB9CgogICAgLy8vIFB1dHMgdGhlIGNhcmV0IGF0IGBhdGAgKG1vdmVkIGJhY2sgdG8gYSB3aG9sZSBjaGFyYWN0ZXIpOyBgc2VsZWN0YDoKICAgIC8vLyBmcm9tIHdoZXJlIHRoZSBzZWxlY3Rpb24gYmVnYW4uCiAgICBwdWIgZm4gZ29fdG8oJm11dCBzZWxmLCBhdDogdXNpemUsIHNlbGVjdDogYm9vbCkgewogICAgICAgIHNlbGYuY2FyZXQgPSB3aG9sZSgmc2VsZi50ZXh0LCBhdCk7CiAgICAgICAgaWYgIXNlbGVjdCB7CiAgICAgICAgICAgIHNlbGYuYW5jaG9yID0gc2VsZi5jYXJldDsKICAgICAgICB9CiAgICAgICAgc2VsZi5pbl93b3JkID0gZmFsc2U7CiAgICB9CgogICAgcHViIGZuIHNlbGVjdF9hbGwoJm11dCBzZWxmKSB7CiAgICAgICAgc2VsZi5nb190bygwLCBmYWxzZSk7CiAgICAgICAgc2VsZi5nb190byhzZWxmLnRleHQubGVuKCksIHRydWUpOwogICAgfQoKICAgIHB1YiBmbiB0eXBlX2NoYXIoJm11dCBzZWxmLCBjOiBjaGFyKSB7CiAgICAgICAgbGV0IGpvaW5zID0gc2VsZi5pbl93b3JkICYmIHNlbGYuc2VsZWN0aW9uKCkuaXNfZW1wdHkoKSAmJiAhYy5pc193aGl0ZXNwYWNlKCk7CiAgICAgICAgc2VsZi5yZXBsYWNlKHNlbGYuc2VsZWN0aW9uKCksIGMuZW5jb2RlX3V0ZjgoJm11dCBbMDsgNF0pLCBqb2lucyk7CiAgICAgICAgc2VsZi5pbl93b3JkID0gIWMuaXNfd2hpdGVzcGFjZSgpOwogICAgfQoKICAgIC8vLyBQYXN0ZWQgdGV4dDogbGluZSBlbmRzIGFzIG91cnMsIGFuZCBub3RoaW5nIHRoYXQgY2FuJ3QgYmUgc2Vlbi4KICAgIHB1YiBmbiBpbnNlcnQoJm11dCBzZWxmLCBzOiAmc3RyKSB7CiAgICAgICAgbGV0IHM6IFN0cmluZyA9IHMucmVwbGFjZSgiXHJcbiIsICJcbiIpLnJlcGxhY2UoJ1xyJywgIlxuIikuY2hhcnMoKS5maWx0ZXIofGN8IG1hdGNoZXMhKGMsICdcbicgfCAnXHQnKSB8fCAhYy5pc19jb250cm9sKCkpLmNvbGxlY3QoKTsKICAgICAgICBpZiAhcy5pc19lbXB0eSgpIHsKICAgICAgICAgICAgc2VsZi5yZXBsYWNlKHNlbGYuc2VsZWN0aW9uKCksICZzLCBmYWxzZSk7CiAgICAgICAgfQogICAgfQoKICAgIC8vLyBUYWtlcyB0aGUgc2VsZWN0aW9uIGF3YXksIG9yIHRoZSBjaGFyYWN0ZXIgKG9yIHdvcmQpIGJlZm9yZSB0aGUgY2FyZXQuCiAgICBwdWIgZm4gYmFja3NwYWNlKCZtdXQgc2VsZiwgd29yZDogYm9vbCkgewogICAgICAgIGxldCBmcm9tID0gaWYgd29yZCB7IHdvcmRfc3RhcnQoJnNlbGYudGV4dCwgc2VsZi5jYXJldCkgfSBlbHNlIHsgYmVmb3JlKCZzZWxmLnRleHQsIHNlbGYuY2FyZXQpIH07CiAgICAgICAgc2VsZi5yZW1vdmUoZnJvbS4uc2VsZi5jYXJldCk7CiAgICB9CgogICAgLy8vIFRoZSBzYW1lIGFmdGVyIHRoZSBjYXJldC4KICAgIHB1YiBmbiBkZWxldGUoJm11dCBzZWxmLCB3b3JkOiBib29sKSB7CiAgICAgICAgbGV0IHRvID0gaWYgd29yZCB7IHdvcmRfZW5kKCZzZWxmLnRleHQsIHNlbGYuY2FyZXQpIH0gZWxzZSB7IGFmdGVyKCZzZWxmLnRleHQsIHNlbGYuY2FyZXQpIH07CiAgICAgICAgc2VsZi5yZW1vdmUoc2VsZi5jYXJldC4udG8pOwogICAgfQoKICAgIHB1YiBmbiBsZWZ0KCZtdXQgc2VsZiwgd29yZDogYm9vbCwgc2VsZWN0OiBib29sKSB7CiAgICAgICAgbGV0IHMgPSBzZWxmLnNlbGVjdGlvbigpOwogICAgICAgIGxldCB0byA9IG1hdGNoIChzLmlzX2VtcHR5KCkgfHwgc2VsZWN0LCB3b3JkKSB7CiAgICAgICAgICAgIChmYWxzZSwgXykgPT4gcy5zdGFydCwKICAgICAgICAgICAgKF8sIHRydWUpID0+IHdvcmRfc3RhcnQoJnNlbGYudGV4dCwgc2VsZi5jYXJldCksCiAgICAgICAgICAgIF8gPT4gYmVmb3JlKCZzZWxmLnRleHQsIHNlbGYuY2FyZXQpLAogICAgICAgIH07CiAgICAgICAgc2VsZi5nb190byh0bywgc2VsZWN0KTsKICAgIH0KCiAgICBwdWIgZm4gcmlnaHQoJm11dCBzZWxmLCB3b3JkOiBib29sLCBzZWxlY3Q6IGJvb2wpIHsKICAgICAgICBsZXQgcyA9IHNlbGYuc2VsZWN0aW9uKCk7CiAgICAgICAgbGV0IHRvID0gbWF0Y2ggKHMuaXNfZW1wdHkoKSB8fCBzZWxlY3QsIHdvcmQpIHsKICAgICAgICAgICAgKGZhbHNlLCBfKSA9PiBzLmVuZCwKICAgICAgICAgICAgKF8sIHRydWUpID0+IHdvcmRfZW5kKCZzZWxmLnRleHQsIHNlbGYuY2FyZXQpLAogICAgICAgICAgICBfID0+IGFmdGVyKCZzZWxmLnRleHQsIHNlbGYuY2FyZXQpLAogICAgICAgIH07CiAgICAgICAgc2VsZi5nb190byh0bywgc2VsZWN0KTsKICAgIH0KCiAgICAvLy8gRmFsc2Ugd2hlbiB0aGVyZSBpcyBub3RoaW5nIGxlZnQgdG8gdW5kby4KICAgIHB1YiBmbiB1bmRvKCZtdXQgc2VsZikgLT4gYm9vbCB7CiAgICAgICAgbGV0IFNvbWUoKHRleHQsIGNhcmV0KSkgPSBzZWxmLmJlZm9yZS5wb3AoKSBlbHNlIHsgcmV0dXJuIGZhbHNlIH07CiAgICAgICAgc2VsZi50ZXh0ID0gdGV4dDsKICAgICAgICBzZWxmLmdvX3RvKGNhcmV0LCBmYWxzZSk7CiAgICAgICAgdHJ1ZQogICAgfQoKICAgIGZuIHJlbW92ZSgmbXV0IHNlbGYsIGVsc2VfdGhpczogUmFuZ2U8dXNpemU+KSB7CiAgICAgICAgbGV0IHMgPSBzZWxmLnNlbGVjdGlvbigpOwogICAgICAgIGxldCBnb25lID0gaWYgcy5pc19lbXB0eSgpIHsgZWxzZV90aGlzIH0gZWxzZSB7IHMgfTsKICAgICAgICBpZiAhZ29uZS5pc19lbXB0eSgpIHsKICAgICAgICAgICAgc2VsZi5yZXBsYWNlKGdvbmUsICIiLCBmYWxzZSk7CiAgICAgICAgfQogICAgfQoKICAgIC8vLyBgam9pbnNgOiBwYXJ0IG9mIHRoZSBzdGVwIGJlZm9yZS4gVGV4dCBwYXN0IHRoZSBsaW1pdCBpcyBsZWZ0IG91dC4KICAgIGZuIHJlcGxhY2UoJm11dCBzZWxmLCBnb25lOiBSYW5nZTx1c2l6ZT4sIHdpdGg6ICZzdHIsIGpvaW5zOiBib29sKSB7CiAgICAgICAgbGV0IHJvb20gPSBNQVhfVEVYVC5zYXR1cmF0aW5nX3N1YihzZWxmLnRleHQuY2hhcnMoKS5jb3VudCgpIC0gc2VsZi50ZXh0W2dvbmUuY2xvbmUoKV0uY2hhcnMoKS5jb3VudCgpKTsKICAgICAgICBpZiByb29tID09IDAgJiYgIXdpdGguaXNfZW1wdHkoKSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgbGV0IHdpdGg6IFN0cmluZyA9IHdpdGguY2hhcnMoKS50YWtlKHJvb20pLmNvbGxlY3QoKTsKICAgICAgICBpZiBnb25lLmlzX2VtcHR5KCkgJiYgd2l0aC5pc19lbXB0eSgpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBpZiAham9pbnMgewogICAgICAgICAgICBzZWxmLmJlZm9yZS5wdXNoKChzZWxmLnRleHQuY2xvbmUoKSwgc2VsZi5jYXJldCkpOwogICAgICAgICAgICBpZiBzZWxmLmJlZm9yZS5sZW4oKSA+IE1BWF9VTkRPIHsKICAgICAgICAgICAgICAgIHNlbGYuYmVmb3JlLnJlbW92ZSgwKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBzZWxmLnRleHQucmVwbGFjZV9yYW5nZShnb25lLmNsb25lKCksICZ3aXRoKTsKICAgICAgICBzZWxmLmdvX3RvKGdvbmUuc3RhcnQgKyB3aXRoLmxlbigpLCBmYWxzZSk7CiAgICB9Cn0KCi8vLyBgYXRgLCBvciB0aGUgc3RhcnQgb2YgdGhlIGNoYXJhY3RlciBpdCBpcyBpbnNpZGUgb2YuCmZuIHdob2xlKHRleHQ6ICZzdHIsIGF0OiB1c2l6ZSkgLT4gdXNpemUgewogICAgKDAuLj1hdC5taW4odGV4dC5sZW4oKSkpLnJldigpLmZpbmQofGl8IHRleHQuaXNfY2hhcl9ib3VuZGFyeSgqaSkpLnVud3JhcF9vcigwKQp9CgpmbiBiZWZvcmUodGV4dDogJnN0ciwgYXQ6IHVzaXplKSAtPiB1c2l6ZSB7CiAgICB0ZXh0Wy4uYXRdLmNoYXJfaW5kaWNlcygpLm5leHRfYmFjaygpLm1hcF9vcigwLCB8KGksIF8pfCBpKQp9CgpmbiBhZnRlcih0ZXh0OiAmc3RyLCBhdDogdXNpemUpIC0+IHVzaXplIHsKICAgIHRleHRbYXQuLl0uY2hhcnMoKS5uZXh0KCkubWFwX29yKGF0LCB8Y3wgYXQgKyBjLmxlbl91dGY4KCkpCn0KCmZuIHdvcmRfc3RhcnQodGV4dDogJnN0ciwgYXQ6IHVzaXplKSAtPiB1c2l6ZSB7CiAgICBsZXQgd29yZHMgPSB0ZXh0Wy4uYXRdLnRyaW1fZW5kX21hdGNoZXMoY2hhcjo6aXNfd2hpdGVzcGFjZSk7CiAgICB3b3Jkcy5jaGFyX2luZGljZXMoKS5yZXYoKS5maW5kKHwoXywgYyl8IGMuaXNfd2hpdGVzcGFjZSgpKS5tYXBfb3IoMCwgfChpLCBjKXwgaSArIGMubGVuX3V0ZjgoKSkKfQoKZm4gd29yZF9lbmQodGV4dDogJnN0ciwgYXQ6IHVzaXplKSAtPiB1c2l6ZSB7CiAgICBsZXQgcmVzdCA9ICZ0ZXh0W2F0Li5dOwogICAgbGV0IGJsYW5rID0gcmVzdC5sZW4oKSAtIHJlc3QudHJpbV9zdGFydF9tYXRjaGVzKGNoYXI6OmlzX3doaXRlc3BhY2UpLmxlbigpOwogICAgcmVzdFtibGFuay4uXS5maW5kKGNoYXI6OmlzX3doaXRlc3BhY2UpLm1hcF9vcih0ZXh0LmxlbigpLCB8aXwgYXQgKyBibGFuayArIGkpCn0KCi8vLyBXaW5kb3dzIGNvdW50cyBpbiBVVEYtMTYgdW5pdHMuCnB1YiBmbiB0b191dGYxNih0ZXh0OiAmc3RyLCBhdDogdXNpemUpIC0+IHUzMiB7CiAgICB0ZXh0Wy4ud2hvbGUodGV4dCwgYXQpXS5lbmNvZGVfdXRmMTYoKS5jb3VudCgpIGFzIHUzMgp9CgpwdWIgZm4gZnJvbV91dGYxNih0ZXh0OiAmc3RyLCBhdDogdTMyKSAtPiB1c2l6ZSB7CiAgICBsZXQgbXV0IHVuaXRzID0gMDsKICAgIGZvciAoaSwgYykgaW4gdGV4dC5jaGFyX2luZGljZXMoKSB7CiAgICAgICAgaWYgdW5pdHMgPj0gYXQgewogICAgICAgICAgICByZXR1cm4gaTsKICAgICAgICB9CiAgICAgICAgdW5pdHMgKz0gYy5sZW5fdXRmMTYoKSBhcyB1MzI7CiAgICB9CiAgICB0ZXh0LmxlbigpCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIHR5cGVkKHM6ICZzdHIpIC0+IFRleHQgewogICAgICAgIGxldCBtdXQgdCA9IFRleHQ6OmRlZmF1bHQoKTsKICAgICAgICBzLmNoYXJzKCkuZm9yX2VhY2gofGN8IHQudHlwZV9jaGFyKGMpKTsKICAgICAgICB0CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdHlwaW5nX2dvZXNfaW5fYXRfdGhlX2NhcmV0X2FuZF9vdmVyX2Ffc2VsZWN0aW9uKCkgewogICAgICAgIGxldCBtdXQgdCA9IHR5cGVkKCJoZWxvIik7CiAgICAgICAgdC5sZWZ0KGZhbHNlLCBmYWxzZSk7CiAgICAgICAgdC50eXBlX2NoYXIoJ2wnKTsKICAgICAgICBhc3NlcnRfZXEhKHQuYXNfc3RyKCksICJoZWxsbyIpOwogICAgICAgIHQuZ29fdG8oMCwgZmFsc2UpOwogICAgICAgIHQuZ29fdG8oNCwgdHJ1ZSk7CiAgICAgICAgYXNzZXJ0X2VxISh0LnNlbGVjdGVkKCksICJoZWxsIik7CiAgICAgICAgdC50eXBlX2NoYXIoJ0onKTsKICAgICAgICBhc3NlcnRfZXEhKCh0LmFzX3N0cigpLCB0LmNhcmV0KCkpLCAoIkpvIiwgMSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRlbGV0aW5nX3Rha2VzX3dob2xlX2NoYXJhY3RlcnNfYW5kX3dvcmRzKCkgewogICAgICAgIGxldCBtdXQgdCA9IHR5cGVkKCLgpprgpr4g8J+RjSIpOwogICAgICAgIHQuYmFja3NwYWNlKGZhbHNlKTsKICAgICAgICBhc3NlcnRfZXEhKHQuYXNfc3RyKCksICLgpprgpr4gIik7CiAgICAgICAgdC5iYWNrc3BhY2UodHJ1ZSk7CiAgICAgICAgYXNzZXJ0X2VxISh0LmFzX3N0cigpLCAiIik7CiAgICAgICAgdC5iYWNrc3BhY2UoZmFsc2UpOwogICAgICAgIGxldCBtdXQgdCA9IFRleHQ6Om5ldygib25lIHR3byAgdGhyZWUiKTsKICAgICAgICB0LmJhY2tzcGFjZSh0cnVlKTsKICAgICAgICBhc3NlcnRfZXEhKHQuYXNfc3RyKCksICJvbmUgdHdvICAiKTsKICAgICAgICB0LmdvX3RvKDAsIGZhbHNlKTsKICAgICAgICB0LmRlbGV0ZShmYWxzZSk7CiAgICAgICAgdC5kZWxldGUodHJ1ZSk7CiAgICAgICAgYXNzZXJ0X2VxISh0LmFzX3N0cigpLCAiIHR3byAgIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2Fycm93c19sZWF2ZV9hX3NlbGVjdGlvbl9vbl90aGVpcl9zaWRlKCkgewogICAgICAgIGxldCBtdXQgdCA9IFRleHQ6Om5ldygiYWJjZCIpOwogICAgICAgIHQuZ29fdG8oMSwgZmFsc2UpOwogICAgICAgIHQuZ29fdG8oMywgdHJ1ZSk7CiAgICAgICAgdC5sZWZ0KGZhbHNlLCBmYWxzZSk7CiAgICAgICAgYXNzZXJ0X2VxISh0LmNhcmV0KCksIDEpOwogICAgICAgIHQuZ29fdG8oMywgdHJ1ZSk7CiAgICAgICAgdC5yaWdodChmYWxzZSwgZmFsc2UpOwogICAgICAgIGFzc2VydF9lcSEoKHQuY2FyZXQoKSwgdC5zZWxlY3Rpb24oKS5pc19lbXB0eSgpKSwgKDMsIHRydWUpKTsKICAgICAgICB0LnJpZ2h0KGZhbHNlLCB0cnVlKTsKICAgICAgICB0LnJpZ2h0KGZhbHNlLCB0cnVlKTsKICAgICAgICBhc3NlcnRfZXEhKHQuc2VsZWN0ZWQoKSwgImQiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB1bmRvX3Rha2VzX2JhY2tfYV93b3JkX2F0X2FfdGltZSgpIHsKICAgICAgICBsZXQgbXV0IHQgPSB0eXBlZCgibWlsayBhbmQiKTsKICAgICAgICBhc3NlcnQhKHQudW5kbygpKTsKICAgICAgICBhc3NlcnRfZXEhKHQuYXNfc3RyKCksICJtaWxrICIpOwogICAgICAgIHQuc2VsZWN0X2FsbCgpOwogICAgICAgIHQuYmFja3NwYWNlKGZhbHNlKTsKICAgICAgICBhc3NlcnQhKHQudW5kbygpKTsKICAgICAgICBhc3NlcnRfZXEhKHQuYXNfc3RyKCksICJtaWxrICIpOwogICAgICAgIHdoaWxlIHQudW5kbygpIHt9CiAgICAgICAgYXNzZXJ0X2VxISh0LmFzX3N0cigpLCAiIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGFzdGVkX3RleHRfaXNfY2xlYW5lZF9hbmRfa2VwdF93aXRoaW5fdGhlX2xpbWl0KCkgewogICAgICAgIGxldCBtdXQgdCA9IFRleHQ6OmRlZmF1bHQoKTsKICAgICAgICB0Lmluc2VydCgiYVxyXG5iXHV7MH1cdGNccmQiKTsKICAgICAgICBhc3NlcnRfZXEhKHQuYXNfc3RyKCksICJhXG5iXHRjXG5kIik7CiAgICAgICAgdC5pbnNlcnQoJiLDqSIucmVwZWF0KE1BWF9URVhUKSk7CiAgICAgICAgYXNzZXJ0X2VxISh0LmFzX3N0cigpLmNoYXJzKCkuY291bnQoKSwgTUFYX1RFWFQpOwogICAgICAgIHQudHlwZV9jaGFyKCd4Jyk7CiAgICAgICAgYXNzZXJ0X2VxISh0LmFzX3N0cigpLmNoYXJzKCkuY291bnQoKSwgTUFYX1RFWFQpOwogICAgICAgIHQuc2VsZWN0X2FsbCgpOwogICAgICAgIHQuaW5zZXJ0KCJ4Iik7CiAgICAgICAgYXNzZXJ0X2VxISh0LmFzX3N0cigpLCAieCIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHBsYWNlc19hcmVfdGhlX3NhbWVfaW5fd2luZG93c19jb3VudGluZygpIHsKICAgICAgICBsZXQgcyA9ICJh8J+RjeCmmmIiOwogICAgICAgIGZvciAoaSwgXykgaW4gcy5jaGFyX2luZGljZXMoKS5jaGFpbihbKHMubGVuKCksICcgJyldKSB7CiAgICAgICAgICAgIGFzc2VydF9lcSEoZnJvbV91dGYxNihzLCB0b191dGYxNihzLCBpKSksIGkpOwogICAgICAgIH0KICAgICAgICBhc3NlcnRfZXEhKHRvX3V0ZjE2KHMsIDUpLCAzKTsKICAgICAgICBsZXQgbXV0IHQgPSBUZXh0OjpuZXcocyk7CiAgICAgICAgdC5nb190bygzLCBmYWxzZSk7CiAgICAgICAgYXNzZXJ0X2VxISh0LmNhcmV0KCksIDEpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGVtcHR5X29yX2ZpbHRlcmVkX2NsaXBib2FyZF9kYXRhX2RvZXNfbm90X2N1dF90aGVfc2VsZWN0aW9uKCkgewogICAgICAgIGxldCBtdXQgdCA9IFRleHQ6Om5ldygidGVhIPCfjbUiKTsKICAgICAgICB0LnNlbGVjdF9hbGwoKTsKICAgICAgICBmb3IgcyBpbiBbIiIsICJcdXswfVx1ezd9XHV7MWJ9Il0gewogICAgICAgICAgICB0Lmluc2VydChzKTsKICAgICAgICAgICAgYXNzZXJ0X2VxISh0LnNlbGVjdGVkKCksICJ0ZWEg8J+NtSIpOwogICAgICAgICAgICBhc3NlcnQhKCF0LnVuZG8oKSk7CiAgICAgICAgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfZnVsbF9ub3RlX2RvZXNfbm90X2NvbGxlY3RfZW1wdHlfdW5kb19zdGVwcygpIHsKICAgICAgICBsZXQgbXV0IHQgPSBUZXh0OjpkZWZhdWx0KCk7CiAgICAgICAgdC5pbnNlcnQoJiLlrZciLnJlcGVhdChNQVhfVEVYVCkpOwogICAgICAgIHQudHlwZV9jaGFyKCcgJyk7CiAgICAgICAgdC5pbnNlcnQoIm1vcmUiKTsKICAgICAgICBhc3NlcnQhKHQudW5kbygpKTsKICAgICAgICBhc3NlcnRfZXEhKHQuYXNfc3RyKCksICIiKTsKICAgICAgICBhc3NlcnQhKCF0LnVuZG8oKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gc2hvcnRfcmVwbGFjZW1lbnRzX2Nhbl9yZWNvdmVyX2FfbG9uZ19ub3RlX3dpdGhvdXRfbG9zaW5nX290aGVyX3RleHQoKSB7CiAgICAgICAgbGV0IG11dCB0ID0gVGV4dDo6bmV3KCYiYSIucmVwZWF0KE1BWF9URVhUICsgMSkpOwogICAgICAgIHQuZ29fdG8oMCwgZmFsc2UpOwogICAgICAgIHQuZ29fdG8oMSwgdHJ1ZSk7CiAgICAgICAgdC5pbnNlcnQoImIiKTsKICAgICAgICBhc3NlcnRfZXEhKHQuc2VsZWN0ZWQoKSwgImEiKTsKICAgICAgICB0LmdvX3RvKDIsIHRydWUpOwogICAgICAgIHQuaW5zZXJ0KCJiIik7CiAgICAgICAgYXNzZXJ0ISh0LmFzX3N0cigpLnN0YXJ0c193aXRoKCJiYSIpKTsKICAgICAgICBhc3NlcnRfZXEhKHQuYXNfc3RyKCkubGVuKCksIE1BWF9URVhUKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBwYXJ0aWFsX2FuZF9zdGFsZV9ieXRlX29mZnNldHNfc25hcF90b19hX2NoYXJhY3Rlcl9ib3VuZGFyeSgpIHsKICAgICAgICBsZXQgcyA9ICLDqfCfmrJ4IjsKICAgICAgICBhc3NlcnRfZXEhKHRvX3V0ZjE2KHMsIDEpLCAwKTsKICAgICAgICBhc3NlcnRfZXEhKHRvX3V0ZjE2KHMsIDQpLCAxKTsKICAgICAgICBhc3NlcnRfZXEhKHRvX3V0ZjE2KHMsIHVzaXplOjpNQVgpLCA0KTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZXZlcnNlX3NlbGVjdGlvbl9kZWxldGVzX29ubHlfdGhlX3NlbGVjdGVkX2NoYXJhY3RlcnMoKSB7CiAgICAgICAgZm9yIGJhY2t3YXJkcyBpbiBbdHJ1ZSwgZmFsc2VdIHsKICAgICAgICAgICAgbGV0IG11dCB0ID0gVGV4dDo6bmV3KCJBw6nwn5qyQiIpOwogICAgICAgICAgICB0LmdvX3RvKCJBw6nwn5qyIi5sZW4oKSwgZmFsc2UpOwogICAgICAgICAgICB0LmxlZnQoZmFsc2UsIHRydWUpOwogICAgICAgICAgICB0LmxlZnQoZmFsc2UsIHRydWUpOwogICAgICAgICAgICBhc3NlcnRfZXEhKHQuc2VsZWN0ZWQoKSwgIsOp8J+asiIpOwogICAgICAgICAgICBpZiBiYWNrd2FyZHMgeyB0LmJhY2tzcGFjZSh0cnVlKSB9IGVsc2UgeyB0LmRlbGV0ZSh0cnVlKSB9CiAgICAgICAgICAgIGFzc2VydF9lcSEoKHQuYXNfc3RyKCksIHQuY2FyZXQoKSksICgiQUIiLCAxKSk7CiAgICAgICAgICAgIGFzc2VydCEodC51bmRvKCkpOwogICAgICAgICAgICBhc3NlcnRfZXEhKCh0LmFzX3N0cigpLCB0LmNhcmV0KCkpLCAoIkHDqfCfmrJCIiwgMSkpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfdW5kb19saW1pdF9kaXNjYXJkc19vbmx5X3RoZV9vbGRlc3RfY29tcGxldGVfc3RlcHMoKSB7CiAgICAgICAgbGV0IG11dCB0ID0gdHlwZWQoImZpcnN0Iik7CiAgICAgICAgZm9yIF8gaW4gMC4uTUFYX1VORE8gewogICAgICAgICAgICB0Lmluc2VydCgi8J+UliIpOwogICAgICAgIH0KICAgICAgICBmb3IgXyBpbiAwLi5NQVhfVU5ETyB7CiAgICAgICAgICAgIGFzc2VydCEodC51bmRvKCkpOwogICAgICAgIH0KICAgICAgICBhc3NlcnRfZXEhKHQuYXNfc3RyKCksICJmaXJzdCIpOwogICAgICAgIGFzc2VydCEoIXQudW5kbygpKTsKICAgIH0KfQo=
+//! Text being written: typing, selecting, undoing (pure; `textbox` draws it).
+
+use std::ops::Range;
+
+/// Characters a text can have.
+pub const MAX_TEXT: usize = 20_000;
+/// Steps that can be undone.
+const MAX_UNDO: usize = 100;
+
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct Text {
+    text: String,
+    /// Where the next character goes, and where the selection began (bytes).
+    caret: usize,
+    anchor: usize,
+    /// The text and the caret before each step.
+    before: Vec<(String, usize)>,
+    /// The last step was typing a word's letter: the next one joins it.
+    in_word: bool,
+}
+
+impl Text {
+    pub fn new(text: &str) -> Text {
+        Text { text: text.into(), caret: text.len(), anchor: text.len(), ..Text::default() }
+    }
+
+    pub fn as_str(&self) -> &str {
+        &self.text
+    }
+
+    pub fn caret(&self) -> usize {
+        self.caret
+    }
+
+    pub fn selection(&self) -> Range<usize> {
+        self.caret.min(self.anchor)..self.caret.max(self.anchor)
+    }
+
+    pub fn selected(&self) -> &str {
+        &self.text[self.selection()]
+    }
+
+    /// Puts the caret at `at` (moved back to a whole character); `select`:
+    /// from where the selection began.
+    pub fn go_to(&mut self, at: usize, select: bool) {
+        self.caret = whole(&self.text, at);
+        if !select {
+            self.anchor = self.caret;
+        }
+        self.in_word = false;
+    }
+
+    pub fn select_all(&mut self) {
+        self.go_to(0, false);
+        self.go_to(self.text.len(), true);
+    }
+
+    pub fn type_char(&mut self, c: char) {
+        let joins = self.in_word && self.selection().is_empty() && !c.is_whitespace();
+        self.replace(self.selection(), c.encode_utf8(&mut [0; 4]), joins);
+        self.in_word = !c.is_whitespace();
+    }
+
+    /// Pasted text: line ends as ours, and nothing that can't be seen.
+    pub fn insert(&mut self, s: &str) {
+        let s: String = s.replace("\r\n", "\n").replace('\r', "\n").chars().filter(|c| matches!(c, '\n' | '\t') || !c.is_control()).collect();
+        if !s.is_empty() {
+            self.replace(self.selection(), &s, false);
+        }
+    }
+
+    /// Takes the selection away, or the character (or word) before the caret.
+    pub fn backspace(&mut self, word: bool) {
+        let from = if word { word_start(&self.text, self.caret) } else { before(&self.text, self.caret) };
+        self.remove(from..self.caret);
+    }
+
+    /// The same after the caret.
+    pub fn delete(&mut self, word: bool) {
+        let to = if word { word_end(&self.text, self.caret) } else { after(&self.text, self.caret) };
+        self.remove(self.caret..to);
+    }
+
+    pub fn left(&mut self, word: bool, select: bool) {
+        let s = self.selection();
+        let to = match (s.is_empty() || select, word) {
+            (false, _) => s.start,
+            (_, true) => word_start(&self.text, self.caret),
+            _ => before(&self.text, self.caret),
+        };
+        self.go_to(to, select);
+    }
+
+    pub fn right(&mut self, word: bool, select: bool) {
+        let s = self.selection();
+        let to = match (s.is_empty() || select, word) {
+            (false, _) => s.end,
+            (_, true) => word_end(&self.text, self.caret),
+            _ => after(&self.text, self.caret),
+        };
+        self.go_to(to, select);
+    }
+
+    /// False when there is nothing left to undo.
+    pub fn undo(&mut self) -> bool {
+        let Some((text, caret)) = self.before.pop() else { return false };
+        self.text = text;
+        self.go_to(caret, false);
+        true
+    }
+
+    fn remove(&mut self, else_this: Range<usize>) {
+        let s = self.selection();
+        let gone = if s.is_empty() { else_this } else { s };
+        if !gone.is_empty() {
+            self.replace(gone, "", false);
+        }
+    }
+
+    /// `joins`: part of the step before. Text past the limit is left out.
+    fn replace(&mut self, gone: Range<usize>, with: &str, joins: bool) {
+        let room = MAX_TEXT.saturating_sub(self.text.chars().count() - self.text[gone.clone()].chars().count());
+        if room == 0 && !with.is_empty() {
+            return;
+        }
+        let with: String = with.chars().take(room).collect();
+        if gone.is_empty() && with.is_empty() {
+            return;
+        }
+        if !joins {
+            self.before.push((self.text.clone(), self.caret));
+            if self.before.len() > MAX_UNDO {
+                self.before.remove(0);
+            }
+        }
+        self.text.replace_range(gone.clone(), &with);
+        self.go_to(gone.start + with.len(), false);
+    }
+}
+
+/// `at`, or the start of the character it is inside of.
+fn whole(text: &str, at: usize) -> usize {
+    (0..=at.min(text.len())).rev().find(|i| text.is_char_boundary(*i)).unwrap_or(0)
+}
+
+fn before(text: &str, at: usize) -> usize {
+    text[..at].char_indices().next_back().map_or(0, |(i, _)| i)
+}
+
+fn after(text: &str, at: usize) -> usize {
+    text[at..].chars().next().map_or(at, |c| at + c.len_utf8())
+}
+
+fn word_start(text: &str, at: usize) -> usize {
+    let words = text[..at].trim_end_matches(char::is_whitespace);
+    words.char_indices().rev().find(|(_, c)| c.is_whitespace()).map_or(0, |(i, c)| i + c.len_utf8())
+}
+
+fn word_end(text: &str, at: usize) -> usize {
+    let rest = &text[at..];
+    let blank = rest.len() - rest.trim_start_matches(char::is_whitespace).len();
+    rest[blank..].find(char::is_whitespace).map_or(text.len(), |i| at + blank + i)
+}
+
+/// Windows counts in UTF-16 units.
+pub fn to_utf16(text: &str, at: usize) -> u32 {
+    text[..whole(text, at)].encode_utf16().count() as u32
+}
+
+pub fn from_utf16(text: &str, at: u32) -> usize {
+    let mut units = 0;
+    for (i, c) in text.char_indices() {
+        if units >= at {
+            return i;
+        }
+        units += c.len_utf16() as u32;
+    }
+    text.len()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn typed(s: &str) -> Text {
+        let mut t = Text::default();
+        s.chars().for_each(|c| t.type_char(c));
+        t
+    }
+
+    #[test]
+    fn typing_goes_in_at_the_caret_and_over_a_selection() {
+        let mut t = typed("helo");
+        t.left(false, false);
+        t.type_char('l');
+        assert_eq!(t.as_str(), "hello");
+        t.go_to(0, false);
+        t.go_to(4, true);
+        assert_eq!(t.selected(), "hell");
+        t.type_char('J');
+        assert_eq!((t.as_str(), t.caret()), ("Jo", 1));
+    }
+
+    #[test]
+    fn deleting_takes_whole_characters_and_words() {
+        let mut t = typed("চা 👍");
+        t.backspace(false);
+        assert_eq!(t.as_str(), "চা ");
+        t.backspace(true);
+        assert_eq!(t.as_str(), "");
+        t.backspace(false);
+        let mut t = Text::new("one two  three");
+        t.backspace(true);
+        assert_eq!(t.as_str(), "one two  ");
+        t.go_to(0, false);
+        t.delete(false);
+        t.delete(true);
+        assert_eq!(t.as_str(), " two  ");
+    }
+
+    #[test]
+    fn the_arrows_leave_a_selection_on_their_side() {
+        let mut t = Text::new("abcd");
+        t.go_to(1, false);
+        t.go_to(3, true);
+        t.left(false, false);
+        assert_eq!(t.caret(), 1);
+        t.go_to(3, true);
+        t.right(false, false);
+        assert_eq!((t.caret(), t.selection().is_empty()), (3, true));
+        t.right(false, true);
+        t.right(false, true);
+        assert_eq!(t.selected(), "d");
+    }
+
+    #[test]
+    fn undo_takes_back_a_word_at_a_time() {
+        let mut t = typed("milk and");
+        assert!(t.undo());
+        assert_eq!(t.as_str(), "milk ");
+        t.select_all();
+        t.backspace(false);
+        assert!(t.undo());
+        assert_eq!(t.as_str(), "milk ");
+        while t.undo() {}
+        assert_eq!(t.as_str(), "");
+    }
+
+    #[test]
+    fn pasted_text_is_cleaned_and_kept_within_the_limit() {
+        let mut t = Text::default();
+        t.insert("a\r\nb\u{0}\tc\rd");
+        assert_eq!(t.as_str(), "a\nb\tc\nd");
+        t.insert(&"é".repeat(MAX_TEXT));
+        assert_eq!(t.as_str().chars().count(), MAX_TEXT);
+        t.type_char('x');
+        assert_eq!(t.as_str().chars().count(), MAX_TEXT);
+        t.select_all();
+        t.insert("x");
+        assert_eq!(t.as_str(), "x");
+    }
+
+    #[test]
+    fn places_are_the_same_in_windows_counting() {
+        let s = "a👍চb";
+        for (i, _) in s.char_indices().chain([(s.len(), ' ')]) {
+            assert_eq!(from_utf16(s, to_utf16(s, i)), i);
+        }
+        assert_eq!(to_utf16(s, 5), 3);
+        let mut t = Text::new(s);
+        t.go_to(3, false);
+        assert_eq!(t.caret(), 1);
+    }
+
+    #[test]
+    fn empty_or_filtered_clipboard_data_does_not_cut_the_selection() {
+        let mut t = Text::new("tea 🍵");
+        t.select_all();
+        for s in ["", "\u{0}\u{7}\u{1b}"] {
+            t.insert(s);
+            assert_eq!(t.selected(), "tea 🍵");
+            assert!(!t.undo());
+        }
+    }
+
+    #[test]
+    fn a_full_note_does_not_collect_empty_undo_steps() {
+        let mut t = Text::default();
+        t.insert(&"字".repeat(MAX_TEXT));
+        t.type_char(' ');
+        t.insert("more");
+        assert!(t.undo());
+        assert_eq!(t.as_str(), "");
+        assert!(!t.undo());
+    }
+
+    #[test]
+    fn short_replacements_can_recover_a_long_note_without_losing_other_text() {
+        let mut t = Text::new(&"a".repeat(MAX_TEXT + 1));
+        t.go_to(0, false);
+        t.go_to(1, true);
+        t.insert("b");
+        assert_eq!(t.selected(), "a");
+        t.go_to(2, true);
+        t.insert("b");
+        assert!(t.as_str().starts_with("ba"));
+        assert_eq!(t.as_str().len(), MAX_TEXT);
+    }
+
+    #[test]
+    fn partial_and_stale_byte_offsets_snap_to_a_character_boundary() {
+        let s = "é🚲x";
+        assert_eq!(to_utf16(s, 1), 0);
+        assert_eq!(to_utf16(s, 4), 1);
+        assert_eq!(to_utf16(s, usize::MAX), 4);
+    }
+
+    #[test]
+    fn reverse_selection_deletes_only_the_selected_characters() {
+        for backwards in [true, false] {
+            let mut t = Text::new("Aé🚲B");
+            t.go_to("Aé🚲".len(), false);
+            t.left(false, true);
+            t.left(false, true);
+            assert_eq!(t.selected(), "é🚲");
+            if backwards { t.backspace(true) } else { t.delete(true) }
+            assert_eq!((t.as_str(), t.caret()), ("AB", 1));
+            assert!(t.undo());
+            assert_eq!((t.as_str(), t.caret()), ("Aé🚲B", 1));
+        }
+    }
+
+    #[test]
+    fn the_undo_limit_discards_only_the_oldest_complete_steps() {
+        let mut t = typed("first");
+        for _ in 0..MAX_UNDO {
+            t.insert("🔖");
+        }
+        for _ in 0..MAX_UNDO {
+            assert!(t.undo());
+        }
+        assert_eq!(t.as_str(), "first");
+        assert!(!t.undo());
+    }
+}

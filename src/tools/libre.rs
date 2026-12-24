@@ -1,1 +1,220 @@
-Ly8hIERvY3VtZW50cyBieSBMaWJyZU9mZmljZSwgZm9yIFBDcyB3aXRob3V0IE1pY3Jvc29mdCBPZmZpY2UuIEl0IHJ1bnMKLy8hIHVuc2Vlbiwgd2l0aCBzZXR0aW5ncyBvZiBpdHMgb3duOiBvbmUgdGhlIHVzZXIgaGFzIG9wZW4gaXNuJ3QgdG91Y2hlZC4KCnVzZSBzdGQ6OmZmaTo6T3NTdHJpbmc7CnVzZSBzdGQ6Om9zOjp3aW5kb3dzOjppbzo6QXNSYXdIYW5kbGU7CnVzZSBzdGQ6Om9zOjp3aW5kb3dzOjpwcm9jZXNzOjpDb21tYW5kRXh0Owp1c2Ugc3RkOjpwYXRoOjp7UGF0aCwgUGF0aEJ1Zn07CnVzZSBzdGQ6OnByb2Nlc3M6OntDb21tYW5kLCBTdGRpb307CnVzZSBzdGQ6OnN5bmM6OmF0b21pYzo6e0F0b21pY0Jvb2wsIE9yZGVyaW5nfTsKdXNlIHN0ZDo6dGltZTo6e0R1cmF0aW9uLCBJbnN0YW50fTsKCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0Nsb3NlSGFuZGxlLCBIQU5ETEV9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Sm9iT2JqZWN0czo6ewogICAgQXNzaWduUHJvY2Vzc1RvSm9iT2JqZWN0LCBDcmVhdGVKb2JPYmplY3RXLCBKT0JfT0JKRUNUX0xJTUlUX0tJTExfT05fSk9CX0NMT1NFLCBKT0JPQkpFQ1RfRVhURU5ERURfTElNSVRfSU5GT1JNQVRJT04sIEpvYk9iamVjdEV4dGVuZGVkTGltaXRJbmZvcm1hdGlvbiwgU2V0SW5mb3JtYXRpb25Kb2JPYmplY3QsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpSZWdpc3RyeTo6e0hLRVlfTE9DQUxfTUFDSElORSwgUlJGX1JUX1JFR19TWiwgUmVnR2V0VmFsdWVXfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlRocmVhZGluZzo6Q1JFQVRFX05PX1dJTkRPVzsKdXNlIHdpbmRvd3M6OmNvcmU6Onc7Cgp1c2Ugc3VwZXI6OmNvbnZlcnQ6OntLaW5kLCBUb307CnVzZSBzdXBlcjo6b2ZmaWNlOjpNYWRlOwoKLy8vIFdoZXJlIHRvIGdldCBpdC4KcHViIGNvbnN0IFNJVEU6ICZzdHIgPSAiaHR0cHM6Ly93d3cubGlicmVvZmZpY2Uub3JnL2Rvd25sb2FkLyI7Cgpjb25zdCBMT09LOiBEdXJhdGlvbiA9IER1cmF0aW9uOjpmcm9tX21pbGxpcygxMDApOwoKLy8vIFRoZSBmb2xkZXIgaXQgc2F5cyBpdCBpcyBpbiwgd2hlbiBpdCB3YXMgc2V0IHVwLgpmbiByZWdpc3RlcmVkKCkgLT4gT3B0aW9uPFBhdGhCdWY+IHsKICAgIGxldCBtdXQgYnVmID0gWzB1MTY7IDUyMF07CiAgICBsZXQgbXV0IGxlbiA9IHNpemVfb2ZfdmFsKCZidWYpIGFzIHUzMjsKICAgIGxldCBrZXkgPSB3IShyIlNPRlRXQVJFXExpYnJlT2ZmaWNlXFVOT1xJbnN0YWxsUGF0aCIpOwogICAgbGV0IHIgPSB1bnNhZmUgeyBSZWdHZXRWYWx1ZVcoSEtFWV9MT0NBTF9NQUNISU5FLCBrZXksIE5vbmUsIFJSRl9SVF9SRUdfU1osIE5vbmUsIFNvbWUoYnVmLmFzX211dF9wdHIoKS5jYXN0KCkpLCBTb21lKCZtdXQgbGVuKSkgfTsKICAgIGxldCBuID0gYnVmLml0ZXIoKS5wb3NpdGlvbih8Y3wgKmMgPT0gMCk/OwogICAgKHIuaXNfb2soKSAmJiBuID4gMCkudGhlbih8fCBQYXRoQnVmOjpmcm9tKFN0cmluZzo6ZnJvbV91dGYxNl9sb3NzeSgmYnVmWy4ubl0pKSkKfQoKLy8vIFRoZSBwcm9ncmFtLCBpZiBpdCBpcyBvbiB0aGlzIFBDLgpmbiBwcm9ncmFtKCkgLT4gT3B0aW9uPFBhdGhCdWY+IHsKICAgIGxldCB1c3VhbCA9IFsiUHJvZ3JhbUZpbGVzIiwgIlByb2dyYW1GaWxlcyh4ODYpIl0uaW50b19pdGVyKCkuZmlsdGVyX21hcChzdGQ6OmVudjo6dmFyX29zKS5tYXAofGR8IFBhdGhCdWY6OmZyb20oZCkuam9pbihyIkxpYnJlT2ZmaWNlXHByb2dyYW0iKSk7CiAgICByZWdpc3RlcmVkKCkuaW50b19pdGVyKCkuY2hhaW4odXN1YWwpLm1hcCh8ZHwgZC5qb2luKCJzb2ZmaWNlLmV4ZSIpKS5maW5kKHxwfCBwLmlzX2ZpbGUoKSkKfQoKcHViIGZuIGNhbihraW5kOiBLaW5kKSAtPiBib29sIHsKICAgIG1hdGNoZXMhKGtpbmQsIEtpbmQ6OkRvY3VtZW50IHwgS2luZDo6UGRmIHwgS2luZDo6U2hlZXQgfCBLaW5kOjpTbGlkZXMpICYmIHByb2dyYW0oKS5pc19zb21lKCkKfQoKLy8vIFRoZSBmb3JtYXQgaW4gaXRzIG93biB3b3Jkcy4gVGhlIG51bWJlcnMgZm9yIENTVjogY29tbWFzLCBxdW90ZXMsIFVURi04LAovLy8gZnJvbSBsaW5lIDEsIGFuZCBhIGZpbGUgZm9yIGV2ZXJ5IHNoZWV0LgpmbiBmb3JtYXQodG86IFRvKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgbWF0Y2ggdG8gewogICAgICAgIFRvOjpEb2N4ID0+ICJkb2N4IiwKICAgICAgICBUbzo6UnRmID0+ICJydGYiLAogICAgICAgIFRvOjpUeHQgPT4gInR4dDpUZXh0IChlbmNvZGVkKTpVVEY4IiwKICAgICAgICBUbzo6WGxzeCA9PiAieGxzeCIsCiAgICAgICAgVG86OkNzdiA9PiAiY3N2OlRleHQgLSB0eHQgLSBjc3YgKFN0YXJDYWxjKTo0NCwzNCw3NiwxLCwwLGZhbHNlLHRydWUsZmFsc2UsZmFsc2UsZmFsc2UsLTEiLAogICAgICAgIFRvOjpQcHR4ID0+ICJwcHR4IiwKICAgICAgICBfID0+ICJwZGYiLAogICAgfQp9CgovLy8gQSBmb2xkZXIgYXMgYW4gYWRkcmVzczogImZpbGU6Ly8vRTovYSUyMGIiLgpwdWIgZm4gYWRkcmVzcyhkaXI6ICZQYXRoKSAtPiBTdHJpbmcgewogICAgbGV0IHBhdGggPSBkaXIudG9fc3RyaW5nX2xvc3N5KCkucmVwbGFjZSgnXFwnLCAiLyIpOwogICAgbGV0IG11dCBvdXQgPSBTdHJpbmc6OmZyb20oImZpbGU6Ly8vIik7CiAgICBmb3IgYiBpbiBwYXRoLmJ5dGVzKCkgewogICAgICAgIG1hdGNoIGIgewogICAgICAgICAgICBiJ0EnLi49YidaJyB8IGInYScuLj1iJ3onIHwgYicwJy4uPWInOScgfCBiJy8nIHwgYic6JyB8IGInLScgfCBiJ18nIHwgYicuJyA9PiBvdXQucHVzaChiIGFzIGNoYXIpLAogICAgICAgICAgICBfID0+IG91dC5wdXNoX3N0cigmZm9ybWF0ISgiJXtiOjAyWH0iKSksCiAgICAgICAgfQogICAgfQogICAgb3V0Cn0KCmZuIGFyZ3VtZW50cyhraW5kOiBLaW5kLCBmaWxlOiAmUGF0aCwgdG86IFRvLCBvdXQ6ICZQYXRoLCBzZXR0aW5nczogJlBhdGgpIC0+IFZlYzxPc1N0cmluZz4gewogICAgbGV0IG11dCBhOiBWZWM8T3NTdHJpbmc+ID0gdmVjIVtmb3JtYXQhKCItZW52OlVzZXJJbnN0YWxsYXRpb249e30iLCBhZGRyZXNzKHNldHRpbmdzKSkuaW50bygpXTsKICAgIGEuZXh0ZW5kKFsiLS1oZWFkbGVzcyIsICItLW5vcmVzdG9yZSIsICItLW5vbG9ja2NoZWNrIl0ubWFwKE9zU3RyaW5nOjpmcm9tKSk7CiAgICBpZiBraW5kID09IEtpbmQ6OlBkZiB7CiAgICAgICAgYS5wdXNoKCItLWluZmlsdGVyPXdyaXRlcl9wZGZfaW1wb3J0Ii5pbnRvKCkpOwogICAgfQogICAgYS5leHRlbmQoWyItLWNvbnZlcnQtdG8iLmludG8oKSwgZm9ybWF0KHRvKS5pbnRvKCksICItLW91dGRpciIuaW50bygpLCBvdXQuaW50bygpLCBmaWxlLmludG8oKV0pOwogICAgYQp9CgovLy8gRW5kcyBldmVyeXRoaW5nIGluIGl0IHdoZW4gaXQgZ29lcy4Kc3RydWN0IEpvYihIQU5ETEUpOwoKaW1wbCBKb2IgewogICAgZm4gbmV3KCkgLT4gd2luZG93czo6Y29yZTo6UmVzdWx0PEpvYj4gewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBqb2IgPSBKb2IoQ3JlYXRlSm9iT2JqZWN0VyhOb25lLCBOb25lKT8pOwogICAgICAgICAgICBsZXQgbXV0IGxpbWl0cyA9IEpPQk9CSkVDVF9FWFRFTkRFRF9MSU1JVF9JTkZPUk1BVElPTjo6ZGVmYXVsdCgpOwogICAgICAgICAgICBsaW1pdHMuQmFzaWNMaW1pdEluZm9ybWF0aW9uLkxpbWl0RmxhZ3MgPSBKT0JfT0JKRUNUX0xJTUlUX0tJTExfT05fSk9CX0NMT1NFOwogICAgICAgICAgICBTZXRJbmZvcm1hdGlvbkpvYk9iamVjdChqb2IuMCwgSm9iT2JqZWN0RXh0ZW5kZWRMaW1pdEluZm9ybWF0aW9uLCAoJnJhdyBjb25zdCBsaW1pdHMpLmNhc3QoKSwgc2l6ZV9vZl92YWwoJmxpbWl0cykgYXMgdTMyKT87CiAgICAgICAgICAgIE9rKGpvYikKICAgICAgICB9CiAgICB9Cn0KCmltcGwgRHJvcCBmb3IgSm9iIHsKICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBDbG9zZUhhbmRsZShzZWxmLjApOwogICAgICAgIH0KICAgIH0KfQoKLy8vIFdoYXQgaXQgbWFkZTogZm9yIENTViBpdCBhZGRzIGVhY2ggc2hlZXQncyBuYW1lICgiZmlsZS1TaGVldDEuY3N2IikuCmZuIG1hZGUob3V0OiAmUGF0aCwgc3RlbTogJnN0cikgLT4gc3RkOjppbzo6UmVzdWx0PFZlYzxNYWRlPj4gewogICAgbGV0IG11dCBhbGw6IFZlYzxNYWRlPiA9IHN0ZDo6ZnM6OnJlYWRfZGlyKG91dCk/CiAgICAgICAgLmZsYXR0ZW4oKQogICAgICAgIC5tYXAofGZ8IHsKICAgICAgICAgICAgbGV0IG93biA9IGYucGF0aCgpLmZpbGVfc3RlbSgpLnVud3JhcF9vcl9kZWZhdWx0KCkudG9fc3RyaW5nX2xvc3N5KCkuaW50b19vd25lZCgpOwogICAgICAgICAgICBsZXQgc2hlZXQgPSBvd24uc3RyaXBfcHJlZml4KHN0ZW0pLmFuZF90aGVuKHxzfCBzLnN0cmlwX3ByZWZpeCgnLScpKS51bndyYXBfb3JfZGVmYXVsdCgpLnRvX3N0cmluZygpOwogICAgICAgICAgICAoZi5wYXRoKCksIHNoZWV0KQogICAgICAgIH0pCiAgICAgICAgLmNvbGxlY3QoKTsKICAgIGFsbC5zb3J0KCk7CiAgICBPayhhbGwpCn0KCi8vLyBNYWtlcyBgdG9gIG91dCBvZiBgZmlsZWAsIGludG8gdGhlIGVtcHR5IGZvbGRlciBgb3V0YC4KcHViIGZuIG1ha2Uoa2luZDogS2luZCwgZmlsZTogJlBhdGgsIHRvOiBUbywgb3V0OiAmUGF0aCwgc2V0dGluZ3M6ICZQYXRoLCBzdG9wOiAmQXRvbWljQm9vbCwgbGltaXQ6IER1cmF0aW9uLCB3YWl0OiAmZHluIEZuKER1cmF0aW9uKSkgLT4gUmVzdWx0PFZlYzxNYWRlPiwgU3RyaW5nPiB7CiAgICBsZXQgcHJvZ3JhbSA9IHByb2dyYW0oKS5va19vcihjcmF0ZTo6aTE4bjo6dHIoIkxpYnJlT2ZmaWNlIGlzbid0IHRoZXJlIGFueSBtb3JlIikpPzsKICAgIHJ1bigmcHJvZ3JhbSwga2luZCwgZmlsZSwgdG8sIG91dCwgc2V0dGluZ3MsIHN0b3AsIGxpbWl0LCB3YWl0KQp9CgojW2FsbG93KGNsaXBweTo6dG9vX21hbnlfYXJndW1lbnRzKV0KZm4gcnVuKHByb2dyYW06ICZQYXRoLCBraW5kOiBLaW5kLCBmaWxlOiAmUGF0aCwgdG86IFRvLCBvdXQ6ICZQYXRoLCBzZXR0aW5nczogJlBhdGgsIHN0b3A6ICZBdG9taWNCb29sLCBsaW1pdDogRHVyYXRpb24sIHdhaXQ6ICZkeW4gRm4oRHVyYXRpb24pKSAtPiBSZXN1bHQ8VmVjPE1hZGU+LCBTdHJpbmc+IHsKICAgIGxldCBzYXlzID0gfGU6ICZkeW4gc3RkOjpmbXQ6OkRpc3BsYXl8IHN1cGVyOjpjb252ZXJ0OjpjYW5ub3QoayEoIkxpYnJlT2ZmaWNlIGNvdWxkbid0IGNvbnZlcnQgdGhhdCBmaWxlIiksIGUpOwogICAgbGV0IGpvYiA9IEpvYjo6bmV3KCkubWFwX2Vycih8ZXwgc2F5cygmZSkpPzsKICAgIGxldCBtdXQgcnVuID0gQ29tbWFuZDo6bmV3KHByb2dyYW0pOwogICAgcnVuLmFyZ3MoYXJndW1lbnRzKGtpbmQsIGZpbGUsIHRvLCBvdXQsIHNldHRpbmdzKSkuc3RkaW4oU3RkaW86Om51bGwoKSkuc3Rkb3V0KFN0ZGlvOjpudWxsKCkpLnN0ZGVycihTdGRpbzo6bnVsbCgpKS5jcmVhdGlvbl9mbGFncyhDUkVBVEVfTk9fV0lORE9XLjApOwogICAgbGV0IG11dCBjaGlsZCA9IHJ1bi5zcGF3bigpLm1hcF9lcnIofGV8IHNheXMoJmUpKT87CiAgICBpZiBsZXQgRXJyKGUpID0gdW5zYWZlIHsgQXNzaWduUHJvY2Vzc1RvSm9iT2JqZWN0KGpvYi4wLCBIQU5ETEUoY2hpbGQuYXNfcmF3X2hhbmRsZSgpKSkgfSB7CiAgICAgICAgbGV0IF8gPSBjaGlsZC5raWxsKCk7CiAgICAgICAgcmV0dXJuIEVycihzYXlzKCZlKSk7CiAgICB9CiAgICBsZXQgc2luY2UgPSBJbnN0YW50Ojpub3coKTsKICAgIGxldCBlbmRlZCA9IGxvb3AgewogICAgICAgIGlmIGxldCBTb21lKGhvdykgPSBjaGlsZC50cnlfd2FpdCgpLm1hcF9lcnIofGV8IHNheXMoJmUpKT8gewogICAgICAgICAgICBicmVhayBob3c7CiAgICAgICAgfQogICAgICAgIGlmIHN0b3AubG9hZChPcmRlcmluZzo6UmVsYXhlZCkgewogICAgICAgICAgICByZXR1cm4gRXJyKFN0cmluZzo6bmV3KCkpOwogICAgICAgIH0KICAgICAgICBpZiBzaW5jZS5lbGFwc2VkKCkgPiBsaW1pdCB7CiAgICAgICAgICAgIHJldHVybiBFcnIoY3JhdGU6OmkxOG46OnRyKCJMaWJyZU9mZmljZSB0b29rIHRvbyBsb25nIikuaW50bygpKTsKICAgICAgICB9CiAgICAgICAgd2FpdChzaW5jZS5lbGFwc2VkKCkpOwogICAgICAgIHN0ZDo6dGhyZWFkOjpzbGVlcChMT09LKTsKICAgIH07CiAgICAvLyBDdXQgc2hvcnQsIHdoYXQgaXMgdGhlcmUgbWF5IGJlIGhhbGYgYSBmaWxlLgogICAgaWYgIWVuZGVkLnN1Y2Nlc3MoKSB7CiAgICAgICAgcmV0dXJuIEVycihzYXlzKCZlbmRlZCkpOwogICAgfQogICAgbGV0IHN0ZW0gPSBmaWxlLmZpbGVfc3RlbSgpLnVud3JhcF9vcl9kZWZhdWx0KCkudG9fc3RyaW5nX2xvc3N5KCkuaW50b19vd25lZCgpOwogICAgbWF0Y2ggbWFkZShvdXQsICZzdGVtKSB7CiAgICAgICAgT2soYWxsKSBpZiAhYWxsLmlzX2VtcHR5KCkgPT4gT2soYWxsKSwKICAgICAgICBPayhfKSA9PiBFcnIoc2F5cygmIm5vdGhpbmcgd2FzIG1hZGUiKSksCiAgICAgICAgRXJyKGUpID0+IEVycihzYXlzKCZlKSksCiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIGl0X2lzX2Fza2VkX3dpdGhfc2V0dGluZ3Nfb2ZfaXRzX293bl9hbmRfcmVhZHNfcGRmc19hc190ZXh0KCkgewogICAgICAgIGxldCBhID0gfGtpbmQsIHRvfCBhcmd1bWVudHMoa2luZCwgUGF0aDo6bmV3KHIiRTpcd1xhIGIucGRmIiksIHRvLCBQYXRoOjpuZXcociJFOlx3XG91dCIpLCBQYXRoOjpuZXcociJFOlx3XG93biBzZXQiKSk7CiAgICAgICAgbGV0IHBkZiA9IGEoS2luZDo6UGRmLCBUbzo6RG9jeCk7CiAgICAgICAgYXNzZXJ0X2VxIShwZGZbMF0sICItZW52OlVzZXJJbnN0YWxsYXRpb249ZmlsZTovLy9FOi93L293biUyMHNldCIpOwogICAgICAgIGFzc2VydCEocGRmLmNvbnRhaW5zKCYiLS1pbmZpbHRlcj13cml0ZXJfcGRmX2ltcG9ydCIuaW50bygpKSAmJiBwZGYuY29udGFpbnMoJiJkb2N4Ii5pbnRvKCkpKTsKICAgICAgICBhc3NlcnRfZXEhKHBkZi5sYXN0KCkudW53cmFwKCksIHIiRTpcd1xhIGIucGRmIik7CiAgICAgICAgYXNzZXJ0ISghYShLaW5kOjpEb2N1bWVudCwgVG86OlBkZikuaXRlcigpLmFueSh8eHwgeC50b19zdHJpbmdfbG9zc3koKS5zdGFydHNfd2l0aCgiLS1pbmZpbHRlciIpKSk7CiAgICB9CgogICAgLy8vIE5QX1NPRkZJQ0UgaXMgc29mZmljZS5leGUsIE5QX0RPQ1MgYSBmb2xkZXIgd2l0aCBhLmRvY3gsIGEucGRmLCBiLnhsc3gsCiAgICAvLy8gYy5wcHR4LCBsb2NrZWRhLmRvY3guCiAgICAjW3Rlc3RdCiAgICAjW2lnbm9yZV0KICAgIGZuIGxpYnJlb2ZmaWNlX2NvbnZlcnRzX2RvY3VtZW50cygpIHsKICAgICAgICBsZXQgdmFyID0gfG46ICZzdHJ8IFBhdGhCdWY6OmZyb20oc3RkOjplbnY6OnZhcihuKS5leHBlY3QobikpOwogICAgICAgIGxldCAocHJvZ3JhbSwgZGlyKSA9ICh2YXIoIk5QX1NPRkZJQ0UiKSwgdmFyKCJOUF9ET0NTIikpOwogICAgICAgIGxldCB3b3JrID0gZGlyLmpvaW4oImxpYnJlIik7CiAgICAgICAgbGV0IGdvID0gQXRvbWljQm9vbDo6bmV3KGZhbHNlKTsKICAgICAgICBsZXQgbXV0IG4gPSAwOwogICAgICAgIGxldCBtdXQgbWFrZSA9IHxuYW1lOiAmc3RyLCB0bzogVG98IHsKICAgICAgICAgICAgbiArPSAxOwogICAgICAgICAgICBsZXQgZmlsZSA9IGRpci5qb2luKG5hbWUpOwogICAgICAgICAgICBsZXQgb3V0ID0gd29yay5qb2luKGZvcm1hdCEoIntufSIpKTsKICAgICAgICAgICAgc3RkOjpmczo6Y3JlYXRlX2Rpcl9hbGwoJm91dCkudW53cmFwKCk7CiAgICAgICAgICAgIGxldCBzaW5jZSA9IEluc3RhbnQ6Om5vdygpOwogICAgICAgICAgICBsZXQga2luZCA9IHN1cGVyOjpzdXBlcjo6Y29udmVydDo6a2luZF9vZihuYW1lKS51bndyYXAoKTsKICAgICAgICAgICAgbGV0IHIgPSBydW4oJnByb2dyYW0sIGtpbmQsICZmaWxlLCB0bywgJm91dCwgJndvcmsuam9pbigib3duIHNldCIpLCAmZ28sIER1cmF0aW9uOjpmcm9tX3NlY3MoOTApLCAmfF98IHt9KTsKICAgICAgICAgICAgcHJpbnRsbiEoIntufSB7bmFtZX0gLT4ge306IHs6P30gKHt9IG1zKSIsIHRvLmxhYmVsKCksIHIuYXNfcmVmKCkubWFwKHx2fCB2Lml0ZXIoKS5tYXAofG18IChtLjAuZmlsZV9uYW1lKCkudW53cmFwKCkudG9fb3duZWQoKSwgbS4xLmNsb25lKCkpKS5jb2xsZWN0Ojo8VmVjPF8+PigpKSwgc2luY2UuZWxhcHNlZCgpLmFzX21pbGxpcygpKTsKICAgICAgICAgICAgcgogICAgICAgIH07CiAgICAgICAgbGV0IHBhaXJzID0gWwogICAgICAgICAgICAoImEuZG9jeCIsIFRvOjpQZGYpLCAoImEuZG9jeCIsIFRvOjpUeHQpLCAoImEuZG9jeCIsIFRvOjpSdGYpLCAoIm4udHh0IiwgVG86OkRvY3gpLCAoImEucGRmIiwgVG86OkRvY3gpLCAoImEucGRmIiwgVG86OlR4dCksCiAgICAgICAgICAgICgiYi54bHN4IiwgVG86OlBkZiksICgiYi54bHN4IiwgVG86OkNzdiksICgibi5jc3YiLCBUbzo6WGxzeCksICgiYy5wcHR4IiwgVG86OlBkZiksICgiYy5wcHR4IiwgVG86OlBwdHgpLAogICAgICAgIF07CiAgICAgICAgbGV0IGJhZCA9IHBhaXJzLml0ZXIoKS5maWx0ZXIofChmLCB0byl8IG1ha2UoZiwgKnRvKS5pc19lcnIoKSkuY291bnQoKTsKICAgICAgICBhc3NlcnQhKG1ha2UoImxvY2tlZGEuZG9jeCIsIFRvOjpQZGYpLmlzX2VycigpKTsKICAgICAgICBhc3NlcnRfZXEhKGJhZCwgMCk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZWFjaF9zaGVldHNfbmFtZV9pc19yZWFkX29mZl9pdHNfZmlsZSgpIHsKICAgICAgICBsZXQgZGlyID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKCJucC1saWJyZS17fSIsIHN0ZDo6cHJvY2Vzczo6aWQoKSkpOwogICAgICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKCZkaXIpLnVud3JhcCgpOwogICAgICAgIGZvciBuIGluIFsiYS1iLVByaWNlcy5jc3YiLCAiYS1iLU9sZC5jc3YiXSB7CiAgICAgICAgICAgIHN0ZDo6ZnM6OndyaXRlKGRpci5qb2luKG4pLCBiIjEiKS51bndyYXAoKTsKICAgICAgICB9CiAgICAgICAgbGV0IG5hbWVzOiBWZWM8U3RyaW5nPiA9IG1hZGUoJmRpciwgImEtYiIpLnVud3JhcCgpLmludG9faXRlcigpLm1hcCh8bXwgbS4xKS5jb2xsZWN0KCk7CiAgICAgICAgYXNzZXJ0X2VxIShuYW1lcywgWyJPbGQiLCAiUHJpY2VzIl0pOwogICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJmRpcik7CiAgICB9Cn0K
+//! Documents by LibreOffice, for PCs without Microsoft Office. It runs
+//! unseen, with settings of its own: one the user has open isn't touched.
+
+use std::ffi::OsString;
+use std::os::windows::io::AsRawHandle;
+use std::os::windows::process::CommandExt;
+use std::path::{Path, PathBuf};
+use std::process::{Command, Stdio};
+use std::sync::atomic::{AtomicBool, Ordering};
+use std::time::{Duration, Instant};
+
+use windows::Win32::Foundation::{CloseHandle, HANDLE};
+use windows::Win32::System::JobObjects::{
+    AssignProcessToJobObject, CreateJobObjectW, JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE, JOBOBJECT_EXTENDED_LIMIT_INFORMATION, JobObjectExtendedLimitInformation, SetInformationJobObject,
+};
+use windows::Win32::System::Registry::{HKEY_LOCAL_MACHINE, RRF_RT_REG_SZ, RegGetValueW};
+use windows::Win32::System::Threading::CREATE_NO_WINDOW;
+use windows::core::w;
+
+use super::convert::{Kind, To};
+use super::office::Made;
+
+/// Where to get it.
+pub const SITE: &str = "https://www.libreoffice.org/download/";
+
+const LOOK: Duration = Duration::from_millis(100);
+
+/// The folder it says it is in, when it was set up.
+fn registered() -> Option<PathBuf> {
+    let mut buf = [0u16; 520];
+    let mut len = size_of_val(&buf) as u32;
+    let key = w!(r"SOFTWARE\LibreOffice\UNO\InstallPath");
+    let r = unsafe { RegGetValueW(HKEY_LOCAL_MACHINE, key, None, RRF_RT_REG_SZ, None, Some(buf.as_mut_ptr().cast()), Some(&mut len)) };
+    let n = buf.iter().position(|c| *c == 0)?;
+    (r.is_ok() && n > 0).then(|| PathBuf::from(String::from_utf16_lossy(&buf[..n])))
+}
+
+/// The program, if it is on this PC.
+fn program() -> Option<PathBuf> {
+    let usual = ["ProgramFiles", "ProgramFiles(x86)"].into_iter().filter_map(std::env::var_os).map(|d| PathBuf::from(d).join(r"LibreOffice\program"));
+    registered().into_iter().chain(usual).map(|d| d.join("soffice.exe")).find(|p| p.is_file())
+}
+
+pub fn can(kind: Kind) -> bool {
+    matches!(kind, Kind::Document | Kind::Pdf | Kind::Sheet | Kind::Slides) && program().is_some()
+}
+
+/// The format in its own words. The numbers for CSV: commas, quotes, UTF-8,
+/// from line 1, and a file for every sheet.
+fn format(to: To) -> &'static str {
+    match to {
+        To::Docx => "docx",
+        To::Rtf => "rtf",
+        To::Txt => "txt:Text (encoded):UTF8",
+        To::Xlsx => "xlsx",
+        To::Csv => "csv:Text - txt - csv (StarCalc):44,34,76,1,,0,false,true,false,false,false,-1",
+        To::Pptx => "pptx",
+        _ => "pdf",
+    }
+}
+
+/// A folder as an address: "file:///E:/a%20b".
+pub fn address(dir: &Path) -> String {
+    let path = dir.to_string_lossy().replace('\\', "/");
+    let mut out = String::from("file:///");
+    for b in path.bytes() {
+        match b {
+            b'A'..=b'Z' | b'a'..=b'z' | b'0'..=b'9' | b'/' | b':' | b'-' | b'_' | b'.' => out.push(b as char),
+            _ => out.push_str(&format!("%{b:02X}")),
+        }
+    }
+    out
+}
+
+fn arguments(kind: Kind, file: &Path, to: To, out: &Path, settings: &Path) -> Vec<OsString> {
+    let mut a: Vec<OsString> = vec![format!("-env:UserInstallation={}", address(settings)).into()];
+    a.extend(["--headless", "--norestore", "--nolockcheck"].map(OsString::from));
+    if kind == Kind::Pdf {
+        a.push("--infilter=writer_pdf_import".into());
+    }
+    a.extend(["--convert-to".into(), format(to).into(), "--outdir".into(), out.into(), file.into()]);
+    a
+}
+
+/// Ends everything in it when it goes.
+struct Job(HANDLE);
+
+impl Job {
+    fn new() -> windows::core::Result<Job> {
+        unsafe {
+            let job = Job(CreateJobObjectW(None, None)?);
+            let mut limits = JOBOBJECT_EXTENDED_LIMIT_INFORMATION::default();
+            limits.BasicLimitInformation.LimitFlags = JOB_OBJECT_LIMIT_KILL_ON_JOB_CLOSE;
+            SetInformationJobObject(job.0, JobObjectExtendedLimitInformation, (&raw const limits).cast(), size_of_val(&limits) as u32)?;
+            Ok(job)
+        }
+    }
+}
+
+impl Drop for Job {
+    fn drop(&mut self) {
+        unsafe {
+            let _ = CloseHandle(self.0);
+        }
+    }
+}
+
+/// What it made: for CSV it adds each sheet's name ("file-Sheet1.csv").
+fn made(out: &Path, stem: &str) -> std::io::Result<Vec<Made>> {
+    let mut all: Vec<Made> = std::fs::read_dir(out)?
+        .flatten()
+        .map(|f| {
+            let own = f.path().file_stem().unwrap_or_default().to_string_lossy().into_owned();
+            let sheet = own.strip_prefix(stem).and_then(|s| s.strip_prefix('-')).unwrap_or_default().to_string();
+            (f.path(), sheet)
+        })
+        .collect();
+    all.sort();
+    Ok(all)
+}
+
+/// Makes `to` out of `file`, into the empty folder `out`.
+pub fn make(kind: Kind, file: &Path, to: To, out: &Path, settings: &Path, stop: &AtomicBool, limit: Duration, wait: &dyn Fn(Duration)) -> Result<Vec<Made>, String> {
+    let program = program().ok_or(crate::i18n::tr("LibreOffice isn't there any more"))?;
+    run(&program, kind, file, to, out, settings, stop, limit, wait)
+}
+
+#[allow(clippy::too_many_arguments)]
+fn run(program: &Path, kind: Kind, file: &Path, to: To, out: &Path, settings: &Path, stop: &AtomicBool, limit: Duration, wait: &dyn Fn(Duration)) -> Result<Vec<Made>, String> {
+    let says = |e: &dyn std::fmt::Display| super::convert::cannot(k!("LibreOffice couldn't convert that file"), e);
+    let job = Job::new().map_err(|e| says(&e))?;
+    let mut run = Command::new(program);
+    run.args(arguments(kind, file, to, out, settings)).stdin(Stdio::null()).stdout(Stdio::null()).stderr(Stdio::null()).creation_flags(CREATE_NO_WINDOW.0);
+    let mut child = run.spawn().map_err(|e| says(&e))?;
+    if let Err(e) = unsafe { AssignProcessToJobObject(job.0, HANDLE(child.as_raw_handle())) } {
+        let _ = child.kill();
+        return Err(says(&e));
+    }
+    let since = Instant::now();
+    let ended = loop {
+        if let Some(how) = child.try_wait().map_err(|e| says(&e))? {
+            break how;
+        }
+        if stop.load(Ordering::Relaxed) {
+            return Err(String::new());
+        }
+        if since.elapsed() > limit {
+            return Err(crate::i18n::tr("LibreOffice took too long").into());
+        }
+        wait(since.elapsed());
+        std::thread::sleep(LOOK);
+    };
+    // Cut short, what is there may be half a file.
+    if !ended.success() {
+        return Err(says(&ended));
+    }
+    let stem = file.file_stem().unwrap_or_default().to_string_lossy().into_owned();
+    match made(out, &stem) {
+        Ok(all) if !all.is_empty() => Ok(all),
+        Ok(_) => Err(says(&"nothing was made")),
+        Err(e) => Err(says(&e)),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn it_is_asked_with_settings_of_its_own_and_reads_pdfs_as_text() {
+        let a = |kind, to| arguments(kind, Path::new(r"E:\w\a b.pdf"), to, Path::new(r"E:\w\out"), Path::new(r"E:\w\own set"));
+        let pdf = a(Kind::Pdf, To::Docx);
+        assert_eq!(pdf[0], "-env:UserInstallation=file:///E:/w/own%20set");
+        assert!(pdf.contains(&"--infilter=writer_pdf_import".into()) && pdf.contains(&"docx".into()));
+        assert_eq!(pdf.last().unwrap(), r"E:\w\a b.pdf");
+        assert!(!a(Kind::Document, To::Pdf).iter().any(|x| x.to_string_lossy().starts_with("--infilter")));
+    }
+
+    /// NP_SOFFICE is soffice.exe, NP_DOCS a folder with a.docx, a.pdf, b.xlsx,
+    /// c.pptx, lockeda.docx.
+    #[test]
+    #[ignore]
+    fn libreoffice_converts_documents() {
+        let var = |n: &str| PathBuf::from(std::env::var(n).expect(n));
+        let (program, dir) = (var("NP_SOFFICE"), var("NP_DOCS"));
+        let work = dir.join("libre");
+        let go = AtomicBool::new(false);
+        let mut n = 0;
+        let mut make = |name: &str, to: To| {
+            n += 1;
+            let file = dir.join(name);
+            let out = work.join(format!("{n}"));
+            std::fs::create_dir_all(&out).unwrap();
+            let since = Instant::now();
+            let kind = super::super::convert::kind_of(name).unwrap();
+            let r = run(&program, kind, &file, to, &out, &work.join("own set"), &go, Duration::from_secs(90), &|_| {});
+            println!("{n} {name} -> {}: {:?} ({} ms)", to.label(), r.as_ref().map(|v| v.iter().map(|m| (m.0.file_name().unwrap().to_owned(), m.1.clone())).collect::<Vec<_>>()), since.elapsed().as_millis());
+            r
+        };
+        let pairs = [
+            ("a.docx", To::Pdf), ("a.docx", To::Txt), ("a.docx", To::Rtf), ("n.txt", To::Docx), ("a.pdf", To::Docx), ("a.pdf", To::Txt),
+            ("b.xlsx", To::Pdf), ("b.xlsx", To::Csv), ("n.csv", To::Xlsx), ("c.pptx", To::Pdf), ("c.pptx", To::Pptx),
+        ];
+        let bad = pairs.iter().filter(|(f, to)| make(f, *to).is_err()).count();
+        assert!(make("lockeda.docx", To::Pdf).is_err());
+        assert_eq!(bad, 0);
+    }
+
+    #[test]
+    fn each_sheets_name_is_read_off_its_file() {
+        let dir = std::env::temp_dir().join(format!("np-libre-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        for n in ["a-b-Prices.csv", "a-b-Old.csv"] {
+            std::fs::write(dir.join(n), b"1").unwrap();
+        }
+        let names: Vec<String> = made(&dir, "a-b").unwrap().into_iter().map(|m| m.1).collect();
+        assert_eq!(names, ["Old", "Prices"]);
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+}

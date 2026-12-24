@@ -1,1 +1,118 @@
-Ly8hIENsaWNrcyBvbiBhIHRyYXkgaWNvbiwgc2VudCB0byBpdHMgYXBwIGFzIFdpbmRvd3MnIHRhc2tiYXIgc2VuZHMgdGhlbS4NCg0KdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7RV9BQ0NFU1NERU5JRUQsIEhXTkQsIExQQVJBTSwgV1BBUkFNfTsNCnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OntBbGxvd1NldEZvcmVncm91bmRXaW5kb3csIEdldFdpbmRvd1RocmVhZFByb2Nlc3NJZCwgSXNXaW5kb3csIFBvc3RNZXNzYWdlV307DQoNCnVzZSBzdXBlcjo6aG9zdDo6SWNvbjsNCnVzZSBzdXBlcjo6d2lkZV9oYW5kbGU7DQp1c2UgY3JhdGU6OmxvZzsNCg0KLy8vIFdoYXQgdGhlIHBvaW50ZXIgZGlkIG9uIGFuIGljb24uDQojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSwgRXEpXQ0KcHViIGVudW0gVHJheUNsaWNrIHsNCiAgICBMZWZ0LA0KICAgIFJpZ2h0LA0KICAgIERvdWJsZSwNCiAgICBIb3ZlciwNCn0NCg0KY29uc3QgV01fTU9VU0VNT1ZFOiB1c2l6ZSA9IDB4MjAwOw0KY29uc3QgV01fTEJVVFRPTkRPV046IHVzaXplID0gMHgyMDE7DQpjb25zdCBXTV9MQlVUVE9OVVA6IHVzaXplID0gMHgyMDI7DQpjb25zdCBXTV9MQlVUVE9OREJMQ0xLOiB1c2l6ZSA9IDB4MjAzOw0KY29uc3QgV01fUkJVVFRPTkRPV046IHVzaXplID0gMHgyMDQ7DQpjb25zdCBXTV9SQlVUVE9OVVA6IHVzaXplID0gMHgyMDU7DQpjb25zdCBXTV9DT05URVhUTUVOVTogdXNpemUgPSAweDdCOw0KY29uc3QgTklOX1NFTEVDVDogdXNpemUgPSAweDQwMDsNCi8vLyBGcm9tIHRoaXMgdmVyc2lvbiBvbiwgaWNvbnMgYWxzbyBnZXQgYE5JTl9TRUxFQ1RgIGFuZCBgV01fQ09OVEVYVE1FTlVgLg0KcHViKHN1cGVyKSBjb25zdCBWRVJTSU9OXzM6IHUzMiA9IDM7DQovLy8gSWNvbnMgYXQgdGhpcyB2ZXJzaW9uIGdldCB0aGUgcG9pbnRlciBhbmQgdGhlaXIgaWQgd2l0aCBlYWNoIG1lc3NhZ2UuDQpjb25zdCBWRVJTSU9OXzQ6IHUzMiA9IDQ7DQoNCi8vLyBUaGUgKHdQYXJhbSwgbFBhcmFtKSBvZiBlYWNoIGNhbGxiYWNrIG1lc3NhZ2UgZm9yIGBjbGlja2AsIGluIG9yZGVyLg0KcHViIGZuIGNhbGxiYWNrX21lc3NhZ2VzKHZlcnNpb246IHUzMiwgY2xpY2s6IFRyYXlDbGljaywgdWlkOiB1MzIsIHg6IGkxNiwgeTogaTE2KSAtPiBWZWM8KHVzaXplLCBpc2l6ZSk+IHsNCiAgICBsZXQgdjQgPSB2ZXJzaW9uID49IFZFUlNJT05fNDsNCiAgICBsZXQgbXV0IG1zZ3MgPSBtYXRjaCBjbGljayB7DQogICAgICAgIFRyYXlDbGljazo6TGVmdCA9PiB2ZWMhW1dNX0xCVVRUT05ET1dOLCBXTV9MQlVUVE9OVVAsIE5JTl9TRUxFQ1RdLA0KICAgICAgICBUcmF5Q2xpY2s6OlJpZ2h0ID0+IHZlYyFbV01fUkJVVFRPTkRPV04sIFdNX1JCVVRUT05VUCwgV01fQ09OVEVYVE1FTlVdLA0KICAgICAgICBUcmF5Q2xpY2s6OkRvdWJsZSA9PiB2ZWMhW1dNX0xCVVRUT05EQkxDTEssIFdNX0xCVVRUT05VUF0sDQogICAgICAgIFRyYXlDbGljazo6SG92ZXIgPT4gdmVjIVtXTV9NT1VTRU1PVkVdLA0KICAgIH07DQogICAgaWYgdmVyc2lvbiA8IFZFUlNJT05fMyB7DQogICAgICAgIC8vIE9sZGVyIGljb25zIGdldCBvbmx5IHRoZSBtb3VzZSBtZXNzYWdlcy4NCiAgICAgICAgbXNncy5yZXRhaW4ofCZtfCBtICE9IE5JTl9TRUxFQ1QgJiYgbSAhPSBXTV9DT05URVhUTUVOVSk7DQogICAgfQ0KICAgIGxldCBwb2ludCA9ICh4IGFzIHUxNiBhcyB1c2l6ZSkgfCAoKHkgYXMgdTE2IGFzIHVzaXplKSA8PCAxNik7DQogICAgbXNncy5pbnRvX2l0ZXIoKQ0KICAgICAgICAubWFwKHxtfCBpZiB2NCB7IChwb2ludCwgKG0gfCAoKHVpZCBhcyB1MTYgYXMgdXNpemUpIDw8IDE2KSkgYXMgaXNpemUpIH0gZWxzZSB7ICh1aWQgYXMgdXNpemUsIG0gYXMgaXNpemUpIH0pDQogICAgICAgIC5jb2xsZWN0KCkNCn0NCg0KLy8vIFNlbmRzIGBjbGlja2AgdG8gdGhlIGljb24ncyBhcHA7IGZhbHNlIHdoZW4gaXRzIHdpbmRvdyBpcyBnb25lICh0aGUNCi8vLyBpY29uIHNob3VsZCBnbyB0b28pLg0KcHViIGZuIHBvc3RfY2xpY2soaWNvbjogJkljb24sIGNsaWNrOiBUcmF5Q2xpY2ssIGFuY2hvcjogKGkzMiwgaTMyKSkgLT4gYm9vbCB7DQogICAgbGV0IGh3bmQgPSBIV05EKHdpZGVfaGFuZGxlKGljb24uaHduZCkgYXMgKm11dCBfKTsNCiAgICBpZiAhdW5zYWZlIHsgSXNXaW5kb3coU29tZShod25kKSkgfS5hc19ib29sKCkgew0KICAgICAgICByZXR1cm4gZmFsc2U7DQogICAgfQ0KICAgIGlmIGljb24uY2FsbGJhY2sgPT0gMCB7DQogICAgICAgIHJldHVybiB0cnVlOw0KICAgIH0NCiAgICAvLyBUaGUgYXBwIG1heSBicmluZyBpdHMgb3duIG1lbnUgb3Igd2luZG93IHRvIHRoZSBmcm9udC4NCiAgICBsZXQgbXV0IHBpZCA9IDB1MzI7DQogICAgdW5zYWZlIHsNCiAgICAgICAgR2V0V2luZG93VGhyZWFkUHJvY2Vzc0lkKGh3bmQsIFNvbWUoJm11dCBwaWQpKTsNCiAgICAgICAgbGV0IF8gPSBBbGxvd1NldEZvcmVncm91bmRXaW5kb3cocGlkKTsNCiAgICB9DQogICAgZm9yICh3cCwgbHApIGluIGNhbGxiYWNrX21lc3NhZ2VzKGljb24udmVyc2lvbiwgY2xpY2ssIGljb24udWlkLCBhbmNob3IuMCBhcyBpMTYsIGFuY2hvci4xIGFzIGkxNikgew0KICAgICAgICBpZiBsZXQgRXJyKGUpID0gdW5zYWZlIHsgUG9zdE1lc3NhZ2VXKFNvbWUoaHduZCksIGljb24uY2FsbGJhY2ssIFdQQVJBTSh3cCksIExQQVJBTShscCkpIH0gew0KICAgICAgICAgICAgaWYgZS5jb2RlKCkgPT0gRV9BQ0NFU1NERU5JRUQgew0KICAgICAgICAgICAgICAgIGxvZzo6ZGVidWcoInRyYXkgY2xpY2sgYmxvY2tlZCAoYWRtaW4gYXBwKSIpOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgYnJlYWs7DQogICAgICAgIH0NCiAgICB9DQogICAgdHJ1ZQ0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGxlZnRfY2xpY2tfc2VuZHNfZG93bl91cF9zZWxlY3RfdG9fdmVyc2lvbl80X2ljb25zKCkgew0KICAgICAgICBhc3NlcnRfZXEhKA0KICAgICAgICAgICAgY2FsbGJhY2tfbWVzc2FnZXMoNCwgVHJheUNsaWNrOjpMZWZ0LCAzLCAxMCwgMjApLA0KICAgICAgICAgICAgdmVjIVsoMTAgfCAoMjAgPDwgMTYpLCAweDIwMSB8ICgzIDw8IDE2KSksICgxMCB8ICgyMCA8PCAxNiksIDB4MjAyIHwgKDMgPDwgMTYpKSwgKDEwIHwgKDIwIDw8IDE2KSwgMHg0MDAgfCAoMyA8PCAxNikpXQ0KICAgICAgICApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBvbGRfaWNvbnNfZ2V0X3RoZV9tb3VzZV9tZXNzYWdlX2FuZF9pZCgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShjYWxsYmFja19tZXNzYWdlcygwLCBUcmF5Q2xpY2s6OkxlZnQsIDMsIDEwLCAyMCksIHZlYyFbKDMsIDB4MjAxKSwgKDMsIDB4MjAyKV0pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiByaWdodF9jbGlja19lbmRzX3dpdGhfY29udGV4dG1lbnVfZm9yX3ZlcnNpb25fNCgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShjYWxsYmFja19tZXNzYWdlcyg0LCBUcmF5Q2xpY2s6OlJpZ2h0LCAxLCAwLCAwKS5sYXN0KCkudW53cmFwKCkuMSAmIDB4RkZGRiwgMHg3Qik7DQogICAgICAgIGFzc2VydF9lcSEoY2FsbGJhY2tfbWVzc2FnZXMoMCwgVHJheUNsaWNrOjpSaWdodCwgMSwgMCwgMCksIHZlYyFbKDEsIDB4MjA0KSwgKDEsIDB4MjA1KV0pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB2ZXJzaW9uXzNfaWNvbnNfZ2V0X3RoZV9leHRyYV9tZXNzYWdlc19pbl90aGVfb2xkX2Zvcm0oKSB7DQogICAgICAgIGFzc2VydF9lcSEoY2FsbGJhY2tfbWVzc2FnZXMoMywgVHJheUNsaWNrOjpSaWdodCwgNSwgMTAsIDIwKSwgdmVjIVsoNSwgMHgyMDQpLCAoNSwgMHgyMDUpLCAoNSwgMHg3QildKTsNCiAgICAgICAgYXNzZXJ0X2VxIShjYWxsYmFja19tZXNzYWdlcygzLCBUcmF5Q2xpY2s6OkxlZnQsIDUsIDEwLCAyMCksIHZlYyFbKDUsIDB4MjAxKSwgKDUsIDB4MjAyKSwgKDUsIDB4NDAwKV0pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBkb3VibGVfY2xpY2tfc2VxdWVuY2UoKSB7DQogICAgICAgIGFzc2VydF9lcSEoY2FsbGJhY2tfbWVzc2FnZXMoMCwgVHJheUNsaWNrOjpEb3VibGUsIDEsIDAsIDApLCB2ZWMhWygxLCAweDIwMyksICgxLCAweDIwMildKTsNCiAgICAgICAgYXNzZXJ0X2VxIShjYWxsYmFja19tZXNzYWdlcygwLCBUcmF5Q2xpY2s6OkhvdmVyLCAxLCAwLCAwKSwgdmVjIVsoMSwgMHgyMDApXSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfcG9pbnRlcl9sZWZ0X29mX3RoZV9tYWluX3NjcmVlbl9rZWVwc19pdHNfc2lnbigpIHsNCiAgICAgICAgbGV0ICh3cCwgXykgPSBjYWxsYmFja19tZXNzYWdlcyg0LCBUcmF5Q2xpY2s6OkhvdmVyLCAxLCAtNSwgNylbMF07DQogICAgICAgIGFzc2VydF9lcSEoKCh3cCAmIDB4RkZGRikgYXMgdTE2IGFzIGkxNiwgKHdwID4+IDE2KSBhcyB1MTYgYXMgaTE2KSwgKC01LCA3KSk7DQogICAgfQ0KfQ0K
+//! Clicks on a tray icon, sent to its app as Windows' taskbar sends them.
+
+use windows::Win32::Foundation::{E_ACCESSDENIED, HWND, LPARAM, WPARAM};
+use windows::Win32::UI::WindowsAndMessaging::{AllowSetForegroundWindow, GetWindowThreadProcessId, IsWindow, PostMessageW};
+
+use super::host::Icon;
+use super::wide_handle;
+use crate::log;
+
+/// What the pointer did on an icon.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum TrayClick {
+    Left,
+    Right,
+    Double,
+    Hover,
+}
+
+const WM_MOUSEMOVE: usize = 0x200;
+const WM_LBUTTONDOWN: usize = 0x201;
+const WM_LBUTTONUP: usize = 0x202;
+const WM_LBUTTONDBLCLK: usize = 0x203;
+const WM_RBUTTONDOWN: usize = 0x204;
+const WM_RBUTTONUP: usize = 0x205;
+const WM_CONTEXTMENU: usize = 0x7B;
+const NIN_SELECT: usize = 0x400;
+/// From this version on, icons also get `NIN_SELECT` and `WM_CONTEXTMENU`.
+pub(super) const VERSION_3: u32 = 3;
+/// Icons at this version get the pointer and their id with each message.
+const VERSION_4: u32 = 4;
+
+/// The (wParam, lParam) of each callback message for `click`, in order.
+pub fn callback_messages(version: u32, click: TrayClick, uid: u32, x: i16, y: i16) -> Vec<(usize, isize)> {
+    let v4 = version >= VERSION_4;
+    let mut msgs = match click {
+        TrayClick::Left => vec![WM_LBUTTONDOWN, WM_LBUTTONUP, NIN_SELECT],
+        TrayClick::Right => vec![WM_RBUTTONDOWN, WM_RBUTTONUP, WM_CONTEXTMENU],
+        TrayClick::Double => vec![WM_LBUTTONDBLCLK, WM_LBUTTONUP],
+        TrayClick::Hover => vec![WM_MOUSEMOVE],
+    };
+    if version < VERSION_3 {
+        // Older icons get only the mouse messages.
+        msgs.retain(|&m| m != NIN_SELECT && m != WM_CONTEXTMENU);
+    }
+    let point = (x as u16 as usize) | ((y as u16 as usize) << 16);
+    msgs.into_iter()
+        .map(|m| if v4 { (point, (m | ((uid as u16 as usize) << 16)) as isize) } else { (uid as usize, m as isize) })
+        .collect()
+}
+
+/// Sends `click` to the icon's app; false when its window is gone (the
+/// icon should go too).
+pub fn post_click(icon: &Icon, click: TrayClick, anchor: (i32, i32)) -> bool {
+    let hwnd = HWND(wide_handle(icon.hwnd) as *mut _);
+    if !unsafe { IsWindow(Some(hwnd)) }.as_bool() {
+        return false;
+    }
+    if icon.callback == 0 {
+        return true;
+    }
+    // The app may bring its own menu or window to the front.
+    let mut pid = 0u32;
+    unsafe {
+        GetWindowThreadProcessId(hwnd, Some(&mut pid));
+        let _ = AllowSetForegroundWindow(pid);
+    }
+    for (wp, lp) in callback_messages(icon.version, click, icon.uid, anchor.0 as i16, anchor.1 as i16) {
+        if let Err(e) = unsafe { PostMessageW(Some(hwnd), icon.callback, WPARAM(wp), LPARAM(lp)) } {
+            if e.code() == E_ACCESSDENIED {
+                log::debug("tray click blocked (admin app)");
+            }
+            break;
+        }
+    }
+    true
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn left_click_sends_down_up_select_to_version_4_icons() {
+        assert_eq!(
+            callback_messages(4, TrayClick::Left, 3, 10, 20),
+            vec![(10 | (20 << 16), 0x201 | (3 << 16)), (10 | (20 << 16), 0x202 | (3 << 16)), (10 | (20 << 16), 0x400 | (3 << 16))]
+        );
+    }
+
+    #[test]
+    fn old_icons_get_the_mouse_message_and_id() {
+        assert_eq!(callback_messages(0, TrayClick::Left, 3, 10, 20), vec![(3, 0x201), (3, 0x202)]);
+    }
+
+    #[test]
+    fn right_click_ends_with_contextmenu_for_version_4() {
+        assert_eq!(callback_messages(4, TrayClick::Right, 1, 0, 0).last().unwrap().1 & 0xFFFF, 0x7B);
+        assert_eq!(callback_messages(0, TrayClick::Right, 1, 0, 0), vec![(1, 0x204), (1, 0x205)]);
+    }
+
+    #[test]
+    fn version_3_icons_get_the_extra_messages_in_the_old_form() {
+        assert_eq!(callback_messages(3, TrayClick::Right, 5, 10, 20), vec![(5, 0x204), (5, 0x205), (5, 0x7B)]);
+        assert_eq!(callback_messages(3, TrayClick::Left, 5, 10, 20), vec![(5, 0x201), (5, 0x202), (5, 0x400)]);
+    }
+
+    #[test]
+    fn double_click_sequence() {
+        assert_eq!(callback_messages(0, TrayClick::Double, 1, 0, 0), vec![(1, 0x203), (1, 0x202)]);
+        assert_eq!(callback_messages(0, TrayClick::Hover, 1, 0, 0), vec![(1, 0x200)]);
+    }
+
+    #[test]
+    fn a_pointer_left_of_the_main_screen_keeps_its_sign() {
+        let (wp, _) = callback_messages(4, TrayClick::Hover, 1, -5, 7)[0];
+        assert_eq!(((wp & 0xFFFF) as u16 as i16, (wp >> 16) as u16 as i16), (-5, 7));
+    }
+}

@@ -1,1 +1,218 @@
-Ly8hIFRoZSBzbWFsbCBnbGFzcyBsYWJlbCBuYW1pbmcgd2hhdCB0aGUgcG9pbnRlciByZXN0cyBvbjogYSB0cmF5IGljb24ncwovLyEgdGlwLCBhbiBhcHAncyB3aW5kb3csIHRoZSBkYXRlLCBTdGFydC4gSXQgc3ByaW5ncyBvdXQgYmVzaWRlIHRoZSBkb2NrCi8vISBhbmQgbmV2ZXIgdGFrZXMgZm9jdXMgb3IgdGhlIHBvaW50ZXIuCgp1c2Ugc3RkOjpzeW5jOjpPbmNlOwoKdXNlIHdpbmRvd3M6OkZvdW5kYXRpb246Ok51bWVyaWNzOjpWZWN0b3IyOwp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OntIV05ELCBMUEFSQU0sIExSRVNVTFQsIFdQQVJBTX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6R3JhcGhpY3M6OkR3bTo6e0RXTVdBX1VTRV9IT1NUQkFDS0RST1BCUlVTSCwgRHdtU2V0V2luZG93QXR0cmlidXRlfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkxpYnJhcnlMb2FkZXI6OkdldE1vZHVsZUhhbmRsZVc7CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OnsKICAgIENyZWF0ZVdpbmRvd0V4VywgRGVmV2luZG93UHJvY1csIERlc3Ryb3lXaW5kb3csIEhUVFJBTlNQQVJFTlQsIEhXTkRfVE9QTU9TVCwgUmVnaXN0ZXJDbGFzc0V4VywgU1dQX05PQUNUSVZBVEUsIFNXUF9TSE9XV0lORE9XLAogICAgU2V0V2luZG93UG9zLCBXTV9OQ0hJVFRFU1QsIFdORENMQVNTRVhXLCBXU19FWF9OT0FDVElWQVRFLCBXU19FWF9OT1JFRElSRUNUSU9OQklUTUFQLCBXU19FWF9UT09MV0lORE9XLCBXU19FWF9UT1BNT1NULAogICAgV1NfRVhfVFJBTlNQQVJFTlQsIFdTX1BPUFVQLAp9Owp1c2Ugd2luZG93czo6Y29yZTo6e0JPT0wsIFBDV1NUUiwgUmVzdWx0LCB3fTsKCnVzZSBzdXBlcjo6Zmx5b3V0Ojpwb3Bfb3JpZ2luOwp1c2Ugc3VwZXI6Omdlb21ldHJ5Ojp7c2VsZiwgU2lkZX07CnVzZSBjcmF0ZTo6Y29uZmlnOjpUaGVtZTsKdXNlIGNyYXRlOjpsYXlvdXQ6OntSZWN0RiwgUmVjdEl9Owp1c2UgY3JhdGU6OmxvZzsKdXNlIGNyYXRlOjptb25pdG9yczo6TW9uaXRvckluZm87CnVzZSBjcmF0ZTo6cmVuZGVyOjpkZXZpY2U6OlJlbmRlckRldmljZTsKdXNlIGNyYXRlOjpyZW5kZXI6OmlzbGFuZDo6SXNsYW5kVmlzdWFsOwp1c2UgY3JhdGU6OnVpOjpwYWludGVyOjp7QWxpZ24sIFRleHRDYWNoZSwgVGV4dFN0eWxlLCBkcmF3X29ufTsKCnB1YiBjb25zdCBDTEFTUzogUENXU1RSID0gdyEoIlBpeGVsUGVyY2hUaXAiKTsKCi8vLyBTaXplcyAoRElQKTogY29ybmVyIHJhZGl1cywgcGFkZGluZywgbGluZSBoZWlnaHQsIHRoZSB3aWRlc3QgYSB0aXAKLy8vIGdyb3dzLCBhbmQgaXRzIGdhcCBmcm9tIHRoZSBkb2NrLgpjb25zdCBSQURJVVM6IGYzMiA9IDYuMDsKY29uc3QgUEFEX1g6IGYzMiA9IDEwLjA7CmNvbnN0IFBBRF9ZOiBmMzIgPSA1LjA7CmNvbnN0IExJTkVfSDogZjMyID0gMTguMDsKY29uc3QgVEVYVDogZjMyID0gMTIuMDsKY29uc3QgTUFYX1c6IGYzMiA9IDM2MC4wOwpjb25zdCBNQVhfTElORVM6IHVzaXplID0gNDsKY29uc3QgR0FQOiBmMzIgPSA4LjA7CgovLy8gVGhlIHRpcCwgd2hlbiBvbmUgaXMgdXAuCiNbZGVyaXZlKERlZmF1bHQpXQpwdWIgc3RydWN0IFRpcCB7CiAgICBzaG93bjogT3B0aW9uPFRpcFdpbmRvdz4sCn0KCmltcGwgVGlwIHsKICAgIC8vLyBTaG93cyBgdGV4dGAgYmVzaWRlIGBhbmNob3JgIChzY3JlZW4gcHgpLCB0b3dhcmQgdGhlIG1pZGRsZSBvZiB0aGUKICAgIC8vLyBzY3JlZW47IHJlcGxhY2VzIGFueSB0aXAgdXAuIE5vdGhpbmcgc2hvd3MgZm9yIGVtcHR5IHRleHQuCiAgICAjW2FsbG93KGNsaXBweTo6dG9vX21hbnlfYXJndW1lbnRzKV0KICAgIHB1YiBmbiBzaG93KCZtdXQgc2VsZiwgZGV2OiAmUmVuZGVyRGV2aWNlLCBjYWNoZTogJlRleHRDYWNoZSwgdGhlbWU6ICZUaGVtZSwgdGV4dDogJnN0ciwgYW5jaG9yOiBSZWN0SSwgbW9uOiAmTW9uaXRvckluZm8sIHNpZGU6IFNpZGUpIHsKICAgICAgICBzZWxmLmhpZGUoKTsKICAgICAgICBsZXQgbGluZXMgPSB0aXBfbGluZXModGV4dCk7CiAgICAgICAgaWYgbGluZXMuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgbWF0Y2ggVGlwV2luZG93OjpvcGVuKGRldiwgY2FjaGUsIHRoZW1lLCAmbGluZXMsIGFuY2hvciwgbW9uLCBzaWRlKSB7CiAgICAgICAgICAgIE9rKHQpID0+IHNlbGYuc2hvd24gPSBTb21lKHQpLAogICAgICAgICAgICBFcnIoZSkgPT4gbG9nOjpkZWJ1ZygmZm9ybWF0ISgidGFza2JhciB0aXAgZmFpbGVkOiB7ZX0iKSksCiAgICAgICAgfQogICAgfQoKICAgIC8vLyBMaWtlIGBzaG93YCwgYnV0IGEgdGlwIGFscmVhZHkgdXAgd2l0aCBhcyBtYW55IGxpbmVzIG9ubHkgaGFzIGl0cwogICAgLy8vIHdvcmRzIGRyYXduIGFnYWluLCB3aXRoIG5vIGJsaW5rOiBmb3Igd29yZHMgdGhhdCBjaGFuZ2Ugd2hpbGUgc2hvd24uCiAgICAjW2FsbG93KGNsaXBweTo6dG9vX21hbnlfYXJndW1lbnRzKV0KICAgIHB1YiBmbiB1cGRhdGUoJm11dCBzZWxmLCBkZXY6ICZSZW5kZXJEZXZpY2UsIGNhY2hlOiAmVGV4dENhY2hlLCB0aGVtZTogJlRoZW1lLCB0ZXh0OiAmc3RyLCBhbmNob3I6IFJlY3RJLCBtb246ICZNb25pdG9ySW5mbywgc2lkZTogU2lkZSkgewogICAgICAgIGxldCBsaW5lcyA9IHRpcF9saW5lcyh0ZXh0KTsKICAgICAgICBpZiBsZXQgU29tZSh0KSA9IHNlbGYuc2hvd24uYXNfbXV0KCkuZmlsdGVyKHx0fCB0LmxpbmVzID09IGxpbmVzLmxlbigpKSB7CiAgICAgICAgICAgIG1hdGNoIHQucmVkcmF3KGRldiwgY2FjaGUsIHRoZW1lLCAmbGluZXMsIGFuY2hvciwgbW9uLCBzaWRlKSB7CiAgICAgICAgICAgICAgICBPaygoKSkgPT4gcmV0dXJuLAogICAgICAgICAgICAgICAgRXJyKGUpID0+IGxvZzo6ZGVidWcoJmZvcm1hdCEoInRhc2tiYXIgdGlwIHJlZHJhdyBmYWlsZWQ6IHtlfSIpKSwKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBzZWxmLnNob3coZGV2LCBjYWNoZSwgdGhlbWUsIHRleHQsIGFuY2hvciwgbW9uLCBzaWRlKTsKICAgIH0KCiAgICBwdWIgZm4gaGlkZSgmbXV0IHNlbGYpIHsKICAgICAgICBzZWxmLnNob3duID0gTm9uZTsKICAgIH0KCiAgICBwdWIgZm4gaXNfc2hvd24oJnNlbGYpIC0+IGJvb2wgewogICAgICAgIHNlbGYuc2hvd24uaXNfc29tZSgpCiAgICB9Cn0KCi8vLyBEcmF3cyBgbGluZXNgIG9uIGEgdGlwJ3Mgc3VyZmFjZTsgdGhlIHdpZGVzdCBsaW5lJ3Mgd2lkdGggKERJUCkuCmZuIGRyYXdfbGluZXMoZGV2OiAmUmVuZGVyRGV2aWNlLCBjYWNoZTogJlRleHRDYWNoZSwgdGhlbWU6ICZUaGVtZSwgdmlzdWFsOiAmSXNsYW5kVmlzdWFsLCBzY2FsZTogZjMyLCBsaW5lczogJltTdHJpbmddKSAtPiBSZXN1bHQ8ZjMyPiB7CiAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiBURVhULCBjb2xvcjogdGhlbWUudGV4dCwgYWxpZ246IEFsaWduOjpMZWZ0LCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICBsZXQgbXV0IHdpZGVzdCA9IDAuMGYzMjsKICAgIGRyYXdfb24odmlzdWFsLmNvbnRlbnRfc3VyZmFjZSgpLCAmZGV2LmR3cml0ZSwgY2FjaGUsIHRoZW1lLCBzY2FsZSwgfHB8IHsKICAgICAgICBmb3IgKGssIGxpbmUpIGluIGxpbmVzLml0ZXIoKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgICAgIGxldCB0dyA9IHAudGV4dF93aWR0aChsaW5lLCAmc3QpLm1pbihNQVhfVyAtIDIuMCAqIFBBRF9YKTsKICAgICAgICAgICAgd2lkZXN0ID0gd2lkZXN0Lm1heCh0dyk7CiAgICAgICAgICAgIHAudGV4dChsaW5lLCBSZWN0RiB7IHg6IFBBRF9YLCB5OiBQQURfWSArIGsgYXMgZjMyICogTElORV9ILCB3OiB0dyArIDEuMCwgaDogTElORV9IIH0sICZzdCk7CiAgICAgICAgfQogICAgfSk/OwogICAgT2sod2lkZXN0KQp9CgovLy8gQSB0aXAncyBsaW5lczogYmxhbmsgb25lcyBkcm9wcGVkLCBhdCBtb3N0IGBNQVhfTElORVNgLgpwdWIgZm4gdGlwX2xpbmVzKHRleHQ6ICZzdHIpIC0+IFZlYzxTdHJpbmc+IHsKICAgIHRleHQubGluZXMoKS5tYXAoc3RyOjp0cmltKS5maWx0ZXIofGx8ICFsLmlzX2VtcHR5KCkpLnRha2UoTUFYX0xJTkVTKS5tYXAoU3RyaW5nOjpmcm9tKS5jb2xsZWN0KCkKfQoKc3RydWN0IFRpcFdpbmRvdyB7CiAgICBod25kOiBIV05ELAogICAgdmlzdWFsOiBJc2xhbmRWaXN1YWwsCiAgICBsaW5lczogdXNpemUsCiAgICAvLy8gSXRzIHdpZHRoIChweCk6IHdvcmRzIGRyYXduIGFnYWluIG5ldmVyIG1ha2UgaXQgbmFycm93ZXIsIHNvIGl0CiAgICAvLy8gZG9lc24ndCBqdW1wIGFib3V0IGFzIG51bWJlcnMgY2hhbmdlLgogICAgdzogaTMyLAp9CgpmbiByZWdpc3Rlcl9jbGFzcygpIHsKICAgIHN0YXRpYyBPTkNFOiBPbmNlID0gT25jZTo6bmV3KCk7CiAgICBPTkNFLmNhbGxfb25jZSh8fCB1bnNhZmUgewogICAgICAgIGxldCBPayhpbnN0YW5jZSkgPSBHZXRNb2R1bGVIYW5kbGVXKE5vbmUpIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBsZXQgd2MgPSBXTkRDTEFTU0VYVyB7CiAgICAgICAgICAgIGNiU2l6ZTogc2l6ZV9vZjo6PFdORENMQVNTRVhXPigpIGFzIHUzMiwKICAgICAgICAgICAgbHBmblduZFByb2M6IFNvbWUod25kcHJvYyksCiAgICAgICAgICAgIGhJbnN0YW5jZTogaW5zdGFuY2UuaW50bygpLAogICAgICAgICAgICBscHN6Q2xhc3NOYW1lOiBDTEFTUywKICAgICAgICAgICAgLi5EZWZhdWx0OjpkZWZhdWx0KCkKICAgICAgICB9OwogICAgICAgIFJlZ2lzdGVyQ2xhc3NFeFcoJndjKTsKICAgIH0pOwp9Cgp1bnNhZmUgZXh0ZXJuICJzeXN0ZW0iIGZuIHduZHByb2MoaHduZDogSFdORCwgbXNnOiB1MzIsIHdwOiBXUEFSQU0sIGxwOiBMUEFSQU0pIC0+IExSRVNVTFQgewogICAgaWYgbXNnID09IFdNX05DSElUVEVTVCB7CiAgICAgICAgLy8gVGhlIHBvaW50ZXIgcGFzc2VzIHN0cmFpZ2h0IHRocm91Z2ggdG8gd2hhdGV2ZXIgaXMgYmVsb3cuCiAgICAgICAgcmV0dXJuIExSRVNVTFQoSFRUUkFOU1BBUkVOVCBhcyBpc2l6ZSk7CiAgICB9CiAgICB1bnNhZmUgeyBEZWZXaW5kb3dQcm9jVyhod25kLCBtc2csIHdwLCBscCkgfQp9CgppbXBsIFRpcFdpbmRvdyB7CiAgICBmbiBvcGVuKGRldjogJlJlbmRlckRldmljZSwgY2FjaGU6ICZUZXh0Q2FjaGUsIHRoZW1lOiAmVGhlbWUsIGxpbmVzOiAmW1N0cmluZ10sIGFuY2hvcjogUmVjdEksIG1vbjogJk1vbml0b3JJbmZvLCBzaWRlOiBTaWRlKSAtPiBSZXN1bHQ8VGlwV2luZG93PiB7CiAgICAgICAgcmVnaXN0ZXJfY2xhc3MoKTsKICAgICAgICBsZXQgcyA9IG1vbi5zY2FsZTsKICAgICAgICBsZXQgcHggPSB8djogZjMyfCAodiAqIHMpLnJvdW5kKCkgYXMgaTMyOwogICAgICAgIGxldCBoX2RpcCA9IDIuMCAqIFBBRF9ZICsgbGluZXMubGVuKCkgYXMgZjMyICogTElORV9IOwogICAgICAgIGxldCAobWF4X3csIGgpID0gKHB4KE1BWF9XKSwgcHgoaF9kaXApKTsKICAgICAgICBsZXQgZXggPSBXU19FWF9UT09MV0lORE9XIHwgV1NfRVhfVE9QTU9TVCB8IFdTX0VYX05PQUNUSVZBVEUgfCBXU19FWF9UUkFOU1BBUkVOVCB8IFdTX0VYX05PUkVESVJFQ1RJT05CSVRNQVA7CiAgICAgICAgbGV0IGh3bmQgPSB1bnNhZmUgewogICAgICAgICAgICBDcmVhdGVXaW5kb3dFeFcoZXgsIENMQVNTLCB3ISgiUGl4ZWxQZXJjaCB0aXAiKSwgV1NfUE9QVVAsIDAsIDAsIG1heF93LCBoLCBOb25lLCBOb25lLCBTb21lKEdldE1vZHVsZUhhbmRsZVcoTm9uZSk/LmludG8oKSksIE5vbmUpPwogICAgICAgIH07CiAgICAgICAgbGV0IGJ1aWx0ID0gKHx8IHsKICAgICAgICAgICAgbGV0IG9uID0gQk9PTCgxKTsKICAgICAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgICAgIGxldCBfID0gRHdtU2V0V2luZG93QXR0cmlidXRlKGh3bmQsIERXTVdBX1VTRV9IT1NUQkFDS0RST1BCUlVTSCwgKCZvbiBhcyAqY29uc3QgQk9PTCkuY2FzdCgpLCBzaXplX29mOjo8Qk9PTD4oKSBhcyB1MzIpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCBtdXQgdmlzdWFsID0gSXNsYW5kVmlzdWFsOjpuZXcoZGV2LCBod25kKT87CiAgICAgICAgICAgIHZpc3VhbC5zZXRfcGFjZShzdXBlcjo6cGFjZSgpKTsKICAgICAgICAgICAgdmlzdWFsLnNldF90aGVtZSh0aGVtZSk/OwogICAgICAgICAgICB2aXN1YWwucmVzaXplX2NvbnRlbnQoZGV2LCBtYXhfdyBhcyBmMzIsIGggYXMgZjMyKT87CiAgICAgICAgICAgIC8vIERyYXduIGZpcnN0IGF0IHRoZSB3aWRlc3Q7IHRoZSBnbGFzcyB0aGVuIGZpdHMgdGhlIHRleHQuCiAgICAgICAgICAgIGxldCB3aWRlc3QgPSBkcmF3X2xpbmVzKGRldiwgY2FjaGUsIHRoZW1lLCAmdmlzdWFsLCBzLCBsaW5lcyk/OwogICAgICAgICAgICBsZXQgdyA9IHB4KHdpZGVzdC5jZWlsKCkgKyAyLjAgKiBQQURfWCkubWluKG1heF93KTsKICAgICAgICAgICAgdmlzdWFsLnNldF9zaGFwZShWZWN0b3IyIHsgeDogdyBhcyBmMzIsIHk6IGggYXMgZjMyIH0sIFZlY3RvcjIgeyB4OiAwLjAsIHk6IDAuMCB9LCBSQURJVVMgKiBzLCBOb25lLCAwLjAsIGZhbHNlKT87CiAgICAgICAgICAgIGxldCByID0gZ2VvbWV0cnk6OmJlc2lkZShhbmNob3IsIHcsIGgsIG1vbi5yZWN0LCBweChHQVApLCBzaWRlKTsKICAgICAgICAgICAgbGV0IChveCwgb3kpID0gcG9wX29yaWdpbihyLCBhbmNob3IpOwogICAgICAgICAgICB2aXN1YWwucG9wKFZlY3RvcjIgeyB4OiBveCwgeTogb3kgfSwgdHJ1ZSk/OwogICAgICAgICAgICB1bnNhZmUgewogICAgICAgICAgICAgICAgU2V0V2luZG93UG9zKGh3bmQsIFNvbWUoSFdORF9UT1BNT1NUKSwgci5sZWZ0LCByLnRvcCwgdywgaCwgU1dQX1NIT1dXSU5ET1cgfCBTV1BfTk9BQ1RJVkFURSk/OwogICAgICAgICAgICB9CiAgICAgICAgICAgIE9rKCh2aXN1YWwsIHcpKQogICAgICAgIH0pKCk7CiAgICAgICAgbWF0Y2ggYnVpbHQgewogICAgICAgICAgICBPaygodmlzdWFsLCB3KSkgPT4gT2soVGlwV2luZG93IHsgaHduZCwgdmlzdWFsLCBsaW5lczogbGluZXMubGVuKCksIHcgfSksCiAgICAgICAgICAgIEVycihlKSA9PiB7CiAgICAgICAgICAgICAgICB1bnNhZmUgewogICAgICAgICAgICAgICAgICAgIGxldCBfID0gRGVzdHJveVdpbmRvdyhod25kKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIEVycihlKQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgppbXBsIFRpcFdpbmRvdyB7CiAgICAvLy8gTmV3IHdvcmRzIGluIHRoZSBzYW1lIHdpbmRvdzsgaXQgZ3Jvd3MgaWYgdGhleSBuZWVkIG1vcmUgcm9vbS4KICAgICNbYWxsb3coY2xpcHB5Ojp0b29fbWFueV9hcmd1bWVudHMpXQogICAgZm4gcmVkcmF3KCZtdXQgc2VsZiwgZGV2OiAmUmVuZGVyRGV2aWNlLCBjYWNoZTogJlRleHRDYWNoZSwgdGhlbWU6ICZUaGVtZSwgbGluZXM6ICZbU3RyaW5nXSwgYW5jaG9yOiBSZWN0SSwgbW9uOiAmTW9uaXRvckluZm8sIHNpZGU6IFNpZGUpIC0+IFJlc3VsdDwoKT4gewogICAgICAgIGxldCBzID0gbW9uLnNjYWxlOwogICAgICAgIGxldCBweCA9IHx2OiBmMzJ8ICh2ICogcykucm91bmQoKSBhcyBpMzI7CiAgICAgICAgbGV0IHdpZGVzdCA9IGRyYXdfbGluZXMoZGV2LCBjYWNoZSwgdGhlbWUsICZzZWxmLnZpc3VhbCwgcywgbGluZXMpPzsKICAgICAgICBsZXQgdyA9IHB4KHdpZGVzdC5jZWlsKCkgKyAyLjAgKiBQQURfWCkubWluKHB4KE1BWF9XKSkubWF4KHNlbGYudyk7CiAgICAgICAgaWYgdyA9PSBzZWxmLncgewogICAgICAgICAgICByZXR1cm4gT2soKCkpOwogICAgICAgIH0KICAgICAgICBzZWxmLncgPSB3OwogICAgICAgIGxldCBoID0gcHgoMi4wICogUEFEX1kgKyBsaW5lcy5sZW4oKSBhcyBmMzIgKiBMSU5FX0gpOwogICAgICAgIHNlbGYudmlzdWFsLnNldF9zaGFwZShWZWN0b3IyIHsgeDogdyBhcyBmMzIsIHk6IGggYXMgZjMyIH0sIFZlY3RvcjIgeyB4OiAwLjAsIHk6IDAuMCB9LCBSQURJVVMgKiBzLCBOb25lLCAwLjAsIGZhbHNlKT87CiAgICAgICAgbGV0IHIgPSBnZW9tZXRyeTo6YmVzaWRlKGFuY2hvciwgdywgaCwgbW9uLnJlY3QsIHB4KEdBUCksIHNpZGUpOwogICAgICAgIHVuc2FmZSB7IFNldFdpbmRvd1BvcyhzZWxmLmh3bmQsIFNvbWUoSFdORF9UT1BNT1NUKSwgci5sZWZ0LCByLnRvcCwgdywgaCwgU1dQX05PQUNUSVZBVEUpIH0KICAgIH0KfQoKaW1wbCBEcm9wIGZvciBUaXBXaW5kb3cgewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgXyA9IERlc3Ryb3lXaW5kb3coc2VsZi5od25kKTsKICAgICAgICB9CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIGFfdGlwX2tlZXBzX2l0c19maXJzdF9saW5lc193aXRob3V0X2JsYW5rcygpIHsKICAgICAgICBhc3NlcnRfZXEhKHRpcF9saW5lcygiV2ktRmlcblxuICBJbnRlcm5ldCBhY2Nlc3MgIFxuIiksIHZlYyFbIldpLUZpIiwgIkludGVybmV0IGFjY2VzcyJdKTsKICAgICAgICBhc3NlcnRfZXEhKHRpcF9saW5lcygiYVxuYlxuY1xuZFxuZSIpLmxlbigpLCA0KTsKICAgICAgICBhc3NlcnQhKHRpcF9saW5lcygiICBcbiAiKS5pc19lbXB0eSgpKTsKICAgIH0KfQo=
+//! The small glass label naming what the pointer rests on: a tray icon's
+//! tip, an app's window, the date, Start. It springs out beside the dock
+//! and never takes focus or the pointer.
+
+use std::sync::Once;
+
+use windows::Foundation::Numerics::Vector2;
+use windows::Win32::Foundation::{HWND, LPARAM, LRESULT, WPARAM};
+use windows::Win32::Graphics::Dwm::{DWMWA_USE_HOSTBACKDROPBRUSH, DwmSetWindowAttribute};
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
+use windows::Win32::UI::WindowsAndMessaging::{
+    CreateWindowExW, DefWindowProcW, DestroyWindow, HTTRANSPARENT, HWND_TOPMOST, RegisterClassExW, SWP_NOACTIVATE, SWP_SHOWWINDOW,
+    SetWindowPos, WM_NCHITTEST, WNDCLASSEXW, WS_EX_NOACTIVATE, WS_EX_NOREDIRECTIONBITMAP, WS_EX_TOOLWINDOW, WS_EX_TOPMOST,
+    WS_EX_TRANSPARENT, WS_POPUP,
+};
+use windows::core::{BOOL, PCWSTR, Result, w};
+
+use super::flyout::pop_origin;
+use super::geometry::{self, Side};
+use crate::config::Theme;
+use crate::layout::{RectF, RectI};
+use crate::log;
+use crate::monitors::MonitorInfo;
+use crate::render::device::RenderDevice;
+use crate::render::island::IslandVisual;
+use crate::ui::painter::{Align, TextCache, TextStyle, draw_on};
+
+pub const CLASS: PCWSTR = w!("PixelPerchTip");
+
+/// Sizes (DIP): corner radius, padding, line height, the widest a tip
+/// grows, and its gap from the dock.
+const RADIUS: f32 = 6.0;
+const PAD_X: f32 = 10.0;
+const PAD_Y: f32 = 5.0;
+const LINE_H: f32 = 18.0;
+const TEXT: f32 = 12.0;
+const MAX_W: f32 = 360.0;
+const MAX_LINES: usize = 4;
+const GAP: f32 = 8.0;
+
+/// The tip, when one is up.
+#[derive(Default)]
+pub struct Tip {
+    shown: Option<TipWindow>,
+}
+
+impl Tip {
+    /// Shows `text` beside `anchor` (screen px), toward the middle of the
+    /// screen; replaces any tip up. Nothing shows for empty text.
+    #[allow(clippy::too_many_arguments)]
+    pub fn show(&mut self, dev: &RenderDevice, cache: &TextCache, theme: &Theme, text: &str, anchor: RectI, mon: &MonitorInfo, side: Side) {
+        self.hide();
+        let lines = tip_lines(text);
+        if lines.is_empty() {
+            return;
+        }
+        match TipWindow::open(dev, cache, theme, &lines, anchor, mon, side) {
+            Ok(t) => self.shown = Some(t),
+            Err(e) => log::debug(&format!("taskbar tip failed: {e}")),
+        }
+    }
+
+    /// Like `show`, but a tip already up with as many lines only has its
+    /// words drawn again, with no blink: for words that change while shown.
+    #[allow(clippy::too_many_arguments)]
+    pub fn update(&mut self, dev: &RenderDevice, cache: &TextCache, theme: &Theme, text: &str, anchor: RectI, mon: &MonitorInfo, side: Side) {
+        let lines = tip_lines(text);
+        if let Some(t) = self.shown.as_mut().filter(|t| t.lines == lines.len()) {
+            match t.redraw(dev, cache, theme, &lines, anchor, mon, side) {
+                Ok(()) => return,
+                Err(e) => log::debug(&format!("taskbar tip redraw failed: {e}")),
+            }
+        }
+        self.show(dev, cache, theme, text, anchor, mon, side);
+    }
+
+    pub fn hide(&mut self) {
+        self.shown = None;
+    }
+
+    pub fn is_shown(&self) -> bool {
+        self.shown.is_some()
+    }
+}
+
+/// Draws `lines` on a tip's surface; the widest line's width (DIP).
+fn draw_lines(dev: &RenderDevice, cache: &TextCache, theme: &Theme, visual: &IslandVisual, scale: f32, lines: &[String]) -> Result<f32> {
+    let st = TextStyle { size: TEXT, color: theme.text, align: Align::Left, ..TextStyle::default() };
+    let mut widest = 0.0f32;
+    draw_on(visual.content_surface(), &dev.dwrite, cache, theme, scale, |p| {
+        for (k, line) in lines.iter().enumerate() {
+            let tw = p.text_width(line, &st).min(MAX_W - 2.0 * PAD_X);
+            widest = widest.max(tw);
+            p.text(line, RectF { x: PAD_X, y: PAD_Y + k as f32 * LINE_H, w: tw + 1.0, h: LINE_H }, &st);
+        }
+    })?;
+    Ok(widest)
+}
+
+/// A tip's lines: blank ones dropped, at most `MAX_LINES`.
+pub fn tip_lines(text: &str) -> Vec<String> {
+    text.lines().map(str::trim).filter(|l| !l.is_empty()).take(MAX_LINES).map(String::from).collect()
+}
+
+struct TipWindow {
+    hwnd: HWND,
+    visual: IslandVisual,
+    lines: usize,
+    /// Its width (px): words drawn again never make it narrower, so it
+    /// doesn't jump about as numbers change.
+    w: i32,
+}
+
+fn register_class() {
+    static ONCE: Once = Once::new();
+    ONCE.call_once(|| unsafe {
+        let Ok(instance) = GetModuleHandleW(None) else { return };
+        let wc = WNDCLASSEXW {
+            cbSize: size_of::<WNDCLASSEXW>() as u32,
+            lpfnWndProc: Some(wndproc),
+            hInstance: instance.into(),
+            lpszClassName: CLASS,
+            ..Default::default()
+        };
+        RegisterClassExW(&wc);
+    });
+}
+
+unsafe extern "system" fn wndproc(hwnd: HWND, msg: u32, wp: WPARAM, lp: LPARAM) -> LRESULT {
+    if msg == WM_NCHITTEST {
+        // The pointer passes straight through to whatever is below.
+        return LRESULT(HTTRANSPARENT as isize);
+    }
+    unsafe { DefWindowProcW(hwnd, msg, wp, lp) }
+}
+
+impl TipWindow {
+    fn open(dev: &RenderDevice, cache: &TextCache, theme: &Theme, lines: &[String], anchor: RectI, mon: &MonitorInfo, side: Side) -> Result<TipWindow> {
+        register_class();
+        let s = mon.scale;
+        let px = |v: f32| (v * s).round() as i32;
+        let h_dip = 2.0 * PAD_Y + lines.len() as f32 * LINE_H;
+        let (max_w, h) = (px(MAX_W), px(h_dip));
+        let ex = WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOACTIVATE | WS_EX_TRANSPARENT | WS_EX_NOREDIRECTIONBITMAP;
+        let hwnd = unsafe {
+            CreateWindowExW(ex, CLASS, w!("PixelPerch tip"), WS_POPUP, 0, 0, max_w, h, None, None, Some(GetModuleHandleW(None)?.into()), None)?
+        };
+        let built = (|| {
+            let on = BOOL(1);
+            unsafe {
+                let _ = DwmSetWindowAttribute(hwnd, DWMWA_USE_HOSTBACKDROPBRUSH, (&on as *const BOOL).cast(), size_of::<BOOL>() as u32);
+            }
+            let mut visual = IslandVisual::new(dev, hwnd)?;
+            visual.set_pace(super::pace());
+            visual.set_theme(theme)?;
+            visual.resize_content(dev, max_w as f32, h as f32)?;
+            // Drawn first at the widest; the glass then fits the text.
+            let widest = draw_lines(dev, cache, theme, &visual, s, lines)?;
+            let w = px(widest.ceil() + 2.0 * PAD_X).min(max_w);
+            visual.set_shape(Vector2 { x: w as f32, y: h as f32 }, Vector2 { x: 0.0, y: 0.0 }, RADIUS * s, None, 0.0, false)?;
+            let r = geometry::beside(anchor, w, h, mon.rect, px(GAP), side);
+            let (ox, oy) = pop_origin(r, anchor);
+            visual.pop(Vector2 { x: ox, y: oy }, true)?;
+            unsafe {
+                SetWindowPos(hwnd, Some(HWND_TOPMOST), r.left, r.top, w, h, SWP_SHOWWINDOW | SWP_NOACTIVATE)?;
+            }
+            Ok((visual, w))
+        })();
+        match built {
+            Ok((visual, w)) => Ok(TipWindow { hwnd, visual, lines: lines.len(), w }),
+            Err(e) => {
+                unsafe {
+                    let _ = DestroyWindow(hwnd);
+                }
+                Err(e)
+            }
+        }
+    }
+}
+
+impl TipWindow {
+    /// New words in the same window; it grows if they need more room.
+    #[allow(clippy::too_many_arguments)]
+    fn redraw(&mut self, dev: &RenderDevice, cache: &TextCache, theme: &Theme, lines: &[String], anchor: RectI, mon: &MonitorInfo, side: Side) -> Result<()> {
+        let s = mon.scale;
+        let px = |v: f32| (v * s).round() as i32;
+        let widest = draw_lines(dev, cache, theme, &self.visual, s, lines)?;
+        let w = px(widest.ceil() + 2.0 * PAD_X).min(px(MAX_W)).max(self.w);
+        if w == self.w {
+            return Ok(());
+        }
+        self.w = w;
+        let h = px(2.0 * PAD_Y + lines.len() as f32 * LINE_H);
+        self.visual.set_shape(Vector2 { x: w as f32, y: h as f32 }, Vector2 { x: 0.0, y: 0.0 }, RADIUS * s, None, 0.0, false)?;
+        let r = geometry::beside(anchor, w, h, mon.rect, px(GAP), side);
+        unsafe { SetWindowPos(self.hwnd, Some(HWND_TOPMOST), r.left, r.top, w, h, SWP_NOACTIVATE) }
+    }
+}
+
+impl Drop for TipWindow {
+    fn drop(&mut self) {
+        unsafe {
+            let _ = DestroyWindow(self.hwnd);
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_tip_keeps_its_first_lines_without_blanks() {
+        assert_eq!(tip_lines("Wi-Fi\n\n  Internet access  \n"), vec!["Wi-Fi", "Internet access"]);
+        assert_eq!(tip_lines("a\nb\nc\nd\ne").len(), 4);
+        assert!(tip_lines("  \n ").is_empty());
+    }
+}

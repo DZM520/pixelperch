@@ -1,1 +1,93 @@
-Ly8hIFNtYWxsIGZpbGVzIGluIHRoZSBkYXRhIGZvbGRlciwgd3JpdHRlbiB3aG9sZSBvciBub3QgYXQgYWxsLgoKdXNlIHN0ZDo6aW87CnVzZSBzdGQ6OnBhdGg6OlBhdGg7Cgp1c2Ugc2VyZGU6OlNlcmlhbGl6ZTsKdXNlIHNlcmRlOjpkZTo6RGVzZXJpYWxpemVPd25lZDsKCnVzZSBjcmF0ZTo6Y2xpcGJvYXJkOjpzZWNyZXQ6OnByb3RlY3Q7CnVzZSBjcmF0ZTo6bG9nOwp1c2UgY3JhdGU6OnN0b3JlOjpTVE9SRTsKCi8vLyBJbiBmcm9udCBvZiBhIGZpbGUgdGhhdCBvbmx5IHRoaXMgV2luZG93cyBhY2NvdW50IGNhbiByZWFkLgpjb25zdCBTRUFMRUQ6ICZbdThdID0gYiJzZWFsZWQ6IjsKCi8vLyBXcml0ZXMgYGZpbGVgIHdob2xlIG9yIG5vdCBhdCBhbGwuIFRoZSBTdG9yZSBhc2tzIGZvciBlbmNyeXB0aW9uLCBzbyBpdHMKLy8vIGNvcHkgc2VhbHMgZXZlcnl0aGluZyBmb3IgdGhpcyBXaW5kb3dzIGFjY291bnQuCnB1YiBmbiB3cml0ZShmaWxlOiAmUGF0aCwgYnl0ZXM6IFZlYzx1OD4pIC0+IGlvOjpSZXN1bHQ8KCk+IHsKICAgIGxldCBieXRlcyA9IGlmIFNUT1JFIHsgc2VhbGVkKCZieXRlcykub2tfb3JfZWxzZSh8fCBpbzo6RXJyb3I6Om90aGVyKCJub3QgZW5jcnlwdGVkIikpPyB9IGVsc2UgeyBieXRlcyB9OwogICAgbGV0IG11dCBuZXcgPSBmaWxlLmFzX29zX3N0cigpLnRvX293bmVkKCk7CiAgICBuZXcucHVzaCgiLnRtcCIpOwogICAgc3RkOjpmczo6d3JpdGUoJm5ldywgYnl0ZXMpPzsKICAgIHN0ZDo6ZnM6OnJlbmFtZSgmbmV3LCBmaWxlKQp9CgovLy8gV2hhdCBgd3JpdGVgIHdyb3RlLCBzZWFsZWQgb3Igbm90LgpwdWIgZm4gcmVhZChmaWxlOiAmUGF0aCkgLT4gaW86OlJlc3VsdDxWZWM8dTg+PiB7CiAgICBsZXQgYnl0ZXMgPSBzdGQ6OmZzOjpyZWFkKGZpbGUpPzsKICAgIG1hdGNoIGJ5dGVzLnN0cmlwX3ByZWZpeChTRUFMRUQpIHsKICAgICAgICBTb21lKHMpID0+IHByb3RlY3QocywgZmFsc2UpLm9rX29yX2Vsc2UofHwgaW86OkVycm9yOjpvdGhlcigiYW5vdGhlciBhY2NvdW50J3MiKSksCiAgICAgICAgTm9uZSA9PiBPayhieXRlcyksCiAgICB9Cn0KCmZuIHNlYWxlZChieXRlczogJlt1OF0pIC0+IE9wdGlvbjxWZWM8dTg+PiB7CiAgICBTb21lKFtTRUFMRUQsICZwcm90ZWN0KGJ5dGVzLCB0cnVlKT9dLmNvbmNhdCgpKQp9CgovLy8gV2hhdCBpcyBpbiBgZmlsZWA7IHRoZSBkZWZhdWx0IHdoZW4gdGhlcmUgaXMgbm9uZS4gT25lIHRoYXQgY2FuJ3QgYmUKLy8vIHVuZGVyc3Rvb2QgaXMgcHV0IGFzaWRlIGFzICIuYmFkIiwgbm90IHdyaXR0ZW4gb3Zlci4KcHViIGZuIGxvYWQ8VDogRGVzZXJpYWxpemVPd25lZCArIERlZmF1bHQ+KGZpbGU6ICZQYXRoKSAtPiBUIHsKICAgIGxldCBieXRlcyA9IG1hdGNoIHJlYWQoZmlsZSkgewogICAgICAgIE9rKGIpID0+IGIsCiAgICAgICAgRXJyKGUpID0+IHsKICAgICAgICAgICAgaWYgZS5raW5kKCkgIT0gaW86OkVycm9yS2luZDo6Tm90Rm91bmQgewogICAgICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgicmVhZGluZyB7fSBmYWlsZWQ6IHtlfSIsIGZpbGUuZGlzcGxheSgpKSk7CiAgICAgICAgICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OmNvcHkoZmlsZSwgZmlsZS53aXRoX2V4dGVuc2lvbigiYmFkIikpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJldHVybiBUOjpkZWZhdWx0KCk7CiAgICAgICAgfQogICAgfTsKICAgIHNlcmRlX2pzb246OmZyb21fc2xpY2UoJmJ5dGVzKS51bndyYXBfb3JfZWxzZSh8ZXwgewogICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoInt9IGlzIGRhbWFnZWQ6IHtlfSIsIGZpbGUuZGlzcGxheSgpKSk7CiAgICAgICAgbGV0IF8gPSBzdGQ6OmZzOjpyZW5hbWUoZmlsZSwgZmlsZS53aXRoX2V4dGVuc2lvbigiYmFkIikpOwogICAgICAgIFQ6OmRlZmF1bHQoKQogICAgfSkKfQoKcHViIGZuIHNhdmU8VDogU2VyaWFsaXplPihmaWxlOiAmUGF0aCwgdjogJlQpIC0+IGlvOjpSZXN1bHQ8KCk+IHsKICAgIHdyaXRlKGZpbGUsIHNlcmRlX2pzb246OnRvX3ZlYyh2KT8pCn0KCiNbY2ZnKHRlc3QpXQpwdWIgZm4gdGVzdF9maWxlKG5hbWU6ICZzdHIpIC0+IHN0ZDo6cGF0aDo6UGF0aEJ1ZiB7CiAgICBzdGQ6OmVudjo6dGVtcF9kaXIoKS5qb2luKGZvcm1hdCEoInBpeGVscGVyY2gte25hbWV9LXt9Lmpzb24iLCBzdGQ6OnByb2Nlc3M6OmlkKCkpKQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBhX3NlYWxlZF9maWxlX3JlYWRzX2FzX2l0X3dhcygpIHsKICAgICAgICBsZXQgZmlsZSA9IHRlc3RfZmlsZSgic2VhbGVkIik7CiAgICAgICAgc3RkOjpmczo6d3JpdGUoJmZpbGUsIHNlYWxlZChiciMiWyJzZWNyZXQiXSIjKS51bndyYXAoKSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0ISghU3RyaW5nOjpmcm9tX3V0ZjhfbG9zc3koJnN0ZDo6ZnM6OnJlYWQoJmZpbGUpLnVud3JhcCgpKS5jb250YWlucygic2VjcmV0IikpOwogICAgICAgIGFzc2VydF9lcSEobG9hZDo6PFZlYzxTdHJpbmc+PigmZmlsZSksIFsic2VjcmV0Il0pOwogICAgICAgIHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZmaWxlKS51bndyYXAoKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB3aGF0X2lzX3NhdmVkX2NvbWVzX2JhY2tfYW5kX2FfZGFtYWdlZF9maWxlX2lzX2tlcHQoKSB7CiAgICAgICAgbGV0IGZpbGUgPSB0ZXN0X2ZpbGUoImtlcHQiKTsKICAgICAgICBhc3NlcnRfZXEhKGxvYWQ6OjxWZWM8U3RyaW5nPj4oJmZpbGUpLCBWZWM6OjxTdHJpbmc+OjpuZXcoKSk7CiAgICAgICAgc2F2ZSgmZmlsZSwgJlsi4Kaa4Ka+IiwgImIiXSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShsb2FkOjo8VmVjPFN0cmluZz4+KCZmaWxlKSwgWyLgpprgpr4iLCAiYiJdKTsKICAgICAgICBzdGQ6OmZzOjp3cml0ZSgmZmlsZSwgIltcImN1dCBvIikudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShsb2FkOjo8VmVjPFN0cmluZz4+KCZmaWxlKSwgVmVjOjo8U3RyaW5nPjo6bmV3KCkpOwogICAgICAgIGxldCBiYWQgPSBmaWxlLndpdGhfZXh0ZW5zaW9uKCJiYWQiKTsKICAgICAgICBhc3NlcnRfZXEhKHN0ZDo6ZnM6OnJlYWRfdG9fc3RyaW5nKCZiYWQpLnVud3JhcCgpLCAiW1wiY3V0IG8iKTsKICAgICAgICBzdGQ6OmZzOjpyZW1vdmVfZmlsZSgmYmFkKS51bndyYXAoKTsKICAgIH0KfQo=
+//! Small files in the data folder, written whole or not at all.
+
+use std::io;
+use std::path::Path;
+
+use serde::Serialize;
+use serde::de::DeserializeOwned;
+
+use crate::clipboard::secret::protect;
+use crate::log;
+use crate::store::STORE;
+
+/// In front of a file that only this Windows account can read.
+const SEALED: &[u8] = b"sealed:";
+
+/// Writes `file` whole or not at all. The Store asks for encryption, so its
+/// copy seals everything for this Windows account.
+pub fn write(file: &Path, bytes: Vec<u8>) -> io::Result<()> {
+    let bytes = if STORE { sealed(&bytes).ok_or_else(|| io::Error::other("not encrypted"))? } else { bytes };
+    let mut new = file.as_os_str().to_owned();
+    new.push(".tmp");
+    std::fs::write(&new, bytes)?;
+    std::fs::rename(&new, file)
+}
+
+/// What `write` wrote, sealed or not.
+pub fn read(file: &Path) -> io::Result<Vec<u8>> {
+    let bytes = std::fs::read(file)?;
+    match bytes.strip_prefix(SEALED) {
+        Some(s) => protect(s, false).ok_or_else(|| io::Error::other("another account's")),
+        None => Ok(bytes),
+    }
+}
+
+fn sealed(bytes: &[u8]) -> Option<Vec<u8>> {
+    Some([SEALED, &protect(bytes, true)?].concat())
+}
+
+/// What is in `file`; the default when there is none. One that can't be
+/// understood is put aside as ".bad", not written over.
+pub fn load<T: DeserializeOwned + Default>(file: &Path) -> T {
+    let bytes = match read(file) {
+        Ok(b) => b,
+        Err(e) => {
+            if e.kind() != io::ErrorKind::NotFound {
+                log::debug(&format!("reading {} failed: {e}", file.display()));
+                let _ = std::fs::copy(file, file.with_extension("bad"));
+            }
+            return T::default();
+        }
+    };
+    serde_json::from_slice(&bytes).unwrap_or_else(|e| {
+        log::debug(&format!("{} is damaged: {e}", file.display()));
+        let _ = std::fs::rename(file, file.with_extension("bad"));
+        T::default()
+    })
+}
+
+pub fn save<T: Serialize>(file: &Path, v: &T) -> io::Result<()> {
+    write(file, serde_json::to_vec(v)?)
+}
+
+#[cfg(test)]
+pub fn test_file(name: &str) -> std::path::PathBuf {
+    std::env::temp_dir().join(format!("pixelperch-{name}-{}.json", std::process::id()))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_sealed_file_reads_as_it_was() {
+        let file = test_file("sealed");
+        std::fs::write(&file, sealed(br#"["secret"]"#).unwrap()).unwrap();
+        assert!(!String::from_utf8_lossy(&std::fs::read(&file).unwrap()).contains("secret"));
+        assert_eq!(load::<Vec<String>>(&file), ["secret"]);
+        std::fs::remove_file(&file).unwrap();
+    }
+
+    #[test]
+    fn what_is_saved_comes_back_and_a_damaged_file_is_kept() {
+        let file = test_file("kept");
+        assert_eq!(load::<Vec<String>>(&file), Vec::<String>::new());
+        save(&file, &["চা", "b"]).unwrap();
+        assert_eq!(load::<Vec<String>>(&file), ["চা", "b"]);
+        std::fs::write(&file, "[\"cut o").unwrap();
+        assert_eq!(load::<Vec<String>>(&file), Vec::<String>::new());
+        let bad = file.with_extension("bad");
+        assert_eq!(std::fs::read_to_string(&bad).unwrap(), "[\"cut o");
+        std::fs::remove_file(&bad).unwrap();
+    }
+}

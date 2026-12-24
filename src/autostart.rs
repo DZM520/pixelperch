@@ -1,1 +1,91 @@
-Ly8hIFN0YXJ0IHdpdGggV2luZG93czogYSBwZXItdXNlciAiUnVuIiBlbnRyeSBwb2ludGluZyBhdCB0aGlzIGV4ZS4NCg0KdXNlIHN0ZDo6cGF0aDo6UGF0aDsNCg0KdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlJlZ2lzdHJ5Ojp7DQogICAgSEtFWSwgSEtFWV9DVVJSRU5UX1VTRVIsIEtFWV9RVUVSWV9WQUxVRSwgS0VZX1NFVF9WQUxVRSwgUkVHX1NaLCBSUkZfUlRfUkVHX1NaLCBSZWdDbG9zZUtleSwgUmVnRGVsZXRlS2V5VmFsdWVXLCBSZWdEZWxldGVWYWx1ZVcsDQogICAgUmVnR2V0VmFsdWVXLCBSZWdPcGVuS2V5RXhXLCBSZWdTZXRWYWx1ZUV4VywNCn07DQp1c2Ugd2luZG93czo6Y29yZTo6e1BDV1NUUiwgd307DQoNCmNvbnN0IFJVTl9LRVk6IFBDV1NUUiA9IHchKHIiU29mdHdhcmVcTWljcm9zb2Z0XFdpbmRvd3NcQ3VycmVudFZlcnNpb25cUnVuIik7DQpjb25zdCBWQUxVRTogUENXU1RSID0gdyEoIlBpeGVsUGVyY2giKTsNCg0KLy8vIFRoZSBSdW4gdmFsdWUgZm9yIGBleGVgOiB0aGUgcXVvdGVkIHBhdGggKHNwYWNlcyBhcmUgZmluZSkuDQpwdWIgZm4gcnVuX2NvbW1hbmQoZXhlOiAmUGF0aCkgLT4gU3RyaW5nIHsNCiAgICBmb3JtYXQhKCJcInt9XCIiLCBleGUuZGlzcGxheSgpKQ0KfQ0KDQovLy8gV2hldGhlciB0aGUgUnVuIGVudHJ5IG11c3QgY2hhbmdlIHRvIG1hdGNoIGB3YW50YCAoTm9uZSA9IG5vIGVudHJ5KS4NCnB1YiBmbiBuZWVkc191cGRhdGUoY3VycmVudDogJk9wdGlvbjxTdHJpbmc+LCB3YW50OiAmT3B0aW9uPFN0cmluZz4pIC0+IGJvb2wgew0KICAgIGN1cnJlbnQgIT0gd2FudA0KfQ0KDQovLy8gQWRkcyBvciByZW1vdmVzIHRoZSBSdW4gZW50cnkgc28gV2luZG93cyBzdGFydHMgdGhpcyBleGUgYXQgc2lnbi1pbi4NCi8vLyBXcml0ZXMgb25seSB3aGVuIGl0IGRpZmZlcnMsIHNvIG1vdmluZyB0aGUgZXhlIHJlLXBvaW50cyBpdC4NCnB1YiBmbiBhcHBseShlbmFibGVkOiBib29sKSAtPiB3aW5kb3dzOjpjb3JlOjpSZXN1bHQ8KCk+IHsNCiAgICBpZiBjcmF0ZTo6c3RvcmU6OlNUT1JFIHsNCiAgICAgICAgY3JhdGU6OnN0b3JlOjpzdGFydF93aXRoX3dpbmRvd3MoZW5hYmxlZCk7DQogICAgICAgIHJldHVybiBPaygoKSk7DQogICAgfQ0KICAgIGxldCBleGUgPSBzdGQ6OmVudjo6Y3VycmVudF9leGUoKS5tYXBfZXJyKHxlfCB3aW5kb3dzOjpjb3JlOjpFcnJvcjo6bmV3KHdpbmRvd3M6OmNvcmU6OkhSRVNVTFQoLTEpLCBlLnRvX3N0cmluZygpKSk/Ow0KICAgIGxldCB3YW50ID0gZW5hYmxlZC50aGVuKHx8IHJ1bl9jb21tYW5kKCZleGUpKTsNCiAgICBsZXQgY3VycmVudCA9IHJlYWQoKTsNCiAgICBpZiAhbmVlZHNfdXBkYXRlKCZjdXJyZW50LCAmd2FudCkgew0KICAgICAgICByZXR1cm4gT2soKCkpOw0KICAgIH0NCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgbXV0IGtleSA9IEhLRVk6OmRlZmF1bHQoKTsNCiAgICAgICAgUmVnT3BlbktleUV4VyhIS0VZX0NVUlJFTlRfVVNFUiwgUlVOX0tFWSwgTm9uZSwgS0VZX1NFVF9WQUxVRSB8IEtFWV9RVUVSWV9WQUxVRSwgJm11dCBrZXkpLm9rKCk/Ow0KICAgICAgICBsZXQgcmVzID0gbWF0Y2ggJndhbnQgew0KICAgICAgICAgICAgU29tZShjbWQpID0+IHsNCiAgICAgICAgICAgICAgICBsZXQgd2lkZTogVmVjPHU4PiA9IGNtZC5lbmNvZGVfdXRmMTYoKS5jaGFpbihbMF0pLmZsYXRfbWFwKHx1fCB1LnRvX2xlX2J5dGVzKCkpLmNvbGxlY3QoKTsNCiAgICAgICAgICAgICAgICBSZWdTZXRWYWx1ZUV4VyhrZXksIFZBTFVFLCBOb25lLCBSRUdfU1osIFNvbWUoJndpZGUpKS5vaygpDQogICAgICAgICAgICB9DQogICAgICAgICAgICBOb25lID0+IFJlZ0RlbGV0ZVZhbHVlVyhrZXksIFZBTFVFKS5vaygpLA0KICAgICAgICB9Ow0KICAgICAgICBsZXQgXyA9IFJlZ0Nsb3NlS2V5KGtleSk7DQogICAgICAgIHJlcw0KICAgIH0NCn0NCg0KLy8vIFdoZW4gdGhlIGFwcCBpcyByZW1vdmVkIGZyb20gdGhpcyBQQy4NCnB1YiBmbiByZW1vdmUoKSAtPiB3aW5kb3dzOjpjb3JlOjpSZXN1bHQ8KCk+IHsNCiAgICBpZiByZWFkKCkuaXNfbm9uZSgpIHsNCiAgICAgICAgcmV0dXJuIE9rKCgpKTsNCiAgICB9DQogICAgdW5zYWZlIHsgUmVnRGVsZXRlS2V5VmFsdWVXKEhLRVlfQ1VSUkVOVF9VU0VSLCBSVU5fS0VZLCBWQUxVRSkgfS5vaygpDQp9DQoNCmZuIHJlYWQoKSAtPiBPcHRpb248U3RyaW5nPiB7DQogICAgbGV0IG11dCBidWYgPSBbMHUxNjsgMTAyNF07DQogICAgbGV0IG11dCBsZW4gPSAoYnVmLmxlbigpICogMikgYXMgdTMyOw0KICAgIGxldCByID0gdW5zYWZlIHsNCiAgICAgICAgUmVnR2V0VmFsdWVXKEhLRVlfQ1VSUkVOVF9VU0VSLCBSVU5fS0VZLCBWQUxVRSwgUlJGX1JUX1JFR19TWiwgTm9uZSwgU29tZShidWYuYXNfbXV0X3B0cigpLmNhc3QoKSksIFNvbWUoJm11dCBsZW4pKQ0KICAgIH07DQogICAgaWYgci5pc19lcnIoKSB7DQogICAgICAgIHJldHVybiBOb25lOw0KICAgIH0NCiAgICBsZXQgbiA9IChsZW4gYXMgdXNpemUgLyAyKS5zYXR1cmF0aW5nX3N1YigxKTsNCiAgICBTb21lKFN0cmluZzo6ZnJvbV91dGYxNl9sb3NzeSgmYnVmWy4ubl0pKQ0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHJ1bl9jb21tYW5kX3F1b3Rlc190aGVfZXhlX3BhdGgoKSB7DQogICAgICAgIGFzc2VydF9lcSEocnVuX2NvbW1hbmQoUGF0aDo6bmV3KHIiRTpcTXkgQXBwc1xwaXhlbHBlcmNoLmV4ZSIpKSwgciMiIkU6XE15IEFwcHNccGl4ZWxwZXJjaC5leGUiIiMpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBuZWVkc191cGRhdGVfb25seV93aGVuX2VudHJ5X2RpZmZlcnMoKSB7DQogICAgICAgIGxldCB3YW50ID0gU29tZSgiXCJhXCIiLnRvX3N0cmluZygpKTsNCiAgICAgICAgYXNzZXJ0ISghbmVlZHNfdXBkYXRlKCZ3YW50LCAmd2FudCkpOw0KICAgICAgICBhc3NlcnQhKG5lZWRzX3VwZGF0ZSgmTm9uZSwgJndhbnQpKTsNCiAgICAgICAgYXNzZXJ0IShuZWVkc191cGRhdGUoJlNvbWUoIlwib2xkXCIiLmludG8oKSksICZ3YW50KSk7DQogICAgICAgIGFzc2VydCEobmVlZHNfdXBkYXRlKCZ3YW50LCAmTm9uZSkpOw0KICAgICAgICBhc3NlcnQhKCFuZWVkc191cGRhdGUoJk5vbmUsICZOb25lKSk7DQogICAgfQ0KfQ0K
+//! Start with Windows: a per-user "Run" entry pointing at this exe.
+
+use std::path::Path;
+
+use windows::Win32::System::Registry::{
+    HKEY, HKEY_CURRENT_USER, KEY_QUERY_VALUE, KEY_SET_VALUE, REG_SZ, RRF_RT_REG_SZ, RegCloseKey, RegDeleteKeyValueW, RegDeleteValueW,
+    RegGetValueW, RegOpenKeyExW, RegSetValueExW,
+};
+use windows::core::{PCWSTR, w};
+
+const RUN_KEY: PCWSTR = w!(r"Software\Microsoft\Windows\CurrentVersion\Run");
+const VALUE: PCWSTR = w!("PixelPerch");
+
+/// The Run value for `exe`: the quoted path (spaces are fine).
+pub fn run_command(exe: &Path) -> String {
+    format!("\"{}\"", exe.display())
+}
+
+/// Whether the Run entry must change to match `want` (None = no entry).
+pub fn needs_update(current: &Option<String>, want: &Option<String>) -> bool {
+    current != want
+}
+
+/// Adds or removes the Run entry so Windows starts this exe at sign-in.
+/// Writes only when it differs, so moving the exe re-points it.
+pub fn apply(enabled: bool) -> windows::core::Result<()> {
+    if crate::store::STORE {
+        crate::store::start_with_windows(enabled);
+        return Ok(());
+    }
+    let exe = std::env::current_exe().map_err(|e| windows::core::Error::new(windows::core::HRESULT(-1), e.to_string()))?;
+    let want = enabled.then(|| run_command(&exe));
+    let current = read();
+    if !needs_update(&current, &want) {
+        return Ok(());
+    }
+    unsafe {
+        let mut key = HKEY::default();
+        RegOpenKeyExW(HKEY_CURRENT_USER, RUN_KEY, None, KEY_SET_VALUE | KEY_QUERY_VALUE, &mut key).ok()?;
+        let res = match &want {
+            Some(cmd) => {
+                let wide: Vec<u8> = cmd.encode_utf16().chain([0]).flat_map(|u| u.to_le_bytes()).collect();
+                RegSetValueExW(key, VALUE, None, REG_SZ, Some(&wide)).ok()
+            }
+            None => RegDeleteValueW(key, VALUE).ok(),
+        };
+        let _ = RegCloseKey(key);
+        res
+    }
+}
+
+/// When the app is removed from this PC.
+pub fn remove() -> windows::core::Result<()> {
+    if read().is_none() {
+        return Ok(());
+    }
+    unsafe { RegDeleteKeyValueW(HKEY_CURRENT_USER, RUN_KEY, VALUE) }.ok()
+}
+
+fn read() -> Option<String> {
+    let mut buf = [0u16; 1024];
+    let mut len = (buf.len() * 2) as u32;
+    let r = unsafe {
+        RegGetValueW(HKEY_CURRENT_USER, RUN_KEY, VALUE, RRF_RT_REG_SZ, None, Some(buf.as_mut_ptr().cast()), Some(&mut len))
+    };
+    if r.is_err() {
+        return None;
+    }
+    let n = (len as usize / 2).saturating_sub(1);
+    Some(String::from_utf16_lossy(&buf[..n]))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn run_command_quotes_the_exe_path() {
+        assert_eq!(run_command(Path::new(r"E:\My Apps\pixelperch.exe")), r#""E:\My Apps\pixelperch.exe""#);
+    }
+
+    #[test]
+    fn needs_update_only_when_entry_differs() {
+        let want = Some("\"a\"".to_string());
+        assert!(!needs_update(&want, &want));
+        assert!(needs_update(&None, &want));
+        assert!(needs_update(&Some("\"old\"".into()), &want));
+        assert!(needs_update(&want, &None));
+        assert!(!needs_update(&None, &None));
+    }
+}

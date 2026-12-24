@@ -1,1 +1,8 @@
-Ly8hIFRhc2sgbWFuYWdlcjogYSBsaWdodCBzYW1wbGVyIChvbmx5IHJ1bnMgd2hpbGUgdGhlIHBhbmVsIGlzIG9wZW4pIGFuZCB0aGUKLy8hIHBhbmVsLiBXaW5kb3dzJyBvd24gVGFzayBNYW5hZ2VyIGlzIHVudG91Y2hlZC4KCnB1YiBtb2QgY2FsYzsKcHViIG1vZCBlbmR0YXNrOwpwdWIgbW9kIHBhbmVsOwpwdWIgbW9kIHNhbXBsZXI7CnB1YihjcmF0ZSkgbW9kIHN5czsK
+//! Task manager: a light sampler (only runs while the panel is open) and the
+//! panel. Windows' own Task Manager is untouched.
+
+pub mod calc;
+pub mod endtask;
+pub mod panel;
+pub mod sampler;
+pub(crate) mod sys;

@@ -1,1 +1,242 @@
-Ly8hIEVuZGluZyBhbiBhcHA6IHRoZSBjb25maXJtIOKGkiBwb2xpdGUgY2xvc2Ug4oaSIGZvcmNlIGZsb3cgKHB1cmUpLCBhbmQgdGhlDQovLyEgV2luMzIgY2FsbHMgdGhhdCBjYXJyeSBpdCBvdXQuDQoNCnVzZSBzdGQ6OmNvbGxlY3Rpb25zOjpIYXNoU2V0Ow0KDQp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OntDbG9zZUhhbmRsZSwgRklMRVRJTUUsIEhBTkRMRSwgSFdORCwgTFBBUkFNLCBXQUlUX1RJTUVPVVQsIFdQQVJBTX07DQp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6VGhyZWFkaW5nOjp7DQogICAgR2V0UHJvY2Vzc1RpbWVzLCBPcGVuUHJvY2VzcywgUFJPQ0VTU19RVUVSWV9MSU1JVEVEX0lORk9STUFUSU9OLCBQUk9DRVNTX1NZTkNIUk9OSVpFLCBQUk9DRVNTX1RFUk1JTkFURSwNCiAgICBUZXJtaW5hdGVQcm9jZXNzLCBXYWl0Rm9yU2luZ2xlT2JqZWN0LA0KfTsNCnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OlNoZWxsOjpTaGVsbEV4ZWN1dGVXOw0KdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6ew0KICAgIEVudW1XaW5kb3dzLCBHZXRXaW5kb3dUaHJlYWRQcm9jZXNzSWQsIElzV2luZG93VmlzaWJsZSwgUG9zdE1lc3NhZ2VXLCBTV19TSE9XTk9STUFMLCBXTV9DTE9TRSwNCn07DQp1c2Ugd2luZG93czo6Y29yZTo6e0JPT0wsIHd9Ow0KDQp1c2Ugc3VwZXI6OmNhbGM6OlByb2NJZDsNCg0KLy8vIEhvdyBsb25nIGEgcG9saXRlIGNsb3NlIG1heSB0YWtlIGJlZm9yZSBGb3JjZSBlbmQgaXMgb2ZmZXJlZC4NCnB1YiBjb25zdCBGT1JDRV9BRlRFUl9NUzogdTY0ID0gMzAwMDsNCg0KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEpXQ0KcHViIGVudW0gRW5kU3RhdGUgew0KICAgIElkbGUsDQogICAgQ29uZmlybSB7IGtleTogU3RyaW5nIH0sDQogICAgQ2xvc2luZyB7IGtleTogU3RyaW5nLCBzaW5jZV9tczogdTY0IH0sDQogICAgT2ZmZXJGb3JjZSB7IGtleTogU3RyaW5nIH0sDQogICAgRG9uZSwNCn0NCg0KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEpXQ0KcHViIGVudW0gRW5kRXZlbnQgew0KICAgIFJlcXVlc3QoU3RyaW5nKSwNCiAgICBDb25maXJtLA0KICAgIEZvcmNlLA0KICAgIENhbmNlbCwNCiAgICBUaWNrLA0KICAgIEFsbEV4aXRlZCwNCn0NCg0KcHViIGZuIGVuZF9zdGVwKHM6ICZFbmRTdGF0ZSwgZXY6IEVuZEV2ZW50LCBub3dfbXM6IHU2NCkgLT4gRW5kU3RhdGUgew0KICAgIHVzZSBFbmRTdGF0ZTo6KjsNCiAgICBtYXRjaCAocywgZXYpIHsNCiAgICAgICAgKF8sIEVuZEV2ZW50OjpDYW5jZWwpID0+IElkbGUsDQogICAgICAgIChfLCBFbmRFdmVudDo6UmVxdWVzdChrZXkpKSA9PiBDb25maXJtIHsga2V5IH0sDQogICAgICAgIChDb25maXJtIHsga2V5IH0sIEVuZEV2ZW50OjpDb25maXJtKSA9PiBDbG9zaW5nIHsga2V5OiBrZXkuY2xvbmUoKSwgc2luY2VfbXM6IG5vd19tcyB9LA0KICAgICAgICAoQ2xvc2luZyB7IGtleSwgc2luY2VfbXMgfSwgRW5kRXZlbnQ6OlRpY2spIGlmIG5vd19tcy5zYXR1cmF0aW5nX3N1Yigqc2luY2VfbXMpID49IEZPUkNFX0FGVEVSX01TID0+IHsNCiAgICAgICAgICAgIE9mZmVyRm9yY2UgeyBrZXk6IGtleS5jbG9uZSgpIH0NCiAgICAgICAgfQ0KICAgICAgICAoT2ZmZXJGb3JjZSB7IGtleSB9LCBFbmRFdmVudDo6Rm9yY2UpID0+IENsb3NpbmcgeyBrZXk6IGtleS5jbG9uZSgpLCBzaW5jZV9tczogbm93X21zIH0sDQogICAgICAgIChDbG9zaW5nIHsgLi4gfSB8IE9mZmVyRm9yY2UgeyAuLiB9LCBFbmRFdmVudDo6QWxsRXhpdGVkKSA9PiBEb25lLA0KICAgICAgICAoRG9uZSwgRW5kRXZlbnQ6OlRpY2spID0+IElkbGUsDQogICAgICAgIChvdGhlciwgXykgPT4gb3RoZXIuY2xvbmUoKSwNCiAgICB9DQp9DQoNCi8vLyBUaGUga2V5IG9mIHRoZSByb3cgdGhlIGZsb3cgaXMgYWJvdXQsIGlmIGFueS4NCnB1YiBmbiB0YXJnZXQoczogJkVuZFN0YXRlKSAtPiBPcHRpb248JnN0cj4gew0KICAgIG1hdGNoIHMgew0KICAgICAgICBFbmRTdGF0ZTo6Q29uZmlybSB7IGtleSB9IHwgRW5kU3RhdGU6OkNsb3NpbmcgeyBrZXksIC4uIH0gfCBFbmRTdGF0ZTo6T2ZmZXJGb3JjZSB7IGtleSB9ID0+IFNvbWUoa2V5KSwNCiAgICAgICAgRW5kU3RhdGU6OklkbGUgfCBFbmRTdGF0ZTo6RG9uZSA9PiBOb25lLA0KICAgIH0NCn0NCg0KLy8vIE9wZW5zIGEgcHJvY2VzcyBvbmx5IGlmIGl0IGlzIHN0aWxsIHRoZSBvbmUgd2Ugc2FtcGxlZCAoc2FtZSBjcmVhdGlvbiB0aW1lKS4NCmZuIG9wZW5fc2FtZShpZDogUHJvY0lkLCBhY2Nlc3M6IHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlRocmVhZGluZzo6UFJPQ0VTU19BQ0NFU1NfUklHSFRTKSAtPiBPcHRpb248SEFORExFPiB7DQogICAgbGV0IGggPSB1bnNhZmUgeyBPcGVuUHJvY2VzcyhhY2Nlc3MgfCBQUk9DRVNTX1FVRVJZX0xJTUlURURfSU5GT1JNQVRJT04sIGZhbHNlLCBpZC5waWQpIH0ub2soKT87DQogICAgbGV0IChtdXQgY3JlYXRlZCwgbXV0IGEsIG11dCBiLCBtdXQgYykgPSBEZWZhdWx0OjpkZWZhdWx0KCk7DQogICAgbGV0IHNhbWUgPSB1bnNhZmUgeyBHZXRQcm9jZXNzVGltZXMoaCwgJm11dCBjcmVhdGVkLCAmbXV0IGEsICZtdXQgYiwgJm11dCBjKSB9LmlzX29rKCkNCiAgICAgICAgJiYgZmlsZXRpbWUoY3JlYXRlZCkgPT0gaWQuY3JlYXRlX3RpbWU7DQogICAgaWYgc2FtZSB7DQogICAgICAgIFNvbWUoaCkNCiAgICB9IGVsc2Ugew0KICAgICAgICB1bnNhZmUgew0KICAgICAgICAgICAgbGV0IF8gPSBDbG9zZUhhbmRsZShoKTsNCiAgICAgICAgfQ0KICAgICAgICBOb25lDQogICAgfQ0KfQ0KDQpmbiBmaWxldGltZShmOiBGSUxFVElNRSkgLT4gdTY0IHsNCiAgICAoZi5kd0hpZ2hEYXRlVGltZSBhcyB1NjQpIDw8IDMyIHwgZi5kd0xvd0RhdGVUaW1lIGFzIHU2NA0KfQ0KDQovLy8gQXNrcyBldmVyeSB2aXNpYmxlIHRvcC1sZXZlbCB3aW5kb3cgb2YgdGhlc2UgcHJvY2Vzc2VzIHRvIGNsb3NlICh0aGUgYXBwDQovLy8gY2FuIHN0aWxsIHNob3cgaXRzIG93biAic2F2ZSBjaGFuZ2VzPyIgcHJvbXB0KS4gUmV0dXJucyBob3cgbWFueSB3ZXJlIGFza2VkLg0KcHViIGZuIHBvbGl0ZV9jbG9zZShwcm9jczogJltQcm9jSWRdKSAtPiB1c2l6ZSB7DQogICAgc3RydWN0IFNlYXJjaCB7DQogICAgICAgIHBpZHM6IEhhc2hTZXQ8dTMyPiwNCiAgICAgICAgZm91bmQ6IFZlYzxIV05EPiwNCiAgICB9DQogICAgdW5zYWZlIGV4dGVybiAic3lzdGVtIiBmbiBlYWNoKGh3bmQ6IEhXTkQsIGxwOiBMUEFSQU0pIC0+IEJPT0wgew0KICAgICAgICBsZXQgcyA9IHVuc2FmZSB7ICZtdXQgKihscC4wIGFzICptdXQgU2VhcmNoKSB9Ow0KICAgICAgICBsZXQgbXV0IHBpZCA9IDB1MzI7DQogICAgICAgIHVuc2FmZSB7IEdldFdpbmRvd1RocmVhZFByb2Nlc3NJZChod25kLCBTb21lKCZtdXQgcGlkKSkgfTsNCiAgICAgICAgaWYgcy5waWRzLmNvbnRhaW5zKCZwaWQpICYmIHVuc2FmZSB7IElzV2luZG93VmlzaWJsZShod25kKSB9LmFzX2Jvb2woKSB7DQogICAgICAgICAgICBzLmZvdW5kLnB1c2goaHduZCk7DQogICAgICAgIH0NCiAgICAgICAgQk9PTCgxKQ0KICAgIH0NCiAgICBsZXQgbXV0IHMgPSBTZWFyY2ggeyBwaWRzOiBwcm9jcy5pdGVyKCkubWFwKHxwfCBwLnBpZCkuY29sbGVjdCgpLCBmb3VuZDogVmVjOjpuZXcoKSB9Ow0KICAgIHVuc2FmZSB7DQogICAgICAgIGxldCBfID0gRW51bVdpbmRvd3MoU29tZShlYWNoKSwgTFBBUkFNKCZtdXQgcyBhcyAqbXV0IFNlYXJjaCBhcyBpc2l6ZSkpOw0KICAgICAgICBmb3IgJmggaW4gJnMuZm91bmQgew0KICAgICAgICAgICAgbGV0IF8gPSBQb3N0TWVzc2FnZVcoU29tZShoKSwgV01fQ0xPU0UsIFdQQVJBTSgwKSwgTFBBUkFNKDApKTsNCiAgICAgICAgfQ0KICAgIH0NCiAgICBzLmZvdW5kLmxlbigpDQp9DQoNCi8vLyBUZXJtaW5hdGVzIHRoZSBwcm9jZXNzZXMgdGhhdCBhcmUgc3RpbGwgdGhlIG9uZXMgd2Ugc2FtcGxlZC4NCnB1YiBmbiBmb3JjZV9lbmQocHJvY3M6ICZbUHJvY0lkXSkgew0KICAgIGZvciAmaWQgaW4gcHJvY3Mgew0KICAgICAgICBpZiBsZXQgU29tZShoKSA9IG9wZW5fc2FtZShpZCwgUFJPQ0VTU19URVJNSU5BVEUpIHsNCiAgICAgICAgICAgIHVuc2FmZSB7DQogICAgICAgICAgICAgICAgbGV0IF8gPSBUZXJtaW5hdGVQcm9jZXNzKGgsIDEpOw0KICAgICAgICAgICAgICAgIGxldCBfID0gQ2xvc2VIYW5kbGUoaCk7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQp9DQoNCi8vLyBUcnVlIHdoaWxlIGFueSBvZiB0aGVzZSBwcm9jZXNzZXMgaXMgc3RpbGwgcnVubmluZy4NCnB1YiBmbiBhbnlfYWxpdmUocHJvY3M6ICZbUHJvY0lkXSkgLT4gYm9vbCB7DQogICAgcHJvY3MuaXRlcigpLmFueSh8JmlkfCBtYXRjaCBvcGVuX3NhbWUoaWQsIFBST0NFU1NfU1lOQ0hST05JWkUpIHsNCiAgICAgICAgU29tZShoKSA9PiB7DQogICAgICAgICAgICBsZXQgcnVubmluZyA9IHVuc2FmZSB7IFdhaXRGb3JTaW5nbGVPYmplY3QoaCwgMCkgfSA9PSBXQUlUX1RJTUVPVVQ7DQogICAgICAgICAgICB1bnNhZmUgew0KICAgICAgICAgICAgICAgIGxldCBfID0gQ2xvc2VIYW5kbGUoaCk7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBydW5uaW5nDQogICAgICAgIH0NCiAgICAgICAgTm9uZSA9PiBmYWxzZSwNCiAgICB9KQ0KfQ0KDQovLy8gVGhlIFByb2NJZCBvZiBhIHJ1bm5pbmcgcHJvY2VzcyAocGlkICsgY3JlYXRpb24gdGltZSkuDQpwdWIgZm4gcHJvY19pZChwaWQ6IHUzMikgLT4gT3B0aW9uPFByb2NJZD4gew0KICAgIGxldCBoID0gdW5zYWZlIHsgT3BlblByb2Nlc3MoUFJPQ0VTU19RVUVSWV9MSU1JVEVEX0lORk9STUFUSU9OLCBmYWxzZSwgcGlkKSB9Lm9rKCk/Ow0KICAgIGxldCAobXV0IGNyZWF0ZWQsIG11dCBhLCBtdXQgYiwgbXV0IGMpID0gRGVmYXVsdDo6ZGVmYXVsdCgpOw0KICAgIGxldCBvayA9IHVuc2FmZSB7IEdldFByb2Nlc3NUaW1lcyhoLCAmbXV0IGNyZWF0ZWQsICZtdXQgYSwgJm11dCBiLCAmbXV0IGMpIH0uaXNfb2soKTsNCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgXyA9IENsb3NlSGFuZGxlKGgpOw0KICAgIH0NCiAgICBvay50aGVuKHx8IFByb2NJZCB7IHBpZCwgY3JlYXRlX3RpbWU6IGZpbGV0aW1lKGNyZWF0ZWQpIH0pDQp9DQoNCnB1YiBmbiBvcGVuX3Rhc2tfbWFuYWdlcigpIHsNCiAgICB1bnNhZmUgeyBTaGVsbEV4ZWN1dGVXKE5vbmUsIHchKCJvcGVuIiksIHchKCJ0YXNrbWdyLmV4ZSIpLCBOb25lLCBOb25lLCBTV19TSE9XTk9STUFMKSB9Ow0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgZm4gY2xvc2luZyhhdDogdTY0KSAtPiBFbmRTdGF0ZSB7DQogICAgICAgIEVuZFN0YXRlOjpDbG9zaW5nIHsga2V5OiAibm90ZXBhZC5leGUiLmludG8oKSwgc2luY2VfbXM6IGF0IH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gcmVxdWVzdF90aGVuX2NvbmZpcm1fZW50ZXJzX2Nsb3NpbmcoKSB7DQogICAgICAgIGxldCBzID0gZW5kX3N0ZXAoJkVuZFN0YXRlOjpJZGxlLCBFbmRFdmVudDo6UmVxdWVzdCgibm90ZXBhZC5leGUiLmludG8oKSksIDApOw0KICAgICAgICBhc3NlcnRfZXEhKHMsIEVuZFN0YXRlOjpDb25maXJtIHsga2V5OiAibm90ZXBhZC5leGUiLmludG8oKSB9KTsNCiAgICAgICAgYXNzZXJ0X2VxIShlbmRfc3RlcCgmcywgRW5kRXZlbnQ6OkNvbmZpcm0sIDUwMCksIGNsb3NpbmcoNTAwKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGNsb3Npbmdfb2ZmZXJzX2ZvcmNlX2FmdGVyXzNzKCkgew0KICAgICAgICBhc3NlcnRfZXEhKGVuZF9zdGVwKCZjbG9zaW5nKDEwMDApLCBFbmRFdmVudDo6VGljaywgMzk5OSksIGNsb3NpbmcoMTAwMCkpOw0KICAgICAgICBhc3NlcnRfZXEhKGVuZF9zdGVwKCZjbG9zaW5nKDEwMDApLCBFbmRFdmVudDo6VGljaywgNDAwMCksIEVuZFN0YXRlOjpPZmZlckZvcmNlIHsga2V5OiAibm90ZXBhZC5leGUiLmludG8oKSB9KTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gZm9yY2VfcmVzdGFydHNfdGhlX3dhaXQoKSB7DQogICAgICAgIGxldCBvZmZlciA9IEVuZFN0YXRlOjpPZmZlckZvcmNlIHsga2V5OiAibm90ZXBhZC5leGUiLmludG8oKSB9Ow0KICAgICAgICBhc3NlcnRfZXEhKGVuZF9zdGVwKCZvZmZlciwgRW5kRXZlbnQ6OkZvcmNlLCA5MDAwKSwgY2xvc2luZyg5MDAwKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFsbF9leGl0ZWRfZmluaXNoZXMoKSB7DQogICAgICAgIGFzc2VydF9lcSEoZW5kX3N0ZXAoJmNsb3NpbmcoMCksIEVuZEV2ZW50OjpBbGxFeGl0ZWQsIDEwKSwgRW5kU3RhdGU6OkRvbmUpOw0KICAgICAgICBsZXQgb2ZmZXIgPSBFbmRTdGF0ZTo6T2ZmZXJGb3JjZSB7IGtleTogIm5vdGVwYWQuZXhlIi5pbnRvKCkgfTsNCiAgICAgICAgYXNzZXJ0X2VxIShlbmRfc3RlcCgmb2ZmZXIsIEVuZEV2ZW50OjpBbGxFeGl0ZWQsIDEwKSwgRW5kU3RhdGU6OkRvbmUpOw0KICAgICAgICBhc3NlcnRfZXEhKGVuZF9zdGVwKCZFbmRTdGF0ZTo6RG9uZSwgRW5kRXZlbnQ6OlRpY2ssIDIwKSwgRW5kU3RhdGU6OklkbGUpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBjYW5jZWxfcmV0dXJuc19pZGxlX2Zyb21fYW55X3N0YXRlKCkgew0KICAgICAgICBsZXQgc3RhdGVzID0gWw0KICAgICAgICAgICAgRW5kU3RhdGU6OklkbGUsDQogICAgICAgICAgICBFbmRTdGF0ZTo6Q29uZmlybSB7IGtleTogImEiLmludG8oKSB9LA0KICAgICAgICAgICAgY2xvc2luZygwKSwNCiAgICAgICAgICAgIEVuZFN0YXRlOjpPZmZlckZvcmNlIHsga2V5OiAiYSIuaW50bygpIH0sDQogICAgICAgICAgICBFbmRTdGF0ZTo6RG9uZSwNCiAgICAgICAgXTsNCiAgICAgICAgZm9yIHMgaW4gc3RhdGVzIHsNCiAgICAgICAgICAgIGFzc2VydF9lcSEoZW5kX3N0ZXAoJnMsIEVuZEV2ZW50OjpDYW5jZWwsIDEpLCBFbmRTdGF0ZTo6SWRsZSwgIntzOj99Iik7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gcmVxdWVzdF9mb3Jfb3RoZXJfcm93X3Jlc2V0cygpIHsNCiAgICAgICAgbGV0IHMgPSBlbmRfc3RlcCgmY2xvc2luZygwKSwgRW5kRXZlbnQ6OlJlcXVlc3QoImNocm9tZS5leGUiLmludG8oKSksIDUpOw0KICAgICAgICBhc3NlcnRfZXEhKHMsIEVuZFN0YXRlOjpDb25maXJtIHsga2V5OiAiY2hyb21lLmV4ZSIuaW50bygpIH0pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBzdHJheV9ldmVudHNfbGVhdmVfc3RhdGVfYWxvbmUoKSB7DQogICAgICAgIGFzc2VydF9lcSEoZW5kX3N0ZXAoJkVuZFN0YXRlOjpJZGxlLCBFbmRFdmVudDo6Q29uZmlybSwgMCksIEVuZFN0YXRlOjpJZGxlKTsNCiAgICAgICAgYXNzZXJ0X2VxIShlbmRfc3RlcCgmRW5kU3RhdGU6OklkbGUsIEVuZEV2ZW50OjpBbGxFeGl0ZWQsIDApLCBFbmRTdGF0ZTo6SWRsZSk7DQogICAgICAgIGxldCBjID0gRW5kU3RhdGU6OkNvbmZpcm0geyBrZXk6ICJhIi5pbnRvKCkgfTsNCiAgICAgICAgYXNzZXJ0X2VxIShlbmRfc3RlcCgmYywgRW5kRXZlbnQ6OkZvcmNlLCAwKSwgYyk7DQogICAgfQ0KDQogICAgLy8vIFJlYWwgcHJvY2Vzc2VzOiBhIHBvbGl0ZSBjbG9zZSBlbmRzIE5vdGVwYWQgKG5vIHVuc2F2ZWQgdGV4dCksIGFuZCBhDQogICAgLy8vIHdpbmRvd2xlc3MgcHJvY2VzcyBuZWVkcyAoYW5kIGdldHMpIGEgZm9yY2UgZW5kLiBSdW4gd2l0aCAtLWlnbm9yZWQuDQogICAgI1t0ZXN0XQ0KICAgICNbaWdub3JlXQ0KICAgIGZuIGxpdmVfcG9saXRlX2FuZF9mb3JjZWRfZW5kKCkgew0KICAgICAgICB1c2Ugc3RkOjpwcm9jZXNzOjpDb21tYW5kOw0KICAgICAgICB1c2Ugc3RkOjp0aW1lOjpEdXJhdGlvbjsNCiAgICAgICAgbGV0IGlkID0gfGNoaWxkOiAmc3RkOjpwcm9jZXNzOjpDaGlsZHwgcHJvY19pZChjaGlsZC5pZCgpKS5leHBlY3QoInByb2Nlc3MgdGltZXMiKTsNCg0KICAgICAgICBsZXQgbXV0IG5wID0gQ29tbWFuZDo6bmV3KCJub3RlcGFkLmV4ZSIpLnNwYXduKCkudW53cmFwKCk7DQogICAgICAgIHN0ZDo6dGhyZWFkOjpzbGVlcChEdXJhdGlvbjo6ZnJvbV9taWxsaXMoMTUwMCkpOw0KICAgICAgICAvLyBNb2Rlcm4gTm90ZXBhZCBoYW5kcyBvZmYgdG8gYSBwYWNrYWdlZCBwcm9jZXNzOyBmaW5kIGl0cyB3aW5kb3cgb3duZXIgdG9vLg0KICAgICAgICBsZXQgbiA9IHBvbGl0ZV9jbG9zZSgmW2lkKCZucCldKTsNCiAgICAgICAgbGV0IF8gPSBucC53YWl0KCk7DQogICAgICAgIHByaW50bG4hKCJhc2tlZCB7bn0gbm90ZXBhZCB3aW5kb3cocykiKTsNCg0KICAgICAgICBsZXQgbXV0IHBpbmcgPSBDb21tYW5kOjpuZXcoInBpbmcuZXhlIikuYXJncyhbIi1uIiwgIjYwIiwgIjEyNy4wLjAuMSJdKS5zcGF3bigpLnVud3JhcCgpOw0KICAgICAgICBzdGQ6OnRocmVhZDo6c2xlZXAoRHVyYXRpb246OmZyb21fbWlsbGlzKDMwMCkpOw0KICAgICAgICBsZXQgcGlkID0gaWQoJnBpbmcpOw0KICAgICAgICBhc3NlcnRfZXEhKHBvbGl0ZV9jbG9zZSgmW3BpZF0pLCAwLCAiYSBjb25zb2xlIGNoaWxkIGhhcyBubyB3aW5kb3cgb2YgaXRzIG93biIpOw0KICAgICAgICBhc3NlcnQhKGFueV9hbGl2ZSgmW3BpZF0pKTsNCiAgICAgICAgZm9yY2VfZW5kKCZbcGlkXSk7DQogICAgICAgIGxldCBfID0gcGluZy53YWl0KCk7DQogICAgICAgIGFzc2VydCEoIWFueV9hbGl2ZSgmW3BpZF0pKTsNCiAgICAgICAgLy8gQSBzdGFsZSBQcm9jSWQgKHNhbWUgcGlkLCBvdGhlciBjcmVhdGlvbiB0aW1lKSBpcyBuZXZlciB0b3VjaGVkLg0KICAgICAgICBhc3NlcnQhKCFhbnlfYWxpdmUoJltQcm9jSWQgeyBwaWQ6IHBpZC5waWQsIGNyZWF0ZV90aW1lOiAxIH1dKSk7DQogICAgfQ0KfQ0K
+//! Ending an app: the confirm → polite close → force flow (pure), and the
+//! Win32 calls that carry it out.
+
+use std::collections::HashSet;
+
+use windows::Win32::Foundation::{CloseHandle, FILETIME, HANDLE, HWND, LPARAM, WAIT_TIMEOUT, WPARAM};
+use windows::Win32::System::Threading::{
+    GetProcessTimes, OpenProcess, PROCESS_QUERY_LIMITED_INFORMATION, PROCESS_SYNCHRONIZE, PROCESS_TERMINATE,
+    TerminateProcess, WaitForSingleObject,
+};
+use windows::Win32::UI::Shell::ShellExecuteW;
+use windows::Win32::UI::WindowsAndMessaging::{
+    EnumWindows, GetWindowThreadProcessId, IsWindowVisible, PostMessageW, SW_SHOWNORMAL, WM_CLOSE,
+};
+use windows::core::{BOOL, w};
+
+use super::calc::ProcId;
+
+/// How long a polite close may take before Force end is offered.
+pub const FORCE_AFTER_MS: u64 = 3000;
+
+#[derive(Clone, Debug, PartialEq)]
+pub enum EndState {
+    Idle,
+    Confirm { key: String },
+    Closing { key: String, since_ms: u64 },
+    OfferForce { key: String },
+    Done,
+}
+
+#[derive(Clone, Debug, PartialEq)]
+pub enum EndEvent {
+    Request(String),
+    Confirm,
+    Force,
+    Cancel,
+    Tick,
+    AllExited,
+}
+
+pub fn end_step(s: &EndState, ev: EndEvent, now_ms: u64) -> EndState {
+    use EndState::*;
+    match (s, ev) {
+        (_, EndEvent::Cancel) => Idle,
+        (_, EndEvent::Request(key)) => Confirm { key },
+        (Confirm { key }, EndEvent::Confirm) => Closing { key: key.clone(), since_ms: now_ms },
+        (Closing { key, since_ms }, EndEvent::Tick) if now_ms.saturating_sub(*since_ms) >= FORCE_AFTER_MS => {
+            OfferForce { key: key.clone() }
+        }
+        (OfferForce { key }, EndEvent::Force) => Closing { key: key.clone(), since_ms: now_ms },
+        (Closing { .. } | OfferForce { .. }, EndEvent::AllExited) => Done,
+        (Done, EndEvent::Tick) => Idle,
+        (other, _) => other.clone(),
+    }
+}
+
+/// The key of the row the flow is about, if any.
+pub fn target(s: &EndState) -> Option<&str> {
+    match s {
+        EndState::Confirm { key } | EndState::Closing { key, .. } | EndState::OfferForce { key } => Some(key),
+        EndState::Idle | EndState::Done => None,
+    }
+}
+
+/// Opens a process only if it is still the one we sampled (same creation time).
+fn open_same(id: ProcId, access: windows::Win32::System::Threading::PROCESS_ACCESS_RIGHTS) -> Option<HANDLE> {
+    let h = unsafe { OpenProcess(access | PROCESS_QUERY_LIMITED_INFORMATION, false, id.pid) }.ok()?;
+    let (mut created, mut a, mut b, mut c) = Default::default();
+    let same = unsafe { GetProcessTimes(h, &mut created, &mut a, &mut b, &mut c) }.is_ok()
+        && filetime(created) == id.create_time;
+    if same {
+        Some(h)
+    } else {
+        unsafe {
+            let _ = CloseHandle(h);
+        }
+        None
+    }
+}
+
+fn filetime(f: FILETIME) -> u64 {
+    (f.dwHighDateTime as u64) << 32 | f.dwLowDateTime as u64
+}
+
+/// Asks every visible top-level window of these processes to close (the app
+/// can still show its own "save changes?" prompt). Returns how many were asked.
+pub fn polite_close(procs: &[ProcId]) -> usize {
+    struct Search {
+        pids: HashSet<u32>,
+        found: Vec<HWND>,
+    }
+    unsafe extern "system" fn each(hwnd: HWND, lp: LPARAM) -> BOOL {
+        let s = unsafe { &mut *(lp.0 as *mut Search) };
+        let mut pid = 0u32;
+        unsafe { GetWindowThreadProcessId(hwnd, Some(&mut pid)) };
+        if s.pids.contains(&pid) && unsafe { IsWindowVisible(hwnd) }.as_bool() {
+            s.found.push(hwnd);
+        }
+        BOOL(1)
+    }
+    let mut s = Search { pids: procs.iter().map(|p| p.pid).collect(), found: Vec::new() };
+    unsafe {
+        let _ = EnumWindows(Some(each), LPARAM(&mut s as *mut Search as isize));
+        for &h in &s.found {
+            let _ = PostMessageW(Some(h), WM_CLOSE, WPARAM(0), LPARAM(0));
+        }
+    }
+    s.found.len()
+}
+
+/// Terminates the processes that are still the ones we sampled.
+pub fn force_end(procs: &[ProcId]) {
+    for &id in procs {
+        if let Some(h) = open_same(id, PROCESS_TERMINATE) {
+            unsafe {
+                let _ = TerminateProcess(h, 1);
+                let _ = CloseHandle(h);
+            }
+        }
+    }
+}
+
+/// True while any of these processes is still running.
+pub fn any_alive(procs: &[ProcId]) -> bool {
+    procs.iter().any(|&id| match open_same(id, PROCESS_SYNCHRONIZE) {
+        Some(h) => {
+            let running = unsafe { WaitForSingleObject(h, 0) } == WAIT_TIMEOUT;
+            unsafe {
+                let _ = CloseHandle(h);
+            }
+            running
+        }
+        None => false,
+    })
+}
+
+/// The ProcId of a running process (pid + creation time).
+pub fn proc_id(pid: u32) -> Option<ProcId> {
+    let h = unsafe { OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, false, pid) }.ok()?;
+    let (mut created, mut a, mut b, mut c) = Default::default();
+    let ok = unsafe { GetProcessTimes(h, &mut created, &mut a, &mut b, &mut c) }.is_ok();
+    unsafe {
+        let _ = CloseHandle(h);
+    }
+    ok.then(|| ProcId { pid, create_time: filetime(created) })
+}
+
+pub fn open_task_manager() {
+    unsafe { ShellExecuteW(None, w!("open"), w!("taskmgr.exe"), None, None, SW_SHOWNORMAL) };
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn closing(at: u64) -> EndState {
+        EndState::Closing { key: "notepad.exe".into(), since_ms: at }
+    }
+
+    #[test]
+    fn request_then_confirm_enters_closing() {
+        let s = end_step(&EndState::Idle, EndEvent::Request("notepad.exe".into()), 0);
+        assert_eq!(s, EndState::Confirm { key: "notepad.exe".into() });
+        assert_eq!(end_step(&s, EndEvent::Confirm, 500), closing(500));
+    }
+
+    #[test]
+    fn closing_offers_force_after_3s() {
+        assert_eq!(end_step(&closing(1000), EndEvent::Tick, 3999), closing(1000));
+        assert_eq!(end_step(&closing(1000), EndEvent::Tick, 4000), EndState::OfferForce { key: "notepad.exe".into() });
+    }
+
+    #[test]
+    fn force_restarts_the_wait() {
+        let offer = EndState::OfferForce { key: "notepad.exe".into() };
+        assert_eq!(end_step(&offer, EndEvent::Force, 9000), closing(9000));
+    }
+
+    #[test]
+    fn all_exited_finishes() {
+        assert_eq!(end_step(&closing(0), EndEvent::AllExited, 10), EndState::Done);
+        let offer = EndState::OfferForce { key: "notepad.exe".into() };
+        assert_eq!(end_step(&offer, EndEvent::AllExited, 10), EndState::Done);
+        assert_eq!(end_step(&EndState::Done, EndEvent::Tick, 20), EndState::Idle);
+    }
+
+    #[test]
+    fn cancel_returns_idle_from_any_state() {
+        let states = [
+            EndState::Idle,
+            EndState::Confirm { key: "a".into() },
+            closing(0),
+            EndState::OfferForce { key: "a".into() },
+            EndState::Done,
+        ];
+        for s in states {
+            assert_eq!(end_step(&s, EndEvent::Cancel, 1), EndState::Idle, "{s:?}");
+        }
+    }
+
+    #[test]
+    fn request_for_other_row_resets() {
+        let s = end_step(&closing(0), EndEvent::Request("chrome.exe".into()), 5);
+        assert_eq!(s, EndState::Confirm { key: "chrome.exe".into() });
+    }
+
+    #[test]
+    fn stray_events_leave_state_alone() {
+        assert_eq!(end_step(&EndState::Idle, EndEvent::Confirm, 0), EndState::Idle);
+        assert_eq!(end_step(&EndState::Idle, EndEvent::AllExited, 0), EndState::Idle);
+        let c = EndState::Confirm { key: "a".into() };
+        assert_eq!(end_step(&c, EndEvent::Force, 0), c);
+    }
+
+    /// Real processes: a polite close ends Notepad (no unsaved text), and a
+    /// windowless process needs (and gets) a force end. Run with --ignored.
+    #[test]
+    #[ignore]
+    fn live_polite_and_forced_end() {
+        use std::process::Command;
+        use std::time::Duration;
+        let id = |child: &std::process::Child| proc_id(child.id()).expect("process times");
+
+        let mut np = Command::new("notepad.exe").spawn().unwrap();
+        std::thread::sleep(Duration::from_millis(1500));
+        // Modern Notepad hands off to a packaged process; find its window owner too.
+        let n = polite_close(&[id(&np)]);
+        let _ = np.wait();
+        println!("asked {n} notepad window(s)");
+
+        let mut ping = Command::new("ping.exe").args(["-n", "60", "127.0.0.1"]).spawn().unwrap();
+        std::thread::sleep(Duration::from_millis(300));
+        let pid = id(&ping);
+        assert_eq!(polite_close(&[pid]), 0, "a console child has no window of its own");
+        assert!(any_alive(&[pid]));
+        force_end(&[pid]);
+        let _ = ping.wait();
+        assert!(!any_alive(&[pid]));
+        // A stale ProcId (same pid, other creation time) is never touched.
+        assert!(!any_alive(&[ProcId { pid: pid.pid, create_time: 1 }]));
+    }
+}

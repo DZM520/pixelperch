@@ -1,1 +1,717 @@
-K3t9IGJhY2tncm91bmQKK3t9IG1vcmUKMCBtaW4KMSBldmVudAo3IGRheXMKQSBub3RlIGJlZm9yZSBldmVudHMKQSB0aGluIHN0cmlwIGF0IHRoZSBlbmQgb2YgdGhlIGRvY2sKQUkKQUkgYXBwcyBvbiB0aGlzIFBDLCBhIHdlYnNpdGUsIG9yIGFueSBwcm9ncmFtCkFib3V0IHRoaXMgUEMKQWNjZW50IGNvbG91cgpBY2Nlc3NpYmlsaXR5CkFjdGl2YXRpb24KQWRkIGEgcmVtaW5kZXIsIGUuZy4gTWVldGluZyAxNTozMApBZGQgYSB0YXNrLCBlLmcuIFBheSByZW50IGZyaWRheQpBZGQgYSB0aW1lLCBsaWtlIDZwbSBvciB0b21vcnJvdwpBZGQgeW91ciBvd24KQWlycGxhbmUgbW9kZQpBbGwKQWxsIGFwcHMKQWxsIGRheQpBbGxvdyBpdCBpbiBXaW5kb3dzIFNldHRpbmdzIOKAuiBQcml2YWN5ICYgc2VjdXJpdHkg4oC6IE5vdGlmaWNhdGlvbnMKQWx0K1NwYWNlCkFsd2F5cwpBbmltYXRpb24gc3BlZWQKQW5pbWUKQXBwCkFwcGVhcmFuY2UKQXBwcyBsaXN0ZWQgaW4gdGhlIFRhc2sgTWFuYWdlciB0YWIKQXBwcyBub3Qga2VwdApBcHBzIG9uIGVhY2ggc2NyZWVuCkFwcHMgc2hvdyB1cCBoZXJlIG9uY2UgdGhleSBwbGF5IHNvbWV0aGluZy4KQXBwcywgV2luZG93cyBzZXR0aW5ncyBhbmQgeW91ciBmaWxlcywgYnkgbmFtZQpBcmVhCkFzc2lzdGFudHMKQXV0bwpBdXRvLWhpZGUKQXV0b21hdGljCkJhY2tncm91bmQKQmF0dGVyeSBvcGVucwpCZWhhdmlvdXIKQmxhY2sKQmx1ZXRvb3RoCkJsdWV0b290aCBhbmQgZGV2aWNlcwpCbHVldG9vdGggZGV2aWNlcwpCbHVldG9vdGggZGV2aWNlcyBkaXNjb25uZWN0aW5nCkJsdWV0b290aCBpcyBvZmYKQm90dG9tCkJyaWdodG5lc3MKQnJpZ2h0bmVzcyBjYW4ndCBiZSBjaGFuZ2VkIG9uIHRoaXMgc2NyZWVuCkJ1aWx0LWluIHNjcmVlbgpCdXN5CkNQVQpDYWxlbmRhcgpDYWxtCkNhbWVyYQpDYW4ndCBiZSByZWFkCkNhbmNlbApDYXBzIExvY2sKQ2FzdApDaGFuZ2UKQ2hhbmdpbmfigKYKQ2hlY2sgZm9yIHVwZGF0ZXMKQ2hlY2tpbmcgdGhlIGxpbmvigKYKQ2hvb3NlIGZpbGVzCkNpdHkKQ2xlYXIKQ2xlYXIgYWxsCkNsZWFyIGFsbD8KQ2xlYXIgc2t5CkNsZWFyIHVucGlubmVkPwpDbGVhcj8KQ2xpY2sgb25lIHRvIHNob3cgb3IgaGlkZSBpdCBpbiB0aGUgQUkgdGFiCkNsaWNrIHRvIGFkZApDbGlja2luZyBhbiBpdGVtIGFsc28gcGFzdGVzIGl0IHdoZXJlIHlvdSB3ZXJlIHR5cGluZwpDbGlwYm9hcmQKQ2xpcGJvYXJkIGhpc3RvcnkKQ2xpcGJvYXJkIGhpc3RvcnksIHNjcmVlbnNob3RzIGFuZCB3YWxscGFwZXJzCkNsaXBib2FyZCBzZXR0aW5ncwpDbG9jawpDbG9jayBvbiB0aGUgZG9jawpDbG9jayB3aGlsZSBtdXNpYyBwbGF5cwpDbG9zZQpDbG9zZSBhZnRlciBsZWF2aW5nCkNsb3NlIGFsbCB3aW5kb3dzCkNsb3NlIHdpbmRvdwpDbG9zZWQgY29ybmVycwpDbG9zZWQgaGVpZ2h0CkNsb3NlZCB3aWR0aApDbG9zaW5n4oCmCkNsb3VkeQpDb2xvciBmaWx0ZXJzCkNvbG9ycwpDb2xvdXJzIG9mIHRoZSBpc2xhbmQKQ29ubmVjdApDb25uZWN0ZWQKQ29ubmVjdGVkLCBzZWN1cmVkCkNvbnZlcnQKQ29udmVydCBmaWxlcwpDb252ZXJ0ZWQKQ29waWVkLCBhbmQga2VwdCBpbiB0aGUgVG9vbHMgdGFiCkNvcHkKQ29weSBzY3JlZW5zaG90cwpDb3B5IHRleHQsIGxpbmtzLCBwaWN0dXJlcyBvciBmaWxlcyBhbmQgdGhleSBzaG93IHVwIGhlcmUKQ29weSB0aGUgSUNTIGxpbmssIHRoZW4gcHJlc3MgUGFzdGUgbGluay4KQ29weSB0aGUgbGluaywgdGhlbiBwcmVzcyBQYXN0ZSBsaW5rLgpDb3B5IOKAnFNlY3JldCBhZGRyZXNzIGluIGlDYWwgZm9ybWF04oCdLCB0aGVuIHByZXNzIFBhc3RlIGxpbmsuCkNvdWxkbid0IGJlIG9wZW5lZApDb3VsZG4ndCBrZWVwIGEgY29weSBvZiB5b3VyIG93biB3YWxscGFwZXIsIHNvIG5vdGhpbmcgd2FzIGNoYW5nZWQKQ291bGRuJ3Qgc2F2ZSB0aGUgcGljdHVyZQpDb3VsZG4ndCBzYXZlIHRoZSBwaWN0dXJlOiB7fQpDb3VudHMgYW4gYXBwJ3MgbmV3IG5vdGlmaWNhdGlvbnMgb24gaXRzIGljb24KQ3RybCtQcmludCBTY3JlZW4KQ3RybCtTaGlmdCtTCkN0cmwrU3BhY2UKRElTSwpEYWlseQpEYXRhICYgYWJvdXQKRGF0YSBmb2xkZXIKRGF0YSB1c2FnZQpEYXRlIGFuZCB0aW1lCkRlZmF1bHQgYXBwcwpEZWxldGUgaXQ/CkRlbGV0ZSBzZXR0aW5ncyBhbmQgaGlzdG9yeSB0b28KRGVza3RvcCBQQ3Mgb25seQpEaXNjb25uZWN0CkRpc2Nvbm5lY3RlZApEaXNwbGF5CkRvd24gYW5kIHVwIGJlc2lkZSB0aGUgaWNvbiwgZXZlcnkgc2Vjb25kCkRyYWcgYWxsCkRyYWcgb3ZlciBhbiBhcmVhLCBvciBjbGljayBhIHdpbmRvdyAgwrcgIEVudGVyIHRha2VzIGV2ZXJ5dGhpbmcgIMK3ICBFc2MKRHJhZyB0aGUgY2xvc2VkIGlzbGFuZCB0byBtb3ZlIGl0OyB0aGUgYnV0dG9uIHB1dHMgaXQgYmFjayBhdCB0aGUgdG9wIGNlbnRyZQpEcml2ZSB7fQpEcml2ZXMKRHJpenpsZQpEcm9wIGZpbGVzIGhlcmUKRHJvcCBwaWN0dXJlcywgdmlkZW9zIG9yIGRvY3VtZW50cyBoZXJlCkR1cGxpY2F0ZQpEeW5hbWljIElzbGFuZCBhbmQgZG9jawpFbXB0eSBwaWxsCkVuZApFbmQgdGFzawpFbmVyZ3kgc2F2ZXIKRW50ZXIgb3BlbnMgIMK3ICBDdHJsK0VudGVyIHNob3dzIHRoZSBmb2xkZXIgIMK3ICBFc2MgY2xvc2VzCkV2ZW50cyBmcm9tIHRoZSBjYWxlbmRhcnMgeW91IHVzZQpFdmVyeSBzY3JlZW4KRXh0ZW5kCkZldGNoZWQgZnJvbSBMUkNMSUIgdXNpbmcgb25seSB0aGUgc29uZyB0aXRsZSBhbmQgYXJ0aXN0CkZpbGUgc2hlbGYKRmlsZXMKRmluZCBhbiBhcHAKRmluZCDigJxDYWxlbmRhciBTdWJzY3JpcHRpb24gVVJM4oCdIChvciBhIHByb2plY3QncyDigJxQcm9qZWN0IGNhbGVuZGFyIGZlZWTigJ0pLgpGaXQKRml0dGVkIHRvIGl0cyBhcHBzLCBvciBhbG9uZyB0aGUgd2hvbGUgZWRnZSBsaWtlIFdpbmRvd3MnIHRhc2tiYXIKRmxvYXRpbmcKRmxvYXRpbmcgc2hhcGUgb25seQpGb2cKRm9sZGVyCkZvbGRlciB3aXRoIDEgaXRlbQpGb2xkZXIgd2l0aCAxMCwwMDAgaXRlbXMgb3IgbW9yZQpGb2xkZXIgd2l0aCB7fSBpdGVtcwpGb2xsb3cgbW91c2UKRm9udHMKRm9yIHRoZSB3ZWF0aGVyIGluIHRoZSBXaWRnZXRzIHRhYgpGb3JjZSBlbmQKRm9yZXN0CkZvdW5kIDEgZXZlbnQgaW4ge30g4pyTCkZvdW5kIHt9IGV2ZW50cyBpbiB7fSDinJMKRnJlcXVlbnQKRnJvbSB0aGUgc2VjdGlvbiB5b3Ugc3dpdGNoICJEYWlseSIgb24gZm9yIGluIHRoZSBXYWxscGFwZXJzIHRhYgpGdWxsIG92ZXIgbWF4aW1pc2VkIHdpbmRvd3MKRnVsbCB3aWR0aApHUFUKR2FtZSBNb2RlCkdhbWVzIGFuZCB2aWRlb3MgZ2V0IHRoZSB3aG9sZSBzY3JlZW4KR2FwIGZyb20gZWRnZQpHYXAgZnJvbSB0b3AKR2VuZXJhbApHZXQgTGlicmVPZmZpY2UKR2V0dGluZyB0b2RheSdzIHBpY3R1cmVz4oCmCkdoaWJsaQpHaXRIdWIgY291bGRuJ3QgYmUgYXNrZWQKR2xhc3MKR29vZ2xlIENhbGVuZGFyLCBPdXRsb29rIG9yIFRvZG9pc3QsIGJ5IHRoZWlyIHNlY3JldCBsaW5rCkdyYXBoaXRlCkhhbmcgZnJvbSB0aGUgZWRnZSBsaWtlIHRoZSBub3RjaCwgb3IgZmxvYXQgYWJvdmUgaXQKSGFuZ2luZwpIYW5naW5nIGpvaW5zIHRoZSB0b3AgZWRnZSBsaWtlIGEgbGFwdG9wIG5vdGNoCkhlYXZ5IHJhaW4KSGlkZGVuCkhpZGRlbiAocGFzc3dvcmQpLiBDbGljayB0byBjb3B5IGl0IGFnYWluLgpIaWRkZW4gb24gc2NyZWVuIGFuZCBlbmNyeXB0ZWQgZm9yIHlvdXIgV2luZG93cyBhY2NvdW50CkhpZGUgaW4gZnVsbHNjcmVlbgpIaWRlIHRoZSBkb2NrCkhpZGVzIFdpbmRvd3MnIHRhc2tiYXIgd2hpbGUgb24uIFJpZ2h0LWNsaWNrIHRoZSBkb2NrIGZvciBTaG93IFdpbmRvd3MgdGFza2Jhci4KSG9sZCBpdCBkb3duIGFuZCBkcmFnCkhvdyBmYXN0IHRoZSBkb2NrIG1vdmVzCkhvdyBsYXJnZSB0aGUgYXBwIGljb25zIGFyZQpIb3cgbG9uZyB0aGUgcG9pbnRlciByZXN0cyBiZWZvcmUgaXQgb3BlbnMKSG93IGxvbmcgdm9sdW1lLCBjYXBzIGxvY2vigKYgcG9wdXBzIHN0YXkKSG93IHF1aWNrbHkgdGhlIGlzbGFuZCBvcGVucyBhbmQgY2xvc2VzCkhvdyB0aGljayB0aGUgZG9jayBpcwpIb3cgdGhpY2sgdGhlIGxpbmUgaXMgb3ZlciBtYXhpbWlzZWQgd2luZG93cwpJY29uIHNpemUKSWNvbiB6b29tCkljb25zIGdyb3cgdW5kZXIgdGhlIHBvaW50ZXIKSW1hZ2VzCkluIEV4cGxvcmVyIGFuZCBvbiB0aGUgZGVza3RvcDsgYXJyb3cga2V5cyBnbyBvbiwgU3BhY2Ugb3IgRXNjIGNsb3NlcwpJbiB7fSBkYXlzCkluc3RhbGwKSW5zdGFsbCBhbmQgcmVzdGFydApJbnN0YWxsIHVwZGF0ZQpJbnN0YWxsZWQgYXBwcwpJbnN0YWxsaW5nLiBXaW5kb3dzIGFza3MgZm9yIHlvdXIgcGVybWlzc2lvbiBmb3Igbm90aWZpY2F0aW9uc+KApgpJbnN0YWxsaW5n4oCmCkludG8gV29yZCBpdCBuZWVkcyBPZmZpY2Ugb3IgTGlicmVPZmZpY2UKSW50byBhbm90aGVyIGZvcm1hdApJc2xhbmQKSXNsYW5kIGluIHRoZSBtdXNpYydzIGNvbG91cgpJc2xhbmQgcG9zaXRpb24KSXQgY291bGRuJ3QgYmUgcHV0IGluIHRoYXQgZm9sZGVyOiB7fQpJdCBjb3VsZG4ndCBiZSBzYXZlZApJdCBjb3VsZG4ndCBiZSBzdGFydGVkOiB7fQpJdCBpcyBpbiB0aGUgQUkgdGFiIGFscmVhZHkuCkl0IGlzIGluIHt9Ckl0IHN0YXJ0cyB3aXRoIFdpbmRvd3MsIGZvciB0aGlzIGFjY291bnQgb25seS4KSXQgc3RheXMgb24geW91ciBQQy4gT2ZmIGluIFNldHRpbmdzLCBUYWJzLgpJdGVtcyB0byBrZWVwCkl0cyBsZXZlbDsgYSBjbGljayBvcGVucyB0aGUgdm9sdW1lLCB0aGUgd2hlZWwgb3ZlciBpdCB0dXJucyBpdApJdHMgc2V0dGluZ3MgYW5kIGhpc3RvcnkgYXJlIGdvbmUgdG9vLgpJdHMgc2V0dGluZ3MgYXJlIGtlcHQgZm9yIHRoZSBuZXh0IHRpbWUuCktlZXAgb24gdGhlIHNoZWxmCktlZXAgcGFzc3dvcmQgY29waWVzCktlZXAgcGlsbApLZWVwIHJvb20gZm9yIHRoZSBpc2xhbmQKS2VlcCB3aGF0IHlvdSBjb3B5CktlcHQgaW4gdGhlIFRvb2xzIHRhYgpLZXlib2FyZCBsYW5ndWFnZQpMYW5ndWFnZQpMYW5ndWFnZSBhbmQgcmVnaW9uCkxhc3Q6IHt9Ckxhc3Q6IHt9IMK3IHt9CkxlZnQKTGVuZ3RoCkxpYnJlT2ZmaWNlIGNvdWxkbid0IGNvbnZlcnQgdGhhdCBmaWxlCkxpYnJlT2ZmaWNlIGlzbid0IHRoZXJlIGFueSBtb3JlCkxpYnJlT2ZmaWNlIHRvb2sgdG9vIGxvbmcKTGlnaHQKTGluZSBvbiBTaG93IGRlc2t0b3AKTGlua3MKTGl2ZSBjYXB0aW9ucwpMb2FkaW5nIGNvbnRyb2xz4oCmCkxvY2F0aW9uCkxvY2sgc2NyZWVuCkxvb2sgZm9yIHVwZGF0ZXMKTG9va2luZyBmb3IgYXBwcyBvbiB0aGlzIFBD4oCmCkxvb2tpbmcgb3V0c2lkZeKApgpMb29raW5n4oCmCkxvb2tpbmfigKYgV2luZG93cyBtYXkgYXNrIGZvciB5b3VyIGxvY2F0aW9uIGZpcnN0Ckxvd2VyIHNob3dzIG1vcmUgb2Ygd2hhdCBpcyBiZWhpbmQgdGhlIGlzbGFuZCBhbmQgdGhlIGRvY2sKTHlyaWNzIGFuZCBjb2xvdXJzIHdoaWxlIHNvbWV0aGluZyBwbGF5cwpNYWduaWZpZXIKTWFpbiBzY3JlZW4KTWFrZSBpdOKApgpNYWtlIHRoZW3igKYgKG9uZSBQREYgZm9yIGFsbCkKTWF4aW1pc2VkIGFuZCBzbmFwcGVkIHdpbmRvd3Mgc3RvcCBiZWxvdyBpdApNZWFzdXJpbmfigKYKTWVtb3J5Ck1pY3JvcGhvbmUKTWljcm9waG9uZSBpbiB1c2UKTWljcm9waG9uZSBpcyBtdXRlZApNaWNyb3Bob25lIG11dGUKTWljcm9waG9uZSBvbiB0aGUgZG9jawpNaW5pbWFsCk1pcnJvciBXaW5kb3dzIG5vdGlmaWNhdGlvbnMgaW4gdGhlIGlzbGFuZApNb2JpbGUgaG90c3BvdApNb2JpbGUgaG90c3BvdCBpc24ndCBhdmFpbGFibGUgb24gdGhpcyBjb25uZWN0aW9uCk1vbm8KTW9ubyBhdWRpbwpNb3JlIEJsdWV0b290aCBzZXR0aW5ncwpNb3JlIFdpLUZpIHNldHRpbmdzCk1vcmUgYWNjZXNzaWJpbGl0eSBzZXR0aW5ncwpNb3JlIGFwcHMKTW9yZSBkaXNwbGF5IHNldHRpbmdzCk1vcmUgZmlsZXMKTW9zdGx5IGNsZWFyCk1vdXNlCk1vdmUKTXVsdGl0YXNraW5nCk11c2ljCk11dGVkCk11dGVkIGFwcHMKTkVUCk5hcnJhdG9yCk5hdHVyZQpOZWFyYnkgc2hhcmluZwpOZWVkcyBPZmZpY2Ugb3IgTGlicmVPZmZpY2UgKGZyZWUpCk5lZWRzIGEgcGFzc3dvcmQ6IG9wZW5pbmcgV2luZG93cycgV2ktRmkgbGlzdApOZXR3b3JrIGFuZCBpbnRlcm5ldApOZXR3b3JrIG9uIHRoZSBkb2NrCk5ldHdvcmsgc3BlZWQgYWx3YXlzIHNob3duCk5ldmVyCk5ldyBub3RlCk5ldyBub3RpZmljYXRpb25zIGRyb3AgZG93biBmcm9tIHRoZSBpc2xhbmQKTmV3IG5vdGlmaWNhdGlvbnMgZnJvbSB5b3VyIGFwcHMgc2hvdyB1cCBoZXJlCk5ldyB3YWxscGFwZXIgZXZlcnkgZGF5Ck5leHQgdG8gdGhlIG9yaWdpbmFsLCB3aGljaCBpcyB1bmNoYW5nZWQKTmV4dDoge30KTmlnaHQgbGlnaHQKTmlnaHQgbGlnaHQgY2FuJ3QgYmUgY2hhbmdlZCBvbiB0aGlzIFdpbmRvd3MgYnVpbGQKTm8gQUkgYXBwcyBmb3VuZCBvbiB0aGlzIFBDLgpObyBXaS1GaSBhZGFwdGVyCk5vIGFwcCBpcyBwbGF5aW5nIHNvdW5kCk5vIGFwcCBtYXRjaGVzCk5vIGx5cmljcyBmb3IgdGhpcyB0cmFjawpObyBtYXRjaGVzCk5vIG1vcmUgZml0Ck5vIG5ldHdvcmtzIGZvdW5kCk5vIG91dHB1dCBkZXZpY2UKTm8gcGFpcmVkIGRldmljZXMKTm8gcGxhY2UgYnkgdGhhdCBuYW1lCk5vIHNjcmVlbnNob3QKTm8gc291bmQgZGV2aWNlCk5vIHdpcmVsZXNzIGRpc3BsYXlzIGZvdW5kCk5vbmUuIFVzZSB0aGUgYmVsbC1vZmYgYnV0dG9uIG9uIGEgbm90aWZpY2F0aW9uIHRvIG11dGUgaXRzIGFwcC4KTm9uZS4gVXNlIHRoZSBidXR0b24gb24gYSBjbGlwYm9hcmQgaXRlbSB0byBza2lwIGl0cyBhcHAuCk5vcm1hbApOb3QgYWRqdXN0YWJsZSBvbiB0aGlzIHNjcmVlbgpOb3QgYWxsIGNvbnZlcnRlZApOb3QgYXZhaWxhYmxlCk5vdCBjb25uZWN0ZWQKTm90IGNvbnZlcnRlZApOb3QgY29udmVydGVkOiB7fQpOb3QgY29udmVydGVkOiB7fSBhbmQge30gbW9yZQpOb3QgcmVhZCB5ZXQKTm90IHNldCB1cApOb3Qgc3VwcG9ydGVkIG9uIHRoaXMgV2luZG93cyBidWlsZApOb3QgdGhlcmUgbm93Ck5vdGNoCk5vdGVzCk5vdGhpbmcgY2FtZSBvdXQgb2YgdGhhdCBmaWxlCk5vdGhpbmcgY29waWVkIHlldApOb3RoaW5nIGNvdW50ZWQgaGVyZSB5ZXQKTm90aGluZyBvbiB0aGlzIGRheQpOb3RoaW5nIHBsYXlpbmcKTm90aGluZyB0byBkbwpOb3RpZmljYXRpb24gYWNjZXNzIGlzIG9mZgpOb3RpZmljYXRpb25zCk5vdGlmaWNhdGlvbnMgYXJlbid0IHNldCB1cDoge30uIFlvdSBjYW4gZG8gaXQgbGF0ZXIgaW4gdGhlIE5vdGlmaWNhdGlvbnMgdGFiLgpOb3RpZmljYXRpb25zIGNvdWxkbid0IGJlIHNldCB1cDoge30KTm90aWZpY2F0aW9ucyBpbiB0aGUgaXNsYW5kCk5vdGlmaWNhdGlvbnMgbmVlZCB5b3VyIHBlcm1pc3Npb24KTm90aWZpY2F0aW9uczogbm90IHNldCB1cCB5ZXQ6IHNlZSB0aGUgTm90aWZpY2F0aW9ucyB0YWIKTm90aWZpY2F0aW9uczogc2V0IHVwCk9jZWFuCk9mIHRoZSB3b3JkcyBpbiB0aGUgaXNsYW5kLCB0aGUgZG9jayBhbmQgU2V0dGluZ3MKT2ZmCk9mZjogbm90aGluZyBpcyBjb3VudGVkLiBJdCBuZXZlciBsZWF2ZXMgeW91ciBQQy4KT2ZmOiB0aGUgV2luZG93cyBrZXkgc3RpbGwgb3BlbnMgU3RhcnQKT2ZmaWNlIGNvdWxkbid0IGJlIHN0YXJ0ZWQKT2ZmaWNlIGNvdWxkbid0IGNvbnZlcnQgdGhhdCBmaWxlCk9mZmljZSB0b29rIHRvbyBsb25nCk9uCk9uIEdpdEh1YiwgZXZlcnkgMTAgbWludXRlczsgdGhleSBhcmUgaW5zdGFsbGVkIHdoZW4geW91IHNheSBzbwpPbiB0aGUgY2xvc2VkIGlzbGFuZCwgYmV0d2VlbiB0aGUgY292ZXIgYW5kIHRoZSBiYXJzCk9uIHRoZSBpc2xhbmQsIDEwIG1pbnV0ZXMgYmVmb3JlIGVhY2ggb25lIHN0YXJ0cwpPbiB0aGUgbGVmdCwgdW5kZXIg4oCcU2V0dGluZ3MgZm9yIG15IGNhbGVuZGFyc+KAnSwgcGljayBhIGNhbGVuZGFyLgpPbmUgbW9tZW50Ck9ubHkgaWNvbnMgb24gdGhlIGJ1dHRvbnMKT25seSByZWFkOiBQaXhlbFBlcmNoIG5ldmVyIGNoYW5nZXMgeW91ciBjYWxlbmRhci4KT25seSB0aGF0IHNjcmVlbidzCk9wYWNpdHkKT3BlbgpPcGVuIEdvb2dsZSBDYWxlbmRhcidzIHNldHRpbmdzIHdpdGggdGhlIGJ1dHRvbiBiZWxvdy4KT3BlbiBPdXRsb29rJ3Mgc2hhcmVkIGNhbGVuZGFyIHNldHRpbmdzIHdpdGggdGhlIGJ1dHRvbiBiZWxvdy4KT3BlbiBQaXhlbFBlcmNoIHdoZW4geW91IHNpZ24gaW4KT3BlbiBUb2RvaXN0J3MgaW50ZWdyYXRpb24gc2V0dGluZ3Mgd2l0aCB0aGUgYnV0dG9uIGJlbG93LgpPcGVuIGFmdGVyIGhvdmVyaW5nCk9wZW4gY29uZmlnIGZpbGUKT3BlbiBjb3JuZXJzCk9wZW4gZGF0YSBmb2xkZXIKT3BlbiBoZWlnaHQKT3BlbiBuZXR3b3JrCk9wZW4gd2lkdGgKT3BlbiB7fQpPcGVucyBXaW5kb3dzJyBzZWFyY2gKT3BlbnMgdGhlIFNlYXJjaCB0YWIgZnJvbSBhbnkgYXBwCk9yIGNvcHkgYSB3ZWJzaXRlJ3MgbGluayBvciBhIHByb2dyYW0ncyBwYXRoLCB0aGVuIHByZXNzIFBhc3RlIGxpbmsuCk92ZXIgbWF4aW1pc2VkIHdpbmRvd3MKUEMgc2NyZWVuIG9ubHkKUGFpcmVkClBhcnRseSBjbG91ZHkKUGFzdGUgbGluawpQYXN0ZSBvbiBjbGljawpQYXVzZSBub3RjaApQYXVzZWQKUGVybWlzc2lvbiB3YXNuJ3QgZ2l2ZW4KUGhvdG9zClBpY2sgYW4gYXJlYSBvciBhIHdpbmRvdywgZnJvbSBhbnkgYXBwClBpbiB0byB0YXNrYmFyClBpbm5lZApQaW5uZWQgaXRlbXMgYXJlIGFsd2F5cyBrZXB0ClBpeGVsUGVyY2ggU2V0dGluZ3MKUGl4ZWxQZXJjaCBTZXR1cApQaXhlbFBlcmNoIGlzIHJlbW92ZWQKUGl4ZWxQZXJjaCBpcyBydW5uaW5nClBpeGVsUGVyY2ggaXMgc3RpbGwgaW4gdXNlOiB7fQpQaXhlbFBlcmNoIGlzIHN0aWxsIHJ1bm5pbmcgYW5kIGNvdWxkbid0IGJlIGNsb3NlZDoge30KUGl4ZWxQZXJjaCBpc24ndCBpbiB0aGF0IGZvbGRlciBhbnkgbW9yZQpQaXhlbFBlcmNoIG5lZWRzIFdpbmRvd3MgMTEuClBpeGVsUGVyY2gncyBjb250cm9scyBvbiB0aGUgaXNsYW5kLCBvciBXaW5kb3dzJyBxdWljayBzZXR0aW5ncwpQaXhlbFBlcmNoJ3Mgb3duIGRvY2sKUGxheWVyIHRvIGZvbGxvdwpQb3AgdXAgd2hlbiBXaW5kb3dzJyBiYW5uZXJzIGFyZSBvZmYKUG9wdXAgdGltZQpQb3B1cHMKUG93ZXIgYW5kIGJhdHRlcnkKUHJlc3MgRW50ZXIgdG8gc2F2ZQpQcmV2aWV3IGZpbGVzIHdpdGggU3BhY2UKUHJpbnRlcnMgYW5kIHNjYW5uZXJzClByaXZhY3kgYW5kIHNlY3VyaXR5ClByb2plY3QKUHJvamVjdCBwYWdlClB1c2ggdGhlIHBvaW50ZXIgYWdhaW5zdCB0aGUgZWRnZSB0byBicmluZyB0aGUgZG9jayBiYWNrClF1aWNrClF1aWNrIENvbnRyb2xzClF1aWNrIHNldHRpbmdzClF1aWNrIHNldHRpbmdzIGJ1dHRvbgpRdWl0ClJBTQpSYWluClJlYWR5IHRvIHBhc3RlOyBlYWNoIG9uZSBpcyBzYXZlZCBpbiB5b3VyIFNjcmVlbnNob3RzIGZvbGRlciB0b28KUmVjZW50ClJlY292ZXJ5ClJlbWluZGVyClJlbW90ZSBEZXNrdG9wClJlbW92ZQpSZW1vdmUgUGl4ZWxQZXJjaApSZW1vdmUgUGl4ZWxQZXJjaCBmcm9tIHRoaXMgUEM/ClJlbW92aW5nLiBXaW5kb3dzIG1heSBhc2sgZm9yIHlvdXIgcGVybWlzc2lvbuKApgpSZXNldCBwb3NpdGlvbgpSZXN0IHRoZSBwb2ludGVyIG9uIHRoZSBpc2xhbmQgYXQgdGhlIHRvcCBvZiB0aGUgc2NyZWVuIHRvIG9wZW4gaXQuIEl0IHN0YXJ0cyB3aXRoIFdpbmRvd3M7IHRoYXQgYW5kIGV2ZXJ5dGhpbmcgZWxzZSBpcyBpbiBpdHMgU2V0dGluZ3MuClJlc3RhcnQKUmlnaHQKUm9zZQpTYW1lIGFzIFdpbmRvd3MKU2F2ZWQgYXMge30KU2F2ZWQganVzdCBub3cKU2F2ZWQge30gYWdvClNheSBZZXMgd2hlbiBXaW5kb3dzIGFza3MKU2NyZWVuClNjcmVlbiB0aW1lClNjcmVlbiB7fQpTY3JlZW5zClNjcmVlbnNob3QKU2NyZWVuc2hvdCBrZXkKU2NyZWVuc2hvdCB0YWtlbgpTY3JvbGwgb3ZlciB0aGUgZG9jayB0byB0dXJuIHRoZSB2b2x1bWUKU2VhcmNoClNlYXJjaCBrZXkKU2VhcmNoIG9uIHRoZSBkb2NrClNlYXJjaCB0aGUgd2ViIGZvciDigJx7feKAnQpTZWNvbmQgc2NyZWVuIG9ubHkKU2VjdXJlZApTZXQgdXAKU2V0dGluZyB1cApTZXR0aW5ncwpTZXR0aW5ncyBhbmQgY2xpcGJvYXJkIGhpc3RvcnkgbGl2ZSBoZXJlClNldHRpbmdzIGVycm9yClNoYXBlClNob3cgV2luZG93cyB0YXNrYmFyClNob3cgV2luZG93cycgdGFza2JhcgpTaG93IGRlc2t0b3AKU2hvdyBoaWRkZW4gaWNvbnMKU2hvdyBpdApTaG93IG5vdGNoClNob3cgbm90aWZpY2F0aW9ucwpTaG93IHRyYXkgaWNvbgpTaG93ZXJzClNob3duIHdoZW4geW91IGhhdmUgbW9yZSB0aGFuIG9uZTsgYSBjbGljayBzd2l0Y2hlcwpTaG93cyB3aGVuIGl0J3MgbXV0ZWQgb3IgaW4gdXNlOyBhIGNsaWNrIG9wZW5zIGl0cyBzZXR0aW5ncwpTaHJpbmsgdG8gYSB0aGluIGxpbmUgc28gaXQgbmV2ZXIgY292ZXJzIHRhYnMKU2lkZQpTaWduLWluIG9wdGlvbnMKU2l6ZQpTbm93ClNvbGlkIHdoZW4gY2xvc2VkClNvbWUgZmlsZXMgYXJlIHN0aWxsIGluIHVzZToge30KU29uZyB0aXRsZSBvbiB0aGUgY2xvc2VkIGlzbGFuZApTb3VuZApTb3VuZCBvbiB0aGUgZG9jawpTb3VuZCBvdXRwdXQKU3BhY2UKU3BhY2UgYmV0d2VlbiBhbiBpc2xhbmQgZG9jayBhbmQgdGhlIHNjcmVlbiBlZGdlClNwZWFrZXJzClN0YXJ0ClN0YXJ0IGJ1dHRvbgpTdGFydCBvbiB0aGUgZG9jawpTdGFydCBzZXR0aW5ncwpTdGFydCB3aXRoIFdpbmRvd3MKU3RhcnR1cCBhcHBzClN0YXJ0dXAsIHVwZGF0ZXMgYW5kIHdoZXJlIHRoZSBpc2xhbmQgc2hvd3MKU3RpY2t5IGtleXMKU3RpY2t5IGtleXMgYXJlbid0IGF2YWlsYWJsZQpTdG9wcGVkOyB0aGUgcmVzdCB3YXNuJ3QgY29udmVydGVkClN0b3JhZ2UKU3Vuc2V0ClN1cHBvcnQgUGl4ZWxQZXJjaApTeW5jZWQgbHlyaWNzClRhYnMKVGFzayBNYW5hZ2VyClRhc2sgTWFuYWdlciBvcmRlcgpUYXNrIE1hbmFnZXIgcm93cwpUYXNrYmFyClRhc2tiYXIgc2V0dGluZ3MKVGFza3MKVGVtcGVyYXR1cmUKVGV4dApUZXh0IHNpemUKVGhhdCBQREYgY2FuJ3QgYmUgcmVhZApUaGF0IGNhbGVuZGFyIGlzIGhlcmUgYWxyZWFkeS4KVGhhdCBkZXZpY2UgY2FuIG9ubHkgYmUgY29ubmVjdGVkIGZyb20gV2luZG93cycgQmx1ZXRvb3RoIHNldHRpbmdzClRoYXQgZGlkbid0IHdvcmsKVGhhdCBmaWxlIGNhbid0IGJlIHJlYWQKVGhhdCBmaWxlIGhhcyBhIHBhc3N3b3JkClRoYXQgZmlsZSBoYXMgbm8gbmFtZQpUaGF0IGZvbGRlciBjYW4ndCBiZSB3cml0dGVuIHRvClRoYXQgaXNuJ3QgYSBjYWxlbmRhciBsaW5rOiBjb3B5IHRoZSBsaW5rIGZpcnN0LCB0aGVuIHByZXNzIFBhc3RlIGxpbmsuClRoYXQga2luZCBvZiBmaWxlIGNhbid0IGJlIGNvbnZlcnRlZApUaGF0IGxpbmsgZ2l2ZXMgYSB3ZWIgcGFnZSwgbm90IGEgY2FsZW5kYXI6IGNvcHkgdGhlIHNlY3JldCAoaUNhbCkgYWRkcmVzcy4KVGhhdCBwaWN0dXJlIGNvdWxkbid0IGJlIHdyaXR0ZW4KVGhhdCB0aW1lIGlzIG92ZXIKVGhlIEFJIHRhYiBpcyBmdWxsOiBoaWRlIG9uZSB0byBhZGQgYW5vdGhlci4KVGhlIFdpbmRvd3MgbG9nbyBpbiB5b3VyIGFjY2VudCBjb2xvdXIsIG9yIGluIFdpbmRvd3MnIGJsdWUKVGhlIGNsaXBib2FyZCBoYXMgbm8gbGluayBvciBwcm9ncmFtIHBhdGguClRoZSBjbG9zZWQgaXNsYW5kIHN0YXlzIGEgdGhpbiBsaW5lOyBob3ZlciBpdCB0byBzZWUgdGhlIG11c2ljClRoZSBkb2NrIHNpdHMgaW4gdGhlIG1pZGRsZSBvZiB0aGlzIGVkZ2UKVGhlIGxhc3Qgb25lcyBzaG93IGhlcmUKVGhlIGxpbmsgZGlkbid0IGFuc3dlcjogY2hlY2sgdGhlIGludGVybmV0IGNvbm5lY3Rpb24sIG9yIGNvcHkgaXQgYWdhaW4uClRoZSBub3RjaCBhbHJlYWR5IHNob3dzIHRoZSB0aW1lIHdoZW4gbm90aGluZyBpcyBwbGF5aW5nClRoZSBvbmUgcGxheWluZwpUaGUgcGljdHVyZSBzZXJ2aWNlIGRpZG4ndCBhbnN3ZXIKVGhlIHNoZWxmIGlzIGZ1bGwKVGhlIHVwZGF0ZSBjb3VsZG4ndCBiZSBwdXQgaW4gcGxhY2UuIE5vdGhpbmcgaGFzIGNoYW5nZWQuClRoZSB1cGRhdGUgaXMgYmVpbmcgZmV0Y2hlZCBhZ2FpbgpUaGUgd2VhdGhlciBzZXJ2aWNlIGRpZG4ndCBhbnN3ZXIKVGhlIHdpbmRvdyBjb3VsZG4ndCBiZSBvcGVuZWQuClRoZWlyIGNvcGllcyBzdGF5IG91dCBvZiB0aGUgaGlzdG9yeQpUaGVtZQpUaGVtZSwgc2hhcGUgYW5kIHNpemUgb2YgdGhlIGlzbGFuZApUaGVtZXMKVGhlbWVzIHdpdGhvdXQgYW4gYWNjZW50IG9mIHRoZWlyIG93biB1c2UgaXQsIGFuZCBmb2xsb3cgd2hlbiBpdCBjaGFuZ2VzClRoZW4gZ28gdG8gYW5vdGhlciBmb2xkZXIgb3IgYXBwIGFuZCBkcmFnIHRoZW0gb3V0IGFnYWluClRoZXJlIGlzIG5vIHJvb20gZm9yIHRoZSBwaWN0dXJlcwpUaGVyZSBpcyBubyByb29tIHRvIHdvcmsgaW4KVGhlcmUgaXMgbm8gdXBkYXRlClRoZXJlIGlzIG5vIHdhbGxwYXBlciBvZiB5b3VyIG93biB0byBnbyBiYWNrIHRvClRoZXNlIG5ldmVyIHBvcCB1cApUaGluIGxpbmUKVGhpbiBsaW5lIHRoaWNrbmVzcwpUaGluIGxpbmUgd2hpbGUgbXVzaWMgcGxheXMKVGhpcyBmaWxlIGNhbid0IGJlIG1hZGUgaW50byB0aGF0IGZvcm1hdApUaGlzIGZpbGUgY2FuJ3QgYmUgcmVhZDoge30KVGhpcyBmaWxlIGNvdWxkbid0IGJlIGNvbnZlcnRlZApUaGlzIGZpbGUgaXNuJ3Qgd2hvbGUgKHt9IG5hbWVzKQpUaGlzIGlzIFBpeGVsUGVyY2gge30KVGhpcyBpcyB0aGUgbmV3ZXN0ClRoaXMgbmVlZHMgTWljcm9zb2Z0IE9mZmljZSBvciBMaWJyZU9mZmljZQpUaHVuZGVyc3Rvcm0KVGltZSdzIHVwClRpbWVyClRvIGRyYWcgb3V0IGFnYWluIGFueXdoZXJlClRvIHt9ICDCtyAge30lClRvZGF5ClRvZGF5IHt9IHRvIHt9ClRvZGF5J3MKVG9kbwpUb21vcnJvdwpUb29scwpUb3AKVG91Y2hwYWQKVG93biBvciBjaXR5ClRyYXkgaWNvbnMKVHJvdWJsZXNob290ClRyeSBhZ2FpbgpUcnkgYW5vdGhlciB3b3JkLCBvciBhbm90aGVyIHRhYgpUdXJuIGF1dG8taGlkZSBvZmYKVHVybiBhdXRvLWhpZGUgb24KVHVybiBvZmYgYW4gYXBwJ3MgYmFubmVycyBpbiBXaW5kb3dzIHRvIHNlZSBpdCBvbmx5IGhlcmUKVHVybiBvbiBsb2NhdGlvbiBmb3IgZGVza3RvcCBhcHBzIHRvIHNlZSBuZXR3b3JrcwpUdXJuIG9uIHRoZSBjb2xvciBmaWx0ZXIgc2hvcnRjdXQgaW4gU2V0dGluZ3Mgb25jZQpUeXBlIHlvdXIgdG93biB0byBzZWUgaXQgaGVyZQpUeXBpbmcKVW5kZXIgdGhlIHJlY29yZDogdGhlIGFwcHMnIGljb25zLCB3aXRob3V0IHRoZWlyIG5hbWVzClVuZGVyIOKAnFB1Ymxpc2ggYSBjYWxlbmRhcuKAnSwgcGljayBhIGNhbGVuZGFyIGFuZCDigJxDYW4gdmlldyBhbGwgZGV0YWlsc+KAnSwgdGhlbiBQdWJsaXNoLgpVbmtub3duIHRpdGxlClVucGluIGZyb20gdGFza2JhcgpVbnJlYWQgYmFkZ2VzClVudGlsIHt9ClVudGl0bGVkIHdpbmRvdwpVcCB0byA4IGNhbGVuZGFycyBjYW4gYmUgZm9sbG93ZWQuClVwZGF0ZQpVcGRhdGUgcmVhZHkKVXBkYXRlZApVcGRhdGVzClVwZGF0ZXMgYXJlIG9mZiBmb3IgdGhpcyBjdXN0b20gYnVpbGQKVXBkYXRlcyBjb21lIGZyb20gdGhlIE1pY3Jvc29mdCBTdG9yZQpVc2UgUGl4ZWxQZXJjaCdzIHRhc2tiYXIKVlBOClZlcnNpb24ge30KVmlvbGV0ClZvaWNlIGFjY2VzcwpWb2x1bWUKVm9sdW1lIG1peGVyClZvbHVtZSBwZXIgYXBwClZvbHVtZSB3aXRoIHRoZSB3aGVlbApWb2x1bWUsIFdpLUZpIGFuZCBtb3JlIGluIG9uZSBjbGljawpXYWl0IGZvciB0aGlzIG9uZSBmaXJzdApXYWxscGFwZXIKV2FsbHBhcGVycwpXZWF0aGVyCldlYnNpdGUKV2hhdCBkcm9wcyBkb3duIGZyb20gdGhlIGlzbGFuZApXaGF0IHRoZSBjbG9zZWQgaXNsYW5kIHNob3dzCldoYXQgeW91IGNvcHksIGtlcHQgZm9yIGxhdGVyCldoYXRldmVyIHlvdSBzdGFydCBzaG93cyB1cCBoZXJlCldoZW4gYSBuZXR3b3JrIGNvbm5lY3RzIG9yIGRpc2Nvbm5lY3RzCldoZW4gbm90aGluZyBpcyBwbGF5aW5nCldoZW4gc2V2ZXJhbCBhcHBzIGhhdmUgbXVzaWMsIHRoZSBpc2xhbmQgc2hvd3MgdGhpcyBvbmUKV2hlcmUgUGl4ZWxQZXJjaCBnb2VzCldoZXJlIHRoaW5ncyBhcmUga2VwdCwgYW5kIHRoZSB2ZXJzaW9uCldoaWNoIGFzc2lzdGFudHMgdGhlIEFJIHRhYiBzaG93cwpXaGljaCBtb25pdG9yIHNob3dzIHRoZSBpc2xhbmQKV2hpY2ggdGFicyB0aGUgb3BlbiBpc2xhbmQgaGFzLCBhbmQgdGhlaXIga2V5cwpXaGlsZSBzb21ldGhpbmcgcGxheXMKV2ktRmkKV2ktRmkgaXMgb2ZmCldpLUZpIG9yIGNhYmxlOyBhIGNsaWNrIHNob3dzIGhvdyBmYXN0IGl0IGlzCldpZGVyIHdoaWxlIG11c2ljIHBsYXlzLCB3aXRoIHRoZSB0aXRsZSBhbmQgYXJ0aXN0IGJlc2lkZSB0aGUgY292ZXIKV2lkZ2V0cwpXaW5kb3dzCldpbmRvd3MgU2VjdXJpdHkKV2luZG93cyBVcGRhdGUKV2luZG93cyBhY2NlbnQgY29sb3VyCldpbmRvd3MgYXNrcyBmb3IgeW91ciBwZXJtaXNzaW9uIG9uY2UKV2luZG93cyBhc2tzIG9uY2U7IFBpeGVsUGVyY2ggdGhlbiByZXN0YXJ0cwpXaW5kb3dzIGJlaGluZCBkb24ndCBzaG93IHRocm91Z2g7IG11c2ljIGNvbG91cnMgc3RpbGwgZG8KV2luZG93cyBibHVlCldpbmRvd3MgY2FuJ3QgcmVhZCB0aGF0IHBpY3R1cmUKV2luZG93cyBjb3VsZG4ndCBqb2luIHt9CldpbmRvd3MgY291bGRuJ3QgbGlzdCBXaS1GaSBuZXR3b3JrcwpXaW5kb3dzIGNvdWxkbid0IHN3aXRjaCB0aGUgZGlzcGxheSBtb2RlCldpbmRvd3MgZGlkbid0IGFsbG93IGl0IGp1c3Qgbm93CldpbmRvd3MgZGlkbid0IGNoYW5nZSB0aGUgbW9iaWxlIGhvdHNwb3QKV2luZG93cyBkaWRuJ3QgdGFrZSB0aGUgY2VydGlmaWNhdGUKV2luZG93cyBkaWRuJ3QgdGFrZSB0aGUgcGljdHVyZQpXaW5kb3dzIGRpZG4ndCB0dXJuIHt9IG9uCldpbmRvd3MgZ28gdW5kZXIgdGhlIGRvY2sKV2luZG93cyBoYXMgbm8gc3VwcG9ydCBmb3IgdGhpcyBmaWxlJ3MgZm9ybWF0CldpbmRvd3MgaGFzbid0IGZvdW5kIHlvdXIgQmx1ZXRvb3RoIGRldmljZXMuIElmIGl0cyBvd24gQmx1ZXRvb3RoIHBhZ2Uga2VlcHMgc2VhcmNoaW5nIHRvbywgV2luZG93cyBjYW4gbG9vayBmb3IgdGhlIHByb2JsZW0uCldpbmRvd3Mga2VwdCB7fSBvbgpXaW5kb3dzIG5vdGlmaWNhdGlvbnMgaW4gdGhlIGlzbGFuZApXaW5kb3dzIHJlZnVzZWQgdGhlIGNoYW5nZQpXaW5kb3dzIHJlZnVzZWQgdGhlIGNoYW5nZSAoe30pCldpbmRvd3MnIGZvbGRlciB3YXNuJ3QgZm91bmQKV2luZG93cycgcGljdHVyZSBzdXBwb3J0IGlzIG1pc3NpbmcKV2luZG93cycgc2VhcmNoIGlzbid0IHJ1bm5pbmcsIHNvIGZpbGVzIGFyZSBsZWZ0IG91dApXaXJlZApXaXRoIEF1dG8taGlkZSBvZmY6IG1heGltaXNlZCB3aW5kb3dzIGZpbGwgdGhlIHNjcmVlbgpXaXRoIEF1dG8taGlkZSBvbgpXaXRoIG1vcmUgdGhhbiBvbmUgc2NyZWVuCldpdGhvdXQgaXQsIHJpZ2h0LWNsaWNrIHRoZSBpc2xhbmQgZm9yIFNldHRpbmdzIGFuZCBRdWl0CldpdGhvdXQgaXQsIHRoZSBzdHJpcCBsaWdodHMgdXAgb25seSB1bmRlciB0aGUgcG9pbnRlcgpXb3JraW5nIG9uIGl04oCmCldyaXRlIHNvbWV0aGluZyBkb3du4oCmCld7fQpZZXN0ZXJkYXkKWW91J3JlIGFsbCBjYXVnaHQgdXAKWW91ciBjYWxlbmRhcnMKWW91ciBpbmZvCllvdXIge30gbWludXRlIHRpbWVyCllvdXJzCmFkbWluCm1pbgpub3Qgb24gdGhpcyBQQyB5ZXQKbm93CnBlcm1pc3Npb24gd2Fzbid0IGdpdmVuCnRoZXJlIGlzIG5vIGFwcCB0byB1cGRhdGUKdW5kZXIgMSBtaW4Ke30gUERGcwp7fSBhIGRheQp7fSBieXRlcwp7fSBkYXlzIGFnbwp7fSBkb2N1bWVudHMKe30gZG9uZQp7fSBldmVudHMKe30gZmlsZXMgc2F2ZWQKe30gZnJlZQp7fSBoCnt9IGgge30gbWluCnt9IGlzIG91dCBvZiByYW5nZQp7fSBpcyByZWFkeQp7fSBpcyB0YWtlbiBieSBhbm90aGVyIGFwcC4gUGljayBvdGhlciBrZXlzIGluIFNldHRpbmdzLCBUYWJzLgp7fSBtaW4Ke30gbW9yZSwgc2Nyb2xsIGhlcmUKe30gb24gdGhlIHNoZWxmCnt9IHBpY3R1cmVzCnt9IHByZXNlbnRhdGlvbnMKe30gc291bmQgZmlsZXMKe30gc3ByZWFkc2hlZXRzCnt9IHZpZGVvcwp7fSDigJQge30gd2luZG93cwp7fSwgZmVlbHMgbGlrZSB7fQp7fTogb3BlbiB0aGUgaXNsYW5kIGFuZCBjbGljayBVcGRhdGUKe31kCnt9aAp7fW0K
++{} background
++{} more
+0 min
+1 event
+7 days
+A note before events
+A thin strip at the end of the dock
+AI
+AI apps on this PC, a website, or any program
+About this PC
+Accent colour
+Accessibility
+Activation
+Add a reminder, e.g. Meeting 15:30
+Add a task, e.g. Pay rent friday
+Add a time, like 6pm or tomorrow
+Add your own
+Airplane mode
+All
+All apps
+All day
+Allow it in Windows Settings › Privacy & security › Notifications
+Alt+Space
+Always
+Animation speed
+Anime
+App
+Appearance
+Apps listed in the Task Manager tab
+Apps not kept
+Apps on each screen
+Apps show up here once they play something.
+Apps, Windows settings and your files, by name
+Area
+Assistants
+Auto
+Auto-hide
+Automatic
+Background
+Battery opens
+Behaviour
+Black
+Bluetooth
+Bluetooth and devices
+Bluetooth devices
+Bluetooth devices disconnecting
+Bluetooth is off
+Bottom
+Brightness
+Brightness can't be changed on this screen
+Built-in screen
+Busy
+CPU
+Calendar
+Calm
+Camera
+Can't be read
+Cancel
+Caps Lock
+Cast
+Change
+Changing…
+Check for updates
+Checking the link…
+Choose files
+City
+Clear
+Clear all
+Clear all?
+Clear sky
+Clear unpinned?
+Clear?
+Click one to show or hide it in the AI tab
+Click to add
+Clicking an item also pastes it where you were typing
+Clipboard
+Clipboard history
+Clipboard history, screenshots and wallpapers
+Clipboard settings
+Clock
+Clock on the dock
+Clock while music plays
+Close
+Close after leaving
+Close all windows
+Close window
+Closed corners
+Closed height
+Closed width
+Closing…
+Cloudy
+Color filters
+Colors
+Colours of the island
+Connect
+Connected
+Connected, secured
+Convert
+Convert files
+Converted
+Copied, and kept in the Tools tab
+Copy
+Copy screenshots
+Copy text, links, pictures or files and they show up here
+Copy the ICS link, then press Paste link.
+Copy the link, then press Paste link.
+Copy “Secret address in iCal format”, then press Paste link.
+Couldn't be opened
+Couldn't keep a copy of your own wallpaper, so nothing was changed
+Couldn't save the picture
+Couldn't save the picture: {}
+Counts an app's new notifications on its icon
+Ctrl+Print Screen
+Ctrl+Shift+S
+Ctrl+Space
+DISK
+Daily
+Data & about
+Data folder
+Data usage
+Date and time
+Default apps
+Delete it?
+Delete settings and history too
+Desktop PCs only
+Disconnect
+Disconnected
+Display
+Down and up beside the icon, every second
+Drag all
+Drag over an area, or click a window  ·  Enter takes everything  ·  Esc
+Drag the closed island to move it; the button puts it back at the top centre
+Drive {}
+Drives
+Drizzle
+Drop files here
+Drop pictures, videos or documents here
+Duplicate
+Dynamic Island and dock
+Empty pill
+End
+End task
+Energy saver
+Enter opens  ·  Ctrl+Enter shows the folder  ·  Esc closes
+Events from the calendars you use
+Every screen
+Extend
+Fetched from LRCLIB using only the song title and artist
+File shelf
+Files
+Find an app
+Find “Calendar Subscription URL” (or a project's “Project calendar feed”).
+Fit
+Fitted to its apps, or along the whole edge like Windows' taskbar
+Floating
+Floating shape only
+Fog
+Folder
+Folder with 1 item
+Folder with 10,000 items or more
+Folder with {} items
+Follow mouse
+Fonts
+For the weather in the Widgets tab
+Force end
+Forest
+Found 1 event in {} ✓
+Found {} events in {} ✓
+Frequent
+From the section you switch "Daily" on for in the Wallpapers tab
+Full over maximised windows
+Full width
+GPU
+Game Mode
+Games and videos get the whole screen
+Gap from edge
+Gap from top
+General
+Get LibreOffice
+Getting today's pictures…
+Ghibli
+GitHub couldn't be asked
+Glass
+Google Calendar, Outlook or Todoist, by their secret link
+Graphite
+Hang from the edge like the notch, or float above it
+Hanging
+Hanging joins the top edge like a laptop notch
+Heavy rain
+Hidden
+Hidden (password). Click to copy it again.
+Hidden on screen and encrypted for your Windows account
+Hide in fullscreen
+Hide the dock
+Hides Windows' taskbar while on. Right-click the dock for Show Windows taskbar.
+Hold it down and drag
+How fast the dock moves
+How large the app icons are
+How long the pointer rests before it opens
+How long volume, caps lock… popups stay
+How quickly the island opens and closes
+How thick the dock is
+How thick the line is over maximised windows
+Icon size
+Icon zoom
+Icons grow under the pointer
+Images
+In Explorer and on the desktop; arrow keys go on, Space or Esc closes
+In {} days
+Install
+Install and restart
+Install update
+Installed apps
+Installing. Windows asks for your permission for notifications…
+Installing…
+Into Word it needs Office or LibreOffice
+Into another format
+Island
+Island in the music's colour
+Island position
+It couldn't be put in that folder: {}
+It couldn't be saved
+It couldn't be started: {}
+It is in the AI tab already.
+It is in {}
+It starts with Windows, for this account only.
+It stays on your PC. Off in Settings, Tabs.
+Items to keep
+Its level; a click opens the volume, the wheel over it turns it
+Its settings and history are gone too.
+Its settings are kept for the next time.
+Keep on the shelf
+Keep password copies
+Keep pill
+Keep room for the island
+Keep what you copy
+Kept in the Tools tab
+Keyboard language
+Language
+Language and region
+Last: {}
+Last: {} · {}
+Left
+Length
+LibreOffice couldn't convert that file
+LibreOffice isn't there any more
+LibreOffice took too long
+Light
+Line on Show desktop
+Links
+Live captions
+Loading controls…
+Location
+Lock screen
+Look for updates
+Looking for apps on this PC…
+Looking outside…
+Looking…
+Looking… Windows may ask for your location first
+Lower shows more of what is behind the island and the dock
+Lyrics and colours while something plays
+Magnifier
+Main screen
+Make it…
+Make them… (one PDF for all)
+Maximised and snapped windows stop below it
+Measuring…
+Memory
+Microphone
+Microphone in use
+Microphone is muted
+Microphone mute
+Microphone on the dock
+Minimal
+Mirror Windows notifications in the island
+Mobile hotspot
+Mobile hotspot isn't available on this connection
+Mono
+Mono audio
+More Bluetooth settings
+More Wi-Fi settings
+More accessibility settings
+More apps
+More display settings
+More files
+Mostly clear
+Mouse
+Move
+Multitasking
+Music
+Muted
+Muted apps
+NET
+Narrator
+Nature
+Nearby sharing
+Needs Office or LibreOffice (free)
+Needs a password: opening Windows' Wi-Fi list
+Network and internet
+Network on the dock
+Network speed always shown
+Never
+New note
+New notifications drop down from the island
+New notifications from your apps show up here
+New wallpaper every day
+Next to the original, which is unchanged
+Next: {}
+Night light
+Night light can't be changed on this Windows build
+No AI apps found on this PC.
+No Wi-Fi adapter
+No app is playing sound
+No app matches
+No lyrics for this track
+No matches
+No more fit
+No networks found
+No output device
+No paired devices
+No place by that name
+No screenshot
+No sound device
+No wireless displays found
+None. Use the bell-off button on a notification to mute its app.
+None. Use the button on a clipboard item to skip its app.
+Normal
+Not adjustable on this screen
+Not all converted
+Not available
+Not connected
+Not converted
+Not converted: {}
+Not converted: {} and {} more
+Not read yet
+Not set up
+Not supported on this Windows build
+Not there now
+Notch
+Notes
+Nothing came out of that file
+Nothing copied yet
+Nothing counted here yet
+Nothing on this day
+Nothing playing
+Nothing to do
+Notification access is off
+Notifications
+Notifications aren't set up: {}. You can do it later in the Notifications tab.
+Notifications couldn't be set up: {}
+Notifications in the island
+Notifications need your permission
+Notifications: not set up yet: see the Notifications tab
+Notifications: set up
+Ocean
+Of the words in the island, the dock and Settings
+Off
+Off: nothing is counted. It never leaves your PC.
+Off: the Windows key still opens Start
+Office couldn't be started
+Office couldn't convert that file
+Office took too long
+On
+On GitHub, every 10 minutes; they are installed when you say so
+On the closed island, between the cover and the bars
+On the island, 10 minutes before each one starts
+On the left, under “Settings for my calendars”, pick a calendar.
+One moment
+Only icons on the buttons
+Only read: PixelPerch never changes your calendar.
+Only that screen's
+Opacity
+Open
+Open Google Calendar's settings with the button below.
+Open Outlook's shared calendar settings with the button below.
+Open PixelPerch when you sign in
+Open Todoist's integration settings with the button below.
+Open after hovering
+Open config file
+Open corners
+Open data folder
+Open height
+Open network
+Open width
+Open {}
+Opens Windows' search
+Opens the Search tab from any app
+Or copy a website's link or a program's path, then press Paste link.
+Over maximised windows
+PC screen only
+Paired
+Partly cloudy
+Paste link
+Paste on click
+Pause notch
+Paused
+Permission wasn't given
+Photos
+Pick an area or a window, from any app
+Pin to taskbar
+Pinned
+Pinned items are always kept
+PixelPerch Settings
+PixelPerch Setup
+PixelPerch is removed
+PixelPerch is running
+PixelPerch is still in use: {}
+PixelPerch is still running and couldn't be closed: {}
+PixelPerch isn't in that folder any more
+PixelPerch needs Windows 11.
+PixelPerch's controls on the island, or Windows' quick settings
+PixelPerch's own dock
+Player to follow
+Pop up when Windows' banners are off
+Popup time
+Popups
+Power and battery
+Press Enter to save
+Preview files with Space
+Printers and scanners
+Privacy and security
+Project
+Project page
+Push the pointer against the edge to bring the dock back
+Quick
+Quick Controls
+Quick settings
+Quick settings button
+Quit
+RAM
+Rain
+Ready to paste; each one is saved in your Screenshots folder too
+Recent
+Recovery
+Reminder
+Remote Desktop
+Remove
+Remove PixelPerch
+Remove PixelPerch from this PC?
+Removing. Windows may ask for your permission…
+Reset position
+Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.
+Restart
+Right
+Rose
+Same as Windows
+Saved as {}
+Saved just now
+Saved {} ago
+Say Yes when Windows asks
+Screen
+Screen time
+Screen {}
+Screens
+Screenshot
+Screenshot key
+Screenshot taken
+Scroll over the dock to turn the volume
+Search
+Search key
+Search on the dock
+Search the web for “{}”
+Second screen only
+Secured
+Set up
+Setting up
+Settings
+Settings and clipboard history live here
+Settings error
+Shape
+Show Windows taskbar
+Show Windows' taskbar
+Show desktop
+Show hidden icons
+Show it
+Show notch
+Show notifications
+Show tray icon
+Showers
+Shown when you have more than one; a click switches
+Shows when it's muted or in use; a click opens its settings
+Shrink to a thin line so it never covers tabs
+Side
+Sign-in options
+Size
+Snow
+Solid when closed
+Some files are still in use: {}
+Song title on the closed island
+Sound
+Sound on the dock
+Sound output
+Space
+Space between an island dock and the screen edge
+Speakers
+Start
+Start button
+Start on the dock
+Start settings
+Start with Windows
+Startup apps
+Startup, updates and where the island shows
+Sticky keys
+Sticky keys aren't available
+Stopped; the rest wasn't converted
+Storage
+Sunset
+Support PixelPerch
+Synced lyrics
+Tabs
+Task Manager
+Task Manager order
+Task Manager rows
+Taskbar
+Taskbar settings
+Tasks
+Temperature
+Text
+Text size
+That PDF can't be read
+That calendar is here already.
+That device can only be connected from Windows' Bluetooth settings
+That didn't work
+That file can't be read
+That file has a password
+That file has no name
+That folder can't be written to
+That isn't a calendar link: copy the link first, then press Paste link.
+That kind of file can't be converted
+That link gives a web page, not a calendar: copy the secret (iCal) address.
+That picture couldn't be written
+That time is over
+The AI tab is full: hide one to add another.
+The Windows logo in your accent colour, or in Windows' blue
+The clipboard has no link or program path.
+The closed island stays a thin line; hover it to see the music
+The dock sits in the middle of this edge
+The last ones show here
+The link didn't answer: check the internet connection, or copy it again.
+The notch already shows the time when nothing is playing
+The one playing
+The picture service didn't answer
+The shelf is full
+The update couldn't be put in place. Nothing has changed.
+The update is being fetched again
+The weather service didn't answer
+The window couldn't be opened.
+Their copies stay out of the history
+Theme
+Theme, shape and size of the island
+Themes
+Themes without an accent of their own use it, and follow when it changes
+Then go to another folder or app and drag them out again
+There is no room for the pictures
+There is no room to work in
+There is no update
+There is no wallpaper of your own to go back to
+These never pop up
+Thin line
+Thin line thickness
+Thin line while music plays
+This file can't be made into that format
+This file can't be read: {}
+This file couldn't be converted
+This file isn't whole ({} names)
+This is PixelPerch {}
+This is the newest
+This needs Microsoft Office or LibreOffice
+Thunderstorm
+Time's up
+Timer
+To drag out again anywhere
+To {}  ·  {}%
+Today
+Today {} to {}
+Today's
+Todo
+Tomorrow
+Tools
+Top
+Touchpad
+Town or city
+Tray icons
+Troubleshoot
+Try again
+Try another word, or another tab
+Turn auto-hide off
+Turn auto-hide on
+Turn off an app's banners in Windows to see it only here
+Turn on location for desktop apps to see networks
+Turn on the color filter shortcut in Settings once
+Type your town to see it here
+Typing
+Under the record: the apps' icons, without their names
+Under “Publish a calendar”, pick a calendar and “Can view all details”, then Publish.
+Unknown title
+Unpin from taskbar
+Unread badges
+Until {}
+Untitled window
+Up to 8 calendars can be followed.
+Update
+Update ready
+Updated
+Updates
+Updates are off for this custom build
+Updates come from the Microsoft Store
+Use PixelPerch's taskbar
+VPN
+Version {}
+Violet
+Voice access
+Volume
+Volume mixer
+Volume per app
+Volume with the wheel
+Volume, Wi-Fi and more in one click
+Wait for this one first
+Wallpaper
+Wallpapers
+Weather
+Website
+What drops down from the island
+What the closed island shows
+What you copy, kept for later
+Whatever you start shows up here
+When a network connects or disconnects
+When nothing is playing
+When several apps have music, the island shows this one
+Where PixelPerch goes
+Where things are kept, and the version
+Which assistants the AI tab shows
+Which monitor shows the island
+Which tabs the open island has, and their keys
+While something plays
+Wi-Fi
+Wi-Fi is off
+Wi-Fi or cable; a click shows how fast it is
+Wider while music plays, with the title and artist beside the cover
+Widgets
+Windows
+Windows Security
+Windows Update
+Windows accent colour
+Windows asks for your permission once
+Windows asks once; PixelPerch then restarts
+Windows behind don't show through; music colours still do
+Windows blue
+Windows can't read that picture
+Windows couldn't join {}
+Windows couldn't list Wi-Fi networks
+Windows couldn't switch the display mode
+Windows didn't allow it just now
+Windows didn't change the mobile hotspot
+Windows didn't take the certificate
+Windows didn't take the picture
+Windows didn't turn {} on
+Windows go under the dock
+Windows has no support for this file's format
+Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.
+Windows kept {} on
+Windows notifications in the island
+Windows refused the change
+Windows refused the change ({})
+Windows' folder wasn't found
+Windows' picture support is missing
+Windows' search isn't running, so files are left out
+Wired
+With Auto-hide off: maximised windows fill the screen
+With Auto-hide on
+With more than one screen
+Without it, right-click the island for Settings and Quit
+Without it, the strip lights up only under the pointer
+Working on it…
+Write something down…
+W{}
+Yesterday
+You're all caught up
+Your calendars
+Your info
+Your {} minute timer
+Yours
+admin
+min
+not on this PC yet
+now
+permission wasn't given
+there is no app to update
+under 1 min
+{} PDFs
+{} a day
+{} bytes
+{} days ago
+{} documents
+{} done
+{} events
+{} files saved
+{} free
+{} h
+{} h {} min
+{} is out of range
+{} is ready
+{} is taken by another app. Pick other keys in Settings, Tabs.
+{} min
+{} more, scroll here
+{} on the shelf
+{} pictures
+{} presentations
+{} sound files
+{} spreadsheets
+{} videos
+{} — {} windows
+{}, feels like {}
+{}: open the island and click Update
+{}d
+{}h
+{}m

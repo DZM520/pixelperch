@@ -1,1 +1,35 @@
-Ly8hIE11c2ljOiB0aGUgbWVkaWEgc2Vzc2lvbiAoYW55IGFwcCB0aGF0IHB1Ymxpc2hlcyB0byBXaW5kb3dzJyBtZWRpYQovLyEgY29udHJvbHMg4oCUIGJyb3dzZXJzLCBTcG90aWZ5LCBtZWRpYSBwbGF5ZXJzKSwgaXRzIHRpbWVsaW5lLCBhbmQgdGhlIHBhbmVsLgoKcHViIG1vZCBlbXB0eTsKcHViIG1vZCBseXJpY3M7CnB1YiBtb2QgcGFuZWw7CnB1YiBtb2Qgc2Vzc2lvbjsKcHViIG1vZCB0aW1lbGluZTsKCi8vLyBXaGF0IHRoZSBtdXNpYyBwYW5lbCBuZWVkcyB0byBrbm93IGFib3V0IHRoZSBzZXNzaW9uIGJlaW5nIHNob3duLgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIERlZmF1bHQsIFBhcnRpYWxFcSldCnB1YiBzdHJ1Y3QgTWVkaWFTbmFwc2hvdCB7CiAgICBwdWIgYXBwX2lkOiBTdHJpbmcsCiAgICBwdWIgdGl0bGU6IFN0cmluZywKICAgIHB1YiBhcnRpc3Q6IFN0cmluZywKICAgIHB1YiBhbGJ1bTogU3RyaW5nLAogICAgcHViIHBsYXlpbmc6IGJvb2wsCiAgICBwdWIgcG9zaXRpb25fbXM6IHU2NCwKICAgIHB1YiBkdXJhdGlvbl9tczogdTY0LAogICAgLy8vIFdoZW4gYHBvc2l0aW9uX21zYCB3YXMgdHJ1ZSwgaW4gYEdldFRpY2tDb3VudDY0YCBtaWxsaXNlY29uZHMuCiAgICBwdWIgdXBkYXRlZF9hdF9tczogdTY0LAogICAgcHViIHJhdGU6IGY2NCwKICAgIC8vLyBFbmNvZGVkIHRodW1ibmFpbCAoUE5HL0pQRUcpLCBwcmVzZW50IHdoZW4gdGhlIHRyYWNrIGhhcyBhcnQuCiAgICBwdWIgYXJ0OiBPcHRpb248c3RkOjpzeW5jOjpBcmM8VmVjPHU4Pj4+LAp9CgovLy8gVGhpbmdzIHRoZSBtdXNpYyBwYW5lbCBjYW4gYXNrIHRoZSBzZXNzaW9uIHRvIGRvLgojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBlbnVtIE11c2ljQWN0aW9uIHsKICAgIFBsYXlQYXVzZSwKICAgIE5leHQsCiAgICBQcmV2LAogICAgLy8vIFNlZWsgdG8gYSBmcmFjdGlvbiAoMC4uPTEpIG9mIHRoZSB0cmFjay4KICAgIFNlZWsoZjMyKSwKfQo=
+//! Music: the media session (any app that publishes to Windows' media
+//! controls — browsers, Spotify, media players), its timeline, and the panel.
+
+pub mod empty;
+pub mod lyrics;
+pub mod panel;
+pub mod session;
+pub mod timeline;
+
+/// What the music panel needs to know about the session being shown.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct MediaSnapshot {
+    pub app_id: String,
+    pub title: String,
+    pub artist: String,
+    pub album: String,
+    pub playing: bool,
+    pub position_ms: u64,
+    pub duration_ms: u64,
+    /// When `position_ms` was true, in `GetTickCount64` milliseconds.
+    pub updated_at_ms: u64,
+    pub rate: f64,
+    /// Encoded thumbnail (PNG/JPEG), present when the track has art.
+    pub art: Option<std::sync::Arc<Vec<u8>>>,
+}
+
+/// Things the music panel can ask the session to do.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum MusicAction {
+    PlayPause,
+    Next,
+    Prev,
+    /// Seek to a fraction (0..=1) of the track.
+    Seek(f32),
+}

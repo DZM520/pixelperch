@@ -1,1 +1,276 @@
-Ly8hIFVwZGF0ZXMgZnJvbSB0aGUgcHJvamVjdCdzIHJlbGVhc2VzIG9uIEdpdEh1YjogbG9va2VkIGZvciBldmVyeSB0ZW4KLy8hIG1pbnV0ZXMsIGZldGNoZWQsIGFuZCBwdXQgaW4gcGxhY2Ugd2hlbiB0aGUgdXNlciBzYXlzIHNvLiBOb3RoaW5nIGlzIHJ1bgovLyEgdGhhdCBpc24ndCBzaWduZWQgd2l0aCB0aGUgcHJvamVjdCdzIG93biBrZXkuIFRoZSBjb3B5IGZyb20gdGhlIE1pY3Jvc29mdAovLyEgU3RvcmUgZG9lcyBub25lIG9mIHRoaXM6IHRoZSBTdG9yZSB1cGRhdGVzIGl0LgoKcHViIG1vZCBvZmZlcjsKCnVzZSBzdGQ6OmNlbGw6OlJlZkNlbGw7CnVzZSBzdGQ6OnBhdGg6OlBhdGhCdWY7CnVzZSBzdGQ6OnN5bmM6Om1wc2M6OntSZWNlaXZlciwgUmVjdlRpbWVvdXRFcnJvciwgU2VuZGVyLCBjaGFubmVsfTsKdXNlIHN0ZDo6dGltZTo6RHVyYXRpb247Cgp1c2UgY3JhdGU6OmkxOG46OnRyOwp1c2UgY3JhdGU6OmNvbmZpZzo6ZGF0YV9kaXI7CnVzZSBjcmF0ZTo6c2V0dXA6Omluc3RhbGw7CnVzZSBjcmF0ZTo6ZXZlbnRzOjp7QXBwRXZlbnQsIEV2ZW50U2VuZGVyfTsKdXNlIGNyYXRlOjpsb2c7CnVzZSBjcmF0ZTo6bmV0Ojp7c2VsZiwgTmV0fTsKdXNlIGNyYXRlOjpzdG9yZTo6U1RPUkU7CnVzZSBjcmF0ZTo6d2luZG93Ojp0cmF5OjpUcmF5Q29tbWFuZDsKdXNlIG9mZmVyOjp7Rm91bmQsIE9mZmVyfTsKCnB1YiBjb25zdCBQQUdFOiAmc3RyID0gImh0dHBzOi8vZ2l0aHViLmNvbS9Sb3ZlcjEyMTgvUGl4ZWxQZXJjaCI7Ci8vLyBXaGVyZSBwZW9wbGUgY2FuIHN1cHBvcnQgdGhlIHByb2plY3Qgd2l0aCBhIGNvZmZlZSBvciBhIG1vbnRobHkgYW1vdW50LgpwdWIgY29uc3QgU1BPTlNPUjogJnN0ciA9ICJodHRwczovL2dpdGh1Yi5jb20vc3BvbnNvcnMvUm92ZXIxMjE4IjsKLy8vIFdoZXJlIHRoZSBuZXdlc3QgcmVsZWFzZSBrZWVwcyBpdHMgZmlsZXMuIFNldCB3aGlsZSBidWlsZGluZyB0byB0cnkKLy8vIHVwZGF0ZXMgd2l0aG91dCBHaXRIdWIuCmNvbnN0IEZFRUQ6ICZzdHIgPSBtYXRjaCBvcHRpb25fZW52ISgiUElYRUxQRVJDSF9GRUVEIikgewogICAgU29tZShmKSA9PiBmLAogICAgTm9uZSA9PiAiaHR0cHM6Ly9naXRodWIuY29tL1JvdmVyMTIxOC9QaXhlbFBlcmNoL3JlbGVhc2VzL2xhdGVzdC9kb3dubG9hZC8iLAp9Owpjb25zdCBTRVRVUDogJnN0ciA9ICJQaXhlbFBlcmNoLVNldHVwLmV4ZSI7CmNvbnN0IEVWRVJZOiBEdXJhdGlvbiA9IER1cmF0aW9uOjpmcm9tX3NlY3MoMTAgKiA2MCk7Ci8vLyBBZnRlciBzaWduaW5nIGluLCB0aGUgbmV0d29yayB0YWtlcyBhIG1vbWVudC4KY29uc3QgRklSU1Q6IER1cmF0aW9uID0gRHVyYXRpb246OmZyb21fc2VjcygyMCk7Ci8vLyBUaGlzIGJ1aWxkIGNhcnJpZXMgbG9jYWwgY2hhbmdlcyB0aGUgb2ZmaWNpYWwgc2V0dXAgZG9lc24ndCBrbm93IGFib3V0Ci8vLyAoYG9mZnNldF94YC9gb2Zmc2V0X3lgIGFuZCB0aGUgcmVzZXQgaWNvbiwgdGhlIGV4dHJhIGx5cmljIHNvdXJjZXMsIHRoZQovLy8gQ2hpbmVzZSBwbGFjZSBsb29rdXAsIHRoZSBzbW9vdGhlciBhbmltYXRpb24pLiBBbiBvZmZpY2lhbCBzZXR1cCBwdXQgaW4KLy8vIGl0cyBwbGFjZSBjYW4ndCByZWFkIHRoYXQgY29uZmlnIGFuZCBkcm9wcyBldmVyeSBzZXR0aW5nLCBzbyB0aGlzIGJ1aWxkCi8vLyBuZXZlciBsb29rcyBmb3Igb3IgaW5zdGFsbHMgYW4gb2ZmaWNpYWwgdXBkYXRlLgpwdWIgY29uc3QgUEFUQ0hFRDogYm9vbCA9IHRydWU7CgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSwgRGVmYXVsdCldCnB1YiBlbnVtIFN0YXR1cyB7CiAgICAjW2RlZmF1bHRdCiAgICBVbmtub3duLAogICAgTG9va2luZywKICAgIExhdGVzdCwKICAgIC8vLyBMb2NhbGx5IHBhdGNoZWQgYnVpbGQ6IHRoZSBvZmZpY2lhbCB1cGRhdGVyIGlzIG9mZi4KICAgIFBhdGNoZWQsCiAgICAvLy8gRmV0Y2hlZDsgaXQgY2FuIGJlIHB1dCBpbiBwbGFjZS4KICAgIFJlYWR5KE9mZmVyKSwKICAgIFRyb3VibGUsCn0KCnRocmVhZF9sb2NhbCEgewogICAgLy8vIFRoZSBsb29raW5nIHRocmVhZCwgYW5kIHdoZXRoZXIgaXQgbG9va3MgYnkgaXRzZWxmLgogICAgc3RhdGljIFRIUkVBRDogUmVmQ2VsbDxPcHRpb248KGJvb2wsIFNlbmRlcjwoKT4pPj4gPSBjb25zdCB7IFJlZkNlbGw6Om5ldyhOb25lKSB9OwogICAgc3RhdGljIFRPX0FQUDogUmVmQ2VsbDxPcHRpb248RXZlbnRTZW5kZXI+PiA9IGNvbnN0IHsgUmVmQ2VsbDo6bmV3KE5vbmUpIH07CiAgICBzdGF0aWMgU1RBVFVTOiBSZWZDZWxsPFN0YXR1cz4gPSBjb25zdCB7IFJlZkNlbGw6Om5ldyhTdGF0dXM6OlBhdGNoZWQpIH07Cn0KCmZuIGZvbGRlcigpIC0+IFBhdGhCdWYgewogICAgZGF0YV9kaXIoKS5qb2luKCJ1cGRhdGUiKQp9CgovLy8gVUkgdGhyZWFkOiBzdGFydHMgbG9va2luZywgb3Igb25seSB3aGVuIGFza2VkIHRvIChgYnlfaXRzZWxmYCBvZmYpLgpwdWIgZm4gc3luYyhieV9pdHNlbGY6IGJvb2wsIHR4OiAmRXZlbnRTZW5kZXIpIHsKICAgIGlmIFNUT1JFIHx8IFBBVENIRUQgewogICAgICAgIFNUQVRVUy5zZXQoU3RhdHVzOjpQYXRjaGVkKTsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBUT19BUFAuc2V0KFNvbWUodHguY2xvbmUoKSkpOwogICAgVEhSRUFELndpdGhfYm9ycm93X211dCh8dHwgewogICAgICAgIGlmIHQuYXNfcmVmKCkuaXNfc29tZV9hbmQofChiLCBfKXwgKmIgPT0gYnlfaXRzZWxmKSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgbGV0IChhc2ssIGFza2VkKSA9IGNoYW5uZWwoKTsKICAgICAgICBsZXQgdHggPSB0eC5jbG9uZSgpOwogICAgICAgIG5ldDo6c3Bhd24oInVwZGF0ZSIsIG1vdmUgfHwgcnVuKCZ0eCwgJmFza2VkLCBieV9pdHNlbGYpKTsKICAgICAgICAvLyBUaGUgb25lIGJlZm9yZSBlbmRzIGFzIGl0cyBzZW5kZXIgZ29lcy4KICAgICAgICAqdCA9IFNvbWUoKGJ5X2l0c2VsZiwgYXNrKSk7CiAgICB9KTsKfQoKLy8vIFdoZXJlIHRoaW5ncyBzdGFuZCwgZm9yIHRoZSBTZXR0aW5ncyB3aW5kb3cuCnB1YiBmbiBzdGF0dXMoKSAtPiBTdGF0dXMgewogICAgU1RBVFVTLndpdGhfYm9ycm93KENsb25lOjpjbG9uZSkKfQoKLy8vIFRoZSB1c2VyIHdhbnRzIHRvIGtub3cgbm93LgpwdWIgZm4gY2hlY2tfbm93KCkgewogICAgaWYgUEFUQ0hFRCB7CiAgICAgICAgU1RBVFVTLnNldChTdGF0dXM6OlBhdGNoZWQpOwogICAgICAgIHJldHVybjsKICAgIH0KICAgIGlmIFNUT1JFIHsKICAgICAgICByZXR1cm4gY3JhdGU6OmNvbnRyb2xzOjpzeXN0ZW06Om9wZW4oIm1zLXdpbmRvd3Mtc3RvcmU6Ly9kb3dubG9hZHNhbmR1cGRhdGVzIik7CiAgICB9CiAgICBsZXQgc2VudCA9IFRIUkVBRC53aXRoX2JvcnJvdyh8dHwgdC5hc19yZWYoKS5pc19zb21lX2FuZCh8KF8sIGFzayl8IGFzay5zZW5kKCgpKS5pc19vaygpKSk7CiAgICBpZiBzZW50ICYmICFtYXRjaGVzIShzdGF0dXMoKSwgU3RhdHVzOjpSZWFkeShfKSkgewogICAgICAgIFNUQVRVUy5zZXQoU3RhdHVzOjpMb29raW5nKTsKICAgIH0KfQoKLy8vIEZyb20gdGhlIFNldHRpbmdzIHdpbmRvdzogdGhlIGFwcCBpcyB0byBkbyBpdC4KcHViIGZuIGFza19pbnN0YWxsKCkgewogICAgVE9fQVBQLndpdGhfYm9ycm93KHx0fCB7CiAgICAgICAgaWYgbGV0IFNvbWUodHgpID0gdCB7CiAgICAgICAgICAgIHR4LnNlbmQoQXBwRXZlbnQ6OlJ1bihUcmF5Q29tbWFuZDo6VXBkYXRlKSk7CiAgICAgICAgfQogICAgfSk7Cn0KCi8vLyBOZXdzIGZyb20gdGhlIHRocmVhZC4gVHJ1ZTogYW4gdXBkYXRlIGhhcyBqdXN0IGJlY29tZSByZWFkeS4KcHViIGZuIG5vdGUobm93OiBTdGF0dXMpIC0+IGJvb2wgewogICAgbGV0IHdhcyA9IFNUQVRVUy5yZXBsYWNlKG5vdy5jbG9uZSgpKTsKICAgIG1hdGNoZXMhKG5vdywgU3RhdHVzOjpSZWFkeShfKSkgJiYgd2FzICE9IG5vdwp9CgovLy8gV2hhdCB0byBzYXkgYWZ0ZXIgbG9va2luZzogYSBmZXRjaGVkIHVwZGF0ZSBzdGF5cyB0aGVyZSB3aXRob3V0IGEgbmV0d29yay4KZm4gYWZ0ZXIoZm91bmQ6IE9wdGlvbjxTdGF0dXM+LCByZWFkeTogJk9wdGlvbjxPZmZlcj4pIC0+IFN0YXR1cyB7CiAgICBtYXRjaCAoZm91bmQsIHJlYWR5KSB7CiAgICAgICAgKFNvbWUocyBAIFN0YXR1czo6UmVhZHkoXykpLCBfKSA9PiBzLAogICAgICAgIChfLCBTb21lKG8pKSA9PiBTdGF0dXM6OlJlYWR5KG8uY2xvbmUoKSksCiAgICAgICAgKFNvbWUocyksIE5vbmUpID0+IHMsCiAgICAgICAgKE5vbmUsIE5vbmUpID0+IFN0YXR1czo6VHJvdWJsZSwKICAgIH0KfQoKZm4gcnVuKHR4OiAmRXZlbnRTZW5kZXIsIGFza2VkOiAmUmVjZWl2ZXI8KCk+LCBieV9pdHNlbGY6IGJvb2wpIHsKICAgIGxldCBtdXQgcmVhZHk6IE9wdGlvbjxPZmZlcj4gPSBOb25lOwogICAgbGV0IG11dCB3YWl0ID0gRklSU1Q7CiAgICBsb29wIHsKICAgICAgICBsZXQgbmV4dCA9IGlmIGJ5X2l0c2VsZiB7IGFza2VkLnJlY3ZfdGltZW91dCh3YWl0KSB9IGVsc2UgeyBhc2tlZC5yZWN2KCkubWFwX2Vycih8X3wgUmVjdlRpbWVvdXRFcnJvcjo6RGlzY29ubmVjdGVkKSB9OwogICAgICAgIGlmIG5leHQgPT0gRXJyKFJlY3ZUaW1lb3V0RXJyb3I6OkRpc2Nvbm5lY3RlZCkgewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIHdhaXQgPSBFVkVSWTsKICAgICAgICBsZXQgZm91bmQgPSBsb29rKCZyZWFkeSkuaW5zcGVjdF9lcnIofGV8IGxvZzo6ZGVidWcoJmZvcm1hdCEoInVwZGF0ZToge2V9IikpKS5vaygpOwogICAgICAgIGxldCBub3cgPSBhZnRlcihmb3VuZCwgJnJlYWR5KTsKICAgICAgICBpZiBsZXQgU3RhdHVzOjpSZWFkeShvKSA9ICZub3cgewogICAgICAgICAgICByZWFkeSA9IFNvbWUoby5jbG9uZSgpKTsKICAgICAgICB9CiAgICAgICAgdHguc2VuZChBcHBFdmVudDo6VXBkYXRlKG5vdykpOwogICAgfQp9CgovLy8gVGhlIHNldHVwIHRoYXQgbGllcyB0aGVyZSwgaWYgaXQgaXMgc3RpbGwgdGhlIG9uZSBvZiBgb2ZmZXJgLgpmbiBmZXRjaGVkKG9mZmVyOiAmT2ZmZXIpIC0+IE9wdGlvbjxWZWM8dTg+PiB7CiAgICBzdGQ6OmZzOjpyZWFkKGZvbGRlcigpLmpvaW4oU0VUVVApKS5vaygpLmZpbHRlcih8Znwgb2ZmZXIubWF0Y2hlcyhmKSkKfQoKLy8vIExvb2tzIGF0IHRoZSBuZXdlc3QgcmVsZWFzZSwgYW5kIGZldGNoZXMgaXRzIHNldHVwIGlmIGl0IGlzIG5ld2VyLgpmbiBsb29rKHJlYWR5OiAmT3B0aW9uPE9mZmVyPikgLT4gUmVzdWx0PFN0YXR1cywgU3RyaW5nPiB7CiAgICBsZXQgbmV0ID0gTmV0OjpuZXcoKS5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKT87CiAgICBsZXQganNvbiA9IG5ldC5qc29uKCZmb3JtYXQhKCJ7RkVFRH11cGRhdGUuanNvbiIpKS5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKT8ub2tfb3IoIm5vIHJlbGVhc2UgdG8gYmUgZm91bmQiKT87CiAgICBsZXQgb2ZmZXIgPSBtYXRjaCBvZmZlcjo6cmVhZChqc29uLCBvZmZlcjo6Y3VycmVudCgpKSB7CiAgICAgICAgRm91bmQ6OkxhdGVzdCA9PiByZXR1cm4gT2soU3RhdHVzOjpMYXRlc3QpLAogICAgICAgIEZvdW5kOjpSZWZ1c2VkID0+IHJldHVybiBFcnIoInRoZSByZWxlYXNlIGlzbid0IHNpZ25lZCBieSB0aGUgcHJvamVjdCIuaW50bygpKSwKICAgICAgICBGb3VuZDo6TmV3ZXIobykgPT4gbywKICAgIH07CiAgICBpZiByZWFkeS5hc19yZWYoKSA9PSBTb21lKCZvZmZlcikgJiYgZmV0Y2hlZCgmb2ZmZXIpLmlzX3NvbWUoKSB7CiAgICAgICAgcmV0dXJuIE9rKFN0YXR1czo6UmVhZHkob2ZmZXIpKTsKICAgIH0KICAgIGxldCBmaWxlID0gbmV0LmJ5dGVzKCZmb3JtYXQhKCJ7RkVFRH17U0VUVVB9IikpLm1hcF9lcnIofGV8IGUudG9fc3RyaW5nKCkpPy5va19vcigidGhlIHJlbGVhc2UgaGFzIG5vIHNldHVwIik/OwogICAgaWYgIW9mZmVyLm1hdGNoZXMoJmZpbGUpIHsKICAgICAgICByZXR1cm4gRXJyKCJ0aGUgc2V0dXAgaXNuJ3QgdGhlIG9uZSB0aGUgcmVsZWFzZSBzcGVha3Mgb2YiLmludG8oKSk7CiAgICB9CiAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyX2FsbChmb2xkZXIoKSkuYW5kX3RoZW4ofF98IHN0ZDo6ZnM6OndyaXRlKGZvbGRlcigpLmpvaW4oU0VUVVApLCBmaWxlKSkubWFwX2Vycih8ZXwgZS50b19zdHJpbmcoKSk/OwogICAgT2soU3RhdHVzOjpSZWFkeShvZmZlcikpCn0KCi8vLyBTdGFydHMgdGhlIGZldGNoZWQgc2V0dXA7IGl0IHdhaXRzIGZvciB0aGlzIHByb2dyYW0gdG8gZW5kLCB0YWtlcyBpdHMKLy8vIHBsYWNlIGFuZCBzdGFydHMgaXQgYWdhaW4uCnB1YiBmbiBpbnN0YWxsKCkgLT4gUmVzdWx0PCgpLCBTdHJpbmc+IHsKICAgIGlmIFBBVENIRUQgewogICAgICAgIHJldHVybiBFcnIodHIoIlRoZXJlIGlzIG5vIHVwZGF0ZSIpLmludG8oKSk7CiAgICB9CiAgICBsZXQgU3RhdHVzOjpSZWFkeShvZmZlcikgPSBzdGF0dXMoKSBlbHNlIHsgcmV0dXJuIEVycih0cigiVGhlcmUgaXMgbm8gdXBkYXRlIikuaW50bygpKSB9OwogICAgLy8gT25jZSBtb3JlOiBpdCBoYXMgYmVlbiBseWluZyB0aGVyZS4KICAgIGxldCBTb21lKGZpbGUpID0gZmV0Y2hlZCgmb2ZmZXIpIGVsc2UgewogICAgICAgIGNoZWNrX25vdygpOwogICAgICAgIHJldHVybiBFcnIodHIoIlRoZSB1cGRhdGUgaXMgYmVpbmcgZmV0Y2hlZCBhZ2FpbiIpLmludG8oKSk7CiAgICB9OwogICAgLy8gT3V0c2lkZSBvdXIgZm9sZGVyLCB3aGljaCBpdCB3b3JrcyBvbi4KICAgIGxldCBzZXR1cCA9IHN0ZDo6ZW52Ojp0ZW1wX2RpcigpLmpvaW4oU0VUVVApOwogICAgc3RkOjpmczo6d3JpdGUoJnNldHVwLCBmaWxlKS5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKT87CiAgICBsZXQgZXhlID0gc3RkOjplbnY6OmN1cnJlbnRfZXhlKCkubWFwX2Vycih8ZXwgZS50b19zdHJpbmcoKSk/OwogICAgbGV0IGRpciA9IGV4ZS5wYXJlbnQoKS5va19vcigibm8gZm9sZGVyIik/OwogICAgbGV0IGZyb20gPSBmb2xkZXIoKS5qb2luKCJmcm9tLnR4dCIpOwogICAgbGV0IF8gPSBzdGQ6OmZzOjp3cml0ZSgmZnJvbSwgZW52ISgiQ0FSR09fUEtHX1ZFUlNJT04iKSk7CiAgICBpbnN0YWxsOjpzdGFydF9zZXR1cCgmc2V0dXAsIGNyYXRlOjpzZXR1cDo6VVBEQVRFLCBkaXIpLmluc3BlY3RfZXJyKHxffCB7CiAgICAgICAgLy8gTm90aGluZyB3YXMgdHJpZWQsIHNvIHRoZSBuZXh0IHN0YXJ0IGhhcyBub3RoaW5nIHRvIHJlcG9ydC4KICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZmcm9tKTsKICAgIH0pCn0KCiNbZGVyaXZlKERlYnVnLCBQYXJ0aWFsRXEpXQpwdWIgZW51bSBGaW5pc2hlZCB7CiAgICAvLy8gVGhpcyBpcyB0aGUgbmV3IHZlcnNpb24uCiAgICBOZXcsCiAgICAvLy8gVGhlIG9sZCBvbmUgaGFkIHRvIGJlIHN0YXJ0ZWQgYWdhaW4uCiAgICBOb3QsCn0KCmZuIGhvd19pdF93ZW50KGZyb206ICZzdHIpIC0+IEZpbmlzaGVkIHsKICAgIGlmIGZyb20udHJpbSgpID09IGVudiEoIkNBUkdPX1BLR19WRVJTSU9OIikgeyBGaW5pc2hlZDo6Tm90IH0gZWxzZSB7IEZpbmlzaGVkOjpOZXcgfQp9CgovLy8gQXQgdGhlIHN0YXJ0OiB0aWRpZXMgdXAgYWZ0ZXIgYW4gdXBkYXRlOyBOb25lOiB0aGVyZSB3YXMgbm9uZS4KcHViIGZuIGZpbmlzaCgpIC0+IE9wdGlvbjxGaW5pc2hlZD4gewogICAgaWYgU1RPUkUgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgaWYgbGV0IFNvbWUoYXBwKSA9IGRhdGFfZGlyKCkucGFyZW50KCkgewogICAgICAgIGluc3RhbGw6OnRpZHkoYXBwKTsKICAgIH0KICAgIGxldCBkaXIgPSBmb2xkZXIoKTsKICAgIGxldCBmcm9tID0gc3RkOjpmczo6cmVhZF90b19zdHJpbmcoZGlyLmpvaW4oImZyb20udHh0IikpLm9rKCk/OwogICAgbmV0OjpzcGF3bigidXBkYXRlLXRpZHkiLCBtb3ZlIHx8IHsKICAgICAgICAvLyBUaGUgc2V0dXAgdGhhdCBzdGFydGVkIHVzIGlzIGFib3V0IHRvIGVuZC4KICAgICAgICBmb3IgXyBpbiAwLi4yMCB7CiAgICAgICAgICAgIGxldCBzZXR1cCA9IHN0ZDo6ZW52Ojp0ZW1wX2RpcigpLmpvaW4oU0VUVVApOwogICAgICAgICAgICBpZiAoIXNldHVwLmV4aXN0cygpIHx8IHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZzZXR1cCkuaXNfb2soKSkgJiYgc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJmRpcikuaXNfb2soKSB7CiAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc3RkOjp0aHJlYWQ6OnNsZWVwKER1cmF0aW9uOjpmcm9tX21pbGxpcyg1MDApKTsKICAgICAgICB9CiAgICAgICAgbG9nOjpkZWJ1ZygidXBkYXRlOiBpdHMgZm9sZGVyIGlzIHN0aWxsIGluIHVzZSIpOwogICAgfSk7CiAgICBTb21lKGhvd19pdF93ZW50KCZmcm9tKSkKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgZm4gb2ZmZXIoKSAtPiBPZmZlciB7CiAgICAgICAgbGV0IGpzb24gPSBzZXJkZV9qc29uOjpmcm9tX3N0cihvZmZlcjo6U0lHTkVEKS51bndyYXAoKTsKICAgICAgICBsZXQgRm91bmQ6Ok5ld2VyKG8pID0gb2ZmZXI6OnJlYWQoanNvbiwgWzAsIDAsIDBdKSBlbHNlIHsgcGFuaWMhKCkgfTsKICAgICAgICBvCiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9mZXRjaGVkX3VwZGF0ZV9zdGF5c193aXRob3V0X2FfbmV0d29yaygpIHsKICAgICAgICBsZXQgbyA9IG9mZmVyKCk7CiAgICAgICAgYXNzZXJ0X2VxIShhZnRlcihOb25lLCAmTm9uZSksIFN0YXR1czo6VHJvdWJsZSk7CiAgICAgICAgYXNzZXJ0X2VxIShhZnRlcihOb25lLCAmU29tZShvLmNsb25lKCkpKSwgU3RhdHVzOjpSZWFkeShvLmNsb25lKCkpKTsKICAgICAgICBhc3NlcnRfZXEhKGFmdGVyKFNvbWUoU3RhdHVzOjpMYXRlc3QpLCAmTm9uZSksIFN0YXR1czo6TGF0ZXN0KTsKICAgICAgICBhc3NlcnRfZXEhKGFmdGVyKFNvbWUoU3RhdHVzOjpSZWFkeShvLmNsb25lKCkpKSwgJk5vbmUpLCBTdGF0dXM6OlJlYWR5KG8pKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfc2FtZV92ZXJzaW9uX2FnYWluX21lYW5zX2l0X2RpZG50X3dvcmsoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShob3dfaXRfd2VudChjb25jYXQhKGVudiEoIkNBUkdPX1BLR19WRVJTSU9OIiksICJcclxuIikpLCBGaW5pc2hlZDo6Tm90KTsKICAgICAgICBhc3NlcnRfZXEhKGhvd19pdF93ZW50KCIwLjAuMSIpLCBGaW5pc2hlZDo6TmV3KTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhbl91cGRhdGVfaXNfbmV3c19vbmNlKCkgewogICAgICAgIGxldCBvID0gb2ZmZXIoKTsKICAgICAgICBhc3NlcnQhKCFub3RlKFN0YXR1czo6TGF0ZXN0KSk7CiAgICAgICAgYXNzZXJ0IShub3RlKFN0YXR1czo6UmVhZHkoby5jbG9uZSgpKSkpOwogICAgICAgIGFzc2VydCEoIW5vdGUoU3RhdHVzOjpSZWFkeShvKSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfcGF0Y2hlZF9idWlsZF9uZXZlcl9vZmZlcnNfb3JfaW5zdGFsbHNfYW5fb2ZmaWNpYWxfdXBkYXRlKCkgewogICAgICAgIGFzc2VydCEoUEFUQ0hFRCk7CiAgICAgICAgYXNzZXJ0X2VxIShzdGF0dXMoKSwgU3RhdHVzOjpQYXRjaGVkKTsKICAgICAgICBjaGVja19ub3coKTsKICAgICAgICBhc3NlcnRfZXEhKHN0YXR1cygpLCBTdGF0dXM6OlBhdGNoZWQpOwogICAgICAgIGFzc2VydCEoaW5zdGFsbCgpLmlzX2VycigpKTsKICAgIH0KfQo=
+//! Updates from the project's releases on GitHub: looked for every ten
+//! minutes, fetched, and put in place when the user says so. Nothing is run
+//! that isn't signed with the project's own key. The copy from the Microsoft
+//! Store does none of this: the Store updates it.
+
+pub mod offer;
+
+use std::cell::RefCell;
+use std::path::PathBuf;
+use std::sync::mpsc::{Receiver, RecvTimeoutError, Sender, channel};
+use std::time::Duration;
+
+use crate::i18n::tr;
+use crate::config::data_dir;
+use crate::setup::install;
+use crate::events::{AppEvent, EventSender};
+use crate::log;
+use crate::net::{self, Net};
+use crate::store::STORE;
+use crate::window::tray::TrayCommand;
+use offer::{Found, Offer};
+
+pub const PAGE: &str = "https://github.com/Rover1218/PixelPerch";
+/// Where people can support the project with a coffee or a monthly amount.
+pub const SPONSOR: &str = "https://github.com/sponsors/Rover1218";
+/// Where the newest release keeps its files. Set while building to try
+/// updates without GitHub.
+const FEED: &str = match option_env!("PIXELPERCH_FEED") {
+    Some(f) => f,
+    None => "https://github.com/Rover1218/PixelPerch/releases/latest/download/",
+};
+const SETUP: &str = "PixelPerch-Setup.exe";
+const EVERY: Duration = Duration::from_secs(10 * 60);
+/// After signing in, the network takes a moment.
+const FIRST: Duration = Duration::from_secs(20);
+/// This build carries local changes the official setup doesn't know about
+/// (`offset_x`/`offset_y` and the reset icon, the extra lyric sources, the
+/// Chinese place lookup, the smoother animation). An official setup put in
+/// its place can't read that config and drops every setting, so this build
+/// never looks for or installs an official update.
+pub const PATCHED: bool = true;
+
+#[derive(Clone, Debug, PartialEq, Default)]
+pub enum Status {
+    #[default]
+    Unknown,
+    Looking,
+    Latest,
+    /// Locally patched build: the official updater is off.
+    Patched,
+    /// Fetched; it can be put in place.
+    Ready(Offer),
+    Trouble,
+}
+
+thread_local! {
+    /// The looking thread, and whether it looks by itself.
+    static THREAD: RefCell<Option<(bool, Sender<()>)>> = const { RefCell::new(None) };
+    static TO_APP: RefCell<Option<EventSender>> = const { RefCell::new(None) };
+    static STATUS: RefCell<Status> = const { RefCell::new(Status::Patched) };
+}
+
+fn folder() -> PathBuf {
+    data_dir().join("update")
+}
+
+/// UI thread: starts looking, or only when asked to (`by_itself` off).
+pub fn sync(by_itself: bool, tx: &EventSender) {
+    if STORE || PATCHED {
+        STATUS.set(Status::Patched);
+        return;
+    }
+    TO_APP.set(Some(tx.clone()));
+    THREAD.with_borrow_mut(|t| {
+        if t.as_ref().is_some_and(|(b, _)| *b == by_itself) {
+            return;
+        }
+        let (ask, asked) = channel();
+        let tx = tx.clone();
+        net::spawn("update", move || run(&tx, &asked, by_itself));
+        // The one before ends as its sender goes.
+        *t = Some((by_itself, ask));
+    });
+}
+
+/// Where things stand, for the Settings window.
+pub fn status() -> Status {
+    STATUS.with_borrow(Clone::clone)
+}
+
+/// The user wants to know now.
+pub fn check_now() {
+    if PATCHED {
+        STATUS.set(Status::Patched);
+        return;
+    }
+    if STORE {
+        return crate::controls::system::open("ms-windows-store://downloadsandupdates");
+    }
+    let sent = THREAD.with_borrow(|t| t.as_ref().is_some_and(|(_, ask)| ask.send(()).is_ok()));
+    if sent && !matches!(status(), Status::Ready(_)) {
+        STATUS.set(Status::Looking);
+    }
+}
+
+/// From the Settings window: the app is to do it.
+pub fn ask_install() {
+    TO_APP.with_borrow(|t| {
+        if let Some(tx) = t {
+            tx.send(AppEvent::Run(TrayCommand::Update));
+        }
+    });
+}
+
+/// News from the thread. True: an update has just become ready.
+pub fn note(now: Status) -> bool {
+    let was = STATUS.replace(now.clone());
+    matches!(now, Status::Ready(_)) && was != now
+}
+
+/// What to say after looking: a fetched update stays there without a network.
+fn after(found: Option<Status>, ready: &Option<Offer>) -> Status {
+    match (found, ready) {
+        (Some(s @ Status::Ready(_)), _) => s,
+        (_, Some(o)) => Status::Ready(o.clone()),
+        (Some(s), None) => s,
+        (None, None) => Status::Trouble,
+    }
+}
+
+fn run(tx: &EventSender, asked: &Receiver<()>, by_itself: bool) {
+    let mut ready: Option<Offer> = None;
+    let mut wait = FIRST;
+    loop {
+        let next = if by_itself { asked.recv_timeout(wait) } else { asked.recv().map_err(|_| RecvTimeoutError::Disconnected) };
+        if next == Err(RecvTimeoutError::Disconnected) {
+            return;
+        }
+        wait = EVERY;
+        let found = look(&ready).inspect_err(|e| log::debug(&format!("update: {e}"))).ok();
+        let now = after(found, &ready);
+        if let Status::Ready(o) = &now {
+            ready = Some(o.clone());
+        }
+        tx.send(AppEvent::Update(now));
+    }
+}
+
+/// The setup that lies there, if it is still the one of `offer`.
+fn fetched(offer: &Offer) -> Option<Vec<u8>> {
+    std::fs::read(folder().join(SETUP)).ok().filter(|f| offer.matches(f))
+}
+
+/// Looks at the newest release, and fetches its setup if it is newer.
+fn look(ready: &Option<Offer>) -> Result<Status, String> {
+    let net = Net::new().map_err(|e| e.to_string())?;
+    let json = net.json(&format!("{FEED}update.json")).map_err(|e| e.to_string())?.ok_or("no release to be found")?;
+    let offer = match offer::read(json, offer::current()) {
+        Found::Latest => return Ok(Status::Latest),
+        Found::Refused => return Err("the release isn't signed by the project".into()),
+        Found::Newer(o) => o,
+    };
+    if ready.as_ref() == Some(&offer) && fetched(&offer).is_some() {
+        return Ok(Status::Ready(offer));
+    }
+    let file = net.bytes(&format!("{FEED}{SETUP}")).map_err(|e| e.to_string())?.ok_or("the release has no setup")?;
+    if !offer.matches(&file) {
+        return Err("the setup isn't the one the release speaks of".into());
+    }
+    std::fs::create_dir_all(folder()).and_then(|_| std::fs::write(folder().join(SETUP), file)).map_err(|e| e.to_string())?;
+    Ok(Status::Ready(offer))
+}
+
+/// Starts the fetched setup; it waits for this program to end, takes its
+/// place and starts it again.
+pub fn install() -> Result<(), String> {
+    if PATCHED {
+        return Err(tr("There is no update").into());
+    }
+    let Status::Ready(offer) = status() else { return Err(tr("There is no update").into()) };
+    // Once more: it has been lying there.
+    let Some(file) = fetched(&offer) else {
+        check_now();
+        return Err(tr("The update is being fetched again").into());
+    };
+    // Outside our folder, which it works on.
+    let setup = std::env::temp_dir().join(SETUP);
+    std::fs::write(&setup, file).map_err(|e| e.to_string())?;
+    let exe = std::env::current_exe().map_err(|e| e.to_string())?;
+    let dir = exe.parent().ok_or("no folder")?;
+    let from = folder().join("from.txt");
+    let _ = std::fs::write(&from, env!("CARGO_PKG_VERSION"));
+    install::start_setup(&setup, crate::setup::UPDATE, dir).inspect_err(|_| {
+        // Nothing was tried, so the next start has nothing to report.
+        let _ = std::fs::remove_file(&from);
+    })
+}
+
+#[derive(Debug, PartialEq)]
+pub enum Finished {
+    /// This is the new version.
+    New,
+    /// The old one had to be started again.
+    Not,
+}
+
+fn how_it_went(from: &str) -> Finished {
+    if from.trim() == env!("CARGO_PKG_VERSION") { Finished::Not } else { Finished::New }
+}
+
+/// At the start: tidies up after an update; None: there was none.
+pub fn finish() -> Option<Finished> {
+    if STORE {
+        return None;
+    }
+    if let Some(app) = data_dir().parent() {
+        install::tidy(app);
+    }
+    let dir = folder();
+    let from = std::fs::read_to_string(dir.join("from.txt")).ok()?;
+    net::spawn("update-tidy", move || {
+        // The setup that started us is about to end.
+        for _ in 0..20 {
+            let setup = std::env::temp_dir().join(SETUP);
+            if (!setup.exists() || std::fs::remove_file(&setup).is_ok()) && std::fs::remove_dir_all(&dir).is_ok() {
+                return;
+            }
+            std::thread::sleep(Duration::from_millis(500));
+        }
+        log::debug("update: its folder is still in use");
+    });
+    Some(how_it_went(&from))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn offer() -> Offer {
+        let json = serde_json::from_str(offer::SIGNED).unwrap();
+        let Found::Newer(o) = offer::read(json, [0, 0, 0]) else { panic!() };
+        o
+    }
+
+    #[test]
+    fn a_fetched_update_stays_without_a_network() {
+        let o = offer();
+        assert_eq!(after(None, &None), Status::Trouble);
+        assert_eq!(after(None, &Some(o.clone())), Status::Ready(o.clone()));
+        assert_eq!(after(Some(Status::Latest), &None), Status::Latest);
+        assert_eq!(after(Some(Status::Ready(o.clone())), &None), Status::Ready(o));
+    }
+
+    #[test]
+    fn the_same_version_again_means_it_didnt_work() {
+        assert_eq!(how_it_went(concat!(env!("CARGO_PKG_VERSION"), "\r\n")), Finished::Not);
+        assert_eq!(how_it_went("0.0.1"), Finished::New);
+    }
+
+    #[test]
+    fn an_update_is_news_once() {
+        let o = offer();
+        assert!(!note(Status::Latest));
+        assert!(note(Status::Ready(o.clone())));
+        assert!(!note(Status::Ready(o)));
+    }
+
+    #[test]
+    fn a_patched_build_never_offers_or_installs_an_official_update() {
+        assert!(PATCHED);
+        assert_eq!(status(), Status::Patched);
+        check_now();
+        assert_eq!(status(), Status::Patched);
+        assert!(install().is_err());
+    }
+}

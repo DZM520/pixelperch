@@ -1,1 +1,15 @@
-Ly8hIFF1aWNrIENvbnRyb2xzOiBzb3VuZCwgc2NyZWVuIGJyaWdodG5lc3MsIGFuZCBXaW5kb3dzJyBxdWljayBzZXR0aW5ncyB0aWxlcy4KCnB1YiBtb2QgYWNjZXNzOwpwdWIgbW9kIGF1ZGlvOwpwdWIgbW9kIGJsdWV0b290aDsKcHViIG1vZCBkaXNwbGF5OwpwdWIgbW9kIG5ldHdvcms7CnB1YiBtb2QgbmlnaHRsaWdodDsKcHViIG1vZCBwYW5lbDsKcHViIG1vZCBwcm9qZWN0OwpwdWIgbW9kIHJhZGlvczsKcHViKGNyYXRlKSBtb2QgcmVnaXN0cnk7CnB1YiBtb2Qgc2VydmljZTsKcHViIG1vZCBzeXN0ZW07CnB1YiBtb2Qgd2lmaTsK
+//! Quick Controls: sound, screen brightness, and Windows' quick settings tiles.
+
+pub mod access;
+pub mod audio;
+pub mod bluetooth;
+pub mod display;
+pub mod network;
+pub mod nightlight;
+pub mod panel;
+pub mod project;
+pub mod radios;
+pub(crate) mod registry;
+pub mod service;
+pub mod system;
+pub mod wifi;

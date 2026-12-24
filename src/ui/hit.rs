@@ -1,1 +1,115 @@
-Ly8hIENsaWNrYWJsZSByZWdpb25zIHJlY29yZGVkIHdoaWxlIGRyYXdpbmcsIGFuZCBoaXQgdGVzdGluZyAocHVyZSkuDQoNCnVzZSBjcmF0ZTo6bGF5b3V0OjpSZWN0RjsNCnVzZSBjcmF0ZTo6cGFuZWxzOjpQYW5lbElkOw0KDQovLy8gU29tZXRoaW5nIHRoZSB1c2VyIGNhbiBkbyBieSBjbGlja2luZy4gUGFuZWwgdGFza3MgYWRkIHRoZWlyIG93biB2YXJpYW50cy4NCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0NCnB1YiBlbnVtIEFjdGlvbiB7DQogICAgU2VsZWN0VGFiKFBhbmVsSWQpLA0KICAgIC8vLyBQdXQgdGhlIGZldGNoZWQgdXBkYXRlIGluIHBsYWNlLg0KICAgIFVwZGF0ZSwNCiAgICAvLy8gUHV0IHRoZSBpc2xhbmQgYmFjayBhdCB0aGUgdG9wIGNlbnRyZS4NCiAgICBSZXNldElzbGFuZCwNCiAgICBNdXNpYyhjcmF0ZTo6bXVzaWM6Ok11c2ljQWN0aW9uKSwNCiAgICAvLy8gV2hpbGUgZHJhZ2dpbmcgYSBzZWVrIGJhcjogdGhlIGZyYWN0aW9uIHVuZGVyIHRoZSBwb2ludGVyLg0KICAgIFNlZWtQcmV2aWV3KGYzMiksDQogICAgVGFzayhjcmF0ZTo6dGFza21ncjo6cGFuZWw6OlRhc2tBY3Rpb24pLA0KICAgIENsaXAoY3JhdGU6OmNsaXBib2FyZDo6cGFuZWw6OkNsaXBBY3Rpb24pLA0KICAgIE5vdGlmKGNyYXRlOjpub3RpZmljYXRpb25zOjpwYW5lbDo6Tm90aWZBY3Rpb24pLA0KICAgIEN0bChjcmF0ZTo6Y29udHJvbHM6OnBhbmVsOjpDdGxBY3Rpb24pLA0KICAgIENhbChjcmF0ZTo6Y2FsZW5kYXI6OnBhbmVsOjpDYWxBY3Rpb24pLA0KICAgIFRvZG8oY3JhdGU6OnRvZG86OnBhbmVsOjpUb2RvQWN0aW9uKSwNCiAgICBOb3RlKGNyYXRlOjpub3Rlczo6cGFuZWw6Ok5vdGVBY3Rpb24pLA0KICAgIFdpZGdldChjcmF0ZTo6d2lkZ2V0czo6cGFuZWw6OldpZGdldEFjdGlvbiksDQogICAgV2FsbChjcmF0ZTo6d2FsbHBhcGVyOjpwYW5lbDo6V2FsbEFjdGlvbiksDQogICAgU2VhcmNoKGNyYXRlOjpzZWFyY2g6OnBhbmVsOjpTZWFyY2hBY3Rpb24pLA0KICAgIFRvb2woY3JhdGU6OnRvb2xzOjpwYW5lbDo6VG9vbEFjdGlvbiksDQogICAgU2hlbGYoY3JhdGU6OnNoZWxmOjpwYW5lbDo6U2hlbGZBY3Rpb24pLA0KICAgIFRpbWUoY3JhdGU6OnNjcmVlbnRpbWU6OnBhbmVsOjpUaW1lQWN0aW9uKSwNCiAgICAvLy8gT3BlbnMgYW4gYXNzaXN0YW50IGZyb20gdGhlIEFJIHRhYi4NCiAgICBBaSh1c2l6ZSksDQogICAgLy8vIE9uZSBvZiB0aGUgcGxhY2VzIHRoZSBlbXB0eSBNdXNpYyB0YWIgb2ZmZXJzLg0KICAgIExpc3Rlbih1c2l6ZSksDQogICAgLy8vIFRoZSBtdXNpYyBwYW5lbCdzIHZvbHVtZSBiYXIgKGEgZHJhZyByZWdpb24pLg0KICAgIFZvbHVtZUJhciwNCiAgICAvLy8gU2V0IHRoZSBzcGVha2VyIHZvbHVtZSAoMC4uPTEpLCBmcm9tIHRoZSB2b2x1bWUgYmFyLg0KICAgIFNldFZvbHVtZShmMzIpLA0KICAgIC8vLyBNdXRlIG9yIHVubXV0ZSB0aGUgc3BlYWtlcnMsIGZyb20gdGhlIHZvbHVtZSBiYXIncyBpY29uLg0KICAgIFRvZ2dsZU11dGUsDQp9DQoNCi8vLyBBIGNsaWNrYWJsZSByZWN0YW5nbGUgKERJUHMsIHJlbGF0aXZlIHRvIHRoZSBpc2xhbmQgY29udGVudCkgYW5kIHdoYXQgaXQgZG9lcy4NCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0NCnB1YiBzdHJ1Y3QgSGl0UmVnaW9uIHsNCiAgICBwdWIgcmVjdDogUmVjdEYsDQogICAgcHViIGFjdGlvbjogQWN0aW9uLA0KICAgIC8vLyBUaGUgcmVnaW9uIGNhbiBzdGFydCBhIGRyYWcgKGNsaXBib2FyZCBkcmFnLW91dCkuDQogICAgcHViIGRyYWc6IGJvb2wsDQp9DQoNCi8vLyBXaGF0IGEgZHJhZyBvbiBhIGBkcmFnYCByZWdpb24gcmVwb3J0cyBhdCBmcmFjdGlvbiBgZmAgYWNyb3NzIGl0Ow0KLy8vIGBkb25lYCBvbiByZWxlYXNlLiBBIHNlZWsgYmFyIHByZXZpZXdzIHdoaWxlIG1vdmluZyBhbmQgc2Vla3Mgb24gcmVsZWFzZS4NCnB1YiBmbiBkcmFnX2FjdGlvbihiYXNlOiAmQWN0aW9uLCBmOiBmMzIsIGRvbmU6IGJvb2wpIC0+IEFjdGlvbiB7DQogICAgdXNlIGNyYXRlOjpjb250cm9sczo6cGFuZWw6OkN0bEFjdGlvbjsNCiAgICBtYXRjaCBiYXNlIHsNCiAgICAgICAgQWN0aW9uOjpWb2x1bWVCYXIgPT4gQWN0aW9uOjpTZXRWb2x1bWUoZiksDQogICAgICAgIEFjdGlvbjo6Q3RsKEN0bEFjdGlvbjo6U2xpZGVyKHMpKSA9PiBBY3Rpb246OkN0bChDdGxBY3Rpb246OlNsaWRlKCpzLCBmLCBkb25lKSksDQogICAgICAgIF8gaWYgZG9uZSA9PiBBY3Rpb246Ok11c2ljKGNyYXRlOjptdXNpYzo6TXVzaWNBY3Rpb246OlNlZWsoZikpLA0KICAgICAgICBfID0+IEFjdGlvbjo6U2Vla1ByZXZpZXcoZiksDQogICAgfQ0KfQ0KDQovLy8gV2hhdCBob2xkaW5nIGFuZCBtb3ZpbmcgYSByZWdpb24gZG9lcyBpbnN0ZWFkIG9mIGl0cyBjbGljazogZHJhZ2dpbmcNCi8vLyBzb21ldGhpbmcgb3V0IG9mIHRoZSBpc2xhbmQuDQpwdWIgZm4gZHJhZ19vdXQoYTogJkFjdGlvbikgLT4gT3B0aW9uPEFjdGlvbj4gew0KICAgIHVzZSBjcmF0ZTo6Y2xpcGJvYXJkOjpwYW5lbDo6Q2xpcEFjdGlvbjsNCiAgICB1c2UgY3JhdGU6OnNoZWxmOjpwYW5lbDo6U2hlbGZBY3Rpb247DQogICAgbWF0Y2ggYSB7DQogICAgICAgIEFjdGlvbjo6Q2xpcChDbGlwQWN0aW9uOjpDb3B5KGlkKSkgPT4gU29tZShBY3Rpb246OkNsaXAoQ2xpcEFjdGlvbjo6RHJhZ1N0YXJ0KCppZCkpKSwNCiAgICAgICAgQWN0aW9uOjpTaGVsZihTaGVsZkFjdGlvbjo6U2hvdyhwYXRoKSkgPT4gU29tZShBY3Rpb246OlNoZWxmKFNoZWxmQWN0aW9uOjpEcmFnKHBhdGguY2xvbmUoKSkpKSwNCiAgICAgICAgQWN0aW9uOjpTaGVsZihTaGVsZkFjdGlvbjo6QWxsKSA9PiBTb21lKEFjdGlvbjo6U2hlbGYoU2hlbGZBY3Rpb246OkRyYWdBbGwpKSwNCiAgICAgICAgXyA9PiBOb25lLA0KICAgIH0NCn0NCg0KLy8vIFRoZSByZWdpb24gdW5kZXIgYSBwb2ludDsgdGhlIGxhc3QgZHJhd24gKHRvcG1vc3QpIHdpbnMuDQpwdWIgZm4gaGl0X3Rlc3QocmVnaW9uczogJltIaXRSZWdpb25dLCB4OiBmMzIsIHk6IGYzMikgLT4gT3B0aW9uPCZIaXRSZWdpb24+IHsNCiAgICByZWdpb25zLml0ZXIoKS5yZXYoKS5maW5kKHxyfCByLnJlY3QuY29udGFpbnMoeCwgeSkpDQp9DQoNCiNbY2ZnKHRlc3QpXQ0KbW9kIHRlc3RzIHsNCiAgICB1c2Ugc3VwZXI6Oio7DQogICAgdXNlIGNyYXRlOjpsYXlvdXQ6OlJlY3RGOw0KICAgIHVzZSBjcmF0ZTo6cGFuZWxzOjpQYW5lbElkOw0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGRyYWdnaW5nX3RoZV9tdXNpY192b2x1bWVfYmFyX3NldHNfdGhlX3ZvbHVtZV9ub3RfYV9zZWVrKCkgew0KICAgICAgICBhc3NlcnRfZXEhKGRyYWdfYWN0aW9uKCZBY3Rpb246OlZvbHVtZUJhciwgMC40LCBmYWxzZSksIEFjdGlvbjo6U2V0Vm9sdW1lKDAuNCkpOw0KICAgICAgICBhc3NlcnRfZXEhKGRyYWdfYWN0aW9uKCZBY3Rpb246OlZvbHVtZUJhciwgMC43LCB0cnVlKSwgQWN0aW9uOjpTZXRWb2x1bWUoMC43KSk7DQogICAgfQ0KDQogICAgZm4gcmVnaW9uKHg6IGYzMiwgaWQ6IFBhbmVsSWQpIC0+IEhpdFJlZ2lvbiB7DQogICAgICAgIEhpdFJlZ2lvbiB7IHJlY3Q6IFJlY3RGIHsgeCwgeTogMC4wLCB3OiAxMC4wLCBoOiAxMC4wIH0sIGFjdGlvbjogQWN0aW9uOjpTZWxlY3RUYWIoaWQpLCBkcmFnOiBmYWxzZSB9DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGhpdF90ZXN0X2xhc3RfZHJhd25fd2luc19hbmRfbWlzc2VzX3JldHVybl9ub25lKCkgew0KICAgICAgICBsZXQgcmVnaW9ucyA9IFtyZWdpb24oMC4wLCBQYW5lbElkOjpNdXNpYyksIHJlZ2lvbig1LjAsIFBhbmVsSWQ6OkNsaXBib2FyZCldOw0KICAgICAgICBhc3NlcnRfZXEhKGhpdF90ZXN0KCZyZWdpb25zLCA3LjAsIDUuMCkudW53cmFwKCkuYWN0aW9uLCBBY3Rpb246OlNlbGVjdFRhYihQYW5lbElkOjpDbGlwYm9hcmQpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShoaXRfdGVzdCgmcmVnaW9ucywgMi4wLCA1LjApLnVud3JhcCgpLmFjdGlvbiwgQWN0aW9uOjpTZWxlY3RUYWIoUGFuZWxJZDo6TXVzaWMpKTsNCiAgICAgICAgYXNzZXJ0IShoaXRfdGVzdCgmcmVnaW9ucywgNTAuMCwgNS4wKS5pc19ub25lKCkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBkcmFnZ2luZ19hX2NvbnRyb2xfc2xpZGVyX3JlcG9ydHNfdGhhdF9zbGlkZXJfbm90X2Ffc2VlaygpIHsNCiAgICAgICAgdXNlIGNyYXRlOjpjb250cm9sczo6cGFuZWw6OntDdGxBY3Rpb24sIFNsaWRlcn07DQogICAgICAgIGxldCB2b2wgPSBBY3Rpb246OkN0bChDdGxBY3Rpb246OlNsaWRlcihTbGlkZXI6OlZvbHVtZSkpOw0KICAgICAgICBhc3NlcnRfZXEhKGRyYWdfYWN0aW9uKCZ2b2wsIDAuNCwgZmFsc2UpLCBBY3Rpb246OkN0bChDdGxBY3Rpb246OlNsaWRlKFNsaWRlcjo6Vm9sdW1lLCAwLjQsIGZhbHNlKSkpOw0KICAgICAgICBhc3NlcnRfZXEhKGRyYWdfYWN0aW9uKCZ2b2wsIDAuNywgdHJ1ZSksIEFjdGlvbjo6Q3RsKEN0bEFjdGlvbjo6U2xpZGUoU2xpZGVyOjpWb2x1bWUsIDAuNywgdHJ1ZSkpKTsNCiAgICAgICAgbGV0IHNlZWsgPSBBY3Rpb246Ok11c2ljKGNyYXRlOjptdXNpYzo6TXVzaWNBY3Rpb246OlNlZWsoMC4wKSk7DQogICAgICAgIGFzc2VydF9lcSEoZHJhZ19hY3Rpb24oJnNlZWssIDAuMywgZmFsc2UpLCBBY3Rpb246OlNlZWtQcmV2aWV3KDAuMykpOw0KICAgICAgICBhc3NlcnRfZXEhKGRyYWdfYWN0aW9uKCZzZWVrLCAwLjMsIHRydWUpLCBBY3Rpb246Ok11c2ljKGNyYXRlOjptdXNpYzo6TXVzaWNBY3Rpb246OlNlZWsoMC4zKSkpOw0KICAgIH0NCn0NCg==
+//! Clickable regions recorded while drawing, and hit testing (pure).
+
+use crate::layout::RectF;
+use crate::panels::PanelId;
+
+/// Something the user can do by clicking. Panel tasks add their own variants.
+#[derive(Clone, Debug, PartialEq)]
+pub enum Action {
+    SelectTab(PanelId),
+    /// Put the fetched update in place.
+    Update,
+    /// Put the island back at the top centre.
+    ResetIsland,
+    Music(crate::music::MusicAction),
+    /// While dragging a seek bar: the fraction under the pointer.
+    SeekPreview(f32),
+    Task(crate::taskmgr::panel::TaskAction),
+    Clip(crate::clipboard::panel::ClipAction),
+    Notif(crate::notifications::panel::NotifAction),
+    Ctl(crate::controls::panel::CtlAction),
+    Cal(crate::calendar::panel::CalAction),
+    Todo(crate::todo::panel::TodoAction),
+    Note(crate::notes::panel::NoteAction),
+    Widget(crate::widgets::panel::WidgetAction),
+    Wall(crate::wallpaper::panel::WallAction),
+    Search(crate::search::panel::SearchAction),
+    Tool(crate::tools::panel::ToolAction),
+    Shelf(crate::shelf::panel::ShelfAction),
+    Time(crate::screentime::panel::TimeAction),
+    /// Opens an assistant from the AI tab.
+    Ai(usize),
+    /// One of the places the empty Music tab offers.
+    Listen(usize),
+    /// The music panel's volume bar (a drag region).
+    VolumeBar,
+    /// Set the speaker volume (0..=1), from the volume bar.
+    SetVolume(f32),
+    /// Mute or unmute the speakers, from the volume bar's icon.
+    ToggleMute,
+}
+
+/// A clickable rectangle (DIPs, relative to the island content) and what it does.
+#[derive(Clone, Debug, PartialEq)]
+pub struct HitRegion {
+    pub rect: RectF,
+    pub action: Action,
+    /// The region can start a drag (clipboard drag-out).
+    pub drag: bool,
+}
+
+/// What a drag on a `drag` region reports at fraction `f` across it;
+/// `done` on release. A seek bar previews while moving and seeks on release.
+pub fn drag_action(base: &Action, f: f32, done: bool) -> Action {
+    use crate::controls::panel::CtlAction;
+    match base {
+        Action::VolumeBar => Action::SetVolume(f),
+        Action::Ctl(CtlAction::Slider(s)) => Action::Ctl(CtlAction::Slide(*s, f, done)),
+        _ if done => Action::Music(crate::music::MusicAction::Seek(f)),
+        _ => Action::SeekPreview(f),
+    }
+}
+
+/// What holding and moving a region does instead of its click: dragging
+/// something out of the island.
+pub fn drag_out(a: &Action) -> Option<Action> {
+    use crate::clipboard::panel::ClipAction;
+    use crate::shelf::panel::ShelfAction;
+    match a {
+        Action::Clip(ClipAction::Copy(id)) => Some(Action::Clip(ClipAction::DragStart(*id))),
+        Action::Shelf(ShelfAction::Show(path)) => Some(Action::Shelf(ShelfAction::Drag(path.clone()))),
+        Action::Shelf(ShelfAction::All) => Some(Action::Shelf(ShelfAction::DragAll)),
+        _ => None,
+    }
+}
+
+/// The region under a point; the last drawn (topmost) wins.
+pub fn hit_test(regions: &[HitRegion], x: f32, y: f32) -> Option<&HitRegion> {
+    regions.iter().rev().find(|r| r.rect.contains(x, y))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::layout::RectF;
+    use crate::panels::PanelId;
+
+    #[test]
+    fn dragging_the_music_volume_bar_sets_the_volume_not_a_seek() {
+        assert_eq!(drag_action(&Action::VolumeBar, 0.4, false), Action::SetVolume(0.4));
+        assert_eq!(drag_action(&Action::VolumeBar, 0.7, true), Action::SetVolume(0.7));
+    }
+
+    fn region(x: f32, id: PanelId) -> HitRegion {
+        HitRegion { rect: RectF { x, y: 0.0, w: 10.0, h: 10.0 }, action: Action::SelectTab(id), drag: false }
+    }
+
+    #[test]
+    fn hit_test_last_drawn_wins_and_misses_return_none() {
+        let regions = [region(0.0, PanelId::Music), region(5.0, PanelId::Clipboard)];
+        assert_eq!(hit_test(&regions, 7.0, 5.0).unwrap().action, Action::SelectTab(PanelId::Clipboard));
+        assert_eq!(hit_test(&regions, 2.0, 5.0).unwrap().action, Action::SelectTab(PanelId::Music));
+        assert!(hit_test(&regions, 50.0, 5.0).is_none());
+    }
+
+    #[test]
+    fn dragging_a_control_slider_reports_that_slider_not_a_seek() {
+        use crate::controls::panel::{CtlAction, Slider};
+        let vol = Action::Ctl(CtlAction::Slider(Slider::Volume));
+        assert_eq!(drag_action(&vol, 0.4, false), Action::Ctl(CtlAction::Slide(Slider::Volume, 0.4, false)));
+        assert_eq!(drag_action(&vol, 0.7, true), Action::Ctl(CtlAction::Slide(Slider::Volume, 0.7, true)));
+        let seek = Action::Music(crate::music::MusicAction::Seek(0.0));
+        assert_eq!(drag_action(&seek, 0.3, false), Action::SeekPreview(0.3));
+        assert_eq!(drag_action(&seek, 0.3, true), Action::Music(crate::music::MusicAction::Seek(0.3)));
+    }
+}

@@ -1,1 +1,427 @@
-Ly8hIFJlYWRpbmcgYW5kIHdyaXRpbmcgdGhlIFdpbmRvd3MgY2xpcGJvYXJkIChVSSB0aHJlYWQgb25seSkuDQoNCnVzZSBzdGQ6OnRpbWU6OkR1cmF0aW9uOw0KDQp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OntIQU5ETEUsIEhHTE9CQUwsIEhXTkR9Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkRhdGFFeGNoYW5nZTo6ew0KICAgIEFkZENsaXBib2FyZEZvcm1hdExpc3RlbmVyLCBDbG9zZUNsaXBib2FyZCwgRW1wdHlDbGlwYm9hcmQsIEVudW1DbGlwYm9hcmRGb3JtYXRzLCBHZXRDbGlwYm9hcmREYXRhLCBHZXRDbGlwYm9hcmRPd25lciwNCiAgICBHZXRDbGlwYm9hcmRGb3JtYXROYW1lVywgSXNDbGlwYm9hcmRGb3JtYXRBdmFpbGFibGUsIE9wZW5DbGlwYm9hcmQsIFJlZ2lzdGVyQ2xpcGJvYXJkRm9ybWF0VywgU2V0Q2xpcGJvYXJkRGF0YSwNCn07DQp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6TWVtb3J5Ojp7R01FTV9NT1ZFQUJMRSwgR2xvYmFsQWxsb2MsIEdsb2JhbExvY2ssIEdsb2JhbFNpemUsIEdsb2JhbFVubG9ja307DQp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6T2xlOjp7Q0ZfRElCLCBDRl9IRFJPUCwgQ0ZfVU5JQ09ERVRFWFR9Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6SW5wdXQ6OktleWJvYXJkQW5kTW91c2U6OnsNCiAgICBJTlBVVCwgSU5QVVRfMCwgSU5QVVRfS0VZQk9BUkQsIEtFWUJEX0VWRU5UX0ZMQUdTLCBLRVlCRElOUFVULCBLRVlFVkVOVEZfS0VZVVAsIFNlbmRJbnB1dCwgVklSVFVBTF9LRVksIFZLX0NPTlRST0wsDQogICAgVktfViwNCn07DQp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpTaGVsbDo6e0RyYWdRdWVyeUZpbGVXLCBIRFJPUH07DQp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjp7R2V0Q2xhc3NOYW1lVywgR2V0Rm9yZWdyb3VuZFdpbmRvdywgR2V0V2luZG93VGhyZWFkUHJvY2Vzc0lkfTsNCnVzZSB3aW5kb3dzOjpjb3JlOjp7SFNUUklORywgUmVzdWx0fTsNCg0KLy8vIE91ciBvd24gbWFya2VyLCBzbyBjb3B5aW5nIGFuIGl0ZW0gYmFjayBpc24ndCByZWNvcmRlZCBhZ2Fpbi4NCnB1YiBjb25zdCBJTlRFUk5BTF9GT1JNQVQ6ICZzdHIgPSAiUGl4ZWxQZXJjaEludGVybmFsIjsNCi8vLyBGb3JtYXRzIHBhc3N3b3JkIG1hbmFnZXJzIGFuZCBwcml2YXRlIGFwcHMgdXNlIHRvIG9wdCBvdXQgb2YgaGlzdG9yeS4NCnB1YiBjb25zdCBQUklWQVRFX0ZPUk1BVFM6IFsmc3RyOyAyXSA9IFsiRXhjbHVkZUNsaXBib2FyZENvbnRlbnRGcm9tTW9uaXRvclByb2Nlc3NpbmciLCAiQ2xpcGJvYXJkIFZpZXdlciBJZ25vcmUiXTsNCmNvbnN0IE9QRU5fVFJJRVM6IHUzMiA9IDM7DQpjb25zdCBPUEVOX1JFVFJZX01TOiB1NjQgPSA1MDsNCmNvbnN0IERJQl9IRUFERVI6IHVzaXplID0gNDA7DQpjb25zdCBCTVBfRklMRV9IRUFERVI6IHVzaXplID0gMTQ7DQpjb25zdCBCSV9CSVRGSUVMRFM6IHUzMiA9IDM7DQoNCi8vLyBXaGF0IHRvIGRvIHdpdGggYSBjbGlwYm9hcmQgY2hhbmdlOiBgTm9uZWAgdG8gaWdub3JlIGl0LCBvdGhlcndpc2UNCi8vLyB3aGV0aGVyIGl0IGlzIHByaXZhdGUgKGEgcGFzc3dvcmQgbWFuYWdlciBvciBhbiBhcHAgdGhhdCBvcHRlZCBvdXQgb2YNCi8vLyBoaXN0b3J5KS4gYG5hbWVzYCBhcmUgdGhlIHJlZ2lzdGVyZWQgZm9ybWF0IG5hbWVzIHByZXNlbnQ7DQovLy8gYGNhbl9pbmNsdWRlYCBpcyB0aGUgYENhbkluY2x1ZGVJbkNsaXBib2FyZEhpc3RvcnlgIERXT1JEIHdoZW4gcHJlc2VudC4NCnB1YiBmbiBjYXB0dXJlX2RlY2lzaW9uKHBhdXNlZDogYm9vbCwgbmFtZXM6ICZbU3RyaW5nXSwgY2FuX2luY2x1ZGU6IE9wdGlvbjx1MzI+LCBrZWVwX3ByaXZhdGU6IGJvb2wpIC0+IE9wdGlvbjxib29sPiB7DQogICAgaWYgcGF1c2VkIHx8IG5hbWVzLml0ZXIoKS5hbnkofG58IG4gPT0gSU5URVJOQUxfRk9STUFUKSB7DQogICAgICAgIHJldHVybiBOb25lOw0KICAgIH0NCiAgICBsZXQgcHJpdmF0ZSA9IGNhbl9pbmNsdWRlID09IFNvbWUoMCkgfHwgbmFtZXMuaXRlcigpLmFueSh8bnwgUFJJVkFURV9GT1JNQVRTLmNvbnRhaW5zKCZuLmFzX3N0cigpKSk7DQogICAgKCFwcml2YXRlIHx8IGtlZXBfcHJpdmF0ZSkudGhlbl9zb21lKHByaXZhdGUpDQp9DQoNCi8vLyBQcm9ncmFtcyB0aGF0IHNhdmUgdGhlaXIgcGljdHVyZXMgYXMgZmlsZXMgdGhlbXNlbHZlczogYSBjb3B5IGtlcHQgaW4NCi8vLyB0aGUgaGlzdG9yeSB0b28gd291bGQgYmUgdGhlIHNhbWUgcGljdHVyZSB0d2ljZSAoIzIyKS4NCmNvbnN0IFNBVkVTX0lUU19QSUNUVVJFUzogWyZzdHI7IDJdID0gWyJzbmlwcGluZ3Rvb2wuZXhlIiwgInNjcmVlbmNsaXBwaW5naG9zdC5leGUiXTsNCg0KLy8vIFdoZXRoZXIgYSBjb3B5IGZyb20gdGhlIHByb2dyYW0gYG93bmVyYCAoZmlsZSBuYW1lLCBsb3dlcmNhc2UpIGlzIGtlcHQ6DQovLy8gbm90IGZyb20gYW4gYXBwIHRoZSBwZXJzb24gc2FpZCB0byBza2lwLCBub3IgYSBwaWN0dXJlIGEgc2NyZWVuc2hvdCB0b29sDQovLy8gaGFzIGFscmVhZHkgc2F2ZWQuDQpwdWIgZm4ga2VlcF9jb3B5KG93bmVyOiBPcHRpb248JnN0cj4sIHBpY3R1cmU6IGJvb2wsIHNraXA6ICZbU3RyaW5nXSkgLT4gYm9vbCB7DQogICAgbGV0IFNvbWUob3duZXIpID0gb3duZXIgZWxzZSB7IHJldHVybiB0cnVlIH07DQogICAgIXNraXAuaXRlcigpLmFueSh8c3wgcy5lcV9pZ25vcmVfYXNjaWlfY2FzZShvd25lcikpICYmICEocGljdHVyZSAmJiBTQVZFU19JVFNfUElDVFVSRVMuY29udGFpbnMoJm93bmVyKSkNCn0NCg0KLy8vIFRoZSBwcm9ncmFtIHRoYXQgcHV0IHdoYXQgaXMgb24gdGhlIGNsaXBib2FyZCB0aGVyZSAoZmlsZSBuYW1lLA0KLy8vIGxvd2VyY2FzZSksIHdoaWxlIHRoZSBjbGlwYm9hcmQgaXMgb3Blbi4NCmZuIG93bmVyX2FwcCgpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICBsZXQgdyA9IHVuc2FmZSB7IEdldENsaXBib2FyZE93bmVyKCkgfS5vaygpPzsNCiAgICBsZXQgbXV0IHBpZCA9IDB1MzI7DQogICAgdW5zYWZlIHsgR2V0V2luZG93VGhyZWFkUHJvY2Vzc0lkKHcsIFNvbWUoJm11dCBwaWQpKSB9Ow0KICAgIGxldCBwYXRoID0gY3JhdGU6OnRhc2ttZ3I6OnN5czo6ZXhlX3BhdGgocGlkKT87DQogICAgcGF0aC5yc3BsaXQoWydcXCcsICcvJ10pLm5leHQoKS5tYXAoc3RyOjp0b19sb3dlcmNhc2UpDQp9DQoNCi8vLyBBIGBDRl9IRFJPUGAgcGF5bG9hZDogYSBEUk9QRklMRVMgaGVhZGVyIHRoZW4gdGhlIHdpZGUgcGF0aHMsIGVhY2gNCi8vLyBudWxsLXRlcm1pbmF0ZWQsIHdpdGggYW4gZXh0cmEgbnVsbCBhdCB0aGUgZW5kLg0KcHViIGZuIGRyb3BmaWxlc19ieXRlcyhwYXRoczogJltTdHJpbmddKSAtPiBWZWM8dTg+IHsNCiAgICBsZXQgbXV0IGIgPSBWZWM6Om5ldygpOw0KICAgIGIuZXh0ZW5kX2Zyb21fc2xpY2UoJjIwdTMyLnRvX2xlX2J5dGVzKCkpOyAvLyBwRmlsZXMNCiAgICBiLmV4dGVuZF9mcm9tX3NsaWNlKCZbMDsgOF0pOyAvLyBwdA0KICAgIGIuZXh0ZW5kX2Zyb21fc2xpY2UoJjB1MzIudG9fbGVfYnl0ZXMoKSk7IC8vIGZOQw0KICAgIGIuZXh0ZW5kX2Zyb21fc2xpY2UoJjF1MzIudG9fbGVfYnl0ZXMoKSk7IC8vIGZXaWRlDQogICAgZm9yIHAgaW4gcGF0aHMgew0KICAgICAgICBmb3IgdSBpbiBwLmVuY29kZV91dGYxNigpLmNoYWluKFswXSkgew0KICAgICAgICAgICAgYi5leHRlbmRfZnJvbV9zbGljZSgmdS50b19sZV9ieXRlcygpKTsNCiAgICAgICAgfQ0KICAgIH0NCiAgICBiLmV4dGVuZF9mcm9tX3NsaWNlKCZbMCwgMF0pOw0KICAgIGINCn0NCg0KLy8vIEEgYm90dG9tLXVwIDMyLWJpdCBgQ0ZfRElCYCAoQklUTUFQSU5GT0hFQURFUiArIHJvd3MpIGZyb20gdG9wLWRvd24gQkdSQS4NCnB1YiBmbiBkaWJfZnJvbV9iZ3JhKHc6IHUzMiwgaDogdTMyLCBiZ3JhOiAmW3U4XSkgLT4gVmVjPHU4PiB7DQogICAgbGV0IHN0cmlkZSA9IHcgYXMgdXNpemUgKiA0Ow0KICAgIGxldCBtdXQgZCA9IFZlYzo6d2l0aF9jYXBhY2l0eShESUJfSEVBREVSICsgc3RyaWRlICogaCBhcyB1c2l6ZSk7DQogICAgZC5leHRlbmRfZnJvbV9zbGljZSgmKERJQl9IRUFERVIgYXMgdTMyKS50b19sZV9ieXRlcygpKTsNCiAgICBkLmV4dGVuZF9mcm9tX3NsaWNlKCYodyBhcyBpMzIpLnRvX2xlX2J5dGVzKCkpOw0KICAgIGQuZXh0ZW5kX2Zyb21fc2xpY2UoJihoIGFzIGkzMikudG9fbGVfYnl0ZXMoKSk7DQogICAgZC5leHRlbmRfZnJvbV9zbGljZSgmMXUxNi50b19sZV9ieXRlcygpKTsgLy8gcGxhbmVzDQogICAgZC5leHRlbmRfZnJvbV9zbGljZSgmMzJ1MTYudG9fbGVfYnl0ZXMoKSk7IC8vIGJpdCBjb3VudA0KICAgIGQuZXh0ZW5kX2Zyb21fc2xpY2UoJjB1MzIudG9fbGVfYnl0ZXMoKSk7IC8vIEJJX1JHQg0KICAgIGQuZXh0ZW5kX2Zyb21fc2xpY2UoJigoc3RyaWRlICogaCBhcyB1c2l6ZSkgYXMgdTMyKS50b19sZV9ieXRlcygpKTsNCiAgICBkLmV4dGVuZF9mcm9tX3NsaWNlKCZbMDsgMTZdKTsgLy8gcmVzb2x1dGlvbiwgY29sb3VycyB1c2VkL2ltcG9ydGFudA0KICAgIGZvciByb3cgaW4gYmdyYS5jaHVua3NfZXhhY3Qoc3RyaWRlKS5yZXYoKSB7DQogICAgICAgIGQuZXh0ZW5kX2Zyb21fc2xpY2Uocm93KTsNCiAgICB9DQogICAgZA0KfQ0KDQovLy8gQSAuYm1wIGZpbGUgKEJJVE1BUEZJTEVIRUFERVIgKyBgZGliYCkgc28gV0lDIGNhbiBkZWNvZGUgYSBgQ0ZfRElCYC4NCnB1YiBmbiBibXBfZnJvbV9kaWIoZGliOiAmW3U4XSkgLT4gT3B0aW9uPFZlYzx1OD4+IHsNCiAgICBpZiBkaWIubGVuKCkgPCBESUJfSEVBREVSIHsNCiAgICAgICAgcmV0dXJuIE5vbmU7DQogICAgfQ0KICAgIGxldCB1MzJfYXQgPSB8YXQ6IHVzaXplfCB1MzI6OmZyb21fbGVfYnl0ZXMoZGliW2F0Li5hdCArIDRdLnRyeV9pbnRvKCkudW53cmFwX29yX2RlZmF1bHQoKSk7DQogICAgbGV0IGhlYWRlciA9IHUzMl9hdCgwKSBhcyB1c2l6ZTsNCiAgICBsZXQgYml0cyA9IHUxNjo6ZnJvbV9sZV9ieXRlcyhbZGliWzE0XSwgZGliWzE1XV0pIGFzIHUzMjsNCiAgICBsZXQgY29tcHJlc3Npb24gPSB1MzJfYXQoMTYpOw0KICAgIGxldCB1c2VkID0gdTMyX2F0KDMyKTsNCiAgICBsZXQgcGFsZXR0ZSA9IGlmIHVzZWQgPiAwIHsgdXNlZCB9IGVsc2UgaWYgYml0cyA8PSA4IHsgMSA8PCBiaXRzIH0gZWxzZSB7IDAgfSBhcyB1c2l6ZSAqIDQ7DQogICAgbGV0IG1hc2tzID0gaWYgY29tcHJlc3Npb24gPT0gQklfQklURklFTERTICYmIGhlYWRlciA9PSBESUJfSEVBREVSIHsgMTIgfSBlbHNlIHsgMCB9Ow0KICAgIGxldCBvZmZzZXQgPSBCTVBfRklMRV9IRUFERVIgKyBoZWFkZXIgKyBwYWxldHRlICsgbWFza3M7DQogICAgbGV0IHRvdGFsID0gQk1QX0ZJTEVfSEVBREVSICsgZGliLmxlbigpOw0KICAgIGxldCBtdXQgYiA9IFZlYzo6d2l0aF9jYXBhY2l0eSh0b3RhbCk7DQogICAgYi5leHRlbmRfZnJvbV9zbGljZShiIkJNIik7DQogICAgYi5leHRlbmRfZnJvbV9zbGljZSgmKHRvdGFsIGFzIHUzMikudG9fbGVfYnl0ZXMoKSk7DQogICAgYi5leHRlbmRfZnJvbV9zbGljZSgmWzA7IDRdKTsNCiAgICBiLmV4dGVuZF9mcm9tX3NsaWNlKCYob2Zmc2V0IGFzIHUzMikudG9fbGVfYnl0ZXMoKSk7DQogICAgYi5leHRlbmRfZnJvbV9zbGljZShkaWIpOw0KICAgIFNvbWUoYikNCn0NCg0KLy8vIFdoYXQgYSBjbGlwYm9hcmQgY2hhbmdlIGhlbGQsIGluIHByaW9yaXR5IG9yZGVyLg0KcHViIGVudW0gQ2FwdHVyZWQgew0KICAgIEZpbGVzKFZlYzxTdHJpbmc+KSwNCiAgICAvLy8gRW5jb2RlZCBpbWFnZSBieXRlcyAoUE5HLCBvciBCTVAgYnVpbHQgZnJvbSBhIERJQikuDQogICAgSW1hZ2UoVmVjPHU4PiksDQogICAgVGV4dChTdHJpbmcpLA0KfQ0KDQovLy8gU3RhcnRzIGBXTV9DTElQQk9BUkRVUERBVEVgIG1lc3NhZ2VzIHRvIGBod25kYC4NCnB1YiBmbiBsaXN0ZW4oaHduZDogSFdORCkgLT4gUmVzdWx0PCgpPiB7DQogICAgdW5zYWZlIHsgQWRkQ2xpcGJvYXJkRm9ybWF0TGlzdGVuZXIoaHduZCkgfQ0KfQ0KDQpmbiBmb3JtYXQobmFtZTogJnN0cikgLT4gdTMyIHsNCiAgICB1bnNhZmUgeyBSZWdpc3RlckNsaXBib2FyZEZvcm1hdFcoJkhTVFJJTkc6OmZyb20obmFtZSkpIH0NCn0NCg0KLy8vIE9wZW5zIHRoZSBjbGlwYm9hcmQsIHJldHJ5aW5nIGJyaWVmbHkgd2hlbiBhbm90aGVyIGFwcCBob2xkcyBpdC4NCmZuIG9wZW4oaHduZDogSFdORCkgLT4gYm9vbCB7DQogICAgZm9yIGkgaW4gMC4uT1BFTl9UUklFUyB7DQogICAgICAgIGlmIHVuc2FmZSB7IE9wZW5DbGlwYm9hcmQoU29tZShod25kKSkgfS5pc19vaygpIHsNCiAgICAgICAgICAgIHJldHVybiB0cnVlOw0KICAgICAgICB9DQogICAgICAgIGlmIGkgKyAxIDwgT1BFTl9UUklFUyB7DQogICAgICAgICAgICBzdGQ6OnRocmVhZDo6c2xlZXAoRHVyYXRpb246OmZyb21fbWlsbGlzKE9QRU5fUkVUUllfTVMpKTsNCiAgICAgICAgfQ0KICAgIH0NCiAgICBmYWxzZQ0KfQ0KDQovLy8gQnl0ZXMgb2YgYSBjbGlwYm9hcmQgZm9ybWF0ICh0aGUgY2xpcGJvYXJkIG11c3QgYmUgb3BlbikuDQpmbiBieXRlc19vZihmbXQ6IHUzMikgLT4gT3B0aW9uPFZlYzx1OD4+IHsNCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgaCA9IEdldENsaXBib2FyZERhdGEoZm10KS5vaygpPzsNCiAgICAgICAgbGV0IGcgPSBIR0xPQkFMKGguMCk7DQogICAgICAgIGxldCBzaXplID0gR2xvYmFsU2l6ZShnKTsNCiAgICAgICAgbGV0IHAgPSBHbG9iYWxMb2NrKGcpIGFzICpjb25zdCB1ODsNCiAgICAgICAgaWYgcC5pc19udWxsKCkgew0KICAgICAgICAgICAgcmV0dXJuIE5vbmU7DQogICAgICAgIH0NCiAgICAgICAgbGV0IG91dCA9IHN0ZDo6c2xpY2U6OmZyb21fcmF3X3BhcnRzKHAsIHNpemUpLnRvX3ZlYygpOw0KICAgICAgICBsZXQgXyA9IEdsb2JhbFVubG9jayhnKTsNCiAgICAgICAgU29tZShvdXQpDQogICAgfQ0KfQ0KDQpmbiBmb3JtYXRfbmFtZXMoKSAtPiBWZWM8U3RyaW5nPiB7DQogICAgbGV0IG11dCBuYW1lcyA9IFZlYzo6bmV3KCk7DQogICAgbGV0IG11dCBmID0gMDsNCiAgICBsb29wIHsNCiAgICAgICAgZiA9IHVuc2FmZSB7IEVudW1DbGlwYm9hcmRGb3JtYXRzKGYpIH07DQogICAgICAgIGlmIGYgPT0gMCB7DQogICAgICAgICAgICBicmVhazsNCiAgICAgICAgfQ0KICAgICAgICBsZXQgbXV0IGJ1ZiA9IFswdTE2OyAxMjhdOw0KICAgICAgICBsZXQgbiA9IHVuc2FmZSB7IEdldENsaXBib2FyZEZvcm1hdE5hbWVXKGYsICZtdXQgYnVmKSB9Ow0KICAgICAgICBpZiBuID4gMCB7DQogICAgICAgICAgICBuYW1lcy5wdXNoKFN0cmluZzo6ZnJvbV91dGYxNl9sb3NzeSgmYnVmWy4ubiBhcyB1c2l6ZV0pKTsNCiAgICAgICAgfQ0KICAgIH0NCiAgICBuYW1lcw0KfQ0KDQpmbiBmaWxlcygpIC0+IE9wdGlvbjxWZWM8U3RyaW5nPj4gew0KICAgIGxldCBoID0gdW5zYWZlIHsgR2V0Q2xpcGJvYXJkRGF0YShDRl9IRFJPUC4wIGFzIHUzMikgfS5vaygpPzsNCiAgICBTb21lKGZpbGVzX2luKEhEUk9QKGguMCkpKS5maWx0ZXIofGZ8ICFmLmlzX2VtcHR5KCkpDQp9DQoNCi8vLyBUaGUgcGF0aHMgaW4gYSBgQ0ZfSERST1BgIHBheWxvYWQuDQpwdWIgZm4gZmlsZXNfaW4oZHJvcDogSERST1ApIC0+IFZlYzxTdHJpbmc+IHsNCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgbiA9IERyYWdRdWVyeUZpbGVXKGRyb3AsIHUzMjo6TUFYLCBOb25lKTsNCiAgICAgICAgbGV0IG9uZSA9IHxpOiB1MzJ8IHsNCiAgICAgICAgICAgIGxldCBsZW4gPSBEcmFnUXVlcnlGaWxlVyhkcm9wLCBpLCBOb25lKSBhcyB1c2l6ZTsNCiAgICAgICAgICAgIGxldCBtdXQgYnVmID0gdmVjIVswdTE2OyBsZW4gKyAxXTsNCiAgICAgICAgICAgIERyYWdRdWVyeUZpbGVXKGRyb3AsIGksIFNvbWUoJm11dCBidWYpKTsNCiAgICAgICAgICAgIFN0cmluZzo6ZnJvbV91dGYxNl9sb3NzeSgmYnVmWy4ubGVuXSkNCiAgICAgICAgfTsNCiAgICAgICAgKDAuLm4pLm1hcChvbmUpLmNvbGxlY3QoKQ0KICAgIH0NCn0NCg0KZm4gdGV4dCgpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICBsZXQgYiA9IGJ5dGVzX29mKENGX1VOSUNPREVURVhULjAgYXMgdTMyKT87DQogICAgbGV0IHdpZGU6IFZlYzx1MTY+ID0gYi5jaHVua3NfZXhhY3QoMikubWFwKHxjfCB1MTY6OmZyb21fbGVfYnl0ZXMoW2NbMF0sIGNbMV1dKSkudGFrZV93aGlsZSh8JnV8IHUgIT0gMCkuY29sbGVjdCgpOw0KICAgIFNvbWUoU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZ3aWRlKSkNCn0NCg0KZm4gcmVhZF9vcGVuKHBhdXNlZDogYm9vbCwga2VlcF9wcml2YXRlOiBib29sLCBza2lwOiAmW1N0cmluZ10pIC0+IE9wdGlvbjwoQ2FwdHVyZWQsIGJvb2wsIE9wdGlvbjxTdHJpbmc+KT4gew0KICAgIGxldCBjYW4gPSBmb3JtYXQoIkNhbkluY2x1ZGVJbkNsaXBib2FyZEhpc3RvcnkiKTsNCiAgICBsZXQgY2FuX2luY2x1ZGUgPSB1bnNhZmUgeyBJc0NsaXBib2FyZEZvcm1hdEF2YWlsYWJsZShjYW4pIH0NCiAgICAgICAgLmlzX29rKCkNCiAgICAgICAgLnRoZW4ofHwgYnl0ZXNfb2YoY2FuKSkNCiAgICAgICAgLmZsYXR0ZW4oKQ0KICAgICAgICAuYW5kX3RoZW4ofGJ8IGIuZ2V0KC4uNCkubWFwKHx4fCB1MzI6OmZyb21fbGVfYnl0ZXMoW3hbMF0sIHhbMV0sIHhbMl0sIHhbM11dKSkpOw0KICAgIGxldCBwcml2YXRlID0gY2FwdHVyZV9kZWNpc2lvbihwYXVzZWQsICZmb3JtYXRfbmFtZXMoKSwgY2FuX2luY2x1ZGUsIGtlZXBfcHJpdmF0ZSk/Ow0KICAgIGxldCBoYXMgPSB8ZjogdTMyfCB1bnNhZmUgeyBJc0NsaXBib2FyZEZvcm1hdEF2YWlsYWJsZShmKSB9LmlzX29rKCk7DQogICAgbGV0IHBuZyA9IGZvcm1hdCgiUE5HIik7DQogICAgbGV0IGdvdCA9IGlmIGhhcyhDRl9IRFJPUC4wIGFzIHUzMikgew0KICAgICAgICBmaWxlcygpLm1hcChDYXB0dXJlZDo6RmlsZXMpDQogICAgfSBlbHNlIGlmIGhhcyhwbmcpIHsNCiAgICAgICAgYnl0ZXNfb2YocG5nKS5tYXAoQ2FwdHVyZWQ6OkltYWdlKQ0KICAgIH0gZWxzZSBpZiBoYXMoQ0ZfRElCLjAgYXMgdTMyKSB7DQogICAgICAgIGJ5dGVzX29mKENGX0RJQi4wIGFzIHUzMikuYW5kX3RoZW4ofGR8IGJtcF9mcm9tX2RpYigmZCkpLm1hcChDYXB0dXJlZDo6SW1hZ2UpDQogICAgfSBlbHNlIGlmIGhhcyhDRl9VTklDT0RFVEVYVC4wIGFzIHUzMikgew0KICAgICAgICB0ZXh0KCkubWFwKENhcHR1cmVkOjpUZXh0KQ0KICAgIH0gZWxzZSB7DQogICAgICAgIE5vbmUNCiAgICB9Ow0KICAgIGxldCBhcHAgPSBvd25lcl9hcHAoKTsNCiAgICBnb3QuZmlsdGVyKHxjfCBrZWVwX2NvcHkoYXBwLmFzX2RlcmVmKCksIG1hdGNoZXMhKGMsIENhcHR1cmVkOjpJbWFnZShfKSksIHNraXApKS5tYXAofGN8IChjLCBwcml2YXRlLCBhcHApKQ0KfQ0KDQovLy8gVGhlIHRleHQgb24gdGhlIGNsaXBib2FyZCwgZm9yIHBhc3RpbmcuDQpwdWIgZm4gcmVhZF90ZXh0KGh3bmQ6IEhXTkQpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICBpZiAhb3Blbihod25kKSB7DQogICAgICAgIHJldHVybiBOb25lOw0KICAgIH0NCiAgICBsZXQgb3V0ID0gdW5zYWZlIHsgSXNDbGlwYm9hcmRGb3JtYXRBdmFpbGFibGUoQ0ZfVU5JQ09ERVRFWFQuMCBhcyB1MzIpIH0ub2soKS5hbmRfdGhlbih8X3wgdGV4dCgpKTsNCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgXyA9IENsb3NlQ2xpcGJvYXJkKCk7DQogICAgfQ0KICAgIG91dA0KfQ0KDQovLy8gUmVhZHMgdGhlIGNsaXBib2FyZCBhZnRlciBgV01fQ0xJUEJPQVJEVVBEQVRFYDsgYE5vbmVgIHdoZW4gc2tpcHBlZCwNCi8vLyBlbXB0eSwgb3IgYW5vdGhlciBhcHAga2VlcHMgaXQgbG9ja2VkLg0KLy8vIFJldHVybnMgdGhlIGNvbnRlbnQsIHdoZXRoZXIgaXQgaXMgcHJpdmF0ZSwgYW5kIHRoZSBwcm9ncmFtIGl0IGNhbWUgZnJvbS4NCnB1YiBmbiByZWFkKGh3bmQ6IEhXTkQsIHBhdXNlZDogYm9vbCwga2VlcF9wcml2YXRlOiBib29sLCBza2lwOiAmW1N0cmluZ10pIC0+IE9wdGlvbjwoQ2FwdHVyZWQsIGJvb2wsIE9wdGlvbjxTdHJpbmc+KT4gew0KICAgIGlmIHBhdXNlZCB8fCAhb3Blbihod25kKSB7DQogICAgICAgIHJldHVybiBOb25lOw0KICAgIH0NCiAgICBsZXQgb3V0ID0gcmVhZF9vcGVuKHBhdXNlZCwga2VlcF9wcml2YXRlLCBza2lwKTsNCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgXyA9IENsb3NlQ2xpcGJvYXJkKCk7DQogICAgfQ0KICAgIG91dA0KfQ0KDQpmbiBzZXQoZm10OiB1MzIsIGRhdGE6ICZbdThdKSAtPiBSZXN1bHQ8KCk+IHsNCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgZyA9IEdsb2JhbEFsbG9jKEdNRU1fTU9WRUFCTEUsIGRhdGEubGVuKCkubWF4KDEpKT87DQogICAgICAgIGxldCBwID0gR2xvYmFsTG9jayhnKSBhcyAqbXV0IHU4Ow0KICAgICAgICBpZiAhcC5pc19udWxsKCkgew0KICAgICAgICAgICAgc3RkOjpwdHI6OmNvcHlfbm9ub3ZlcmxhcHBpbmcoZGF0YS5hc19wdHIoKSwgcCwgZGF0YS5sZW4oKSk7DQogICAgICAgICAgICBsZXQgXyA9IEdsb2JhbFVubG9jayhnKTsNCiAgICAgICAgfQ0KICAgICAgICAvLyBPbiBzdWNjZXNzIHRoZSBjbGlwYm9hcmQgb3ducyB0aGUgbWVtb3J5Lg0KICAgICAgICBTZXRDbGlwYm9hcmREYXRhKGZtdCwgU29tZShIQU5ETEUoZy4wKSkpPzsNCiAgICAgICAgT2soKCkpDQogICAgfQ0KfQ0KDQovLy8gRGVza3RvcCBhbmQgdGFza2JhciB3aW5kb3dzOiBwYXN0aW5nIHRoZXJlIG1lYW5zIG5vdGhpbmcgKG9yIHdvdWxkDQovLy8gZHJvcCBmaWxlcyBvbiB0aGUgZGVza3RvcCksIHNvIGEgY2xpY2sgb25seSBjb3BpZXMuDQpjb25zdCBOT19QQVNURV9DTEFTU0VTOiBbJnN0cjsgNF0gPSBbIlByb2dtYW4iLCAiV29ya2VyVyIsICJTaGVsbF9UcmF5V25kIiwgIlNoZWxsX1NlY29uZGFyeVRyYXlXbmQiXTsNCg0KLy8vIFdoZXRoZXIgY2xpY2tpbmcgYSBjYXJkIHNob3VsZCBhbHNvIHBhc3RlIGludG8gdGhlIGZvY3VzZWQgYXBwLg0KLy8vIGBjbGFzc2AgaXMgdGhlIGZvcmVncm91bmQgd2luZG93J3MgY2xhc3M7IGBpc19zZWxmYCB3aGVuIGl0IGlzIG91cnMuDQpwdWIgZm4gc2hvdWxkX3Bhc3RlKGVuYWJsZWQ6IGJvb2wsIGNsYXNzOiBPcHRpb248JnN0cj4sIGlzX3NlbGY6IGJvb2wpIC0+IGJvb2wgew0KICAgIGVuYWJsZWQgJiYgIWlzX3NlbGYgJiYgY2xhc3MuaXNfc29tZV9hbmQofGN8ICFOT19QQVNURV9DTEFTU0VTLmNvbnRhaW5zKCZjKSkNCn0NCg0KLy8vIFRoZSBmb3JlZ3JvdW5kIHdpbmRvdyBhbmQgaXRzIGNsYXNzIG5hbWUuDQpwdWIgZm4gZm9yZWdyb3VuZCgpIC0+IChIV05ELCBPcHRpb248U3RyaW5nPikgew0KICAgIHVuc2FmZSB7DQogICAgICAgIGxldCBoID0gR2V0Rm9yZWdyb3VuZFdpbmRvdygpOw0KICAgICAgICBpZiBoLmlzX2ludmFsaWQoKSB7DQogICAgICAgICAgICByZXR1cm4gKGgsIE5vbmUpOw0KICAgICAgICB9DQogICAgICAgIGxldCBtdXQgYnVmID0gWzB1MTY7IDEyOF07DQogICAgICAgIGxldCBuID0gR2V0Q2xhc3NOYW1lVyhoLCAmbXV0IGJ1Zik7DQogICAgICAgIChoLCAobiA+IDApLnRoZW4ofHwgU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZidWZbLi5uIGFzIHVzaXplXSkpKQ0KICAgIH0NCn0NCg0KLy8vIFByZXNzZXMgQ3RybCtWIGluIHdoYXRldmVyIGFwcCBoYXMga2V5Ym9hcmQgZm9jdXMuDQpwdWIgZm4gc2VuZF9wYXN0ZSgpIHsNCiAgICBsZXQga2V5ID0gfHZrOiBWSVJUVUFMX0tFWSwgdXA6IGJvb2x8IElOUFVUIHsNCiAgICAgICAgciN0eXBlOiBJTlBVVF9LRVlCT0FSRCwNCiAgICAgICAgQW5vbnltb3VzOiBJTlBVVF8wIHsNCiAgICAgICAgICAgIGtpOiBLRVlCRElOUFVUIHsgd1ZrOiB2aywgZHdGbGFnczogaWYgdXAgeyBLRVlFVkVOVEZfS0VZVVAgfSBlbHNlIHsgS0VZQkRfRVZFTlRfRkxBR1MoMCkgfSwgLi5EZWZhdWx0OjpkZWZhdWx0KCkgfSwNCiAgICAgICAgfSwNCiAgICB9Ow0KICAgIGxldCBpbnB1dHMgPSBba2V5KFZLX0NPTlRST0wsIGZhbHNlKSwga2V5KFZLX1YsIGZhbHNlKSwga2V5KFZLX1YsIHRydWUpLCBrZXkoVktfQ09OVFJPTCwgdHJ1ZSldOw0KICAgIHVuc2FmZSB7DQogICAgICAgIFNlbmRJbnB1dCgmaW5wdXRzLCBzaXplX29mOjo8SU5QVVQ+KCkgYXMgaTMyKTsNCiAgICB9DQp9DQoNCi8vLyBXaGF0IHRvIHB1dCBiYWNrIG9uIHRoZSBjbGlwYm9hcmQgZm9yIGFuIGl0ZW0uDQpwdWIgZW51bSBQYXlsb2FkPCdhPiB7DQogICAgVGV4dCgmJ2Egc3RyKSwNCiAgICBGaWxlcygmJ2EgW1N0cmluZ10pLA0KICAgIC8vLyBQTkcgYnl0ZXMgcGx1cyBhIERJQiBvZiB0aGUgc2FtZSBwaWN0dXJlLCBmb3IgYXBwcyB0aGF0IHdhbnQgZWl0aGVyLg0KICAgIEltYWdlIHsgcG5nOiAmJ2EgW3U4XSwgZGliOiAmJ2EgW3U4XSB9LA0KfQ0KDQovLy8gUmVwbGFjZXMgdGhlIGNsaXBib2FyZCB3aXRoIGBwYCwgbWFya2VkIGFzIG91cnMgc28gaXQgaXNuJ3QgcmVjb3JkZWQgYWdhaW4uDQpwdWIgZm4gd3JpdGUoaHduZDogSFdORCwgcDogUGF5bG9hZCkgLT4gUmVzdWx0PCgpPiB7DQogICAgaWYgIW9wZW4oaHduZCkgew0KICAgICAgICByZXR1cm4gRXJyKHdpbmRvd3M6OmNvcmU6OkVycm9yOjpmcm9tX3RocmVhZCgpKTsNCiAgICB9DQogICAgbGV0IHJlcyA9ICh8fCB1bnNhZmUgew0KICAgICAgICBFbXB0eUNsaXBib2FyZCgpPzsNCiAgICAgICAgbWF0Y2ggcCB7DQogICAgICAgICAgICBQYXlsb2FkOjpUZXh0KHQpID0+IHsNCiAgICAgICAgICAgICAgICBsZXQgd2lkZTogVmVjPHU4PiA9IHQuZW5jb2RlX3V0ZjE2KCkuY2hhaW4oWzBdKS5mbGF0X21hcCh8dXwgdS50b19sZV9ieXRlcygpKS5jb2xsZWN0KCk7DQogICAgICAgICAgICAgICAgc2V0KENGX1VOSUNPREVURVhULjAgYXMgdTMyLCAmd2lkZSk/Ow0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgUGF5bG9hZDo6RmlsZXMoZikgPT4gc2V0KENGX0hEUk9QLjAgYXMgdTMyLCAmZHJvcGZpbGVzX2J5dGVzKGYpKT8sDQogICAgICAgICAgICBQYXlsb2FkOjpJbWFnZSB7IHBuZywgZGliIH0gPT4gew0KICAgICAgICAgICAgICAgIHNldChmb3JtYXQoIlBORyIpLCBwbmcpPzsNCiAgICAgICAgICAgICAgICBzZXQoQ0ZfRElCLjAgYXMgdTMyLCBkaWIpPzsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBzZXQoZm9ybWF0KElOVEVSTkFMX0ZPUk1BVCksICZbMF0pDQogICAgfSkoKTsNCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgXyA9IENsb3NlQ2xpcGJvYXJkKCk7DQogICAgfQ0KICAgIHJlcw0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgZm4gbGUzMihiOiAmW3U4XSwgYXQ6IHVzaXplKSAtPiB1MzIgew0KICAgICAgICB1MzI6OmZyb21fbGVfYnl0ZXMoYlthdC4uYXQgKyA0XS50cnlfaW50bygpLnVud3JhcCgpKQ0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBjb3BpZXNfZnJvbV9za2lwcGVkX2FwcHNfYW5kX3BpY3R1cmVzX3NjcmVlbnNob3RfdG9vbHNfc2F2ZWRfYXJlX25vdF9rZXB0KCkgew0KICAgICAgICBsZXQgc2tpcCA9IFsiY2hhdC5leGUiLnRvX3N0cmluZygpXTsNCiAgICAgICAgYXNzZXJ0ISgha2VlcF9jb3B5KFNvbWUoImNoYXQuZXhlIiksIGZhbHNlLCAmc2tpcCkpOw0KICAgICAgICBhc3NlcnQhKGtlZXBfY29weShTb21lKCJub3RlcGFkLmV4ZSIpLCBmYWxzZSwgJnNraXApKTsNCiAgICAgICAgLy8gU25pcHBpbmcgVG9vbCBzYXZlcyBpdHMgcGljdHVyZXMgYXMgZmlsZXMgYWxyZWFkeSAoIzIyKS4NCiAgICAgICAgYXNzZXJ0ISgha2VlcF9jb3B5KFNvbWUoInNuaXBwaW5ndG9vbC5leGUiKSwgdHJ1ZSwgJnNraXApKTsNCiAgICAgICAgYXNzZXJ0ISgha2VlcF9jb3B5KFNvbWUoInNjcmVlbmNsaXBwaW5naG9zdC5leGUiKSwgdHJ1ZSwgJnNraXApKTsNCiAgICAgICAgLy8gSXRzIHRleHQsIG9yIHBpY3R1cmVzIGZyb20gZWxzZXdoZXJlLCBhcmUga2VwdC4NCiAgICAgICAgYXNzZXJ0IShrZWVwX2NvcHkoU29tZSgic25pcHBpbmd0b29sLmV4ZSIpLCBmYWxzZSwgJnNraXApKTsNCiAgICAgICAgYXNzZXJ0IShrZWVwX2NvcHkoTm9uZSwgdHJ1ZSwgJnNraXApKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gcGFzdGVzX29ubHlfaW50b19hX3JlYWxfYXBwX3dpbmRvdygpIHsNCiAgICAgICAgYXNzZXJ0IShzaG91bGRfcGFzdGUodHJ1ZSwgU29tZSgiQ2hyb21lX1dpZGdldFdpbl8xIiksIGZhbHNlKSk7DQogICAgICAgIGFzc2VydCEoc2hvdWxkX3Bhc3RlKHRydWUsIFNvbWUoIk5vdGVwYWQiKSwgZmFsc2UpKTsNCiAgICAgICAgYXNzZXJ0ISghc2hvdWxkX3Bhc3RlKGZhbHNlLCBTb21lKCJOb3RlcGFkIiksIGZhbHNlKSwgInR1cm5lZCBvZmYiKTsNCiAgICAgICAgYXNzZXJ0ISghc2hvdWxkX3Bhc3RlKHRydWUsIFNvbWUoIk5vdGVwYWQiKSwgdHJ1ZSksICJvdXIgb3duIHdpbmRvdyIpOw0KICAgICAgICBhc3NlcnQhKCFzaG91bGRfcGFzdGUodHJ1ZSwgTm9uZSwgZmFsc2UpLCAibm90aGluZyBmb2N1c2VkIik7DQogICAgICAgIGZvciBzaGVsbCBpbiBbIlByb2dtYW4iLCAiV29ya2VyVyIsICJTaGVsbF9UcmF5V25kIiwgIlNoZWxsX1NlY29uZGFyeVRyYXlXbmQiXSB7DQogICAgICAgICAgICBhc3NlcnQhKCFzaG91bGRfcGFzdGUodHJ1ZSwgU29tZShzaGVsbCksIGZhbHNlKSwgIntzaGVsbH0iKTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwcml2YXRlX2NvcGllc19hcmVfa2VwdF9tYXJrZWRfb3Jfc2tpcHBlZF9ieV9zZXR0aW5nKCkgew0KICAgICAgICBsZXQgZXggPSB8bjogJnN0cnwgdmVjIVtuLnRvX3N0cmluZygpXTsNCiAgICAgICAgYXNzZXJ0X2VxIShjYXB0dXJlX2RlY2lzaW9uKGZhbHNlLCAmZXgoIlBORyIpLCBOb25lLCB0cnVlKSwgU29tZShmYWxzZSkpOw0KICAgICAgICBhc3NlcnRfZXEhKGNhcHR1cmVfZGVjaXNpb24odHJ1ZSwgJltdLCBOb25lLCB0cnVlKSwgTm9uZSwgInBhdXNlZCIpOw0KICAgICAgICBhc3NlcnRfZXEhKGNhcHR1cmVfZGVjaXNpb24oZmFsc2UsICZleChJTlRFUk5BTF9GT1JNQVQpLCBOb25lLCB0cnVlKSwgTm9uZSwgIm91ciBvd24gY29weSBiYWNrIik7DQogICAgICAgIGxldCBwbSA9IGV4KCJFeGNsdWRlQ2xpcGJvYXJkQ29udGVudEZyb21Nb25pdG9yUHJvY2Vzc2luZyIpOw0KICAgICAgICBhc3NlcnRfZXEhKGNhcHR1cmVfZGVjaXNpb24oZmFsc2UsICZwbSwgTm9uZSwgdHJ1ZSksIFNvbWUodHJ1ZSksICJwYXNzd29yZDoga2VwdCwgbWFya2VkIHByaXZhdGUiKTsNCiAgICAgICAgYXNzZXJ0X2VxIShjYXB0dXJlX2RlY2lzaW9uKGZhbHNlLCAmcG0sIE5vbmUsIGZhbHNlKSwgTm9uZSwgInBhc3N3b3JkOiBza2lwcGVkIHdoZW4gdHVybmVkIG9mZiIpOw0KICAgICAgICBhc3NlcnRfZXEhKGNhcHR1cmVfZGVjaXNpb24oZmFsc2UsICZleCgiQ2xpcGJvYXJkIFZpZXdlciBJZ25vcmUiKSwgTm9uZSwgdHJ1ZSksIFNvbWUodHJ1ZSkpOw0KICAgICAgICBhc3NlcnRfZXEhKGNhcHR1cmVfZGVjaXNpb24oZmFsc2UsICZbXSwgU29tZSgwKSwgdHJ1ZSksIFNvbWUodHJ1ZSkpOw0KICAgICAgICBhc3NlcnRfZXEhKGNhcHR1cmVfZGVjaXNpb24oZmFsc2UsICZbXSwgU29tZSgwKSwgZmFsc2UpLCBOb25lKTsNCiAgICAgICAgYXNzZXJ0X2VxIShjYXB0dXJlX2RlY2lzaW9uKGZhbHNlLCAmW10sIFNvbWUoMSksIGZhbHNlKSwgU29tZShmYWxzZSkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBkcm9wZmlsZXNfbGlzdHNfd2lkZV9wYXRoc19kb3VibGVfdGVybWluYXRlZCgpIHsNCiAgICAgICAgbGV0IGIgPSBkcm9wZmlsZXNfYnl0ZXMoJlsiQzovYSIuaW50bygpLCAiRDovYmMiLmludG8oKV0pOw0KICAgICAgICBhc3NlcnRfZXEhKGxlMzIoJmIsIDApLCAyMCwgInBGaWxlcyBvZmZzZXQgPSBoZWFkZXIgc2l6ZSIpOw0KICAgICAgICBhc3NlcnRfZXEhKGxlMzIoJmIsIDE2KSwgMSwgImZXaWRlIik7DQogICAgICAgIGxldCB3aWRlOiBWZWM8dTE2PiA9IGJbMjAuLl0uY2h1bmtzKDIpLm1hcCh8Y3wgdTE2Ojpmcm9tX2xlX2J5dGVzKFtjWzBdLCBjWzFdXSkpLmNvbGxlY3QoKTsNCiAgICAgICAgbGV0IGV4cGVjdDogVmVjPHUxNj4gPSAiQzovYVwwRDovYmNcMFwwIi5lbmNvZGVfdXRmMTYoKS5jb2xsZWN0KCk7DQogICAgICAgIGFzc2VydF9lcSEod2lkZSwgZXhwZWN0KTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gZGliX2lzX2JvdHRvbV91cF93aXRoX2FfdjNfaGVhZGVyKCkgew0KICAgICAgICAvLyAxeDIgaW1hZ2U6IHRvcCBwaXhlbCByZWQsIGJvdHRvbSBwaXhlbCBibHVlIChCR1JBKS4NCiAgICAgICAgbGV0IHB4ID0gWzAsIDAsIDI1NSwgMjU1LCAyNTUsIDAsIDAsIDI1NV07DQogICAgICAgIGxldCBkID0gZGliX2Zyb21fYmdyYSgxLCAyLCAmcHgpOw0KICAgICAgICBhc3NlcnRfZXEhKGxlMzIoJmQsIDApLCA0MCk7DQogICAgICAgIGFzc2VydF9lcSEobGUzMigmZCwgNCksIDEpOw0KICAgICAgICBhc3NlcnRfZXEhKGxlMzIoJmQsIDgpLCAyLCAicG9zaXRpdmUgaGVpZ2h0ID0gYm90dG9tLXVwIik7DQogICAgICAgIGFzc2VydF9lcSEodTE2Ojpmcm9tX2xlX2J5dGVzKFtkWzE0XSwgZFsxNV1dKSwgMzIpOw0KICAgICAgICBhc3NlcnRfZXEhKCZkWzQwLi40NF0sICZbMjU1LCAwLCAwLCAyNTVdLCAiZmlyc3Qgcm93IHN0b3JlZCBpcyB0aGUgYm90dG9tIChibHVlKSIpOw0KICAgICAgICBhc3NlcnRfZXEhKCZkWzQ0Li40OF0sICZbMCwgMCwgMjU1LCAyNTVdKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYm1wX2hlYWRlcl9wb2ludHNfcGFzdF90aGVfcGFsZXR0ZSgpIHsNCiAgICAgICAgbGV0IGQgPSBkaWJfZnJvbV9iZ3JhKDEsIDEsICZbMSwgMiwgMywgNF0pOw0KICAgICAgICBsZXQgYm1wID0gYm1wX2Zyb21fZGliKCZkKS51bndyYXAoKTsNCiAgICAgICAgYXNzZXJ0X2VxISgmYm1wWzAuLjJdLCBiIkJNIik7DQogICAgICAgIGFzc2VydF9lcSEobGUzMigmYm1wLCAyKSBhcyB1c2l6ZSwgYm1wLmxlbigpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShsZTMyKCZibXAsIDEwKSwgMTQgKyA0MCwgInBpeGVscyByaWdodCBhZnRlciB0aGUgaGVhZGVyICgzMi1iaXQsIG5vIHBhbGV0dGUpIik7DQogICAgICAgIGFzc2VydCEoYm1wX2Zyb21fZGliKCZbMDsgMTBdKS5pc19ub25lKCksICJ0b28gc2hvcnQiKTsNCiAgICB9DQp9DQoNCg==
+//! Reading and writing the Windows clipboard (UI thread only).
+
+use std::time::Duration;
+
+use windows::Win32::Foundation::{HANDLE, HGLOBAL, HWND};
+use windows::Win32::System::DataExchange::{
+    AddClipboardFormatListener, CloseClipboard, EmptyClipboard, EnumClipboardFormats, GetClipboardData, GetClipboardOwner,
+    GetClipboardFormatNameW, IsClipboardFormatAvailable, OpenClipboard, RegisterClipboardFormatW, SetClipboardData,
+};
+use windows::Win32::System::Memory::{GMEM_MOVEABLE, GlobalAlloc, GlobalLock, GlobalSize, GlobalUnlock};
+use windows::Win32::System::Ole::{CF_DIB, CF_HDROP, CF_UNICODETEXT};
+use windows::Win32::UI::Input::KeyboardAndMouse::{
+    INPUT, INPUT_0, INPUT_KEYBOARD, KEYBD_EVENT_FLAGS, KEYBDINPUT, KEYEVENTF_KEYUP, SendInput, VIRTUAL_KEY, VK_CONTROL,
+    VK_V,
+};
+use windows::Win32::UI::Shell::{DragQueryFileW, HDROP};
+use windows::Win32::UI::WindowsAndMessaging::{GetClassNameW, GetForegroundWindow, GetWindowThreadProcessId};
+use windows::core::{HSTRING, Result};
+
+/// Our own marker, so copying an item back isn't recorded again.
+pub const INTERNAL_FORMAT: &str = "PixelPerchInternal";
+/// Formats password managers and private apps use to opt out of history.
+pub const PRIVATE_FORMATS: [&str; 2] = ["ExcludeClipboardContentFromMonitorProcessing", "Clipboard Viewer Ignore"];
+const OPEN_TRIES: u32 = 3;
+const OPEN_RETRY_MS: u64 = 50;
+const DIB_HEADER: usize = 40;
+const BMP_FILE_HEADER: usize = 14;
+const BI_BITFIELDS: u32 = 3;
+
+/// What to do with a clipboard change: `None` to ignore it, otherwise
+/// whether it is private (a password manager or an app that opted out of
+/// history). `names` are the registered format names present;
+/// `can_include` is the `CanIncludeInClipboardHistory` DWORD when present.
+pub fn capture_decision(paused: bool, names: &[String], can_include: Option<u32>, keep_private: bool) -> Option<bool> {
+    if paused || names.iter().any(|n| n == INTERNAL_FORMAT) {
+        return None;
+    }
+    let private = can_include == Some(0) || names.iter().any(|n| PRIVATE_FORMATS.contains(&n.as_str()));
+    (!private || keep_private).then_some(private)
+}
+
+/// Programs that save their pictures as files themselves: a copy kept in
+/// the history too would be the same picture twice (#22).
+const SAVES_ITS_PICTURES: [&str; 2] = ["snippingtool.exe", "screenclippinghost.exe"];
+
+/// Whether a copy from the program `owner` (file name, lowercase) is kept:
+/// not from an app the person said to skip, nor a picture a screenshot tool
+/// has already saved.
+pub fn keep_copy(owner: Option<&str>, picture: bool, skip: &[String]) -> bool {
+    let Some(owner) = owner else { return true };
+    !skip.iter().any(|s| s.eq_ignore_ascii_case(owner)) && !(picture && SAVES_ITS_PICTURES.contains(&owner))
+}
+
+/// The program that put what is on the clipboard there (file name,
+/// lowercase), while the clipboard is open.
+fn owner_app() -> Option<String> {
+    let w = unsafe { GetClipboardOwner() }.ok()?;
+    let mut pid = 0u32;
+    unsafe { GetWindowThreadProcessId(w, Some(&mut pid)) };
+    let path = crate::taskmgr::sys::exe_path(pid)?;
+    path.rsplit(['\\', '/']).next().map(str::to_lowercase)
+}
+
+/// A `CF_HDROP` payload: a DROPFILES header then the wide paths, each
+/// null-terminated, with an extra null at the end.
+pub fn dropfiles_bytes(paths: &[String]) -> Vec<u8> {
+    let mut b = Vec::new();
+    b.extend_from_slice(&20u32.to_le_bytes()); // pFiles
+    b.extend_from_slice(&[0; 8]); // pt
+    b.extend_from_slice(&0u32.to_le_bytes()); // fNC
+    b.extend_from_slice(&1u32.to_le_bytes()); // fWide
+    for p in paths {
+        for u in p.encode_utf16().chain([0]) {
+            b.extend_from_slice(&u.to_le_bytes());
+        }
+    }
+    b.extend_from_slice(&[0, 0]);
+    b
+}
+
+/// A bottom-up 32-bit `CF_DIB` (BITMAPINFOHEADER + rows) from top-down BGRA.
+pub fn dib_from_bgra(w: u32, h: u32, bgra: &[u8]) -> Vec<u8> {
+    let stride = w as usize * 4;
+    let mut d = Vec::with_capacity(DIB_HEADER + stride * h as usize);
+    d.extend_from_slice(&(DIB_HEADER as u32).to_le_bytes());
+    d.extend_from_slice(&(w as i32).to_le_bytes());
+    d.extend_from_slice(&(h as i32).to_le_bytes());
+    d.extend_from_slice(&1u16.to_le_bytes()); // planes
+    d.extend_from_slice(&32u16.to_le_bytes()); // bit count
+    d.extend_from_slice(&0u32.to_le_bytes()); // BI_RGB
+    d.extend_from_slice(&((stride * h as usize) as u32).to_le_bytes());
+    d.extend_from_slice(&[0; 16]); // resolution, colours used/important
+    for row in bgra.chunks_exact(stride).rev() {
+        d.extend_from_slice(row);
+    }
+    d
+}
+
+/// A .bmp file (BITMAPFILEHEADER + `dib`) so WIC can decode a `CF_DIB`.
+pub fn bmp_from_dib(dib: &[u8]) -> Option<Vec<u8>> {
+    if dib.len() < DIB_HEADER {
+        return None;
+    }
+    let u32_at = |at: usize| u32::from_le_bytes(dib[at..at + 4].try_into().unwrap_or_default());
+    let header = u32_at(0) as usize;
+    let bits = u16::from_le_bytes([dib[14], dib[15]]) as u32;
+    let compression = u32_at(16);
+    let used = u32_at(32);
+    let palette = if used > 0 { used } else if bits <= 8 { 1 << bits } else { 0 } as usize * 4;
+    let masks = if compression == BI_BITFIELDS && header == DIB_HEADER { 12 } else { 0 };
+    let offset = BMP_FILE_HEADER + header + palette + masks;
+    let total = BMP_FILE_HEADER + dib.len();
+    let mut b = Vec::with_capacity(total);
+    b.extend_from_slice(b"BM");
+    b.extend_from_slice(&(total as u32).to_le_bytes());
+    b.extend_from_slice(&[0; 4]);
+    b.extend_from_slice(&(offset as u32).to_le_bytes());
+    b.extend_from_slice(dib);
+    Some(b)
+}
+
+/// What a clipboard change held, in priority order.
+pub enum Captured {
+    Files(Vec<String>),
+    /// Encoded image bytes (PNG, or BMP built from a DIB).
+    Image(Vec<u8>),
+    Text(String),
+}
+
+/// Starts `WM_CLIPBOARDUPDATE` messages to `hwnd`.
+pub fn listen(hwnd: HWND) -> Result<()> {
+    unsafe { AddClipboardFormatListener(hwnd) }
+}
+
+fn format(name: &str) -> u32 {
+    unsafe { RegisterClipboardFormatW(&HSTRING::from(name)) }
+}
+
+/// Opens the clipboard, retrying briefly when another app holds it.
+fn open(hwnd: HWND) -> bool {
+    for i in 0..OPEN_TRIES {
+        if unsafe { OpenClipboard(Some(hwnd)) }.is_ok() {
+            return true;
+        }
+        if i + 1 < OPEN_TRIES {
+            std::thread::sleep(Duration::from_millis(OPEN_RETRY_MS));
+        }
+    }
+    false
+}
+
+/// Bytes of a clipboard format (the clipboard must be open).
+fn bytes_of(fmt: u32) -> Option<Vec<u8>> {
+    unsafe {
+        let h = GetClipboardData(fmt).ok()?;
+        let g = HGLOBAL(h.0);
+        let size = GlobalSize(g);
+        let p = GlobalLock(g) as *const u8;
+        if p.is_null() {
+            return None;
+        }
+        let out = std::slice::from_raw_parts(p, size).to_vec();
+        let _ = GlobalUnlock(g);
+        Some(out)
+    }
+}
+
+fn format_names() -> Vec<String> {
+    let mut names = Vec::new();
+    let mut f = 0;
+    loop {
+        f = unsafe { EnumClipboardFormats(f) };
+        if f == 0 {
+            break;
+        }
+        let mut buf = [0u16; 128];
+        let n = unsafe { GetClipboardFormatNameW(f, &mut buf) };
+        if n > 0 {
+            names.push(String::from_utf16_lossy(&buf[..n as usize]));
+        }
+    }
+    names
+}
+
+fn files() -> Option<Vec<String>> {
+    let h = unsafe { GetClipboardData(CF_HDROP.0 as u32) }.ok()?;
+    Some(files_in(HDROP(h.0))).filter(|f| !f.is_empty())
+}
+
+/// The paths in a `CF_HDROP` payload.
+pub fn files_in(drop: HDROP) -> Vec<String> {
+    unsafe {
+        let n = DragQueryFileW(drop, u32::MAX, None);
+        let one = |i: u32| {
+            let len = DragQueryFileW(drop, i, None) as usize;
+            let mut buf = vec![0u16; len + 1];
+            DragQueryFileW(drop, i, Some(&mut buf));
+            String::from_utf16_lossy(&buf[..len])
+        };
+        (0..n).map(one).collect()
+    }
+}
+
+fn text() -> Option<String> {
+    let b = bytes_of(CF_UNICODETEXT.0 as u32)?;
+    let wide: Vec<u16> = b.chunks_exact(2).map(|c| u16::from_le_bytes([c[0], c[1]])).take_while(|&u| u != 0).collect();
+    Some(String::from_utf16_lossy(&wide))
+}
+
+fn read_open(paused: bool, keep_private: bool, skip: &[String]) -> Option<(Captured, bool, Option<String>)> {
+    let can = format("CanIncludeInClipboardHistory");
+    let can_include = unsafe { IsClipboardFormatAvailable(can) }
+        .is_ok()
+        .then(|| bytes_of(can))
+        .flatten()
+        .and_then(|b| b.get(..4).map(|x| u32::from_le_bytes([x[0], x[1], x[2], x[3]])));
+    let private = capture_decision(paused, &format_names(), can_include, keep_private)?;
+    let has = |f: u32| unsafe { IsClipboardFormatAvailable(f) }.is_ok();
+    let png = format("PNG");
+    let got = if has(CF_HDROP.0 as u32) {
+        files().map(Captured::Files)
+    } else if has(png) {
+        bytes_of(png).map(Captured::Image)
+    } else if has(CF_DIB.0 as u32) {
+        bytes_of(CF_DIB.0 as u32).and_then(|d| bmp_from_dib(&d)).map(Captured::Image)
+    } else if has(CF_UNICODETEXT.0 as u32) {
+        text().map(Captured::Text)
+    } else {
+        None
+    };
+    let app = owner_app();
+    got.filter(|c| keep_copy(app.as_deref(), matches!(c, Captured::Image(_)), skip)).map(|c| (c, private, app))
+}
+
+/// The text on the clipboard, for pasting.
+pub fn read_text(hwnd: HWND) -> Option<String> {
+    if !open(hwnd) {
+        return None;
+    }
+    let out = unsafe { IsClipboardFormatAvailable(CF_UNICODETEXT.0 as u32) }.ok().and_then(|_| text());
+    unsafe {
+        let _ = CloseClipboard();
+    }
+    out
+}
+
+/// Reads the clipboard after `WM_CLIPBOARDUPDATE`; `None` when skipped,
+/// empty, or another app keeps it locked.
+/// Returns the content, whether it is private, and the program it came from.
+pub fn read(hwnd: HWND, paused: bool, keep_private: bool, skip: &[String]) -> Option<(Captured, bool, Option<String>)> {
+    if paused || !open(hwnd) {
+        return None;
+    }
+    let out = read_open(paused, keep_private, skip);
+    unsafe {
+        let _ = CloseClipboard();
+    }
+    out
+}
+
+fn set(fmt: u32, data: &[u8]) -> Result<()> {
+    unsafe {
+        let g = GlobalAlloc(GMEM_MOVEABLE, data.len().max(1))?;
+        let p = GlobalLock(g) as *mut u8;
+        if !p.is_null() {
+            std::ptr::copy_nonoverlapping(data.as_ptr(), p, data.len());
+            let _ = GlobalUnlock(g);
+        }
+        // On success the clipboard owns the memory.
+        SetClipboardData(fmt, Some(HANDLE(g.0)))?;
+        Ok(())
+    }
+}
+
+/// Desktop and taskbar windows: pasting there means nothing (or would
+/// drop files on the desktop), so a click only copies.
+const NO_PASTE_CLASSES: [&str; 4] = ["Progman", "WorkerW", "Shell_TrayWnd", "Shell_SecondaryTrayWnd"];
+
+/// Whether clicking a card should also paste into the focused app.
+/// `class` is the foreground window's class; `is_self` when it is ours.
+pub fn should_paste(enabled: bool, class: Option<&str>, is_self: bool) -> bool {
+    enabled && !is_self && class.is_some_and(|c| !NO_PASTE_CLASSES.contains(&c))
+}
+
+/// The foreground window and its class name.
+pub fn foreground() -> (HWND, Option<String>) {
+    unsafe {
+        let h = GetForegroundWindow();
+        if h.is_invalid() {
+            return (h, None);
+        }
+        let mut buf = [0u16; 128];
+        let n = GetClassNameW(h, &mut buf);
+        (h, (n > 0).then(|| String::from_utf16_lossy(&buf[..n as usize])))
+    }
+}
+
+/// Presses Ctrl+V in whatever app has keyboard focus.
+pub fn send_paste() {
+    let key = |vk: VIRTUAL_KEY, up: bool| INPUT {
+        r#type: INPUT_KEYBOARD,
+        Anonymous: INPUT_0 {
+            ki: KEYBDINPUT { wVk: vk, dwFlags: if up { KEYEVENTF_KEYUP } else { KEYBD_EVENT_FLAGS(0) }, ..Default::default() },
+        },
+    };
+    let inputs = [key(VK_CONTROL, false), key(VK_V, false), key(VK_V, true), key(VK_CONTROL, true)];
+    unsafe {
+        SendInput(&inputs, size_of::<INPUT>() as i32);
+    }
+}
+
+/// What to put back on the clipboard for an item.
+pub enum Payload<'a> {
+    Text(&'a str),
+    Files(&'a [String]),
+    /// PNG bytes plus a DIB of the same picture, for apps that want either.
+    Image { png: &'a [u8], dib: &'a [u8] },
+}
+
+/// Replaces the clipboard with `p`, marked as ours so it isn't recorded again.
+pub fn write(hwnd: HWND, p: Payload) -> Result<()> {
+    if !open(hwnd) {
+        return Err(windows::core::Error::from_thread());
+    }
+    let res = (|| unsafe {
+        EmptyClipboard()?;
+        match p {
+            Payload::Text(t) => {
+                let wide: Vec<u8> = t.encode_utf16().chain([0]).flat_map(|u| u.to_le_bytes()).collect();
+                set(CF_UNICODETEXT.0 as u32, &wide)?;
+            }
+            Payload::Files(f) => set(CF_HDROP.0 as u32, &dropfiles_bytes(f))?,
+            Payload::Image { png, dib } => {
+                set(format("PNG"), png)?;
+                set(CF_DIB.0 as u32, dib)?;
+            }
+        }
+        set(format(INTERNAL_FORMAT), &[0])
+    })();
+    unsafe {
+        let _ = CloseClipboard();
+    }
+    res
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn le32(b: &[u8], at: usize) -> u32 {
+        u32::from_le_bytes(b[at..at + 4].try_into().unwrap())
+    }
+
+    #[test]
+    fn copies_from_skipped_apps_and_pictures_screenshot_tools_saved_are_not_kept() {
+        let skip = ["chat.exe".to_string()];
+        assert!(!keep_copy(Some("chat.exe"), false, &skip));
+        assert!(keep_copy(Some("notepad.exe"), false, &skip));
+        // Snipping Tool saves its pictures as files already (#22).
+        assert!(!keep_copy(Some("snippingtool.exe"), true, &skip));
+        assert!(!keep_copy(Some("screenclippinghost.exe"), true, &skip));
+        // Its text, or pictures from elsewhere, are kept.
+        assert!(keep_copy(Some("snippingtool.exe"), false, &skip));
+        assert!(keep_copy(None, true, &skip));
+    }
+
+    #[test]
+    fn pastes_only_into_a_real_app_window() {
+        assert!(should_paste(true, Some("Chrome_WidgetWin_1"), false));
+        assert!(should_paste(true, Some("Notepad"), false));
+        assert!(!should_paste(false, Some("Notepad"), false), "turned off");
+        assert!(!should_paste(true, Some("Notepad"), true), "our own window");
+        assert!(!should_paste(true, None, false), "nothing focused");
+        for shell in ["Progman", "WorkerW", "Shell_TrayWnd", "Shell_SecondaryTrayWnd"] {
+            assert!(!should_paste(true, Some(shell), false), "{shell}");
+        }
+    }
+
+    #[test]
+    fn private_copies_are_kept_marked_or_skipped_by_setting() {
+        let ex = |n: &str| vec![n.to_string()];
+        assert_eq!(capture_decision(false, &ex("PNG"), None, true), Some(false));
+        assert_eq!(capture_decision(true, &[], None, true), None, "paused");
+        assert_eq!(capture_decision(false, &ex(INTERNAL_FORMAT), None, true), None, "our own copy back");
+        let pm = ex("ExcludeClipboardContentFromMonitorProcessing");
+        assert_eq!(capture_decision(false, &pm, None, true), Some(true), "password: kept, marked private");
+        assert_eq!(capture_decision(false, &pm, None, false), None, "password: skipped when turned off");
+        assert_eq!(capture_decision(false, &ex("Clipboard Viewer Ignore"), None, true), Some(true));
+        assert_eq!(capture_decision(false, &[], Some(0), true), Some(true));
+        assert_eq!(capture_decision(false, &[], Some(0), false), None);
+        assert_eq!(capture_decision(false, &[], Some(1), false), Some(false));
+    }
+
+    #[test]
+    fn dropfiles_lists_wide_paths_double_terminated() {
+        let b = dropfiles_bytes(&["C:/a".into(), "D:/bc".into()]);
+        assert_eq!(le32(&b, 0), 20, "pFiles offset = header size");
+        assert_eq!(le32(&b, 16), 1, "fWide");
+        let wide: Vec<u16> = b[20..].chunks(2).map(|c| u16::from_le_bytes([c[0], c[1]])).collect();
+        let expect: Vec<u16> = "C:/a\0D:/bc\0\0".encode_utf16().collect();
+        assert_eq!(wide, expect);
+    }
+
+    #[test]
+    fn dib_is_bottom_up_with_a_v3_header() {
+        // 1x2 image: top pixel red, bottom pixel blue (BGRA).
+        let px = [0, 0, 255, 255, 255, 0, 0, 255];
+        let d = dib_from_bgra(1, 2, &px);
+        assert_eq!(le32(&d, 0), 40);
+        assert_eq!(le32(&d, 4), 1);
+        assert_eq!(le32(&d, 8), 2, "positive height = bottom-up");
+        assert_eq!(u16::from_le_bytes([d[14], d[15]]), 32);
+        assert_eq!(&d[40..44], &[255, 0, 0, 255], "first row stored is the bottom (blue)");
+        assert_eq!(&d[44..48], &[0, 0, 255, 255]);
+    }
+
+    #[test]
+    fn bmp_header_points_past_the_palette() {
+        let d = dib_from_bgra(1, 1, &[1, 2, 3, 4]);
+        let bmp = bmp_from_dib(&d).unwrap();
+        assert_eq!(&bmp[0..2], b"BM");
+        assert_eq!(le32(&bmp, 2) as usize, bmp.len());
+        assert_eq!(le32(&bmp, 10), 14 + 40, "pixels right after the header (32-bit, no palette)");
+        assert!(bmp_from_dib(&[0; 10]).is_none(), "too short");
+    }
+}
+

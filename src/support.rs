@@ -1,1 +1,41 @@
-Ly8hIEZlYXR1cmVzIHRoYXQgc29tZSBQQ3Mgb3IgV2luZG93cyBidWlsZHMgZG9uJ3Qgb2ZmZXI6IGEgY29udHJvbCBzaG93cwovLyEgZ3JleWVkIG91dCB3aXRoIHRoZSByZWFzb24gaW5zdGVhZCBvZiBicmVha2luZy4KCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIGVudW0gU3VwcG9ydDxUPiB7CiAgICBBdmFpbGFibGUoVCksCiAgICBVbnN1cHBvcnRlZChTdHJpbmcpLAp9CgppbXBsPFQ+IFN1cHBvcnQ8VD4gewogICAgcHViIGZuIG9rKHNlbGYpIC0+IE9wdGlvbjxUPiB7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIFN1cHBvcnQ6OkF2YWlsYWJsZSh2KSA9PiBTb21lKHYpLAogICAgICAgICAgICBTdXBwb3J0OjpVbnN1cHBvcnRlZChfKSA9PiBOb25lLAogICAgICAgIH0KICAgIH0KfQoKLy8vIFJ1bnMgYW4gT1MgY2FsbDsgYSBmYWlsdXJlIGJlY29tZXMgYFVuc3VwcG9ydGVkYCAoYW5kIGlzIGxvZ2dlZCkuCnB1YiBmbiBndWFyZDxUPihmOiBpbXBsIEZuT25jZSgpIC0+IHdpbmRvd3M6OmNvcmU6OlJlc3VsdDxUPikgLT4gU3VwcG9ydDxUPiB7CiAgICBtYXRjaCBmKCkgewogICAgICAgIE9rKHYpID0+IFN1cHBvcnQ6OkF2YWlsYWJsZSh2KSwKICAgICAgICBFcnIoZSkgPT4gewogICAgICAgICAgICBjcmF0ZTo6bG9nOjpkZWJ1ZygmZm9ybWF0ISgidW5zdXBwb3J0ZWQ6IHs6IzAxMHh9IHt9IiwgZS5jb2RlKCkuMCwgZS5tZXNzYWdlKCkpKTsKICAgICAgICAgICAgU3VwcG9ydDo6VW5zdXBwb3J0ZWQoY3JhdGU6OmkxOG46OnRyKCJOb3Qgc3VwcG9ydGVkIG9uIHRoaXMgV2luZG93cyBidWlsZCIpLmludG8oKSkKICAgICAgICB9CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwogICAgdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjpFX05PVElNUEw7CgogICAgI1t0ZXN0XQogICAgZm4gZ3VhcmRfbWFwc19lcnJvcl90b191bnN1cHBvcnRlZF93aXRoX21lc3NhZ2UoKSB7CiAgICAgICAgbGV0IHI6IFN1cHBvcnQ8dTg+ID0gZ3VhcmQofHwgRXJyKHdpbmRvd3M6OmNvcmU6OkVycm9yOjpmcm9tX2hyZXN1bHQoRV9OT1RJTVBMKSkpOwogICAgICAgIGFzc2VydF9lcSEociwgU3VwcG9ydDo6VW5zdXBwb3J0ZWQoIk5vdCBzdXBwb3J0ZWQgb24gdGhpcyBXaW5kb3dzIGJ1aWxkIi5pbnRvKCkpKTsKICAgICAgICBhc3NlcnRfZXEhKGd1YXJkKHx8IE9rKDV1OCkpLCBTdXBwb3J0OjpBdmFpbGFibGUoNSkpOwogICAgfQp9Cg==
+//! Features that some PCs or Windows builds don't offer: a control shows
+//! greyed out with the reason instead of breaking.
+
+#[derive(Clone, Debug, PartialEq)]
+pub enum Support<T> {
+    Available(T),
+    Unsupported(String),
+}
+
+impl<T> Support<T> {
+    pub fn ok(self) -> Option<T> {
+        match self {
+            Support::Available(v) => Some(v),
+            Support::Unsupported(_) => None,
+        }
+    }
+}
+
+/// Runs an OS call; a failure becomes `Unsupported` (and is logged).
+pub fn guard<T>(f: impl FnOnce() -> windows::core::Result<T>) -> Support<T> {
+    match f() {
+        Ok(v) => Support::Available(v),
+        Err(e) => {
+            crate::log::debug(&format!("unsupported: {:#010x} {}", e.code().0, e.message()));
+            Support::Unsupported(crate::i18n::tr("Not supported on this Windows build").into())
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use windows::Win32::Foundation::E_NOTIMPL;
+
+    #[test]
+    fn guard_maps_error_to_unsupported_with_message() {
+        let r: Support<u8> = guard(|| Err(windows::core::Error::from_hresult(E_NOTIMPL)));
+        assert_eq!(r, Support::Unsupported("Not supported on this Windows build".into()));
+        assert_eq!(guard(|| Ok(5u8)), Support::Available(5));
+    }
+}

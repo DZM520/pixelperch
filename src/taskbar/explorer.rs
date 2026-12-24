@@ -1,1 +1,276 @@
-Ly8hIEhpZGluZyBhbmQgcmVzdG9yaW5nIFdpbmRvd3MnIG93biB0YXNrYmFyLg0KLy8hDQovLyEgV2hpbGUgb3VycyBydW5zLCBXaW5kb3dzJyBiYXIgaXMgc3dpdGNoZWQgdG8gYXV0by1oaWRlIChzbyB0aGUgc2NyZWVuDQovLyEgc3BhY2UgaXQgcmVzZXJ2ZXMgaXMgZnJlZWQpIGFuZCBpdHMgd2luZG93cyBhcmUgaGlkZGVuLiBJdHMgb3JpZ2luYWwNCi8vISBhdXRvLWhpZGUgc2V0dGluZyBpcyB3cml0dGVuIHRvIGEgbWFya2VyIGZpbGUgKmJlZm9yZSogYW55dGhpbmcgY2hhbmdlcywNCi8vISBzbyBldmVyeSByZXN0b3JlIHBhdGggKHF1aXQsIHRoZSB3YXRjaGRvZywgdGhlIG5leHQgc3RhcnQpIGNhbiBwdXQgaXQNCi8vISBiYWNrIGV4YWN0bHkuDQoNCnVzZSBzdGQ6OnBhdGg6OlBhdGhCdWY7DQoNCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0hXTkQsIExQQVJBTSwgUkVDVH07DQp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpBY2Nlc3NpYmlsaXR5Ojp7SFdJTkVWRU5USE9PSywgU2V0V2luRXZlbnRIb29rLCBVbmhvb2tXaW5FdmVudH07DQp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpTaGVsbDo6e0FCTV9HRVRTVEFURSwgQUJNX0dFVFRBU0tCQVJQT1MsIEFCTV9TRVRTVEFURSwgQUJTX0FVVE9ISURFLCBBUFBCQVJEQVRBLCBTSEFwcEJhck1lc3NhZ2V9Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6ew0KICAgIEVWRU5UX09CSkVDVF9TSE9XLCBGaW5kV2luZG93RXhXLCBHZXRXaW5kb3dSZWN0LCBHZXRXaW5kb3dUaHJlYWRQcm9jZXNzSWQsIElzV2luZG93VmlzaWJsZSwgT0JKSURfV0lORE9XLCBTV19ISURFLCBTV19TSE9XTkEsIFNob3dXaW5kb3csDQogICAgV0lORVZFTlRfT1VUT0ZDT05URVhULA0KfTsNCnVzZSB3aW5kb3dzOjpjb3JlOjp7UENXU1RSLCB3fTsNCg0KdXNlIHN1cGVyOjpnZW9tZXRyeTo6e1NpZGUsIHNpZGVfZnJvbV9hYmV9Ow0KdXNlIHN1cGVyOjp7d2lud2F0Y2gsIHdvcmthcmVhfTsNCnVzZSBjcmF0ZTo6bGF5b3V0OjpSZWN0STsNCnVzZSBjcmF0ZTo6bG9nOw0KDQovLy8gV2hhdCB0byBwdXQgYmFjayB3aGVuIFdpbmRvd3MnIGJhciBpcyByZXN0b3JlZC4NCiNbZGVyaXZlKENsb25lLCBDb3B5LCBQYXJ0aWFsRXEsIEVxLCBEZWJ1ZyldDQpwdWIgc3RydWN0IE1hcmtlciB7DQogICAgcHViIGF1dG9oaWRlX3dhczogYm9vbCwNCn0NCg0KaW1wbCBNYXJrZXIgew0KICAgIHB1YiBmbiB0b190ZXh0KCZzZWxmKSAtPiBTdHJpbmcgew0KICAgICAgICBmb3JtYXQhKCJhdXRvaGlkZV93YXM9e31cbiIsIHU4Ojpmcm9tKHNlbGYuYXV0b2hpZGVfd2FzKSkNCiAgICB9DQoNCiAgICBwdWIgZm4gcGFyc2UoczogJnN0cikgLT4gT3B0aW9uPE1hcmtlcj4gew0KICAgICAgICBtYXRjaCBzLnRyaW0oKS5zdHJpcF9wcmVmaXgoImF1dG9oaWRlX3dhcz0iKT8gew0KICAgICAgICAgICAgIjEiID0+IFNvbWUoTWFya2VyIHsgYXV0b2hpZGVfd2FzOiB0cnVlIH0pLA0KICAgICAgICAgICAgIjAiID0+IFNvbWUoTWFya2VyIHsgYXV0b2hpZGVfd2FzOiBmYWxzZSB9KSwNCiAgICAgICAgICAgIF8gPT4gTm9uZSwNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KLy8vIFRoZSBtYXJrZXIgYXMgZm91bmQgb24gZGlzazogbm8gZmlsZSBtZWFucyBub3RoaW5nIHRvIHJlc3RvcmU7IGEgZmlsZSB3ZQ0KLy8vIGNhbid0IHJlYWQgc3RpbGwgbWVhbnMgV2luZG93cycgYmFyIG1heSBiZSBoaWRkZW4sIHNvIHJlc3RvcmUgaXQgd2l0aA0KLy8vIGF1dG8taGlkZSBvZmYgKFdpbmRvd3MnIGRlZmF1bHQpLg0KcHViIGZuIG1hcmtlcl9mcm9tX2ZpbGUodGV4dDogT3B0aW9uPCZzdHI+KSAtPiBPcHRpb248TWFya2VyPiB7DQogICAgdGV4dC5tYXAofHR8IE1hcmtlcjo6cGFyc2UodCkudW53cmFwX29yKE1hcmtlciB7IGF1dG9oaWRlX3dhczogZmFsc2UgfSkpDQp9DQoNCnB1YiBmbiBtYXJrZXJfcGF0aCgpIC0+IFBhdGhCdWYgew0KICAgIGNyYXRlOjpjb25maWc6OmRhdGFfZGlyKCkuam9pbigidGFza2Jhci1oaWRkZW4udHh0IikNCn0NCg0KLy8vIFdyaXRlcyB0aGUgbWFya2VyIGF0b21pY2FsbHkgKHRlbXAgZmlsZSwgdGhlbiByZW5hbWUpLg0KcHViIGZuIHdyaXRlX21hcmtlcihtOiAmTWFya2VyKSAtPiBzdGQ6OmlvOjpSZXN1bHQ8KCk+IHsNCiAgICBsZXQgcGF0aCA9IG1hcmtlcl9wYXRoKCk7DQogICAgbGV0IHRtcCA9IHBhdGgud2l0aF9leHRlbnNpb24oInRtcCIpOw0KICAgIHN0ZDo6ZnM6OndyaXRlKCZ0bXAsIG0udG9fdGV4dCgpKT87DQogICAgc3RkOjpmczo6cmVuYW1lKCZ0bXAsICZwYXRoKQ0KfQ0KDQpwdWIgZm4gcmVhZF9tYXJrZXIoKSAtPiBPcHRpb248TWFya2VyPiB7DQogICAgbGV0IHRleHQgPSBzdGQ6OmZzOjpyZWFkKG1hcmtlcl9wYXRoKCkpLm9rKCkubWFwKHxifCBTdHJpbmc6OmZyb21fdXRmOF9sb3NzeSgmYikuaW50b19vd25lZCgpKTsNCiAgICBtYXJrZXJfZnJvbV9maWxlKHRleHQuYXNfZGVyZWYoKSkNCn0NCg0KcHViIGZuIGNsZWFyX21hcmtlcigpIHsNCiAgICBsZXQgcGF0aCA9IG1hcmtlcl9wYXRoKCk7DQogICAgaWYgcGF0aC5leGlzdHMoKQ0KICAgICAgICAmJiBsZXQgRXJyKGUpID0gc3RkOjpmczo6cmVtb3ZlX2ZpbGUoJnBhdGgpDQogICAgew0KICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJ0YXNrYmFyIG1hcmtlciBub3QgcmVtb3ZlZDoge2V9IikpOw0KICAgIH0NCn0NCg0KZm4gd2luZG93c19vZl9jbGFzcyhjbGFzczogUENXU1RSKSAtPiBWZWM8SFdORD4gew0KICAgIGxldCBtZSA9IHN0ZDo6cHJvY2Vzczo6aWQoKTsNCiAgICBsZXQgbXV0IG91dCA9IFZlYzo6bmV3KCk7DQogICAgbGV0IG11dCBhZnRlcjogT3B0aW9uPEhXTkQ+ID0gTm9uZTsNCiAgICB1bnNhZmUgew0KICAgICAgICB3aGlsZSBsZXQgT2soaCkgPSBGaW5kV2luZG93RXhXKE5vbmUsIGFmdGVyLCBjbGFzcywgTm9uZSkgew0KICAgICAgICAgICAgaWYgaC5pc19pbnZhbGlkKCkgew0KICAgICAgICAgICAgICAgIGJyZWFrOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgbGV0IG11dCBwaWQgPSAwdTMyOw0KICAgICAgICAgICAgR2V0V2luZG93VGhyZWFkUHJvY2Vzc0lkKGgsIFNvbWUoJm11dCBwaWQpKTsNCiAgICAgICAgICAgIGlmIHBpZCAhPSBtZSB7DQogICAgICAgICAgICAgICAgb3V0LnB1c2goaCk7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBhZnRlciA9IFNvbWUoaCk7DQogICAgICAgIH0NCiAgICB9DQogICAgb3V0DQp9DQoNCi8vLyBXaW5kb3dzJyB0YXNrYmFyIHdpbmRvd3MgKG1haW4gYW5kIHBlci1tb25pdG9yKSwgbmV2ZXIgb3Vycy4NCnB1YiBmbiBleHBsb3Jlcl90cmF5cygpIC0+IFZlYzxIV05EPiB7DQogICAgbGV0IG11dCBhbGwgPSB3aW5kb3dzX29mX2NsYXNzKHchKCJTaGVsbF9UcmF5V25kIikpOw0KICAgIGFsbC5leHRlbmQod2luZG93c19vZl9jbGFzcyh3ISgiU2hlbGxfU2Vjb25kYXJ5VHJheVduZCIpKSk7DQogICAgYWxsDQp9DQoNCi8vLyBXaGVyZSBXaW5kb3dzJyB0YXNrYmFycyBhcmUgKHNjcmVlbiBweCksIG9ubHkgdGhvc2Ugc2hvd24gb3IgaGlkZGVuLg0KZm4gdHJheV9yZWN0cyhzaG93bjogYm9vbCkgLT4gVmVjPFJlY3RJPiB7DQogICAgZXhwbG9yZXJfdHJheXMoKQ0KICAgICAgICAuaW50b19pdGVyKCkNCiAgICAgICAgLmZpbHRlcih8aHwgdW5zYWZlIHsgSXNXaW5kb3dWaXNpYmxlKCpoKS5hc19ib29sKCkgfSA9PSBzaG93bikNCiAgICAgICAgLmZpbHRlcl9tYXAofGh8IHsNCiAgICAgICAgICAgIGxldCBtdXQgciA9IFJFQ1Q6OmRlZmF1bHQoKTsNCiAgICAgICAgICAgIHVuc2FmZSB7IEdldFdpbmRvd1JlY3QoaCwgJm11dCByKSB9Lm9rKCk/Ow0KICAgICAgICAgICAgU29tZShSZWN0SSB7IGxlZnQ6IHIubGVmdCwgdG9wOiByLnRvcCwgcmlnaHQ6IHIucmlnaHQsIGJvdHRvbTogci5ib3R0b20gfSkNCiAgICAgICAgfSkNCiAgICAgICAgLmNvbGxlY3QoKQ0KfQ0KDQovLy8gV2hlcmUgV2luZG93cycgdGFza2JhcnMgYXJlIHdoaWxlIGhpZGRlbjogc3BhY2UgV2luZG93cyBtYXkgc3RpbGwgY291bnQNCi8vLyBhcyB0YWtlbi4NCnB1YiBmbiBoaWRkZW5fdHJheV9yZWN0cygpIC0+IFZlYzxSZWN0ST4gew0KICAgIHRyYXlfcmVjdHMoZmFsc2UpDQp9DQoNCi8vLyBXaW5kb3dzJyBtYWluIHRhc2tiYXIgd2luZG93IChFeHBsb3JlcidzIGBTaGVsbF9UcmF5V25kYCksIG5ldmVyIG91cnMuDQpwdWIgZm4gZXhwbG9yZXJfbWFpbl90cmF5KCkgLT4gT3B0aW9uPEhXTkQ+IHsNCiAgICB3aW5kb3dzX29mX2NsYXNzKHchKCJTaGVsbF9UcmF5V25kIikpLmludG9faXRlcigpLm5leHQoKQ0KfQ0KDQpmbiBhcHBiYXJfZGF0YShod25kOiBIV05ELCBscGFyYW06IGlzaXplKSAtPiBBUFBCQVJEQVRBIHsNCiAgICBBUFBCQVJEQVRBIHsgY2JTaXplOiBzaXplX29mOjo8QVBQQkFSREFUQT4oKSBhcyB1MzIsIGhXbmQ6IGh3bmQsIGxQYXJhbTogTFBBUkFNKGxwYXJhbSksIC4uRGVmYXVsdDo6ZGVmYXVsdCgpIH0NCn0NCg0KZm4gYXV0b2hpZGVfb24obWFpbjogSFdORCkgLT4gYm9vbCB7DQogICAgbGV0IG11dCBkID0gYXBwYmFyX2RhdGEobWFpbiwgMCk7DQogICAgbGV0IHN0YXRlID0gdW5zYWZlIHsgU0hBcHBCYXJNZXNzYWdlKEFCTV9HRVRTVEFURSwgJm11dCBkKSB9IGFzIHUzMjsNCiAgICBzdGF0ZSAmIEFCU19BVVRPSElERSAhPSAwDQp9DQoNCmZuIHNldF9hdXRvaGlkZShtYWluOiBIV05ELCBvbjogYm9vbCkgew0KICAgIGxldCBtdXQgZCA9IGFwcGJhcl9kYXRhKG1haW4sIGlmIG9uIHsgQUJTX0FVVE9ISURFIGFzIGlzaXplIH0gZWxzZSB7IDAgfSk7DQogICAgdW5zYWZlIHsNCiAgICAgICAgU0hBcHBCYXJNZXNzYWdlKEFCTV9TRVRTVEFURSwgJm11dCBkKTsNCiAgICB9DQp9DQoNCi8vLyBUaGUgZWRnZSBXaW5kb3dzJyBvd24gdGFza2JhciBpcyBvbjsgYE5vbmVgIHdoZW4gV2luZG93cyBjYW4ndCBzYXkuDQpwdWIgZm4gd2luZG93c19zaWRlKCkgLT4gT3B0aW9uPFNpZGU+IHsNCiAgICBsZXQgbXV0IGQgPSBhcHBiYXJfZGF0YShIV05EOjpkZWZhdWx0KCksIDApOw0KICAgIGxldCBvayA9IHVuc2FmZSB7IFNIQXBwQmFyTWVzc2FnZShBQk1fR0VUVEFTS0JBUlBPUywgJm11dCBkKSB9ICE9IDA7DQogICAgaWYgb2sgeyBzaWRlX2Zyb21fYWJlKGQudUVkZ2UpIH0gZWxzZSB7IE5vbmUgfQ0KfQ0KDQovLy8gSGlkZXMgV2luZG93cycgdGFza2Jhciwgc2F2aW5nIHdoYXQgdG8gcmVzdG9yZSBmaXJzdC4gQW4gZXhpc3RpbmcNCi8vLyBtYXJrZXIgKGEgcmVzdG9yZSB0aGF0IGRpZG4ndCBmaW5pc2gpIGlzIGtlcHQsIHNvIHRoZSBvcmlnaW5hbCBzZXR0aW5nDQovLy8gaXMgbmV2ZXIgb3ZlcndyaXR0ZW4gYnkgb3VyIG93biBhdXRvLWhpZGUuDQpwdWIgZm4gaGlkZSgpIC0+IFJlc3VsdDxNYXJrZXIsIFN0cmluZz4gew0KICAgIGxldCBtYWluID0gZXhwbG9yZXJfbWFpbl90cmF5KCkub2tfb3IoIldpbmRvd3MnIHRhc2tiYXIgd2FzIG5vdCBmb3VuZCIpPzsNCiAgICBsZXQgbSA9IG1hdGNoIHJlYWRfbWFya2VyKCkgew0KICAgICAgICBTb21lKG0pID0+IG0sDQogICAgICAgIE5vbmUgPT4gew0KICAgICAgICAgICAgbGV0IG0gPSBNYXJrZXIgeyBhdXRvaGlkZV93YXM6IGF1dG9oaWRlX29uKG1haW4pIH07DQogICAgICAgICAgICB3cml0ZV9tYXJrZXIoJm0pLm1hcF9lcnIofGV8IGZvcm1hdCEoImNhbid0IHNhdmUgdGhlIHRhc2tiYXIgbWFya2VyOiB7ZX0iKSk/Ow0KICAgICAgICAgICAgbQ0KICAgICAgICB9DQogICAgfTsNCiAgICBzZXRfYXV0b2hpZGUobWFpbiwgdHJ1ZSk7DQogICAgcmVoaWRlKCk7DQogICAgT2sobSkNCn0NCg0KLy8vIEhpZGVzIFdpbmRvd3MnIHRhc2tiYXIgd2luZG93cyBhZ2FpbiAoRXhwbG9yZXIgbWF5IHJlLXNob3cgdGhlbSkuDQpwdWIgZm4gcmVoaWRlKCkgew0KICAgIGZvciBoIGluIGV4cGxvcmVyX3RyYXlzKCkgew0KICAgICAgICB1bnNhZmUgew0KICAgICAgICAgICAgbGV0IF8gPSBTaG93V2luZG93KGgsIFNXX0hJREUpOw0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovLy8gV2hldGhlciBhIHdpbmRvdyBvZiB0aGF0IGNsYXNzIGlzIGEgdGFza2JhciBvZiBXaW5kb3dzJy4NCmZuIGlzX3RyYXlfY2xhc3MoY2xhc3M6ICZzdHIpIC0+IGJvb2wgew0KICAgIG1hdGNoZXMhKGNsYXNzLCAiU2hlbGxfVHJheVduZCIgfCAiU2hlbGxfU2Vjb25kYXJ5VHJheVduZCIpDQp9DQoNCi8vLyBIaWRlcyBXaW5kb3dzJyB0YXNrYmFyIHRoZSBtb21lbnQgRXhwbG9yZXIgc2hvd3MgaXQsIGZvciBhcyBsb25nIGFzIHRoaXMNCi8vLyBsaXZlczogRXhwbG9yZXIgZG9lcyBzbyBvbiBpdHMgb3duIG5vdyBhbmQgdGhlbiAoYW4gYXBwIGFza2luZyBmb3INCi8vLyBhdHRlbnRpb24sIGEgc2NyZWVuIGNvbWluZyBvciBnb2luZyksIHdpdGhvdXQgYW55IHdpbmRvdyBjb21pbmcgdG8gdGhlDQovLy8gZnJvbnQsIGFuZCBpdHMgYmFyIHdvdWxkIHN0YXkgYmVzaWRlIG91cnMgdW50aWwgdGhlIG5leHQgY2xpY2suDQpwdWIgc3RydWN0IEtlZXBlcihIV0lORVZFTlRIT09LKTsNCg0KaW1wbCBLZWVwZXIgew0KICAgIC8vLyBXYXRjaGVzIHRoZSBFeHBsb3JlciB0aGF0IHJ1bnMgbm93OyBgTm9uZWAgd2l0aG91dCBvbmUuDQogICAgcHViIGZuIHN0YXJ0KCkgLT4gT3B0aW9uPEtlZXBlcj4gew0KICAgICAgICBsZXQgbXV0IHBpZCA9IDA7DQogICAgICAgIHVuc2FmZSB7DQogICAgICAgICAgICBHZXRXaW5kb3dUaHJlYWRQcm9jZXNzSWQoZXhwbG9yZXJfbWFpbl90cmF5KCk/LCBTb21lKCZtdXQgcGlkKSk7DQogICAgICAgICAgICAvLyAwIHdvdWxkIG1lYW4gZXZlcnkgcHJvY2Vzcy4NCiAgICAgICAgICAgIGlmIHBpZCA9PSAwIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gTm9uZTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGxldCBob29rID0gU2V0V2luRXZlbnRIb29rKEVWRU5UX09CSkVDVF9TSE9XLCBFVkVOVF9PQkpFQ1RfU0hPVywgTm9uZSwgU29tZShvbl9zaG93KSwgcGlkLCAwLCBXSU5FVkVOVF9PVVRPRkNPTlRFWFQpOw0KICAgICAgICAgICAgKCFob29rLmlzX2ludmFsaWQoKSkudGhlbl9zb21lKEtlZXBlcihob29rKSkNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KaW1wbCBEcm9wIGZvciBLZWVwZXIgew0KICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7DQogICAgICAgIHVuc2FmZSB7DQogICAgICAgICAgICBsZXQgXyA9IFVuaG9va1dpbkV2ZW50KHNlbGYuMCk7DQogICAgICAgIH0NCiAgICB9DQp9DQoNCnVuc2FmZSBleHRlcm4gInN5c3RlbSIgZm4gb25fc2hvdyhfaG9vazogSFdJTkVWRU5USE9PSywgX2V2ZW50OiB1MzIsIGh3bmQ6IEhXTkQsIG9iamVjdDogaTMyLCBjaGlsZDogaTMyLCBfdGhyZWFkOiB1MzIsIF90aW1lOiB1MzIpIHsNCiAgICBpZiBvYmplY3QgPT0gT0JKSURfV0lORE9XLjAgJiYgY2hpbGQgPT0gMCAmJiBpc190cmF5X2NsYXNzKCZ3aW53YXRjaDo6Y2xhc3Nfb2YoaHduZCkpIHsNCiAgICAgICAgLy8gTm90IGBTaG93V2luZG93QXN5bmNgOiBhIGhpZGUgc3RpbGwgb24gaXRzIHdheSBjb3VsZCBvdmVydGFrZQ0KICAgICAgICAvLyBgcmVzdG9yZWAuDQogICAgICAgIHVuc2FmZSB7DQogICAgICAgICAgICBsZXQgXyA9IFNob3dXaW5kb3coaHduZCwgU1dfSElERSk7DQogICAgICAgIH0NCiAgICB9DQp9DQoNCi8vLyBTaG93cyBXaW5kb3dzJyB0YXNrYmFyIGFnYWluIHdpdGggaXRzIG9yaWdpbmFsIGF1dG8taGlkZSBzZXR0aW5nIGFuZA0KLy8vIHJlbW92ZXMgdGhlIG1hcmtlci4gYGRvY2tzYDogdGhlIHN0cmlwcyBvdXIgZG9ja3MgaGVsZC4NCnB1YiBmbiByZXN0b3JlKG06ICZNYXJrZXIsIGRvY2tzOiAmW1JlY3RJXSkgew0KICAgIGZvciBoIGluIGV4cGxvcmVyX3RyYXlzKCkgew0KICAgICAgICB1bnNhZmUgew0KICAgICAgICAgICAgbGV0IF8gPSBTaG93V2luZG93KGgsIFNXX1NIT1dOQSk7DQogICAgICAgIH0NCiAgICB9DQogICAgbWF0Y2ggZXhwbG9yZXJfbWFpbl90cmF5KCkgew0KICAgICAgICBTb21lKG1haW4pID0+IHNldF9hdXRvaGlkZShtYWluLCBtLmF1dG9oaWRlX3dhcyksDQogICAgICAgIE5vbmUgPT4gbG9nOjpkZWJ1ZygicmVzdG9yZTogV2luZG93cycgdGFza2JhciB3YXMgbm90IGZvdW5kIiksDQogICAgfQ0KICAgIHdvcmthcmVhOjpnaXZlX2JhY2soZG9ja3MsICZpZiBtLmF1dG9oaWRlX3dhcyB7IFZlYzo6bmV3KCkgfSBlbHNlIHsgdHJheV9yZWN0cyh0cnVlKSB9KTsNCiAgICBjbGVhcl9tYXJrZXIoKTsNCn0NCg0KLy8vIEF0IHN0YXJ0OiBhIG1hcmtlciBsZWZ0IGJ5IGEgcnVuIHRoYXQgZGlkbid0IGVuZCBjbGVhbmx5IG1lYW5zIFdpbmRvd3MnDQovLy8gYmFyIG1heSBzdGlsbCBiZSBoaWRkZW47IHB1dCBpdCBiYWNrIGJlZm9yZSBhbnl0aGluZyBlbHNlLg0KcHViIGZuIHJlY292ZXJfYXRfc3RhcnR1cCgpIHsNCiAgICBpZiBsZXQgU29tZShtKSA9IHJlYWRfbWFya2VyKCkgew0KICAgICAgICBsb2c6OmRlYnVnKCJ0YXNrYmFyOiByZXN0b3JpbmcgV2luZG93cycgdGFza2JhciBsZWZ0IGhpZGRlbiBieSBhbiBlYXJsaWVyIHJ1biIpOw0KICAgICAgICByZXN0b3JlKCZtLCAmW10pOw0KICAgIH0NCn0NCg0KI1tjZmcodGVzdCldDQptb2QgdGVzdHMgew0KICAgIHVzZSBzdXBlcjo6KjsNCg0KICAgICNbdGVzdF0NCiAgICBmbiBtYXJrZXJfcm91bmRfdHJpcHMoKSB7DQogICAgICAgIGZvciB2IGluIFt0cnVlLCBmYWxzZV0gew0KICAgICAgICAgICAgYXNzZXJ0X2VxIShNYXJrZXI6OnBhcnNlKCZNYXJrZXIgeyBhdXRvaGlkZV93YXM6IHYgfS50b190ZXh0KCkpLCBTb21lKE1hcmtlciB7IGF1dG9oaWRlX3dhczogdiB9KSk7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gb25seV93aW5kb3dzX3Rhc2tiYXJzX2FyZV9rZXB0X2hpZGRlbigpIHsNCiAgICAgICAgYXNzZXJ0IShpc190cmF5X2NsYXNzKCJTaGVsbF9UcmF5V25kIikgJiYgaXNfdHJheV9jbGFzcygiU2hlbGxfU2Vjb25kYXJ5VHJheVduZCIpKTsNCiAgICAgICAgLy8gVGhlIGRlc2t0b3AsIEZpbGUgRXhwbG9yZXIsIFN0YXJ0J3MgYW5kIEFsdCtUYWIncyB3aW5kb3cuDQogICAgICAgIGZvciBvdGhlciBpbiBbIlByb2dtYW4iLCAiV29ya2VyVyIsICJDYWJpbmV0V0NsYXNzIiwgIlhhbWxFeHBsb3Jlckhvc3RJc2xhbmRXaW5kb3ciLCAiIl0gew0KICAgICAgICAgICAgYXNzZXJ0ISghaXNfdHJheV9jbGFzcyhvdGhlciksICJ7b3RoZXJ9Iik7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdW5yZWFkYWJsZV9tYXJrZXJfc3RpbGxfcmVzdG9yZXNfd2l0aF9hdXRvaGlkZV9vZmYoKSB7DQogICAgICAgIGFzc2VydF9lcSEobWFya2VyX2Zyb21fZmlsZShOb25lKSwgTm9uZSk7DQogICAgICAgIGFzc2VydF9lcSEobWFya2VyX2Zyb21fZmlsZShTb21lKCJnYXJiYWdlIikpLCBTb21lKE1hcmtlciB7IGF1dG9oaWRlX3dhczogZmFsc2UgfSkpOw0KICAgICAgICBhc3NlcnRfZXEhKG1hcmtlcl9mcm9tX2ZpbGUoU29tZSgiYXV0b2hpZGVfd2FzPTFcbiIpKSwgU29tZShNYXJrZXIgeyBhdXRvaGlkZV93YXM6IHRydWUgfSkpOw0KICAgIH0NCn0NCg==
+//! Hiding and restoring Windows' own taskbar.
+//!
+//! While ours runs, Windows' bar is switched to auto-hide (so the screen
+//! space it reserves is freed) and its windows are hidden. Its original
+//! auto-hide setting is written to a marker file *before* anything changes,
+//! so every restore path (quit, the watchdog, the next start) can put it
+//! back exactly.
+
+use std::path::PathBuf;
+
+use windows::Win32::Foundation::{HWND, LPARAM, RECT};
+use windows::Win32::UI::Accessibility::{HWINEVENTHOOK, SetWinEventHook, UnhookWinEvent};
+use windows::Win32::UI::Shell::{ABM_GETSTATE, ABM_GETTASKBARPOS, ABM_SETSTATE, ABS_AUTOHIDE, APPBARDATA, SHAppBarMessage};
+use windows::Win32::UI::WindowsAndMessaging::{
+    EVENT_OBJECT_SHOW, FindWindowExW, GetWindowRect, GetWindowThreadProcessId, IsWindowVisible, OBJID_WINDOW, SW_HIDE, SW_SHOWNA, ShowWindow,
+    WINEVENT_OUTOFCONTEXT,
+};
+use windows::core::{PCWSTR, w};
+
+use super::geometry::{Side, side_from_abe};
+use super::{winwatch, workarea};
+use crate::layout::RectI;
+use crate::log;
+
+/// What to put back when Windows' bar is restored.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub struct Marker {
+    pub autohide_was: bool,
+}
+
+impl Marker {
+    pub fn to_text(&self) -> String {
+        format!("autohide_was={}\n", u8::from(self.autohide_was))
+    }
+
+    pub fn parse(s: &str) -> Option<Marker> {
+        match s.trim().strip_prefix("autohide_was=")? {
+            "1" => Some(Marker { autohide_was: true }),
+            "0" => Some(Marker { autohide_was: false }),
+            _ => None,
+        }
+    }
+}
+
+/// The marker as found on disk: no file means nothing to restore; a file we
+/// can't read still means Windows' bar may be hidden, so restore it with
+/// auto-hide off (Windows' default).
+pub fn marker_from_file(text: Option<&str>) -> Option<Marker> {
+    text.map(|t| Marker::parse(t).unwrap_or(Marker { autohide_was: false }))
+}
+
+pub fn marker_path() -> PathBuf {
+    crate::config::data_dir().join("taskbar-hidden.txt")
+}
+
+/// Writes the marker atomically (temp file, then rename).
+pub fn write_marker(m: &Marker) -> std::io::Result<()> {
+    let path = marker_path();
+    let tmp = path.with_extension("tmp");
+    std::fs::write(&tmp, m.to_text())?;
+    std::fs::rename(&tmp, &path)
+}
+
+pub fn read_marker() -> Option<Marker> {
+    let text = std::fs::read(marker_path()).ok().map(|b| String::from_utf8_lossy(&b).into_owned());
+    marker_from_file(text.as_deref())
+}
+
+pub fn clear_marker() {
+    let path = marker_path();
+    if path.exists()
+        && let Err(e) = std::fs::remove_file(&path)
+    {
+        log::debug(&format!("taskbar marker not removed: {e}"));
+    }
+}
+
+fn windows_of_class(class: PCWSTR) -> Vec<HWND> {
+    let me = std::process::id();
+    let mut out = Vec::new();
+    let mut after: Option<HWND> = None;
+    unsafe {
+        while let Ok(h) = FindWindowExW(None, after, class, None) {
+            if h.is_invalid() {
+                break;
+            }
+            let mut pid = 0u32;
+            GetWindowThreadProcessId(h, Some(&mut pid));
+            if pid != me {
+                out.push(h);
+            }
+            after = Some(h);
+        }
+    }
+    out
+}
+
+/// Windows' taskbar windows (main and per-monitor), never ours.
+pub fn explorer_trays() -> Vec<HWND> {
+    let mut all = windows_of_class(w!("Shell_TrayWnd"));
+    all.extend(windows_of_class(w!("Shell_SecondaryTrayWnd")));
+    all
+}
+
+/// Where Windows' taskbars are (screen px), only those shown or hidden.
+fn tray_rects(shown: bool) -> Vec<RectI> {
+    explorer_trays()
+        .into_iter()
+        .filter(|h| unsafe { IsWindowVisible(*h).as_bool() } == shown)
+        .filter_map(|h| {
+            let mut r = RECT::default();
+            unsafe { GetWindowRect(h, &mut r) }.ok()?;
+            Some(RectI { left: r.left, top: r.top, right: r.right, bottom: r.bottom })
+        })
+        .collect()
+}
+
+/// Where Windows' taskbars are while hidden: space Windows may still count
+/// as taken.
+pub fn hidden_tray_rects() -> Vec<RectI> {
+    tray_rects(false)
+}
+
+/// Windows' main taskbar window (Explorer's `Shell_TrayWnd`), never ours.
+pub fn explorer_main_tray() -> Option<HWND> {
+    windows_of_class(w!("Shell_TrayWnd")).into_iter().next()
+}
+
+fn appbar_data(hwnd: HWND, lparam: isize) -> APPBARDATA {
+    APPBARDATA { cbSize: size_of::<APPBARDATA>() as u32, hWnd: hwnd, lParam: LPARAM(lparam), ..Default::default() }
+}
+
+fn autohide_on(main: HWND) -> bool {
+    let mut d = appbar_data(main, 0);
+    let state = unsafe { SHAppBarMessage(ABM_GETSTATE, &mut d) } as u32;
+    state & ABS_AUTOHIDE != 0
+}
+
+fn set_autohide(main: HWND, on: bool) {
+    let mut d = appbar_data(main, if on { ABS_AUTOHIDE as isize } else { 0 });
+    unsafe {
+        SHAppBarMessage(ABM_SETSTATE, &mut d);
+    }
+}
+
+/// The edge Windows' own taskbar is on; `None` when Windows can't say.
+pub fn windows_side() -> Option<Side> {
+    let mut d = appbar_data(HWND::default(), 0);
+    let ok = unsafe { SHAppBarMessage(ABM_GETTASKBARPOS, &mut d) } != 0;
+    if ok { side_from_abe(d.uEdge) } else { None }
+}
+
+/// Hides Windows' taskbar, saving what to restore first. An existing
+/// marker (a restore that didn't finish) is kept, so the original setting
+/// is never overwritten by our own auto-hide.
+pub fn hide() -> Result<Marker, String> {
+    let main = explorer_main_tray().ok_or("Windows' taskbar was not found")?;
+    let m = match read_marker() {
+        Some(m) => m,
+        None => {
+            let m = Marker { autohide_was: autohide_on(main) };
+            write_marker(&m).map_err(|e| format!("can't save the taskbar marker: {e}"))?;
+            m
+        }
+    };
+    set_autohide(main, true);
+    rehide();
+    Ok(m)
+}
+
+/// Hides Windows' taskbar windows again (Explorer may re-show them).
+pub fn rehide() {
+    for h in explorer_trays() {
+        unsafe {
+            let _ = ShowWindow(h, SW_HIDE);
+        }
+    }
+}
+
+/// Whether a window of that class is a taskbar of Windows'.
+fn is_tray_class(class: &str) -> bool {
+    matches!(class, "Shell_TrayWnd" | "Shell_SecondaryTrayWnd")
+}
+
+/// Hides Windows' taskbar the moment Explorer shows it, for as long as this
+/// lives: Explorer does so on its own now and then (an app asking for
+/// attention, a screen coming or going), without any window coming to the
+/// front, and its bar would stay beside ours until the next click.
+pub struct Keeper(HWINEVENTHOOK);
+
+impl Keeper {
+    /// Watches the Explorer that runs now; `None` without one.
+    pub fn start() -> Option<Keeper> {
+        let mut pid = 0;
+        unsafe {
+            GetWindowThreadProcessId(explorer_main_tray()?, Some(&mut pid));
+            // 0 would mean every process.
+            if pid == 0 {
+                return None;
+            }
+            let hook = SetWinEventHook(EVENT_OBJECT_SHOW, EVENT_OBJECT_SHOW, None, Some(on_show), pid, 0, WINEVENT_OUTOFCONTEXT);
+            (!hook.is_invalid()).then_some(Keeper(hook))
+        }
+    }
+}
+
+impl Drop for Keeper {
+    fn drop(&mut self) {
+        unsafe {
+            let _ = UnhookWinEvent(self.0);
+        }
+    }
+}
+
+unsafe extern "system" fn on_show(_hook: HWINEVENTHOOK, _event: u32, hwnd: HWND, object: i32, child: i32, _thread: u32, _time: u32) {
+    if object == OBJID_WINDOW.0 && child == 0 && is_tray_class(&winwatch::class_of(hwnd)) {
+        // Not `ShowWindowAsync`: a hide still on its way could overtake
+        // `restore`.
+        unsafe {
+            let _ = ShowWindow(hwnd, SW_HIDE);
+        }
+    }
+}
+
+/// Shows Windows' taskbar again with its original auto-hide setting and
+/// removes the marker. `docks`: the strips our docks held.
+pub fn restore(m: &Marker, docks: &[RectI]) {
+    for h in explorer_trays() {
+        unsafe {
+            let _ = ShowWindow(h, SW_SHOWNA);
+        }
+    }
+    match explorer_main_tray() {
+        Some(main) => set_autohide(main, m.autohide_was),
+        None => log::debug("restore: Windows' taskbar was not found"),
+    }
+    workarea::give_back(docks, &if m.autohide_was { Vec::new() } else { tray_rects(true) });
+    clear_marker();
+}
+
+/// At start: a marker left by a run that didn't end cleanly means Windows'
+/// bar may still be hidden; put it back before anything else.
+pub fn recover_at_startup() {
+    if let Some(m) = read_marker() {
+        log::debug("taskbar: restoring Windows' taskbar left hidden by an earlier run");
+        restore(&m, &[]);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn marker_round_trips() {
+        for v in [true, false] {
+            assert_eq!(Marker::parse(&Marker { autohide_was: v }.to_text()), Some(Marker { autohide_was: v }));
+        }
+    }
+
+    #[test]
+    fn only_windows_taskbars_are_kept_hidden() {
+        assert!(is_tray_class("Shell_TrayWnd") && is_tray_class("Shell_SecondaryTrayWnd"));
+        // The desktop, File Explorer, Start's and Alt+Tab's window.
+        for other in ["Progman", "WorkerW", "CabinetWClass", "XamlExplorerHostIslandWindow", ""] {
+            assert!(!is_tray_class(other), "{other}");
+        }
+    }
+
+    #[test]
+    fn unreadable_marker_still_restores_with_autohide_off() {
+        assert_eq!(marker_from_file(None), None);
+        assert_eq!(marker_from_file(Some("garbage")), Some(Marker { autohide_was: false }));
+        assert_eq!(marker_from_file(Some("autohide_was=1\n")), Some(Marker { autohide_was: true }));
+    }
+}

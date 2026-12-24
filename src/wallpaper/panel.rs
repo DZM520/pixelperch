@@ -1,1 +1,575 @@
-Ly8hIFRoZSBXYWxscGFwZXJzIHRhYjogdGhlIHNlY3Rpb25zJyBjaGlwcywgYW5kIHR3byByb3dzIG9mIHBpY3R1cmVzIHRoYXQKLy8hIHNjcm9sbCBzaWRld2F5cy4KCnVzZSBzdGQ6OmNvbGxlY3Rpb25zOjpIYXNoTWFwOwoKdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6RGlyZWN0MkQ6OklEMkQxQml0bWFwMTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlN5c3RlbUluZm9ybWF0aW9uOjpHZXRUaWNrQ291bnQ2NDsKCnVzZSBzdXBlcjo6c291cmNlczo6e1BpY3R1cmUsIFNFQ1RJT05TLCBTZWN0aW9ufTsKdXNlIGNyYXRlOjppMThuOjp0cjsKdXNlIHN1cGVyOjp7TmV3cywgUGljaywgY2hvb3NlLCBkYWlseSwgbG9vaywgc2NyZWVuX3NpemV9Owp1c2UgY3JhdGU6OmNhbGVuZGFyOjpkYXRlczo6RGF5Owp1c2UgY3JhdGU6OmNvbmZpZzo6e1JnYmEsIFRoZW1lfTsKdXNlIGNyYXRlOjpldmVudHM6OkFwcEV2ZW50Owp1c2UgY3JhdGU6OmxheW91dDo6UmVjdEY7CnVzZSBjcmF0ZTo6bG9nOwp1c2UgY3JhdGU6OnBhbmVsczo6e0N0eCwgUGFuZWwsIFBhbmVsSWR9Owp1c2UgY3JhdGU6OnJlbmRlcjo6aW1hZ2U6OnVwbG9hZF9wYmdyYTsKdXNlIGNyYXRlOjpzZXR0aW5nczo6ZWRpdDo6c2F2ZV9rZXk7CnVzZSBjcmF0ZTo6dWk6OmhpdDo6e0FjdGlvbiwgSGl0UmVnaW9ufTsKdXNlIGNyYXRlOjp1aTo6cGFpbnRlcjo6e0FsaWduLCBQYWludGVyLCBUZXh0U3R5bGV9OwoKY29uc3QgSEVBRF9IOiBmMzIgPSAyOC4wOwpjb25zdCBHQVA6IGYzMiA9IDguMDsKY29uc3QgUk9XUzogdXNpemUgPSAyOwpjb25zdCBSQURJVVM6IGYzMiA9IDEyLjA7Ci8vLyBUaGUgcmluZyBhcm91bmQgdGhlIG9uZSBvbiB0aGUgZGVza3RvcC4KY29uc3QgUklORzogZjMyID0gMi41Owpjb25zdCBXSEVFTF9TVEVQOiBmMzIgPSA5MC4wOwpjb25zdCBTV0lUQ0g6IChmMzIsIGYzMikgPSAoMzAuMCwgMTcuMCk7Ci8vLyBUaGUgY2hpcHM6IGhlaWdodCwgc3BhY2UgYmVzaWRlIHRoZWlyIHdvcmRzLCBhbmQgYmV0d2VlbiB0aGVtLgpjb25zdCBDSElQX0g6IGYzMiA9IDIyLjA7CmNvbnN0IENISVBfUEFEOiBmMzIgPSA4LjA7Ci8vLyBPbiBhIG5hcnJvdyBpc2xhbmQ7IHRoZSBuYW1lcyBnZXQgc21hbGxlciBvbmx5IGFmdGVyIHRoYXQuCmNvbnN0IENISVBfUEFEX01JTjogZjMyID0gMi41Owpjb25zdCBDSElQX1RFWFQ6IGYzMiA9IDExLjU7CmNvbnN0IENISVBfR0FQOiBmMzIgPSAyLjA7Ci8vLyBUaGUgbGlzdCBpcyBsb29rZWQgdXAgYWdhaW4gYWZ0ZXIgdGhpcyBsb25nLCBhbmQgc29vbmVyIGFmdGVyIGEgZmFpbHVyZS4KY29uc3QgRlJFU0hfTVM6IHU2NCA9IDIgKiA2MCAqIDYwXzAwMDsKY29uc3QgUkVUUllfTVM6IHU2NCA9IDIwXzAwMDsKCmNvbnN0IEdMWVBIX0NIRUNLOiBjaGFyID0gJ1x1e0U3M0V9JzsKY29uc3QgR0xZUEhfRU1QVFk6IGNoYXIgPSAnXHV7RTkxQn0nOwpjb25zdCBFTVBUWTogUmdiYSA9IFJnYmEoMHgyMiwgMHgyMiwgMHgyNiwgMHhGRik7CmNvbnN0IFNIQURFOiBSZ2JhID0gUmdiYSgweDAwLCAweDAwLCAweDAwLCAweDhDKTsKY29uc3QgVFJPVUJMRTogUmdiYSA9IFJnYmEoMHgxNCwgMHgxNCwgMHgxNiwgMHhFRSk7CmNvbnN0IFdISVRFOiBSZ2JhID0gUmdiYSgweEZGLCAweEZGLCAweEZGLCAweEZGKTsKCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIGVudW0gV2FsbEFjdGlvbiB7CiAgICBTZWN0aW9uKFNlY3Rpb24pLAogICAgQ2hvb3NlKFBpY2spLAogICAgVG9nZ2xlRGFpbHksCiAgICBSZXRyeSwKfQoKLy8vIFdoYXQgdGhlIHRhYiBrbm93cyBvZiBvbmUgc2VjdGlvbi4KI1tkZXJpdmUoRGVmYXVsdCldCnN0cnVjdCBTaGVsZiB7CiAgICBwaWN0dXJlczogVmVjPFBpY3R1cmU+LAogICAgbG9va2luZzogYm9vbCwKICAgIC8vLyBXaGVuIChhbmQgb24gd2hpY2ggZGF5KSBpdCB3YXMgbGFzdCBsb29rZWQgdXAsIGFuZCB3aGV0aGVyIHRoYXQgd29ya2VkLgogICAgbG9va2VkOiBPcHRpb248KHU2NCwgaTY0LCBib29sKT4sCiAgICBzY3JvbGw6IGYzMiwKfQoKLy8vIE9uZSBjaGFuZ2UgYXQgYSB0aW1lOyBvZiB0aGUgY2xpY2tzIG1hZGUgbWVhbndoaWxlIHRoZSBsYXN0IG9uZSBjb3VudHMuCiNbZGVyaXZlKERlZmF1bHQpXQpzdHJ1Y3QgQ2hhbmdlcyB7CiAgICAvLy8gQmVpbmcgcHV0IHVwIG5vdy4KICAgIHJ1bm5pbmc6IE9wdGlvbjxQaWNrPiwKICAgIG5leHQ6IE9wdGlvbjxQaWNrPiwKfQoKaW1wbCBDaGFuZ2VzIHsKICAgIC8vLyBUaGUgcGljdHVyZSB0byBzdGFydCB3aXRoIG5vdywgaWYgbm9uZSBpcyBiZWluZyBwdXQgdXAuCiAgICBmbiBjbGljaygmbXV0IHNlbGYsIHBpY2s6ICZQaWNrKSAtPiBPcHRpb248UGljaz4gewogICAgICAgIGlmIHNlbGYucnVubmluZy5pc19ub25lKCkgewogICAgICAgICAgICBzZWxmLnJ1bm5pbmcgPSBTb21lKHBpY2suY2xvbmUoKSk7CiAgICAgICAgICAgIHJldHVybiBzZWxmLnJ1bm5pbmcuY2xvbmUoKTsKICAgICAgICB9CiAgICAgICAgc2VsZi5uZXh0ID0gKHNlbGYucnVubmluZy5hc19yZWYoKSAhPSBTb21lKHBpY2spKS50aGVuKHx8IHBpY2suY2xvbmUoKSk7CiAgICAgICAgTm9uZQogICAgfQoKICAgIC8vLyBUaGUgcnVubmluZyBvbmUgaXMgZG9uZTsgdGhlIG9uZSB0byBnbyBvbiB3aXRoLgogICAgZm4gZG9uZSgmbXV0IHNlbGYpIC0+IE9wdGlvbjxQaWNrPiB7CiAgICAgICAgc2VsZi5ydW5uaW5nID0gc2VsZi5uZXh0LnRha2UoKTsKICAgICAgICBzZWxmLnJ1bm5pbmcuY2xvbmUoKQogICAgfQoKICAgIC8vLyBUaGUgY2FyZCB0byBtYXJrOiB0aGUgb25lIHRoYXQgd2lsbCBiZSBvbiB0aGUgZGVza3RvcCBpbiB0aGUgZW5kLgogICAgZm4gbWFya2VkKCZzZWxmKSAtPiBPcHRpb248JlBpY2s+IHsKICAgICAgICBzZWxmLm5leHQuYXNfcmVmKCkub3Ioc2VsZi5ydW5uaW5nLmFzX3JlZigpKQogICAgfQp9CgojW2Rlcml2ZShEZWZhdWx0KV0KcHViIHN0cnVjdCBXYWxsUGFuZWwgewogICAgc2hlbHZlczogSGFzaE1hcDxTZWN0aW9uLCBTaGVsZj4sCiAgICAvLy8gVGhlIHNlY3Rpb24gb24gdmlldy4KICAgIHNlY3Rpb246IFNlY3Rpb24sCiAgICAvLy8gQ2hvc2VuIGJ5IGEgY2xpY2ssIHNvIG9wZW5pbmcgdGhlIHRhYiBrZWVwcyB0byBpdC4KICAgIHNlY3Rpb25fcGlja2VkOiBib29sLAogICAgdGh1bWJzOiBIYXNoTWFwPFBpY2ssIElEMkQxQml0bWFwMT4sCiAgICBjdXJyZW50OiBPcHRpb248UGljaz4sCiAgICBjaGFuZ2VzOiBDaGFuZ2VzLAogICAgdHJvdWJsZTogT3B0aW9uPFN0cmluZz4sCiAgICAvLy8gVGhlIHBpY3R1cmUgb2YgdGhlIGRheTogd2hlbiBpdCB3YXMgbGFzdCBzZWVuIHRvLCBhbmQgZm9yIHdoYXQuCiAgICBkYWlseV9hdDogT3B0aW9uPCh1NjQsIGk2NCwgU2VjdGlvbik+LAogICAgZGFpbHlfcnVubmluZzogYm9vbCwKICAgIC8vLyBUaGUgc2VjdGlvbiBhIG5ldyBwaWN0dXJlIGNvbWVzIGZyb20gZXZlcnkgZGF5LCBpZiB0aGF0IGlzIG9uLgogICAgZGFpbHk6IE9wdGlvbjxTZWN0aW9uPiwKICAgIHNpemU6ICh1MzIsIHUzMiksCiAgICBvcGVuOiBib29sLAp9CgpmbiBub3dfbXMoKSAtPiB1NjQgewogICAgdW5zYWZlIHsgR2V0VGlja0NvdW50NjQoKSB9Cn0KCmZuIHN0YWxlKGxhc3Q6IE9wdGlvbjwodTY0LCBpNjQsIGJvb2wpPiwgbm93OiB1NjQsIHRvZGF5OiBpNjQpIC0+IGJvb2wgewogICAgbGFzdC5pc19ub25lX29yKHwoYXQsIGRheSwgb2spfCBkYXkgIT0gdG9kYXkgfHwgbm93LnNhdHVyYXRpbmdfc3ViKGF0KSA+PSBpZiBvayB7IEZSRVNIX01TIH0gZWxzZSB7IFJFVFJZX01TIH0pCn0KCmZuIGRhaWx5X2R1ZShsYXN0OiBPcHRpb248KHU2NCwgaTY0LCBTZWN0aW9uKT4sIG5vdzogdTY0LCB0b2RheTogaTY0LCBzZWN0aW9uOiBTZWN0aW9uKSAtPiBib29sIHsKICAgIGxhc3QuaXNfbm9uZV9vcih8KGF0LCBkYXksIHMpfCBkYXkgIT0gdG9kYXkgfHwgcyAhPSBzZWN0aW9uIHx8IG5vdy5zYXR1cmF0aW5nX3N1YihhdCkgPj0gRlJFU0hfTVMpCn0KCi8vLyBUaGUgY2FyZHMgaW4gb3JkZXI6IHRvZGF5J3MgcGljdHVyZSwgdGhlIHVzZXIncyBvd24gdW5kZXIgaXQsIHRoZSByZXN0LgpmbiBjYXJkcyhwaWN0dXJlczogJltQaWN0dXJlXSkgLT4gVmVjPFBpY2s+IHsKICAgIGxldCBtdXQgb3V0OiBWZWM8UGljaz4gPSBwaWN0dXJlcy5pdGVyKCkubWFwKHxwfCBQaWNrOjpQaWN0dXJlKHAuaWQuY2xvbmUoKSkpLmNvbGxlY3QoKTsKICAgIG91dC5pbnNlcnQob3V0LmxlbigpLm1pbigxKSwgUGljazo6WW91cnMpOwogICAgb3V0Cn0KCi8vLyBUaGUgY2hpcHMnIHBhZGRpbmcgYW5kIHRleHQgc2l6ZSwgc28gdGhhdCBgbmAgb2YgdGhlbSB3aXRoIGB0ZXh0YCBvZiBuYW1lcwovLy8gaW4gYWxsIChhdCBgQ0hJUF9URVhUYCkgZml0IGludG8gYHJvb21gLgpmbiBjaGlwX2ZpdCh0ZXh0OiBmMzIsIG46IHVzaXplLCByb29tOiBmMzIpIC0+IChmMzIsIGYzMikgewogICAgbGV0IG4gPSBuIGFzIGYzMjsKICAgIGxldCBmcmVlID0gcm9vbSAtIG4gKiBDSElQX0dBUDsKICAgIGxldCBwYWQgPSAoKGZyZWUgLSB0ZXh0KSAvICgyLjAgKiBuKSkuY2xhbXAoQ0hJUF9QQURfTUlOLCBDSElQX1BBRCk7CiAgICAocGFkLCBDSElQX1RFWFQgKiAoKGZyZWUgLSAyLjAgKiBuICogcGFkKSAvIHRleHQpLmNsYW1wKDAuNSwgMS4wKSkKfQoKLy8vIFdoZXJlIGNhcmQgYGlgIGdvZXM6IGRvd24gYSBjb2x1bW4sIHRoZW4gb24gdG8gdGhlIG5leHQuCmZuIGNhcmRfcmVjdChpOiB1c2l6ZSwgYXJlYTogUmVjdEYsIHNjcm9sbDogZjMyKSAtPiBSZWN0RiB7CiAgICBsZXQgaCA9IChhcmVhLmggLSBHQVAgKiAoUk9XUyAtIDEpIGFzIGYzMikgLyBST1dTIGFzIGYzMjsKICAgIGxldCB3ID0gKGggKiAxNi4wIC8gOS4wKS5yb3VuZCgpOwogICAgbGV0IChjb2wsIHJvdykgPSAoKGkgLyBST1dTKSBhcyBmMzIsIChpICUgUk9XUykgYXMgZjMyKTsKICAgIFJlY3RGIHsgeDogYXJlYS54ICsgY29sICogKHcgKyBHQVApIC0gc2Nyb2xsLCB5OiBhcmVhLnkgKyByb3cgKiAoaCArIEdBUCksIHcsIGggfQp9CgpmbiBtYXhfc2Nyb2xsKG46IHVzaXplLCBhcmVhOiBSZWN0RikgLT4gZjMyIHsKICAgIGlmIG4gPT0gMCB7CiAgICAgICAgcmV0dXJuIDAuMDsKICAgIH0KICAgIGxldCBsYXN0ID0gY2FyZF9yZWN0KG4gLSAxLCBhcmVhLCAwLjApOwogICAgKGxhc3QueCArIGxhc3QudyAtIGFyZWEueCAtIGFyZWEudykubWF4KDAuMCkKfQoKLy8vIFRoZSBwYXJ0IG9mIGByYCBpbnNpZGUgYHZpZXdgLgpmbiB2aXNpYmxlKHI6IFJlY3RGLCB2aWV3OiBSZWN0RikgLT4gT3B0aW9uPFJlY3RGPiB7CiAgICBsZXQgKHgsIHJpZ2h0KSA9IChyLngubWF4KHZpZXcueCksIChyLnggKyByLncpLm1pbih2aWV3LnggKyB2aWV3LncpKTsKICAgIChyaWdodCAtIHggPiAxLjApLnRoZW5fc29tZShSZWN0RiB7IHgsIHc6IHJpZ2h0IC0geCwgLi5yIH0pCn0KCmltcGwgV2FsbFBhbmVsIHsKICAgIHB1YiBmbiBuZXcoKSAtPiBTZWxmIHsKICAgICAgICBTZWxmOjpkZWZhdWx0KCkKICAgIH0KCiAgICBmbiBzaGVsZigmbXV0IHNlbGYpIC0+ICZtdXQgU2hlbGYgewogICAgICAgIHNlbGYuc2hlbHZlcy5lbnRyeShzZWxmLnNlY3Rpb24pLm9yX2RlZmF1bHQoKQogICAgfQoKICAgIC8vLyBUaGUgY2hpcHMgb24gdGhlIGxlZnQsIHRoZSBzZWN0aW9uJ3Mgc3dpdGNoIG9uIHRoZSByaWdodC4KICAgIGZuIGRyYXdfaGVhZCgmc2VsZiwgcDogJm11dCBQYWludGVyLCByOiBSZWN0RiwgdGhlbWU6ICZUaGVtZSwgaGl0czogJm11dCBWZWM8SGl0UmVnaW9uPikgewogICAgICAgIGxldCAoc3csIHNoKSA9IFNXSVRDSDsKICAgICAgICBsZXQgb24gPSBzZWxmLmRhaWx5ID09IFNvbWUoc2VsZi5zZWN0aW9uKTsKICAgICAgICBsZXQgdHJhY2sgPSBSZWN0RiB7IHg6IHIueCArIHIudyAtIHN3LCB5OiByLnkgKyAoci5oIC0gc2gpIC8gMi4wLCB3OiBzdywgaDogc2ggfTsKICAgICAgICBsZXQgb2ZmID0gUmdiYSh0aGVtZS50ZXh0LjAsIHRoZW1lLnRleHQuMSwgdGhlbWUudGV4dC4yLCAweDQwKTsKICAgICAgICBwLnJvdW5kX3JlY3QodHJhY2ssIHNoIC8gMi4wLCBpZiBvbiB7IHRoZW1lLmFjY2VudCB9IGVsc2UgeyBvZmYgfSk7CiAgICAgICAgbGV0IGtub2IgPSBpZiBvbiB7IHRyYWNrLnggKyBzdyAtIHNoIC8gMi4wIH0gZWxzZSB7IHRyYWNrLnggKyBzaCAvIDIuMCB9OwogICAgICAgIHAuY2lyY2xlKGtub2IsIHRyYWNrLnkgKyBzaCAvIDIuMCwgc2ggLyAyLjAgLSAzLjAsIFdISVRFKTsKICAgICAgICBsZXQgbGFiZWwgPSBUZXh0U3R5bGUgeyBzaXplOiAxMS41LCB3ZWlnaHQ6IDYwMCwgY29sb3I6IGlmIG9uIHsgdGhlbWUudGV4dCB9IGVsc2UgeyB0aGVtZS5zdWJ0ZXh0IH0sIGFsaWduOiBBbGlnbjo6UmlnaHQsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgICAgICBsZXQgZGFpbHkgPSB0cigiRGFpbHkiKTsKICAgICAgICBsZXQgZHcgPSBwLnRleHRfd2lkdGgoZGFpbHksICZsYWJlbCkuY2VpbCgpLm1heCgzNi4wKTsKICAgICAgICBsZXQgd29yZHMgPSBSZWN0RiB7IHg6IHRyYWNrLnggLSBkdyAtIDYuMCwgdzogZHcsIC4uciB9OwogICAgICAgIHAudGV4dChkYWlseSwgd29yZHMsICZsYWJlbCk7CiAgICAgICAgbGV0IGJvdGggPSBSZWN0RiB7IHg6IHdvcmRzLngsIHc6IHIueCArIHIudyAtIHdvcmRzLngsIC4uciB9OwogICAgICAgIGhpdHMucHVzaChIaXRSZWdpb24geyByZWN0OiBib3RoLCBhY3Rpb246IEFjdGlvbjo6V2FsbChXYWxsQWN0aW9uOjpUb2dnbGVEYWlseSksIGRyYWc6IGZhbHNlIH0pOwoKICAgICAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiBDSElQX1RFWFQsIHdlaWdodDogNjAwLCBhbGlnbjogQWxpZ246OkNlbnRlciwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgICAgIC8vIEEgbGl0dGxlIG1vcmUgdGhhbiBtZWFzdXJlZDogZWFjaCB3aWR0aCBpcyByb3VuZGVkIHVwIGJlbG93LgogICAgICAgIGxldCBuYW1lczogZjMyID0gU0VDVElPTlMuaXRlcigpLm1hcCh8KF8sIF8sIG5hbWUpfCBwLnRleHRfd2lkdGgodHIobmFtZSksICZzdCkgKyAxLjApLnN1bSgpOwogICAgICAgIGxldCAocGFkLCBzaXplKSA9IGNoaXBfZml0KG5hbWVzLCBTRUNUSU9OUy5sZW4oKSwgd29yZHMueCAtIHIueCk7CiAgICAgICAgbGV0IHN0ID0gVGV4dFN0eWxlIHsgc2l6ZSwgLi5zdCB9OwogICAgICAgIGxldCBtdXQgeCA9IHIueDsKICAgICAgICBmb3IgKHNlY3Rpb24sIF8sIG5hbWUpIGluIFNFQ1RJT05TIHsKICAgICAgICAgICAgbGV0IG5hbWUgPSB0cihuYW1lKTsKICAgICAgICAgICAgbGV0IHcgPSBwLnRleHRfd2lkdGgobmFtZSwgJnN0KS5jZWlsKCkgKyAyLjAgKiBwYWQ7CiAgICAgICAgICAgIGxldCBjaGlwID0gUmVjdEYgeyB4LCB5OiByLnkgKyAoci5oIC0gQ0hJUF9IKSAvIDIuMCwgdywgaDogQ0hJUF9IIH07CiAgICAgICAgICAgIGxldCBoZXJlID0gc2VjdGlvbiA9PSBzZWxmLnNlY3Rpb247CiAgICAgICAgICAgIHAubGlnaHRfYXMoY2hpcCwgQ0hJUF9IIC8gMi4wKTsKICAgICAgICAgICAgaWYgaGVyZSB7CiAgICAgICAgICAgICAgICBwLnJvdW5kX3JlY3QoY2hpcCwgQ0hJUF9IIC8gMi4wLCBSZ2JhKHRoZW1lLnRleHQuMCwgdGhlbWUudGV4dC4xLCB0aGVtZS50ZXh0LjIsIDB4MjgpKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBwLnRleHQobmFtZSwgY2hpcCwgJlRleHRTdHlsZSB7IGNvbG9yOiBpZiBoZXJlIHsgdGhlbWUudGV4dCB9IGVsc2UgeyB0aGVtZS5zdWJ0ZXh0IH0sIC4uc3QgfSk7CiAgICAgICAgICAgIGlmIHNlbGYuZGFpbHkgPT0gU29tZShzZWN0aW9uKSB7CiAgICAgICAgICAgICAgICBwLmNpcmNsZShjaGlwLnggKyBjaGlwLncgLSA0LjAsIGNoaXAueSArIDUuMCwgMi4wLCB0aGVtZS5hY2NlbnQpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGhpdHMucHVzaChIaXRSZWdpb24geyByZWN0OiBSZWN0RiB7IHc6IHcgKyBDSElQX0dBUCwgeTogci55LCBoOiByLmgsIC4uY2hpcCB9LCBhY3Rpb246IEFjdGlvbjo6V2FsbChXYWxsQWN0aW9uOjpTZWN0aW9uKHNlY3Rpb24pKSwgZHJhZzogZmFsc2UgfSk7CiAgICAgICAgICAgIHggKz0gdyArIENISVBfR0FQOwogICAgICAgIH0KICAgIH0KCiAgICAvLy8gV2hhdCB3ZW50IHdyb25nLCBvdmVyIHRoZSBjYXJkcycgbG93ZXIgZWRnZS4KICAgIGZuIGRyYXdfdHJvdWJsZSgmc2VsZiwgcDogJm11dCBQYWludGVyLCByOiBSZWN0Riwgd29yZHM6ICZzdHIpIHsKICAgICAgICAvLyBNYWRlIGluIEVuZ2xpc2ggb24gYSB3b3JrZXIgdGhyZWFkOiBzaG93biBpbiB0aGUgY3VycmVudCBsYW5ndWFnZS4KICAgICAgICBsZXQgd29yZHMgPSB0cih3b3Jkcyk7CiAgICAgICAgbGV0IHN0ID0gVGV4dFN0eWxlIHsgc2l6ZTogMTIuMCwgd2VpZ2h0OiA2MDAsIGNvbG9yOiBXSElURSwgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgICAgICBsZXQgdyA9IChwLnRleHRfd2lkdGgod29yZHMsICZzdCkuY2VpbCgpICsgMjguMCkubWluKHIudyk7CiAgICAgICAgbGV0IHBpbGwgPSBSZWN0RiB7IHg6IHIueCArIChyLncgLSB3KSAvIDIuMCwgeTogci55ICsgci5oIC0gMzQuMCwgdywgaDogMjYuMCB9OwogICAgICAgIHAucm91bmRfcmVjdChwaWxsLCAxMy4wLCBUUk9VQkxFKTsKICAgICAgICBwLnRleHQod29yZHMsIHBpbGwsICZzdCk7CiAgICB9CgogICAgZm4gZHJhd19jYXJkKCZzZWxmLCBwOiAmbXV0IFBhaW50ZXIsIHI6IFJlY3RGLCBwaWNrOiAmUGljaywgdG9kYXlzOiBib29sLCB0aGVtZTogJlRoZW1lKSB7CiAgICAgICAgbGV0IG9uID0gc2VsZi5jdXJyZW50LmFzX3JlZigpID09IFNvbWUocGljayk7CiAgICAgICAgbGV0IGlubmVyID0gaWYgb24gewogICAgICAgICAgICBwLnJvdW5kX3JlY3QociwgUkFESVVTLCB0aGVtZS5hY2NlbnQpOwogICAgICAgICAgICByLmluc2V0KFJJTkcpCiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcgogICAgICAgIH07CiAgICAgICAgbGV0IHJhZGl1cyA9IGlmIG9uIHsgUkFESVVTIC0gUklORyB9IGVsc2UgeyBSQURJVVMgfTsKICAgICAgICBtYXRjaCBzZWxmLnRodW1icy5nZXQocGljaykgewogICAgICAgICAgICBTb21lKGIpID0+IHAuaW1hZ2UoYiwgaW5uZXIsIHJhZGl1cyksCiAgICAgICAgICAgIE5vbmUgPT4gewogICAgICAgICAgICAgICAgaWYgb24gewogICAgICAgICAgICAgICAgICAgIC8vIE9yIHRoZSByaW5nJ3MgY29sb3VyIHdvdWxkIGZpbGwgdGhlIGNhcmQuCiAgICAgICAgICAgICAgICAgICAgcC5yb3VuZF9yZWN0KGlubmVyLCByYWRpdXMsIEVNUFRZKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIHAucm91bmRfcmVjdChpbm5lciwgcmFkaXVzLCBSZ2JhKHRoZW1lLnRleHQuMCwgdGhlbWUudGV4dC4xLCB0aGVtZS50ZXh0LjIsIDB4MTgpKTsKICAgICAgICAgICAgICAgIHAuaWNvbihHTFlQSF9FTVBUWSwgaW5uZXIsIDE2LjAsIHRoZW1lLnN1YnRleHQpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGxldCBuYW1lID0gbWF0Y2ggcGljayB7CiAgICAgICAgICAgIFBpY2s6OllvdXJzID0+IFNvbWUodHIoIllvdXJzIikpLAogICAgICAgICAgICBQaWNrOjpQaWN0dXJlKF8pIGlmIHRvZGF5cyA9PiBTb21lKHRyKCJUb2RheSdzIikpLAogICAgICAgICAgICBQaWNrOjpQaWN0dXJlKF8pID0+IE5vbmUsCiAgICAgICAgfTsKICAgICAgICBsZXQgc21hbGwgPSBUZXh0U3R5bGUgeyBzaXplOiAxMC41LCB3ZWlnaHQ6IDYwMCwgY29sb3I6IFdISVRFLCBhbGlnbjogQWxpZ246OkNlbnRlciwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgICAgIGlmIGxldCBTb21lKG5hbWUpID0gbmFtZSB7CiAgICAgICAgICAgIGxldCB3ID0gcC50ZXh0X3dpZHRoKG5hbWUsICZzbWFsbCkuY2VpbCgpICsgMTQuMDsKICAgICAgICAgICAgbGV0IHRhZyA9IFJlY3RGIHsgeDogci54ICsgNy4wLCB5OiByLnkgKyByLmggLSAyNS4wLCB3LCBoOiAxOC4wIH07CiAgICAgICAgICAgIHAucm91bmRfcmVjdCh0YWcsIDkuMCwgU0hBREUpOwogICAgICAgICAgICBwLnRleHQobmFtZSwgdGFnLCAmc21hbGwpOwogICAgICAgIH0KICAgICAgICBpZiBvbiB7CiAgICAgICAgICAgIGxldCBjID0gUmVjdEYgeyB4OiByLnggKyByLncgLSAyNS4wLCB5OiByLnkgKyA3LjAsIHc6IDE4LjAsIGg6IDE4LjAgfTsKICAgICAgICAgICAgcC5yb3VuZF9yZWN0KGMsIDkuMCwgU0hBREUpOwogICAgICAgICAgICBwLmljb24oR0xZUEhfQ0hFQ0ssIGMsIDkuNSwgV0hJVEUpOwogICAgICAgIH0KICAgICAgICBpZiBzZWxmLmNoYW5nZXMubWFya2VkKCkgPT0gU29tZShwaWNrKSB7CiAgICAgICAgICAgIHAucm91bmRfcmVjdChyLCBSQURJVVMsIFNIQURFKTsKICAgICAgICAgICAgcC50ZXh0KHRyKCJDaGFuZ2luZ+KApiIpLCByLCAmVGV4dFN0eWxlIHsgc2l6ZTogMTIuMCwgLi5zbWFsbCB9KTsKICAgICAgICB9CiAgICB9CgogICAgLy8vIE5vdGhpbmcgdG8gc2hvdyBidXQgdGhlIHVzZXIncyBvd24gd2FsbHBhcGVyLgogICAgZm4gZHJhd19lbXB0eSgmc2VsZiwgcDogJm11dCBQYWludGVyLCByOiBSZWN0RiwgdGhlbWU6ICZUaGVtZSwgaGl0czogJm11dCBWZWM8SGl0UmVnaW9uPikgewogICAgICAgIGxldCBtaWQgPSByLnkgKyByLmggLyAyLjA7CiAgICAgICAgbGV0IHN0ID0gVGV4dFN0eWxlIHsgc2l6ZTogMTIuNSwgY29sb3I6IHRoZW1lLnN1YnRleHQsIGFsaWduOiBBbGlnbjo6Q2VudGVyLCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICAgICAgaWYgc2VsZi5zaGVsdmVzLmdldCgmc2VsZi5zZWN0aW9uKS5pc19ub25lX29yKHxzfCBzLmxvb2tpbmcpIHsKICAgICAgICAgICAgcC50ZXh0KHRyKCJHZXR0aW5nIHRvZGF5J3MgcGljdHVyZXPigKYiKSwgUmVjdEYgeyB5OiBtaWQgLSAxMC4wLCBoOiAyMC4wLCAuLnIgfSwgJnN0KTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBsZXQgbGFiZWwgPSB0cigiVHJ5IGFnYWluIik7CiAgICAgICAgbGV0IGJzdCA9IFRleHRTdHlsZSB7IHdlaWdodDogNjAwLCBjb2xvcjogdGhlbWUudGV4dCwgLi5zdCB9OwogICAgICAgIGxldCBidyA9IChwLnRleHRfd2lkdGgobGFiZWwsICZic3QpLmNlaWwoKSArIDI4LjApLm1heCgxMDAuMCk7CiAgICAgICAgbGV0IGIgPSBSZWN0RiB7IHg6IHIueCArIHIudyAvIDIuMCAtIGJ3IC8gMi4wLCB5OiBtaWQgLSAxNS4wLCB3OiBidywgaDogMzAuMCB9OwogICAgICAgIHAucm91bmRfcmVjdChiLCAxNS4wLCBSZ2JhKHRoZW1lLnRleHQuMCwgdGhlbWUudGV4dC4xLCB0aGVtZS50ZXh0LjIsIDB4MjQpKTsKICAgICAgICBwLnRleHQobGFiZWwsIGIsICZic3QpOwogICAgICAgIGhpdHMucHVzaChIaXRSZWdpb24geyByZWN0OiBiLCBhY3Rpb246IEFjdGlvbjo6V2FsbChXYWxsQWN0aW9uOjpSZXRyeSksIGRyYWc6IGZhbHNlIH0pOwogICAgfQoKICAgIGZuIGxvb2soJm11dCBzZWxmLCBjdHg6ICZDdHgpIHsKICAgICAgICBsZXQgdG9kYXkgPSBEYXk6OnRvZGF5KCkubnVtYmVyKCk7CiAgICAgICAgbGV0IHNoZWxmID0gc2VsZi5zaGVsZigpOwogICAgICAgIGxldCByZWZyZXNoID0gIXNoZWxmLmxvb2tpbmcgJiYgc3RhbGUoc2hlbGYubG9va2VkLCBub3dfbXMoKSwgdG9kYXkpOwogICAgICAgIHNoZWxmLmxvb2tpbmcgfD0gcmVmcmVzaDsKICAgICAgICBsb29rKGN0eC50eC5jbG9uZSgpLCBzZWxmLnNlY3Rpb24sIHJlZnJlc2gpOwogICAgfQoKICAgIGZuIHNlZV90b19kYWlseSgmbXV0IHNlbGYsIGN0eDogJkN0eCkgewogICAgICAgIGxldCBTb21lKHNlY3Rpb24pID0gY3R4LmNmZy53YWxscGFwZXJzLnNlY3Rpb24oKSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgc2VsZi5zdGFydF9kYWlseShjdHgsIHNlY3Rpb24pOwogICAgfQoKICAgIGZuIHN0YXJ0X2RhaWx5KCZtdXQgc2VsZiwgY3R4OiAmQ3R4LCBzZWN0aW9uOiBTZWN0aW9uKSB7CiAgICAgICAgbGV0IHRvZGF5ID0gRGF5Ojp0b2RheSgpLm51bWJlcigpOwogICAgICAgIGlmIHNlbGYuZGFpbHlfcnVubmluZyB8fCAhZGFpbHlfZHVlKHNlbGYuZGFpbHlfYXQsIG5vd19tcygpLCB0b2RheSwgc2VjdGlvbikgewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIHNlbGYuZGFpbHlfcnVubmluZyA9IHRydWU7CiAgICAgICAgc2VsZi5kYWlseV9hdCA9IFNvbWUoKG5vd19tcygpLCB0b2RheSwgc2VjdGlvbikpOwogICAgICAgIGRhaWx5KGN0eC50eC5jbG9uZSgpLCBzZWN0aW9uLCBzY3JlZW5fc2l6ZSgpKTsKICAgIH0KCiAgICAvLy8gVGhlIHN3aXRjaDogdGhpcyBzZWN0aW9uIGdpdmVzIGEgbmV3IHBpY3R1cmUgZXZlcnkgZGF5LCBvciBub25lIGRvZXMuCiAgICBmbiB0b2dnbGVfZGFpbHkoJm11dCBzZWxmLCBjdHg6ICZDdHgpIHsKICAgICAgICBsZXQgb24gPSBzZWxmLmRhaWx5ICE9IFNvbWUoc2VsZi5zZWN0aW9uKTsKICAgICAgICBsZXQgc2F2ZWQgPSBzYXZlX2tleSgid2FsbHBhcGVycyIsICJmcm9tIiwgJmZvcm1hdCEoIlwie31cIiIsIHNlbGYuc2VjdGlvbi5uYW1lKCkpKQogICAgICAgICAgICAuYW5kX3RoZW4ofF98IHNhdmVfa2V5KCJ3YWxscGFwZXJzIiwgImRhaWx5IiwgaWYgb24geyAidHJ1ZSIgfSBlbHNlIHsgImZhbHNlIiB9KSk7CiAgICAgICAgbWF0Y2ggc2F2ZWQgewogICAgICAgICAgICBPayhjKSA9PiB7CiAgICAgICAgICAgICAgICBzZWxmLmRhaWx5ID0gYy53YWxscGFwZXJzLnNlY3Rpb24oKTsKICAgICAgICAgICAgICAgIGlmIGxldCBTb21lKHMpID0gc2VsZi5kYWlseSB7CiAgICAgICAgICAgICAgICAgICAgc2VsZi5kYWlseV9hdCA9IE5vbmU7CiAgICAgICAgICAgICAgICAgICAgc2VsZi5zdGFydF9kYWlseShjdHgsIHMpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIEVycihlKSA9PiBzZWxmLnRyb3VibGUgPSBTb21lKGUpLAogICAgICAgIH0KICAgIH0KCiAgICBmbiBuZXdzKCZtdXQgc2VsZiwgbjogJk5ld3MsIGN0eDogJkN0eCkgewogICAgICAgIG1hdGNoIG4gewogICAgICAgICAgICBOZXdzOjpQaWN0dXJlcyhzLCBwKSA9PiBzZWxmLnNoZWx2ZXMuZW50cnkoKnMpLm9yX2RlZmF1bHQoKS5waWN0dXJlcyA9IHAuY2xvbmUoKSwKICAgICAgICAgICAgTmV3czo6Q3VycmVudChjKSA9PiBzZWxmLmN1cnJlbnQgPSBTb21lKGMuY2xvbmUoKSksCiAgICAgICAgICAgIE5ld3M6OlRodW1iKC4uKSBpZiAhc2VsZi5vcGVuID0+IHt9CiAgICAgICAgICAgIE5ld3M6OlRodW1iKHBpY2ssIGIpID0+IG1hdGNoIHVwbG9hZF9wYmdyYShjdHguZGV2LCBiLncsIGIuaCwgJmIucHgpIHsKICAgICAgICAgICAgICAgIE9rKGJtcCkgPT4gewogICAgICAgICAgICAgICAgICAgIHNlbGYudGh1bWJzLmluc2VydChwaWNrLmNsb25lKCksIGJtcCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBFcnIoZSkgPT4gbG9nOjpkZWJ1ZygmZm9ybWF0ISgid2FsbHBhcGVyIGNhcmQgZmFpbGVkOiB7ZX0iKSksCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIE5ld3M6Okxvb2tlZChzLCByKSA9PiB7CiAgICAgICAgICAgICAgICBsZXQgc2hlbGYgPSBzZWxmLnNoZWx2ZXMuZW50cnkoKnMpLm9yX2RlZmF1bHQoKTsKICAgICAgICAgICAgICAgIHNoZWxmLmxvb2tpbmcgPSBmYWxzZTsKICAgICAgICAgICAgICAgIHNoZWxmLmxvb2tlZCA9IFNvbWUoKG5vd19tcygpLCBEYXk6OnRvZGF5KCkubnVtYmVyKCksIHIuaXNfb2soKSkpOwogICAgICAgICAgICAgICAgaWYgKnMgPT0gc2VsZi5zZWN0aW9uIHsKICAgICAgICAgICAgICAgICAgICBzZWxmLnRyb3VibGUgPSByLmNsb25lKCkuZXJyKCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTmV3czo6Q2hhbmdlZChyKSA9PiB7CiAgICAgICAgICAgICAgICBzZWxmLnRyb3VibGUgPSByLmNsb25lKCkuZXJyKCk7CiAgICAgICAgICAgICAgICBpZiBsZXQgU29tZShuZXh0KSA9IHNlbGYuY2hhbmdlcy5kb25lKCkgewogICAgICAgICAgICAgICAgICAgIGNob29zZShjdHgudHguY2xvbmUoKSwgbmV4dCwgc2VsZi5zaXplKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBOZXdzOjpEYWlseShyKSA9PiB7CiAgICAgICAgICAgICAgICBzZWxmLmRhaWx5X3J1bm5pbmcgPSBmYWxzZTsKICAgICAgICAgICAgICAgIGlmIGxldCBFcnIoZSkgPSByIHsKICAgICAgICAgICAgICAgICAgICAvLyBMb29rZWQgZm9yIGFnYWluIHdpdGggdGhlIG5leHQgdGljay4KICAgICAgICAgICAgICAgICAgICBzZWxmLmRhaWx5X2F0ID0gTm9uZTsKICAgICAgICAgICAgICAgICAgICBzZWxmLnRyb3VibGUgPSBTb21lKGUuY2xvbmUoKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCmltcGwgUGFuZWwgZm9yIFdhbGxQYW5lbCB7CiAgICBmbiBpZCgmc2VsZikgLT4gUGFuZWxJZCB7CiAgICAgICAgUGFuZWxJZDo6V2FsbHBhcGVycwogICAgfQoKICAgIGZuIG9uX29wZW4oJm11dCBzZWxmLCBjdHg6ICZtdXQgQ3R4KSB7CiAgICAgICAgc2VsZi5vcGVuID0gdHJ1ZTsKICAgICAgICBzZWxmLmRhaWx5ID0gY3R4LmNmZy53YWxscGFwZXJzLnNlY3Rpb24oKTsKICAgICAgICBpZiAhc2VsZi5zZWN0aW9uX3BpY2tlZCB7CiAgICAgICAgICAgIHNlbGYuc2VjdGlvbiA9IGN0eC5jZmcud2FsbHBhcGVycy5mcm9tOwogICAgICAgIH0KICAgICAgICBzZWxmLnNpemUgPSBzY3JlZW5fc2l6ZSgpOwogICAgICAgIHNlbGYudHJvdWJsZSA9IE5vbmU7CiAgICAgICAgc2VsZi5zaGVsZigpLnNjcm9sbCA9IDAuMDsKICAgICAgICBzZWxmLmxvb2soY3R4KTsKICAgIH0KCiAgICBmbiBvbl9jbG9zZSgmbXV0IHNlbGYsIF9jdHg6ICZtdXQgQ3R4KSB7CiAgICAgICAgLy8gVGhlIHBpY3R1cmVzIGFyZSByZWFkIGFnYWluIHdoZW4gbmV4dCBvcGVuZWQuCiAgICAgICAgc2VsZi5vcGVuID0gZmFsc2U7CiAgICAgICAgc2VsZi50aHVtYnMgPSBIYXNoTWFwOjpuZXcoKTsKICAgIH0KCiAgICBmbiBkcmF3KCZtdXQgc2VsZiwgcDogJm11dCBQYWludGVyLCBhcmVhOiBSZWN0RiwgaGl0czogJm11dCBWZWM8SGl0UmVnaW9uPikgewogICAgICAgIGxldCB0aGVtZSA9IHAudGhlbWUuY2xvbmUoKTsKICAgICAgICBzZWxmLmRyYXdfaGVhZChwLCBSZWN0RiB7IGg6IEhFQURfSCwgeTogYXJlYS55IC0gNC4wLCAuLmFyZWEgfSwgJnRoZW1lLCBoaXRzKTsKICAgICAgICBsZXQgc3RyaXAgPSBSZWN0RiB7IHk6IGFyZWEueSArIEhFQURfSCwgaDogYXJlYS5oIC0gSEVBRF9ILCAuLmFyZWEgfTsKICAgICAgICBsZXQgc2hlbGYgPSBzZWxmLnNoZWxmKCk7CiAgICAgICAgaWYgc2hlbGYucGljdHVyZXMuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgIHNlbGYuZHJhd19lbXB0eShwLCBzdHJpcCwgJnRoZW1lLCBoaXRzKTsKICAgICAgICAgICAgaWYgbGV0IFNvbWUodCkgPSAmc2VsZi50cm91YmxlIHsKICAgICAgICAgICAgICAgIHNlbGYuZHJhd190cm91YmxlKHAsIHN0cmlwLCB0KTsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGxldCBjYXJkcyA9IGNhcmRzKCZzaGVsZi5waWN0dXJlcyk7CiAgICAgICAgc2hlbGYuc2Nyb2xsID0gc2hlbGYuc2Nyb2xsLmNsYW1wKDAuMCwgbWF4X3Njcm9sbChjYXJkcy5sZW4oKSwgc3RyaXApKTsKICAgICAgICBjcmF0ZTo6dWk6OnNjcm9sbDo6cmVwb3J0KHN0cmlwLCBzaGVsZi5zY3JvbGwsIHN0cmlwLncgKyBtYXhfc2Nyb2xsKGNhcmRzLmxlbigpLCBzdHJpcCksIHRydWUpOwogICAgICAgIGxldCBzY3JvbGwgPSBzaGVsZi5zY3JvbGw7CiAgICAgICAgcC5wdXNoX2NsaXAoc3RyaXApOwogICAgICAgIGZvciAoaSwgcGljaykgaW4gY2FyZHMuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICAgICAgbGV0IHIgPSBjYXJkX3JlY3QoaSwgc3RyaXAsIHNjcm9sbCk7CiAgICAgICAgICAgIGlmIGxldCBTb21lKHNlZW4pID0gdmlzaWJsZShyLCBzdHJpcCkgewogICAgICAgICAgICAgICAgc2VsZi5kcmF3X2NhcmQocCwgciwgcGljaywgaSA9PSAwLCAmdGhlbWUpOwogICAgICAgICAgICAgICAgaGl0cy5wdXNoKEhpdFJlZ2lvbiB7IHJlY3Q6IHNlZW4sIGFjdGlvbjogQWN0aW9uOjpXYWxsKFdhbGxBY3Rpb246OkNob29zZShwaWNrLmNsb25lKCkpKSwgZHJhZzogZmFsc2UgfSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcC5wb3BfY2xpcCgpOwogICAgICAgIGlmIGxldCBTb21lKHQpID0gJnNlbGYudHJvdWJsZSB7CiAgICAgICAgICAgIHNlbGYuZHJhd190cm91YmxlKHAsIHN0cmlwLCB0KTsKICAgICAgICB9CiAgICB9CgogICAgZm4gb25fYWN0aW9uKCZtdXQgc2VsZiwgYTogJkFjdGlvbiwgY3R4OiAmbXV0IEN0eCkgLT4gYm9vbCB7CiAgICAgICAgbGV0IEFjdGlvbjo6V2FsbChhKSA9IGEgZWxzZSB7IHJldHVybiBmYWxzZSB9OwogICAgICAgIG1hdGNoIGEgewogICAgICAgICAgICBXYWxsQWN0aW9uOjpTZWN0aW9uKHMpID0+IHsKICAgICAgICAgICAgICAgIGlmICpzID09IHNlbGYuc2VjdGlvbiB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgc2VsZi5zZWN0aW9uID0gKnM7CiAgICAgICAgICAgICAgICBzZWxmLnNlY3Rpb25fcGlja2VkID0gdHJ1ZTsKICAgICAgICAgICAgICAgIHNlbGYudHJvdWJsZSA9IE5vbmU7CiAgICAgICAgICAgICAgICBzZWxmLnNoZWxmKCkuc2Nyb2xsID0gMC4wOwogICAgICAgICAgICAgICAgc2VsZi5sb29rKGN0eCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgV2FsbEFjdGlvbjo6Q2hvb3NlKHBpY2spID0+IHsKICAgICAgICAgICAgICAgIGlmIHNlbGYuY2hhbmdlcy5ydW5uaW5nLmlzX25vbmUoKSAmJiBzZWxmLmN1cnJlbnQuYXNfcmVmKCkgPT0gU29tZShwaWNrKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgc2VsZi50cm91YmxlID0gTm9uZTsKICAgICAgICAgICAgICAgIGlmIGxldCBTb21lKG5vdykgPSBzZWxmLmNoYW5nZXMuY2xpY2socGljaykgewogICAgICAgICAgICAgICAgICAgIGNob29zZShjdHgudHguY2xvbmUoKSwgbm93LCBzZWxmLnNpemUpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIFdhbGxBY3Rpb246OlRvZ2dsZURhaWx5ID0+IHNlbGYudG9nZ2xlX2RhaWx5KGN0eCksCiAgICAgICAgICAgIFdhbGxBY3Rpb246OlJldHJ5ID0+IHsKICAgICAgICAgICAgICAgIHNlbGYuc2hlbGYoKS5sb29rZWQgPSBOb25lOwogICAgICAgICAgICAgICAgc2VsZi50cm91YmxlID0gTm9uZTsKICAgICAgICAgICAgICAgIHNlbGYubG9vayhjdHgpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHRydWUKICAgIH0KCiAgICBmbiBvbl9ldmVudCgmbXV0IHNlbGYsIGU6ICZBcHBFdmVudCwgY3R4OiAmbXV0IEN0eCkgLT4gYm9vbCB7CiAgICAgICAgbWF0Y2ggZSB7CiAgICAgICAgICAgIEFwcEV2ZW50OjpXYWxscGFwZXIobikgPT4gewogICAgICAgICAgICAgICAgc2VsZi5uZXdzKG4sIGN0eCk7CiAgICAgICAgICAgICAgICB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgQXBwRXZlbnQ6OkRhaWx5V2FsbHBhcGVyID0+IHsKICAgICAgICAgICAgICAgIHNlbGYuc2VlX3RvX2RhaWx5KGN0eCk7CiAgICAgICAgICAgICAgICBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgICAgIF8gPT4gZmFsc2UsCiAgICAgICAgfQogICAgfQoKICAgIGZuIHNtb290aF93aGVlbCgmc2VsZikgLT4gYm9vbCB7CiAgICAgICAgdHJ1ZQogICAgfQoKICAgIGZuIHNldF9zY3JvbGwoJm11dCBzZWxmLCB2OiBmMzIpIHsKICAgICAgICBzZWxmLnNoZWxmKCkuc2Nyb2xsID0gdjsKICAgIH0KCiAgICBmbiBvbl93aGVlbCgmbXV0IHNlbGYsIGRlbHRhOiBpMzIpIC0+IGJvb2wgewogICAgICAgIHNlbGYuc2hlbGYoKS5zY3JvbGwgLT0gZGVsdGEgYXMgZjMyIC8gMTIwLjAgKiBXSEVFTF9TVEVQOwogICAgICAgIHRydWUKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgY29uc3QgQVJFQTogUmVjdEYgPSBSZWN0RiB7IHg6IDEwLjAsIHk6IDQwLjAsIHc6IDUwMC4wLCBoOiAxNjguMCB9OwoKICAgIGZuIHBpY3MobjogdXNpemUpIC0+IFZlYzxQaWN0dXJlPiB7CiAgICAgICAgKDAuLm4pLm1hcCh8aXwgUGljdHVyZSB7IGlkOiBmb3JtYXQhKCJwe2l9IiksIHRpdGxlOiBTdHJpbmc6Om5ldygpIH0pLmNvbGxlY3QoKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHlvdXJfb3duX3dhbGxwYXBlcl9zaXRzX3VuZGVyX3RoZV9uZXdlc3QoKSB7CiAgICAgICAgbGV0IGMgPSBjYXJkcygmcGljcygzKSk7CiAgICAgICAgYXNzZXJ0X2VxISgoJmNbMF0sICZjWzFdLCBjLmxlbigpKSwgKCZQaWNrOjpQaWN0dXJlKCJwMCIuaW50bygpKSwgJlBpY2s6OllvdXJzLCA0KSk7CiAgICAgICAgYXNzZXJ0X2VxIShjYXJkcygmW10pLCBbUGljazo6WW91cnNdKTsKICAgICAgICBsZXQgKGEsIGIpID0gKGNhcmRfcmVjdCgwLCBBUkVBLCAwLjApLCBjYXJkX3JlY3QoMSwgQVJFQSwgMC4wKSk7CiAgICAgICAgYXNzZXJ0IShhLnggPT0gYi54ICYmIGIueSA9PSBhLnkgKyBhLmggKyBHQVAgJiYgYi55ICsgYi5oIDw9IEFSRUEueSArIEFSRUEuaCArIDAuMDEpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHNjcm9sbGluZ19lbmRzX3dpdGhfdGhlX2xhc3RfY2FyZF9pbl9mdWxsX3ZpZXcoKSB7CiAgICAgICAgbGV0IGVuZCA9IG1heF9zY3JvbGwoMTYsIEFSRUEpOwogICAgICAgIGxldCBsYXN0ID0gY2FyZF9yZWN0KDE1LCBBUkVBLCBlbmQpOwogICAgICAgIGFzc2VydCEoKGxhc3QueCArIGxhc3QudyAtIEFSRUEueCAtIEFSRUEudykuYWJzKCkgPCAwLjAxKTsKICAgICAgICBhc3NlcnRfZXEhKChtYXhfc2Nyb2xsKDIsIEFSRUEpLCBtYXhfc2Nyb2xsKDAsIEFSRUEpKSwgKDAuMCwgMC4wKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gb2ZfcXVpY2tfY2xpY2tzX3RoZV9sYXN0X29uZV93aW5zKCkgewogICAgICAgIGxldCAoYSwgYiwgYykgPSAoUGljazo6UGljdHVyZSgiYSIuaW50bygpKSwgUGljazo6UGljdHVyZSgiYiIuaW50bygpKSwgUGljazo6WW91cnMpOwogICAgICAgIGxldCBtdXQgY2ggPSBDaGFuZ2VzOjpkZWZhdWx0KCk7CiAgICAgICAgYXNzZXJ0X2VxIShjaC5jbGljaygmYSksIFNvbWUoYS5jbG9uZSgpKSk7CiAgICAgICAgYXNzZXJ0X2VxISgoY2guY2xpY2soJmIpLCBjaC5jbGljaygmYykpLCAoTm9uZSwgTm9uZSkpOwogICAgICAgIGFzc2VydF9lcSEoY2gubWFya2VkKCksIFNvbWUoJmMpKTsKICAgICAgICBhc3NlcnRfZXEhKChjaC5kb25lKCksIGNoLmRvbmUoKSksIChTb21lKGMpLCBOb25lKSk7CiAgICAgICAgLy8gQmFjayB0byB0aGUgb25lIGJlaW5nIHB1dCB1cDogbm90aGluZyBtb3JlIHRvIGRvIGFmdGVyIGl0LgogICAgICAgIGNoLmNsaWNrKCZhKTsKICAgICAgICBjaC5jbGljaygmYik7CiAgICAgICAgY2guY2xpY2soJmEpOwogICAgICAgIGFzc2VydF9lcSEoKGNoLm1hcmtlZCgpLmNsb25lZCgpLCBjaC5kb25lKCkpLCAoU29tZShhKSwgTm9uZSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGhhbGZfaGlkZGVuX2NhcmRzX3Rha2VfY2xpY2tzX29ubHlfd2hlcmVfdGhleV9zaG93KCkgewogICAgICAgIGxldCByID0gUmVjdEYgeyB4OiAtNTAuMCwgeTogNDAuMCwgdzogMTAwLjAsIGg6IDgwLjAgfTsKICAgICAgICBhc3NlcnRfZXEhKHZpc2libGUociwgQVJFQSksIFNvbWUoUmVjdEYgeyB4OiAxMC4wLCB3OiA0MC4wLCAuLnIgfSkpOwogICAgICAgIGFzc2VydF9lcSEodmlzaWJsZShSZWN0RiB7IHg6IDYwMC4wLCAuLnIgfSwgQVJFQSksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfbGlzdF9pc19sb29rZWRfdXBfYWdhaW5faW5fdGltZV9hbmRfb25fYV9uZXdfZGF5KCkgewogICAgICAgIGFzc2VydCEoc3RhbGUoTm9uZSwgMCwgNykpOwogICAgICAgIGFzc2VydCEoIXN0YWxlKFNvbWUoKDAsIDcsIHRydWUpKSwgRlJFU0hfTVMgLSAxLCA3KSAmJiBzdGFsZShTb21lKCgwLCA3LCB0cnVlKSksIEZSRVNIX01TLCA3KSk7CiAgICAgICAgYXNzZXJ0ISghc3RhbGUoU29tZSgoMCwgNywgZmFsc2UpKSwgUkVUUllfTVMgLSAxLCA3KSAmJiBzdGFsZShTb21lKCgwLCA3LCBmYWxzZSkpLCBSRVRSWV9NUywgNykpOwogICAgICAgIGFzc2VydCEoc3RhbGUoU29tZSgoMCwgNywgdHJ1ZSkpLCAxLCA4KSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2RhaWx5X3BpY3R1cmVfaXNfZHVlX29uY2VfYV9kYXlfYW5kX3doZW5faXRzX3NlY3Rpb25fY2hhbmdlcygpIHsKICAgICAgICBsZXQgbGFzdCA9IFNvbWUoKDAsIDcsIFNlY3Rpb246OkNhbG0pKTsKICAgICAgICBhc3NlcnQhKGRhaWx5X2R1ZShOb25lLCAwLCA3LCBTZWN0aW9uOjpDYWxtKSAmJiAhZGFpbHlfZHVlKGxhc3QsIDEsIDcsIFNlY3Rpb246OkNhbG0pKTsKICAgICAgICBhc3NlcnQhKGRhaWx5X2R1ZShsYXN0LCAxLCA4LCBTZWN0aW9uOjpDYWxtKSAmJiBkYWlseV9kdWUobGFzdCwgMSwgNywgU2VjdGlvbjo6U3BhY2UpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICAjW2lnbm9yZSA9ICJhIHBpY3R1cmUgZm9yIHRoZSBSRUFETUUiXQogICAgZm4gcGljdHVyZV93YWxscGFwZXJzKCkgewogICAgICAgIHVzZSBjcmF0ZTo6dWk6OnBhaW50ZXI6OnNob3Q7CiAgICAgICAgbGV0IG11dCB3ID0gV2FsbFBhbmVsOjpuZXcoKTsKICAgICAgICB3LnNoZWxmKCkucGljdHVyZXMgPSBwaWNzKDkpOwogICAgICAgIHcuZGFpbHkgPSBTb21lKHcuc2VjdGlvbik7CiAgICAgICAgdy5jdXJyZW50ID0gU29tZShQaWNrOjpQaWN0dXJlKCJwMCIuaW50bygpKSk7CiAgICAgICAgc2hvdDo6dGFiKFBhbmVsSWQ6OldhbGxwYXBlcnMsIHxwLCBhcmVhLCBoaXRzfCB7CiAgICAgICAgICAgIGZvciAoaSwgcGljaykgaW4gY2FyZHMoJnBpY3MoOSkpLmludG9faXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICAgICAgICAgIGxldCBsb29rID0gc2hvdDo6bGFuZHNjYXBlKHAsIDMyMCwgMTgwLCBpKTsKICAgICAgICAgICAgICAgIHcudGh1bWJzLmluc2VydChwaWNrLCBsb29rKTsKICAgICAgICAgICAgfQogICAgICAgICAgICB3LmRyYXcocCwgYXJlYSwgaGl0cyk7CiAgICAgICAgfSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX3NlY3Rpb25zX3N0YXlfY2xlYXJfb2ZfdGhlX3N3aXRjaF9hdF9hbnlfd2lkdGgoKSB7CiAgICAgICAgLy8gVGhlIG5hcnJvd2VzdCBpc2xhbmQgaW4gU2V0dGluZ3MsIHRoZSB1c3VhbCBvbmUsIGEgd2lkZSBvbmUuCiAgICAgICAgZm9yIHcgaW4gWzQ2NC4wLCA1MDQuMCwgNTI4LjAsIDc2MC4wXSB7CiAgICAgICAgICAgIGxldCBtdXQgaGl0cyA9IFZlYzo6bmV3KCk7CiAgICAgICAgICAgIGNyYXRlOjp1aTo6cGFpbnRlcjo6c2hvdDo6dGFrZSgmZm9ybWF0ISgid2FsbC1oZWFkLXt3fSIpLCB3IGFzIHUzMiwgMjgsIHxwfCB7CiAgICAgICAgICAgICAgICBsZXQgdGhlbWUgPSBwLnRoZW1lLmNsb25lKCk7CiAgICAgICAgICAgICAgICBXYWxsUGFuZWw6Om5ldygpLmRyYXdfaGVhZChwLCBSZWN0RiB7IHg6IDAuMCwgeTogMC4wLCB3LCBoOiAyOC4wIH0sICZ0aGVtZSwgJm11dCBoaXRzKTsKICAgICAgICAgICAgfSk7CiAgICAgICAgICAgIGxldCBkYWlseSA9IGhpdHMuaXRlcigpLmZpbmQofGh8IGguYWN0aW9uID09IEFjdGlvbjo6V2FsbChXYWxsQWN0aW9uOjpUb2dnbGVEYWlseSkpLnVud3JhcCgpLnJlY3Q7CiAgICAgICAgICAgIGxldCBzZWN0aW9uczogVmVjPFJlY3RGPiA9IGhpdHMuaXRlcigpLmZpbHRlcih8aHwgbWF0Y2hlcyEoaC5hY3Rpb24sIEFjdGlvbjo6V2FsbChXYWxsQWN0aW9uOjpTZWN0aW9uKF8pKSkpLm1hcCh8aHwgaC5yZWN0KS5jb2xsZWN0KCk7CiAgICAgICAgICAgIGFzc2VydF9lcSEoc2VjdGlvbnMubGVuKCksIFNFQ1RJT05TLmxlbigpKTsKICAgICAgICAgICAgYXNzZXJ0IShzZWN0aW9ucy5pdGVyKCkuYWxsKHxyfCByLnggKyByLncgPD0gZGFpbHkueCksICJ7d306IHt9ID4ge30iLCBzZWN0aW9ucy5sYXN0KCkudW53cmFwKCkueCArIHNlY3Rpb25zLmxhc3QoKS51bndyYXAoKS53LCBkYWlseS54KTsKICAgICAgICB9CiAgICB9Cn0K
+//! The Wallpapers tab: the sections' chips, and two rows of pictures that
+//! scroll sideways.
+
+use std::collections::HashMap;
+
+use windows::Win32::Graphics::Direct2D::ID2D1Bitmap1;
+use windows::Win32::System::SystemInformation::GetTickCount64;
+
+use super::sources::{Picture, SECTIONS, Section};
+use crate::i18n::tr;
+use super::{News, Pick, choose, daily, look, screen_size};
+use crate::calendar::dates::Day;
+use crate::config::{Rgba, Theme};
+use crate::events::AppEvent;
+use crate::layout::RectF;
+use crate::log;
+use crate::panels::{Ctx, Panel, PanelId};
+use crate::render::image::upload_pbgra;
+use crate::settings::edit::save_key;
+use crate::ui::hit::{Action, HitRegion};
+use crate::ui::painter::{Align, Painter, TextStyle};
+
+const HEAD_H: f32 = 28.0;
+const GAP: f32 = 8.0;
+const ROWS: usize = 2;
+const RADIUS: f32 = 12.0;
+/// The ring around the one on the desktop.
+const RING: f32 = 2.5;
+const WHEEL_STEP: f32 = 90.0;
+const SWITCH: (f32, f32) = (30.0, 17.0);
+/// The chips: height, space beside their words, and between them.
+const CHIP_H: f32 = 22.0;
+const CHIP_PAD: f32 = 8.0;
+/// On a narrow island; the names get smaller only after that.
+const CHIP_PAD_MIN: f32 = 2.5;
+const CHIP_TEXT: f32 = 11.5;
+const CHIP_GAP: f32 = 2.0;
+/// The list is looked up again after this long, and sooner after a failure.
+const FRESH_MS: u64 = 2 * 60 * 60_000;
+const RETRY_MS: u64 = 20_000;
+
+const GLYPH_CHECK: char = '\u{E73E}';
+const GLYPH_EMPTY: char = '\u{E91B}';
+const EMPTY: Rgba = Rgba(0x22, 0x22, 0x26, 0xFF);
+const SHADE: Rgba = Rgba(0x00, 0x00, 0x00, 0x8C);
+const TROUBLE: Rgba = Rgba(0x14, 0x14, 0x16, 0xEE);
+const WHITE: Rgba = Rgba(0xFF, 0xFF, 0xFF, 0xFF);
+
+#[derive(Clone, Debug, PartialEq)]
+pub enum WallAction {
+    Section(Section),
+    Choose(Pick),
+    ToggleDaily,
+    Retry,
+}
+
+/// What the tab knows of one section.
+#[derive(Default)]
+struct Shelf {
+    pictures: Vec<Picture>,
+    looking: bool,
+    /// When (and on which day) it was last looked up, and whether that worked.
+    looked: Option<(u64, i64, bool)>,
+    scroll: f32,
+}
+
+/// One change at a time; of the clicks made meanwhile the last one counts.
+#[derive(Default)]
+struct Changes {
+    /// Being put up now.
+    running: Option<Pick>,
+    next: Option<Pick>,
+}
+
+impl Changes {
+    /// The picture to start with now, if none is being put up.
+    fn click(&mut self, pick: &Pick) -> Option<Pick> {
+        if self.running.is_none() {
+            self.running = Some(pick.clone());
+            return self.running.clone();
+        }
+        self.next = (self.running.as_ref() != Some(pick)).then(|| pick.clone());
+        None
+    }
+
+    /// The running one is done; the one to go on with.
+    fn done(&mut self) -> Option<Pick> {
+        self.running = self.next.take();
+        self.running.clone()
+    }
+
+    /// The card to mark: the one that will be on the desktop in the end.
+    fn marked(&self) -> Option<&Pick> {
+        self.next.as_ref().or(self.running.as_ref())
+    }
+}
+
+#[derive(Default)]
+pub struct WallPanel {
+    shelves: HashMap<Section, Shelf>,
+    /// The section on view.
+    section: Section,
+    /// Chosen by a click, so opening the tab keeps to it.
+    section_picked: bool,
+    thumbs: HashMap<Pick, ID2D1Bitmap1>,
+    current: Option<Pick>,
+    changes: Changes,
+    trouble: Option<String>,
+    /// The picture of the day: when it was last seen to, and for what.
+    daily_at: Option<(u64, i64, Section)>,
+    daily_running: bool,
+    /// The section a new picture comes from every day, if that is on.
+    daily: Option<Section>,
+    size: (u32, u32),
+    open: bool,
+}
+
+fn now_ms() -> u64 {
+    unsafe { GetTickCount64() }
+}
+
+fn stale(last: Option<(u64, i64, bool)>, now: u64, today: i64) -> bool {
+    last.is_none_or(|(at, day, ok)| day != today || now.saturating_sub(at) >= if ok { FRESH_MS } else { RETRY_MS })
+}
+
+fn daily_due(last: Option<(u64, i64, Section)>, now: u64, today: i64, section: Section) -> bool {
+    last.is_none_or(|(at, day, s)| day != today || s != section || now.saturating_sub(at) >= FRESH_MS)
+}
+
+/// The cards in order: today's picture, the user's own under it, the rest.
+fn cards(pictures: &[Picture]) -> Vec<Pick> {
+    let mut out: Vec<Pick> = pictures.iter().map(|p| Pick::Picture(p.id.clone())).collect();
+    out.insert(out.len().min(1), Pick::Yours);
+    out
+}
+
+/// The chips' padding and text size, so that `n` of them with `text` of names
+/// in all (at `CHIP_TEXT`) fit into `room`.
+fn chip_fit(text: f32, n: usize, room: f32) -> (f32, f32) {
+    let n = n as f32;
+    let free = room - n * CHIP_GAP;
+    let pad = ((free - text) / (2.0 * n)).clamp(CHIP_PAD_MIN, CHIP_PAD);
+    (pad, CHIP_TEXT * ((free - 2.0 * n * pad) / text).clamp(0.5, 1.0))
+}
+
+/// Where card `i` goes: down a column, then on to the next.
+fn card_rect(i: usize, area: RectF, scroll: f32) -> RectF {
+    let h = (area.h - GAP * (ROWS - 1) as f32) / ROWS as f32;
+    let w = (h * 16.0 / 9.0).round();
+    let (col, row) = ((i / ROWS) as f32, (i % ROWS) as f32);
+    RectF { x: area.x + col * (w + GAP) - scroll, y: area.y + row * (h + GAP), w, h }
+}
+
+fn max_scroll(n: usize, area: RectF) -> f32 {
+    if n == 0 {
+        return 0.0;
+    }
+    let last = card_rect(n - 1, area, 0.0);
+    (last.x + last.w - area.x - area.w).max(0.0)
+}
+
+/// The part of `r` inside `view`.
+fn visible(r: RectF, view: RectF) -> Option<RectF> {
+    let (x, right) = (r.x.max(view.x), (r.x + r.w).min(view.x + view.w));
+    (right - x > 1.0).then_some(RectF { x, w: right - x, ..r })
+}
+
+impl WallPanel {
+    pub fn new() -> Self {
+        Self::default()
+    }
+
+    fn shelf(&mut self) -> &mut Shelf {
+        self.shelves.entry(self.section).or_default()
+    }
+
+    /// The chips on the left, the section's switch on the right.
+    fn draw_head(&self, p: &mut Painter, r: RectF, theme: &Theme, hits: &mut Vec<HitRegion>) {
+        let (sw, sh) = SWITCH;
+        let on = self.daily == Some(self.section);
+        let track = RectF { x: r.x + r.w - sw, y: r.y + (r.h - sh) / 2.0, w: sw, h: sh };
+        let off = Rgba(theme.text.0, theme.text.1, theme.text.2, 0x40);
+        p.round_rect(track, sh / 2.0, if on { theme.accent } else { off });
+        let knob = if on { track.x + sw - sh / 2.0 } else { track.x + sh / 2.0 };
+        p.circle(knob, track.y + sh / 2.0, sh / 2.0 - 3.0, WHITE);
+        let label = TextStyle { size: 11.5, weight: 600, color: if on { theme.text } else { theme.subtext }, align: Align::Right, ..TextStyle::default() };
+        let daily = tr("Daily");
+        let dw = p.text_width(daily, &label).ceil().max(36.0);
+        let words = RectF { x: track.x - dw - 6.0, w: dw, ..r };
+        p.text(daily, words, &label);
+        let both = RectF { x: words.x, w: r.x + r.w - words.x, ..r };
+        hits.push(HitRegion { rect: both, action: Action::Wall(WallAction::ToggleDaily), drag: false });
+
+        let st = TextStyle { size: CHIP_TEXT, weight: 600, align: Align::Center, ..TextStyle::default() };
+        // A little more than measured: each width is rounded up below.
+        let names: f32 = SECTIONS.iter().map(|(_, _, name)| p.text_width(tr(name), &st) + 1.0).sum();
+        let (pad, size) = chip_fit(names, SECTIONS.len(), words.x - r.x);
+        let st = TextStyle { size, ..st };
+        let mut x = r.x;
+        for (section, _, name) in SECTIONS {
+            let name = tr(name);
+            let w = p.text_width(name, &st).ceil() + 2.0 * pad;
+            let chip = RectF { x, y: r.y + (r.h - CHIP_H) / 2.0, w, h: CHIP_H };
+            let here = section == self.section;
+            p.light_as(chip, CHIP_H / 2.0);
+            if here {
+                p.round_rect(chip, CHIP_H / 2.0, Rgba(theme.text.0, theme.text.1, theme.text.2, 0x28));
+            }
+            p.text(name, chip, &TextStyle { color: if here { theme.text } else { theme.subtext }, ..st });
+            if self.daily == Some(section) {
+                p.circle(chip.x + chip.w - 4.0, chip.y + 5.0, 2.0, theme.accent);
+            }
+            hits.push(HitRegion { rect: RectF { w: w + CHIP_GAP, y: r.y, h: r.h, ..chip }, action: Action::Wall(WallAction::Section(section)), drag: false });
+            x += w + CHIP_GAP;
+        }
+    }
+
+    /// What went wrong, over the cards' lower edge.
+    fn draw_trouble(&self, p: &mut Painter, r: RectF, words: &str) {
+        // Made in English on a worker thread: shown in the current language.
+        let words = tr(words);
+        let st = TextStyle { size: 12.0, weight: 600, color: WHITE, align: Align::Center, ..TextStyle::default() };
+        let w = (p.text_width(words, &st).ceil() + 28.0).min(r.w);
+        let pill = RectF { x: r.x + (r.w - w) / 2.0, y: r.y + r.h - 34.0, w, h: 26.0 };
+        p.round_rect(pill, 13.0, TROUBLE);
+        p.text(words, pill, &st);
+    }
+
+    fn draw_card(&self, p: &mut Painter, r: RectF, pick: &Pick, todays: bool, theme: &Theme) {
+        let on = self.current.as_ref() == Some(pick);
+        let inner = if on {
+            p.round_rect(r, RADIUS, theme.accent);
+            r.inset(RING)
+        } else {
+            r
+        };
+        let radius = if on { RADIUS - RING } else { RADIUS };
+        match self.thumbs.get(pick) {
+            Some(b) => p.image(b, inner, radius),
+            None => {
+                if on {
+                    // Or the ring's colour would fill the card.
+                    p.round_rect(inner, radius, EMPTY);
+                }
+                p.round_rect(inner, radius, Rgba(theme.text.0, theme.text.1, theme.text.2, 0x18));
+                p.icon(GLYPH_EMPTY, inner, 16.0, theme.subtext);
+            }
+        }
+        let name = match pick {
+            Pick::Yours => Some(tr("Yours")),
+            Pick::Picture(_) if todays => Some(tr("Today's")),
+            Pick::Picture(_) => None,
+        };
+        let small = TextStyle { size: 10.5, weight: 600, color: WHITE, align: Align::Center, ..TextStyle::default() };
+        if let Some(name) = name {
+            let w = p.text_width(name, &small).ceil() + 14.0;
+            let tag = RectF { x: r.x + 7.0, y: r.y + r.h - 25.0, w, h: 18.0 };
+            p.round_rect(tag, 9.0, SHADE);
+            p.text(name, tag, &small);
+        }
+        if on {
+            let c = RectF { x: r.x + r.w - 25.0, y: r.y + 7.0, w: 18.0, h: 18.0 };
+            p.round_rect(c, 9.0, SHADE);
+            p.icon(GLYPH_CHECK, c, 9.5, WHITE);
+        }
+        if self.changes.marked() == Some(pick) {
+            p.round_rect(r, RADIUS, SHADE);
+            p.text(tr("Changing…"), r, &TextStyle { size: 12.0, ..small });
+        }
+    }
+
+    /// Nothing to show but the user's own wallpaper.
+    fn draw_empty(&self, p: &mut Painter, r: RectF, theme: &Theme, hits: &mut Vec<HitRegion>) {
+        let mid = r.y + r.h / 2.0;
+        let st = TextStyle { size: 12.5, color: theme.subtext, align: Align::Center, ..TextStyle::default() };
+        if self.shelves.get(&self.section).is_none_or(|s| s.looking) {
+            p.text(tr("Getting today's pictures…"), RectF { y: mid - 10.0, h: 20.0, ..r }, &st);
+            return;
+        }
+        let label = tr("Try again");
+        let bst = TextStyle { weight: 600, color: theme.text, ..st };
+        let bw = (p.text_width(label, &bst).ceil() + 28.0).max(100.0);
+        let b = RectF { x: r.x + r.w / 2.0 - bw / 2.0, y: mid - 15.0, w: bw, h: 30.0 };
+        p.round_rect(b, 15.0, Rgba(theme.text.0, theme.text.1, theme.text.2, 0x24));
+        p.text(label, b, &bst);
+        hits.push(HitRegion { rect: b, action: Action::Wall(WallAction::Retry), drag: false });
+    }
+
+    fn look(&mut self, ctx: &Ctx) {
+        let today = Day::today().number();
+        let shelf = self.shelf();
+        let refresh = !shelf.looking && stale(shelf.looked, now_ms(), today);
+        shelf.looking |= refresh;
+        look(ctx.tx.clone(), self.section, refresh);
+    }
+
+    fn see_to_daily(&mut self, ctx: &Ctx) {
+        let Some(section) = ctx.cfg.wallpapers.section() else { return };
+        self.start_daily(ctx, section);
+    }
+
+    fn start_daily(&mut self, ctx: &Ctx, section: Section) {
+        let today = Day::today().number();
+        if self.daily_running || !daily_due(self.daily_at, now_ms(), today, section) {
+            return;
+        }
+        self.daily_running = true;
+        self.daily_at = Some((now_ms(), today, section));
+        daily(ctx.tx.clone(), section, screen_size());
+    }
+
+    /// The switch: this section gives a new picture every day, or none does.
+    fn toggle_daily(&mut self, ctx: &Ctx) {
+        let on = self.daily != Some(self.section);
+        let saved = save_key("wallpapers", "from", &format!("\"{}\"", self.section.name()))
+            .and_then(|_| save_key("wallpapers", "daily", if on { "true" } else { "false" }));
+        match saved {
+            Ok(c) => {
+                self.daily = c.wallpapers.section();
+                if let Some(s) = self.daily {
+                    self.daily_at = None;
+                    self.start_daily(ctx, s);
+                }
+            }
+            Err(e) => self.trouble = Some(e),
+        }
+    }
+
+    fn news(&mut self, n: &News, ctx: &Ctx) {
+        match n {
+            News::Pictures(s, p) => self.shelves.entry(*s).or_default().pictures = p.clone(),
+            News::Current(c) => self.current = Some(c.clone()),
+            News::Thumb(..) if !self.open => {}
+            News::Thumb(pick, b) => match upload_pbgra(ctx.dev, b.w, b.h, &b.px) {
+                Ok(bmp) => {
+                    self.thumbs.insert(pick.clone(), bmp);
+                }
+                Err(e) => log::debug(&format!("wallpaper card failed: {e}")),
+            },
+            News::Looked(s, r) => {
+                let shelf = self.shelves.entry(*s).or_default();
+                shelf.looking = false;
+                shelf.looked = Some((now_ms(), Day::today().number(), r.is_ok()));
+                if *s == self.section {
+                    self.trouble = r.clone().err();
+                }
+            }
+            News::Changed(r) => {
+                self.trouble = r.clone().err();
+                if let Some(next) = self.changes.done() {
+                    choose(ctx.tx.clone(), next, self.size);
+                }
+            }
+            News::Daily(r) => {
+                self.daily_running = false;
+                if let Err(e) = r {
+                    // Looked for again with the next tick.
+                    self.daily_at = None;
+                    self.trouble = Some(e.clone());
+                }
+            }
+        }
+    }
+}
+
+impl Panel for WallPanel {
+    fn id(&self) -> PanelId {
+        PanelId::Wallpapers
+    }
+
+    fn on_open(&mut self, ctx: &mut Ctx) {
+        self.open = true;
+        self.daily = ctx.cfg.wallpapers.section();
+        if !self.section_picked {
+            self.section = ctx.cfg.wallpapers.from;
+        }
+        self.size = screen_size();
+        self.trouble = None;
+        self.shelf().scroll = 0.0;
+        self.look(ctx);
+    }
+
+    fn on_close(&mut self, _ctx: &mut Ctx) {
+        // The pictures are read again when next opened.
+        self.open = false;
+        self.thumbs = HashMap::new();
+    }
+
+    fn draw(&mut self, p: &mut Painter, area: RectF, hits: &mut Vec<HitRegion>) {
+        let theme = p.theme.clone();
+        self.draw_head(p, RectF { h: HEAD_H, y: area.y - 4.0, ..area }, &theme, hits);
+        let strip = RectF { y: area.y + HEAD_H, h: area.h - HEAD_H, ..area };
+        let shelf = self.shelf();
+        if shelf.pictures.is_empty() {
+            self.draw_empty(p, strip, &theme, hits);
+            if let Some(t) = &self.trouble {
+                self.draw_trouble(p, strip, t);
+            }
+            return;
+        }
+        let cards = cards(&shelf.pictures);
+        shelf.scroll = shelf.scroll.clamp(0.0, max_scroll(cards.len(), strip));
+        crate::ui::scroll::report(strip, shelf.scroll, strip.w + max_scroll(cards.len(), strip), true);
+        let scroll = shelf.scroll;
+        p.push_clip(strip);
+        for (i, pick) in cards.iter().enumerate() {
+            let r = card_rect(i, strip, scroll);
+            if let Some(seen) = visible(r, strip) {
+                self.draw_card(p, r, pick, i == 0, &theme);
+                hits.push(HitRegion { rect: seen, action: Action::Wall(WallAction::Choose(pick.clone())), drag: false });
+            }
+        }
+        p.pop_clip();
+        if let Some(t) = &self.trouble {
+            self.draw_trouble(p, strip, t);
+        }
+    }
+
+    fn on_action(&mut self, a: &Action, ctx: &mut Ctx) -> bool {
+        let Action::Wall(a) = a else { return false };
+        match a {
+            WallAction::Section(s) => {
+                if *s == self.section {
+                    return false;
+                }
+                self.section = *s;
+                self.section_picked = true;
+                self.trouble = None;
+                self.shelf().scroll = 0.0;
+                self.look(ctx);
+            }
+            WallAction::Choose(pick) => {
+                if self.changes.running.is_none() && self.current.as_ref() == Some(pick) {
+                    return false;
+                }
+                self.trouble = None;
+                if let Some(now) = self.changes.click(pick) {
+                    choose(ctx.tx.clone(), now, self.size);
+                }
+            }
+            WallAction::ToggleDaily => self.toggle_daily(ctx),
+            WallAction::Retry => {
+                self.shelf().looked = None;
+                self.trouble = None;
+                self.look(ctx);
+            }
+        }
+        true
+    }
+
+    fn on_event(&mut self, e: &AppEvent, ctx: &mut Ctx) -> bool {
+        match e {
+            AppEvent::Wallpaper(n) => {
+                self.news(n, ctx);
+                true
+            }
+            AppEvent::DailyWallpaper => {
+                self.see_to_daily(ctx);
+                false
+            }
+            _ => false,
+        }
+    }
+
+    fn smooth_wheel(&self) -> bool {
+        true
+    }
+
+    fn set_scroll(&mut self, v: f32) {
+        self.shelf().scroll = v;
+    }
+
+    fn on_wheel(&mut self, delta: i32) -> bool {
+        self.shelf().scroll -= delta as f32 / 120.0 * WHEEL_STEP;
+        true
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const AREA: RectF = RectF { x: 10.0, y: 40.0, w: 500.0, h: 168.0 };
+
+    fn pics(n: usize) -> Vec<Picture> {
+        (0..n).map(|i| Picture { id: format!("p{i}"), title: String::new() }).collect()
+    }
+
+    #[test]
+    fn your_own_wallpaper_sits_under_the_newest() {
+        let c = cards(&pics(3));
+        assert_eq!((&c[0], &c[1], c.len()), (&Pick::Picture("p0".into()), &Pick::Yours, 4));
+        assert_eq!(cards(&[]), [Pick::Yours]);
+        let (a, b) = (card_rect(0, AREA, 0.0), card_rect(1, AREA, 0.0));
+        assert!(a.x == b.x && b.y == a.y + a.h + GAP && b.y + b.h <= AREA.y + AREA.h + 0.01);
+    }
+
+    #[test]
+    fn scrolling_ends_with_the_last_card_in_full_view() {
+        let end = max_scroll(16, AREA);
+        let last = card_rect(15, AREA, end);
+        assert!((last.x + last.w - AREA.x - AREA.w).abs() < 0.01);
+        assert_eq!((max_scroll(2, AREA), max_scroll(0, AREA)), (0.0, 0.0));
+    }
+
+    #[test]
+    fn of_quick_clicks_the_last_one_wins() {
+        let (a, b, c) = (Pick::Picture("a".into()), Pick::Picture("b".into()), Pick::Yours);
+        let mut ch = Changes::default();
+        assert_eq!(ch.click(&a), Some(a.clone()));
+        assert_eq!((ch.click(&b), ch.click(&c)), (None, None));
+        assert_eq!(ch.marked(), Some(&c));
+        assert_eq!((ch.done(), ch.done()), (Some(c), None));
+        // Back to the one being put up: nothing more to do after it.
+        ch.click(&a);
+        ch.click(&b);
+        ch.click(&a);
+        assert_eq!((ch.marked().cloned(), ch.done()), (Some(a), None));
+    }
+
+    #[test]
+    fn half_hidden_cards_take_clicks_only_where_they_show() {
+        let r = RectF { x: -50.0, y: 40.0, w: 100.0, h: 80.0 };
+        assert_eq!(visible(r, AREA), Some(RectF { x: 10.0, w: 40.0, ..r }));
+        assert_eq!(visible(RectF { x: 600.0, ..r }, AREA), None);
+    }
+
+    #[test]
+    fn a_list_is_looked_up_again_in_time_and_on_a_new_day() {
+        assert!(stale(None, 0, 7));
+        assert!(!stale(Some((0, 7, true)), FRESH_MS - 1, 7) && stale(Some((0, 7, true)), FRESH_MS, 7));
+        assert!(!stale(Some((0, 7, false)), RETRY_MS - 1, 7) && stale(Some((0, 7, false)), RETRY_MS, 7));
+        assert!(stale(Some((0, 7, true)), 1, 8));
+    }
+
+    #[test]
+    fn the_daily_picture_is_due_once_a_day_and_when_its_section_changes() {
+        let last = Some((0, 7, Section::Calm));
+        assert!(daily_due(None, 0, 7, Section::Calm) && !daily_due(last, 1, 7, Section::Calm));
+        assert!(daily_due(last, 1, 8, Section::Calm) && daily_due(last, 1, 7, Section::Space));
+    }
+
+    #[test]
+    #[ignore = "a picture for the README"]
+    fn picture_wallpapers() {
+        use crate::ui::painter::shot;
+        let mut w = WallPanel::new();
+        w.shelf().pictures = pics(9);
+        w.daily = Some(w.section);
+        w.current = Some(Pick::Picture("p0".into()));
+        shot::tab(PanelId::Wallpapers, |p, area, hits| {
+            for (i, pick) in cards(&pics(9)).into_iter().enumerate() {
+                let look = shot::landscape(p, 320, 180, i);
+                w.thumbs.insert(pick, look);
+            }
+            w.draw(p, area, hits);
+        });
+    }
+
+    #[test]
+    fn the_sections_stay_clear_of_the_switch_at_any_width() {
+        // The narrowest island in Settings, the usual one, a wide one.
+        for w in [464.0, 504.0, 528.0, 760.0] {
+            let mut hits = Vec::new();
+            crate::ui::painter::shot::take(&format!("wall-head-{w}"), w as u32, 28, |p| {
+                let theme = p.theme.clone();
+                WallPanel::new().draw_head(p, RectF { x: 0.0, y: 0.0, w, h: 28.0 }, &theme, &mut hits);
+            });
+            let daily = hits.iter().find(|h| h.action == Action::Wall(WallAction::ToggleDaily)).unwrap().rect;
+            let sections: Vec<RectF> = hits.iter().filter(|h| matches!(h.action, Action::Wall(WallAction::Section(_)))).map(|h| h.rect).collect();
+            assert_eq!(sections.len(), SECTIONS.len());
+            assert!(sections.iter().all(|r| r.x + r.w <= daily.x), "{w}: {} > {}", sections.last().unwrap().x + sections.last().unwrap().w, daily.x);
+        }
+    }
+}

@@ -1,1 +1,188 @@
-Ly8hIEhvdmVyIGZlZWRiYWNrIGluIHRoZSBvcGVuIGlzbGFuZDogYSBzb2Z0IGhpZ2hsaWdodCB1bmRlciB0aGUgY2xpY2thYmxlCi8vISB0aGluZyB0aGUgcG9pbnRlciBpcyBvdmVyLgovLyEKLy8hIEl0IHdvcmtzIGZyb20gdGhlIGhpdCByZWdpb25zIGV2ZXJ5IHRhYiBhbHJlYWR5IHJlY29yZHMsIHNvIG5vIHRhYiBoYXMgdG8KLy8hIGtub3cgYWJvdXQgaXQuIFRoZSBkcmF3aW5nIGlzIHRoZSBpc2xhbmQncyBjb21wb3NpdG9yIGhpZ2hsaWdodAovLyEgKGBJc2xhbmRWaXN1YWw6OnNldF9ob3ZlcmApLCBzbyBtb3ZpbmcgdGhlIHBvaW50ZXIgY29zdHMgbm8gcmVkcmF3LgoKdXNlIGNyYXRlOjpsYXlvdXQ6OlJlY3RGOwp1c2UgY3JhdGU6OnVpOjpoaXQ6OntIaXRSZWdpb24sIGRyYWdfb3V0fTsKCi8vLyBUaGUgY29ybmVycyBvZiBhIGxpZ2h0IHRoYXQgZm9sbG93cyBubyBkcmF3biBzaGFwZS4KY29uc3QgUkFESVVTOiBmMzIgPSA5LjA7CgovLy8gSG93IG11Y2ggb2YgYSByZWdpb24gYSBzaGFwZSBpbiBpdCBtdXN0IGNvdmVyIHRvIGJlIHdoYXQgdGhlIHJlZ2lvbiBzaG93cwovLy8gKGFuZCBub3QsIHNheSwgYSBtYXJrIG9uIGl0KS4KY29uc3QgQ09WRVJTOiBmMzIgPSAwLjQ7CgovLy8gQSBmaWxsZWQgc2hhcGUgb2YgdGhlIGxhc3QgZHJhd2luZyAoRElQKS4KI1tkZXJpdmUoQ2xvbmUsIENvcHksIERlYnVnLCBQYXJ0aWFsRXEpXQpwdWIgc3RydWN0IFNoYXBlIHsKICAgIHB1YiByZWN0OiBSZWN0RiwKICAgIHB1YiByYWRpdXM6IGYzMiwKICAgIC8vLyBUaGUgcGFuZWwgbmFtZWQgaXQgYXMgdGhlIHBsYWNlIGZvciB0aGUgbGlnaHQuCiAgICBwdWIgbWVhbnQ6IGJvb2wsCn0KCi8vLyBXaGV0aGVyIGEgcmVnaW9uIHNob3VsZCBsaWdodCB1cC4gU2VlayBiYXJzIGFuZCBzbGlkZXJzIHNob3cgdGhlaXIgb3duCi8vLyBzdGF0ZSwgYW5kIGJpZyBhcmVhcyAoYSB3aG9sZSBub3RlLCBhIHdob2xlIGxpc3QpIHdvdWxkIGp1c3QgbG9vayBncmV5LgpmbiBob3ZlcmFibGUocjogJkhpdFJlZ2lvbiwgYXJlYTogUmVjdEYpIC0+IGJvb2wgewogICAgaWYgci5kcmFnICYmIGRyYWdfb3V0KCZyLmFjdGlvbikuaXNfbm9uZSgpIHsKICAgICAgICByZXR1cm4gZmFsc2U7CiAgICB9CiAgICBsZXQgKHcsIGgpID0gKHIucmVjdC53LCByLnJlY3QuaCk7CiAgICB3ID49IDEwLjAgJiYgaCA+PSAxMC4wICYmIGggPD0gMTEwLjAgJiYgdyAqIGggPD0gMC4zICogYXJlYS53ICogYXJlYS5oCn0KCi8vLyBUaGUgcmVjdGFuZ2xlIHRvIGxpZ2h0IHVwLCBhbmQgaXRzIGNvcm5lcnMsIGZvciBhIHBvaW50ZXIgYXQgKGB4YCwgYHlgKToKLy8vIHRoZSB0b3Btb3N0IHJlZ2lvbiB1bmRlciBpdCB0aGF0IG1heSBsaWdodCB1cC4KcHViIGZuIHRhcmdldChoaXRzOiAmW0hpdFJlZ2lvbl0sIHNoYXBlczogJltTaGFwZV0sIGFyZWE6IFJlY3RGLCB4OiBmMzIsIHk6IGYzMikgLT4gT3B0aW9uPChSZWN0RiwgZjMyKT4gewogICAgbGV0IHJlZ2lvbiA9IGhpdHMuaXRlcigpLnJldigpLmZpbmQofHJ8IHIucmVjdC5jb250YWlucyh4LCB5KSAmJiBob3ZlcmFibGUociwgYXJlYSkpPy5yZWN0OwogICAgU29tZShsb29rKHJlZ2lvbiwgc2hhcGVzKSkKfQoKLy8vIFdoYXQgYSBjbGlja2FibGUgcmVnaW9uIGxvb2tzIGxpa2UuIEl0IGlzIG9mdGVuIGxhcmdlciB0aGFuIHRoZSBidXR0b24KLy8vIGRyYXduIGluIGl0OyB0aGUgbGlnaHQgbXVzdCBjb3ZlciB0aGUgYnV0dG9uLCBub3QgdGhlIHJlZ2lvbiwgb3IgYm90aAovLy8gZWRnZXMgc2hvdy4KZm4gbG9vayhyZWdpb246IFJlY3RGLCBzaGFwZXM6ICZbU2hhcGVdKSAtPiAoUmVjdEYsIGYzMikgewogICAgbGV0IHNpemUgPSB8cjogUmVjdEZ8IHIudyAqIHIuaDsKICAgIGxldCBpbnNpZGUgPSB8fCBzaGFwZXMuaXRlcigpLmZpbHRlcih8c3wgd2l0aGluKHMucmVjdCwgcmVnaW9uKSk7CiAgICBsZXQgZHJhd24gPSB8fCBpbnNpZGUoKS5maWx0ZXIofHN8IHNpemUocy5yZWN0KSA+PSBDT1ZFUlMgKiBzaXplKHJlZ2lvbikpLm1heF9ieSh8YSwgYnwgc2l6ZShhLnJlY3QpLnRvdGFsX2NtcCgmc2l6ZShiLnJlY3QpKSk7CiAgICBpbnNpZGUoKS5maW5kKHxzfCBzLm1lYW50KS5vcl9lbHNlKGRyYXduKS5tYXBfb3IoKHJlZ2lvbiwgUkFESVVTLm1pbihyZWdpb24uaCAvIDIuMCkpLCB8c3wgKHMucmVjdCwgcy5yYWRpdXMpKQp9CgovLy8gV2hldGhlciBgcmAgbGllcyBpbiBgb3V0ZXJgLCBnaXZlIG9yIHRha2UgYSByb3VuZGluZy4KZm4gd2l0aGluKHI6IFJlY3RGLCBvdXRlcjogUmVjdEYpIC0+IGJvb2wgewogICAgY29uc3QgU0xBQ0s6IGYzMiA9IDAuNTsKICAgIHIueCA+PSBvdXRlci54IC0gU0xBQ0sgJiYgci55ID49IG91dGVyLnkgLSBTTEFDSyAmJiByLnggKyByLncgPD0gb3V0ZXIueCArIG91dGVyLncgKyBTTEFDSyAmJiByLnkgKyByLmggPD0gb3V0ZXIueSArIG91dGVyLmggKyBTTEFDSwp9CgovLy8gV2hldGhlciBXaW5kb3dzJyAiQW5pbWF0aW9uIGVmZmVjdHMiIGlzIG9uLiBPZmYsIHRoZSBoaWdobGlnaHQganVzdAovLy8gYXBwZWFycy4KcHViIGZuIGFuaW1hdGlvbnNfb24oKSAtPiBib29sIHsKICAgIHVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OntTUElfR0VUQ0xJRU5UQVJFQUFOSU1BVElPTiwgU1lTVEVNX1BBUkFNRVRFUlNfSU5GT19VUERBVEVfRkxBR1MsIFN5c3RlbVBhcmFtZXRlcnNJbmZvV307CiAgICBsZXQgbXV0IG9uID0gd2luZG93czo6Y29yZTo6Qk9PTCgxKTsKICAgIGxldCByZWFkID0gdW5zYWZlIHsgU3lzdGVtUGFyYW1ldGVyc0luZm9XKFNQSV9HRVRDTElFTlRBUkVBQU5JTUFUSU9OLCAwLCBTb21lKCZtdXQgb24gYXMgKm11dCBfIGFzICptdXQgXyksIFNZU1RFTV9QQVJBTUVURVJTX0lORk9fVVBEQVRFX0ZMQUdTKDApKSB9OwogICAgcmVhZC5pc19lcnIoKSB8fCBvbi5hc19ib29sKCkKfQoKLy8vIFdoYXQgaXMgbGl0IHVuZGVyIHRoZSBwb2ludGVyLgojW2Rlcml2ZShEZWZhdWx0KV0KcHViIHN0cnVjdCBIb3ZlciB7CiAgICAvLy8gV2hlcmUgdGhlIHBvaW50ZXIgaXMgb24gdGhlIGlzbGFuZCwgaWYgaXQgaXMgdGhlcmUgKERJUCkuCiAgICBwb2ludGVyOiBPcHRpb248KGYzMiwgZjMyKT4sCiAgICAvLy8gVGhlIGxpdCByZWN0YW5nbGUgYW5kIGl0cyBjb3JuZXJzLgogICAgbGl0OiBPcHRpb248KFJlY3RGLCBmMzIpPiwKICAgIC8vLyBXaGF0IHRoZSBsYXN0IGRyYXdpbmcgZHJldy4KICAgIHNoYXBlczogVmVjPFNoYXBlPiwKICAgIC8vLyBUaGUgc2l6ZSBvZiB0aGUgaXNsYW5kJ3MgZHJhd2luZy4KICAgIGFyZWE6IFJlY3RGLAp9CgppbXBsIEhvdmVyIHsKICAgIC8vLyBXaGVyZSB0aGUgcG9pbnRlciBpcyBvbiB0aGUgaXNsYW5kLCBpZiBpdCBpcyB0aGVyZS4KICAgIHB1YiBmbiBwb2ludGVyKCZzZWxmKSAtPiBPcHRpb248KGYzMiwgZjMyKT4gewogICAgICAgIHNlbGYucG9pbnRlcgogICAgfQoKICAgIHB1YiBmbiBzZXRfcG9pbnRlcigmbXV0IHNlbGYsIHA6IE9wdGlvbjwoZjMyLCBmMzIpPikgewogICAgICAgIHNlbGYucG9pbnRlciA9IHA7CiAgICB9CgogICAgcHViIGZuIHNldF9hcmVhKCZtdXQgc2VsZiwgYXJlYTogUmVjdEYpIHsKICAgICAgICBzZWxmLmFyZWEgPSBhcmVhOwogICAgfQoKICAgIHB1YiBmbiBzZXRfc2hhcGVzKCZtdXQgc2VsZiwgc2hhcGVzOiBWZWM8U2hhcGU+KSB7CiAgICAgICAgc2VsZi5zaGFwZXMgPSBzaGFwZXM7CiAgICB9CgogICAgLy8vIExvb2tzIGFnYWluIGF0IHdoYXQgaXMgdW5kZXIgdGhlIHBvaW50ZXI7IHRydWUgd2hlbiB0aGUgbGl0IHBsYWNlCiAgICAvLy8gY2hhbmdlZC4KICAgIHB1YiBmbiBzeW5jKCZtdXQgc2VsZiwgaGl0czogJltIaXRSZWdpb25dKSAtPiBib29sIHsKICAgICAgICBsZXQgd2FudCA9IHNlbGYucG9pbnRlci5hbmRfdGhlbih8KHgsIHkpfCB0YXJnZXQoaGl0cywgJnNlbGYuc2hhcGVzLCBzZWxmLmFyZWEsIHgsIHkpKTsKICAgICAgICBsZXQgY2hhbmdlZCA9IHdhbnQgIT0gc2VsZi5saXQ7CiAgICAgICAgc2VsZi5saXQgPSB3YW50OwogICAgICAgIGNoYW5nZWQKICAgIH0KCiAgICAvLy8gVGhlIHJlY3RhbmdsZSB0aGF0IGlzIGxpdCwgYW5kIGl0cyBjb3JuZXJzLgogICAgcHViIGZuIGxpdCgmc2VsZikgLT4gT3B0aW9uPChSZWN0RiwgZjMyKT4gewogICAgICAgIHNlbGYubGl0CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwogICAgdXNlIGNyYXRlOjp1aTo6aGl0OjpBY3Rpb247CgogICAgZm4gcmVnaW9uKHg6IGYzMiwgeTogZjMyLCB3OiBmMzIsIGg6IGYzMiwgYWN0aW9uOiBBY3Rpb24sIGRyYWc6IGJvb2wpIC0+IEhpdFJlZ2lvbiB7CiAgICAgICAgSGl0UmVnaW9uIHsgcmVjdDogUmVjdEYgeyB4LCB5LCB3LCBoIH0sIGFjdGlvbiwgZHJhZyB9CiAgICB9CgogICAgY29uc3QgQVJFQTogUmVjdEYgPSBSZWN0RiB7IHg6IDAuMCwgeTogMC4wLCB3OiA1MDAuMCwgaDogMzAwLjAgfTsKCiAgICAjW3Rlc3RdCiAgICBmbiBhX2J1dHRvbl91bmRlcl90aGVfcG9pbnRlcl9saWdodHNfdXBfYW5kX2VtcHR5X3NwYWNlX2RvZXNfbm90KCkgewogICAgICAgIGxldCBoaXRzID0gW3JlZ2lvbigxMC4wLCAxMC4wLCA0MC4wLCAzMC4wLCBBY3Rpb246OlRvZ2dsZU11dGUsIGZhbHNlKV07CiAgICAgICAgYXNzZXJ0X2VxISh0YXJnZXQoJmhpdHMsICZbXSwgQVJFQSwgMjAuMCwgMjAuMCksIFNvbWUoKGhpdHNbMF0ucmVjdCwgUkFESVVTKSkpOwogICAgICAgIGFzc2VydF9lcSEodGFyZ2V0KCZoaXRzLCAmW10sIEFSRUEsIDIwMC4wLCAyMDAuMCksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV90b3Btb3N0X3JlZ2lvbl93aW5zKCkgewogICAgICAgIGxldCBoaXRzID0gWwogICAgICAgICAgICByZWdpb24oMC4wLCAwLjAsIDIwMC4wLCA0MC4wLCBBY3Rpb246OlRvZ2dsZU11dGUsIGZhbHNlKSwKICAgICAgICAgICAgcmVnaW9uKDEwLjAsIDUuMCwgMzAuMCwgMzAuMCwgQWN0aW9uOjpVcGRhdGUsIGZhbHNlKSwKICAgICAgICBdOwogICAgICAgIGFzc2VydF9lcSEodGFyZ2V0KCZoaXRzLCAmW10sIEFSRUEsIDIwLjAsIDIwLjApLCBTb21lKChoaXRzWzFdLnJlY3QsIFJBRElVUykpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBzZWVrX2JhcnNfYW5kX3NsaWRlcnNfbmV2ZXJfbGlnaHRfdXBfYnV0X2RyYWdfb3V0X3Jvd3NfZG8oKSB7CiAgICAgICAgbGV0IGJhciA9IFtyZWdpb24oMTAuMCwgMTAuMCwgMjAwLjAsIDEyLjAsIEFjdGlvbjo6Vm9sdW1lQmFyLCB0cnVlKV07CiAgICAgICAgYXNzZXJ0X2VxISh0YXJnZXQoJmJhciwgJltdLCBBUkVBLCAyMC4wLCAxNS4wKSwgTm9uZSk7CiAgICAgICAgbGV0IHJvdyA9IFtyZWdpb24oMTAuMCwgMTAuMCwgMjAwLjAsIDQwLjAsIEFjdGlvbjo6U2hlbGYoY3JhdGU6OnNoZWxmOjpwYW5lbDo6U2hlbGZBY3Rpb246OkFsbCksIHRydWUpXTsKICAgICAgICBhc3NlcnQhKHRhcmdldCgmcm93LCAmW10sIEFSRUEsIDIwLjAsIDIwLjApLmlzX3NvbWUoKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gaHVnZV9yZWdpb25zX3N0YXlfcGxhaW4oKSB7CiAgICAgICAgbGV0IGhpdHMgPSBbcmVnaW9uKDAuMCwgMC4wLCA1MDAuMCwgMjUwLjAsIEFjdGlvbjo6VG9nZ2xlTXV0ZSwgZmFsc2UpXTsKICAgICAgICBhc3NlcnRfZXEhKHRhcmdldCgmaGl0cywgJltdLCBBUkVBLCAyMC4wLCAyMC4wKSwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2xpZ2h0X3Rha2VzX3RoZV9zaGFwZV9vZl90aGVfYnV0dG9uX25vdF9vZl9pdHNfY2xpY2tfYXJlYSgpIHsKICAgICAgICBsZXQgaGl0cyA9IFtyZWdpb24oMTAwLjAsIDAuMCwgNjIuMCwgMzAuMCwgQWN0aW9uOjpUb2dnbGVNdXRlLCBmYWxzZSldOwogICAgICAgIGxldCBwaWxsID0gU2hhcGUgeyByZWN0OiBSZWN0RiB7IHg6IDEwMC4wLCB5OiA0LjAsIHc6IDYwLjAsIGg6IDIyLjAgfSwgcmFkaXVzOiAxMS4wLCBtZWFudDogZmFsc2UgfTsKICAgICAgICBsZXQgZG90ID0gU2hhcGUgeyByZWN0OiBSZWN0RiB7IHg6IDE1MC4wLCB5OiA2LjAsIHc6IDQuMCwgaDogNC4wIH0sIHJhZGl1czogMi4wLCBtZWFudDogZmFsc2UgfTsKICAgICAgICBhc3NlcnRfZXEhKHRhcmdldCgmaGl0cywgJltwaWxsLCBkb3RdLCBBUkVBLCAxMDEuMCwgMS4wKSwgU29tZSgocGlsbC5yZWN0LCAxMS4wKSkpOwogICAgICAgIC8vIEEgc21hbGwgbWFyaywgb3IgYSBjYXJkIGFyb3VuZCB0aGUgYnV0dG9uLCBpcyBub3Qgd2hhdCBpdCBsb29rcyBsaWtlLgogICAgICAgIGxldCBjYXJkID0gU2hhcGUgeyByZWN0OiBBUkVBLCByYWRpdXM6IDE2LjAsIG1lYW50OiBmYWxzZSB9OwogICAgICAgIGFzc2VydF9lcSEodGFyZ2V0KCZoaXRzLCAmW2NhcmQsIGRvdF0sIEFSRUEsIDEwMS4wLCAxLjApLCBTb21lKChoaXRzWzBdLnJlY3QsIFJBRElVUykpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3BsYWNlX25hbWVkX2Zvcl90aGVfbGlnaHRfd2luc19vdmVyX3doYXRfaXNfZHJhd24oKSB7CiAgICAgICAgbGV0IGhpdHMgPSBbcmVnaW9uKDAuMCwgMC4wLCAxMDAuMCwgNDAuMCwgQWN0aW9uOjpUb2dnbGVNdXRlLCBmYWxzZSldOwogICAgICAgIGxldCBkcmF3biA9IFNoYXBlIHsgcmVjdDogaGl0c1swXS5yZWN0LCByYWRpdXM6IDQuMCwgbWVhbnQ6IGZhbHNlIH07CiAgICAgICAgbGV0IG5hbWVkID0gU2hhcGUgeyByZWN0OiBSZWN0RiB7IHg6IDM4LjAsIHk6IDguMCwgdzogMjQuMCwgaDogMjQuMCB9LCByYWRpdXM6IDEyLjAsIG1lYW50OiB0cnVlIH07CiAgICAgICAgYXNzZXJ0X2VxISh0YXJnZXQoJmhpdHMsICZbZHJhd24sIG5hbWVkXSwgQVJFQSwgNS4wLCA1LjApLCBTb21lKChuYW1lZC5yZWN0LCAxMi4wKSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGl0X2NoYW5nZXNfb25seV93aGVuX3RoZV9saXRfcGxhY2VfZG9lcygpIHsKICAgICAgICBsZXQgbXV0IGggPSBIb3Zlcjo6ZGVmYXVsdCgpOwogICAgICAgIGguc2V0X2FyZWEoQVJFQSk7CiAgICAgICAgbGV0IGhpdHMgPSBbcmVnaW9uKDEwLjAsIDEwLjAsIDQwLjAsIDMwLjAsIEFjdGlvbjo6VG9nZ2xlTXV0ZSwgZmFsc2UpXTsKICAgICAgICBoLnNldF9wb2ludGVyKFNvbWUoKDIwLjAsIDIwLjApKSk7CiAgICAgICAgYXNzZXJ0IShoLnN5bmMoJmhpdHMpKTsKICAgICAgICBhc3NlcnQhKCFoLnN5bmMoJmhpdHMpKTsKICAgICAgICBoLnNldF9wb2ludGVyKFNvbWUoKDMwLjAsIDI1LjApKSk7CiAgICAgICAgYXNzZXJ0ISghaC5zeW5jKCZoaXRzKSwgIm1vdmluZyBpbnNpZGUgdGhlIHNhbWUgYnV0dG9uIGNoYW5nZXMgbm90aGluZyIpOwogICAgICAgIGguc2V0X3BvaW50ZXIoTm9uZSk7CiAgICAgICAgYXNzZXJ0IShoLnN5bmMoJmhpdHMpICYmIGgubGl0KCkuaXNfbm9uZSgpKTsKICAgIH0KfQo=
+//! Hover feedback in the open island: a soft highlight under the clickable
+//! thing the pointer is over.
+//!
+//! It works from the hit regions every tab already records, so no tab has to
+//! know about it. The drawing is the island's compositor highlight
+//! (`IslandVisual::set_hover`), so moving the pointer costs no redraw.
+
+use crate::layout::RectF;
+use crate::ui::hit::{HitRegion, drag_out};
+
+/// The corners of a light that follows no drawn shape.
+const RADIUS: f32 = 9.0;
+
+/// How much of a region a shape in it must cover to be what the region shows
+/// (and not, say, a mark on it).
+const COVERS: f32 = 0.4;
+
+/// A filled shape of the last drawing (DIP).
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub struct Shape {
+    pub rect: RectF,
+    pub radius: f32,
+    /// The panel named it as the place for the light.
+    pub meant: bool,
+}
+
+/// Whether a region should light up. Seek bars and sliders show their own
+/// state, and big areas (a whole note, a whole list) would just look grey.
+fn hoverable(r: &HitRegion, area: RectF) -> bool {
+    if r.drag && drag_out(&r.action).is_none() {
+        return false;
+    }
+    let (w, h) = (r.rect.w, r.rect.h);
+    w >= 10.0 && h >= 10.0 && h <= 110.0 && w * h <= 0.3 * area.w * area.h
+}
+
+/// The rectangle to light up, and its corners, for a pointer at (`x`, `y`):
+/// the topmost region under it that may light up.
+pub fn target(hits: &[HitRegion], shapes: &[Shape], area: RectF, x: f32, y: f32) -> Option<(RectF, f32)> {
+    let region = hits.iter().rev().find(|r| r.rect.contains(x, y) && hoverable(r, area))?.rect;
+    Some(look(region, shapes))
+}
+
+/// What a clickable region looks like. It is often larger than the button
+/// drawn in it; the light must cover the button, not the region, or both
+/// edges show.
+fn look(region: RectF, shapes: &[Shape]) -> (RectF, f32) {
+    let size = |r: RectF| r.w * r.h;
+    let inside = || shapes.iter().filter(|s| within(s.rect, region));
+    let drawn = || inside().filter(|s| size(s.rect) >= COVERS * size(region)).max_by(|a, b| size(a.rect).total_cmp(&size(b.rect)));
+    inside().find(|s| s.meant).or_else(drawn).map_or((region, RADIUS.min(region.h / 2.0)), |s| (s.rect, s.radius))
+}
+
+/// Whether `r` lies in `outer`, give or take a rounding.
+fn within(r: RectF, outer: RectF) -> bool {
+    const SLACK: f32 = 0.5;
+    r.x >= outer.x - SLACK && r.y >= outer.y - SLACK && r.x + r.w <= outer.x + outer.w + SLACK && r.y + r.h <= outer.y + outer.h + SLACK
+}
+
+/// Whether Windows' "Animation effects" is on. Off, the highlight just
+/// appears.
+pub fn animations_on() -> bool {
+    use windows::Win32::UI::WindowsAndMessaging::{SPI_GETCLIENTAREAANIMATION, SYSTEM_PARAMETERS_INFO_UPDATE_FLAGS, SystemParametersInfoW};
+    let mut on = windows::core::BOOL(1);
+    let read = unsafe { SystemParametersInfoW(SPI_GETCLIENTAREAANIMATION, 0, Some(&mut on as *mut _ as *mut _), SYSTEM_PARAMETERS_INFO_UPDATE_FLAGS(0)) };
+    read.is_err() || on.as_bool()
+}
+
+/// What is lit under the pointer.
+#[derive(Default)]
+pub struct Hover {
+    /// Where the pointer is on the island, if it is there (DIP).
+    pointer: Option<(f32, f32)>,
+    /// The lit rectangle and its corners.
+    lit: Option<(RectF, f32)>,
+    /// What the last drawing drew.
+    shapes: Vec<Shape>,
+    /// The size of the island's drawing.
+    area: RectF,
+}
+
+impl Hover {
+    /// Where the pointer is on the island, if it is there.
+    pub fn pointer(&self) -> Option<(f32, f32)> {
+        self.pointer
+    }
+
+    pub fn set_pointer(&mut self, p: Option<(f32, f32)>) {
+        self.pointer = p;
+    }
+
+    pub fn set_area(&mut self, area: RectF) {
+        self.area = area;
+    }
+
+    pub fn set_shapes(&mut self, shapes: Vec<Shape>) {
+        self.shapes = shapes;
+    }
+
+    /// Looks again at what is under the pointer; true when the lit place
+    /// changed.
+    pub fn sync(&mut self, hits: &[HitRegion]) -> bool {
+        let want = self.pointer.and_then(|(x, y)| target(hits, &self.shapes, self.area, x, y));
+        let changed = want != self.lit;
+        self.lit = want;
+        changed
+    }
+
+    /// The rectangle that is lit, and its corners.
+    pub fn lit(&self) -> Option<(RectF, f32)> {
+        self.lit
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::ui::hit::Action;
+
+    fn region(x: f32, y: f32, w: f32, h: f32, action: Action, drag: bool) -> HitRegion {
+        HitRegion { rect: RectF { x, y, w, h }, action, drag }
+    }
+
+    const AREA: RectF = RectF { x: 0.0, y: 0.0, w: 500.0, h: 300.0 };
+
+    #[test]
+    fn a_button_under_the_pointer_lights_up_and_empty_space_does_not() {
+        let hits = [region(10.0, 10.0, 40.0, 30.0, Action::ToggleMute, false)];
+        assert_eq!(target(&hits, &[], AREA, 20.0, 20.0), Some((hits[0].rect, RADIUS)));
+        assert_eq!(target(&hits, &[], AREA, 200.0, 200.0), None);
+    }
+
+    #[test]
+    fn the_topmost_region_wins() {
+        let hits = [
+            region(0.0, 0.0, 200.0, 40.0, Action::ToggleMute, false),
+            region(10.0, 5.0, 30.0, 30.0, Action::Update, false),
+        ];
+        assert_eq!(target(&hits, &[], AREA, 20.0, 20.0), Some((hits[1].rect, RADIUS)));
+    }
+
+    #[test]
+    fn seek_bars_and_sliders_never_light_up_but_drag_out_rows_do() {
+        let bar = [region(10.0, 10.0, 200.0, 12.0, Action::VolumeBar, true)];
+        assert_eq!(target(&bar, &[], AREA, 20.0, 15.0), None);
+        let row = [region(10.0, 10.0, 200.0, 40.0, Action::Shelf(crate::shelf::panel::ShelfAction::All), true)];
+        assert!(target(&row, &[], AREA, 20.0, 20.0).is_some());
+    }
+
+    #[test]
+    fn huge_regions_stay_plain() {
+        let hits = [region(0.0, 0.0, 500.0, 250.0, Action::ToggleMute, false)];
+        assert_eq!(target(&hits, &[], AREA, 20.0, 20.0), None);
+    }
+
+    #[test]
+    fn the_light_takes_the_shape_of_the_button_not_of_its_click_area() {
+        let hits = [region(100.0, 0.0, 62.0, 30.0, Action::ToggleMute, false)];
+        let pill = Shape { rect: RectF { x: 100.0, y: 4.0, w: 60.0, h: 22.0 }, radius: 11.0, meant: false };
+        let dot = Shape { rect: RectF { x: 150.0, y: 6.0, w: 4.0, h: 4.0 }, radius: 2.0, meant: false };
+        assert_eq!(target(&hits, &[pill, dot], AREA, 101.0, 1.0), Some((pill.rect, 11.0)));
+        // A small mark, or a card around the button, is not what it looks like.
+        let card = Shape { rect: AREA, radius: 16.0, meant: false };
+        assert_eq!(target(&hits, &[card, dot], AREA, 101.0, 1.0), Some((hits[0].rect, RADIUS)));
+    }
+
+    #[test]
+    fn a_place_named_for_the_light_wins_over_what_is_drawn() {
+        let hits = [region(0.0, 0.0, 100.0, 40.0, Action::ToggleMute, false)];
+        let drawn = Shape { rect: hits[0].rect, radius: 4.0, meant: false };
+        let named = Shape { rect: RectF { x: 38.0, y: 8.0, w: 24.0, h: 24.0 }, radius: 12.0, meant: true };
+        assert_eq!(target(&hits, &[drawn, named], AREA, 5.0, 5.0), Some((named.rect, 12.0)));
+    }
+
+    #[test]
+    fn it_changes_only_when_the_lit_place_does() {
+        let mut h = Hover::default();
+        h.set_area(AREA);
+        let hits = [region(10.0, 10.0, 40.0, 30.0, Action::ToggleMute, false)];
+        h.set_pointer(Some((20.0, 20.0)));
+        assert!(h.sync(&hits));
+        assert!(!h.sync(&hits));
+        h.set_pointer(Some((30.0, 25.0)));
+        assert!(!h.sync(&hits), "moving inside the same button changes nothing");
+        h.set_pointer(None);
+        assert!(h.sync(&hits) && h.lit().is_none());
+    }
+}

@@ -1,1 +1,288 @@
-Ly8hIFNwZWFrZXIgdm9sdW1lLCBvdXRwdXQgZGV2aWNlIGFuZCBtaWNyb3Bob25lIG11dGUgKENvcmUgQXVkaW8pLgoKdXNlIHdpbmRvd3M6OldpbjMyOjpEZXZpY2VzOjpGdW5jdGlvbkRpc2NvdmVyeTo6UEtFWV9EZXZpY2VfRnJpZW5kbHlOYW1lOwp1c2Ugd2luZG93czo6V2luMzI6Ok1lZGlhOjpBdWRpbzo6RW5kcG9pbnRzOjpJQXVkaW9FbmRwb2ludFZvbHVtZTsKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjpTX09LOwp1c2Ugd2luZG93czo6V2luMzI6Ok1lZGlhOjpBdWRpbzo6ewogICAgQXVkaW9TZXNzaW9uU3RhdGVFeHBpcmVkLCBERVZJQ0VfU1RBVEVfQUNUSVZFLCBFRGF0YUZsb3csIElBdWRpb1Nlc3Npb25Db250cm9sMiwgSUF1ZGlvU2Vzc2lvbk1hbmFnZXIyLCBJTU1EZXZpY2UsCiAgICBJTU1EZXZpY2VFbnVtZXJhdG9yLCBJU2ltcGxlQXVkaW9Wb2x1bWUsIE1NRGV2aWNlRW51bWVyYXRvciwgZUNhcHR1cmUsIGVDb25zb2xlLCBlUmVuZGVyLAp9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjp7Q0xTQ1RYX0FMTCwgQ29DcmVhdGVJbnN0YW5jZSwgQ29UYXNrTWVtRnJlZSwgU1RHTV9SRUFEfTsKdXNlIHdpbmRvd3M6OmNvcmU6OntJbnRlcmZhY2UsIFBDV1NUUiwgUmVzdWx0fTsKCnVzZSBjcmF0ZTo6aTE4bjo6dHI7CnVzZSBjcmF0ZTo6c3VwcG9ydDo6e1N1cHBvcnQsIGd1YXJkfTsKCi8vLyBBbiBvdXRwdXQgZGV2aWNlOiBlbmRwb2ludCBpZCwgZnJpZW5kbHkgbmFtZSwgd2hldGhlciBpdCBpcyB0aGUgZGVmYXVsdC4KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEpXQpwdWIgc3RydWN0IE91dHB1dCB7CiAgICBwdWIgaWQ6IFN0cmluZywKICAgIHB1YiBuYW1lOiBTdHJpbmcsCiAgICBwdWIgZGVmYXVsdDogYm9vbCwKfQoKLy8vIEFuIGFwcCBwbGF5aW5nIHRocm91Z2ggdGhlIHNwZWFrZXJzOiBpdHMgcHJvZ3JhbSAoYGtleWApLCB0aGUgbmFtZQovLy8gc2hvd24sIGFuZCBpdHMgb3duIGxldmVsLgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBzdHJ1Y3QgQXBwVm9sdW1lIHsKICAgIHB1YiBrZXk6IFN0cmluZywKICAgIHB1YiBuYW1lOiBTdHJpbmcsCiAgICBwdWIgbGV2ZWw6IGYzMiwKICAgIHB1YiBtdXRlZDogYm9vbCwKfQoKLy8vIE9uZSBhdWRpbyBzZXNzaW9uOyBhbiBhcHAgY2FuIGhhdmUgc2V2ZXJhbC4Kc3RydWN0IFNlc3Npb24gewogICAga2V5OiBTdHJpbmcsCiAgICBuYW1lOiBTdHJpbmcsCiAgICBsZXZlbDogZjMyLAogICAgbXV0ZWQ6IGJvb2wsCn0KCi8vLyBPbmUgcm93IHBlciBwcm9ncmFtLCBpdHMgc2Vzc2lvbnMgdG9nZXRoZXIgKHRoZSBsb3VkZXN0IHN0YW5kcyBmb3IgaXQpLAovLy8gaW4gbmFtZSBvcmRlciBzbyByb3dzIGtlZXAgdGhlaXIgcGxhY2VzIGJldHdlZW4gcmVhZHMuCmZuIGFwcF9yb3dzKHNlc3Npb25zOiBWZWM8U2Vzc2lvbj4pIC0+IFZlYzxBcHBWb2x1bWU+IHsKICAgIGxldCBtdXQgcm93czogVmVjPEFwcFZvbHVtZT4gPSBWZWM6Om5ldygpOwogICAgZm9yIHMgaW4gc2Vzc2lvbnMgewogICAgICAgIG1hdGNoIHJvd3MuaXRlcl9tdXQoKS5maW5kKHxyfCByLmtleS5lcV9pZ25vcmVfYXNjaWlfY2FzZSgmcy5rZXkpKSB7CiAgICAgICAgICAgIFNvbWUocikgaWYgcy5sZXZlbCA+IHIubGV2ZWwgPT4gKHIubGV2ZWwsIHIubXV0ZWQpID0gKHMubGV2ZWwsIHMubXV0ZWQpLAogICAgICAgICAgICBTb21lKF8pID0+IHt9CiAgICAgICAgICAgIE5vbmUgPT4gcm93cy5wdXNoKEFwcFZvbHVtZSB7IGtleTogcy5rZXksIG5hbWU6IHMubmFtZSwgbGV2ZWw6IHMubGV2ZWwsIG11dGVkOiBzLm11dGVkIH0pLAogICAgICAgIH0KICAgIH0KICAgIHJvd3Muc29ydF9ieV9rZXkofHJ8IHIubmFtZS50b19sb3dlcmNhc2UoKSk7CiAgICByb3dzCn0KCnB1YiBzdHJ1Y3QgQXVkaW8gewogICAgZW51bWVyYXRvcjogSU1NRGV2aWNlRW51bWVyYXRvciwKfQoKaW1wbCBBdWRpbyB7CiAgICBwdWIgZm4gbmV3KCkgLT4gUmVzdWx0PEF1ZGlvPiB7CiAgICAgICAgbGV0IGVudW1lcmF0b3IgPSB1bnNhZmUgeyBDb0NyZWF0ZUluc3RhbmNlKCZNTURldmljZUVudW1lcmF0b3IsIE5vbmUsIENMU0NUWF9BTEwpPyB9OwogICAgICAgIE9rKEF1ZGlvIHsgZW51bWVyYXRvciB9KQogICAgfQoKICAgIGZuIGVuZHBvaW50KCZzZWxmLCBmbG93OiBFRGF0YUZsb3cpIC0+IFJlc3VsdDxJQXVkaW9FbmRwb2ludFZvbHVtZT4gewogICAgICAgIHVuc2FmZSB7IHNlbGYuZW51bWVyYXRvci5HZXREZWZhdWx0QXVkaW9FbmRwb2ludChmbG93LCBlQ29uc29sZSk/LkFjdGl2YXRlKENMU0NUWF9BTEwsIE5vbmUpIH0KICAgIH0KCiAgICAvLy8gU3BlYWtlciBsZXZlbCAoMC4uPTEpIGFuZCBtdXRlLCBvciBOb25lIHdpdGhvdXQgYW4gb3V0cHV0IGRldmljZS4KICAgIHB1YiBmbiB2b2x1bWUoJnNlbGYpIC0+IE9wdGlvbjwoZjMyLCBib29sKT4gewogICAgICAgIGxldCBlID0gc2VsZi5lbmRwb2ludChlUmVuZGVyKS5vaygpPzsKICAgICAgICB1bnNhZmUgeyBTb21lKChlLkdldE1hc3RlclZvbHVtZUxldmVsU2NhbGFyKCkub2soKT8sIGUuR2V0TXV0ZSgpLm9rKCk/LmFzX2Jvb2woKSkpIH0KICAgIH0KCiAgICBwdWIgZm4gc2V0X3ZvbHVtZSgmc2VsZiwgdjogZjMyKSAtPiBSZXN1bHQ8KCk+IHsKICAgICAgICBsZXQgZSA9IHNlbGYuZW5kcG9pbnQoZVJlbmRlcik/OwogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGUuU2V0TWFzdGVyVm9sdW1lTGV2ZWxTY2FsYXIodi5jbGFtcCgwLjAsIDEuMCksIHN0ZDo6cHRyOjpudWxsKCkpPzsKICAgICAgICAgICAgaWYgbGV0IFNvbWUobXV0ZSkgPSBtdXRlX2Zvcl9sZXZlbCh2LCBlLkdldE11dGUoKT8uYXNfYm9vbCgpKSB7CiAgICAgICAgICAgICAgICBlLlNldE11dGUobXV0ZSwgc3RkOjpwdHI6Om51bGwoKSk/OwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIE9rKCgpKQogICAgfQoKICAgIHB1YiBmbiBzZXRfc3BlYWtlcl9tdXRlKCZzZWxmLCBvbjogYm9vbCkgLT4gUmVzdWx0PCgpPiB7CiAgICAgICAgdW5zYWZlIHsgc2VsZi5lbmRwb2ludChlUmVuZGVyKT8uU2V0TXV0ZShvbiwgc3RkOjpwdHI6Om51bGwoKSkgfQogICAgfQoKICAgIHB1YiBmbiBtaWNfbXV0ZWQoJnNlbGYpIC0+IE9wdGlvbjxib29sPiB7CiAgICAgICAgbGV0IGUgPSBzZWxmLmVuZHBvaW50KGVDYXB0dXJlKS5vaygpPzsKICAgICAgICB1bnNhZmUgeyBlLkdldE11dGUoKS5vaygpLm1hcCh8YnwgYi5hc19ib29sKCkpIH0KICAgIH0KCiAgICBwdWIgZm4gc2V0X21pY19tdXRlKCZzZWxmLCBvbjogYm9vbCkgLT4gUmVzdWx0PCgpPiB7CiAgICAgICAgdW5zYWZlIHsgc2VsZi5lbmRwb2ludChlQ2FwdHVyZSk/LlNldE11dGUob24sIHN0ZDo6cHRyOjpudWxsKCkpIH0KICAgIH0KCiAgICAvLy8gVGhlIGFwcHMgcGxheWluZyB0aHJvdWdoIHRoZSBkZWZhdWx0IHNwZWFrZXJzLCBlYWNoIHdpdGggaXRzIGxldmVsLgogICAgcHViIGZuIGFwcHMoJnNlbGYpIC0+IFZlYzxBcHBWb2x1bWU+IHsKICAgICAgICBhcHBfcm93cyhzZWxmLnNlc3Npb25zKCkuaW50b19pdGVyKCkubWFwKHwocywgXyl8IHMpLmNvbGxlY3QoKSkKICAgIH0KCiAgICAvLy8gU2V0cyBldmVyeSBzZXNzaW9uIG9mIHRoZSBwcm9ncmFtIGBrZXlgIHRvIGB2YCAoMC4uPTEpLgogICAgcHViIGZuIHNldF9hcHBfdm9sdW1lKCZzZWxmLCBrZXk6ICZzdHIsIHY6IGYzMikgLT4gUmVzdWx0PCgpPiB7CiAgICAgICAgZm9yIChzLCB2b2wpIGluIHNlbGYuc2Vzc2lvbnMoKSB7CiAgICAgICAgICAgIGlmIHMua2V5LmVxX2lnbm9yZV9hc2NpaV9jYXNlKGtleSkgewogICAgICAgICAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgICAgICAgICB2b2wuU2V0TWFzdGVyVm9sdW1lKHYuY2xhbXAoMC4wLCAxLjApLCBzdGQ6OnB0cjo6bnVsbCgpKT87CiAgICAgICAgICAgICAgICAgICAgaWYgdiA+IDAuMCAmJiBzLm11dGVkIHsKICAgICAgICAgICAgICAgICAgICAgICAgdm9sLlNldE11dGUoZmFsc2UsIHN0ZDo6cHRyOjpudWxsKCkpPzsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgT2soKCkpCiAgICB9CgogICAgLy8vIE11dGVzIG9yIHVubXV0ZXMgZXZlcnkgc2Vzc2lvbiBvZiB0aGUgcHJvZ3JhbSBga2V5YC4KICAgIHB1YiBmbiBzZXRfYXBwX211dGUoJnNlbGYsIGtleTogJnN0ciwgb246IGJvb2wpIC0+IFJlc3VsdDwoKT4gewogICAgICAgIGZvciAocywgdm9sKSBpbiBzZWxmLnNlc3Npb25zKCkgewogICAgICAgICAgICBpZiBzLmtleS5lcV9pZ25vcmVfYXNjaWlfY2FzZShrZXkpIHsKICAgICAgICAgICAgICAgIHVuc2FmZSB7IHZvbC5TZXRNdXRlKG9uLCBzdGQ6OnB0cjo6bnVsbCgpKT8gfTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBPaygoKSkKICAgIH0KCiAgICAvLy8gVGhlIGRlZmF1bHQgc3BlYWtlcnMnIGxpdmUgYXBwIHNlc3Npb25zLCB3aXRob3V0IFdpbmRvd3MnIG93biBzb3VuZHMuCiAgICBmbiBzZXNzaW9ucygmc2VsZikgLT4gVmVjPChTZXNzaW9uLCBJU2ltcGxlQXVkaW9Wb2x1bWUpPiB7CiAgICAgICAgbGV0IHJlYWQgPSB8fCAtPiBSZXN1bHQ8VmVjPChTZXNzaW9uLCBJU2ltcGxlQXVkaW9Wb2x1bWUpPj4gewogICAgICAgICAgICBsZXQgZGV2aWNlID0gdW5zYWZlIHsgc2VsZi5lbnVtZXJhdG9yLkdldERlZmF1bHRBdWRpb0VuZHBvaW50KGVSZW5kZXIsIGVDb25zb2xlKT8gfTsKICAgICAgICAgICAgbGV0IG1hbmFnZXI6IElBdWRpb1Nlc3Npb25NYW5hZ2VyMiA9IHVuc2FmZSB7IGRldmljZS5BY3RpdmF0ZShDTFNDVFhfQUxMLCBOb25lKT8gfTsKICAgICAgICAgICAgbGV0IGxpc3QgPSB1bnNhZmUgeyBtYW5hZ2VyLkdldFNlc3Npb25FbnVtZXJhdG9yKCk/IH07CiAgICAgICAgICAgIGxldCBuID0gdW5zYWZlIHsgbGlzdC5HZXRDb3VudCgpPyB9OwogICAgICAgICAgICBPaygoMC4ubikuZmlsdGVyX21hcCh8aXwgc2Vzc2lvbih1bnNhZmUgeyBsaXN0LkdldFNlc3Npb24oaSkgfS5vaygpPy5jYXN0KCkub2soKT8pKS5jb2xsZWN0KCkpCiAgICAgICAgfTsKICAgICAgICByZWFkKCkudW53cmFwX29yX2RlZmF1bHQoKQogICAgfQoKICAgIHB1YiBmbiBsaXN0X291dHB1dHMoJnNlbGYpIC0+IFZlYzxPdXRwdXQ+IHsKICAgICAgICBsZXQgZGVmYXVsdCA9IHVuc2FmZSB7IHNlbGYuZW51bWVyYXRvci5HZXREZWZhdWx0QXVkaW9FbmRwb2ludChlUmVuZGVyLCBlQ29uc29sZSkgfS5vaygpLmFuZF90aGVuKHxkfCBkZXZpY2VfaWQoJmQpKTsKICAgICAgICBsZXQgT2soYWxsKSA9ICh1bnNhZmUgeyBzZWxmLmVudW1lcmF0b3IuRW51bUF1ZGlvRW5kcG9pbnRzKGVSZW5kZXIsIERFVklDRV9TVEFURV9BQ1RJVkUpIH0pIGVsc2UgeyByZXR1cm4gVmVjOjpuZXcoKSB9OwogICAgICAgIGxldCBuID0gdW5zYWZlIHsgYWxsLkdldENvdW50KCkgfS51bndyYXBfb3IoMCk7CiAgICAgICAgKDAuLm4pCiAgICAgICAgICAgIC5maWx0ZXJfbWFwKHxpfCB7CiAgICAgICAgICAgICAgICBsZXQgZCA9IHVuc2FmZSB7IGFsbC5JdGVtKGkpIH0ub2soKT87CiAgICAgICAgICAgICAgICBsZXQgaWQgPSBkZXZpY2VfaWQoJmQpPzsKICAgICAgICAgICAgICAgIGxldCBuYW1lID0gZnJpZW5kbHlfbmFtZSgmZCkudW53cmFwX29yX2Vsc2UofHwgdHIoIlNwZWFrZXJzIikuaW50bygpKTsKICAgICAgICAgICAgICAgIFNvbWUoT3V0cHV0IHsgZGVmYXVsdDogZGVmYXVsdC5hc19kZXJlZigpID09IFNvbWUoaWQuYXNfc3RyKCkpLCBpZCwgbmFtZSB9KQogICAgICAgICAgICB9KQogICAgICAgICAgICAuY29sbGVjdCgpCiAgICB9Cn0KCi8vLyBBIHNlc3Npb24gd2l0aCBpdHMgcHJvZ3JhbSBhbmQgbGV2ZWw7IE5vbmUgZm9yIFdpbmRvd3MnIG93biBzb3VuZHMsIGEKLy8vIHNlc3Npb24gdGhhdCBoYXMgZW5kZWQsIG9yIG9uZSB3aG9zZSBwcm9ncmFtIGNhbid0IGJlIHJlYWQuCmZuIHNlc3Npb24oYzogSUF1ZGlvU2Vzc2lvbkNvbnRyb2wyKSAtPiBPcHRpb248KFNlc3Npb24sIElTaW1wbGVBdWRpb1ZvbHVtZSk+IHsKICAgIHVuc2FmZSB7CiAgICAgICAgaWYgYy5Jc1N5c3RlbVNvdW5kc1Nlc3Npb24oKSA9PSBTX09LIHx8IGMuR2V0U3RhdGUoKS5vaygpPyA9PSBBdWRpb1Nlc3Npb25TdGF0ZUV4cGlyZWQgewogICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICB9CiAgICAgICAgbGV0IGtleSA9IGNyYXRlOjp0YXNrbWdyOjpzeXM6OmV4ZV9wYXRoKGMuR2V0UHJvY2Vzc0lkKCkub2soKT8pPzsKICAgICAgICBsZXQgbmFtZSA9IGNyYXRlOjp0YXNrbWdyOjpzeXM6OmZpbGVfZGVzY3JpcHRpb24oJmtleSkKICAgICAgICAgICAgLmZpbHRlcih8ZHwgIWQudHJpbSgpLmlzX2VtcHR5KCkpCiAgICAgICAgICAgIC51bndyYXBfb3JfZWxzZSh8fCBzdGQ6OnBhdGg6OlBhdGg6Om5ldygma2V5KS5maWxlX3N0ZW0oKS5tYXBfb3JfZWxzZSh8fCBrZXkuY2xvbmUoKSwgfHN8IHMudG9fc3RyaW5nX2xvc3N5KCkuaW50b19vd25lZCgpKSk7CiAgICAgICAgbGV0IHZvbDogSVNpbXBsZUF1ZGlvVm9sdW1lID0gYy5jYXN0KCkub2soKT87CiAgICAgICAgbGV0IGxldmVsID0gdm9sLkdldE1hc3RlclZvbHVtZSgpLm9rKCk/OwogICAgICAgIGxldCBtdXRlZCA9IHZvbC5HZXRNdXRlKCkub2soKT8uYXNfYm9vbCgpOwogICAgICAgIFNvbWUoKFNlc3Npb24geyBrZXksIG5hbWUsIGxldmVsLCBtdXRlZCB9LCB2b2wpKQogICAgfQp9CgpmbiBkZXZpY2VfaWQoZDogJklNTURldmljZSkgLT4gT3B0aW9uPFN0cmluZz4gewogICAgdW5zYWZlIHsKICAgICAgICBsZXQgcCA9IGQuR2V0SWQoKS5vaygpPzsKICAgICAgICBsZXQgcyA9IHAudG9fc3RyaW5nKCkub2soKTsKICAgICAgICBDb1Rhc2tNZW1GcmVlKFNvbWUocC4wIGFzIF8pKTsKICAgICAgICBzCiAgICB9Cn0KCmZuIGZyaWVuZGx5X25hbWUoZDogJklNTURldmljZSkgLT4gT3B0aW9uPFN0cmluZz4gewogICAgdW5zYWZlIHsKICAgICAgICBsZXQgc3RvcmUgPSBkLk9wZW5Qcm9wZXJ0eVN0b3JlKFNUR01fUkVBRCkub2soKT87CiAgICAgICAgbGV0IHYgPSBzdG9yZS5HZXRWYWx1ZSgmUEtFWV9EZXZpY2VfRnJpZW5kbHlOYW1lKS5vaygpPzsKICAgICAgICBTb21lKHYudG9fc3RyaW5nKCkpLmZpbHRlcih8c3wgIXMuaXNfZW1wdHkoKSkKICAgIH0KfQoKLy8vIE1ha2VzIGBpZGAgdGhlIGRlZmF1bHQgb3V0cHV0IGZvciBldmVyeSByb2xlLiBXaW5kb3dzIGhhcyBubyBwdWJsaWMgQVBJCi8vLyBmb3IgdGhpczsgdGhlIHBvbGljeS1jb25maWcgQ09NIG9iamVjdCBXaW5kb3dzJyBvd24gc291bmQgc2V0dGluZ3MgdXNlCi8vLyBkb2VzIGl0LCBhbmQgbWF5IGJlIG1pc3Npbmcgb24gc29tZSBidWlsZHMuCnB1YiBmbiBzZXRfZGVmYXVsdF9vdXRwdXQoaWQ6ICZzdHIpIC0+IFN1cHBvcnQ8KCk+IHsKICAgIGxldCB3aWRlOiBWZWM8dTE2PiA9IGlkLmVuY29kZV91dGYxNigpLmNoYWluKFswXSkuY29sbGVjdCgpOwogICAgZ3VhcmQofHwgcG9saWN5OjpzZXRfZGVmYXVsdChQQ1dTVFIod2lkZS5hc19wdHIoKSkpKQp9CgojW2FsbG93KG5vbl9zbmFrZV9jYXNlKV0KbW9kIHBvbGljeSB7CiAgICB1c2Ugd2luZG93czo6V2luMzI6Ok1lZGlhOjpBdWRpbzo6e0VSb2xlLCBlQ29tbXVuaWNhdGlvbnMsIGVDb25zb2xlLCBlTXVsdGltZWRpYX07CiAgICB1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjp7Q0xTQ1RYX0FMTCwgQ29DcmVhdGVJbnN0YW5jZX07CiAgICB1c2Ugd2luZG93czo6Y29yZTo6e0dVSUQsIEhSRVNVTFQsIElVbmtub3duLCBQQ1dTVFIsIFJlc3VsdCwgaW50ZXJmYWNlfTsKCiAgICBjb25zdCBDTFNJRF9QT0xJQ1lfQ09ORklHOiBHVUlEID0gR1VJRDo6ZnJvbV91MTI4KDB4ODcwYWY5OWNfMTcxZF80ZjllX2FmMGRfZTYzZGY0MGMyYmM5KTsKCiAgICAvLy8gYGlkYCAoYSBOVUwtdGVybWluYXRlZCBlbmRwb2ludCBpZCkgYmVjb21lcyB0aGUgZGVmYXVsdCBmb3IgZXZlcnkgcm9sZS4KICAgIHB1YiBmbiBzZXRfZGVmYXVsdChpZDogUENXU1RSKSAtPiBSZXN1bHQ8KCk+IHsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgcGM6IElQb2xpY3lDb25maWcgPSBDb0NyZWF0ZUluc3RhbmNlKCZDTFNJRF9QT0xJQ1lfQ09ORklHLCBOb25lLCBDTFNDVFhfQUxMKT87CiAgICAgICAgICAgIGZvciByb2xlIGluIFtlQ29uc29sZSwgZU11bHRpbWVkaWEsIGVDb21tdW5pY2F0aW9uc10gewogICAgICAgICAgICAgICAgcGMuU2V0RGVmYXVsdEVuZHBvaW50KGlkLCByb2xlKS5vaygpPzsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBPaygoKSkKICAgIH0KCiAgICAvLy8gVW5kb2N1bWVudGVkOyBvbmx5IGBTZXREZWZhdWx0RW5kcG9pbnRgIGlzIGNhbGxlZC4gVGhlIGVhcmxpZXIgc2xvdHMKICAgIC8vLyBrZWVwIHRoZSB2dGFibGUgbGF5b3V0IGFuZCBhcmUgbmV2ZXIgdXNlZC4KICAgICNbaW50ZXJmYWNlKCJmODY3OWY1MC04NTBhLTQxY2YtOWM3Mi00MzBmMjkwMjkwYzgiKV0KICAgIHVuc2FmZSB0cmFpdCBJUG9saWN5Q29uZmlnOiBJVW5rbm93biB7CiAgICAgICAgZm4gR2V0TWl4Rm9ybWF0KCZzZWxmKSAtPiBIUkVTVUxUOwogICAgICAgIGZuIEdldERldmljZUZvcm1hdCgmc2VsZikgLT4gSFJFU1VMVDsKICAgICAgICBmbiBSZXNldERldmljZUZvcm1hdCgmc2VsZikgLT4gSFJFU1VMVDsKICAgICAgICBmbiBTZXREZXZpY2VGb3JtYXQoJnNlbGYpIC0+IEhSRVNVTFQ7CiAgICAgICAgZm4gR2V0UHJvY2Vzc2luZ1BlcmlvZCgmc2VsZikgLT4gSFJFU1VMVDsKICAgICAgICBmbiBTZXRQcm9jZXNzaW5nUGVyaW9kKCZzZWxmKSAtPiBIUkVTVUxUOwogICAgICAgIGZuIEdldFNoYXJlTW9kZSgmc2VsZikgLT4gSFJFU1VMVDsKICAgICAgICBmbiBTZXRTaGFyZU1vZGUoJnNlbGYpIC0+IEhSRVNVTFQ7CiAgICAgICAgZm4gR2V0UHJvcGVydHlWYWx1ZSgmc2VsZikgLT4gSFJFU1VMVDsKICAgICAgICBmbiBTZXRQcm9wZXJ0eVZhbHVlKCZzZWxmKSAtPiBIUkVTVUxUOwogICAgICAgIGZuIFNldERlZmF1bHRFbmRwb2ludCgmc2VsZiwgaWQ6IFBDV1NUUiwgcm9sZTogRVJvbGUpIC0+IEhSRVNVTFQ7CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIHNlc3Npb24oa2V5OiAmc3RyLCBuYW1lOiAmc3RyLCBsZXZlbDogZjMyKSAtPiBTZXNzaW9uIHsKICAgICAgICBTZXNzaW9uIHsga2V5OiBrZXkuaW50bygpLCBuYW1lOiBuYW1lLmludG8oKSwgbGV2ZWwsIG11dGVkOiBmYWxzZSB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYW5fYXBwc19zZXNzaW9uc19zaGFyZV9vbmVfcm93X2FuZF9yb3dzX2dvX2J5X25hbWUoKSB7CiAgICAgICAgbGV0IHJvd3MgPSBhcHBfcm93cyh2ZWMhW3Nlc3Npb24oImM6XFxiLmV4ZSIsICJCZXRhIiwgMC41KSwgc2Vzc2lvbigiYzpcXGEuZXhlIiwgIkFscGhhIiwgMC4yKSwgc2Vzc2lvbigiQzpcXEIuRVhFIiwgIkJldGEiLCAwLjkpXSk7CiAgICAgICAgbGV0IGdvdDogVmVjPCgmc3RyLCBmMzIpPiA9IHJvd3MuaXRlcigpLm1hcCh8cnwgKHIubmFtZS5hc19zdHIoKSwgci5sZXZlbCkpLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnRfZXEhKGdvdCwgWygiQWxwaGEiLCAwLjIpLCAoIkJldGEiLCAwLjkpXSwgInRoZSBsb3VkZXN0IHNlc3Npb24gc3RhbmRzIGZvciB0aGUgYXBwIik7CiAgICAgICAgYXNzZXJ0X2VxIShyb3dzWzFdLmtleSwgImM6XFxiLmV4ZSIpOwogICAgfQoKICAgIC8vLyBMaXZlIGNoZWNrIG9uIHRoaXMgUEMgKHJ1biB3aXRoIC0taWdub3JlZCk6IGEgY291bnQgb25seSwgbmV2ZXIgbmFtZXMuCiAgICAjW3Rlc3RdCiAgICAjW2lnbm9yZV0KICAgIGZuIGxpdmVfYXBwc19wbGF5aW5nX3NvdW5kX2FyZV9yZWFkKCkgewogICAgICAgIHVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OntDT0lOSVRfTVVMVElUSFJFQURFRCwgQ29Jbml0aWFsaXplRXh9OwogICAgICAgIGxldCBfID0gdW5zYWZlIHsgQ29Jbml0aWFsaXplRXgoTm9uZSwgQ09JTklUX01VTFRJVEhSRUFERUQpIH07CiAgICAgICAgbGV0IGFwcHMgPSBBdWRpbzo6bmV3KCkuZXhwZWN0KCJhdWRpbyIpLmFwcHMoKTsKICAgICAgICBsZXQgbmFtZWQgPSBhcHBzLml0ZXIoKS5maWx0ZXIofGF8ICFhLm5hbWUuaXNfZW1wdHkoKSkuY291bnQoKTsKICAgICAgICBwcmludGxuISgiYXBwcyB3aXRoIHNvdW5kIHNlc3Npb25zOiB7fSwgbmFtZWQ6IHtuYW1lZH0iLCBhcHBzLmxlbigpKTsKICAgICAgICBhc3NlcnRfZXEhKG5hbWVkLCBhcHBzLmxlbigpKTsKICAgIH0KfQoKLy8vIFRoZSBtdXRlIGEgdm9sdW1lIGxldmVsIGB2YCBhc2tzIGZvciwgaWYgaXQgaXNuJ3Qgc28gYWxyZWFkeTogMCUgbXV0ZXMsCi8vLyBhcyBXaW5kb3dzJyBvd24gc2xpZGVyIGRvZXMsIHNpbmNlIGEgbGV2ZWwgb2YgMCBhbG9uZSBzdGlsbCBsZXRzIGEgZmFpbnQKLy8vIHNvdW5kIHRocm91Z2ggb24gc29tZSBkZXZpY2VzICgjODMpOyBhbnkgbGV2ZWwgYWJvdmUgdW5tdXRlcy4KZm4gbXV0ZV9mb3JfbGV2ZWwodjogZjMyLCBtdXRlZDogYm9vbCkgLT4gT3B0aW9uPGJvb2w+IHsKICAgIGxldCBzaWxlbnQgPSB2IDw9IDAuMDsKICAgIChzaWxlbnQgIT0gbXV0ZWQpLnRoZW5fc29tZShzaWxlbnQpCn0KCiNbY2ZnKHRlc3QpXQptb2QgbGV2ZWxfdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9zbGlkZXJfYXRfemVyb19tdXRlc19hbmRfYWJvdmVfemVyb191bm11dGVzKCkgewogICAgICAgIC8vICM4MzogYXQgMCUgV2luZG93cyBzdGlsbCBsZXRzIGEgZmFpbnQgc291bmQgdGhyb3VnaCB1bmxlc3MgbXV0ZWQuCiAgICAgICAgYXNzZXJ0X2VxIShtdXRlX2Zvcl9sZXZlbCgwLjAsIGZhbHNlKSwgU29tZSh0cnVlKSk7CiAgICAgICAgYXNzZXJ0X2VxIShtdXRlX2Zvcl9sZXZlbCgwLjAsIHRydWUpLCBOb25lLCAiYWxyZWFkeSBtdXRlZCIpOwogICAgICAgIGFzc2VydF9lcSEobXV0ZV9mb3JfbGV2ZWwoMC4zLCB0cnVlKSwgU29tZShmYWxzZSkpOwogICAgICAgIGFzc2VydF9lcSEobXV0ZV9mb3JfbGV2ZWwoMC4zLCBmYWxzZSksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEobXV0ZV9mb3JfbGV2ZWwoLTAuMSwgZmFsc2UpLCBTb21lKHRydWUpLCAiY2xhbXBlZCB0byAwIik7CiAgICB9Cn0K
+//! Speaker volume, output device and microphone mute (Core Audio).
+
+use windows::Win32::Devices::FunctionDiscovery::PKEY_Device_FriendlyName;
+use windows::Win32::Media::Audio::Endpoints::IAudioEndpointVolume;
+use windows::Win32::Foundation::S_OK;
+use windows::Win32::Media::Audio::{
+    AudioSessionStateExpired, DEVICE_STATE_ACTIVE, EDataFlow, IAudioSessionControl2, IAudioSessionManager2, IMMDevice,
+    IMMDeviceEnumerator, ISimpleAudioVolume, MMDeviceEnumerator, eCapture, eConsole, eRender,
+};
+use windows::Win32::System::Com::{CLSCTX_ALL, CoCreateInstance, CoTaskMemFree, STGM_READ};
+use windows::core::{Interface, PCWSTR, Result};
+
+use crate::i18n::tr;
+use crate::support::{Support, guard};
+
+/// An output device: endpoint id, friendly name, whether it is the default.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Output {
+    pub id: String,
+    pub name: String,
+    pub default: bool,
+}
+
+/// An app playing through the speakers: its program (`key`), the name
+/// shown, and its own level.
+#[derive(Clone, Debug, PartialEq)]
+pub struct AppVolume {
+    pub key: String,
+    pub name: String,
+    pub level: f32,
+    pub muted: bool,
+}
+
+/// One audio session; an app can have several.
+struct Session {
+    key: String,
+    name: String,
+    level: f32,
+    muted: bool,
+}
+
+/// One row per program, its sessions together (the loudest stands for it),
+/// in name order so rows keep their places between reads.
+fn app_rows(sessions: Vec<Session>) -> Vec<AppVolume> {
+    let mut rows: Vec<AppVolume> = Vec::new();
+    for s in sessions {
+        match rows.iter_mut().find(|r| r.key.eq_ignore_ascii_case(&s.key)) {
+            Some(r) if s.level > r.level => (r.level, r.muted) = (s.level, s.muted),
+            Some(_) => {}
+            None => rows.push(AppVolume { key: s.key, name: s.name, level: s.level, muted: s.muted }),
+        }
+    }
+    rows.sort_by_key(|r| r.name.to_lowercase());
+    rows
+}
+
+pub struct Audio {
+    enumerator: IMMDeviceEnumerator,
+}
+
+impl Audio {
+    pub fn new() -> Result<Audio> {
+        let enumerator = unsafe { CoCreateInstance(&MMDeviceEnumerator, None, CLSCTX_ALL)? };
+        Ok(Audio { enumerator })
+    }
+
+    fn endpoint(&self, flow: EDataFlow) -> Result<IAudioEndpointVolume> {
+        unsafe { self.enumerator.GetDefaultAudioEndpoint(flow, eConsole)?.Activate(CLSCTX_ALL, None) }
+    }
+
+    /// Speaker level (0..=1) and mute, or None without an output device.
+    pub fn volume(&self) -> Option<(f32, bool)> {
+        let e = self.endpoint(eRender).ok()?;
+        unsafe { Some((e.GetMasterVolumeLevelScalar().ok()?, e.GetMute().ok()?.as_bool())) }
+    }
+
+    pub fn set_volume(&self, v: f32) -> Result<()> {
+        let e = self.endpoint(eRender)?;
+        unsafe {
+            e.SetMasterVolumeLevelScalar(v.clamp(0.0, 1.0), std::ptr::null())?;
+            if let Some(mute) = mute_for_level(v, e.GetMute()?.as_bool()) {
+                e.SetMute(mute, std::ptr::null())?;
+            }
+        }
+        Ok(())
+    }
+
+    pub fn set_speaker_mute(&self, on: bool) -> Result<()> {
+        unsafe { self.endpoint(eRender)?.SetMute(on, std::ptr::null()) }
+    }
+
+    pub fn mic_muted(&self) -> Option<bool> {
+        let e = self.endpoint(eCapture).ok()?;
+        unsafe { e.GetMute().ok().map(|b| b.as_bool()) }
+    }
+
+    pub fn set_mic_mute(&self, on: bool) -> Result<()> {
+        unsafe { self.endpoint(eCapture)?.SetMute(on, std::ptr::null()) }
+    }
+
+    /// The apps playing through the default speakers, each with its level.
+    pub fn apps(&self) -> Vec<AppVolume> {
+        app_rows(self.sessions().into_iter().map(|(s, _)| s).collect())
+    }
+
+    /// Sets every session of the program `key` to `v` (0..=1).
+    pub fn set_app_volume(&self, key: &str, v: f32) -> Result<()> {
+        for (s, vol) in self.sessions() {
+            if s.key.eq_ignore_ascii_case(key) {
+                unsafe {
+                    vol.SetMasterVolume(v.clamp(0.0, 1.0), std::ptr::null())?;
+                    if v > 0.0 && s.muted {
+                        vol.SetMute(false, std::ptr::null())?;
+                    }
+                }
+            }
+        }
+        Ok(())
+    }
+
+    /// Mutes or unmutes every session of the program `key`.
+    pub fn set_app_mute(&self, key: &str, on: bool) -> Result<()> {
+        for (s, vol) in self.sessions() {
+            if s.key.eq_ignore_ascii_case(key) {
+                unsafe { vol.SetMute(on, std::ptr::null())? };
+            }
+        }
+        Ok(())
+    }
+
+    /// The default speakers' live app sessions, without Windows' own sounds.
+    fn sessions(&self) -> Vec<(Session, ISimpleAudioVolume)> {
+        let read = || -> Result<Vec<(Session, ISimpleAudioVolume)>> {
+            let device = unsafe { self.enumerator.GetDefaultAudioEndpoint(eRender, eConsole)? };
+            let manager: IAudioSessionManager2 = unsafe { device.Activate(CLSCTX_ALL, None)? };
+            let list = unsafe { manager.GetSessionEnumerator()? };
+            let n = unsafe { list.GetCount()? };
+            Ok((0..n).filter_map(|i| session(unsafe { list.GetSession(i) }.ok()?.cast().ok()?)).collect())
+        };
+        read().unwrap_or_default()
+    }
+
+    pub fn list_outputs(&self) -> Vec<Output> {
+        let default = unsafe { self.enumerator.GetDefaultAudioEndpoint(eRender, eConsole) }.ok().and_then(|d| device_id(&d));
+        let Ok(all) = (unsafe { self.enumerator.EnumAudioEndpoints(eRender, DEVICE_STATE_ACTIVE) }) else { return Vec::new() };
+        let n = unsafe { all.GetCount() }.unwrap_or(0);
+        (0..n)
+            .filter_map(|i| {
+                let d = unsafe { all.Item(i) }.ok()?;
+                let id = device_id(&d)?;
+                let name = friendly_name(&d).unwrap_or_else(|| tr("Speakers").into());
+                Some(Output { default: default.as_deref() == Some(id.as_str()), id, name })
+            })
+            .collect()
+    }
+}
+
+/// A session with its program and level; None for Windows' own sounds, a
+/// session that has ended, or one whose program can't be read.
+fn session(c: IAudioSessionControl2) -> Option<(Session, ISimpleAudioVolume)> {
+    unsafe {
+        if c.IsSystemSoundsSession() == S_OK || c.GetState().ok()? == AudioSessionStateExpired {
+            return None;
+        }
+        let key = crate::taskmgr::sys::exe_path(c.GetProcessId().ok()?)?;
+        let name = crate::taskmgr::sys::file_description(&key)
+            .filter(|d| !d.trim().is_empty())
+            .unwrap_or_else(|| std::path::Path::new(&key).file_stem().map_or_else(|| key.clone(), |s| s.to_string_lossy().into_owned()));
+        let vol: ISimpleAudioVolume = c.cast().ok()?;
+        let level = vol.GetMasterVolume().ok()?;
+        let muted = vol.GetMute().ok()?.as_bool();
+        Some((Session { key, name, level, muted }, vol))
+    }
+}
+
+fn device_id(d: &IMMDevice) -> Option<String> {
+    unsafe {
+        let p = d.GetId().ok()?;
+        let s = p.to_string().ok();
+        CoTaskMemFree(Some(p.0 as _));
+        s
+    }
+}
+
+fn friendly_name(d: &IMMDevice) -> Option<String> {
+    unsafe {
+        let store = d.OpenPropertyStore(STGM_READ).ok()?;
+        let v = store.GetValue(&PKEY_Device_FriendlyName).ok()?;
+        Some(v.to_string()).filter(|s| !s.is_empty())
+    }
+}
+
+/// Makes `id` the default output for every role. Windows has no public API
+/// for this; the policy-config COM object Windows' own sound settings use
+/// does it, and may be missing on some builds.
+pub fn set_default_output(id: &str) -> Support<()> {
+    let wide: Vec<u16> = id.encode_utf16().chain([0]).collect();
+    guard(|| policy::set_default(PCWSTR(wide.as_ptr())))
+}
+
+#[allow(non_snake_case)]
+mod policy {
+    use windows::Win32::Media::Audio::{ERole, eCommunications, eConsole, eMultimedia};
+    use windows::Win32::System::Com::{CLSCTX_ALL, CoCreateInstance};
+    use windows::core::{GUID, HRESULT, IUnknown, PCWSTR, Result, interface};
+
+    const CLSID_POLICY_CONFIG: GUID = GUID::from_u128(0x870af99c_171d_4f9e_af0d_e63df40c2bc9);
+
+    /// `id` (a NUL-terminated endpoint id) becomes the default for every role.
+    pub fn set_default(id: PCWSTR) -> Result<()> {
+        unsafe {
+            let pc: IPolicyConfig = CoCreateInstance(&CLSID_POLICY_CONFIG, None, CLSCTX_ALL)?;
+            for role in [eConsole, eMultimedia, eCommunications] {
+                pc.SetDefaultEndpoint(id, role).ok()?;
+            }
+        }
+        Ok(())
+    }
+
+    /// Undocumented; only `SetDefaultEndpoint` is called. The earlier slots
+    /// keep the vtable layout and are never used.
+    #[interface("f8679f50-850a-41cf-9c72-430f290290c8")]
+    unsafe trait IPolicyConfig: IUnknown {
+        fn GetMixFormat(&self) -> HRESULT;
+        fn GetDeviceFormat(&self) -> HRESULT;
+        fn ResetDeviceFormat(&self) -> HRESULT;
+        fn SetDeviceFormat(&self) -> HRESULT;
+        fn GetProcessingPeriod(&self) -> HRESULT;
+        fn SetProcessingPeriod(&self) -> HRESULT;
+        fn GetShareMode(&self) -> HRESULT;
+        fn SetShareMode(&self) -> HRESULT;
+        fn GetPropertyValue(&self) -> HRESULT;
+        fn SetPropertyValue(&self) -> HRESULT;
+        fn SetDefaultEndpoint(&self, id: PCWSTR, role: ERole) -> HRESULT;
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn session(key: &str, name: &str, level: f32) -> Session {
+        Session { key: key.into(), name: name.into(), level, muted: false }
+    }
+
+    #[test]
+    fn an_apps_sessions_share_one_row_and_rows_go_by_name() {
+        let rows = app_rows(vec![session("c:\\b.exe", "Beta", 0.5), session("c:\\a.exe", "Alpha", 0.2), session("C:\\B.EXE", "Beta", 0.9)]);
+        let got: Vec<(&str, f32)> = rows.iter().map(|r| (r.name.as_str(), r.level)).collect();
+        assert_eq!(got, [("Alpha", 0.2), ("Beta", 0.9)], "the loudest session stands for the app");
+        assert_eq!(rows[1].key, "c:\\b.exe");
+    }
+
+    /// Live check on this PC (run with --ignored): a count only, never names.
+    #[test]
+    #[ignore]
+    fn live_apps_playing_sound_are_read() {
+        use windows::Win32::System::Com::{COINIT_MULTITHREADED, CoInitializeEx};
+        let _ = unsafe { CoInitializeEx(None, COINIT_MULTITHREADED) };
+        let apps = Audio::new().expect("audio").apps();
+        let named = apps.iter().filter(|a| !a.name.is_empty()).count();
+        println!("apps with sound sessions: {}, named: {named}", apps.len());
+        assert_eq!(named, apps.len());
+    }
+}
+
+/// The mute a volume level `v` asks for, if it isn't so already: 0% mutes,
+/// as Windows' own slider does, since a level of 0 alone still lets a faint
+/// sound through on some devices (#83); any level above unmutes.
+fn mute_for_level(v: f32, muted: bool) -> Option<bool> {
+    let silent = v <= 0.0;
+    (silent != muted).then_some(silent)
+}
+
+#[cfg(test)]
+mod level_tests {
+    use super::*;
+
+    #[test]
+    fn the_slider_at_zero_mutes_and_above_zero_unmutes() {
+        // #83: at 0% Windows still lets a faint sound through unless muted.
+        assert_eq!(mute_for_level(0.0, false), Some(true));
+        assert_eq!(mute_for_level(0.0, true), None, "already muted");
+        assert_eq!(mute_for_level(0.3, true), Some(false));
+        assert_eq!(mute_for_level(0.3, false), None);
+        assert_eq!(mute_for_level(-0.1, false), Some(true), "clamped to 0");
+    }
+}

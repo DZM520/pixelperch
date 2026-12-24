@@ -1,1 +1,124 @@
-Ly8hIFRoZSBBY2Nlc3NpYmlsaXR5IHBhZ2U6IHRoZSBzYW1lIHN3aXRjaGVzIGFzIFdpbmRvd3MnIHF1aWNrIHNldHRpbmdzCi8vISBhY2Nlc3NpYmlsaXR5IGxpc3QuCgp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6UmVnaXN0cnk6OntIS0VZX0NVUlJFTlRfVVNFUiwgUlJGX1JUX1JFR19EV09SRCwgUmVnR2V0VmFsdWVXfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6QWNjZXNzaWJpbGl0eTo6e1NLRl9TVElDS1lLRVlTT04sIFNUSUNLWUtFWVN9Owp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjp7CiAgICBTUElfR0VUU1RJQ0tZS0VZUywgU1BJX1NFVFNUSUNLWUtFWVMsIFNQSUZfU0VORENIQU5HRSwgU1BJRl9VUERBVEVJTklGSUxFLCBTeXN0ZW1QYXJhbWV0ZXJzSW5mb1csCn07CnVzZSB3aW5kb3dzOjpjb3JlOjp7UENXU1RSLCB3fTsKCnVzZSBzdXBlcjo6cmVnaXN0cnk7CnVzZSBzdXBlcjo6c3lzdGVtOjp7c2VsZiwgVktfTFdJTn07CnVzZSBjcmF0ZTo6dGFza21ncjo6c3lzOjpQcm9jUmVhZGVyOwoKI1tkZXJpdmUoQ2xvbmUsIENvcHksIERlYnVnLCBQYXJ0aWFsRXEpXQpwdWIgZW51bSBBY2Nlc3NJdGVtIHsKICAgIE1hZ25pZmllciwKICAgIENvbG9yRmlsdGVycywKICAgIE5hcnJhdG9yLAogICAgTW9ub0F1ZGlvLAogICAgTGl2ZUNhcHRpb25zLAogICAgU3RpY2t5S2V5cywKICAgIFZvaWNlQWNjZXNzLAp9CgovLy8gT24vb2ZmIGZvciBlYWNoIGl0ZW07IE5vbmUgd2hlbiB0aGlzIFBDIG9yIFdpbmRvd3MgYnVpbGQgbGFja3MgaXQuCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgRGVmYXVsdCwgUGFydGlhbEVxKV0KcHViIHN0cnVjdCBBY2Nlc3NTdGF0ZSB7CiAgICBwdWIgbWFnbmlmaWVyOiBPcHRpb248Ym9vbD4sCiAgICBwdWIgY29sb3JfZmlsdGVyczogT3B0aW9uPGJvb2w+LAogICAgcHViIG5hcnJhdG9yOiBPcHRpb248Ym9vbD4sCiAgICBwdWIgbW9ub19hdWRpbzogT3B0aW9uPGJvb2w+LAogICAgcHViIGxpdmVfY2FwdGlvbnM6IE9wdGlvbjxib29sPiwKICAgIHB1YiBzdGlja3lfa2V5czogT3B0aW9uPGJvb2w+LAogICAgcHViIHZvaWNlX2FjY2VzczogT3B0aW9uPGJvb2w+LAp9Cgpjb25zdCBWS19DT05UUk9MOiB1MTYgPSAweDExOwpjb25zdCBWS19SRVRVUk46IHUxNiA9IDB4MEQ7Ci8vLyBXaW5kb3dzJyBvd24gc2hvcnRjdXRzIGZvciB0aGVzZSB0d28gKG5hcnJhdG9yOiBXaW4rQ3RybCtFbnRlcikuCmNvbnN0IEtFWVNfTkFSUkFUT1I6ICZbdTE2XSA9ICZbVktfTFdJTiwgVktfQ09OVFJPTCwgVktfUkVUVVJOXTsKY29uc3QgS0VZU19DT0xPUl9GSUxURVJTOiAmW3UxNl0gPSAmW1ZLX0xXSU4sIFZLX0NPTlRST0wsIGInQycgYXMgdTE2XTsKY29uc3QgTUFHTklGWV9FWEU6ICZzdHIgPSAiTWFnbmlmeS5leGUiOwpjb25zdCBOQVJSQVRPUl9FWEU6ICZzdHIgPSAiTmFycmF0b3IuZXhlIjsKY29uc3QgVk9JQ0VfQUNDRVNTX0VYRTogJnN0ciA9ICJWb2ljZUFjY2Vzcy5leGUiOwpjb25zdCBDT0xPUl9LRVk6IFBDV1NUUiA9IHchKHIiU29mdHdhcmVcTWljcm9zb2Z0XENvbG9yRmlsdGVyaW5nIik7CmNvbnN0IE1PTk9fS0VZOiBQQ1dTVFIgPSB3IShyIlNvZnR3YXJlXE1pY3Jvc29mdFxNdWx0aW1lZGlhXEF1ZGlvIik7CmNvbnN0IE1PTk9fVkFMVUU6IFBDV1NUUiA9IHchKCJBY2Nlc3NpYmlsaXR5TW9ub01peFN0YXRlIik7CgovLy8gU3RpY2t5IGtleXMgZmxhZ3Mgd2l0aCB0aGUgb24gYml0IHNldCBvciBjbGVhcmVkLgpwdWIgZm4gc3RpY2t5X2ZsYWdzKGZsYWdzOiB1MzIsIG9uOiBib29sKSAtPiB1MzIgewogICAgaWYgb24geyBmbGFncyB8IFNLRl9TVElDS1lLRVlTT04uMCB9IGVsc2UgeyBmbGFncyAmICFTS0ZfU1RJQ0tZS0VZU09OLjAgfQp9CgpmbiByZWFkX2R3b3JkKGtleTogUENXU1RSLCB2YWx1ZTogUENXU1RSKSAtPiBPcHRpb248dTMyPiB7CiAgICBsZXQgbXV0IHYgPSAwdTMyOwogICAgbGV0IG11dCBsZW4gPSBzaXplX29mOjo8dTMyPigpIGFzIHUzMjsKICAgIGxldCByID0gdW5zYWZlIHsgUmVnR2V0VmFsdWVXKEhLRVlfQ1VSUkVOVF9VU0VSLCBrZXksIHZhbHVlLCBSUkZfUlRfUkVHX0RXT1JELCBOb25lLCBTb21lKCgmbXV0IHYgYXMgKm11dCB1MzIpLmNhc3QoKSksIFNvbWUoJm11dCBsZW4pKSB9OwogICAgci5pc19vaygpLnRoZW5fc29tZSh2KQp9CgpmbiBzdGlja3koKSAtPiBPcHRpb248U1RJQ0tZS0VZUz4gewogICAgbGV0IG11dCBzayA9IFNUSUNLWUtFWVMgeyBjYlNpemU6IHNpemVfb2Y6OjxTVElDS1lLRVlTPigpIGFzIHUzMiwgLi5EZWZhdWx0OjpkZWZhdWx0KCkgfTsKICAgIHVuc2FmZSB7IFN5c3RlbVBhcmFtZXRlcnNJbmZvVyhTUElfR0VUU1RJQ0tZS0VZUywgc2suY2JTaXplLCBTb21lKCgmbXV0IHNrIGFzICptdXQgU1RJQ0tZS0VZUykuY2FzdCgpKSwgRGVmYXVsdDo6ZGVmYXVsdCgpKSB9Lm9rKCk/OwogICAgU29tZShzaykKfQoKLy8vIEFuIGFwcCBpdGVtOiBvbiB3aGlsZSBpdHMgcHJvY2VzcyBydW5zOyBOb25lIHdoZW4gdGhlIGV4ZSBpc24ndCBpbnN0YWxsZWQuCmZuIGFwcChleGU6ICZzdHIsIHJ1bm5pbmc6ICZbU3RyaW5nXSkgLT4gT3B0aW9uPGJvb2w+IHsKICAgIGxldCBwYXRoID0gc3lzdGVtOjpzeXN0ZW0zMihleGUpPzsKICAgIHN0ZDo6cGF0aDo6UGF0aDo6bmV3KCZwYXRoKS5leGlzdHMoKS50aGVuKHx8IHJ1bm5pbmcuaXRlcigpLmFueSh8cnwgci5lcV9pZ25vcmVfYXNjaWlfY2FzZShleGUpKSkKfQoKcHViIGZuIHJlYWQocHJvY3M6ICZtdXQgUHJvY1JlYWRlcikgLT4gQWNjZXNzU3RhdGUgewogICAgbGV0IHJ1bm5pbmc6IFZlYzxTdHJpbmc+ID0gcHJvY3MucmVhZCgpLmludG9faXRlcigpLm1hcCh8cHwgcC5pbWFnZSkuY29sbGVjdCgpOwogICAgQWNjZXNzU3RhdGUgewogICAgICAgIG1hZ25pZmllcjogYXBwKE1BR05JRllfRVhFLCAmcnVubmluZyksCiAgICAgICAgY29sb3JfZmlsdGVyczogU29tZShyZWFkX2R3b3JkKENPTE9SX0tFWSwgdyEoIkFjdGl2ZSIpKSA9PSBTb21lKDEpKSwKICAgICAgICBuYXJyYXRvcjogYXBwKE5BUlJBVE9SX0VYRSwgJnJ1bm5pbmcpLAogICAgICAgIG1vbm9fYXVkaW86IFNvbWUocmVhZF9kd29yZChNT05PX0tFWSwgTU9OT19WQUxVRSkgPT0gU29tZSgxKSksCiAgICAgICAgbGl2ZV9jYXB0aW9uczogYXBwKCJMaXZlQ2FwdGlvbnMuZXhlIiwgJnJ1bm5pbmcpLAogICAgICAgIHN0aWNreV9rZXlzOiBzdGlja3koKS5tYXAofHN8IHMuZHdGbGFncy4wICYgU0tGX1NUSUNLWUtFWVNPTi4wICE9IDApLAogICAgICAgIHZvaWNlX2FjY2VzczogYXBwKFZPSUNFX0FDQ0VTU19FWEUsICZydW5uaW5nKSwKICAgIH0KfQoKcHViIGZuIHNldChpdGVtOiBBY2Nlc3NJdGVtLCBvbjogYm9vbCwgcHJvY3M6ICZtdXQgUHJvY1JlYWRlcikgLT4gUmVzdWx0PCgpLCBTdHJpbmc+IHsKICAgIG1hdGNoIGl0ZW0gewogICAgICAgIEFjY2Vzc0l0ZW06Ok1hZ25pZmllciA9PiBzeXN0ZW06OnNldF9hcHBfcnVubmluZyhNQUdOSUZZX0VYRSwgb24sIHByb2NzKSwKICAgICAgICBBY2Nlc3NJdGVtOjpWb2ljZUFjY2VzcyA9PiBzeXN0ZW06OnNldF9hcHBfcnVubmluZyhWT0lDRV9BQ0NFU1NfRVhFLCBvbiwgcHJvY3MpLAogICAgICAgIEFjY2Vzc0l0ZW06OkxpdmVDYXB0aW9ucyA9PiBzeXN0ZW06OnNldF9saXZlX2NhcHRpb25zKG9uLCBwcm9jcyksCiAgICAgICAgQWNjZXNzSXRlbTo6TmFycmF0b3IgPT4gc3lzdGVtOjpzZW5kX2tleXMoS0VZU19OQVJSQVRPUiksCiAgICAgICAgQWNjZXNzSXRlbTo6Q29sb3JGaWx0ZXJzID0+IHsKICAgICAgICAgICAgLy8gVGhlIHNob3J0Y3V0IG9ubHkgd29ya3Mgd2hlbiBpdCdzIGFsbG93ZWQgaW4gU2V0dGluZ3MuCiAgICAgICAgICAgIGlmIHJlYWRfZHdvcmQoQ09MT1JfS0VZLCB3ISgiSG90a2V5RW5hYmxlZCIpKSAhPSBTb21lKDEpIHsKICAgICAgICAgICAgICAgIHN5c3RlbTo6b3BlbigibXMtc2V0dGluZ3M6ZWFzZW9mYWNjZXNzLWNvbG9yZmlsdGVyIik7CiAgICAgICAgICAgICAgICByZXR1cm4gRXJyKGshKCJUdXJuIG9uIHRoZSBjb2xvciBmaWx0ZXIgc2hvcnRjdXQgaW4gU2V0dGluZ3Mgb25jZSIpLmludG8oKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc3lzdGVtOjpzZW5kX2tleXMoS0VZU19DT0xPUl9GSUxURVJTKTsKICAgICAgICB9CiAgICAgICAgQWNjZXNzSXRlbTo6TW9ub0F1ZGlvID0+IHJlZ2lzdHJ5Ojp3cml0ZV9udW1iZXIoTU9OT19LRVksIE1PTk9fVkFMVUUsIHUzMjo6ZnJvbShvbikpPywKICAgICAgICBBY2Nlc3NJdGVtOjpTdGlja3lLZXlzID0+IHsKICAgICAgICAgICAgbGV0IG11dCBzayA9IHN0aWNreSgpLm9rX29yX2Vsc2UofHwgayEoIlN0aWNreSBrZXlzIGFyZW4ndCBhdmFpbGFibGUiKS50b19zdHJpbmcoKSk/OwogICAgICAgICAgICBzay5kd0ZsYWdzID0gd2luZG93czo6V2luMzI6OlVJOjpBY2Nlc3NpYmlsaXR5OjpTVElDS1lLRVlTX0ZMQUdTKHN0aWNreV9mbGFncyhzay5kd0ZsYWdzLjAsIG9uKSk7CiAgICAgICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgICAgICBTeXN0ZW1QYXJhbWV0ZXJzSW5mb1coU1BJX1NFVFNUSUNLWUtFWVMsIHNrLmNiU2l6ZSwgU29tZSgoJm11dCBzayBhcyAqbXV0IFNUSUNLWUtFWVMpLmNhc3QoKSksIFNQSUZfVVBEQVRFSU5JRklMRSB8IFNQSUZfU0VORENIQU5HRSkKICAgICAgICAgICAgfQogICAgICAgICAgICAubWFwX2Vycih8ZXwgZS5tZXNzYWdlKCkudG9fc3RyaW5nKCkpPzsKICAgICAgICB9CiAgICB9CiAgICBPaygoKSkKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gc3RpY2t5X2tleXNfZmxhZ190dXJuc19vbl9hbmRfb2ZmX2xlYXZpbmdfb3RoZXJzKCkgewogICAgICAgIGxldCBvdGhlciA9IDB4MDAwNDsKICAgICAgICBhc3NlcnRfZXEhKHN0aWNreV9mbGFncyhvdGhlciwgdHJ1ZSksIG90aGVyIHwgU0tGX1NUSUNLWUtFWVNPTi4wKTsKICAgICAgICBhc3NlcnRfZXEhKHN0aWNreV9mbGFncyhvdGhlciB8IFNLRl9TVElDS1lLRVlTT04uMCwgZmFsc2UpLCBvdGhlcik7CiAgICB9Cn0K
+//! The Accessibility page: the same switches as Windows' quick settings
+//! accessibility list.
+
+use windows::Win32::System::Registry::{HKEY_CURRENT_USER, RRF_RT_REG_DWORD, RegGetValueW};
+use windows::Win32::UI::Accessibility::{SKF_STICKYKEYSON, STICKYKEYS};
+use windows::Win32::UI::WindowsAndMessaging::{
+    SPI_GETSTICKYKEYS, SPI_SETSTICKYKEYS, SPIF_SENDCHANGE, SPIF_UPDATEINIFILE, SystemParametersInfoW,
+};
+use windows::core::{PCWSTR, w};
+
+use super::registry;
+use super::system::{self, VK_LWIN};
+use crate::taskmgr::sys::ProcReader;
+
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum AccessItem {
+    Magnifier,
+    ColorFilters,
+    Narrator,
+    MonoAudio,
+    LiveCaptions,
+    StickyKeys,
+    VoiceAccess,
+}
+
+/// On/off for each item; None when this PC or Windows build lacks it.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct AccessState {
+    pub magnifier: Option<bool>,
+    pub color_filters: Option<bool>,
+    pub narrator: Option<bool>,
+    pub mono_audio: Option<bool>,
+    pub live_captions: Option<bool>,
+    pub sticky_keys: Option<bool>,
+    pub voice_access: Option<bool>,
+}
+
+const VK_CONTROL: u16 = 0x11;
+const VK_RETURN: u16 = 0x0D;
+/// Windows' own shortcuts for these two (narrator: Win+Ctrl+Enter).
+const KEYS_NARRATOR: &[u16] = &[VK_LWIN, VK_CONTROL, VK_RETURN];
+const KEYS_COLOR_FILTERS: &[u16] = &[VK_LWIN, VK_CONTROL, b'C' as u16];
+const MAGNIFY_EXE: &str = "Magnify.exe";
+const NARRATOR_EXE: &str = "Narrator.exe";
+const VOICE_ACCESS_EXE: &str = "VoiceAccess.exe";
+const COLOR_KEY: PCWSTR = w!(r"Software\Microsoft\ColorFiltering");
+const MONO_KEY: PCWSTR = w!(r"Software\Microsoft\Multimedia\Audio");
+const MONO_VALUE: PCWSTR = w!("AccessibilityMonoMixState");
+
+/// Sticky keys flags with the on bit set or cleared.
+pub fn sticky_flags(flags: u32, on: bool) -> u32 {
+    if on { flags | SKF_STICKYKEYSON.0 } else { flags & !SKF_STICKYKEYSON.0 }
+}
+
+fn read_dword(key: PCWSTR, value: PCWSTR) -> Option<u32> {
+    let mut v = 0u32;
+    let mut len = size_of::<u32>() as u32;
+    let r = unsafe { RegGetValueW(HKEY_CURRENT_USER, key, value, RRF_RT_REG_DWORD, None, Some((&mut v as *mut u32).cast()), Some(&mut len)) };
+    r.is_ok().then_some(v)
+}
+
+fn sticky() -> Option<STICKYKEYS> {
+    let mut sk = STICKYKEYS { cbSize: size_of::<STICKYKEYS>() as u32, ..Default::default() };
+    unsafe { SystemParametersInfoW(SPI_GETSTICKYKEYS, sk.cbSize, Some((&mut sk as *mut STICKYKEYS).cast()), Default::default()) }.ok()?;
+    Some(sk)
+}
+
+/// An app item: on while its process runs; None when the exe isn't installed.
+fn app(exe: &str, running: &[String]) -> Option<bool> {
+    let path = system::system32(exe)?;
+    std::path::Path::new(&path).exists().then(|| running.iter().any(|r| r.eq_ignore_ascii_case(exe)))
+}
+
+pub fn read(procs: &mut ProcReader) -> AccessState {
+    let running: Vec<String> = procs.read().into_iter().map(|p| p.image).collect();
+    AccessState {
+        magnifier: app(MAGNIFY_EXE, &running),
+        color_filters: Some(read_dword(COLOR_KEY, w!("Active")) == Some(1)),
+        narrator: app(NARRATOR_EXE, &running),
+        mono_audio: Some(read_dword(MONO_KEY, MONO_VALUE) == Some(1)),
+        live_captions: app("LiveCaptions.exe", &running),
+        sticky_keys: sticky().map(|s| s.dwFlags.0 & SKF_STICKYKEYSON.0 != 0),
+        voice_access: app(VOICE_ACCESS_EXE, &running),
+    }
+}
+
+pub fn set(item: AccessItem, on: bool, procs: &mut ProcReader) -> Result<(), String> {
+    match item {
+        AccessItem::Magnifier => system::set_app_running(MAGNIFY_EXE, on, procs),
+        AccessItem::VoiceAccess => system::set_app_running(VOICE_ACCESS_EXE, on, procs),
+        AccessItem::LiveCaptions => system::set_live_captions(on, procs),
+        AccessItem::Narrator => system::send_keys(KEYS_NARRATOR),
+        AccessItem::ColorFilters => {
+            // The shortcut only works when it's allowed in Settings.
+            if read_dword(COLOR_KEY, w!("HotkeyEnabled")) != Some(1) {
+                system::open("ms-settings:easeofaccess-colorfilter");
+                return Err(k!("Turn on the color filter shortcut in Settings once").into());
+            }
+            system::send_keys(KEYS_COLOR_FILTERS);
+        }
+        AccessItem::MonoAudio => registry::write_number(MONO_KEY, MONO_VALUE, u32::from(on))?,
+        AccessItem::StickyKeys => {
+            let mut sk = sticky().ok_or_else(|| k!("Sticky keys aren't available").to_string())?;
+            sk.dwFlags = windows::Win32::UI::Accessibility::STICKYKEYS_FLAGS(sticky_flags(sk.dwFlags.0, on));
+            unsafe {
+                SystemParametersInfoW(SPI_SETSTICKYKEYS, sk.cbSize, Some((&mut sk as *mut STICKYKEYS).cast()), SPIF_UPDATEINIFILE | SPIF_SENDCHANGE)
+            }
+            .map_err(|e| e.message().to_string())?;
+        }
+    }
+    Ok(())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn sticky_keys_flag_turns_on_and_off_leaving_others() {
+        let other = 0x0004;
+        assert_eq!(sticky_flags(other, true), other | SKF_STICKYKEYSON.0);
+        assert_eq!(sticky_flags(other | SKF_STICKYKEYSON.0, false), other);
+    }
+}

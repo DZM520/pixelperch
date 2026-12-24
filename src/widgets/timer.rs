@@ -1,1 +1,132 @@
-Ly8hIEEgY291bnRkb3duOiBydW5zLCBwYXVzZXMsIGVuZHMuIFRpbWVzIGFyZSBpbiBtcyBvbiBXaW5kb3dzJyB1cHRpbWUKLy8hIGNsb2NrLCB3aGljaCBhbHNvIHJ1bnMgd2hpbGUgdGhlIFBDIHNsZWVwcy4KCnVzZSBzdGQ6OnRpbWU6OkR1cmF0aW9uOwoKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlN5c3RlbUluZm9ybWF0aW9uOjpHZXRUaWNrQ291bnQ2NDsKCnVzZSBjcmF0ZTo6ZXZlbnRzOjp7QXBwRXZlbnQsIEV2ZW50U2VuZGVyfTsKCmNvbnN0IE1JTlVURV9NUzogdTY0ID0gNjBfMDAwOwovLy8gVGhlIHdhaXRpbmcgdGhyZWFkIGxvb2tzIGF0IHRoZSBjbG9jayBhdCBsZWFzdCB0aGlzIG9mdGVuLCBzbyBhIHRpbWVyCi8vLyB0aGF0IHJhbiBvdXQgd2hpbGUgdGhlIFBDIHNsZXB0IGlzIG5vdGljZWQgc29vbiBhZnRlciBpdCB3YWtlcy4KY29uc3QgTE9PS19NUzogdTY0ID0gMjBfMDAwOwoKI1tkZXJpdmUoQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRXEsIERlYnVnLCBEZWZhdWx0KV0KcHViIGVudW0gU3RhdGUgewogICAgI1tkZWZhdWx0XQogICAgSWRsZSwKICAgIFJ1bm5pbmcgeyBlbmQ6IHU2NCB9LAogICAgUGF1c2VkIHsgbGVmdDogdTY0IH0sCiAgICAvLy8gUmFuIG91dCwgbm90IHlldCBkaXNtaXNzZWQuCiAgICBEb25lLAp9CgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcsIERlZmF1bHQpXQpwdWIgc3RydWN0IFRpbWVyIHsKICAgIHB1YiBzdGF0ZTogU3RhdGUsCiAgICBwdWIgbWludXRlczogdTMyLAogICAgLy8vIENvdW50cyBzdGFydHMsIHNvIGFuIGVuZCBzZXQgYmVmb3JlIGEgcGF1c2Ugb3IgYSBzdG9wIGlzIGlnbm9yZWQuCiAgICBwdWIgcnVuOiB1NjQsCn0KCmltcGwgVGltZXIgewogICAgcHViIGZuIHN0YXJ0KHNlbGYsIG1pbnV0ZXM6IHUzMiwgbm93OiB1NjQpIC0+IFRpbWVyIHsKICAgICAgICBUaW1lciB7IHN0YXRlOiBTdGF0ZTo6UnVubmluZyB7IGVuZDogbm93ICsgdTY0Ojpmcm9tKG1pbnV0ZXMpICogTUlOVVRFX01TIH0sIG1pbnV0ZXMsIHJ1bjogc2VsZi5ydW4gKyAxIH0KICAgIH0KCiAgICBwdWIgZm4gcGF1c2Vfb3JfZ29fb24oc2VsZiwgbm93OiB1NjQpIC0+IFRpbWVyIHsKICAgICAgICBtYXRjaCBzZWxmLnN0YXRlIHsKICAgICAgICAgICAgU3RhdGU6OlJ1bm5pbmcgeyBlbmQgfSA9PiBUaW1lciB7IHN0YXRlOiBTdGF0ZTo6UGF1c2VkIHsgbGVmdDogZW5kLnNhdHVyYXRpbmdfc3ViKG5vdykgfSwgLi5zZWxmIH0sCiAgICAgICAgICAgIFN0YXRlOjpQYXVzZWQgeyBsZWZ0IH0gPT4gVGltZXIgeyBzdGF0ZTogU3RhdGU6OlJ1bm5pbmcgeyBlbmQ6IG5vdyArIGxlZnQgfSwgcnVuOiBzZWxmLnJ1biArIDEsIC4uc2VsZiB9LAogICAgICAgICAgICBfID0+IHNlbGYsCiAgICAgICAgfQogICAgfQoKICAgIHB1YiBmbiBzdG9wKHNlbGYpIC0+IFRpbWVyIHsKICAgICAgICBUaW1lciB7IHN0YXRlOiBTdGF0ZTo6SWRsZSwgLi5zZWxmIH0KICAgIH0KCiAgICAvLy8gVGhlIHdhaXQgYmVndW4gYXMgYHJ1bmAgaXMgb3ZlcjogdGhlIHRpbWVyJ3MgZW5kLCB1bmxlc3MgaXQgd2FzCiAgICAvLy8gcGF1c2VkLCBzdG9wcGVkIG9yIHN0YXJ0ZWQgYWdhaW4gc2luY2UuCiAgICBwdWIgZm4gZW5kZWQoc2VsZiwgcnVuOiB1NjQpIC0+IE9wdGlvbjxUaW1lcj4gewogICAgICAgIChydW4gPT0gc2VsZi5ydW4gJiYgbWF0Y2hlcyEoc2VsZi5zdGF0ZSwgU3RhdGU6OlJ1bm5pbmcgeyAuLiB9KSkudGhlbl9zb21lKFRpbWVyIHsgc3RhdGU6IFN0YXRlOjpEb25lLCAuLnNlbGYgfSkKICAgIH0KCiAgICAvLy8gV2hhdCBpcyBsZWZ0LCB3aGlsZSB0aGVyZSBpcyBhIGNvdW50ZG93bi4KICAgIHB1YiBmbiBsZWZ0KHNlbGYsIG5vdzogdTY0KSAtPiBPcHRpb248dTY0PiB7CiAgICAgICAgbWF0Y2ggc2VsZi5zdGF0ZSB7CiAgICAgICAgICAgIFN0YXRlOjpSdW5uaW5nIHsgZW5kIH0gPT4gU29tZShlbmQuc2F0dXJhdGluZ19zdWIobm93KSksCiAgICAgICAgICAgIFN0YXRlOjpQYXVzZWQgeyBsZWZ0IH0gPT4gU29tZShsZWZ0KSwKICAgICAgICAgICAgU3RhdGU6OklkbGUgfCBTdGF0ZTo6RG9uZSA9PiBOb25lLAogICAgICAgIH0KICAgIH0KCiAgICAvLy8gSG93IG11Y2ggaXMgbGVmdCwgMSB0byAwLgogICAgcHViIGZuIGZyYWN0aW9uKHNlbGYsIG5vdzogdTY0KSAtPiBmMzIgewogICAgICAgIGxldCB0b3RhbCA9IHU2NDo6ZnJvbShzZWxmLm1pbnV0ZXMubWF4KDEpKSAqIE1JTlVURV9NUzsKICAgICAgICBzZWxmLmxlZnQobm93KS5tYXBfb3IoMC4wLCB8bHwgbCBhcyBmMzIgLyB0b3RhbCBhcyBmMzIpLmNsYW1wKDAuMCwgMS4wKQogICAgfQp9CgovLy8gIjI0OjU5IiwgIjE6MDA6MDAiOyBhIHN0YXJ0ZWQgc2Vjb25kIGNvdW50cyB3aG9sZS4KcHViIGZuIGxlZnRfdGV4dChtczogdTY0KSAtPiBTdHJpbmcgewogICAgbGV0IHMgPSBtcy5kaXZfY2VpbCgxMDAwKTsKICAgIGxldCAoaCwgbSwgcykgPSAocyAvIDM2MDAsIHMgLyA2MCAlIDYwLCBzICUgNjApOwogICAgaWYgaCA+IDAgeyBmb3JtYXQhKCJ7aH06e206MDJ9OntzOjAyfSIpIH0gZWxzZSB7IGZvcm1hdCEoInttfTp7czowMn0iKSB9Cn0KCnB1YiBmbiBub3dfbXMoKSAtPiB1NjQgewogICAgdW5zYWZlIHsgR2V0VGlja0NvdW50NjQoKSB9Cn0KCi8vLyBTZW5kcyBgVGltZXJFbmRlZGAgd2hlbiB0aGUgcnVubmluZyBgdGAgcnVucyBvdXQuCnB1YiBmbiB3YWl0KHQ6IFRpbWVyLCB0eDogRXZlbnRTZW5kZXIpIHsKICAgIGxldCBTdGF0ZTo6UnVubmluZyB7IGVuZCB9ID0gdC5zdGF0ZSBlbHNlIHsgcmV0dXJuIH07CiAgICBjcmF0ZTo6bmV0OjpzcGF3bigidGltZXIiLCBtb3ZlIHx8IHsKICAgICAgICBsb29wIHsKICAgICAgICAgICAgbGV0IGxlZnQgPSBlbmQuc2F0dXJhdGluZ19zdWIobm93X21zKCkpOwogICAgICAgICAgICBpZiBsZWZ0ID09IDAgewogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgc3RkOjp0aHJlYWQ6OnNsZWVwKER1cmF0aW9uOjpmcm9tX21pbGxpcyhsZWZ0Lm1pbihMT09LX01TKSkpOwogICAgICAgIH0KICAgICAgICB0eC5zZW5kKEFwcEV2ZW50OjpUaW1lckVuZGVkKHQucnVuKSk7CiAgICB9KTsKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gcGF1c2luZ19rZWVwc193aGF0X2lzX2xlZnQoKSB7CiAgICAgICAgbGV0IHQgPSBUaW1lcjo6ZGVmYXVsdCgpLnN0YXJ0KDUsIDFfMDAwKTsKICAgICAgICBhc3NlcnRfZXEhKHQubGVmdCg2MV8wMDApLCBTb21lKDI0MF8wMDApKTsKICAgICAgICBsZXQgcCA9IHQucGF1c2Vfb3JfZ29fb24oNjFfMDAwKTsKICAgICAgICBhc3NlcnRfZXEhKHAubGVmdCg5MDBfMDAwKSwgU29tZSgyNDBfMDAwKSk7CiAgICAgICAgbGV0IG9uID0gcC5wYXVzZV9vcl9nb19vbig5MDBfMDAwKTsKICAgICAgICBhc3NlcnRfZXEhKChvbi5sZWZ0KDkwMF8wMDApLCBvbi5sZWZ0KDFfMDIwXzAwMCkpLCAoU29tZSgyNDBfMDAwKSwgU29tZSgxMjBfMDAwKSkpOwogICAgICAgIGFzc2VydCEoKG9uLmZyYWN0aW9uKDkwMF8wMDApIC0gMC44KS5hYnMoKSA8IDAuMDAxKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvbmx5X3RoZV9jdXJyZW50X3J1bnNfZW5kX2NvdW50cygpIHsKICAgICAgICBsZXQgdCA9IFRpbWVyOjpkZWZhdWx0KCkuc3RhcnQoNSwgMCk7CiAgICAgICAgYXNzZXJ0X2VxISh0LmVuZGVkKHQucnVuKS5tYXAofHR8IHQuc3RhdGUpLCBTb21lKFN0YXRlOjpEb25lKSk7CiAgICAgICAgYXNzZXJ0X2VxISh0LnBhdXNlX29yX2dvX29uKDEwKS5lbmRlZCh0LnJ1biksIE5vbmUpOwogICAgICAgIGxldCByZXN1bWVkID0gdC5wYXVzZV9vcl9nb19vbigxMCkucGF1c2Vfb3JfZ29fb24oMjApOwogICAgICAgIGFzc2VydF9lcSEocmVzdW1lZC5lbmRlZCh0LnJ1biksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEodC5zdG9wKCkuZW5kZWQodC5ydW4pLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKHQuc3RhcnQoMTUsIDUwKS5lbmRlZCh0LnJ1biksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9jb3VudGRvd25fcmVhZHNfbGlrZV9hX2Nsb2NrKCkgewogICAgICAgIGFzc2VydF9lcSEobGVmdF90ZXh0KDI1ICogNjBfMDAwKSwgIjI1OjAwIik7CiAgICAgICAgYXNzZXJ0X2VxIShsZWZ0X3RleHQoNTlfMDAxKSwgIjE6MDAiKTsKICAgICAgICBhc3NlcnRfZXEhKGxlZnRfdGV4dCg5XzAwMCksICIwOjA5Iik7CiAgICAgICAgYXNzZXJ0X2VxIShsZWZ0X3RleHQoNjAgKiA2MF8wMDApLCAiMTowMDowMCIpOwogICAgICAgIGFzc2VydF9lcSEobGVmdF90ZXh0KDApLCAiMDowMCIpOwogICAgfQp9Cg==
+//! A countdown: runs, pauses, ends. Times are in ms on Windows' uptime
+//! clock, which also runs while the PC sleeps.
+
+use std::time::Duration;
+
+use windows::Win32::System::SystemInformation::GetTickCount64;
+
+use crate::events::{AppEvent, EventSender};
+
+const MINUTE_MS: u64 = 60_000;
+/// The waiting thread looks at the clock at least this often, so a timer
+/// that ran out while the PC slept is noticed soon after it wakes.
+const LOOK_MS: u64 = 20_000;
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Default)]
+pub enum State {
+    #[default]
+    Idle,
+    Running { end: u64 },
+    Paused { left: u64 },
+    /// Ran out, not yet dismissed.
+    Done,
+}
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Default)]
+pub struct Timer {
+    pub state: State,
+    pub minutes: u32,
+    /// Counts starts, so an end set before a pause or a stop is ignored.
+    pub run: u64,
+}
+
+impl Timer {
+    pub fn start(self, minutes: u32, now: u64) -> Timer {
+        Timer { state: State::Running { end: now + u64::from(minutes) * MINUTE_MS }, minutes, run: self.run + 1 }
+    }
+
+    pub fn pause_or_go_on(self, now: u64) -> Timer {
+        match self.state {
+            State::Running { end } => Timer { state: State::Paused { left: end.saturating_sub(now) }, ..self },
+            State::Paused { left } => Timer { state: State::Running { end: now + left }, run: self.run + 1, ..self },
+            _ => self,
+        }
+    }
+
+    pub fn stop(self) -> Timer {
+        Timer { state: State::Idle, ..self }
+    }
+
+    /// The wait begun as `run` is over: the timer's end, unless it was
+    /// paused, stopped or started again since.
+    pub fn ended(self, run: u64) -> Option<Timer> {
+        (run == self.run && matches!(self.state, State::Running { .. })).then_some(Timer { state: State::Done, ..self })
+    }
+
+    /// What is left, while there is a countdown.
+    pub fn left(self, now: u64) -> Option<u64> {
+        match self.state {
+            State::Running { end } => Some(end.saturating_sub(now)),
+            State::Paused { left } => Some(left),
+            State::Idle | State::Done => None,
+        }
+    }
+
+    /// How much is left, 1 to 0.
+    pub fn fraction(self, now: u64) -> f32 {
+        let total = u64::from(self.minutes.max(1)) * MINUTE_MS;
+        self.left(now).map_or(0.0, |l| l as f32 / total as f32).clamp(0.0, 1.0)
+    }
+}
+
+/// "24:59", "1:00:00"; a started second counts whole.
+pub fn left_text(ms: u64) -> String {
+    let s = ms.div_ceil(1000);
+    let (h, m, s) = (s / 3600, s / 60 % 60, s % 60);
+    if h > 0 { format!("{h}:{m:02}:{s:02}") } else { format!("{m}:{s:02}") }
+}
+
+pub fn now_ms() -> u64 {
+    unsafe { GetTickCount64() }
+}
+
+/// Sends `TimerEnded` when the running `t` runs out.
+pub fn wait(t: Timer, tx: EventSender) {
+    let State::Running { end } = t.state else { return };
+    crate::net::spawn("timer", move || {
+        loop {
+            let left = end.saturating_sub(now_ms());
+            if left == 0 {
+                break;
+            }
+            std::thread::sleep(Duration::from_millis(left.min(LOOK_MS)));
+        }
+        tx.send(AppEvent::TimerEnded(t.run));
+    });
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn pausing_keeps_what_is_left() {
+        let t = Timer::default().start(5, 1_000);
+        assert_eq!(t.left(61_000), Some(240_000));
+        let p = t.pause_or_go_on(61_000);
+        assert_eq!(p.left(900_000), Some(240_000));
+        let on = p.pause_or_go_on(900_000);
+        assert_eq!((on.left(900_000), on.left(1_020_000)), (Some(240_000), Some(120_000)));
+        assert!((on.fraction(900_000) - 0.8).abs() < 0.001);
+    }
+
+    #[test]
+    fn only_the_current_runs_end_counts() {
+        let t = Timer::default().start(5, 0);
+        assert_eq!(t.ended(t.run).map(|t| t.state), Some(State::Done));
+        assert_eq!(t.pause_or_go_on(10).ended(t.run), None);
+        let resumed = t.pause_or_go_on(10).pause_or_go_on(20);
+        assert_eq!(resumed.ended(t.run), None);
+        assert_eq!(t.stop().ended(t.run), None);
+        assert_eq!(t.start(15, 50).ended(t.run), None);
+    }
+
+    #[test]
+    fn the_countdown_reads_like_a_clock() {
+        assert_eq!(left_text(25 * 60_000), "25:00");
+        assert_eq!(left_text(59_001), "1:00");
+        assert_eq!(left_text(9_000), "0:09");
+        assert_eq!(left_text(60 * 60_000), "1:00:00");
+        assert_eq!(left_text(0), "0:00");
+    }
+}

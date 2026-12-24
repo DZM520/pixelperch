@@ -1,1 +1,99 @@
-Ly8hIFB1cmUgZ2VvbWV0cnkgZm9yIHRoZSBhbmltYXRlZCBzZWVrIHdhdmUgYW5kIHRoZSBzbW9vdGhlZCBncmFwaHMuCgp1c2Ugd2luZG93czo6Rm91bmRhdGlvbjo6TnVtZXJpY3M6OlZlY3RvcjI7CgovLy8gUG9pbnRzIG9mIGEgc2luZSB3YXZlIGZyb20gYHgwYCB0byBgeDFgIGFyb3VuZCBgY3lgLCBzaGlmdGVkIGJ5IGBwaGFzZWAKLy8vIChyYWRpYW5zKSBzbyBpdCBjYW4gdHJhdmVsLiBUaGUgc3dpbmcgZWFzZXMgdG8gemVybyBvdmVyIHRoZSBsYXN0Ci8vLyBgdGFwZXJgIERJUHMgc28gdGhlIHdhdmUgbWVldHMgdGhlIHRodW1iIG9uIHRoZSBjZW50cmUgbGluZS4KcHViIGZuIHdhdmVfcG9pbnRzKHgwOiBmMzIsIHgxOiBmMzIsIGN5OiBmMzIsIGFtcDogZjMyLCB3YXZlbGVuZ3RoOiBmMzIsIHBoYXNlOiBmMzIsIHRhcGVyOiBmMzIpIC0+IFZlYzxWZWN0b3IyPiB7CiAgICBjb25zdCBTVEVQOiBmMzIgPSAxLjU7CiAgICBpZiB4MSA8PSB4MCB7CiAgICAgICAgcmV0dXJuIFZlYzo6bmV3KCk7CiAgICB9CiAgICBsZXQgbiA9ICgoeDEgLSB4MCkgLyBTVEVQKS5jZWlsKCkgYXMgdXNpemU7CiAgICBsZXQgayA9IHN0ZDo6ZjMyOjpjb25zdHM6OlRBVSAvIHdhdmVsZW5ndGgubWF4KDEuMCk7CiAgICAoMC4uPW4pCiAgICAgICAgLm1hcCh8aXwgewogICAgICAgICAgICBsZXQgeCA9ICh4MCArIGkgYXMgZjMyICogU1RFUCkubWluKHgxKTsKICAgICAgICAgICAgbGV0IHQgPSAoKHgxIC0geCkgLyB0YXBlci5tYXgoZjMyOjpFUFNJTE9OKSkuY2xhbXAoMC4wLCAxLjApOwogICAgICAgICAgICBsZXQgZWFzZSA9IHQgKiB0ICogKDMuMCAtIDIuMCAqIHQpOwogICAgICAgICAgICBsZXQgeSA9IGlmIGFtcCA9PSAwLjAgeyBjeSB9IGVsc2UgeyBjeSAtIGFtcCAqIGVhc2UgKiAoKHggLSB4MCkgKiBrIC0gcGhhc2UpLnNpbigpIH07CiAgICAgICAgICAgIFZlY3RvcjIgeyB4LCB5IH0KICAgICAgICB9KQogICAgICAgIC5jb2xsZWN0KCkKfQoKLy8vIEEgQ2F0bXVsbC1Sb20gY3VydmUgdGhyb3VnaCBgdmFsdWVzYCAoMC4uPTEpLCBzYW1wbGVkIGBwZXJfc2VnYCB0aW1lcwovLy8gYmV0d2VlbiBuZWlnaGJvdXJzLiBQYXNzZXMgdGhyb3VnaCBldmVyeSB2YWx1ZTsgc3RheXMgd2l0aGluIDAuLj0xLgpwdWIgZm4gc21vb3RoKHZhbHVlczogJltmMzJdLCBwZXJfc2VnOiB1c2l6ZSkgLT4gVmVjPGYzMj4gewogICAgaWYgdmFsdWVzLmxlbigpIDwgMiB8fCBwZXJfc2VnIDwgMiB7CiAgICAgICAgcmV0dXJuIHZhbHVlcy50b192ZWMoKTsKICAgIH0KICAgIGxldCBhdCA9IHxpOiBpc2l6ZXwgdmFsdWVzW2kuY2xhbXAoMCwgdmFsdWVzLmxlbigpIGFzIGlzaXplIC0gMSkgYXMgdXNpemVdOwogICAgbGV0IG11dCBvdXQgPSBWZWM6OndpdGhfY2FwYWNpdHkoKHZhbHVlcy5sZW4oKSAtIDEpICogcGVyX3NlZyArIDEpOwogICAgZm9yIGkgaW4gMC4udmFsdWVzLmxlbigpIGFzIGlzaXplIC0gMSB7CiAgICAgICAgbGV0IChwMCwgcDEsIHAyLCBwMykgPSAoYXQoaSAtIDEpLCBhdChpKSwgYXQoaSArIDEpLCBhdChpICsgMikpOwogICAgICAgIGZvciBqIGluIDAuLnBlcl9zZWcgewogICAgICAgICAgICBsZXQgdCA9IGogYXMgZjMyIC8gcGVyX3NlZyBhcyBmMzI7CiAgICAgICAgICAgIGxldCAodDIsIHQzKSA9ICh0ICogdCwgdCAqIHQgKiB0KTsKICAgICAgICAgICAgbGV0IHYgPSAwLjUKICAgICAgICAgICAgICAgICogKDIuMCAqIHAxCiAgICAgICAgICAgICAgICAgICAgKyAocDIgLSBwMCkgKiB0CiAgICAgICAgICAgICAgICAgICAgKyAoMi4wICogcDAgLSA1LjAgKiBwMSArIDQuMCAqIHAyIC0gcDMpICogdDIKICAgICAgICAgICAgICAgICAgICArICgzLjAgKiBwMSAtIHAwIC0gMy4wICogcDIgKyBwMykgKiB0Myk7CiAgICAgICAgICAgIG91dC5wdXNoKHYuY2xhbXAoMC4wLCAxLjApKTsKICAgICAgICB9CiAgICB9CiAgICBvdXQucHVzaCh2YWx1ZXNbdmFsdWVzLmxlbigpIC0gMV0pOwogICAgb3V0Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIHdhdmVfbW92ZXNfd2l0aF9waGFzZSgpIHsKICAgICAgICBsZXQgYSA9IHdhdmVfcG9pbnRzKDAuMCwgMTAwLjAsIDEwLjAsIDMuMCwgMjAuMCwgMC4wLCA4LjApOwogICAgICAgIGxldCBiID0gd2F2ZV9wb2ludHMoMC4wLCAxMDAuMCwgMTAuMCwgMy4wLCAyMC4wLCAxLjAsIDguMCk7CiAgICAgICAgYXNzZXJ0X2VxIShhLmxlbigpLCBiLmxlbigpKTsKICAgICAgICBhc3NlcnQhKGEuaXRlcigpLnppcCgmYikuYW55KHwocCwgcSl8IChwLnkgLSBxLnkpLmFicygpID4gMC41KSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gd2F2ZV9tZWV0c19jZW50cmVfbGluZV9hdF90aGVfdGh1bWIoKSB7CiAgICAgICAgZm9yIHBoYXNlIGluIFswLjAsIDAuNywgMi4wLCA0LjVdIHsKICAgICAgICAgICAgbGV0IHB0cyA9IHdhdmVfcG9pbnRzKDAuMCwgMTAwLjAsIDEwLjAsIDMuMCwgMjAuMCwgcGhhc2UsIDguMCk7CiAgICAgICAgICAgIGxldCBsYXN0ID0gcHRzLmxhc3QoKS51bndyYXAoKTsKICAgICAgICAgICAgYXNzZXJ0X2VxIShsYXN0LngsIDEwMC4wKTsKICAgICAgICAgICAgYXNzZXJ0ISgobGFzdC55IC0gMTAuMCkuYWJzKCkgPCAxZS0zLCAicGhhc2Uge3BoYXNlfToge30iLCBsYXN0LnkpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBmbGF0X3dhdmVfd2hlbl9hbXBsaXR1ZGVfaXNfemVybygpIHsKICAgICAgICBhc3NlcnQhKHdhdmVfcG9pbnRzKDAuMCwgNTAuMCwgNy4wLCAwLjAsIDIwLjAsIDEuMywgOC4wKS5pdGVyKCkuYWxsKHxwfCBwLnkgPT0gNy4wKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gc21vb3RoX3Bhc3Nlc190aHJvdWdoX2V2ZXJ5X3ZhbHVlKCkgewogICAgICAgIGxldCB2ID0gWzAuMSwgMC45LCAwLjIsIDAuNV07CiAgICAgICAgbGV0IHMgPSBzbW9vdGgoJnYsIDQpOwogICAgICAgIGFzc2VydF9lcSEocy5sZW4oKSwgMyAqIDQgKyAxKTsKICAgICAgICBmb3IgKGksIHgpIGluIHYuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICAgICAgYXNzZXJ0ISgoc1tpICogNF0gLSB4KS5hYnMoKSA8IDFlLTUpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBzbW9vdGhfc3RheXNfaW5fcmFuZ2UoKSB7CiAgICAgICAgbGV0IHMgPSBzbW9vdGgoJlswLjAsIDEuMCwgMC4wLCAxLjAsIDAuMF0sIDgpOwogICAgICAgIGFzc2VydCEocy5pdGVyKCkuYWxsKHx4fCAoMC4wLi49MS4wKS5jb250YWlucyh4KSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHNtb290aF9vZl9zaG9ydF9pbnB1dF9pc191bmNoYW5nZWQoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShzbW9vdGgoJlswLjRdLCA0KSwgdmVjIVswLjRdKTsKICAgICAgICBhc3NlcnQhKHNtb290aCgmW10sIDQpLmlzX2VtcHR5KCkpOwogICAgfQp9Cg==
+//! Pure geometry for the animated seek wave and the smoothed graphs.
+
+use windows::Foundation::Numerics::Vector2;
+
+/// Points of a sine wave from `x0` to `x1` around `cy`, shifted by `phase`
+/// (radians) so it can travel. The swing eases to zero over the last
+/// `taper` DIPs so the wave meets the thumb on the centre line.
+pub fn wave_points(x0: f32, x1: f32, cy: f32, amp: f32, wavelength: f32, phase: f32, taper: f32) -> Vec<Vector2> {
+    const STEP: f32 = 1.5;
+    if x1 <= x0 {
+        return Vec::new();
+    }
+    let n = ((x1 - x0) / STEP).ceil() as usize;
+    let k = std::f32::consts::TAU / wavelength.max(1.0);
+    (0..=n)
+        .map(|i| {
+            let x = (x0 + i as f32 * STEP).min(x1);
+            let t = ((x1 - x) / taper.max(f32::EPSILON)).clamp(0.0, 1.0);
+            let ease = t * t * (3.0 - 2.0 * t);
+            let y = if amp == 0.0 { cy } else { cy - amp * ease * ((x - x0) * k - phase).sin() };
+            Vector2 { x, y }
+        })
+        .collect()
+}
+
+/// A Catmull-Rom curve through `values` (0..=1), sampled `per_seg` times
+/// between neighbours. Passes through every value; stays within 0..=1.
+pub fn smooth(values: &[f32], per_seg: usize) -> Vec<f32> {
+    if values.len() < 2 || per_seg < 2 {
+        return values.to_vec();
+    }
+    let at = |i: isize| values[i.clamp(0, values.len() as isize - 1) as usize];
+    let mut out = Vec::with_capacity((values.len() - 1) * per_seg + 1);
+    for i in 0..values.len() as isize - 1 {
+        let (p0, p1, p2, p3) = (at(i - 1), at(i), at(i + 1), at(i + 2));
+        for j in 0..per_seg {
+            let t = j as f32 / per_seg as f32;
+            let (t2, t3) = (t * t, t * t * t);
+            let v = 0.5
+                * (2.0 * p1
+                    + (p2 - p0) * t
+                    + (2.0 * p0 - 5.0 * p1 + 4.0 * p2 - p3) * t2
+                    + (3.0 * p1 - p0 - 3.0 * p2 + p3) * t3);
+            out.push(v.clamp(0.0, 1.0));
+        }
+    }
+    out.push(values[values.len() - 1]);
+    out
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn wave_moves_with_phase() {
+        let a = wave_points(0.0, 100.0, 10.0, 3.0, 20.0, 0.0, 8.0);
+        let b = wave_points(0.0, 100.0, 10.0, 3.0, 20.0, 1.0, 8.0);
+        assert_eq!(a.len(), b.len());
+        assert!(a.iter().zip(&b).any(|(p, q)| (p.y - q.y).abs() > 0.5));
+    }
+
+    #[test]
+    fn wave_meets_centre_line_at_the_thumb() {
+        for phase in [0.0, 0.7, 2.0, 4.5] {
+            let pts = wave_points(0.0, 100.0, 10.0, 3.0, 20.0, phase, 8.0);
+            let last = pts.last().unwrap();
+            assert_eq!(last.x, 100.0);
+            assert!((last.y - 10.0).abs() < 1e-3, "phase {phase}: {}", last.y);
+        }
+    }
+
+    #[test]
+    fn flat_wave_when_amplitude_is_zero() {
+        assert!(wave_points(0.0, 50.0, 7.0, 0.0, 20.0, 1.3, 8.0).iter().all(|p| p.y == 7.0));
+    }
+
+    #[test]
+    fn smooth_passes_through_every_value() {
+        let v = [0.1, 0.9, 0.2, 0.5];
+        let s = smooth(&v, 4);
+        assert_eq!(s.len(), 3 * 4 + 1);
+        for (i, x) in v.iter().enumerate() {
+            assert!((s[i * 4] - x).abs() < 1e-5);
+        }
+    }
+
+    #[test]
+    fn smooth_stays_in_range() {
+        let s = smooth(&[0.0, 1.0, 0.0, 1.0, 0.0], 8);
+        assert!(s.iter().all(|x| (0.0..=1.0).contains(x)));
+    }
+
+    #[test]
+    fn smooth_of_short_input_is_unchanged() {
+        assert_eq!(smooth(&[0.4], 4), vec![0.4]);
+        assert!(smooth(&[], 4).is_empty());
+    }
+}

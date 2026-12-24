@@ -1,1 +1,171 @@
-Ly8hIFdpbisxIHRvIFdpbis5IGZvciB0aGUgZG9jaydzIGFwcHMsIGluIHRoZSBkb2NrJ3Mgb3JkZXIgKHdpdGggU2hpZnQsIGEKLy8hIG5ldyB3aW5kb3cpLiBXaW5kb3dzJyBvd24gdGFza2JhciBrZWVwcyB0aGVzZSBrZXlzIGV2ZW4gd2hpbGUgaGlkZGVuIGFuZAovLyEgY291bnRzIGJ5IGl0cyBvd24gb3JkZXIsIHNvIGEgbG93LWxldmVsIGtleWJvYXJkIGhvb2sgb24gaXRzIG93biB0aHJlYWQKLy8hIHRha2VzIHRoZW0gZmlyc3QuIEV2ZXJ5IG90aGVyIGtleSBwYXNzZXMgc3RyYWlnaHQgdGhyb3VnaC4KCnVzZSBzdGQ6OnN5bmM6OmF0b21pYzo6e0F0b21pY0lzaXplLCBBdG9taWNVMzIsIE9yZGVyaW5nfTsKdXNlIHN0ZDo6c3luYzo6bXBzYzo6U2VuZGVyOwp1c2Ugc3RkOjp0aHJlYWQ6OkpvaW5IYW5kbGU7Cgp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OntIV05ELCBMUEFSQU0sIExSRVNVTFQsIFdQQVJBTX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpMaWJyYXJ5TG9hZGVyOjpHZXRNb2R1bGVIYW5kbGVXOwp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6VGhyZWFkaW5nOjpHZXRDdXJyZW50VGhyZWFkSWQ7CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OklucHV0OjpLZXlib2FyZEFuZE1vdXNlOjp7CiAgICBHZXRBc3luY0tleVN0YXRlLCBJTlBVVCwgSU5QVVRfMCwgSU5QVVRfS0VZQk9BUkQsIEtFWUJEX0VWRU5UX0ZMQUdTLCBLRVlCRElOUFVULCBLRVlFVkVOVEZfS0VZVVAsIFNlbmRJbnB1dCwgVklSVFVBTF9LRVksIFZLX0NPTlRST0wsIFZLX0xXSU4sCiAgICBWS19NRU5VLCBWS19SV0lOLCBWS19TSElGVCwKfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6ewogICAgQ2FsbE5leHRIb29rRXgsIEdldE1lc3NhZ2VXLCBIQ19BQ1RJT04sIEtCRExMSE9PS1NUUlVDVCwgTExLSEZfSU5KRUNURUQsIExMS0hGX1VQLCBNU0csIFBNX05PUkVNT1ZFLCBQZWVrTWVzc2FnZVcsIFBvc3RNZXNzYWdlVywKICAgIFBvc3RUaHJlYWRNZXNzYWdlVywgU2V0V2luZG93c0hvb2tFeFcsIFVuaG9va1dpbmRvd3NIb29rRXgsIFdIX0tFWUJPQVJEX0xMLCBXTV9RVUlULAp9OwoKdXNlIGNyYXRlOjpldmVudHM6OldNX0FQUF9OVU1CRVI7CgovLy8gV2hpY2ggbW9kaWZpZXIga2V5cyBhcmUgZG93bi4KI1tkZXJpdmUoQ2xvbmUsIENvcHksIERlYnVnLCBEZWZhdWx0LCBQYXJ0aWFsRXEsIEVxKV0KcHViIHN0cnVjdCBNb2RzIHsKICAgIHB1YiB3aW46IGJvb2wsCiAgICBwdWIgc2hpZnQ6IGJvb2wsCiAgICBwdWIgb3RoZXI6IGJvb2wsCn0KCi8vLyBUaGUgYXBwIChjb3VudGVkIGZyb20gMCkgYHZrYCBhc2tzIGZvciwgaWYgdGhlIGRvY2sgdGFrZXMgaXQ6IDEgdG8gOQovLy8gd2l0aCBXaW4sIGFsb25lIG9yIHdpdGggU2hpZnQuCnB1YiBmbiBudW1iZXIodms6IHUzMiwgbTogTW9kcykgLT4gT3B0aW9uPHVzaXplPiB7CiAgICBsZXQgZGlnaXQgPSB2ay5jaGVja2VkX3N1Yih1MzI6OmZyb20oYicxJykpLmZpbHRlcih8ZHwgKmQgPCA5KT87CiAgICAobS53aW4gJiYgIW0ub3RoZXIpLnRoZW5fc29tZShkaWdpdCBhcyB1c2l6ZSkKfQoKLy8vIFRoZSB3aW5kb3cgdG9sZCBhYm91dCBhIHByZXNzIChgV01fQVBQX05VTUJFUmApLgpzdGF0aWMgVEFSR0VUOiBBdG9taWNJc2l6ZSA9IEF0b21pY0lzaXplOjpuZXcoMCk7Ci8vLyBUaGUgZGlnaXQgdGFrZW4gYW5kIHN0aWxsIGhlbGQsIHdob3NlIHJlcGVhdHMgZG8gbm90aGluZy4Kc3RhdGljIEhFTEQ6IEF0b21pY1UzMiA9IEF0b21pY1UzMjo6bmV3KDApOwovLy8gQSBrZXkgV2luZG93cyBnaXZlcyBubyBtZWFuaW5nOiBwcmVzc2VkIHdoaWxlIFdpbiBpcyBkb3duLCBpdCBrZWVwcwovLy8gU3RhcnQgZnJvbSBvcGVuaW5nIHdoZW4gV2luIGlzIGxldCBnbyAodGhlIGRpZ2l0IGl0c2VsZiBuZXZlciBhcnJpdmVzKS4KY29uc3QgVktfTk9USElORzogVklSVFVBTF9LRVkgPSBWSVJUVUFMX0tFWSgweEU4KTsKCi8vLyBUaGUgaG9vayBhbmQgaXRzIHRocmVhZDsgZHJvcHBpbmcgaXQgZ2l2ZXMgdGhlIGtleXMgYmFjayB0byBXaW5kb3dzLgpwdWIgc3RydWN0IE51bWJlcktleXMgewogICAgdGhyZWFkX2lkOiB1MzIsCiAgICBoYW5kbGU6IE9wdGlvbjxKb2luSGFuZGxlPCgpPj4sCn0KCmltcGwgTnVtYmVyS2V5cyB7CiAgICBwdWIgZm4gc3RhcnQodGFyZ2V0OiBIV05EKSAtPiBSZXN1bHQ8TnVtYmVyS2V5cywgU3RyaW5nPiB7CiAgICAgICAgVEFSR0VULnN0b3JlKHRhcmdldC4wIGFzIGlzaXplLCBPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgbGV0ICh0eCwgcngpID0gc3RkOjpzeW5jOjptcHNjOjpjaGFubmVsKCk7CiAgICAgICAgbGV0IGhhbmRsZSA9IHN0ZDo6dGhyZWFkOjpCdWlsZGVyOjpuZXcoKS5uYW1lKCJudW1iZXIta2V5cyIuaW50bygpKS5zcGF3bihtb3ZlIHx8IHJ1bigmdHgpKS5tYXBfZXJyKHxlfCBmb3JtYXQhKCJudW1iZXIga2V5czoge2V9IikpPzsKICAgICAgICBtYXRjaCByeC5yZWN2KCkgewogICAgICAgICAgICBPayhPayh0aHJlYWRfaWQpKSA9PiBPayhOdW1iZXJLZXlzIHsgdGhyZWFkX2lkLCBoYW5kbGU6IFNvbWUoaGFuZGxlKSB9KSwKICAgICAgICAgICAgT2soRXJyKGUpKSA9PiBFcnIoZSksCiAgICAgICAgICAgIEVycihfKSA9PiBFcnIoIm51bWJlciBrZXlzIHRocmVhZCBlbmRlZCBlYXJseSIuaW50bygpKSwKICAgICAgICB9CiAgICB9CgogICAgLy8vIFByZXNzZXMgZ28gdG8gYW5vdGhlciB3aW5kb3cgZnJvbSBub3cgb24uCiAgICBwdWIgZm4gcmVwb3J0X3RvKCZzZWxmLCB0YXJnZXQ6IEhXTkQpIHsKICAgICAgICBUQVJHRVQuc3RvcmUodGFyZ2V0LjAgYXMgaXNpemUsIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgIH0KfQoKaW1wbCBEcm9wIGZvciBOdW1iZXJLZXlzIHsKICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBQb3N0VGhyZWFkTWVzc2FnZVcoc2VsZi50aHJlYWRfaWQsIFdNX1FVSVQsIFdQQVJBTSgwKSwgTFBBUkFNKDApKTsKICAgICAgICB9CiAgICAgICAgaWYgbGV0IFNvbWUoaCkgPSBzZWxmLmhhbmRsZS50YWtlKCkgewogICAgICAgICAgICBsZXQgXyA9IGguam9pbigpOwogICAgICAgIH0KICAgIH0KfQoKZm4gcnVuKHJlYWR5OiAmU2VuZGVyPFJlc3VsdDx1MzIsIFN0cmluZz4+KSB7CiAgICBsZXQgbXV0IG1zZyA9IE1TRzo6ZGVmYXVsdCgpOwogICAgbGV0IGlkID0gdW5zYWZlIHsKICAgICAgICAvLyBHaXZlIHRoZSB0aHJlYWQgaXRzIG1lc3NhZ2UgcXVldWUgYmVmb3JlIGFueW9uZSBwb3N0cyB0byBpdC4KICAgICAgICBsZXQgXyA9IFBlZWtNZXNzYWdlVygmbXV0IG1zZywgTm9uZSwgMCwgMCwgUE1fTk9SRU1PVkUpOwogICAgICAgIEdldEN1cnJlbnRUaHJlYWRJZCgpCiAgICB9OwogICAgbGV0IGhvb2sgPSB1bnNhZmUgeyBHZXRNb2R1bGVIYW5kbGVXKE5vbmUpLmFuZF90aGVuKHxtfCBTZXRXaW5kb3dzSG9va0V4VyhXSF9LRVlCT0FSRF9MTCwgU29tZShob29rX3Byb2MpLCBTb21lKG0uaW50bygpKSwgMCkpIH07CiAgICBsZXQgaG9vayA9IG1hdGNoIGhvb2sgewogICAgICAgIE9rKGgpID0+IGgsCiAgICAgICAgRXJyKGUpID0+IHsKICAgICAgICAgICAgbGV0IF8gPSByZWFkeS5zZW5kKEVycihmb3JtYXQhKCJudW1iZXIga2V5cyBob29rOiB7ZX0iKSkpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgfTsKICAgIGxldCBfID0gcmVhZHkuc2VuZChPayhpZCkpOwogICAgd2hpbGUgdW5zYWZlIHsgR2V0TWVzc2FnZVcoJm11dCBtc2csIE5vbmUsIDAsIDApIH0uMCA+IDAge30KICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IF8gPSBVbmhvb2tXaW5kb3dzSG9va0V4KGhvb2spOwogICAgfQp9CgpmbiBkb3duKHZrOiBWSVJUVUFMX0tFWSkgLT4gYm9vbCB7CiAgICB1bnNhZmUgeyBHZXRBc3luY0tleVN0YXRlKGkzMjo6ZnJvbSh2ay4wKSkgPCAwIH0KfQoKZm4gbW9kcygpIC0+IE1vZHMgewogICAgTW9kcyB7IHdpbjogZG93bihWS19MV0lOKSB8fCBkb3duKFZLX1JXSU4pLCBzaGlmdDogZG93bihWS19TSElGVCksIG90aGVyOiBkb3duKFZLX0NPTlRST0wpIHx8IGRvd24oVktfTUVOVSkgfQp9CgpmbiBwcmVzc19ub3RoaW5nKCkgewogICAgbGV0IGtleSA9IHxmbGFnczogS0VZQkRfRVZFTlRfRkxBR1N8IElOUFVUIHsKICAgICAgICByI3R5cGU6IElOUFVUX0tFWUJPQVJELAogICAgICAgIEFub255bW91czogSU5QVVRfMCB7IGtpOiBLRVlCRElOUFVUIHsgd1ZrOiBWS19OT1RISU5HLCBkd0ZsYWdzOiBmbGFncywgLi5EZWZhdWx0OjpkZWZhdWx0KCkgfSB9LAogICAgfTsKICAgIHVuc2FmZSB7CiAgICAgICAgU2VuZElucHV0KCZba2V5KEtFWUJEX0VWRU5UX0ZMQUdTKDApKSwga2V5KEtFWUVWRU5URl9LRVlVUCldLCBzaXplX29mOjo8SU5QVVQ+KCkgYXMgaTMyKTsKICAgIH0KfQoKLy8vIFJ1bnMgZm9yIGV2ZXJ5IGtleSBvbiB0aGUgc3lzdGVtOiBvbmx5IGxvb2tzIGNsb3NlciBhdCBhIGRpZ2l0Lgp1bnNhZmUgZXh0ZXJuICJzeXN0ZW0iIGZuIGhvb2tfcHJvYyhjb2RlOiBpMzIsIHdwOiBXUEFSQU0sIGxwOiBMUEFSQU0pIC0+IExSRVNVTFQgewogICAgaWYgY29kZSA9PSBIQ19BQ1RJT04gYXMgaTMyIHsKICAgICAgICAvLyBTQUZFVFk6IGZvciBIQ19BQ1RJT04sIGxQYXJhbSBwb2ludHMgdG8gdGhlIGtleSdzIEtCRExMSE9PS1NUUlVDVC4KICAgICAgICBsZXQgayA9IHVuc2FmZSB7ICYqKGxwLjAgYXMgKmNvbnN0IEtCRExMSE9PS1NUUlVDVCkgfTsKICAgICAgICBsZXQgZGlnaXQgPSAodTMyOjpmcm9tKGInMScpLi49dTMyOjpmcm9tKGInOScpKS5jb250YWlucygmay52a0NvZGUpICYmIGsuZmxhZ3MuMCAmIExMS0hGX0lOSkVDVEVELjAgPT0gMDsKICAgICAgICBpZiBkaWdpdCB7CiAgICAgICAgICAgIGxldCBoZWxkID0gSEVMRC5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSA9PSBrLnZrQ29kZTsKICAgICAgICAgICAgaWYgay5mbGFncy4wICYgTExLSEZfVVAuMCAhPSAwIHsKICAgICAgICAgICAgICAgIGlmIGhlbGQgewogICAgICAgICAgICAgICAgICAgIC8vIEl0cyBwcmVzcyBuZXZlciBhcnJpdmVkIGFueXdoZXJlOyBub3IgZG9lcyB0aGlzLgogICAgICAgICAgICAgICAgICAgIEhFTEQuc3RvcmUoMCwgT3JkZXJpbmc6OlJlbGF4ZWQpOwogICAgICAgICAgICAgICAgICAgIHJldHVybiBMUkVTVUxUKDEpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9IGVsc2UgaWYgaGVsZCB7CiAgICAgICAgICAgICAgICByZXR1cm4gTFJFU1VMVCgxKTsKICAgICAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgICAgIGxldCBtID0gbW9kcygpOwogICAgICAgICAgICAgICAgaWYgbGV0IFNvbWUobikgPSBudW1iZXIoay52a0NvZGUsIG0pIHsKICAgICAgICAgICAgICAgICAgICBIRUxELnN0b3JlKGsudmtDb2RlLCBPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgICAgICAgICAgICAgcHJlc3Nfbm90aGluZygpOwogICAgICAgICAgICAgICAgICAgIGxldCB0YXJnZXQgPSBIV05EKFRBUkdFVC5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSBhcyAqbXV0IF8pOwogICAgICAgICAgICAgICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgICAgICAgICAgICAgIGxldCBfID0gUG9zdE1lc3NhZ2VXKFNvbWUodGFyZ2V0KSwgV01fQVBQX05VTUJFUiwgV1BBUkFNKG4pLCBMUEFSQU0oaXNpemU6OmZyb20obS5zaGlmdCkpKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIExSRVNVTFQoMSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CiAgICB1bnNhZmUgeyBDYWxsTmV4dEhvb2tFeChOb25lLCBjb2RlLCB3cCwgbHApIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gb25seV93aW5fYW5kX2FfZGlnaXRfaXNfdGFrZW4oKSB7CiAgICAgICAgbGV0IHdpbiA9IE1vZHMgeyB3aW46IHRydWUsIC4uTW9kczo6ZGVmYXVsdCgpIH07CiAgICAgICAgYXNzZXJ0X2VxIShudW1iZXIodTMyOjpmcm9tKGInMScpLCB3aW4pLCBTb21lKDApKTsKICAgICAgICBhc3NlcnRfZXEhKG51bWJlcih1MzI6OmZyb20oYic5JyksIHdpbiksIFNvbWUoOCkpOwogICAgICAgIGFzc2VydF9lcSEobnVtYmVyKHUzMjo6ZnJvbShiJzMnKSwgTW9kcyB7IHNoaWZ0OiB0cnVlLCAuLndpbiB9KSwgU29tZSgyKSk7CiAgICAgICAgLy8gVHlwaW5nIGEgZGlnaXQsIFdpbiswLCBXaW4rRCBhbmQgV2luK0FsdCsxIGFyZSBub3Qgb3Vycy4KICAgICAgICBhc3NlcnRfZXEhKG51bWJlcih1MzI6OmZyb20oYicxJyksIE1vZHM6OmRlZmF1bHQoKSksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEobnVtYmVyKHUzMjo6ZnJvbShiJzAnKSwgd2luKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShudW1iZXIodTMyOjpmcm9tKGInRCcpLCB3aW4pLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKG51bWJlcih1MzI6OmZyb20oYicxJyksIE1vZHMgeyBvdGhlcjogdHJ1ZSwgLi53aW4gfSksIE5vbmUpOwogICAgfQp9Cg==
+//! Win+1 to Win+9 for the dock's apps, in the dock's order (with Shift, a
+//! new window). Windows' own taskbar keeps these keys even while hidden and
+//! counts by its own order, so a low-level keyboard hook on its own thread
+//! takes them first. Every other key passes straight through.
+
+use std::sync::atomic::{AtomicIsize, AtomicU32, Ordering};
+use std::sync::mpsc::Sender;
+use std::thread::JoinHandle;
+
+use windows::Win32::Foundation::{HWND, LPARAM, LRESULT, WPARAM};
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
+use windows::Win32::System::Threading::GetCurrentThreadId;
+use windows::Win32::UI::Input::KeyboardAndMouse::{
+    GetAsyncKeyState, INPUT, INPUT_0, INPUT_KEYBOARD, KEYBD_EVENT_FLAGS, KEYBDINPUT, KEYEVENTF_KEYUP, SendInput, VIRTUAL_KEY, VK_CONTROL, VK_LWIN,
+    VK_MENU, VK_RWIN, VK_SHIFT,
+};
+use windows::Win32::UI::WindowsAndMessaging::{
+    CallNextHookEx, GetMessageW, HC_ACTION, KBDLLHOOKSTRUCT, LLKHF_INJECTED, LLKHF_UP, MSG, PM_NOREMOVE, PeekMessageW, PostMessageW,
+    PostThreadMessageW, SetWindowsHookExW, UnhookWindowsHookEx, WH_KEYBOARD_LL, WM_QUIT,
+};
+
+use crate::events::WM_APP_NUMBER;
+
+/// Which modifier keys are down.
+#[derive(Clone, Copy, Debug, Default, PartialEq, Eq)]
+pub struct Mods {
+    pub win: bool,
+    pub shift: bool,
+    pub other: bool,
+}
+
+/// The app (counted from 0) `vk` asks for, if the dock takes it: 1 to 9
+/// with Win, alone or with Shift.
+pub fn number(vk: u32, m: Mods) -> Option<usize> {
+    let digit = vk.checked_sub(u32::from(b'1')).filter(|d| *d < 9)?;
+    (m.win && !m.other).then_some(digit as usize)
+}
+
+/// The window told about a press (`WM_APP_NUMBER`).
+static TARGET: AtomicIsize = AtomicIsize::new(0);
+/// The digit taken and still held, whose repeats do nothing.
+static HELD: AtomicU32 = AtomicU32::new(0);
+/// A key Windows gives no meaning: pressed while Win is down, it keeps
+/// Start from opening when Win is let go (the digit itself never arrives).
+const VK_NOTHING: VIRTUAL_KEY = VIRTUAL_KEY(0xE8);
+
+/// The hook and its thread; dropping it gives the keys back to Windows.
+pub struct NumberKeys {
+    thread_id: u32,
+    handle: Option<JoinHandle<()>>,
+}
+
+impl NumberKeys {
+    pub fn start(target: HWND) -> Result<NumberKeys, String> {
+        TARGET.store(target.0 as isize, Ordering::Relaxed);
+        let (tx, rx) = std::sync::mpsc::channel();
+        let handle = std::thread::Builder::new().name("number-keys".into()).spawn(move || run(&tx)).map_err(|e| format!("number keys: {e}"))?;
+        match rx.recv() {
+            Ok(Ok(thread_id)) => Ok(NumberKeys { thread_id, handle: Some(handle) }),
+            Ok(Err(e)) => Err(e),
+            Err(_) => Err("number keys thread ended early".into()),
+        }
+    }
+
+    /// Presses go to another window from now on.
+    pub fn report_to(&self, target: HWND) {
+        TARGET.store(target.0 as isize, Ordering::Relaxed);
+    }
+}
+
+impl Drop for NumberKeys {
+    fn drop(&mut self) {
+        unsafe {
+            let _ = PostThreadMessageW(self.thread_id, WM_QUIT, WPARAM(0), LPARAM(0));
+        }
+        if let Some(h) = self.handle.take() {
+            let _ = h.join();
+        }
+    }
+}
+
+fn run(ready: &Sender<Result<u32, String>>) {
+    let mut msg = MSG::default();
+    let id = unsafe {
+        // Give the thread its message queue before anyone posts to it.
+        let _ = PeekMessageW(&mut msg, None, 0, 0, PM_NOREMOVE);
+        GetCurrentThreadId()
+    };
+    let hook = unsafe { GetModuleHandleW(None).and_then(|m| SetWindowsHookExW(WH_KEYBOARD_LL, Some(hook_proc), Some(m.into()), 0)) };
+    let hook = match hook {
+        Ok(h) => h,
+        Err(e) => {
+            let _ = ready.send(Err(format!("number keys hook: {e}")));
+            return;
+        }
+    };
+    let _ = ready.send(Ok(id));
+    while unsafe { GetMessageW(&mut msg, None, 0, 0) }.0 > 0 {}
+    unsafe {
+        let _ = UnhookWindowsHookEx(hook);
+    }
+}
+
+fn down(vk: VIRTUAL_KEY) -> bool {
+    unsafe { GetAsyncKeyState(i32::from(vk.0)) < 0 }
+}
+
+fn mods() -> Mods {
+    Mods { win: down(VK_LWIN) || down(VK_RWIN), shift: down(VK_SHIFT), other: down(VK_CONTROL) || down(VK_MENU) }
+}
+
+fn press_nothing() {
+    let key = |flags: KEYBD_EVENT_FLAGS| INPUT {
+        r#type: INPUT_KEYBOARD,
+        Anonymous: INPUT_0 { ki: KEYBDINPUT { wVk: VK_NOTHING, dwFlags: flags, ..Default::default() } },
+    };
+    unsafe {
+        SendInput(&[key(KEYBD_EVENT_FLAGS(0)), key(KEYEVENTF_KEYUP)], size_of::<INPUT>() as i32);
+    }
+}
+
+/// Runs for every key on the system: only looks closer at a digit.
+unsafe extern "system" fn hook_proc(code: i32, wp: WPARAM, lp: LPARAM) -> LRESULT {
+    if code == HC_ACTION as i32 {
+        // SAFETY: for HC_ACTION, lParam points to the key's KBDLLHOOKSTRUCT.
+        let k = unsafe { &*(lp.0 as *const KBDLLHOOKSTRUCT) };
+        let digit = (u32::from(b'1')..=u32::from(b'9')).contains(&k.vkCode) && k.flags.0 & LLKHF_INJECTED.0 == 0;
+        if digit {
+            let held = HELD.load(Ordering::Relaxed) == k.vkCode;
+            if k.flags.0 & LLKHF_UP.0 != 0 {
+                if held {
+                    // Its press never arrived anywhere; nor does this.
+                    HELD.store(0, Ordering::Relaxed);
+                    return LRESULT(1);
+                }
+            } else if held {
+                return LRESULT(1);
+            } else {
+                let m = mods();
+                if let Some(n) = number(k.vkCode, m) {
+                    HELD.store(k.vkCode, Ordering::Relaxed);
+                    press_nothing();
+                    let target = HWND(TARGET.load(Ordering::Relaxed) as *mut _);
+                    unsafe {
+                        let _ = PostMessageW(Some(target), WM_APP_NUMBER, WPARAM(n), LPARAM(isize::from(m.shift)));
+                    }
+                    return LRESULT(1);
+                }
+            }
+        }
+    }
+    unsafe { CallNextHookEx(None, code, wp, lp) }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn only_win_and_a_digit_is_taken() {
+        let win = Mods { win: true, ..Mods::default() };
+        assert_eq!(number(u32::from(b'1'), win), Some(0));
+        assert_eq!(number(u32::from(b'9'), win), Some(8));
+        assert_eq!(number(u32::from(b'3'), Mods { shift: true, ..win }), Some(2));
+        // Typing a digit, Win+0, Win+D and Win+Alt+1 are not ours.
+        assert_eq!(number(u32::from(b'1'), Mods::default()), None);
+        assert_eq!(number(u32::from(b'0'), win), None);
+        assert_eq!(number(u32::from(b'D'), win), None);
+        assert_eq!(number(u32::from(b'1'), Mods { other: true, ..win }), None);
+    }
+}

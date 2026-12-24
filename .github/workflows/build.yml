@@ -1,1 +1,54 @@
-bmFtZTogQnVpbGQgUGl4ZWxQZXJjaApvbjoKICBwdXNoOgogICAgYnJhbmNoZXM6IFttYWluXQogIHdvcmtmbG93X2Rpc3BhdGNoOgpwZXJtaXNzaW9uczoKICBjb250ZW50czogd3JpdGUKam9iczoKICB3aW5kb3dzOgogICAgcnVucy1vbjogd2luZG93cy1sYXRlc3QKICAgIHN0ZXBzOgogICAgICAtIHVzZXM6IGFjdGlvbnMvY2hlY2tvdXRAdjQKICAgICAgLSB1c2VzOiBkdG9sbmF5L3J1c3QtdG9vbGNoYWluQHN0YWJsZQogICAgICAtIHVzZXM6IFN3YXRpbmVtL3J1c3QtY2FjaGVAdjIKICAgICAgLSBuYW1lOiBCdWlsZAogICAgICAgIHNoZWxsOiBwd3NoCiAgICAgICAgcnVuOiB8CiAgICAgICAgICBjYXJnbyBidWlsZCAtLXJlbGVhc2UgLS1sb2NrZWQgKj4gIiRlbnY6R0lUSFVCX1dPUktTUEFDRVxidWlsZC5sb2ciCiAgICAgICAgICAkY29kZSA9ICRMQVNURVhJVENPREUKICAgICAgICAgIEdldC1Db250ZW50ICIkZW52OkdJVEhVQl9XT1JLU1BBQ0VcYnVpbGQubG9nIiAtVGFpbCAxMjAKICAgICAgICAgIGV4aXQgJGNvZGUKICAgICAgLSBuYW1lOiBNYWtlIHRoZSBpbnN0YWxsZWQtYXBwIGJ1aWxkIChwYWNrYWdlIGlkZW50aXR5KQogICAgICAgIHNoZWxsOiBweXRob24KICAgICAgICBydW46IHwKICAgICAgICAgIHAgPSAidGFyZ2V0L3JlbGVhc2UvcGl4ZWxwZXJjaC5leGUiCiAgICAgICAgICBiID0gb3BlbihwLCAicmIiKS5yZWFkKCkKICAgICAgICAgIG9sZCA9IGIncGFja2FnZU5hbWU9IlBpeGVsUGVyY2guU2V0dXBBcHAiJwogICAgICAgICAgbmV3ID0gYidwYWNrYWdlTmFtZT0iUGl4ZWxQZXJjaC5QZXJzb25hbCInCiAgICAgICAgICBhc3NlcnQgbGVuKG9sZCkgPT0gbGVuKG5ldykKICAgICAgICAgIGFzc2VydCBiLmNvdW50KG9sZCkgPT0gMSwgYi5jb3VudChvbGQpCiAgICAgICAgICBvcGVuKHAsICJ3YiIpLndyaXRlKGIucmVwbGFjZShvbGQsIG5ldykpCiAgICAgIC0gbmFtZTogVGVzdAogICAgICAgIHNoZWxsOiBwd3NoCiAgICAgICAgY29udGludWUtb24tZXJyb3I6IHRydWUKICAgICAgICBydW46IHwKICAgICAgICAgIGNhcmdvIHRlc3QgLS1yZWxlYXNlIC0tbG9ja2VkICo+ICIkZW52OkdJVEhVQl9XT1JLU1BBQ0VcdGVzdC5sb2ciCiAgICAgICAgICBHZXQtQ29udGVudCAiJGVudjpHSVRIVUJfV09SS1NQQUNFXHRlc3QubG9nIiAtVGFpbCAxNTAKICAgICAgLSBuYW1lOiBSZXBvcnQgZmFpbGVkIGJ1aWxkCiAgICAgICAgaWY6IGZhaWx1cmUoKQogICAgICAgIHNoZWxsOiBwd3NoCiAgICAgICAgZW52OgogICAgICAgICAgR0hfVE9LRU46ICR7eyBnaXRodWIudG9rZW4gfX0KICAgICAgICBydW46IHwKICAgICAgICAgICRsb2cgPSAiJGVudjpHSVRIVUJfV09SS1NQQUNFXGJ1aWxkLmxvZyIKICAgICAgICAgIGlmICgtbm90IChUZXN0LVBhdGggJGxvZykpIHsgU2V0LUNvbnRlbnQgLVBhdGggJGxvZyAtVmFsdWUgImJ1aWxkIGRpZCBub3QgcmVhY2ggY2FyZ28gYnVpbGQiIH0KICAgICAgICAgICR0YWcgPSAiZmFpbC0ke3sgZ2l0aHViLnJ1bl9udW1iZXIgfX0iCiAgICAgICAgICBnaCByZWxlYXNlIGNyZWF0ZSAkdGFnICIkbG9nI2J1aWxkLmxvZyIgLS10aXRsZSAkdGFnIC0tbm90ZXMgImZhaWxlZCBidWlsZCBsb2cgZm9yIHJ1biAke3sgZ2l0aHViLnJ1bl9udW1iZXIgfX0iCiAgICAgIC0gbmFtZTogUmVsZWFzZQogICAgICAgIHNoZWxsOiBwd3NoCiAgICAgICAgZW52OgogICAgICAgICAgR0hfVE9LRU46ICR7eyBnaXRodWIudG9rZW4gfX0KICAgICAgICBydW46IHwKICAgICAgICAgICR0YWcgPSAiYnVpbGQtJHt7IGdpdGh1Yi5ydW5fbnVtYmVyIH19IgogICAgICAgICAgZ2ggcmVsZWFzZSBjcmVhdGUgJHRhZyAidGFyZ2V0L3JlbGVhc2UvcGl4ZWxwZXJjaC5leGUjcGl4ZWxwZXJjaC5leGUiICIkZW52OkdJVEhVQl9XT1JLU1BBQ0VcdGVzdC5sb2cjdGVzdC5sb2ciIC0tdGl0bGUgJHRhZyAtLW5vdGVzICJQaXhlbFBlcmNoIDEuMy4wICsgY3VzdG9tIHBhdGNoZXM6IHNvdXJjZSBub3cgbGl2ZXMgaW4gdGhpcyByZXBvc2l0b3J5IGFuZCBpcyBidWlsdCBkaXJlY3RseSBmcm9tIG1haW4uIEluY2x1ZGVzIG1lcmdlZCBvZmZpY2lhbCAxLjMuMCBmZWF0dXJlcyBhbmQgZml4ZXMgKG9wYWNpdHkgc2xpZGVyLCBXaW5kb3dzIGFjY2VudCBjb2xvdXIsIGhpZGRlbiBpZGxlIG1vZGUsIHNtb290aCBsaXN0IHNjcm9sbGluZyArIHRoaW4gc2Nyb2xsYmFyICsgZHJhZ2dhYmxlIHRodW1iLCBob3ZlciBoaWdobGlnaHQsIGRyaXZlIGNhcmRzLCBkb2NrIGp1bXAgbGlzdHMsIG1vcmUgZmlsZSBwcmV2aWV3cywgdHJheSBpY29ucyBvbiBldmVyeSBzY3JlZW4sIHBpbm5lZCBicm93c2VyIHByb2ZpbGVzLCBhbmQgMS4zLjAgZG9jay9pc2xhbmQvc2V0dGluZ3MgZml4ZXMpIG9uIHRvcCBvZiBkcmFnZ2FibGUgaXNsYW5kIHdpdGggc2F2ZWQgb2Zmc2V0cywgUmVzZXQgcG9zaXRpb24gaW4gU2V0dGluZ3MgYW5kIHJlc3RvcmUgaWNvbiBvbiBleHBhbmRlZCBpc2xhbmQsIHRocmVlIGx5cmljIHNvdXJjZXMgaW4gcGFyYWxsZWwgKyBRUSBNdXNpYyBseXJpY3MgKyBwaWxsIGx5cmljcywgQ2hpbmVzZSBwbGFjZSBmYWxsYmFjayB3ZWF0aGVyLCBzbW9vdGggYW5pbWF0aW9uIHBhY2luZyAvIGNhY2hlZCB0ZXh0IGxheW91dHMgLyBzbW9vdGggc2V0dGluZ3Mgc2Nyb2xsaW5nLCBvZmZpY2lhbCB1cGRhdGVyIGRpc2FibGVkIHNvIGN1c3RvbSBidWlsZCBhbmQgY29uZmlnIGFyZSBrZXB0LCBDaGluZXNlIGlkbGUgaXNsYW5kIHdpdGggbW9udGgtZGF5IGxlZnQsIHdlZWtkYXkgbWlkZGxlIGFuZCB0aW1lIHJpZ2h0IGluIGZvdXIgZXZlbiBnYXBzLCBhbmQgY3VzdG9tIGFwcCBpY29uIGVtYmVkZGVkIGZyb20gcmVzL3BpeGVscGVyY2guaWNvLiI=
+name: Build PixelPerch
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - name: Build
+        shell: pwsh
+        run: |
+          cargo build --release --locked *> "$env:GITHUB_WORKSPACE\build.log"
+          $code = $LASTEXITCODE
+          Get-Content "$env:GITHUB_WORKSPACE\build.log" -Tail 120
+          exit $code
+      - name: Make the installed-app build (package identity)
+        shell: python
+        run: |
+          p = "target/release/pixelperch.exe"
+          b = open(p, "rb").read()
+          old = b'packageName="PixelPerch.SetupApp"'
+          new = b'packageName="PixelPerch.Personal"'
+          assert len(old) == len(new)
+          assert b.count(old) == 1, b.count(old)
+          open(p, "wb").write(b.replace(old, new))
+      - name: Test
+        shell: pwsh
+        continue-on-error: true
+        run: |
+          cargo test --release --locked *> "$env:GITHUB_WORKSPACE\test.log"
+          Get-Content "$env:GITHUB_WORKSPACE\test.log" -Tail 150
+      - name: Report failed build
+        if: failure()
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $log = "$env:GITHUB_WORKSPACE\build.log"
+          if (-not (Test-Path $log)) { Set-Content -Path $log -Value "build did not reach cargo build" }
+          $tag = "fail-${{ github.run_number }}"
+          gh release create $tag "$log#build.log" --title $tag --notes "failed build log for run ${{ github.run_number }}"
+      - name: Release
+        shell: pwsh
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          $tag = "build-${{ github.run_number }}"
+          gh release create $tag "target/release/pixelperch.exe#pixelperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes "PixelPerch 1.3.0 + custom patches: source now lives in this repository and is built directly from main. Includes merged official 1.3.0 features and fixes (opacity slider, Windows accent colour, hidden idle mode, smooth list scrolling + thin scrollbar + draggable thumb, hover highlight, drive cards, dock jump lists, more file previews, tray icons on every screen, pinned browser profiles, and 1.3.0 dock/island/settings fixes) on top of draggable island with saved offsets, Reset position in Settings and restore icon on expanded island, three lyric sources in parallel + QQ Music lyrics + pill lyrics, Chinese place fallback weather, smooth animation pacing / cached text layouts / smooth settings scrolling, official updater disabled so custom build and config are kept, Chinese idle island with month-day left, weekday middle and time right in four even gaps, and custom app icon embedded from res/pixelperch.ico."

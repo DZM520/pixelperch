@@ -1,1 +1,11 @@
-77u/IyBGb290cHJpbnQgbWVhc3VyZW1lbnRzDQoNClRNIG1lbW9yeSA9IHByaXZhdGUgd29ya2luZyBzZXQgKHdoYXQgVGFzayBNYW5hZ2VyIHNob3dzKS4gUHJpdmF0ZSBieXRlcyA9IGNvbW1pdHRlZCBtZW1vcnkgaW5jbC4gZ3JhcGhpY3MgZHJpdmVyLiBDUFUgPSBhdmVyYWdlIG92ZXIgdGhlIHJ1biwgYXMgJSBvZiBhbGwgbG9naWNhbCBDUFVzLg0KDQp8IExhYmVsIHwgRGF0ZSB8IFNlY29uZHMgfCBBdmcgVE0gbWVtb3J5IE1CIHwgTWF4IFRNIG1lbW9yeSBNQiB8IEF2ZyBwcml2YXRlIGJ5dGVzIE1CIHwgQXZnIENQVSAlIHwNCnwtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18DQp8IFQzIGNvbGxhcHNlZCBpZGxlIHwgMjAyNi0xMi0wNiAxNTowOCB8IDYwIHwgMjQuNiB8IDI0LjYgfCA0OC4xIHwgMCB8DQp8IFQ0IGNvbGxhcHNlZCBpZGxlIChhZnRlciBleHBhbmQpIHwgMjAyNi0xMi0wNiAxNToxOSB8IDYwIHwgMzQuOCB8IDM1LjIgfCA2Mi4zIHwgMC4wMDkgfA0KfCBUNSBpZGxlIChwb2xsIDEwMG1zLCBob29rcykgfCAyMDI2LTEyLTA2IDE1OjMzIHwgNjAgfCAyOS40IHwgMjkuNCB8IDUzLjEgfCAwLjAxNSB8DQp8IFQ3IGlkbGUsIG11c2ljIHBsYXlpbmcgKHNsaW0pIHwgMjAyNi0xMi0wNiAxNTo1MyB8IDMwIHwgMzcuNiB8IDM4LjMgfCA2My45IHwgMC4wMDggfA0KfCBUMTAgaWRsZSAobm90Y2ggc2hhcGUsIHJlc3R5bGUpIHwgMjAyNi0xMi0wNiAxNjoyMyB8IDIwIHwgNDIuOCB8IDQzLjIgfCA3MS4xIHwgMCB8DQo=
+﻿# Footprint measurements
+
+TM memory = private working set (what Task Manager shows). Private bytes = committed memory incl. graphics driver. CPU = average over the run, as % of all logical CPUs.
+
+| Label | Date | Seconds | Avg TM memory MB | Max TM memory MB | Avg private bytes MB | Avg CPU % |
+|---|---|---|---|---|---|---|
+| T3 collapsed idle | 2026-12-06 15:08 | 60 | 24.6 | 24.6 | 48.1 | 0 |
+| T4 collapsed idle (after expand) | 2026-12-06 15:19 | 60 | 34.8 | 35.2 | 62.3 | 0.009 |
+| T5 idle (poll 100ms, hooks) | 2026-12-06 15:33 | 60 | 29.4 | 29.4 | 53.1 | 0.015 |
+| T7 idle, music playing (slim) | 2026-12-06 15:53 | 30 | 37.6 | 38.3 | 63.9 | 0.008 |
+| T10 idle (notch shape, restyle) | 2026-12-06 16:23 | 20 | 42.8 | 43.2 | 71.1 | 0 |

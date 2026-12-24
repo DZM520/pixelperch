@@ -1,1 +1,57 @@
-IyBNYWtlcyB0aGUgcGFja2FnZSBmb3IgdGhlIE1pY3Jvc29mdCBTdG9yZTogZGlzdFxQaXhlbFBlcmNoLVN0b3JlLTx2ZXJzaW9uPi5tc2l4LgojIFRoZSBTdG9yZSBzaWducyBpdCwgc28gaXQgaXNuJ3Qgc2lnbmVkIGhlcmUgYW5kIGNhbid0IGJlIG9wZW5lZCBhcyBpdCBpcy4KIwojICAgcG93ZXJzaGVsbCAtRXhlY3V0aW9uUG9saWN5IEJ5cGFzcyAtRmlsZSBzY3JpcHRzXHN0b3JlLnBzMQojCiMgVG8gdHJ5IGl0IG9uIHRoaXMgUEMgKFdpbmRvd3MnIGRldmVsb3BlciBtb2RlIG11c3QgYmUgb247IHF1aXQgUGl4ZWxQZXJjaCBmaXJzdCk6CiMgICBBZGQtQXBweFBhY2thZ2UgLVJlZ2lzdGVyIGRpc3Rcc3RvcmVcQXBweE1hbmlmZXN0LnhtbAojICAgR2V0LUFwcHhQYWNrYWdlIFJvdmVyMTIxOC5QaXhlbFBlcmNoIHwgUmVtb3ZlLUFwcHhQYWNrYWdlCiRFcnJvckFjdGlvblByZWZlcmVuY2UgPSAnU3RvcCcKJHJvb3QgPSBTcGxpdC1QYXRoICRQU1NjcmlwdFJvb3QKIyBUaGUgb3duZXIncyBSdXN0OyBlbHNld2hlcmUgdGhlIHVzdWFsIG9uZSBpcyB1c2VkLgppZiAoVGVzdC1QYXRoICdFOlxSdXN0XGNhcmdvXGJpbicpIHsKICAgICRlbnY6UlVTVFVQX0hPTUUgPSAnRTpcUnVzdFxydXN0dXAnOyAkZW52OkNBUkdPX0hPTUUgPSAnRTpcUnVzdFxjYXJnbycKICAgICRlbnY6UGF0aCA9ICJFOlxSdXN0XGNhcmdvXGJpbjskZW52OlBhdGgiCiAgICAkZW52OlRFTVAgPSBKb2luLVBhdGggJHJvb3QgJy50bXAnOyAkZW52OlRNUCA9ICRlbnY6VEVNUAp9CmZ1bmN0aW9uIFN0ZXAoW3N0cmluZ10kd2hhdCwgW3NjcmlwdGJsb2NrXSRkbykgewogICAgV3JpdGUtSG9zdCAiPT0gJHdoYXQiCiAgICAmICRkbwogICAgaWYgKCRMQVNURVhJVENPREUgLW5lIDApIHsgdGhyb3cgIiR3aGF0IGZhaWxlZCIgfQp9CiRraXRzID0gQCgnRTpcV2luZG93cyBLaXRzXDEwXGJpbicsICdDOlxQcm9ncmFtIEZpbGVzICh4ODYpXFdpbmRvd3MgS2l0c1wxMFxiaW4nKSB8IFdoZXJlLU9iamVjdCB7IFRlc3QtUGF0aCAkXyB9CiRiaW4gPSAka2l0cyB8IEZvckVhY2gtT2JqZWN0IHsgR2V0LUNoaWxkSXRlbSAkXyAtRGlyZWN0b3J5IH0gfCBXaGVyZS1PYmplY3QgeyBUZXN0LVBhdGggKEpvaW4tUGF0aCAkXy5GdWxsTmFtZSAneDY0XG1ha2VhcHB4LmV4ZScpIH0gfAogICAgU29ydC1PYmplY3QgeyBbdmVyc2lvbl0kXy5OYW1lIH0gLURlc2NlbmRpbmcgfCBTZWxlY3QtT2JqZWN0IC1GaXJzdCAxCmlmICgtbm90ICRiaW4pIHsgdGhyb3cgJ1dpbmRvd3MgU0RLIChtYWtlYXBweC5leGUpIG5vdCBmb3VuZCcgfQokdG9vbHMgPSBKb2luLVBhdGggJGJpbi5GdWxsTmFtZSAneDY0JwoKUHVzaC1Mb2NhdGlvbiAkcm9vdAp0cnkgewogICAgIyBBIGZvbGRlciBvZiBpdHMgb3duLCBzbyB0aGF0IHRoaXMgY29weSBuZXZlciBlbmRzIHVwIGluIGEgcmVsZWFzZS4KICAgIFN0ZXAgJ1Rlc3RzJyB7IGNhcmdvIHRlc3QgLS1xdWlldCAtLWZlYXR1cmVzIHN0b3JlIC0tdGFyZ2V0LWRpciB0YXJnZXRcc3RvcmUgfQogICAgU3RlcCAnQnVpbGQnIHsgY2FyZ28gYnVpbGQgLS1yZWxlYXNlIC0tZmVhdHVyZXMgc3RvcmUgLS10YXJnZXQtZGlyIHRhcmdldFxzdG9yZSB9CgogICAgJGxheW91dCA9IEpvaW4tUGF0aCAkcm9vdCAnZGlzdFxzdG9yZScKICAgIE5ldy1JdGVtIC1JdGVtVHlwZSBEaXJlY3RvcnkgLUZvcmNlICIkbGF5b3V0XEFzc2V0cyIgfCBPdXQtTnVsbAogICAgQ29weS1JdGVtICd0YXJnZXRcc3RvcmVccmVsZWFzZVxwaXhlbHBlcmNoLmV4ZScgJGxheW91dCAtRm9yY2UKICAgIENvcHktSXRlbSAncGFja2FnZVxzdG9yZVxBc3NldHNcKicgIiRsYXlvdXRcQXNzZXRzIiAtRm9yY2UKICAgICR2ZXJzaW9uID0gW3JlZ2V4XTo6TWF0Y2goW0lPLkZpbGVdOjpSZWFkQWxsVGV4dCgiJHJvb3RcQ2FyZ28udG9tbCIpLCAnKD9tKV52ZXJzaW9uID0gIihbXiJdKikiJykuR3JvdXBzWzFdLlZhbHVlCiAgICAjIFRoZSBTdG9yZSBrZWVwcyB0aGUgbGFzdCBudW1iZXIgZm9yIGl0c2VsZjogaXQgbXVzdCBiZSAwLgogICAgJG1hbmlmZXN0ID0gW0lPLkZpbGVdOjpSZWFkQWxsVGV4dCgiJHJvb3RccGFja2FnZVxzdG9yZVxBcHB4TWFuaWZlc3QueG1sIikKICAgICRuZXcgPSAkbWFuaWZlc3QuUmVwbGFjZSgnVmVyc2lvbj0iMC4wLjAuMCInLCAiVmVyc2lvbj1gIiR2ZXJzaW9uLjBgIiIpCiAgICBpZiAoJG5ldyAtZXEgJG1hbmlmZXN0KSB7IHRocm93ICdObyB2ZXJzaW9uIHRvIGZpbGwgaW4nIH0KICAgIFtJTy5GaWxlXTo6V3JpdGVBbGxUZXh0KCIkbGF5b3V0XEFwcHhNYW5pZmVzdC54bWwiLCAkbmV3KQoKICAgICMgV2hpY2ggbG9nbyBiZWxvbmdzIHRvIHdoaWNoIHNpemUuCiAgICAkY29uZmlnID0gSm9pbi1QYXRoICRlbnY6VEVNUCAncHJpY29uZmlnLnhtbCcKICAgIEdldC1DaGlsZEl0ZW0gJGxheW91dCAtRmlsdGVyICoucHJpIHwgUmVtb3ZlLUl0ZW0KICAgIFN0ZXAgJ0xvZ29zJyB7ICYgIiR0b29sc1xtYWtlcHJpLmV4ZSIgY3JlYXRlY29uZmlnIC9jZiAkY29uZmlnIC9kcSBlbi1VUyAvbyB8IE91dC1OdWxsIH0KICAgICMgQWxsIGluIG9uZSBmaWxlOiB0aGUgc2VwYXJhdGUgb25lcyBpdCBtYWtlcyBieSBpdHNlbGYgb25seSBjb3VudCBpbiBhIGJ1bmRsZS4KICAgICR4bWwgPSBbeG1sXShHZXQtQ29udGVudCAkY29uZmlnIC1SYXcpCiAgICAkc3BsaXQgPSAkeG1sLnJlc291cmNlcy5TZWxlY3RTaW5nbGVOb2RlKCdwYWNrYWdpbmcnKQogICAgaWYgKCRzcGxpdCkgeyBbdm9pZF0keG1sLnJlc291cmNlcy5SZW1vdmVDaGlsZCgkc3BsaXQpOyAkeG1sLlNhdmUoJGNvbmZpZykgfQogICAgU3RlcCAnSW5kZXgnIHsgJiAiJHRvb2xzXG1ha2VwcmkuZXhlIiBuZXcgL3ByICRsYXlvdXQgL2NmICRjb25maWcgL21uICIkbGF5b3V0XEFwcHhNYW5pZmVzdC54bWwiIC9vZiAiJGxheW91dFxyZXNvdXJjZXMucHJpIiAvbyB8IE91dC1OdWxsIH0KICAgICRvdXQgPSBKb2luLVBhdGggJHJvb3QgImRpc3RcUGl4ZWxQZXJjaC1TdG9yZS0kdmVyc2lvbi5tc2l4IgogICAgU3RlcCAnUGFja2FnZScgeyAmICIkdG9vbHNcbWFrZWFwcHguZXhlIiBwYWNrIC9kICRsYXlvdXQgL3AgJG91dCAvbyB8IE91dC1OdWxsIH0KICAgIFdyaXRlLUhvc3QgIlJlYWR5OiAkb3V0Igp9IGZpbmFsbHkgeyBQb3AtTG9jYXRpb24gfQo=
+# Makes the package for the Microsoft Store: dist\PixelPerch-Store-<version>.msix.
+# The Store signs it, so it isn't signed here and can't be opened as it is.
+#
+#   powershell -ExecutionPolicy Bypass -File scripts\store.ps1
+#
+# To try it on this PC (Windows' developer mode must be on; quit PixelPerch first):
+#   Add-AppxPackage -Register dist\store\AppxManifest.xml
+#   Get-AppxPackage Rover1218.PixelPerch | Remove-AppxPackage
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot
+# The owner's Rust; elsewhere the usual one is used.
+if (Test-Path 'E:\Rust\cargo\bin') {
+    $env:RUSTUP_HOME = 'E:\Rust\rustup'; $env:CARGO_HOME = 'E:\Rust\cargo'
+    $env:Path = "E:\Rust\cargo\bin;$env:Path"
+    $env:TEMP = Join-Path $root '.tmp'; $env:TMP = $env:TEMP
+}
+function Step([string]$what, [scriptblock]$do) {
+    Write-Host "== $what"
+    & $do
+    if ($LASTEXITCODE -ne 0) { throw "$what failed" }
+}
+$kits = @('E:\Windows Kits\10\bin', 'C:\Program Files (x86)\Windows Kits\10\bin') | Where-Object { Test-Path $_ }
+$bin = $kits | ForEach-Object { Get-ChildItem $_ -Directory } | Where-Object { Test-Path (Join-Path $_.FullName 'x64\makeappx.exe') } |
+    Sort-Object { [version]$_.Name } -Descending | Select-Object -First 1
+if (-not $bin) { throw 'Windows SDK (makeappx.exe) not found' }
+$tools = Join-Path $bin.FullName 'x64'
+
+Push-Location $root
+try {
+    # A folder of its own, so that this copy never ends up in a release.
+    Step 'Tests' { cargo test --quiet --features store --target-dir target\store }
+    Step 'Build' { cargo build --release --features store --target-dir target\store }
+
+    $layout = Join-Path $root 'dist\store'
+    New-Item -ItemType Directory -Force "$layout\Assets" | Out-Null
+    Copy-Item 'target\store\release\pixelperch.exe' $layout -Force
+    Copy-Item 'package\store\Assets\*' "$layout\Assets" -Force
+    $version = [regex]::Match([IO.File]::ReadAllText("$root\Cargo.toml"), '(?m)^version = "([^"]*)"').Groups[1].Value
+    # The Store keeps the last number for itself: it must be 0.
+    $manifest = [IO.File]::ReadAllText("$root\package\store\AppxManifest.xml")
+    $new = $manifest.Replace('Version="0.0.0.0"', "Version=`"$version.0`"")
+    if ($new -eq $manifest) { throw 'No version to fill in' }
+    [IO.File]::WriteAllText("$layout\AppxManifest.xml", $new)
+
+    # Which logo belongs to which size.
+    $config = Join-Path $env:TEMP 'priconfig.xml'
+    Get-ChildItem $layout -Filter *.pri | Remove-Item
+    Step 'Logos' { & "$tools\makepri.exe" createconfig /cf $config /dq en-US /o | Out-Null }
+    # All in one file: the separate ones it makes by itself only count in a bundle.
+    $xml = [xml](Get-Content $config -Raw)
+    $split = $xml.resources.SelectSingleNode('packaging')
+    if ($split) { [void]$xml.resources.RemoveChild($split); $xml.Save($config) }
+    Step 'Index' { & "$tools\makepri.exe" new /pr $layout /cf $config /mn "$layout\AppxManifest.xml" /of "$layout\resources.pri" /o | Out-Null }
+    $out = Join-Path $root "dist\PixelPerch-Store-$version.msix"
+    Step 'Package' { & "$tools\makeappx.exe" pack /d $layout /p $out /o | Out-Null }
+    Write-Host "Ready: $out"
+} finally { Pop-Location }

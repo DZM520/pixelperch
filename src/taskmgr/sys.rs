@@ -1,1 +1,429 @@
-Ly8hIFJhdyByZWFkZXJzIGZvciB0aGUgdGFzayBtYW5hZ2VyIHNhbXBsZXI6IHByb2Nlc3NlcywgQ1BVLCBtZW1vcnksIEdQVSwKLy8hIGRpc2ssIG5ldHdvcmssIGFuZCBuYW1lcy4gRXZlcnkgcmVhZGVyIGZhaWxzIHNvZnQgKE5vbmUgLyBlbXB0eSkuCgp1c2Ugc3RkOjpjb2xsZWN0aW9uczo6SGFzaE1hcDsKdXNlIHN0ZDo6ZmZpOjpjX3ZvaWQ7Cgp1c2Ugd2luZG93czo6V2RrOjpTeXN0ZW06OlN5c3RlbUluZm9ybWF0aW9uOjp7TnRRdWVyeVN5c3RlbUluZm9ybWF0aW9uLCBTeXN0ZW1Qcm9jZXNzSW5mb3JtYXRpb259Owp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OnsKICAgIENsb3NlSGFuZGxlLCBFUlJPUl9BQ0NFU1NfREVOSUVELCBGSUxFVElNRSwgRnJlZUxpYnJhcnksIEhNT0RVTEUsIFNUQVRVU19JTkZPX0xFTkdUSF9NSVNNQVRDSCwgVU5JQ09ERV9TVFJJTkcsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6R3JhcGhpY3M6OkR4Z2k6OntDcmVhdGVEWEdJRmFjdG9yeTEsIElEWEdJRmFjdG9yeTF9Owp1c2Ugd2luZG93czo6V2luMzI6Ok5ldHdvcmtNYW5hZ2VtZW50OjpJcEhlbHBlcjo6e0ZyZWVNaWJUYWJsZSwgR2V0SWZUYWJsZTIsIE1JQl9JRl9UQUJMRTJ9Owp1c2Ugd2luZG93czo6V2luMzI6Ok5ldHdvcmtNYW5hZ2VtZW50OjpOZGlzOjpJZk9wZXJTdGF0dXNVcDsKdXNlIHdpbmRvd3M6OldpbjMyOjpTdG9yYWdlOjpGaWxlU3lzdGVtOjp7R2V0RmlsZVZlcnNpb25JbmZvU2l6ZVcsIEdldEZpbGVWZXJzaW9uSW5mb1csIFZlclF1ZXJ5VmFsdWVXfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkxpYnJhcnlMb2FkZXI6OntHZXRQcm9jQWRkcmVzcywgTG9hZExpYnJhcnlXfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlBlcmZvcm1hbmNlOjp7CiAgICBQREhfRk1UX0NPVU5URVJWQUxVRSwgUERIX0ZNVF9DT1VOVEVSVkFMVUVfSVRFTV9XLCBQREhfRk1UX0RPVUJMRSwgUERIX0hDT1VOVEVSLCBQREhfSFFVRVJZLCBQREhfTU9SRV9EQVRBLAogICAgUGRoQWRkRW5nbGlzaENvdW50ZXJXLCBQZGhDbG9zZVF1ZXJ5LCBQZGhDb2xsZWN0UXVlcnlEYXRhLCBQZGhHZXRGb3JtYXR0ZWRDb3VudGVyQXJyYXlXLAogICAgUGRoR2V0Rm9ybWF0dGVkQ291bnRlclZhbHVlLCBQZGhPcGVuUXVlcnlXLAp9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6U3lzdGVtSW5mb3JtYXRpb246OntHbG9iYWxNZW1vcnlTdGF0dXNFeCwgTUVNT1JZU1RBVFVTRVh9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6VGhyZWFkaW5nOjp7CiAgICBHZXRTeXN0ZW1UaW1lcywgT3BlblByb2Nlc3MsIFBST0NFU1NfTkFNRV9XSU4zMiwgUFJPQ0VTU19RVUVSWV9MSU1JVEVEX0lORk9STUFUSU9OLCBQUk9DRVNTX1RFUk1JTkFURSwKICAgIFF1ZXJ5RnVsbFByb2Nlc3NJbWFnZU5hbWVXLAp9Owp1c2Ugd2luZG93czo6Y29yZTo6e0hTVFJJTkcsIFBDV1NUUiwgUFdTVFIsIHMsIHd9OwoKdXNlIHN1cGVyOjpjYWxjOjp7UHJvY0lkLCBQcm9jUmF3fTsKCi8vLyBUaGUgZG9jdW1lbnRlZCBoZWFkIG9mIFNZU1RFTV9QUk9DRVNTX0lORk9STUFUSU9OLiB3aW5kb3dzLXJzIGhpZGVzIHRoZQovLy8gcHJpdmF0ZSB3b3JraW5nIHNldCBhbmQgdGhlIHRpbWVzIGluc2lkZSBgUmVzZXJ2ZWQxYC4KI1tyZXByKEMpXQpzdHJ1Y3QgU3BpSGVhZCB7CiAgICBuZXh0X2VudHJ5X29mZnNldDogdTMyLAogICAgbnVtYmVyX29mX3RocmVhZHM6IHUzMiwKICAgIHdvcmtpbmdfc2V0X3ByaXZhdGVfc2l6ZTogaTY0LAogICAgaGFyZF9mYXVsdF9jb3VudDogdTMyLAogICAgbnVtYmVyX29mX3RocmVhZHNfaGlnaF93YXRlcm1hcms6IHUzMiwKICAgIGN5Y2xlX3RpbWU6IHU2NCwKICAgIGNyZWF0ZV90aW1lOiBpNjQsCiAgICB1c2VyX3RpbWU6IGk2NCwKICAgIGtlcm5lbF90aW1lOiBpNjQsCiAgICBpbWFnZV9uYW1lOiBVTklDT0RFX1NUUklORywKICAgIGJhc2VfcHJpb3JpdHk6IGkzMiwKICAgIHVuaXF1ZV9wcm9jZXNzX2lkOiB1c2l6ZSwKfQpjb25zdCBfOiAoKSA9IGFzc2VydCEoc3RkOjptZW06Om9mZnNldF9vZiEoU3BpSGVhZCwgaW1hZ2VfbmFtZSkgPT0gNTYpOwpjb25zdCBfOiAoKSA9IGFzc2VydCEoc3RkOjptZW06Om9mZnNldF9vZiEoU3BpSGVhZCwgdW5pcXVlX3Byb2Nlc3NfaWQpID09IDgwKTsKCi8vLyBSZXVzYWJsZSBidWZmZXIgZm9yIHRoZSBwcm9jZXNzIHNuYXBzaG90IChvbmUgc3lzY2FsbCBwZXIgdGljaykuCiNbZGVyaXZlKERlZmF1bHQpXQpwdWIgc3RydWN0IFByb2NSZWFkZXIgewogICAgYnVmOiBWZWM8dTY0PiwKfQoKaW1wbCBQcm9jUmVhZGVyIHsKICAgIC8vLyBFdmVyeSBwcm9jZXNzIGV4Y2VwdCB0aGUgU3lzdGVtIElkbGUgUHJvY2VzcyAocGlkIDApLgogICAgcHViIGZuIHJlYWQoJm11dCBzZWxmKSAtPiBWZWM8UHJvY1Jhdz4gewogICAgICAgIGlmIHNlbGYuYnVmLmlzX2VtcHR5KCkgewogICAgICAgICAgICBzZWxmLmJ1ZiA9IHZlYyFbMDsgNjQgKiAxMDI0XTsKICAgICAgICB9CiAgICAgICAgbG9vcCB7CiAgICAgICAgICAgIGxldCBieXRlcyA9IChzZWxmLmJ1Zi5sZW4oKSAqIDgpIGFzIHUzMjsKICAgICAgICAgICAgbGV0IG11dCBuZWVkZWQgPSAwdTMyOwogICAgICAgICAgICBsZXQgc3QgPSB1bnNhZmUgewogICAgICAgICAgICAgICAgTnRRdWVyeVN5c3RlbUluZm9ybWF0aW9uKFN5c3RlbVByb2Nlc3NJbmZvcm1hdGlvbiwgc2VsZi5idWYuYXNfbXV0X3B0cigpLmNhc3QoKSwgYnl0ZXMsICZtdXQgbmVlZGVkKQogICAgICAgICAgICB9OwogICAgICAgICAgICBpZiBzdCA9PSBTVEFUVVNfSU5GT19MRU5HVEhfTUlTTUFUQ0ggewogICAgICAgICAgICAgICAgLy8gUHJvY2Vzc2VzIGNhbiBzdGFydCBiZXR3ZWVuIGNhbGxzOyBsZWF2ZSBoZWFkcm9vbS4KICAgICAgICAgICAgICAgIHNlbGYuYnVmID0gdmVjIVswOyAobmVlZGVkIGFzIHVzaXplICsgNjQgKiAxMDI0KSAvIDhdOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgc3QuaXNfZXJyKCkgewogICAgICAgICAgICAgICAgcmV0dXJuIFZlYzo6bmV3KCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuIHVuc2FmZSB7IHBhcnNlX3NwaShzZWxmLmJ1Zi5hc19wdHIoKS5jYXN0KCksIGJ5dGVzIGFzIHVzaXplKSB9OwogICAgICAgIH0KICAgIH0KfQoKdW5zYWZlIGZuIHBhcnNlX3NwaShiYXNlOiAqY29uc3QgdTgsIGxlbjogdXNpemUpIC0+IFZlYzxQcm9jUmF3PiB7CiAgICBsZXQgbXV0IG91dCA9IFZlYzo6d2l0aF9jYXBhY2l0eSg0MDApOwogICAgbGV0IG11dCBvZmYgPSAwdXNpemU7CiAgICBsb29wIHsKICAgICAgICBpZiBvZmYgKyBzaXplX29mOjo8U3BpSGVhZD4oKSA+IGxlbiB7CiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KICAgICAgICBsZXQgZSA9IHVuc2FmZSB7ICYqKGJhc2UuYWRkKG9mZikgYXMgKmNvbnN0IFNwaUhlYWQpIH07CiAgICAgICAgbGV0IHBpZCA9IGUudW5pcXVlX3Byb2Nlc3NfaWQgYXMgdTMyOwogICAgICAgIGlmIHBpZCAhPSAwIHsKICAgICAgICAgICAgbGV0IG5hbWUgPSAmZS5pbWFnZV9uYW1lOwogICAgICAgICAgICBsZXQgaW1hZ2UgPSBpZiBuYW1lLkJ1ZmZlci5pc19udWxsKCkgfHwgbmFtZS5MZW5ndGggPT0gMCB7CiAgICAgICAgICAgICAgICBpZiBwaWQgPT0gNCB7ICJTeXN0ZW0iLnRvX3N0cmluZygpIH0gZWxzZSB7IFN0cmluZzo6bmV3KCkgfQogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgbGV0IHMgPSB1bnNhZmUgeyBzdGQ6OnNsaWNlOjpmcm9tX3Jhd19wYXJ0cyhuYW1lLkJ1ZmZlci4wLCBuYW1lLkxlbmd0aCBhcyB1c2l6ZSAvIDIpIH07CiAgICAgICAgICAgICAgICBTdHJpbmc6OmZyb21fdXRmMTZfbG9zc3kocykKICAgICAgICAgICAgfTsKICAgICAgICAgICAgb3V0LnB1c2goUHJvY1JhdyB7CiAgICAgICAgICAgICAgICBpZDogUHJvY0lkIHsgcGlkLCBjcmVhdGVfdGltZTogZS5jcmVhdGVfdGltZSBhcyB1NjQgfSwKICAgICAgICAgICAgICAgIGltYWdlLAogICAgICAgICAgICAgICAgY3B1XzEwMG5zOiAoZS5rZXJuZWxfdGltZSArIGUudXNlcl90aW1lKSBhcyB1NjQsCiAgICAgICAgICAgICAgICBwcml2YXRlX3dzOiBlLndvcmtpbmdfc2V0X3ByaXZhdGVfc2l6ZS5tYXgoMCkgYXMgdTY0LAogICAgICAgICAgICB9KTsKICAgICAgICB9CiAgICAgICAgaWYgZS5uZXh0X2VudHJ5X29mZnNldCA9PSAwIHsKICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgfQogICAgICAgIG9mZiArPSBlLm5leHRfZW50cnlfb2Zmc2V0IGFzIHVzaXplOwogICAgfQogICAgb3V0Cn0KCmZuIGZ0KGY6IEZJTEVUSU1FKSAtPiB1NjQgewogICAgKGYuZHdIaWdoRGF0ZVRpbWUgYXMgdTY0KSA8PCAzMiB8IGYuZHdMb3dEYXRlVGltZSBhcyB1NjQKfQoKLy8vIChpZGxlLCBrZXJuZWwgKyB1c2VyKSBpbiAxMDAgbnMgdW5pdHM7IGtlcm5lbCBpbmNsdWRlcyBpZGxlLgpwdWIgZm4gc3lzdGVtX3RpbWVzKCkgLT4gT3B0aW9uPCh1NjQsIHU2NCk+IHsKICAgIGxldCAobXV0IGlkbGUsIG11dCBrZXJuZWwsIG11dCB1c2VyKSA9IChGSUxFVElNRTo6ZGVmYXVsdCgpLCBGSUxFVElNRTo6ZGVmYXVsdCgpLCBGSUxFVElNRTo6ZGVmYXVsdCgpKTsKICAgIHVuc2FmZSB7IEdldFN5c3RlbVRpbWVzKFNvbWUoJm11dCBpZGxlKSwgU29tZSgmbXV0IGtlcm5lbCksIFNvbWUoJm11dCB1c2VyKSkgfS5vaygpPzsKICAgIFNvbWUoKGZ0KGlkbGUpLCBmdChrZXJuZWwpICsgZnQodXNlcikpKQp9CgovLy8gTWFjaGluZSBDUFUgJSBiZXR3ZWVuIHR3byBgc3lzdGVtX3RpbWVzYCByZWFkaW5ncy4KcHViIGZuIHN5c3RlbV9jcHUocHJldjogKHU2NCwgdTY0KSwgY3VyOiAodTY0LCB1NjQpKSAtPiBmMzIgewogICAgbGV0IGlkbGUgPSBjdXIuMC5zYXR1cmF0aW5nX3N1YihwcmV2LjApIGFzIGY2NDsKICAgIGxldCB0b3RhbCA9IGN1ci4xLnNhdHVyYXRpbmdfc3ViKHByZXYuMSkgYXMgZjY0OwogICAgaWYgdG90YWwgPD0gMC4wIHsKICAgICAgICByZXR1cm4gMC4wOwogICAgfQogICAgKCgxLjAgLSBpZGxlIC8gdG90YWwpICogMTAwLjApLmNsYW1wKDAuMCwgMTAwLjApIGFzIGYzMgp9CgovLy8gKHVzZWQsIHRvdGFsKSBwaHlzaWNhbCBtZW1vcnkgaW4gYnl0ZXMuCnB1YiBmbiBtZW1vcnkoKSAtPiAodTY0LCB1NjQpIHsKICAgIGxldCBtdXQgbSA9IE1FTU9SWVNUQVRVU0VYIHsgZHdMZW5ndGg6IHNpemVfb2Y6OjxNRU1PUllTVEFUVVNFWD4oKSBhcyB1MzIsIC4uRGVmYXVsdDo6ZGVmYXVsdCgpIH07CiAgICBtYXRjaCB1bnNhZmUgeyBHbG9iYWxNZW1vcnlTdGF0dXNFeCgmbXV0IG0pIH0gewogICAgICAgIE9rKCgpKSA9PiAobS51bGxUb3RhbFBoeXMgLSBtLnVsbEF2YWlsUGh5cywgbS51bGxUb3RhbFBoeXMpLAogICAgICAgIEVycihfKSA9PiAoMCwgMCksCiAgICB9Cn0KCi8vLyBUb3RhbCBvY3RldHMgbW92ZWQgb24gaGFyZHdhcmUgaW50ZXJmYWNlcyB0aGF0IGFyZSB1cC4KcHViIGZuIG5ldF9vY3RldHMoKSAtPiB1NjQgewogICAgbGV0IChkb3duLCB1cCkgPSBuZXRfb2N0ZXRzX2VhY2hfd2F5KCk7CiAgICBkb3duICsgdXAKfQoKLy8vIE9jdGV0cyByZWNlaXZlZCBhbmQgc2VudCBvbiBoYXJkd2FyZSBpbnRlcmZhY2VzIHRoYXQgYXJlIHVwLiBGaWx0ZXItbGF5ZXIKLy8vIGR1cGxpY2F0ZXMgKFFvUywgV0ZQKSBhbmQgbG9vcGJhY2sgYXJlIHNraXBwZWQgc28gbm90aGluZyBjb3VudHMgdHdpY2UuCnB1YiBmbiBuZXRfb2N0ZXRzX2VhY2hfd2F5KCkgLT4gKHU2NCwgdTY0KSB7CiAgICBjb25zdCBIQVJEV0FSRTogdTggPSAxOwogICAgY29uc3QgRklMVEVSOiB1OCA9IDI7CiAgICBjb25zdCBMT09QQkFDSzogdTMyID0gMjQ7CiAgICBsZXQgbXV0IHRhYmxlOiAqbXV0IE1JQl9JRl9UQUJMRTIgPSBzdGQ6OnB0cjo6bnVsbF9tdXQoKTsKICAgIGlmIHVuc2FmZSB7IEdldElmVGFibGUyKCZtdXQgdGFibGUpIH0uaXNfZXJyKCkgfHwgdGFibGUuaXNfbnVsbCgpIHsKICAgICAgICByZXR1cm4gKDAsIDApOwogICAgfQogICAgbGV0IHRvdGFsID0gdW5zYWZlIHsKICAgICAgICBsZXQgdCA9ICYqdGFibGU7CiAgICAgICAgc3RkOjpzbGljZTo6ZnJvbV9yYXdfcGFydHModC5UYWJsZS5hc19wdHIoKSwgdC5OdW1FbnRyaWVzIGFzIHVzaXplKQogICAgICAgICAgICAuaXRlcigpCiAgICAgICAgICAgIC5maWx0ZXIofHJ8IHsKICAgICAgICAgICAgICAgIGxldCBmID0gci5JbnRlcmZhY2VBbmRPcGVyU3RhdHVzRmxhZ3MuX2JpdGZpZWxkOwogICAgICAgICAgICAgICAgci5UeXBlICE9IExPT1BCQUNLICYmIHIuT3BlclN0YXR1cyA9PSBJZk9wZXJTdGF0dXNVcCAmJiBmICYgSEFSRFdBUkUgIT0gMCAmJiBmICYgRklMVEVSID09IDAKICAgICAgICAgICAgfSkKICAgICAgICAgICAgLmZvbGQoKDAsIDApLCB8KGRvd24sIHVwKSwgcnwgKGRvd24gKyByLkluT2N0ZXRzLCB1cCArIHIuT3V0T2N0ZXRzKSkKICAgIH07CiAgICB1bnNhZmUgeyBGcmVlTWliVGFibGUodGFibGUgYXMgKmNvbnN0IGNfdm9pZCkgfTsKICAgIHRvdGFsCn0KCi8vLyBQREggcXVlcnkgZm9yIEdQVSBlbmdpbmVzIGFuZCB0b3RhbCBkaXNrIHRocm91Z2hwdXQuCnB1YiBzdHJ1Y3QgUGRoIHsKICAgIHF1ZXJ5OiBQREhfSFFVRVJZLAogICAgZ3B1OiBPcHRpb248UERIX0hDT1VOVEVSPiwKICAgIGRpc2s6IE9wdGlvbjxQREhfSENPVU5URVI+LAp9CgppbXBsIFBkaCB7CiAgICBwdWIgZm4gb3BlbigpIC0+IE9wdGlvbjxQZGg+IHsKICAgICAgICBsZXQgbXV0IHF1ZXJ5ID0gUERIX0hRVUVSWTo6ZGVmYXVsdCgpOwogICAgICAgIGlmIHVuc2FmZSB7IFBkaE9wZW5RdWVyeVcoUENXU1RSOjpudWxsKCksIDAsICZtdXQgcXVlcnkpIH0gIT0gMCB7CiAgICAgICAgICAgIHJldHVybiBOb25lOwogICAgICAgIH0KICAgICAgICBsZXQgYWRkID0gfHBhdGg6IFBDV1NUUnwgewogICAgICAgICAgICBsZXQgbXV0IGMgPSBQREhfSENPVU5URVI6OmRlZmF1bHQoKTsKICAgICAgICAgICAgKHVuc2FmZSB7IFBkaEFkZEVuZ2xpc2hDb3VudGVyVyhxdWVyeSwgcGF0aCwgMCwgJm11dCBjKSB9ID09IDApLnRoZW5fc29tZShjKQogICAgICAgIH07CiAgICAgICAgbGV0IGdwdSA9IGFkZCh3ISgiXFxHUFUgRW5naW5lKCopXFxVdGlsaXphdGlvbiBQZXJjZW50YWdlIikpOwogICAgICAgIGxldCBkaXNrID0gYWRkKHchKCJcXFBoeXNpY2FsRGlzayhfVG90YWwpXFxEaXNrIEJ5dGVzL3NlYyIpKTsKICAgICAgICBTb21lKFBkaCB7IHF1ZXJ5LCBncHUsIGRpc2sgfSkKICAgIH0KCiAgICBwdWIgZm4gY29sbGVjdCgmc2VsZikgewogICAgICAgIHVuc2FmZSB7IFBkaENvbGxlY3RRdWVyeURhdGEoc2VsZi5xdWVyeSkgfTsKICAgIH0KCiAgICBwdWIgZm4gZGlza19icHMoJnNlbGYpIC0+IHU2NCB7CiAgICAgICAgbGV0IFNvbWUoYykgPSBzZWxmLmRpc2sgZWxzZSB7IHJldHVybiAwIH07CiAgICAgICAgbGV0IG11dCB2ID0gUERIX0ZNVF9DT1VOVEVSVkFMVUU6OmRlZmF1bHQoKTsKICAgICAgICBpZiB1bnNhZmUgeyBQZGhHZXRGb3JtYXR0ZWRDb3VudGVyVmFsdWUoYywgUERIX0ZNVF9ET1VCTEUsIE5vbmUsICZtdXQgdikgfSAhPSAwIHsKICAgICAgICAgICAgcmV0dXJuIDA7CiAgICAgICAgfQogICAgICAgIHVuc2FmZSB7IHYuQW5vbnltb3VzLmRvdWJsZVZhbHVlIH0ubWF4KDAuMCkgYXMgdTY0CiAgICB9CgogICAgLy8vIChpbnN0YW5jZSBuYW1lLCB1dGlsaXNhdGlvbiAlKSBmb3IgZXZlcnkgR1BVIGVuZ2luZSBpbnN0YW5jZS4KICAgIHB1YiBmbiBncHVfaW5zdGFuY2VzKCZzZWxmKSAtPiBWZWM8KFN0cmluZywgZjY0KT4gewogICAgICAgIGxldCBTb21lKGMpID0gc2VsZi5ncHUgZWxzZSB7IHJldHVybiBWZWM6Om5ldygpIH07CiAgICAgICAgbGV0IChtdXQgc2l6ZSwgbXV0IGNvdW50KSA9ICgwdTMyLCAwdTMyKTsKICAgICAgICBsZXQgc3QgPSB1bnNhZmUgeyBQZGhHZXRGb3JtYXR0ZWRDb3VudGVyQXJyYXlXKGMsIFBESF9GTVRfRE9VQkxFLCAmbXV0IHNpemUsICZtdXQgY291bnQsIE5vbmUpIH07CiAgICAgICAgaWYgc3QgIT0gUERIX01PUkVfREFUQSB8fCBzaXplID09IDAgewogICAgICAgICAgICByZXR1cm4gVmVjOjpuZXcoKTsKICAgICAgICB9CiAgICAgICAgLy8gdTY0IHN0b3JhZ2Uga2VlcHMgdGhlIGl0ZW0gYXJyYXkgOC1ieXRlIGFsaWduZWQuCiAgICAgICAgbGV0IG11dCBidWYgPSB2ZWMhWzB1NjQ7IChzaXplIGFzIHVzaXplKS5kaXZfY2VpbCg4KV07CiAgICAgICAgbGV0IGl0ZW1zID0gYnVmLmFzX211dF9wdHIoKSBhcyAqbXV0IFBESF9GTVRfQ09VTlRFUlZBTFVFX0lURU1fVzsKICAgICAgICBpZiB1bnNhZmUgeyBQZGhHZXRGb3JtYXR0ZWRDb3VudGVyQXJyYXlXKGMsIFBESF9GTVRfRE9VQkxFLCAmbXV0IHNpemUsICZtdXQgY291bnQsIFNvbWUoaXRlbXMpKSB9ICE9IDAgewogICAgICAgICAgICByZXR1cm4gVmVjOjpuZXcoKTsKICAgICAgICB9CiAgICAgICAgdW5zYWZlIHsgc3RkOjpzbGljZTo6ZnJvbV9yYXdfcGFydHMoaXRlbXMsIGNvdW50IGFzIHVzaXplKSB9CiAgICAgICAgICAgIC5pdGVyKCkKICAgICAgICAgICAgLmZpbHRlcih8aXwgaS5GbXRWYWx1ZS5DU3RhdHVzID09IDApCiAgICAgICAgICAgIC5tYXAofGl8IHsKICAgICAgICAgICAgICAgIGxldCBuYW1lID0gdW5zYWZlIHsgaS5zek5hbWUudG9fc3RyaW5nKCkgfS51bndyYXBfb3JfZGVmYXVsdCgpOwogICAgICAgICAgICAgICAgKG5hbWUsIHVuc2FmZSB7IGkuRm10VmFsdWUuQW5vbnltb3VzLmRvdWJsZVZhbHVlIH0pCiAgICAgICAgICAgIH0pCiAgICAgICAgICAgIC5jb2xsZWN0KCkKICAgIH0KfQoKaW1wbCBEcm9wIGZvciBQZGggewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICB1bnNhZmUgeyBQZGhDbG9zZVF1ZXJ5KHNlbGYucXVlcnkpIH07CiAgICB9Cn0KCi8vLyBMb3cgcGFydCBvZiB0aGUgTFVJRCBvZiB0aGUgZmlyc3QgTlZJRElBIGFkYXB0ZXIsIGlmIHRoZXJlIGlzIG9uZS4KcHViIGZuIG52aWRpYV9sdWlkKCkgLT4gT3B0aW9uPHUzMj4gewogICAgY29uc3QgTlZJRElBOiB1MzIgPSAweDEwREU7CiAgICBsZXQgZjogSURYR0lGYWN0b3J5MSA9IHVuc2FmZSB7IENyZWF0ZURYR0lGYWN0b3J5MSgpIH0ub2soKT87CiAgICAoMC4uOCkuZmluZF9tYXAofGl8IHsKICAgICAgICBsZXQgZCA9IHVuc2FmZSB7IGYuRW51bUFkYXB0ZXJzMShpKS5vaygpPy5HZXREZXNjMSgpLm9rKCk/IH07CiAgICAgICAgKGQuVmVuZG9ySWQgPT0gTlZJRElBKS50aGVuX3NvbWUoZC5BZGFwdGVyTHVpZC5Mb3dQYXJ0KQogICAgfSkKfQoKdHlwZSBOdm1sRm4wID0gdW5zYWZlIGV4dGVybiAiQyIgZm4oKSAtPiBpMzI7CnR5cGUgTnZtbEhhbmRsZSA9IHVuc2FmZSBleHRlcm4gIkMiIGZuKHUzMiwgKm11dCAqbXV0IGNfdm9pZCkgLT4gaTMyOwp0eXBlIE52bWxUZW1wID0gdW5zYWZlIGV4dGVybiAiQyIgZm4oKm11dCBjX3ZvaWQsIHUzMiwgKm11dCB1MzIpIC0+IGkzMjsKCi8vLyBOVklESUEgdGVtcGVyYXR1cmUgdGhyb3VnaCBudm1sLmRsbCwgbG9hZGVkIGF0IHJ1bnRpbWUuCnB1YiBzdHJ1Y3QgTnZtbCB7CiAgICBsaWI6IEhNT0RVTEUsCiAgICBkZXZpY2U6ICptdXQgY192b2lkLAogICAgdGVtcDogTnZtbFRlbXAsCiAgICBzaHV0ZG93bjogTnZtbEZuMCwKfQoKaW1wbCBOdm1sIHsKICAgIHB1YiBmbiBsb2FkKCkgLT4gT3B0aW9uPE52bWw+IHsKICAgICAgICBsZXQgbGliID0gdW5zYWZlIHsgTG9hZExpYnJhcnlXKHchKCJudm1sLmRsbCIpKSB9Lm9rKCk/OwogICAgICAgIGxldCBuID0gdW5zYWZlIHsgU2VsZjo6YmluZChsaWIpIH07CiAgICAgICAgaWYgbi5pc19ub25lKCkgewogICAgICAgICAgICB1bnNhZmUgewogICAgICAgICAgICAgICAgbGV0IF8gPSBGcmVlTGlicmFyeShsaWIpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIG4KICAgIH0KCiAgICB1bnNhZmUgZm4gYmluZChsaWI6IEhNT0RVTEUpIC0+IE9wdGlvbjxOdm1sPiB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IGluaXQ6IE52bWxGbjAgPSBzdGQ6Om1lbTo6dHJhbnNtdXRlKEdldFByb2NBZGRyZXNzKGxpYiwgcyEoIm52bWxJbml0X3YyIikpPyk7CiAgICAgICAgICAgIGxldCBoYW5kbGU6IE52bWxIYW5kbGUgPSBzdGQ6Om1lbTo6dHJhbnNtdXRlKEdldFByb2NBZGRyZXNzKGxpYiwgcyEoIm52bWxEZXZpY2VHZXRIYW5kbGVCeUluZGV4X3YyIikpPyk7CiAgICAgICAgICAgIGxldCB0ZW1wOiBOdm1sVGVtcCA9IHN0ZDo6bWVtOjp0cmFuc211dGUoR2V0UHJvY0FkZHJlc3MobGliLCBzISgibnZtbERldmljZUdldFRlbXBlcmF0dXJlIikpPyk7CiAgICAgICAgICAgIGxldCBzaHV0ZG93bjogTnZtbEZuMCA9IHN0ZDo6bWVtOjp0cmFuc211dGUoR2V0UHJvY0FkZHJlc3MobGliLCBzISgibnZtbFNodXRkb3duIikpPyk7CiAgICAgICAgICAgIGlmIGluaXQoKSAhPSAwIHsKICAgICAgICAgICAgICAgIHJldHVybiBOb25lOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCBtdXQgZGV2aWNlID0gc3RkOjpwdHI6Om51bGxfbXV0KCk7CiAgICAgICAgICAgIGlmIGhhbmRsZSgwLCAmbXV0IGRldmljZSkgIT0gMCB7CiAgICAgICAgICAgICAgICBzaHV0ZG93bigpOwogICAgICAgICAgICAgICAgcmV0dXJuIE5vbmU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgU29tZShOdm1sIHsgbGliLCBkZXZpY2UsIHRlbXAsIHNodXRkb3duIH0pCiAgICAgICAgfQogICAgfQoKICAgIHB1YiBmbiB0ZW1wZXJhdHVyZSgmc2VsZikgLT4gT3B0aW9uPHUzMj4gewogICAgICAgIGNvbnN0IE5WTUxfVEVNUEVSQVRVUkVfR1BVOiB1MzIgPSAwOwogICAgICAgIGxldCBtdXQgdCA9IDB1MzI7CiAgICAgICAgKHVuc2FmZSB7IChzZWxmLnRlbXApKHNlbGYuZGV2aWNlLCBOVk1MX1RFTVBFUkFUVVJFX0dQVSwgJm11dCB0KSB9ID09IDApLnRoZW5fc29tZSh0KQogICAgfQp9CgppbXBsIERyb3AgZm9yIE52bWwgewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICAoc2VsZi5zaHV0ZG93bikoKTsKICAgICAgICAgICAgbGV0IF8gPSBGcmVlTGlicmFyeShzZWxmLmxpYik7CiAgICAgICAgfQogICAgfQp9CgovLy8gRnVsbCBXaW4zMiBwYXRoIG9mIGEgcHJvY2VzcydzIGV4ZSAoTm9uZSBmb3IgcHJvdGVjdGVkIHByb2Nlc3NlcykuCnB1YiBmbiBleGVfcGF0aChwaWQ6IHUzMikgLT4gT3B0aW9uPFN0cmluZz4gewogICAgbGV0IGggPSB1bnNhZmUgeyBPcGVuUHJvY2VzcyhQUk9DRVNTX1FVRVJZX0xJTUlURURfSU5GT1JNQVRJT04sIGZhbHNlLCBwaWQpIH0ub2soKT87CiAgICBsZXQgbXV0IGJ1ZiA9IFswdTE2OyAxMDI0XTsKICAgIGxldCBtdXQgbGVuID0gYnVmLmxlbigpIGFzIHUzMjsKICAgIGxldCByID0gdW5zYWZlIHsgUXVlcnlGdWxsUHJvY2Vzc0ltYWdlTmFtZVcoaCwgUFJPQ0VTU19OQU1FX1dJTjMyLCBQV1NUUihidWYuYXNfbXV0X3B0cigpKSwgJm11dCBsZW4pIH07CiAgICB1bnNhZmUgewogICAgICAgIGxldCBfID0gQ2xvc2VIYW5kbGUoaCk7CiAgICB9CiAgICByLm9rKCk/OwogICAgU29tZShTdHJpbmc6OmZyb21fdXRmMTZfbG9zc3koJmJ1ZlsuLmxlbiBhcyB1c2l6ZV0pKQp9CgovLy8gVHJ1ZSB3aGVuIHdlIGFyZSBkZW5pZWQgUFJPQ0VTU19URVJNSU5BVEUgKHRoZSBwcm9jZXNzIHJ1bnMgZWxldmF0ZWQgb3IKLy8vIGJlbG9uZ3MgdG8gYW5vdGhlciB1c2VyKS4KcHViIGZuIG5lZWRzX2FkbWluKHBpZDogdTMyKSAtPiBib29sIHsKICAgIG1hdGNoIHVuc2FmZSB7IE9wZW5Qcm9jZXNzKFBST0NFU1NfVEVSTUlOQVRFLCBmYWxzZSwgcGlkKSB9IHsKICAgICAgICBPayhoKSA9PiB7CiAgICAgICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgICAgICBsZXQgXyA9IENsb3NlSGFuZGxlKGgpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGZhbHNlCiAgICAgICAgfQogICAgICAgIEVycihlKSA9PiBlLmNvZGUoKSA9PSBFUlJPUl9BQ0NFU1NfREVOSUVELnRvX2hyZXN1bHQoKSwKICAgIH0KfQoKLy8vIFRoZSBleGUncyBGaWxlRGVzY3JpcHRpb24gKCJHb29nbGUgQ2hyb21lIiksIGlmIGl0IGhhcyBvbmUuIFJlYWQgb25jZQovLy8gcGVyIGV4ZSBwYXRoOiB0aGUgZmlsZSBpcyB0b3VjaGVkIGZvciBpdCwgYW5kIHRoZSBhdWRpbyBtZXRlciBhc2tzIGZvcgovLy8gdGhlIHNhbWUgcHJvZ3JhbXMgYWdhaW4gZXZlcnkgZmV3IHNlY29uZHMuCnB1YiBmbiBmaWxlX2Rlc2NyaXB0aW9uKHBhdGg6ICZzdHIpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgIGlmIGxldCBPayhjYWNoZSkgPSBkZXNjcmlwdGlvbl9jYWNoZSgpLmxvY2soKSB7CiAgICAgICAgaWYgbGV0IFNvbWUoaGl0KSA9IGNhY2hlLmdldChwYXRoKSB7CiAgICAgICAgICAgIHJldHVybiBoaXQuY2xvbmUoKTsKICAgICAgICB9CiAgICB9CiAgICBsZXQgZm91bmQgPSByZWFkX2ZpbGVfZGVzY3JpcHRpb24ocGF0aCk7CiAgICBpZiBsZXQgT2sobXV0IGNhY2hlKSA9IGRlc2NyaXB0aW9uX2NhY2hlKCkubG9jaygpIHsKICAgICAgICBjYWNoZS5pbnNlcnQocGF0aC50b19zdHJpbmcoKSwgZm91bmQuY2xvbmUoKSk7CiAgICB9CiAgICBmb3VuZAp9CgovLy8gRmlsZURlc2NyaXB0aW9ucyBhbHJlYWR5IHJlYWQsIGJ5IGV4ZSBwYXRoLgpmbiBkZXNjcmlwdGlvbl9jYWNoZSgpIC0+ICYnc3RhdGljIHN0ZDo6c3luYzo6TXV0ZXg8SGFzaE1hcDxTdHJpbmcsIE9wdGlvbjxTdHJpbmc+Pj4gewogICAgc3RhdGljIENBQ0hFOiBzdGQ6OnN5bmM6Ok9uY2VMb2NrPHN0ZDo6c3luYzo6TXV0ZXg8SGFzaE1hcDxTdHJpbmcsIE9wdGlvbjxTdHJpbmc+Pj4+ID0gc3RkOjpzeW5jOjpPbmNlTG9jazo6bmV3KCk7CiAgICBDQUNIRS5nZXRfb3JfaW5pdCh8fCBzdGQ6OnN5bmM6Ok11dGV4OjpuZXcoSGFzaE1hcDo6bmV3KCkpKQp9CgpmbiByZWFkX2ZpbGVfZGVzY3JpcHRpb24ocGF0aDogJnN0cikgLT4gT3B0aW9uPFN0cmluZz4gewogICAgbGV0IHAgPSBIU1RSSU5HOjpmcm9tKHBhdGgpOwogICAgbGV0IHNpemUgPSB1bnNhZmUgeyBHZXRGaWxlVmVyc2lvbkluZm9TaXplVygmcCwgTm9uZSkgfTsKICAgIGlmIHNpemUgPT0gMCB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBsZXQgbXV0IGRhdGEgPSB2ZWMhWzB1ODsgc2l6ZSBhcyB1c2l6ZV07CiAgICB1bnNhZmUgeyBHZXRGaWxlVmVyc2lvbkluZm9XKCZwLCBOb25lLCBzaXplLCBkYXRhLmFzX211dF9wdHIoKS5jYXN0KCkpIH0ub2soKT87CiAgICBsZXQgYmxvY2sgPSBkYXRhLmFzX3B0cigpIGFzICpjb25zdCBjX3ZvaWQ7CiAgICBsZXQgbXV0IHB0cjogKm11dCBjX3ZvaWQgPSBzdGQ6OnB0cjo6bnVsbF9tdXQoKTsKICAgIGxldCBtdXQgbGVuID0gMHUzMjsKICAgIGxldCBsYW5nID0gaWYgdW5zYWZlIHsgVmVyUXVlcnlWYWx1ZVcoYmxvY2ssIHchKCJcXFZhckZpbGVJbmZvXFxUcmFuc2xhdGlvbiIpLCAmbXV0IHB0ciwgJm11dCBsZW4pIH0uYXNfYm9vbCgpCiAgICAgICAgJiYgbGVuID49IDQKICAgIHsKICAgICAgICBsZXQgcGFpciA9IHVuc2FmZSB7IHN0ZDo6c2xpY2U6OmZyb21fcmF3X3BhcnRzKHB0ciBhcyAqY29uc3QgdTE2LCAyKSB9OwogICAgICAgIGZvcm1hdCEoIns6MDR4fXs6MDR4fSIsIHBhaXJbMF0sIHBhaXJbMV0pCiAgICB9IGVsc2UgewogICAgICAgICIwNDA5MDRiMCIudG9fc3RyaW5nKCkKICAgIH07CiAgICBsZXQgc3ViID0gSFNUUklORzo6ZnJvbShmb3JtYXQhKCJcXFN0cmluZ0ZpbGVJbmZvXFx7bGFuZ31cXEZpbGVEZXNjcmlwdGlvbiIpKTsKICAgIGlmICF1bnNhZmUgeyBWZXJRdWVyeVZhbHVlVyhibG9jaywgJnN1YiwgJm11dCBwdHIsICZtdXQgbGVuKSB9LmFzX2Jvb2woKSB8fCBsZW4gPT0gMCB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBsZXQgdGV4dCA9IHVuc2FmZSB7IHN0ZDo6c2xpY2U6OmZyb21fcmF3X3BhcnRzKHB0ciBhcyAqY29uc3QgdTE2LCBsZW4gYXMgdXNpemUpIH07CiAgICBmaXJzdF9zdHJpbmcodGV4dCkKfQoKLy8vIFVwIHRvIHRoZSBmaXJzdCB6ZXJvOiBzb21lIHByb2dyYW1zIGdpdmUgYSB3cm9uZyBsZW5ndGgsIGFuZCB3aGF0IGZvbGxvd3MKLy8vIGluIHRoZWlyIHJlc291cmNlcyBjb21lcyBhbG9uZy4KZm4gZmlyc3Rfc3RyaW5nKHRleHQ6ICZbdTE2XSkgLT4gT3B0aW9uPFN0cmluZz4gewogICAgbGV0IHMgPSBTdHJpbmc6OmZyb21fdXRmMTZfbG9zc3kodGV4dC5zcGxpdCh8Y3wgKmMgPT0gMCkubmV4dCgpPykudHJpbSgpLnRvX3N0cmluZygpOwogICAgKCFzLmlzX2VtcHR5KCkpLnRoZW5fc29tZShzKQp9CgovLy8gUGF0aCArIGRlc2NyaXB0aW9uIGNhY2hlLCBrZXllZCBieSB0aGUgbG93ZXJjYXNlIGltYWdlIG5hbWUuCiNbZGVyaXZlKERlZmF1bHQpXQpwdWIgc3RydWN0IE5hbWVzIHsKICAgIGJ5X2tleTogSGFzaE1hcDxTdHJpbmcsIChPcHRpb248U3RyaW5nPiwgT3B0aW9uPFN0cmluZz4pPiwKICAgIGFkbWluOiBIYXNoTWFwPFByb2NJZCwgYm9vbD4sCn0KCmltcGwgTmFtZXMgewogICAgLy8vIChleGUgcGF0aCwgRmlsZURlc2NyaXB0aW9uKSBmb3IgYSBncm91cDsgdHJpZXMgZWFjaCBwaWQgdW50aWwgb25lIG9wZW5zLgogICAgcHViIGZuIHJlc29sdmUoJm11dCBzZWxmLCBrZXk6ICZzdHIsIHByb2NzOiAmW1Byb2NJZF0pIC0+IChPcHRpb248U3RyaW5nPiwgT3B0aW9uPFN0cmluZz4pIHsKICAgICAgICBpZiBsZXQgU29tZSh2KSA9IHNlbGYuYnlfa2V5LmdldChrZXkpIHsKICAgICAgICAgICAgcmV0dXJuIHYuY2xvbmUoKTsKICAgICAgICB9CiAgICAgICAgbGV0IHBhdGggPSBwcm9jcy5pdGVyKCkuZmluZF9tYXAofHB8IGV4ZV9wYXRoKHAucGlkKSk7CiAgICAgICAgbGV0IGRlc2MgPSBwYXRoLmFzX2RlcmVmKCkuYW5kX3RoZW4oZmlsZV9kZXNjcmlwdGlvbik7CiAgICAgICAgc2VsZi5ieV9rZXkuaW5zZXJ0KGtleS50b19zdHJpbmcoKSwgKHBhdGguY2xvbmUoKSwgZGVzYy5jbG9uZSgpKSk7CiAgICAgICAgKHBhdGgsIGRlc2MpCiAgICB9CgogICAgcHViIGZuIGFkbWluKCZtdXQgc2VsZiwgaWQ6IFByb2NJZCkgLT4gYm9vbCB7CiAgICAgICAgKnNlbGYuYWRtaW4uZW50cnkoaWQpLm9yX2luc2VydF93aXRoKHx8IG5lZWRzX2FkbWluKGlkLnBpZCkpCiAgICB9CgogICAgLy8vIERyb3AgY2FjaGVkIGFkbWluIHJlc3VsdHMgZm9yIHByb2Nlc3NlcyB0aGF0IGFyZSBnb25lLgogICAgcHViIGZuIHJldGFpbigmbXV0IHNlbGYsIGFsaXZlOiAmc3RkOjpjb2xsZWN0aW9uczo6SGFzaFNldDxQcm9jSWQ+KSB7CiAgICAgICAgc2VsZi5hZG1pbi5yZXRhaW4ofGlkLCBffCBhbGl2ZS5jb250YWlucyhpZCkpOwogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBhX25hbWVfZW5kc19hdF9pdHNfZmlyc3RfemVybygpIHsKICAgICAgICBsZXQgbmFtZSA9IHx0OiAmc3RyfCBmaXJzdF9zdHJpbmcoJnQuZW5jb2RlX3V0ZjE2KCkuY29sbGVjdDo6PFZlYzx1MTY+PigpKTsKICAgICAgICBhc3NlcnRfZXEhKG5hbWUoIlNvbWUgQXBwXDBcMDhcdXsxOH1cdXsxfUZpbGVWZXIiKS5hc19kZXJlZigpLCBTb21lKCJTb21lIEFwcCIpKTsKICAgICAgICBhc3NlcnRfZXEhKChuYW1lKCJPdGhlciIpLmFzX2RlcmVmKCksIG5hbWUoIlwweCIpLCBuYW1lKCIiKSksIChTb21lKCJPdGhlciIpLCBOb25lLCBOb25lKSk7CiAgICB9Cn0K
+//! Raw readers for the task manager sampler: processes, CPU, memory, GPU,
+//! disk, network, and names. Every reader fails soft (None / empty).
+
+use std::collections::HashMap;
+use std::ffi::c_void;
+
+use windows::Wdk::System::SystemInformation::{NtQuerySystemInformation, SystemProcessInformation};
+use windows::Win32::Foundation::{
+    CloseHandle, ERROR_ACCESS_DENIED, FILETIME, FreeLibrary, HMODULE, STATUS_INFO_LENGTH_MISMATCH, UNICODE_STRING,
+};
+use windows::Win32::Graphics::Dxgi::{CreateDXGIFactory1, IDXGIFactory1};
+use windows::Win32::NetworkManagement::IpHelper::{FreeMibTable, GetIfTable2, MIB_IF_TABLE2};
+use windows::Win32::NetworkManagement::Ndis::IfOperStatusUp;
+use windows::Win32::Storage::FileSystem::{GetFileVersionInfoSizeW, GetFileVersionInfoW, VerQueryValueW};
+use windows::Win32::System::LibraryLoader::{GetProcAddress, LoadLibraryW};
+use windows::Win32::System::Performance::{
+    PDH_FMT_COUNTERVALUE, PDH_FMT_COUNTERVALUE_ITEM_W, PDH_FMT_DOUBLE, PDH_HCOUNTER, PDH_HQUERY, PDH_MORE_DATA,
+    PdhAddEnglishCounterW, PdhCloseQuery, PdhCollectQueryData, PdhGetFormattedCounterArrayW,
+    PdhGetFormattedCounterValue, PdhOpenQueryW,
+};
+use windows::Win32::System::SystemInformation::{GlobalMemoryStatusEx, MEMORYSTATUSEX};
+use windows::Win32::System::Threading::{
+    GetSystemTimes, OpenProcess, PROCESS_NAME_WIN32, PROCESS_QUERY_LIMITED_INFORMATION, PROCESS_TERMINATE,
+    QueryFullProcessImageNameW,
+};
+use windows::core::{HSTRING, PCWSTR, PWSTR, s, w};
+
+use super::calc::{ProcId, ProcRaw};
+
+/// The documented head of SYSTEM_PROCESS_INFORMATION. windows-rs hides the
+/// private working set and the times inside `Reserved1`.
+#[repr(C)]
+struct SpiHead {
+    next_entry_offset: u32,
+    number_of_threads: u32,
+    working_set_private_size: i64,
+    hard_fault_count: u32,
+    number_of_threads_high_watermark: u32,
+    cycle_time: u64,
+    create_time: i64,
+    user_time: i64,
+    kernel_time: i64,
+    image_name: UNICODE_STRING,
+    base_priority: i32,
+    unique_process_id: usize,
+}
+const _: () = assert!(std::mem::offset_of!(SpiHead, image_name) == 56);
+const _: () = assert!(std::mem::offset_of!(SpiHead, unique_process_id) == 80);
+
+/// Reusable buffer for the process snapshot (one syscall per tick).
+#[derive(Default)]
+pub struct ProcReader {
+    buf: Vec<u64>,
+}
+
+impl ProcReader {
+    /// Every process except the System Idle Process (pid 0).
+    pub fn read(&mut self) -> Vec<ProcRaw> {
+        if self.buf.is_empty() {
+            self.buf = vec![0; 64 * 1024];
+        }
+        loop {
+            let bytes = (self.buf.len() * 8) as u32;
+            let mut needed = 0u32;
+            let st = unsafe {
+                NtQuerySystemInformation(SystemProcessInformation, self.buf.as_mut_ptr().cast(), bytes, &mut needed)
+            };
+            if st == STATUS_INFO_LENGTH_MISMATCH {
+                // Processes can start between calls; leave headroom.
+                self.buf = vec![0; (needed as usize + 64 * 1024) / 8];
+                continue;
+            }
+            if st.is_err() {
+                return Vec::new();
+            }
+            return unsafe { parse_spi(self.buf.as_ptr().cast(), bytes as usize) };
+        }
+    }
+}
+
+unsafe fn parse_spi(base: *const u8, len: usize) -> Vec<ProcRaw> {
+    let mut out = Vec::with_capacity(400);
+    let mut off = 0usize;
+    loop {
+        if off + size_of::<SpiHead>() > len {
+            break;
+        }
+        let e = unsafe { &*(base.add(off) as *const SpiHead) };
+        let pid = e.unique_process_id as u32;
+        if pid != 0 {
+            let name = &e.image_name;
+            let image = if name.Buffer.is_null() || name.Length == 0 {
+                if pid == 4 { "System".to_string() } else { String::new() }
+            } else {
+                let s = unsafe { std::slice::from_raw_parts(name.Buffer.0, name.Length as usize / 2) };
+                String::from_utf16_lossy(s)
+            };
+            out.push(ProcRaw {
+                id: ProcId { pid, create_time: e.create_time as u64 },
+                image,
+                cpu_100ns: (e.kernel_time + e.user_time) as u64,
+                private_ws: e.working_set_private_size.max(0) as u64,
+            });
+        }
+        if e.next_entry_offset == 0 {
+            break;
+        }
+        off += e.next_entry_offset as usize;
+    }
+    out
+}
+
+fn ft(f: FILETIME) -> u64 {
+    (f.dwHighDateTime as u64) << 32 | f.dwLowDateTime as u64
+}
+
+/// (idle, kernel + user) in 100 ns units; kernel includes idle.
+pub fn system_times() -> Option<(u64, u64)> {
+    let (mut idle, mut kernel, mut user) = (FILETIME::default(), FILETIME::default(), FILETIME::default());
+    unsafe { GetSystemTimes(Some(&mut idle), Some(&mut kernel), Some(&mut user)) }.ok()?;
+    Some((ft(idle), ft(kernel) + ft(user)))
+}
+
+/// Machine CPU % between two `system_times` readings.
+pub fn system_cpu(prev: (u64, u64), cur: (u64, u64)) -> f32 {
+    let idle = cur.0.saturating_sub(prev.0) as f64;
+    let total = cur.1.saturating_sub(prev.1) as f64;
+    if total <= 0.0 {
+        return 0.0;
+    }
+    ((1.0 - idle / total) * 100.0).clamp(0.0, 100.0) as f32
+}
+
+/// (used, total) physical memory in bytes.
+pub fn memory() -> (u64, u64) {
+    let mut m = MEMORYSTATUSEX { dwLength: size_of::<MEMORYSTATUSEX>() as u32, ..Default::default() };
+    match unsafe { GlobalMemoryStatusEx(&mut m) } {
+        Ok(()) => (m.ullTotalPhys - m.ullAvailPhys, m.ullTotalPhys),
+        Err(_) => (0, 0),
+    }
+}
+
+/// Total octets moved on hardware interfaces that are up.
+pub fn net_octets() -> u64 {
+    let (down, up) = net_octets_each_way();
+    down + up
+}
+
+/// Octets received and sent on hardware interfaces that are up. Filter-layer
+/// duplicates (QoS, WFP) and loopback are skipped so nothing counts twice.
+pub fn net_octets_each_way() -> (u64, u64) {
+    const HARDWARE: u8 = 1;
+    const FILTER: u8 = 2;
+    const LOOPBACK: u32 = 24;
+    let mut table: *mut MIB_IF_TABLE2 = std::ptr::null_mut();
+    if unsafe { GetIfTable2(&mut table) }.is_err() || table.is_null() {
+        return (0, 0);
+    }
+    let total = unsafe {
+        let t = &*table;
+        std::slice::from_raw_parts(t.Table.as_ptr(), t.NumEntries as usize)
+            .iter()
+            .filter(|r| {
+                let f = r.InterfaceAndOperStatusFlags._bitfield;
+                r.Type != LOOPBACK && r.OperStatus == IfOperStatusUp && f & HARDWARE != 0 && f & FILTER == 0
+            })
+            .fold((0, 0), |(down, up), r| (down + r.InOctets, up + r.OutOctets))
+    };
+    unsafe { FreeMibTable(table as *const c_void) };
+    total
+}
+
+/// PDH query for GPU engines and total disk throughput.
+pub struct Pdh {
+    query: PDH_HQUERY,
+    gpu: Option<PDH_HCOUNTER>,
+    disk: Option<PDH_HCOUNTER>,
+}
+
+impl Pdh {
+    pub fn open() -> Option<Pdh> {
+        let mut query = PDH_HQUERY::default();
+        if unsafe { PdhOpenQueryW(PCWSTR::null(), 0, &mut query) } != 0 {
+            return None;
+        }
+        let add = |path: PCWSTR| {
+            let mut c = PDH_HCOUNTER::default();
+            (unsafe { PdhAddEnglishCounterW(query, path, 0, &mut c) } == 0).then_some(c)
+        };
+        let gpu = add(w!("\\GPU Engine(*)\\Utilization Percentage"));
+        let disk = add(w!("\\PhysicalDisk(_Total)\\Disk Bytes/sec"));
+        Some(Pdh { query, gpu, disk })
+    }
+
+    pub fn collect(&self) {
+        unsafe { PdhCollectQueryData(self.query) };
+    }
+
+    pub fn disk_bps(&self) -> u64 {
+        let Some(c) = self.disk else { return 0 };
+        let mut v = PDH_FMT_COUNTERVALUE::default();
+        if unsafe { PdhGetFormattedCounterValue(c, PDH_FMT_DOUBLE, None, &mut v) } != 0 {
+            return 0;
+        }
+        unsafe { v.Anonymous.doubleValue }.max(0.0) as u64
+    }
+
+    /// (instance name, utilisation %) for every GPU engine instance.
+    pub fn gpu_instances(&self) -> Vec<(String, f64)> {
+        let Some(c) = self.gpu else { return Vec::new() };
+        let (mut size, mut count) = (0u32, 0u32);
+        let st = unsafe { PdhGetFormattedCounterArrayW(c, PDH_FMT_DOUBLE, &mut size, &mut count, None) };
+        if st != PDH_MORE_DATA || size == 0 {
+            return Vec::new();
+        }
+        // u64 storage keeps the item array 8-byte aligned.
+        let mut buf = vec![0u64; (size as usize).div_ceil(8)];
+        let items = buf.as_mut_ptr() as *mut PDH_FMT_COUNTERVALUE_ITEM_W;
+        if unsafe { PdhGetFormattedCounterArrayW(c, PDH_FMT_DOUBLE, &mut size, &mut count, Some(items)) } != 0 {
+            return Vec::new();
+        }
+        unsafe { std::slice::from_raw_parts(items, count as usize) }
+            .iter()
+            .filter(|i| i.FmtValue.CStatus == 0)
+            .map(|i| {
+                let name = unsafe { i.szName.to_string() }.unwrap_or_default();
+                (name, unsafe { i.FmtValue.Anonymous.doubleValue })
+            })
+            .collect()
+    }
+}
+
+impl Drop for Pdh {
+    fn drop(&mut self) {
+        unsafe { PdhCloseQuery(self.query) };
+    }
+}
+
+/// Low part of the LUID of the first NVIDIA adapter, if there is one.
+pub fn nvidia_luid() -> Option<u32> {
+    const NVIDIA: u32 = 0x10DE;
+    let f: IDXGIFactory1 = unsafe { CreateDXGIFactory1() }.ok()?;
+    (0..8).find_map(|i| {
+        let d = unsafe { f.EnumAdapters1(i).ok()?.GetDesc1().ok()? };
+        (d.VendorId == NVIDIA).then_some(d.AdapterLuid.LowPart)
+    })
+}
+
+type NvmlFn0 = unsafe extern "C" fn() -> i32;
+type NvmlHandle = unsafe extern "C" fn(u32, *mut *mut c_void) -> i32;
+type NvmlTemp = unsafe extern "C" fn(*mut c_void, u32, *mut u32) -> i32;
+
+/// NVIDIA temperature through nvml.dll, loaded at runtime.
+pub struct Nvml {
+    lib: HMODULE,
+    device: *mut c_void,
+    temp: NvmlTemp,
+    shutdown: NvmlFn0,
+}
+
+impl Nvml {
+    pub fn load() -> Option<Nvml> {
+        let lib = unsafe { LoadLibraryW(w!("nvml.dll")) }.ok()?;
+        let n = unsafe { Self::bind(lib) };
+        if n.is_none() {
+            unsafe {
+                let _ = FreeLibrary(lib);
+            }
+        }
+        n
+    }
+
+    unsafe fn bind(lib: HMODULE) -> Option<Nvml> {
+        unsafe {
+            let init: NvmlFn0 = std::mem::transmute(GetProcAddress(lib, s!("nvmlInit_v2"))?);
+            let handle: NvmlHandle = std::mem::transmute(GetProcAddress(lib, s!("nvmlDeviceGetHandleByIndex_v2"))?);
+            let temp: NvmlTemp = std::mem::transmute(GetProcAddress(lib, s!("nvmlDeviceGetTemperature"))?);
+            let shutdown: NvmlFn0 = std::mem::transmute(GetProcAddress(lib, s!("nvmlShutdown"))?);
+            if init() != 0 {
+                return None;
+            }
+            let mut device = std::ptr::null_mut();
+            if handle(0, &mut device) != 0 {
+                shutdown();
+                return None;
+            }
+            Some(Nvml { lib, device, temp, shutdown })
+        }
+    }
+
+    pub fn temperature(&self) -> Option<u32> {
+        const NVML_TEMPERATURE_GPU: u32 = 0;
+        let mut t = 0u32;
+        (unsafe { (self.temp)(self.device, NVML_TEMPERATURE_GPU, &mut t) } == 0).then_some(t)
+    }
+}
+
+impl Drop for Nvml {
+    fn drop(&mut self) {
+        unsafe {
+            (self.shutdown)();
+            let _ = FreeLibrary(self.lib);
+        }
+    }
+}
+
+/// Full Win32 path of a process's exe (None for protected processes).
+pub fn exe_path(pid: u32) -> Option<String> {
+    let h = unsafe { OpenProcess(PROCESS_QUERY_LIMITED_INFORMATION, false, pid) }.ok()?;
+    let mut buf = [0u16; 1024];
+    let mut len = buf.len() as u32;
+    let r = unsafe { QueryFullProcessImageNameW(h, PROCESS_NAME_WIN32, PWSTR(buf.as_mut_ptr()), &mut len) };
+    unsafe {
+        let _ = CloseHandle(h);
+    }
+    r.ok()?;
+    Some(String::from_utf16_lossy(&buf[..len as usize]))
+}
+
+/// True when we are denied PROCESS_TERMINATE (the process runs elevated or
+/// belongs to another user).
+pub fn needs_admin(pid: u32) -> bool {
+    match unsafe { OpenProcess(PROCESS_TERMINATE, false, pid) } {
+        Ok(h) => {
+            unsafe {
+                let _ = CloseHandle(h);
+            }
+            false
+        }
+        Err(e) => e.code() == ERROR_ACCESS_DENIED.to_hresult(),
+    }
+}
+
+/// The exe's FileDescription ("Google Chrome"), if it has one. Read once
+/// per exe path: the file is touched for it, and the audio meter asks for
+/// the same programs again every few seconds.
+pub fn file_description(path: &str) -> Option<String> {
+    if let Ok(cache) = description_cache().lock() {
+        if let Some(hit) = cache.get(path) {
+            return hit.clone();
+        }
+    }
+    let found = read_file_description(path);
+    if let Ok(mut cache) = description_cache().lock() {
+        cache.insert(path.to_string(), found.clone());
+    }
+    found
+}
+
+/// FileDescriptions already read, by exe path.
+fn description_cache() -> &'static std::sync::Mutex<HashMap<String, Option<String>>> {
+    static CACHE: std::sync::OnceLock<std::sync::Mutex<HashMap<String, Option<String>>>> = std::sync::OnceLock::new();
+    CACHE.get_or_init(|| std::sync::Mutex::new(HashMap::new()))
+}
+
+fn read_file_description(path: &str) -> Option<String> {
+    let p = HSTRING::from(path);
+    let size = unsafe { GetFileVersionInfoSizeW(&p, None) };
+    if size == 0 {
+        return None;
+    }
+    let mut data = vec![0u8; size as usize];
+    unsafe { GetFileVersionInfoW(&p, None, size, data.as_mut_ptr().cast()) }.ok()?;
+    let block = data.as_ptr() as *const c_void;
+    let mut ptr: *mut c_void = std::ptr::null_mut();
+    let mut len = 0u32;
+    let lang = if unsafe { VerQueryValueW(block, w!("\\VarFileInfo\\Translation"), &mut ptr, &mut len) }.as_bool()
+        && len >= 4
+    {
+        let pair = unsafe { std::slice::from_raw_parts(ptr as *const u16, 2) };
+        format!("{:04x}{:04x}", pair[0], pair[1])
+    } else {
+        "040904b0".to_string()
+    };
+    let sub = HSTRING::from(format!("\\StringFileInfo\\{lang}\\FileDescription"));
+    if !unsafe { VerQueryValueW(block, &sub, &mut ptr, &mut len) }.as_bool() || len == 0 {
+        return None;
+    }
+    let text = unsafe { std::slice::from_raw_parts(ptr as *const u16, len as usize) };
+    first_string(text)
+}
+
+/// Up to the first zero: some programs give a wrong length, and what follows
+/// in their resources comes along.
+fn first_string(text: &[u16]) -> Option<String> {
+    let s = String::from_utf16_lossy(text.split(|c| *c == 0).next()?).trim().to_string();
+    (!s.is_empty()).then_some(s)
+}
+
+/// Path + description cache, keyed by the lowercase image name.
+#[derive(Default)]
+pub struct Names {
+    by_key: HashMap<String, (Option<String>, Option<String>)>,
+    admin: HashMap<ProcId, bool>,
+}
+
+impl Names {
+    /// (exe path, FileDescription) for a group; tries each pid until one opens.
+    pub fn resolve(&mut self, key: &str, procs: &[ProcId]) -> (Option<String>, Option<String>) {
+        if let Some(v) = self.by_key.get(key) {
+            return v.clone();
+        }
+        let path = procs.iter().find_map(|p| exe_path(p.pid));
+        let desc = path.as_deref().and_then(file_description);
+        self.by_key.insert(key.to_string(), (path.clone(), desc.clone()));
+        (path, desc)
+    }
+
+    pub fn admin(&mut self, id: ProcId) -> bool {
+        *self.admin.entry(id).or_insert_with(|| needs_admin(id.pid))
+    }
+
+    /// Drop cached admin results for processes that are gone.
+    pub fn retain(&mut self, alive: &std::collections::HashSet<ProcId>) {
+        self.admin.retain(|id, _| alive.contains(id));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_name_ends_at_its_first_zero() {
+        let name = |t: &str| first_string(&t.encode_utf16().collect::<Vec<u16>>());
+        assert_eq!(name("Some App\0\08\u{18}\u{1}FileVer").as_deref(), Some("Some App"));
+        assert_eq!((name("Other").as_deref(), name("\0x"), name("")), (Some("Other"), None, None));
+    }
+}

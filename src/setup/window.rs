@@ -1,1 +1,514 @@
-Ly8hIFRoZSBzZXR1cCdzIHdpbmRvdzogb25lIHNtYWxsIHBhZ2UgZm9yIGluc3RhbGxpbmcsIG9uZSBmb3IgcmVtb3ZpbmcuCgp1c2UgY3JhdGU6OmkxOG46Ont0ciwgdHJmfTsKdXNlIHN0ZDo6cGF0aDo6UGF0aEJ1ZjsKdXNlIHN0ZDo6c3luYzo6bXBzYzo6e1JlY2VpdmVyLCBTZW5kZXIsIGNoYW5uZWx9OwoKdXNlIHdpbmRvd3M6OkZvdW5kYXRpb246Ok51bWVyaWNzOjpWZWN0b3IyOwp1c2Ugd2luZG93czo6VUk6OkNvbXBvc2l0aW9uOjpEZXNrdG9wOjpEZXNrdG9wV2luZG93VGFyZ2V0Owp1c2Ugd2luZG93czo6VUk6OkNvbXBvc2l0aW9uOjp7Q29tcG9zaXRpb25EcmF3aW5nU3VyZmFjZSwgQ29tcG9zaXRpb25TdHJldGNoLCBTcHJpdGVWaXN1YWx9Owp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OntIV05ELCBMUEFSQU0sIExSRVNVTFQsIFBPSU5ULCBSRUNULCBXUEFSQU19Owp1c2Ugd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpHZGk6OntHZXRNb25pdG9ySW5mb1csIE1PTklUT1JfREVGQVVMVFRPUFJJTUFSWSwgTU9OSVRPUklORk8sIE1vbml0b3JGcm9tUG9pbnR9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjp7Q0xTQ1RYX0lOUFJPQ19TRVJWRVIsIENvQ3JlYXRlSW5zdGFuY2UsIENvVGFza01lbUZyZWV9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6TGlicmFyeUxvYWRlcjo6R2V0TW9kdWxlSGFuZGxlVzsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OldpblJUOjpDb21wb3NpdGlvbjo6SUNvbXBvc2l0b3JEZXNrdG9wSW50ZXJvcDsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6SGlEcGk6OntBZGp1c3RXaW5kb3dSZWN0RXhGb3JEcGksIEdldERwaUZvcldpbmRvd307CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OklucHV0OjpLZXlib2FyZEFuZE1vdXNlOjp7VklSVFVBTF9LRVksIFZLX0VTQ0FQRSwgVktfUkVUVVJOfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6U2hlbGw6OntGT1NfRk9SQ0VGSUxFU1lTVEVNLCBGT1NfUElDS0ZPTERFUlMsIEZpbGVPcGVuRGlhbG9nLCBJRmlsZU9wZW5EaWFsb2csIFNJR0ROX0ZJTEVTWVNQQVRIfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6ewogICAgQ1dfVVNFREVGQVVMVCwgQ3JlYXRlV2luZG93RXhXLCBEZWZXaW5kb3dQcm9jVywgRGVzdHJveVdpbmRvdywgRGlzcGF0Y2hNZXNzYWdlVywgR1dMUF9VU0VSREFUQSwgR2V0Q2xpZW50UmVjdCwgR2V0TWVzc2FnZVcsIEdldFdpbmRvd0xvbmdQdHJXLCBJRENfQVJST1csIExvYWRDdXJzb3JXLCBMb2FkSWNvblcsCiAgICBNQl9JQ09ORVJST1IsIE1CX09LLCBNU0csIE1lc3NhZ2VCb3hXLCBQb3N0TWVzc2FnZVcsIFBvc3RRdWl0TWVzc2FnZSwgUmVnaXN0ZXJDbGFzc0V4VywgU1dfU0hPV05PUk1BTCwgU1dQX05PQUNUSVZBVEUsIFNXUF9OT1pPUkRFUiwgU2V0V2luZG93TG9uZ1B0clcsIFNldFdpbmRvd1BvcywgU2hvd1dpbmRvdywKICAgIFRyYW5zbGF0ZU1lc3NhZ2UsIFdJTkRPV19TVFlMRSwgV01fQVBQLCBXTV9DTE9TRSwgV01fREVTVFJPWSwgV01fRFBJQ0hBTkdFRCwgV01fS0VZRE9XTiwgV01fTEJVVFRPTkRPV04sIFdNX05DREVTVFJPWSwgV01fU0laRSwgV05EQ0xBU1NFWFcsIFdTX0NBUFRJT04sIFdTX0VYX05PUkVESVJFQ1RJT05CSVRNQVAsCiAgICBXU19NSU5JTUlaRUJPWCwgV1NfT1ZFUkxBUFBFRCwgV1NfU1lTTUVOVSwKfTsKdXNlIHdpbmRvd3M6OmNvcmU6OntIU1RSSU5HLCBJbnRlcmZhY2UsIFBDV1NUUiwgUmVzdWx0LCB3fTsKCnVzZSBzdXBlcjo6aWRlbnRpdHk6Ok91dGNvbWU7CnVzZSBzdXBlcjo6aW5zdGFsbDsKdXNlIGNyYXRlOjpjb25maWc6OntSZ2JhLCBUaGVtZX07CnVzZSBjcmF0ZTo6bGF5b3V0OjpSZWN0RjsKdXNlIGNyYXRlOjpsb2c7CnVzZSBjcmF0ZTo6cmVuZGVyOjpkZXZpY2U6OlJlbmRlckRldmljZTsKdXNlIGNyYXRlOjpzZXR0aW5nczo6d2lkZ2V0czo6e3NlbGYsIHN3aXRjaH07CnVzZSBjcmF0ZTo6c2V0dGluZ3M6OndpbmRvdzo6e2F1cm9yYSwgZ2xhc3MsIHJhaXNlfTsKdXNlIGNyYXRlOjp1aTo6cGFpbnRlcjo6e0FsaWduLCBQYWludGVyLCBUZXh0Q2FjaGUsIFRleHRTdHlsZSwgZHJhd19vbn07Cgpjb25zdCBDTEFTUzogUENXU1RSID0gdyEoIlBpeGVsUGVyY2hTZXR1cCIpOwpjb25zdCBXOiBmMzIgPSA1MjAuMDsKY29uc3QgSDogZjMyID0gMzcyLjA7CmNvbnN0IFBBRDogZjMyID0gMjguMDsKY29uc3QgTElORTogZjMyID0gMTguMDsKY29uc3QgU1RZTEU6IFdJTkRPV19TVFlMRSA9IFdJTkRPV19TVFlMRShXU19PVkVSTEFQUEVELjAgfCBXU19DQVBUSU9OLjAgfCBXU19TWVNNRU5VLjAgfCBXU19NSU5JTUlaRUJPWC4wKTsKLy8vIFRoZSB3b3JrIGluIHRoZSBiYWNrZ3JvdW5kIGlzIGRvbmUuCmNvbnN0IFdNX0RPTkU6IHUzMiA9IFdNX0FQUCArIDE7Ci8vLyBDbG9zZSB0aGUgd2luZG93IChvbmNlIG5vdGhpbmcgb2YgaXQgaXMgcnVubmluZyBhbnkgbW9yZSkuCmNvbnN0IFdNX0xFQVZFOiB1MzIgPSBXTV9BUFAgKyAyOwovLy8gVGhlIGZpcnN0IFdpbmRvd3MgMTEuCmNvbnN0IFdJTkRPV1NfMTE6IHUzMiA9IDIyMDAwOwpjb25zdCBXSElURTogUmdiYSA9IFJnYmEoMHhGRiwgMHhGRiwgMHhGRiwgMHhGRik7CmNvbnN0IElOSzogUmdiYSA9IFJnYmEoMHgxMCwgMHgxMCwgMHgxMiwgMHhGRik7CgpmbiBmYWludChhOiB1OCkgLT4gUmdiYSB7CiAgICBSZ2JhKDB4RkYsIDB4RkYsIDB4RkYsIGEpCn0KCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIGVudW0gUGFnZSB7CiAgICBJbnN0YWxsIHsgZGlyOiBQYXRoQnVmLCBub3RpZmljYXRpb25zOiBib29sIH0sCiAgICBSZW1vdmUgeyBkaXI6IFBhdGhCdWYsIGRhdGE6IGJvb2wgfSwKICAgIC8vLyBXaGF0IGlzIGJlaW5nIGRvbmUuCiAgICBCdXN5KCYnc3RhdGljIHN0ciksCiAgICAvLy8gVGl0bGUgYW5kIHdoYXQgdG8ga25vdzsgdGhlIGFwcCBydW5zLCBvciBpcyBnb25lLgogICAgRG9uZShTdHJpbmcsIFN0cmluZyksCiAgICBUcm91YmxlKFN0cmluZyksCn0KCmltcGwgUGFnZSB7CiAgICBwdWIgZm4gaW5zdGFsbCgpIC0+IFBhZ2UgewogICAgICAgIGlmIGJ1aWxkKCkgPCBXSU5ET1dTXzExIHsKICAgICAgICAgICAgcmV0dXJuIFBhZ2U6OlRyb3VibGUodHIoIlBpeGVsUGVyY2ggbmVlZHMgV2luZG93cyAxMS4iKS5pbnRvKCkpOwogICAgICAgIH0KICAgICAgICBQYWdlOjpJbnN0YWxsIHsgZGlyOiBpbnN0YWxsOjpkZWZhdWx0X2RpcigpLCBub3RpZmljYXRpb25zOiB0cnVlIH0KICAgIH0KCiAgICBwdWIgZm4gcmVtb3ZlKGRpcjogUGF0aEJ1ZikgLT4gUGFnZSB7CiAgICAgICAgUGFnZTo6UmVtb3ZlIHsgZGlyLCBkYXRhOiBmYWxzZSB9CiAgICB9CgogICAgLy8vIFRoZSBtYWluIGJ1dHRvbiwgaWYgdGhlcmUgaXMgb25lLgogICAgZm4gYnV0dG9uKCZzZWxmKSAtPiBPcHRpb248JidzdGF0aWMgc3RyPiB7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIFBhZ2U6Okluc3RhbGwgeyAuLiB9ID0+IFNvbWUodHIoIkluc3RhbGwiKSksCiAgICAgICAgICAgIFBhZ2U6OlJlbW92ZSB7IC4uIH0gPT4gU29tZSh0cigiUmVtb3ZlIikpLAogICAgICAgICAgICBQYWdlOjpCdXN5KF8pID0+IE5vbmUsCiAgICAgICAgICAgIFBhZ2U6OkRvbmUoLi4pIHwgUGFnZTo6VHJvdWJsZShfKSA9PiBTb21lKHRyKCJDbG9zZSIpKSwKICAgICAgICB9CiAgICB9Cn0KCmZuIGJ1aWxkKCkgLT4gdTMyIHsKICAgIHVzZSB3aW5kb3dzOjpXZGs6OlN5c3RlbTo6U3lzdGVtU2VydmljZXM6OlJ0bEdldFZlcnNpb247CiAgICB1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6U3lzdGVtSW5mb3JtYXRpb246Ok9TVkVSU0lPTklORk9XOwogICAgbGV0IG11dCB2ID0gT1NWRVJTSU9OSU5GT1cgeyBkd09TVmVyc2lvbkluZm9TaXplOiBzaXplX29mOjo8T1NWRVJTSU9OSU5GT1c+KCkgYXMgdTMyLCAuLkRlZmF1bHQ6OmRlZmF1bHQoKSB9OwogICAgbGV0IF8gPSB1bnNhZmUgeyBSdGxHZXRWZXJzaW9uKCZtdXQgdikgfTsKICAgIHYuZHdCdWlsZE51bWJlcgp9CgpmbiBpbnN0YWxsZWRfcGFnZShkb25lOiBzdGQ6OnJlc3VsdDo6UmVzdWx0PE9wdGlvbjxPdXRjb21lPiwgU3RyaW5nPikgLT4gUGFnZSB7CiAgICBsZXQgaG93ID0gdHIoIlJlc3QgdGhlIHBvaW50ZXIgb24gdGhlIGlzbGFuZCBhdCB0aGUgdG9wIG9mIHRoZSBzY3JlZW4gdG8gb3BlbiBpdC4gSXQgc3RhcnRzIHdpdGggV2luZG93czsgdGhhdCBhbmQgZXZlcnl0aGluZyBlbHNlIGlzIGluIGl0cyBTZXR0aW5ncy4iKTsKICAgIGxldCBsYXRlciA9IHx3aHk6ICZzdHJ8IGZvcm1hdCEoIntob3d9XG5cbnt9IiwgdHJmKCJOb3RpZmljYXRpb25zIGFyZW4ndCBzZXQgdXA6IHt9LiBZb3UgY2FuIGRvIGl0IGxhdGVyIGluIHRoZSBOb3RpZmljYXRpb25zIHRhYi4iLCAmWyZ3aHldKSk7CiAgICBsZXQgcnVubmluZyA9IHx8IHRyKCJQaXhlbFBlcmNoIGlzIHJ1bm5pbmciKS50b19zdHJpbmcoKTsKICAgIG1hdGNoIGRvbmUgewogICAgICAgIE9rKE5vbmUgfCBTb21lKE91dGNvbWU6OkRvbmUpKSA9PiBQYWdlOjpEb25lKHJ1bm5pbmcoKSwgaG93LmludG8oKSksCiAgICAgICAgT2soU29tZShPdXRjb21lOjpEZWNsaW5lZCkpID0+IFBhZ2U6OkRvbmUocnVubmluZygpLCBsYXRlcih0cigicGVybWlzc2lvbiB3YXNuJ3QgZ2l2ZW4iKSkpLAogICAgICAgIE9rKFNvbWUoT3V0Y29tZTo6RmFpbGVkKGUpKSkgPT4gUGFnZTo6RG9uZShydW5uaW5nKCksIGxhdGVyKGUudHJpbSgpLnRyaW1fZW5kX21hdGNoZXMoJy4nKSkpLAogICAgICAgIEVycihlKSA9PiBQYWdlOjpUcm91YmxlKGUpLAogICAgfQp9CgpmbiByZW1vdmVkX3BhZ2UoZG9uZTogc3RkOjpyZXN1bHQ6OlJlc3VsdDwoKSwgU3RyaW5nPiwgZGF0YTogYm9vbCkgLT4gUGFnZSB7CiAgICBtYXRjaCBkb25lIHsKICAgICAgICBPaygoKSkgaWYgZGF0YSA9PiBQYWdlOjpEb25lKHRyKCJQaXhlbFBlcmNoIGlzIHJlbW92ZWQiKS5pbnRvKCksIHRyKCJJdHMgc2V0dGluZ3MgYW5kIGhpc3RvcnkgYXJlIGdvbmUgdG9vLiIpLmludG8oKSksCiAgICAgICAgT2soKCkpID0+IFBhZ2U6OkRvbmUodHIoIlBpeGVsUGVyY2ggaXMgcmVtb3ZlZCIpLmludG8oKSwgdHIoIkl0cyBzZXR0aW5ncyBhcmUga2VwdCBmb3IgdGhlIG5leHQgdGltZS4iKS5pbnRvKCkpLAogICAgICAgIEVycihlKSA9PiBQYWdlOjpUcm91YmxlKGUpLAogICAgfQp9CgojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSldCmVudW0gSGl0IHsKICAgIE1haW4sCiAgICBGb2xkZXIsCiAgICBTd2l0Y2gsCn0KCnN0cnVjdCBXaW4gewogICAgaHduZDogSFdORCwKICAgIGRldjogUmVuZGVyRGV2aWNlLAogICAgX3RhcmdldDogRGVza3RvcFdpbmRvd1RhcmdldCwKICAgIGNvbnRlbnQ6IFNwcml0ZVZpc3VhbCwKICAgIHN1cmZhY2U6IENvbXBvc2l0aW9uRHJhd2luZ1N1cmZhY2UsCiAgICB0ZXh0OiBUZXh0Q2FjaGUsCiAgICBwYWdlOiBQYWdlLAogICAgaGl0czogVmVjPChSZWN0RiwgSGl0KT4sCiAgICBzY2FsZTogZjMyLAogICAgZG9uZTogKFNlbmRlcjxQYWdlPiwgUmVjZWl2ZXI8UGFnZT4pLAp9CgovLy8gU2hvd3MgdGhlIHdpbmRvdyB1bnRpbCBpdCBpcyBjbG9zZWQuCnB1YiBmbiBzaG93KHBhZ2U6IFBhZ2UpIC0+IHN0ZDo6cmVzdWx0OjpSZXN1bHQ8KCksIFN0cmluZz4gewogICAgcnVuKHBhZ2UpLm1hcF9lcnIofGV8IHsKICAgICAgICBsZXQgdGV4dCA9IEhTVFJJTkc6OmZyb20oZm9ybWF0ISgie31cbnt9IiwgdHIoIlRoZSB3aW5kb3cgY291bGRuJ3QgYmUgb3BlbmVkLiIpLCBlLm1lc3NhZ2UoKSkpOwogICAgICAgIHVuc2FmZSB7IE1lc3NhZ2VCb3hXKE5vbmUsICZ0ZXh0LCB3ISgiUGl4ZWxQZXJjaCIpLCBNQl9PSyB8IE1CX0lDT05FUlJPUikgfTsKICAgICAgICBlLnRvX3N0cmluZygpCiAgICB9KQp9CgpmbiBydW4ocGFnZTogUGFnZSkgLT4gUmVzdWx0PCgpPiB7CiAgICBsZXQgX3F1ZXVlID0gY3JhdGU6OnVpX3RocmVhZCgpPzsKICAgIGxldCBod25kID0gY3JlYXRlKHBhZ2UpPzsKICAgIHJhaXNlKGh3bmQpOwogICAgbGV0IG11dCBtc2cgPSBNU0c6OmRlZmF1bHQoKTsKICAgIHVuc2FmZSB7CiAgICAgICAgd2hpbGUgR2V0TWVzc2FnZVcoJm11dCBtc2csIE5vbmUsIDAsIDApLmFzX2Jvb2woKSB7CiAgICAgICAgICAgIGxldCBfID0gVHJhbnNsYXRlTWVzc2FnZSgmbXNnKTsKICAgICAgICAgICAgRGlzcGF0Y2hNZXNzYWdlVygmbXNnKTsKICAgICAgICB9CiAgICB9CiAgICBPaygoKSkKfQoKZm4gY3JlYXRlKHBhZ2U6IFBhZ2UpIC0+IFJlc3VsdDxIV05EPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBpbnN0YW5jZSA9IEdldE1vZHVsZUhhbmRsZVcoTm9uZSk/OwogICAgICAgIGxldCBpY29uID0gTG9hZEljb25XKFNvbWUoaW5zdGFuY2UuaW50bygpKSwgUENXU1RSKDEgYXMgXykpLnVud3JhcF9vcl9kZWZhdWx0KCk7CiAgICAgICAgbGV0IHdjID0gV05EQ0xBU1NFWFcgewogICAgICAgICAgICBjYlNpemU6IHNpemVfb2Y6OjxXTkRDTEFTU0VYVz4oKSBhcyB1MzIsCiAgICAgICAgICAgIGxwZm5XbmRQcm9jOiBTb21lKHduZHByb2MpLAogICAgICAgICAgICBoSW5zdGFuY2U6IGluc3RhbmNlLmludG8oKSwKICAgICAgICAgICAgaEN1cnNvcjogTG9hZEN1cnNvclcoTm9uZSwgSURDX0FSUk9XKT8sCiAgICAgICAgICAgIGhJY29uOiBpY29uLAogICAgICAgICAgICBoSWNvblNtOiBpY29uLAogICAgICAgICAgICBscHN6Q2xhc3NOYW1lOiBDTEFTUywKICAgICAgICAgICAgLi5EZWZhdWx0OjpkZWZhdWx0KCkKICAgICAgICB9OwogICAgICAgIFJlZ2lzdGVyQ2xhc3NFeFcoJndjKTsKICAgICAgICBsZXQgdGl0bGUgPSBIU1RSSU5HOjpmcm9tKGlmIG1hdGNoZXMhKHBhZ2UsIFBhZ2U6OlJlbW92ZSB7IC4uIH0pIHsgdHIoIlJlbW92ZSBQaXhlbFBlcmNoIikgfSBlbHNlIHsgdHIoIlBpeGVsUGVyY2ggU2V0dXAiKSB9KTsKICAgICAgICBsZXQgaHduZCA9IENyZWF0ZVdpbmRvd0V4VyhXU19FWF9OT1JFRElSRUNUSU9OQklUTUFQLCBDTEFTUywgJnRpdGxlLCBTVFlMRSwgQ1dfVVNFREVGQVVMVCwgQ1dfVVNFREVGQVVMVCwgVyBhcyBpMzIsIEggYXMgaTMyLCBOb25lLCBOb25lLCBTb21lKGluc3RhbmNlLmludG8oKSksIE5vbmUpPzsKICAgICAgICBsZXQgZHBpID0gR2V0RHBpRm9yV2luZG93KGh3bmQpOwogICAgICAgIGNlbnRyZShod25kLCBkcGkpOwogICAgICAgIGdsYXNzKGh3bmQpOwogICAgICAgIGxldCB3aW4gPSBXaW46Om5ldyhod25kLCBwYWdlLCBkcGkgYXMgZjMyIC8gOTYuMCk/OwogICAgICAgIFNldFdpbmRvd0xvbmdQdHJXKGh3bmQsIEdXTFBfVVNFUkRBVEEsIEJveDo6aW50b19yYXcoQm94OjpuZXcod2luKSkgYXMgaXNpemUpOwogICAgICAgIGxldCBfID0gU2hvd1dpbmRvdyhod25kLCBTV19TSE9XTk9STUFMKTsKICAgICAgICBpZiBsZXQgU29tZSh3KSA9IHN0YXRlKGh3bmQpIHsKICAgICAgICAgICAgdy5sYXlvdXQoKTsKICAgICAgICB9CiAgICAgICAgT2soaHduZCkKICAgIH0KfQoKLy8vIEluIHRoZSBtaWRkbGUgb2YgdGhlIG1haW4gc2NyZWVuLCB3aXRoIHJvb20gZm9yIHRoZSBwYWdlLgpmbiBjZW50cmUoaHduZDogSFdORCwgZHBpOiB1MzIpIHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IGsgPSBkcGkgYXMgZjMyIC8gOTYuMDsKICAgICAgICBsZXQgbXV0IHIgPSBSRUNUIHsgbGVmdDogMCwgdG9wOiAwLCByaWdodDogKFcgKiBrKSBhcyBpMzIsIGJvdHRvbTogKEggKiBrKSBhcyBpMzIgfTsKICAgICAgICBsZXQgXyA9IEFkanVzdFdpbmRvd1JlY3RFeEZvckRwaSgmbXV0IHIsIFNUWUxFLCBmYWxzZSwgV1NfRVhfTk9SRURJUkVDVElPTkJJVE1BUCwgZHBpKTsKICAgICAgICBsZXQgKHcsIGgpID0gKHIucmlnaHQgLSByLmxlZnQsIHIuYm90dG9tIC0gci50b3ApOwogICAgICAgIGxldCBtdXQgaW5mbyA9IE1PTklUT1JJTkZPIHsgY2JTaXplOiBzaXplX29mOjo8TU9OSVRPUklORk8+KCkgYXMgdTMyLCAuLkRlZmF1bHQ6OmRlZmF1bHQoKSB9OwogICAgICAgIGxldCBfID0gR2V0TW9uaXRvckluZm9XKE1vbml0b3JGcm9tUG9pbnQoUE9JTlQ6OmRlZmF1bHQoKSwgTU9OSVRPUl9ERUZBVUxUVE9QUklNQVJZKSwgJm11dCBpbmZvKTsKICAgICAgICBsZXQgYSA9IGluZm8ucmNXb3JrOwogICAgICAgIGxldCBfID0gU2V0V2luZG93UG9zKGh3bmQsIE5vbmUsIChhLmxlZnQgKyBhLnJpZ2h0IC0gdykgLyAyLCAoYS50b3AgKyBhLmJvdHRvbSAtIGgpIC8gMiwgdywgaCwgU1dQX05PWk9SREVSIHwgU1dQX05PQUNUSVZBVEUpOwogICAgfQp9CgpmbiBzdGF0ZShod25kOiBIV05EKSAtPiBPcHRpb248JidzdGF0aWMgbXV0IFdpbj4gewogICAgbGV0IHAgPSB1bnNhZmUgeyBHZXRXaW5kb3dMb25nUHRyVyhod25kLCBHV0xQX1VTRVJEQVRBKSB9IGFzICptdXQgV2luOwogICAgLy8gU0FGRVRZOiBzZXQgZnJvbSBCb3g6OmludG9fcmF3IGluIGBjcmVhdGVgLCBjbGVhcmVkIGluIFdNX05DREVTVFJPWTsgb25seQogICAgLy8gdGhpcyB3aW5kb3cncyBwcm9jZWR1cmUgKG9uZSBVSSB0aHJlYWQpIHRvdWNoZXMgaXQuCiAgICB1bnNhZmUgeyBwLmFzX211dCgpIH0KfQoKZXh0ZXJuICJzeXN0ZW0iIGZuIHduZHByb2MoaHduZDogSFdORCwgbXNnOiB1MzIsIHdwYXJhbTogV1BBUkFNLCBscGFyYW06IExQQVJBTSkgLT4gTFJFU1VMVCB7CiAgICBsZXQgdXN1YWwgPSB8fCB1bnNhZmUgeyBEZWZXaW5kb3dQcm9jVyhod25kLCBtc2csIHdwYXJhbSwgbHBhcmFtKSB9OwogICAgbWF0Y2ggbXNnIHsKICAgICAgICBXTV9OQ0RFU1RST1kgPT4gewogICAgICAgICAgICBsZXQgcCA9IHVuc2FmZSB7IFNldFdpbmRvd0xvbmdQdHJXKGh3bmQsIEdXTFBfVVNFUkRBVEEsIDApIH0gYXMgKm11dCBXaW47CiAgICAgICAgICAgIGlmICFwLmlzX251bGwoKSB7CiAgICAgICAgICAgICAgICBkcm9wKHVuc2FmZSB7IEJveDo6ZnJvbV9yYXcocCkgfSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdXN1YWwoKQogICAgICAgIH0KICAgICAgICBXTV9ERVNUUk9ZID0+IHsKICAgICAgICAgICAgdW5zYWZlIHsgUG9zdFF1aXRNZXNzYWdlKDApIH07CiAgICAgICAgICAgIExSRVNVTFQoMCkKICAgICAgICB9CiAgICAgICAgV01fTEVBVkUgPT4gewogICAgICAgICAgICBsZXQgXyA9IHVuc2FmZSB7IERlc3Ryb3lXaW5kb3coaHduZCkgfTsKICAgICAgICAgICAgTFJFU1VMVCgwKQogICAgICAgIH0KICAgICAgICAvLyBTaG93cyBhIGRpYWxvZzogbm90aGluZyBvZiB0aGUgd2luZG93IG1heSBiZSBoZWxkIG1lYW53aGlsZS4KICAgICAgICBXTV9MQlVUVE9ORE9XTiBpZiBzdGF0ZShod25kKS5hbmRfdGhlbih8d3wgdy5oaXRfYXQobHBhcmFtKSkgPT0gU29tZShIaXQ6OkZvbGRlcikgPT4gewogICAgICAgICAgICBsZXQgcGlja2VkID0gcGlja19mb2xkZXIoaHduZCk7CiAgICAgICAgICAgIGlmIGxldCAoU29tZSh3KSwgT2soZGlyKSkgPSAoc3RhdGUoaHduZCksIHBpY2tlZCkgewogICAgICAgICAgICAgICAgdy5zZXRfZm9sZGVyKGluc3RhbGw6OmZvbGRlcl9pbigmZGlyKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTFJFU1VMVCgwKQogICAgICAgIH0KICAgICAgICBfID0+IHN0YXRlKGh3bmQpLmFuZF90aGVuKHx3fCB3LmhhbmRsZShtc2csIHdwYXJhbSwgbHBhcmFtKSkudW53cmFwX29yX2Vsc2UodXN1YWwpLAogICAgfQp9CgpmbiBwaWNrX2ZvbGRlcihvd25lcjogSFdORCkgLT4gUmVzdWx0PFBhdGhCdWY+IHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IGRpYWxvZzogSUZpbGVPcGVuRGlhbG9nID0gQ29DcmVhdGVJbnN0YW5jZSgmRmlsZU9wZW5EaWFsb2csIE5vbmUsIENMU0NUWF9JTlBST0NfU0VSVkVSKT87CiAgICAgICAgZGlhbG9nLlNldE9wdGlvbnMoZGlhbG9nLkdldE9wdGlvbnMoKT8gfCBGT1NfUElDS0ZPTERFUlMgfCBGT1NfRk9SQ0VGSUxFU1lTVEVNKT87CiAgICAgICAgZGlhbG9nLlNldFRpdGxlKCZIU1RSSU5HOjpmcm9tKHRyKCJXaGVyZSBQaXhlbFBlcmNoIGdvZXMiKSkpPzsKICAgICAgICAvLyBGYWlscyB0b28gd2hlbiBpdCBpcyBjbG9zZWQgd2l0aG91dCBhIGNob2ljZS4KICAgICAgICBkaWFsb2cuU2hvdyhTb21lKG93bmVyKSk/OwogICAgICAgIGxldCBwID0gZGlhbG9nLkdldFJlc3VsdCgpPy5HZXREaXNwbGF5TmFtZShTSUdETl9GSUxFU1lTUEFUSCk/OwogICAgICAgIGxldCBwYXRoID0gUGF0aEJ1Zjo6ZnJvbShwLnRvX3N0cmluZygpLnVud3JhcF9vcl9kZWZhdWx0KCkpOwogICAgICAgIENvVGFza01lbUZyZWUoU29tZShwLjAgYXMgKmNvbnN0IF8pKTsKICAgICAgICBPayhwYXRoKQogICAgfQp9CgppbXBsIFdpbiB7CiAgICBmbiBuZXcoaHduZDogSFdORCwgcGFnZTogUGFnZSwgc2NhbGU6IGYzMikgLT4gUmVzdWx0PFdpbj4gewogICAgICAgIGxldCBkZXYgPSBSZW5kZXJEZXZpY2U6Om5ldygpPzsKICAgICAgICBsZXQgYyA9ICZkZXYuY29tcG9zaXRvcjsKICAgICAgICBsZXQgaW50ZXJvcDogSUNvbXBvc2l0b3JEZXNrdG9wSW50ZXJvcCA9IGMuY2FzdCgpPzsKICAgICAgICBsZXQgdGFyZ2V0ID0gdW5zYWZlIHsgaW50ZXJvcC5DcmVhdGVEZXNrdG9wV2luZG93VGFyZ2V0KGh3bmQsIGZhbHNlKT8gfTsKICAgICAgICBsZXQgY29udGVudCA9IGMuQ3JlYXRlU3ByaXRlVmlzdWFsKCk/OwogICAgICAgIHRhcmdldC5TZXRSb290KCZjb250ZW50KT87CiAgICAgICAgbGV0IHN1cmZhY2UgPSBkZXYuY3JlYXRlX3N1cmZhY2UoMS4wLCAxLjApPzsKICAgICAgICBPayhXaW4geyBod25kLCBfdGFyZ2V0OiB0YXJnZXQsIGNvbnRlbnQsIHN1cmZhY2UsIGRldiwgdGV4dDogVGV4dENhY2hlOjpkZWZhdWx0KCksIHBhZ2UsIGhpdHM6IFZlYzo6bmV3KCksIHNjYWxlLCBkb25lOiBjaGFubmVsKCkgfSkKICAgIH0KCiAgICBmbiBoYW5kbGUoJm11dCBzZWxmLCBtc2c6IHUzMiwgd3BhcmFtOiBXUEFSQU0sIGxwYXJhbTogTFBBUkFNKSAtPiBPcHRpb248TFJFU1VMVD4gewogICAgICAgIG1hdGNoIG1zZyB7CiAgICAgICAgICAgIFdNX1NJWkUgPT4gc2VsZi5sYXlvdXQoKSwKICAgICAgICAgICAgV01fRFBJQ0hBTkdFRCA9PiB7CiAgICAgICAgICAgICAgICBzZWxmLnNjYWxlID0gKHdwYXJhbS4wICYgMHhGRkZGKSBhcyBmMzIgLyA5Ni4wOwogICAgICAgICAgICAgICAgbGV0IHIgPSB1bnNhZmUgeyAmKihscGFyYW0uMCBhcyAqY29uc3QgUkVDVCkgfTsKICAgICAgICAgICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgICAgICAgICAgbGV0IF8gPSBTZXRXaW5kb3dQb3Moc2VsZi5od25kLCBOb25lLCByLmxlZnQsIHIudG9wLCByLnJpZ2h0IC0gci5sZWZ0LCByLmJvdHRvbSAtIHIudG9wLCBTV1BfTk9aT1JERVIgfCBTV1BfTk9BQ1RJVkFURSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBzZWxmLmxheW91dCgpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIFdNX0xCVVRUT05ET1dOID0+IG1hdGNoIHNlbGYuaGl0X2F0KGxwYXJhbSkgewogICAgICAgICAgICAgICAgU29tZShIaXQ6Ok1haW4pID0+IHNlbGYuZ28oKSwKICAgICAgICAgICAgICAgIFNvbWUoSGl0OjpTd2l0Y2gpID0+IHNlbGYuZmxpcCgpLAogICAgICAgICAgICAgICAgXyA9PiB7fQogICAgICAgICAgICB9LAogICAgICAgICAgICBXTV9LRVlET1dOID0+IG1hdGNoIFZJUlRVQUxfS0VZKHdwYXJhbS4wIGFzIHUxNikgewogICAgICAgICAgICAgICAgVktfUkVUVVJOID0+IHNlbGYuZ28oKSwKICAgICAgICAgICAgICAgIFZLX0VTQ0FQRSA9PiBzZWxmLmNsb3NlKCksCiAgICAgICAgICAgICAgICBfID0+IHJldHVybiBOb25lLAogICAgICAgICAgICB9LAogICAgICAgICAgICBXTV9ET05FID0+IHsKICAgICAgICAgICAgICAgIGlmIGxldCBPayhwYWdlKSA9IHNlbGYuZG9uZS4xLnRyeV9yZWN2KCkgewogICAgICAgICAgICAgICAgICAgIHNlbGYucGFnZSA9IHBhZ2U7CiAgICAgICAgICAgICAgICAgICAgc2VsZi5yZWRyYXcoKTsKICAgICAgICAgICAgICAgICAgICByYWlzZShzZWxmLmh3bmQpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIFdNX0NMT1NFID0+IHNlbGYuY2xvc2UoKSwKICAgICAgICAgICAgXyA9PiByZXR1cm4gTm9uZSwKICAgICAgICB9CiAgICAgICAgU29tZShMUkVTVUxUKDApKQogICAgfQoKICAgIC8vLyBOb3QgaW4gdGhlIG1pZGRsZSBvZiB0aGUgd29yay4KICAgIGZuIGNsb3NlKCZzZWxmKSB7CiAgICAgICAgaWYgIW1hdGNoZXMhKHNlbGYucGFnZSwgUGFnZTo6QnVzeShfKSkgewogICAgICAgICAgICAvLyBQb3N0ZWQ6IGRlc3Ryb3lpbmcgdGhlIHdpbmRvdyBmcmVlcyB3aGF0IGlzIHJ1bm5pbmcgaGVyZS4KICAgICAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgICAgIGxldCBfID0gUG9zdE1lc3NhZ2VXKFNvbWUoc2VsZi5od25kKSwgV01fTEVBVkUsIFdQQVJBTSgwKSwgTFBBUkFNKDApKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmbiBoaXRfYXQoJnNlbGYsIGxwYXJhbTogTFBBUkFNKSAtPiBPcHRpb248SGl0PiB7CiAgICAgICAgbGV0IHggPSAobHBhcmFtLjAgJiAweEZGRkYpIGFzIGkxNiBhcyBmMzIgLyBzZWxmLnNjYWxlOwogICAgICAgIGxldCB5ID0gKChscGFyYW0uMCA+PiAxNikgJiAweEZGRkYpIGFzIGkxNiBhcyBmMzIgLyBzZWxmLnNjYWxlOwogICAgICAgIHNlbGYuaGl0cy5pdGVyKCkucmV2KCkuZmluZCh8KHIsIF8pfCByLmNvbnRhaW5zKHgsIHkpKS5tYXAofChfLCBoKXwgKmgpCiAgICB9CgogICAgZm4gc2V0X2ZvbGRlcigmbXV0IHNlbGYsIHRvOiBQYXRoQnVmKSB7CiAgICAgICAgaWYgbGV0IFBhZ2U6Okluc3RhbGwgeyBkaXIsIC4uIH0gPSAmbXV0IHNlbGYucGFnZSB7CiAgICAgICAgICAgICpkaXIgPSB0bzsKICAgICAgICAgICAgc2VsZi5yZWRyYXcoKTsKICAgICAgICB9CiAgICB9CgogICAgZm4gZmxpcCgmbXV0IHNlbGYpIHsKICAgICAgICBtYXRjaCAmbXV0IHNlbGYucGFnZSB7CiAgICAgICAgICAgIFBhZ2U6Okluc3RhbGwgeyBub3RpZmljYXRpb25zOiBvbiwgLi4gfSB8IFBhZ2U6OlJlbW92ZSB7IGRhdGE6IG9uLCAuLiB9ID0+ICpvbiA9ICEqb24sCiAgICAgICAgICAgIF8gPT4gcmV0dXJuLAogICAgICAgIH0KICAgICAgICBzZWxmLnJlZHJhdygpOwogICAgfQoKICAgIC8vLyBUaGUgbWFpbiBidXR0b24uCiAgICBmbiBnbygmbXV0IHNlbGYpIHsKICAgICAgICBtYXRjaCBzZWxmLnBhZ2UuY2xvbmUoKSB7CiAgICAgICAgICAgIFBhZ2U6Okluc3RhbGwgeyBkaXIsIG5vdGlmaWNhdGlvbnMgfSA9PiB7CiAgICAgICAgICAgICAgICBsZXQgYnVzeSA9IGlmIG5vdGlmaWNhdGlvbnMgeyB0cigiSW5zdGFsbGluZy4gV2luZG93cyBhc2tzIGZvciB5b3VyIHBlcm1pc3Npb24gZm9yIG5vdGlmaWNhdGlvbnPigKYiKSB9IGVsc2UgeyB0cigiSW5zdGFsbGluZ+KApiIpIH07CiAgICAgICAgICAgICAgICBzZWxmLndvcmsoYnVzeSwgbW92ZSB8fCBpbnN0YWxsZWRfcGFnZShpbnN0YWxsOjppbnN0YWxsKCZkaXIsIG5vdGlmaWNhdGlvbnMpKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgUGFnZTo6UmVtb3ZlIHsgZGlyLCBkYXRhIH0gPT4gc2VsZi53b3JrKHRyKCJSZW1vdmluZy4gV2luZG93cyBtYXkgYXNrIGZvciB5b3VyIHBlcm1pc3Npb27igKYiKSwgbW92ZSB8fCByZW1vdmVkX3BhZ2UoaW5zdGFsbDo6dW5pbnN0YWxsKCZkaXIsIGRhdGEpLCBkYXRhKSksCiAgICAgICAgICAgIFBhZ2U6OkJ1c3koXykgPT4ge30KICAgICAgICAgICAgUGFnZTo6RG9uZSguLikgfCBQYWdlOjpUcm91YmxlKF8pID0+IHNlbGYuY2xvc2UoKSwKICAgICAgICB9CiAgICB9CgogICAgZm4gd29yaygmbXV0IHNlbGYsIGJ1c3k6ICYnc3RhdGljIHN0ciwgam9iOiBpbXBsIEZuT25jZSgpIC0+IFBhZ2UgKyBTZW5kICsgJ3N0YXRpYykgewogICAgICAgIHNlbGYucGFnZSA9IFBhZ2U6OkJ1c3koYnVzeSk7CiAgICAgICAgc2VsZi5yZWRyYXcoKTsKICAgICAgICBsZXQgKGRvbmUsIHRvKSA9IChzZWxmLmRvbmUuMC5jbG9uZSgpLCBzZWxmLmh3bmQuMCBhcyBpc2l6ZSk7CiAgICAgICAgY3JhdGU6Om5ldDo6c3Bhd24oInNldHVwIiwgbW92ZSB8fCB7CiAgICAgICAgICAgIGxldCBfID0gZG9uZS5zZW5kKGpvYigpKTsKICAgICAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgICAgIGxldCBfID0gUG9zdE1lc3NhZ2VXKFNvbWUoSFdORCh0byBhcyAqbXV0IF8pKSwgV01fRE9ORSwgV1BBUkFNKDApLCBMUEFSQU0oMCkpOwogICAgICAgICAgICB9CiAgICAgICAgfSk7CiAgICB9CgogICAgZm4gbGF5b3V0KCZtdXQgc2VsZikgewogICAgICAgIGxldCBtdXQgciA9IFJFQ1Q6OmRlZmF1bHQoKTsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgXyA9IEdldENsaWVudFJlY3Qoc2VsZi5od25kLCAmbXV0IHIpOwogICAgICAgIH0KICAgICAgICBpZiBsZXQgRXJyKGUpID0gc2VsZi5yZXNpemUoci5yaWdodC5tYXgoMSkgYXMgZjMyLCByLmJvdHRvbS5tYXgoMSkgYXMgZjMyKSB7CiAgICAgICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoInNldHVwIHJlc2l6ZSBmYWlsZWQ6IHtlfSIpKTsKICAgICAgICB9CiAgICAgICAgc2VsZi5yZWRyYXcoKTsKICAgIH0KCiAgICBmbiByZXNpemUoJm11dCBzZWxmLCB3OiBmMzIsIGg6IGYzMikgLT4gUmVzdWx0PCgpPiB7CiAgICAgICAgc2VsZi5zdXJmYWNlID0gc2VsZi5kZXYuY3JlYXRlX3N1cmZhY2UodywgaCk/OwogICAgICAgIGxldCBicnVzaCA9IHNlbGYuZGV2LmNvbXBvc2l0b3IuQ3JlYXRlU3VyZmFjZUJydXNoV2l0aFN1cmZhY2UoJnNlbGYuc3VyZmFjZSk/OwogICAgICAgIGJydXNoLlNldFN0cmV0Y2goQ29tcG9zaXRpb25TdHJldGNoOjpOb25lKT87CiAgICAgICAgYnJ1c2guU2V0SG9yaXpvbnRhbEFsaWdubWVudFJhdGlvKDAuMCk/OwogICAgICAgIGJydXNoLlNldFZlcnRpY2FsQWxpZ25tZW50UmF0aW8oMC4wKT87CiAgICAgICAgc2VsZi5jb250ZW50LlNldEJydXNoKCZicnVzaCk/OwogICAgICAgIHNlbGYuY29udGVudC5TZXRTaXplKFZlY3RvcjIgeyB4OiB3LCB5OiBoIH0pCiAgICB9CgogICAgZm4gcmVkcmF3KCZtdXQgc2VsZikgewogICAgICAgIGxldCBtdXQgaGl0cyA9IFZlYzo6bmV3KCk7CiAgICAgICAgbGV0IGJsdXIgPSBjcmF0ZTo6cmVuZGVyOjp0cmFuc3BhcmVuY3lfZW5hYmxlZCgpOwogICAgICAgIGxldCByZXMgPSBkcmF3X29uKCZzZWxmLnN1cmZhY2UsICZzZWxmLmRldi5kd3JpdGUsICZzZWxmLnRleHQsICZ0aGVtZSgpLCBzZWxmLnNjYWxlLCB8cHwgewogICAgICAgICAgICBpZiAhYmx1ciB7CiAgICAgICAgICAgICAgICBhdXJvcmEocCwgVywgSCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgZHJhdyhwLCAmc2VsZi5wYWdlLCAmbXV0IGhpdHMpOwogICAgICAgIH0pOwogICAgICAgIGlmIGxldCBFcnIoZSkgPSByZXMgewogICAgICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJzZXR1cCBkcmF3IGZhaWxlZDoge2V9IikpOwogICAgICAgIH0KICAgICAgICBzZWxmLmhpdHMgPSBoaXRzOwogICAgfQp9CgpmbiB0aGVtZSgpIC0+IFRoZW1lIHsKICAgIGxldCBhY2NlbnQgPSBUaGVtZTo6ZGVmYXVsdCgpLmFjY2VudDsKICAgIFRoZW1lIHsgdGV4dDogV0hJVEUsIHN1YnRleHQ6IGZhaW50KDB4OUUpLCBhY2NlbnQ6IFJnYmEoYWNjZW50LjAsIGFjY2VudC4xLCBhY2NlbnQuMiwgMHhGRiksIC4uVGhlbWU6OmRlZmF1bHQoKSB9Cn0KCmZuIGRyYXcocDogJm11dCBQYWludGVyLCBwYWdlOiAmUGFnZSwgaGl0czogJm11dCBWZWM8KFJlY3RGLCBIaXQpPikgewogICAgZHJhd19oZWFkKHApOwogICAgbGV0IGJvZHkgPSBSZWN0RiB7IHg6IFBBRCwgeTogMTAwLjAsIHc6IFcgLSAyLjAgKiBQQUQsIGg6IEggLSAxMDAuMCAtIDc2LjAgfTsKICAgIG1hdGNoIHBhZ2UgewogICAgICAgIFBhZ2U6Okluc3RhbGwgeyBkaXIsIG5vdGlmaWNhdGlvbnMgfSA9PiB7CiAgICAgICAgICAgIGRyYXdfZm9sZGVyKHAsIFJlY3RGIHsgaDogNjQuMCwgLi5ib2R5IH0sICZkaXIudG9fc3RyaW5nX2xvc3N5KCksIGhpdHMpOwogICAgICAgICAgICBsZXQgciA9IFJlY3RGIHsgeTogYm9keS55ICsgNzIuMCwgaDogNjQuMCwgLi5ib2R5IH07CiAgICAgICAgICAgIGRyYXdfc3dpdGNoKHAsIHIsIHRyKCJOb3RpZmljYXRpb25zIGluIHRoZSBpc2xhbmQiKSwgdHIoIldpbmRvd3MgYXNrcyBmb3IgeW91ciBwZXJtaXNzaW9uIG9uY2UiKSwgKm5vdGlmaWNhdGlvbnMsIGhpdHMpOwogICAgICAgICAgICBub3RlKHAsIHRyKCJJdCBzdGFydHMgd2l0aCBXaW5kb3dzLCBmb3IgdGhpcyBhY2NvdW50IG9ubHkuIikpOwogICAgICAgIH0KICAgICAgICBQYWdlOjpSZW1vdmUgeyBkaXIsIGRhdGEgfSA9PiB7CiAgICAgICAgICAgIGRyYXdfdGV4dChwLCBib2R5LCB0cigiUmVtb3ZlIFBpeGVsUGVyY2ggZnJvbSB0aGlzIFBDPyIpLCAmdHJmKCJJdCBpcyBpbiB7fSIsICZbJmRpci5kaXNwbGF5KCldKSk7CiAgICAgICAgICAgIGxldCByID0gUmVjdEYgeyB5OiBib2R5LnkgKyA4NC4wLCBoOiA2NC4wLCAuLmJvZHkgfTsKICAgICAgICAgICAgZHJhd19zd2l0Y2gocCwgciwgdHIoIkRlbGV0ZSBzZXR0aW5ncyBhbmQgaGlzdG9yeSB0b28iKSwgdHIoIkNsaXBib2FyZCBoaXN0b3J5LCBzY3JlZW5zaG90cyBhbmQgd2FsbHBhcGVycyIpLCAqZGF0YSwgaGl0cyk7CiAgICAgICAgfQogICAgICAgIFBhZ2U6OkJ1c3kod2hhdCkgPT4gZHJhd190ZXh0KHAsIGJvZHksIHRyKCJPbmUgbW9tZW50IiksIHdoYXQpLAogICAgICAgIFBhZ2U6OkRvbmUodGl0bGUsIHRleHQpID0+IGRyYXdfdGV4dChwLCBib2R5LCB0aXRsZSwgdGV4dCksCiAgICAgICAgUGFnZTo6VHJvdWJsZSh0ZXh0KSA9PiBkcmF3X3RleHQocCwgYm9keSwgdHIoIlRoYXQgZGlkbid0IHdvcmsiKSwgdGV4dCksCiAgICB9CiAgICBpZiBsZXQgU29tZShsYWJlbCkgPSBwYWdlLmJ1dHRvbigpIHsKICAgICAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiAxMy41LCB3ZWlnaHQ6IDcwMCwgY29sb3I6IElOSywgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgICAgICAvLyBBdCBsZWFzdCBhcyB3aWRlIGFzIGJlZm9yZTsgd2lkZXIgd2hlbiBpdHMgd29yZCBuZWVkcyBpdC4KICAgICAgICBsZXQgdyA9IChwLnRleHRfd2lkdGgobGFiZWwsICZzdCkuY2VpbCgpICsgNDAuMCkubWF4KDExNi4wKTsKICAgICAgICBsZXQgYiA9IFJlY3RGIHsgeDogVyAtIFBBRCAtIHcsIHk6IEggLSA2MC4wLCB3LCBoOiAzNi4wIH07CiAgICAgICAgbGV0IGFjY2VudCA9IHAudGhlbWUuYWNjZW50OwogICAgICAgIHAucm91bmRfcmVjdChiLCAxOC4wLCBhY2NlbnQpOwogICAgICAgIHAudGV4dChsYWJlbCwgYiwgJnN0KTsKICAgICAgICBoaXRzLnB1c2goKGIsIEhpdDo6TWFpbikpOwogICAgfQp9CgpmbiBkcmF3X2hlYWQocDogJm11dCBQYWludGVyKSB7CiAgICBsZXQgYWNjZW50ID0gcC50aGVtZS5hY2NlbnQ7CiAgICAvLyBBIHRpbnkgaXNsYW5kIGFzIHRoZSBsb2dvLgogICAgcC5yb3VuZF9yZWN0KFJlY3RGIHsgeDogUEFELCB5OiAzOC4wLCB3OiA0Ni4wLCBoOiAxOC4wIH0sIDkuMCwgUmdiYSgwLCAwLCAwLCAweEZGKSk7CiAgICBwLmNpcmNsZShQQUQgKyAzNy4wLCA0Ny4wLCAzLjQsIGFjY2VudCk7CiAgICBsZXQgdGl0bGUgPSBUZXh0U3R5bGUgeyBzaXplOiAyMi4wLCB3ZWlnaHQ6IDcwMCwgY29sb3I6IFdISVRFLCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICBwLnRleHQoIlBpeGVsUGVyY2giLCBSZWN0RiB7IHg6IFBBRCArIDYwLjAsIHk6IDI2LjAsIHc6IDI0MC4wLCBoOiAzMC4wIH0sICZ0aXRsZSk7CiAgICBsZXQgc3ViID0gVGV4dFN0eWxlIHsgc2l6ZTogMTIuMCwgY29sb3I6IGZhaW50KDB4OTYpLCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICBwLnRleHQoJnRyZigiVmVyc2lvbiB7fSIsICZbJmVudiEoIkNBUkdPX1BLR19WRVJTSU9OIildKSwgUmVjdEYgeyB4OiBQQUQgKyA2MC4wLCB5OiA1NS4wLCB3OiAyNDAuMCwgaDogMTguMCB9LCAmc3ViKTsKfQoKZm4gZHJhd190ZXh0KHA6ICZtdXQgUGFpbnRlciwgcjogUmVjdEYsIHRpdGxlOiAmc3RyLCB0ZXh0OiAmc3RyKSB7CiAgICBsZXQgdCA9IFRleHRTdHlsZSB7IHNpemU6IDE2LjAsIHdlaWdodDogNzAwLCBjb2xvcjogV0hJVEUsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIHAudGV4dCh0aXRsZSwgUmVjdEYgeyBoOiAyNC4wLCAuLnIgfSwgJnQpOwogICAgbGV0IHN0ID0gVGV4dFN0eWxlIHsgc2l6ZTogMTMuMCwgY29sb3I6IGZhaW50KDB4QzApLCBlbGxpcHNpczogZmFsc2UsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIC8vIFRleHQgc3RhbmRzIGluIHRoZSBtaWRkbGUgb2YgaXRzIHBsYWNlOiBnaXZlIGl0IGp1c3QgYXMgbXVjaCBhcyBpdCBuZWVkcy4KICAgIGxldCBtdXQgeSA9IHIueSArIDMwLjA7CiAgICBmb3IgcGFydCBpbiB0ZXh0LmxpbmVzKCkgewogICAgICAgIGxldCBsaW5lcyA9IChwLnRleHRfd2lkdGgocGFydCwgJnN0KSAqIDEuMDQgLyByLncpLmNlaWwoKS5tYXgoMS4wKTsKICAgICAgICBwLnRleHQocGFydCwgUmVjdEYgeyB5LCBoOiBsaW5lcyAqIExJTkUsIC4uciB9LCAmc3QpOwogICAgICAgIHkgKz0gbGluZXMgKiBMSU5FOwogICAgfQp9CgpmbiBub3RlKHA6ICZtdXQgUGFpbnRlciwgdGV4dDogJnN0cikgewogICAgbGV0IHN0ID0gVGV4dFN0eWxlIHsgc2l6ZTogMTIuMCwgY29sb3I6IGZhaW50KDB4OTYpLCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICBwLnRleHQodGV4dCwgUmVjdEYgeyB4OiBQQUQsIHk6IEggLSA1Mi4wLCB3OiBXIC0gMi4wICogUEFEIC0gMTMwLjAsIGg6IDIwLjAgfSwgJnN0KTsKfQoKLy8vIEEgY2FyZCB3aXRoIGEgbGFiZWwgYW5kIHdoYXQgc3RhbmRzIHVuZGVyIGl0LCBhcyBpbiBTZXR0aW5ncy4KZm4gY2FyZChwOiAmbXV0IFBhaW50ZXIsIHI6IFJlY3RGLCBsYWJlbDogJnN0ciwgdGV4dDogJnN0ciwgcm9vbTogZjMyKSB7CiAgICB3aWRnZXRzOjpjYXJkKHAsIHIpOwogICAgbGV0IHN0ID0gVGV4dFN0eWxlIHsgc2l6ZTogMTMuNSwgd2VpZ2h0OiA2MDAsIGNvbG9yOiBXSElURSwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgcC50ZXh0KGxhYmVsLCBSZWN0RiB7IHg6IHIueCArIDE4LjAsIHk6IHIueSArIDEyLjAsIHc6IHIudyAtIDM2LjAgLSByb29tLCBoOiAyMC4wIH0sICZzdCk7CiAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiAxMS41LCBjb2xvcjogZmFpbnQoMHg5NiksIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIHAudGV4dCh0ZXh0LCBSZWN0RiB7IHg6IHIueCArIDE4LjAsIHk6IHIueSArIDMzLjAsIHc6IHIudyAtIDM2LjAgLSByb29tLCBoOiAxOC4wIH0sICZzdCk7Cn0KCmZuIGRyYXdfZm9sZGVyKHA6ICZtdXQgUGFpbnRlciwgcjogUmVjdEYsIGRpcjogJnN0ciwgaGl0czogJm11dCBWZWM8KFJlY3RGLCBIaXQpPikgewogICAgbGV0IHN0ID0gVGV4dFN0eWxlIHsgc2l6ZTogMTIuMCwgd2VpZ2h0OiA2MDAsIGNvbG9yOiBXSElURSwgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIGxldCB3ID0gKHAudGV4dF93aWR0aCh0cigiQ2hhbmdlIiksICZzdCkuY2VpbCgpICsgMjguMCkubWF4KDc4LjApOwogICAgY2FyZChwLCByLCB0cigiRm9sZGVyIiksIGRpciwgdyArIDEyLjApOwogICAgbGV0IGIgPSBSZWN0RiB7IHg6IHIueCArIHIudyAtIDE4LjAgLSB3LCB5OiByLnkgKyAxNy4wLCB3LCBoOiAzMC4wIH07CiAgICBwLnJvdW5kX3JlY3QoYiwgMTUuMCwgZmFpbnQoMHgxQykpOwogICAgcC50ZXh0KHRyKCJDaGFuZ2UiKSwgYiwgJnN0KTsKICAgIGhpdHMucHVzaCgoYiwgSGl0OjpGb2xkZXIpKTsKfQoKZm4gZHJhd19zd2l0Y2gocDogJm11dCBQYWludGVyLCByOiBSZWN0RiwgbGFiZWw6ICZzdHIsIHRleHQ6ICZzdHIsIG9uOiBib29sLCBoaXRzOiAmbXV0IFZlYzwoUmVjdEYsIEhpdCk+KSB7CiAgICBjYXJkKHAsIHIsIGxhYmVsLCB0ZXh0LCA2MC4wKTsKICAgIHN3aXRjaChwLCByLnggKyByLncgLSAxOC4wLCByLnkgKyByLmggLyAyLjAsIG9uKTsKICAgIGhpdHMucHVzaCgociwgSGl0OjpTd2l0Y2gpKTsKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgZm4gaGl0cyhuYW1lOiAmc3RyLCBwYWdlOiAmUGFnZSkgLT4gVmVjPEhpdD4gewogICAgICAgIGxldCBtdXQgaGl0cyA9IFZlYzo6bmV3KCk7CiAgICAgICAgY3JhdGU6OnVpOjpwYWludGVyOjpzaG90Ojp0YWtlKG5hbWUsIFcgYXMgdTMyLCBIIGFzIHUzMiwgfHB8IHsKICAgICAgICAgICAgYXVyb3JhKHAsIFcsIEgpOwogICAgICAgICAgICBkcmF3KHAsIHBhZ2UsICZtdXQgaGl0cyk7CiAgICAgICAgfSk7CiAgICAgICAgYXNzZXJ0IShoaXRzLml0ZXIoKS5hbGwofChyLCBfKXwgci54ID49IDAuMCAmJiByLnggKyByLncgPD0gVyAmJiByLnkgKyByLmggPD0gSCkpOwogICAgICAgIGhpdHMuaW50b19pdGVyKCkubWFwKHwoXywgaCl8IGgpLmNvbGxlY3QoKQogICAgfQoKICAgIC8vLyBSdW4gd2l0aCBOUF9TSE9UUyBzZXQgdG8gbG9vayBhdCB0aGVtLgogICAgI1t0ZXN0XQogICAgZm4gZWFjaF9wYWdlX29mZmVyc193aGF0X2Nhbl9iZV9kb25lKCkgewogICAgICAgIGxldCBkaXIgPSBQYXRoQnVmOjpmcm9tKHIiQzpcVXNlcnNcWW91XEFwcERhdGFcTG9jYWxcUHJvZ3JhbXNcUGl4ZWxQZXJjaCIpOwogICAgICAgIGFzc2VydF9lcSEoaGl0cygic2V0dXAtaW5zdGFsbCIsICZQYWdlOjpJbnN0YWxsIHsgZGlyOiBkaXIuY2xvbmUoKSwgbm90aWZpY2F0aW9uczogdHJ1ZSB9KSwgW0hpdDo6Rm9sZGVyLCBIaXQ6OlN3aXRjaCwgSGl0OjpNYWluXSk7CiAgICAgICAgYXNzZXJ0X2VxIShoaXRzKCJzZXR1cC1yZW1vdmUiLCAmUGFnZTo6cmVtb3ZlKGRpcikpLCBbSGl0OjpTd2l0Y2gsIEhpdDo6TWFpbl0pOwogICAgICAgIGFzc2VydF9lcSEoaGl0cygic2V0dXAtYnVzeSIsICZQYWdlOjpCdXN5KCJJbnN0YWxsaW5n4oCmIikpLCBbXSk7CiAgICAgICAgYXNzZXJ0X2VxIShoaXRzKCJzZXR1cC1kb25lIiwgJmluc3RhbGxlZF9wYWdlKE9rKFNvbWUoT3V0Y29tZTo6RGVjbGluZWQpKSkpLCBbSGl0OjpNYWluXSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2FwcF9ydW5zX2V2ZW5fd2l0aG91dF9ub3RpZmljYXRpb25zKCkgewogICAgICAgIGFzc2VydCEobWF0Y2hlcyEoaW5zdGFsbGVkX3BhZ2UoT2soU29tZShPdXRjb21lOjpGYWlsZWQoIm5vIi5pbnRvKCkpKSkpLCBQYWdlOjpEb25lKF8sIHQpIGlmIHQuY29udGFpbnMoIm5vLiBZb3UgY2FuIGRvIGl0IGxhdGVyIikpKTsKICAgICAgICBhc3NlcnQhKG1hdGNoZXMhKGluc3RhbGxlZF9wYWdlKEVycigiZnVsbCIuaW50bygpKSksIFBhZ2U6OlRyb3VibGUodCkgaWYgdCA9PSAiZnVsbCIpKTsKICAgICAgICBhc3NlcnQhKGJ1aWxkKCkgPj0gMTAwMDApOwogICAgfQp9Cg==
+//! The setup's window: one small page for installing, one for removing.
+
+use crate::i18n::{tr, trf};
+use std::path::PathBuf;
+use std::sync::mpsc::{Receiver, Sender, channel};
+
+use windows::Foundation::Numerics::Vector2;
+use windows::UI::Composition::Desktop::DesktopWindowTarget;
+use windows::UI::Composition::{CompositionDrawingSurface, CompositionStretch, SpriteVisual};
+use windows::Win32::Foundation::{HWND, LPARAM, LRESULT, POINT, RECT, WPARAM};
+use windows::Win32::Graphics::Gdi::{GetMonitorInfoW, MONITOR_DEFAULTTOPRIMARY, MONITORINFO, MonitorFromPoint};
+use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, CoCreateInstance, CoTaskMemFree};
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
+use windows::Win32::System::WinRT::Composition::ICompositorDesktopInterop;
+use windows::Win32::UI::HiDpi::{AdjustWindowRectExForDpi, GetDpiForWindow};
+use windows::Win32::UI::Input::KeyboardAndMouse::{VIRTUAL_KEY, VK_ESCAPE, VK_RETURN};
+use windows::Win32::UI::Shell::{FOS_FORCEFILESYSTEM, FOS_PICKFOLDERS, FileOpenDialog, IFileOpenDialog, SIGDN_FILESYSPATH};
+use windows::Win32::UI::WindowsAndMessaging::{
+    CW_USEDEFAULT, CreateWindowExW, DefWindowProcW, DestroyWindow, DispatchMessageW, GWLP_USERDATA, GetClientRect, GetMessageW, GetWindowLongPtrW, IDC_ARROW, LoadCursorW, LoadIconW,
+    MB_ICONERROR, MB_OK, MSG, MessageBoxW, PostMessageW, PostQuitMessage, RegisterClassExW, SW_SHOWNORMAL, SWP_NOACTIVATE, SWP_NOZORDER, SetWindowLongPtrW, SetWindowPos, ShowWindow,
+    TranslateMessage, WINDOW_STYLE, WM_APP, WM_CLOSE, WM_DESTROY, WM_DPICHANGED, WM_KEYDOWN, WM_LBUTTONDOWN, WM_NCDESTROY, WM_SIZE, WNDCLASSEXW, WS_CAPTION, WS_EX_NOREDIRECTIONBITMAP,
+    WS_MINIMIZEBOX, WS_OVERLAPPED, WS_SYSMENU,
+};
+use windows::core::{HSTRING, Interface, PCWSTR, Result, w};
+
+use super::identity::Outcome;
+use super::install;
+use crate::config::{Rgba, Theme};
+use crate::layout::RectF;
+use crate::log;
+use crate::render::device::RenderDevice;
+use crate::settings::widgets::{self, switch};
+use crate::settings::window::{aurora, glass, raise};
+use crate::ui::painter::{Align, Painter, TextCache, TextStyle, draw_on};
+
+const CLASS: PCWSTR = w!("PixelPerchSetup");
+const W: f32 = 520.0;
+const H: f32 = 372.0;
+const PAD: f32 = 28.0;
+const LINE: f32 = 18.0;
+const STYLE: WINDOW_STYLE = WINDOW_STYLE(WS_OVERLAPPED.0 | WS_CAPTION.0 | WS_SYSMENU.0 | WS_MINIMIZEBOX.0);
+/// The work in the background is done.
+const WM_DONE: u32 = WM_APP + 1;
+/// Close the window (once nothing of it is running any more).
+const WM_LEAVE: u32 = WM_APP + 2;
+/// The first Windows 11.
+const WINDOWS_11: u32 = 22000;
+const WHITE: Rgba = Rgba(0xFF, 0xFF, 0xFF, 0xFF);
+const INK: Rgba = Rgba(0x10, 0x10, 0x12, 0xFF);
+
+fn faint(a: u8) -> Rgba {
+    Rgba(0xFF, 0xFF, 0xFF, a)
+}
+
+#[derive(Clone, Debug, PartialEq)]
+pub enum Page {
+    Install { dir: PathBuf, notifications: bool },
+    Remove { dir: PathBuf, data: bool },
+    /// What is being done.
+    Busy(&'static str),
+    /// Title and what to know; the app runs, or is gone.
+    Done(String, String),
+    Trouble(String),
+}
+
+impl Page {
+    pub fn install() -> Page {
+        if build() < WINDOWS_11 {
+            return Page::Trouble(tr("PixelPerch needs Windows 11.").into());
+        }
+        Page::Install { dir: install::default_dir(), notifications: true }
+    }
+
+    pub fn remove(dir: PathBuf) -> Page {
+        Page::Remove { dir, data: false }
+    }
+
+    /// The main button, if there is one.
+    fn button(&self) -> Option<&'static str> {
+        match self {
+            Page::Install { .. } => Some(tr("Install")),
+            Page::Remove { .. } => Some(tr("Remove")),
+            Page::Busy(_) => None,
+            Page::Done(..) | Page::Trouble(_) => Some(tr("Close")),
+        }
+    }
+}
+
+fn build() -> u32 {
+    use windows::Wdk::System::SystemServices::RtlGetVersion;
+    use windows::Win32::System::SystemInformation::OSVERSIONINFOW;
+    let mut v = OSVERSIONINFOW { dwOSVersionInfoSize: size_of::<OSVERSIONINFOW>() as u32, ..Default::default() };
+    let _ = unsafe { RtlGetVersion(&mut v) };
+    v.dwBuildNumber
+}
+
+fn installed_page(done: std::result::Result<Option<Outcome>, String>) -> Page {
+    let how = tr("Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.");
+    let later = |why: &str| format!("{how}\n\n{}", trf("Notifications aren't set up: {}. You can do it later in the Notifications tab.", &[&why]));
+    let running = || tr("PixelPerch is running").to_string();
+    match done {
+        Ok(None | Some(Outcome::Done)) => Page::Done(running(), how.into()),
+        Ok(Some(Outcome::Declined)) => Page::Done(running(), later(tr("permission wasn't given"))),
+        Ok(Some(Outcome::Failed(e))) => Page::Done(running(), later(e.trim().trim_end_matches('.'))),
+        Err(e) => Page::Trouble(e),
+    }
+}
+
+fn removed_page(done: std::result::Result<(), String>, data: bool) -> Page {
+    match done {
+        Ok(()) if data => Page::Done(tr("PixelPerch is removed").into(), tr("Its settings and history are gone too.").into()),
+        Ok(()) => Page::Done(tr("PixelPerch is removed").into(), tr("Its settings are kept for the next time.").into()),
+        Err(e) => Page::Trouble(e),
+    }
+}
+
+#[derive(Clone, Copy, Debug, PartialEq)]
+enum Hit {
+    Main,
+    Folder,
+    Switch,
+}
+
+struct Win {
+    hwnd: HWND,
+    dev: RenderDevice,
+    _target: DesktopWindowTarget,
+    content: SpriteVisual,
+    surface: CompositionDrawingSurface,
+    text: TextCache,
+    page: Page,
+    hits: Vec<(RectF, Hit)>,
+    scale: f32,
+    done: (Sender<Page>, Receiver<Page>),
+}
+
+/// Shows the window until it is closed.
+pub fn show(page: Page) -> std::result::Result<(), String> {
+    run(page).map_err(|e| {
+        let text = HSTRING::from(format!("{}\n{}", tr("The window couldn't be opened."), e.message()));
+        unsafe { MessageBoxW(None, &text, w!("PixelPerch"), MB_OK | MB_ICONERROR) };
+        e.to_string()
+    })
+}
+
+fn run(page: Page) -> Result<()> {
+    let _queue = crate::ui_thread()?;
+    let hwnd = create(page)?;
+    raise(hwnd);
+    let mut msg = MSG::default();
+    unsafe {
+        while GetMessageW(&mut msg, None, 0, 0).as_bool() {
+            let _ = TranslateMessage(&msg);
+            DispatchMessageW(&msg);
+        }
+    }
+    Ok(())
+}
+
+fn create(page: Page) -> Result<HWND> {
+    unsafe {
+        let instance = GetModuleHandleW(None)?;
+        let icon = LoadIconW(Some(instance.into()), PCWSTR(1 as _)).unwrap_or_default();
+        let wc = WNDCLASSEXW {
+            cbSize: size_of::<WNDCLASSEXW>() as u32,
+            lpfnWndProc: Some(wndproc),
+            hInstance: instance.into(),
+            hCursor: LoadCursorW(None, IDC_ARROW)?,
+            hIcon: icon,
+            hIconSm: icon,
+            lpszClassName: CLASS,
+            ..Default::default()
+        };
+        RegisterClassExW(&wc);
+        let title = HSTRING::from(if matches!(page, Page::Remove { .. }) { tr("Remove PixelPerch") } else { tr("PixelPerch Setup") });
+        let hwnd = CreateWindowExW(WS_EX_NOREDIRECTIONBITMAP, CLASS, &title, STYLE, CW_USEDEFAULT, CW_USEDEFAULT, W as i32, H as i32, None, None, Some(instance.into()), None)?;
+        let dpi = GetDpiForWindow(hwnd);
+        centre(hwnd, dpi);
+        glass(hwnd);
+        let win = Win::new(hwnd, page, dpi as f32 / 96.0)?;
+        SetWindowLongPtrW(hwnd, GWLP_USERDATA, Box::into_raw(Box::new(win)) as isize);
+        let _ = ShowWindow(hwnd, SW_SHOWNORMAL);
+        if let Some(w) = state(hwnd) {
+            w.layout();
+        }
+        Ok(hwnd)
+    }
+}
+
+/// In the middle of the main screen, with room for the page.
+fn centre(hwnd: HWND, dpi: u32) {
+    unsafe {
+        let k = dpi as f32 / 96.0;
+        let mut r = RECT { left: 0, top: 0, right: (W * k) as i32, bottom: (H * k) as i32 };
+        let _ = AdjustWindowRectExForDpi(&mut r, STYLE, false, WS_EX_NOREDIRECTIONBITMAP, dpi);
+        let (w, h) = (r.right - r.left, r.bottom - r.top);
+        let mut info = MONITORINFO { cbSize: size_of::<MONITORINFO>() as u32, ..Default::default() };
+        let _ = GetMonitorInfoW(MonitorFromPoint(POINT::default(), MONITOR_DEFAULTTOPRIMARY), &mut info);
+        let a = info.rcWork;
+        let _ = SetWindowPos(hwnd, None, (a.left + a.right - w) / 2, (a.top + a.bottom - h) / 2, w, h, SWP_NOZORDER | SWP_NOACTIVATE);
+    }
+}
+
+fn state(hwnd: HWND) -> Option<&'static mut Win> {
+    let p = unsafe { GetWindowLongPtrW(hwnd, GWLP_USERDATA) } as *mut Win;
+    // SAFETY: set from Box::into_raw in `create`, cleared in WM_NCDESTROY; only
+    // this window's procedure (one UI thread) touches it.
+    unsafe { p.as_mut() }
+}
+
+extern "system" fn wndproc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam: LPARAM) -> LRESULT {
+    let usual = || unsafe { DefWindowProcW(hwnd, msg, wparam, lparam) };
+    match msg {
+        WM_NCDESTROY => {
+            let p = unsafe { SetWindowLongPtrW(hwnd, GWLP_USERDATA, 0) } as *mut Win;
+            if !p.is_null() {
+                drop(unsafe { Box::from_raw(p) });
+            }
+            usual()
+        }
+        WM_DESTROY => {
+            unsafe { PostQuitMessage(0) };
+            LRESULT(0)
+        }
+        WM_LEAVE => {
+            let _ = unsafe { DestroyWindow(hwnd) };
+            LRESULT(0)
+        }
+        // Shows a dialog: nothing of the window may be held meanwhile.
+        WM_LBUTTONDOWN if state(hwnd).and_then(|w| w.hit_at(lparam)) == Some(Hit::Folder) => {
+            let picked = pick_folder(hwnd);
+            if let (Some(w), Ok(dir)) = (state(hwnd), picked) {
+                w.set_folder(install::folder_in(&dir));
+            }
+            LRESULT(0)
+        }
+        _ => state(hwnd).and_then(|w| w.handle(msg, wparam, lparam)).unwrap_or_else(usual),
+    }
+}
+
+fn pick_folder(owner: HWND) -> Result<PathBuf> {
+    unsafe {
+        let dialog: IFileOpenDialog = CoCreateInstance(&FileOpenDialog, None, CLSCTX_INPROC_SERVER)?;
+        dialog.SetOptions(dialog.GetOptions()? | FOS_PICKFOLDERS | FOS_FORCEFILESYSTEM)?;
+        dialog.SetTitle(&HSTRING::from(tr("Where PixelPerch goes")))?;
+        // Fails too when it is closed without a choice.
+        dialog.Show(Some(owner))?;
+        let p = dialog.GetResult()?.GetDisplayName(SIGDN_FILESYSPATH)?;
+        let path = PathBuf::from(p.to_string().unwrap_or_default());
+        CoTaskMemFree(Some(p.0 as *const _));
+        Ok(path)
+    }
+}
+
+impl Win {
+    fn new(hwnd: HWND, page: Page, scale: f32) -> Result<Win> {
+        let dev = RenderDevice::new()?;
+        let c = &dev.compositor;
+        let interop: ICompositorDesktopInterop = c.cast()?;
+        let target = unsafe { interop.CreateDesktopWindowTarget(hwnd, false)? };
+        let content = c.CreateSpriteVisual()?;
+        target.SetRoot(&content)?;
+        let surface = dev.create_surface(1.0, 1.0)?;
+        Ok(Win { hwnd, _target: target, content, surface, dev, text: TextCache::default(), page, hits: Vec::new(), scale, done: channel() })
+    }
+
+    fn handle(&mut self, msg: u32, wparam: WPARAM, lparam: LPARAM) -> Option<LRESULT> {
+        match msg {
+            WM_SIZE => self.layout(),
+            WM_DPICHANGED => {
+                self.scale = (wparam.0 & 0xFFFF) as f32 / 96.0;
+                let r = unsafe { &*(lparam.0 as *const RECT) };
+                unsafe {
+                    let _ = SetWindowPos(self.hwnd, None, r.left, r.top, r.right - r.left, r.bottom - r.top, SWP_NOZORDER | SWP_NOACTIVATE);
+                }
+                self.layout();
+            }
+            WM_LBUTTONDOWN => match self.hit_at(lparam) {
+                Some(Hit::Main) => self.go(),
+                Some(Hit::Switch) => self.flip(),
+                _ => {}
+            },
+            WM_KEYDOWN => match VIRTUAL_KEY(wparam.0 as u16) {
+                VK_RETURN => self.go(),
+                VK_ESCAPE => self.close(),
+                _ => return None,
+            },
+            WM_DONE => {
+                if let Ok(page) = self.done.1.try_recv() {
+                    self.page = page;
+                    self.redraw();
+                    raise(self.hwnd);
+                }
+            }
+            WM_CLOSE => self.close(),
+            _ => return None,
+        }
+        Some(LRESULT(0))
+    }
+
+    /// Not in the middle of the work.
+    fn close(&self) {
+        if !matches!(self.page, Page::Busy(_)) {
+            // Posted: destroying the window frees what is running here.
+            unsafe {
+                let _ = PostMessageW(Some(self.hwnd), WM_LEAVE, WPARAM(0), LPARAM(0));
+            }
+        }
+    }
+
+    fn hit_at(&self, lparam: LPARAM) -> Option<Hit> {
+        let x = (lparam.0 & 0xFFFF) as i16 as f32 / self.scale;
+        let y = ((lparam.0 >> 16) & 0xFFFF) as i16 as f32 / self.scale;
+        self.hits.iter().rev().find(|(r, _)| r.contains(x, y)).map(|(_, h)| *h)
+    }
+
+    fn set_folder(&mut self, to: PathBuf) {
+        if let Page::Install { dir, .. } = &mut self.page {
+            *dir = to;
+            self.redraw();
+        }
+    }
+
+    fn flip(&mut self) {
+        match &mut self.page {
+            Page::Install { notifications: on, .. } | Page::Remove { data: on, .. } => *on = !*on,
+            _ => return,
+        }
+        self.redraw();
+    }
+
+    /// The main button.
+    fn go(&mut self) {
+        match self.page.clone() {
+            Page::Install { dir, notifications } => {
+                let busy = if notifications { tr("Installing. Windows asks for your permission for notifications…") } else { tr("Installing…") };
+                self.work(busy, move || installed_page(install::install(&dir, notifications)));
+            }
+            Page::Remove { dir, data } => self.work(tr("Removing. Windows may ask for your permission…"), move || removed_page(install::uninstall(&dir, data), data)),
+            Page::Busy(_) => {}
+            Page::Done(..) | Page::Trouble(_) => self.close(),
+        }
+    }
+
+    fn work(&mut self, busy: &'static str, job: impl FnOnce() -> Page + Send + 'static) {
+        self.page = Page::Busy(busy);
+        self.redraw();
+        let (done, to) = (self.done.0.clone(), self.hwnd.0 as isize);
+        crate::net::spawn("setup", move || {
+            let _ = done.send(job());
+            unsafe {
+                let _ = PostMessageW(Some(HWND(to as *mut _)), WM_DONE, WPARAM(0), LPARAM(0));
+            }
+        });
+    }
+
+    fn layout(&mut self) {
+        let mut r = RECT::default();
+        unsafe {
+            let _ = GetClientRect(self.hwnd, &mut r);
+        }
+        if let Err(e) = self.resize(r.right.max(1) as f32, r.bottom.max(1) as f32) {
+            log::debug(&format!("setup resize failed: {e}"));
+        }
+        self.redraw();
+    }
+
+    fn resize(&mut self, w: f32, h: f32) -> Result<()> {
+        self.surface = self.dev.create_surface(w, h)?;
+        let brush = self.dev.compositor.CreateSurfaceBrushWithSurface(&self.surface)?;
+        brush.SetStretch(CompositionStretch::None)?;
+        brush.SetHorizontalAlignmentRatio(0.0)?;
+        brush.SetVerticalAlignmentRatio(0.0)?;
+        self.content.SetBrush(&brush)?;
+        self.content.SetSize(Vector2 { x: w, y: h })
+    }
+
+    fn redraw(&mut self) {
+        let mut hits = Vec::new();
+        let blur = crate::render::transparency_enabled();
+        let res = draw_on(&self.surface, &self.dev.dwrite, &self.text, &theme(), self.scale, |p| {
+            if !blur {
+                aurora(p, W, H);
+            }
+            draw(p, &self.page, &mut hits);
+        });
+        if let Err(e) = res {
+            log::debug(&format!("setup draw failed: {e}"));
+        }
+        self.hits = hits;
+    }
+}
+
+fn theme() -> Theme {
+    let accent = Theme::default().accent;
+    Theme { text: WHITE, subtext: faint(0x9E), accent: Rgba(accent.0, accent.1, accent.2, 0xFF), ..Theme::default() }
+}
+
+fn draw(p: &mut Painter, page: &Page, hits: &mut Vec<(RectF, Hit)>) {
+    draw_head(p);
+    let body = RectF { x: PAD, y: 100.0, w: W - 2.0 * PAD, h: H - 100.0 - 76.0 };
+    match page {
+        Page::Install { dir, notifications } => {
+            draw_folder(p, RectF { h: 64.0, ..body }, &dir.to_string_lossy(), hits);
+            let r = RectF { y: body.y + 72.0, h: 64.0, ..body };
+            draw_switch(p, r, tr("Notifications in the island"), tr("Windows asks for your permission once"), *notifications, hits);
+            note(p, tr("It starts with Windows, for this account only."));
+        }
+        Page::Remove { dir, data } => {
+            draw_text(p, body, tr("Remove PixelPerch from this PC?"), &trf("It is in {}", &[&dir.display()]));
+            let r = RectF { y: body.y + 84.0, h: 64.0, ..body };
+            draw_switch(p, r, tr("Delete settings and history too"), tr("Clipboard history, screenshots and wallpapers"), *data, hits);
+        }
+        Page::Busy(what) => draw_text(p, body, tr("One moment"), what),
+        Page::Done(title, text) => draw_text(p, body, title, text),
+        Page::Trouble(text) => draw_text(p, body, tr("That didn't work"), text),
+    }
+    if let Some(label) = page.button() {
+        let st = TextStyle { size: 13.5, weight: 700, color: INK, align: Align::Center, ..TextStyle::default() };
+        // At least as wide as before; wider when its word needs it.
+        let w = (p.text_width(label, &st).ceil() + 40.0).max(116.0);
+        let b = RectF { x: W - PAD - w, y: H - 60.0, w, h: 36.0 };
+        let accent = p.theme.accent;
+        p.round_rect(b, 18.0, accent);
+        p.text(label, b, &st);
+        hits.push((b, Hit::Main));
+    }
+}
+
+fn draw_head(p: &mut Painter) {
+    let accent = p.theme.accent;
+    // A tiny island as the logo.
+    p.round_rect(RectF { x: PAD, y: 38.0, w: 46.0, h: 18.0 }, 9.0, Rgba(0, 0, 0, 0xFF));
+    p.circle(PAD + 37.0, 47.0, 3.4, accent);
+    let title = TextStyle { size: 22.0, weight: 700, color: WHITE, ..TextStyle::default() };
+    p.text("PixelPerch", RectF { x: PAD + 60.0, y: 26.0, w: 240.0, h: 30.0 }, &title);
+    let sub = TextStyle { size: 12.0, color: faint(0x96), ..TextStyle::default() };
+    p.text(&trf("Version {}", &[&env!("CARGO_PKG_VERSION")]), RectF { x: PAD + 60.0, y: 55.0, w: 240.0, h: 18.0 }, &sub);
+}
+
+fn draw_text(p: &mut Painter, r: RectF, title: &str, text: &str) {
+    let t = TextStyle { size: 16.0, weight: 700, color: WHITE, ..TextStyle::default() };
+    p.text(title, RectF { h: 24.0, ..r }, &t);
+    let st = TextStyle { size: 13.0, color: faint(0xC0), ellipsis: false, ..TextStyle::default() };
+    // Text stands in the middle of its place: give it just as much as it needs.
+    let mut y = r.y + 30.0;
+    for part in text.lines() {
+        let lines = (p.text_width(part, &st) * 1.04 / r.w).ceil().max(1.0);
+        p.text(part, RectF { y, h: lines * LINE, ..r }, &st);
+        y += lines * LINE;
+    }
+}
+
+fn note(p: &mut Painter, text: &str) {
+    let st = TextStyle { size: 12.0, color: faint(0x96), ..TextStyle::default() };
+    p.text(text, RectF { x: PAD, y: H - 52.0, w: W - 2.0 * PAD - 130.0, h: 20.0 }, &st);
+}
+
+/// A card with a label and what stands under it, as in Settings.
+fn card(p: &mut Painter, r: RectF, label: &str, text: &str, room: f32) {
+    widgets::card(p, r);
+    let st = TextStyle { size: 13.5, weight: 600, color: WHITE, ..TextStyle::default() };
+    p.text(label, RectF { x: r.x + 18.0, y: r.y + 12.0, w: r.w - 36.0 - room, h: 20.0 }, &st);
+    let st = TextStyle { size: 11.5, color: faint(0x96), ..TextStyle::default() };
+    p.text(text, RectF { x: r.x + 18.0, y: r.y + 33.0, w: r.w - 36.0 - room, h: 18.0 }, &st);
+}
+
+fn draw_folder(p: &mut Painter, r: RectF, dir: &str, hits: &mut Vec<(RectF, Hit)>) {
+    let st = TextStyle { size: 12.0, weight: 600, color: WHITE, align: Align::Center, ..TextStyle::default() };
+    let w = (p.text_width(tr("Change"), &st).ceil() + 28.0).max(78.0);
+    card(p, r, tr("Folder"), dir, w + 12.0);
+    let b = RectF { x: r.x + r.w - 18.0 - w, y: r.y + 17.0, w, h: 30.0 };
+    p.round_rect(b, 15.0, faint(0x1C));
+    p.text(tr("Change"), b, &st);
+    hits.push((b, Hit::Folder));
+}
+
+fn draw_switch(p: &mut Painter, r: RectF, label: &str, text: &str, on: bool, hits: &mut Vec<(RectF, Hit)>) {
+    card(p, r, label, text, 60.0);
+    switch(p, r.x + r.w - 18.0, r.y + r.h / 2.0, on);
+    hits.push((r, Hit::Switch));
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn hits(name: &str, page: &Page) -> Vec<Hit> {
+        let mut hits = Vec::new();
+        crate::ui::painter::shot::take(name, W as u32, H as u32, |p| {
+            aurora(p, W, H);
+            draw(p, page, &mut hits);
+        });
+        assert!(hits.iter().all(|(r, _)| r.x >= 0.0 && r.x + r.w <= W && r.y + r.h <= H));
+        hits.into_iter().map(|(_, h)| h).collect()
+    }
+
+    /// Run with NP_SHOTS set to look at them.
+    #[test]
+    fn each_page_offers_what_can_be_done() {
+        let dir = PathBuf::from(r"C:\Users\You\AppData\Local\Programs\PixelPerch");
+        assert_eq!(hits("setup-install", &Page::Install { dir: dir.clone(), notifications: true }), [Hit::Folder, Hit::Switch, Hit::Main]);
+        assert_eq!(hits("setup-remove", &Page::remove(dir)), [Hit::Switch, Hit::Main]);
+        assert_eq!(hits("setup-busy", &Page::Busy("Installing…")), []);
+        assert_eq!(hits("setup-done", &installed_page(Ok(Some(Outcome::Declined)))), [Hit::Main]);
+    }
+
+    #[test]
+    fn the_app_runs_even_without_notifications() {
+        assert!(matches!(installed_page(Ok(Some(Outcome::Failed("no".into())))), Page::Done(_, t) if t.contains("no. You can do it later")));
+        assert!(matches!(installed_page(Err("full".into())), Page::Trouble(t) if t == "full"));
+        assert!(build() >= 10000);
+    }
+}

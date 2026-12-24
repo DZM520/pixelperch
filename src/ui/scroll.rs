@@ -1,1 +1,162 @@
-Ly8hIFdoYXQgYSBzY3JvbGxpbmcgdGFiIHRlbGxzIHRoZSBpc2xhbmQgYWJvdXQgaXRzZWxmLCBzbyB0aGUgaXNsYW5kIGNhbiBzaG93Ci8vISBhIHNjcm9sbGJhciBhbmQgbGV0IGl0IGJlIGRyYWdnZWQsIHdoYXRldmVyIHRoZSB0YWIgaXMuCi8vIQovLyEgQSB0YWIgY2FsbHMgYHJlcG9ydGAgd2hpbGUgaXQgZHJhd3MsIHJpZ2h0IHdoZXJlIGl0IGxpbWl0cyBpdHMgb2Zmc2V0LgovLyEgVGhlIGlzbGFuZCB0YWtlcyBpdCBhZnRlcndhcmRzIChgdGFrZWApIGFuZCBtb3ZlcyBhIHRoaW4gYmFyLCBhCi8vISBjb21wb3NpdG9yIGxheWVyLCB0byBtYXRjaC4gTm90aGluZyBoZXJlIGRyYXdzLgoKdXNlIHN0ZDo6Y2VsbDo6Q2VsbDsKCnVzZSBjcmF0ZTo6bGF5b3V0OjpSZWN0RjsKCi8vLyBIb3cgdGhpY2sgdGhlIGJhciBpcyAoRElQKSwgYW5kIGhvdyBmYXIgaXQgc2l0cyBmcm9tIHRoZSBlZGdlLgpwdWIgY29uc3QgVEhJQ0s6IGYzMiA9IDMuMDsKY29uc3QgRURHRTogZjMyID0gMy4wOwpjb25zdCBNSU5fVEhVTUI6IGYzMiA9IDI0LjA7Ci8vLyBFeHRyYSByb29tIGFyb3VuZCB0aGUgYmFyIHRoYXQgc3RpbGwgY2F0Y2hlcyB0aGUgcG9pbnRlci4KY29uc3QgR1JBQjogZjMyID0gNi4wOwoKI1tkZXJpdmUoQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRGVidWcpXQpwdWIgc3RydWN0IFNjcm9sbEluZm8gewogICAgLy8vIFRoZSBwYXJ0IG9mIHRoZSB0YWIgdGhhdCBzY3JvbGxzLgogICAgcHViIHZpZXc6IFJlY3RGLAogICAgLy8vIEhvdyBmYXIgaXQgaXMgc2Nyb2xsZWQsIGFuZCBob3cgbG9uZyBhbGwgb2YgaXQgaXMsIGFsb25nIGl0cyB3YXkuCiAgICBwdWIgb2Zmc2V0OiBmMzIsCiAgICBwdWIgY29udGVudDogZjMyLAogICAgLy8vIFNjcm9sbHMgc2lkZXdheXMgKGEgc3RyaXAgb2YgY2FyZHMpLCBub3QgdXAgYW5kIGRvd24uCiAgICBwdWIgaG9yaXpvbnRhbDogYm9vbCwKfQoKdGhyZWFkX2xvY2FsISB7CiAgICBzdGF0aWMgTEFTVDogQ2VsbDxPcHRpb248U2Nyb2xsSW5mbz4+ID0gY29uc3QgeyBDZWxsOjpuZXcoTm9uZSkgfTsKfQoKLy8vIEEgdGFiIHNheXMgaG93IGl0IGlzIHNjcm9sbGVkIChjYWxsZWQgd2hpbGUgZHJhd2luZykuCnB1YiBmbiByZXBvcnQodmlldzogUmVjdEYsIG9mZnNldDogZjMyLCBjb250ZW50OiBmMzIsIGhvcml6b250YWw6IGJvb2wpIHsKICAgIExBU1Qud2l0aCh8Y3wgYy5zZXQoU29tZShTY3JvbGxJbmZvIHsgdmlldywgb2Zmc2V0LCBjb250ZW50LCBob3Jpem9udGFsIH0pKSk7Cn0KCi8vLyBXaGF0IHRoZSBsYXN0IGRyYXdpbmcgcmVwb3J0ZWQ7IGZvcmdldHMgaXQsIHNvIGEgdGFiIHRoYXQgZG9lcyBub3Qgc2Nyb2xsCi8vLyByZXBvcnRzIG5vdGhpbmcgbmV4dCB0aW1lLgpwdWIgZm4gdGFrZSgpIC0+IE9wdGlvbjxTY3JvbGxJbmZvPiB7CiAgICBMQVNULndpdGgofGN8IGMudGFrZSgpKQp9CgppbXBsIFNjcm9sbEluZm8gewogICAgZm4gbGVuKCZzZWxmKSAtPiBmMzIgewogICAgICAgIGlmIHNlbGYuaG9yaXpvbnRhbCB7IHNlbGYudmlldy53IH0gZWxzZSB7IHNlbGYudmlldy5oIH0KICAgIH0KCiAgICAvLy8gSG93IGZhciBpdCBjYW4gc2Nyb2xsLgogICAgcHViIGZuIG1heCgmc2VsZikgLT4gZjMyIHsKICAgICAgICAoc2VsZi5jb250ZW50IC0gc2VsZi5sZW4oKSkubWF4KDAuMCkKICAgIH0KCiAgICAvLy8gVGhlIHRyYWNrIHRoZSB0aHVtYiBydW5zIGFsb25nOiBpdHMgc3RhcnQgYW5kIGxlbmd0aCBvbiB0aGUgc2Nyb2xsIGF4aXMuCiAgICBmbiB0cmFjaygmc2VsZikgLT4gKGYzMiwgZjMyKSB7CiAgICAgICAgbGV0IChzdGFydCwgbGVuKSA9IGlmIHNlbGYuaG9yaXpvbnRhbCB7IChzZWxmLnZpZXcueCwgc2VsZi52aWV3LncpIH0gZWxzZSB7IChzZWxmLnZpZXcueSwgc2VsZi52aWV3LmgpIH07CiAgICAgICAgKHN0YXJ0ICsgRURHRSwgKGxlbiAtIDIuMCAqIEVER0UpLm1heCgxLjApKQogICAgfQoKICAgIC8vLyBUaGUgdGh1bWIncyBsZW5ndGggYW5kIHdoZXJlIGl0IHN0YXJ0cywgb24gdGhlIHNjcm9sbCBheGlzLgogICAgZm4gdGh1bWJfc3Bhbigmc2VsZikgLT4gKGYzMiwgZjMyKSB7CiAgICAgICAgbGV0IChzdGFydCwgdHJhY2spID0gc2VsZi50cmFjaygpOwogICAgICAgIGxldCBsZW4gPSAodHJhY2sgKiBzZWxmLmxlbigpIC8gc2VsZi5jb250ZW50Lm1heCgxLjApKS5jbGFtcChNSU5fVEhVTUIubWluKHRyYWNrKSwgdHJhY2spOwogICAgICAgIGxldCBhdCA9IGlmIHNlbGYubWF4KCkgPiAwLjAgeyBzdGFydCArICh0cmFjayAtIGxlbikgKiAoc2VsZi5vZmZzZXQgLyBzZWxmLm1heCgpKS5jbGFtcCgwLjAsIDEuMCkgfSBlbHNlIHsgc3RhcnQgfTsKICAgICAgICAoYXQsIGxlbikKICAgIH0KCiAgICAvLy8gVGhlIHRodW1iLCBvciBub25lIHdoZW4gZXZlcnl0aGluZyBmaXRzLgogICAgcHViIGZuIHRodW1iKCZzZWxmKSAtPiBPcHRpb248UmVjdEY+IHsKICAgICAgICBpZiBzZWxmLm1heCgpIDw9IDAuNSB7CiAgICAgICAgICAgIHJldHVybiBOb25lOwogICAgICAgIH0KICAgICAgICBsZXQgKGF0LCBsZW4pID0gc2VsZi50aHVtYl9zcGFuKCk7CiAgICAgICAgU29tZShpZiBzZWxmLmhvcml6b250YWwgewogICAgICAgICAgICBSZWN0RiB7IHg6IGF0LCB5OiBzZWxmLnZpZXcueSArIHNlbGYudmlldy5oIC0gRURHRSAtIFRISUNLLCB3OiBsZW4sIGg6IFRISUNLIH0KICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBSZWN0RiB7IHg6IHNlbGYudmlldy54ICsgc2VsZi52aWV3LncgLSBFREdFIC0gVEhJQ0ssIHk6IGF0LCB3OiBUSElDSywgaDogbGVuIH0KICAgICAgICB9KQogICAgfQoKICAgIC8vLyBUaGUgcG9pbnRlciBpcyBvbiB0aGUgdGh1bWIsIHdpdGggYSBsaXR0bGUgcm9vbSB0byBzcGFyZS4KICAgIHB1YiBmbiBncmFicygmc2VsZiwgeDogZjMyLCB5OiBmMzIpIC0+IGJvb2wgewogICAgICAgIHNlbGYudGh1bWIoKS5pc19zb21lX2FuZCh8dHwgUmVjdEYgeyB4OiB0LnggLSBHUkFCLCB5OiB0LnkgLSBHUkFCLCB3OiB0LncgKyAyLjAgKiBHUkFCLCBoOiB0LmggKyAyLjAgKiBHUkFCIH0uY29udGFpbnMoeCwgeSkpCiAgICB9CgogICAgLy8vIFdoZXJlIHRoZSBwb2ludGVyIGlzLCBhbG9uZyB0aGUgc2Nyb2xsIGF4aXMuCiAgICBwdWIgZm4gYWxvbmcoJnNlbGYsIHg6IGYzMiwgeTogZjMyKSAtPiBmMzIgewogICAgICAgIGlmIHNlbGYuaG9yaXpvbnRhbCB7IHggfSBlbHNlIHsgeSB9CiAgICB9CgogICAgLy8vIFdoZXJlIHRoZSB0aHVtYiBzdGFydHMsIG9uIHRoZSBzY3JvbGwgYXhpcyAoZm9yIGdyYWJiaW5nIGl0KS4KICAgIHB1YiBmbiB0aHVtYl9zdGFydCgmc2VsZikgLT4gZjMyIHsKICAgICAgICBzZWxmLnRodW1iX3NwYW4oKS4wCiAgICB9CgogICAgLy8vIFRoZSBvZmZzZXQgdGhhdCBwdXRzIHRoZSB0aHVtYidzIHN0YXJ0IGF0IGBhdGAuCiAgICBwdWIgZm4gb2Zmc2V0X2Zvcigmc2VsZiwgYXQ6IGYzMikgLT4gZjMyIHsKICAgICAgICBsZXQgKHN0YXJ0LCB0cmFjaykgPSBzZWxmLnRyYWNrKCk7CiAgICAgICAgbGV0IChfLCBsZW4pID0gc2VsZi50aHVtYl9zcGFuKCk7CiAgICAgICAgbGV0IHJvb20gPSAodHJhY2sgLSBsZW4pLm1heCgxLjApOwogICAgICAgICgoYXQgLSBzdGFydCkgLyByb29tKS5jbGFtcCgwLjAsIDEuMCkgKiBzZWxmLm1heCgpCiAgICB9CgogICAgLy8vIFRoZSBwb2ludGVyIGlzIG92ZXIgdGhlIHNjcm9sbGluZyBwYXJ0LgogICAgcHViIGZuIG92ZXIoJnNlbGYsIHg6IGYzMiwgeTogZjMyKSAtPiBib29sIHsKICAgICAgICBzZWxmLnZpZXcuY29udGFpbnMoeCwgeSkKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgZm4gaW5mbyhvZmZzZXQ6IGYzMikgLT4gU2Nyb2xsSW5mbyB7CiAgICAgICAgU2Nyb2xsSW5mbyB7IHZpZXc6IFJlY3RGIHsgeDogMTAuMCwgeTogNTAuMCwgdzogMzAwLjAsIGg6IDEwMC4wIH0sIG9mZnNldCwgY29udGVudDogNDAwLjAsIGhvcml6b250YWw6IGZhbHNlIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX2xpc3RfdGhhdF9maXRzX2hhc19ub190aHVtYigpIHsKICAgICAgICBhc3NlcnQhKFNjcm9sbEluZm8geyBjb250ZW50OiA5MC4wLCAuLmluZm8oMC4wKSB9LnRodW1iKCkuaXNfbm9uZSgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfdGh1bWJfcnVuc19mcm9tX3RoZV90b3BfdG9fdGhlX2JvdHRvbV9vZl90aGVfdHJhY2soKSB7CiAgICAgICAgbGV0ICh0b3AsIGVuZCkgPSAoaW5mbygwLjApLnRodW1iKCkudW53cmFwKCksIGluZm8oMzAwLjApLnRodW1iKCkudW53cmFwKCkpOwogICAgICAgIGFzc2VydCEodG9wLnkgPCBlbmQueSAmJiAodG9wLmggLSBlbmQuaCkuYWJzKCkgPCAwLjAxKTsKICAgICAgICBhc3NlcnQhKCh0b3AueSAtIDUzLjApLmFicygpIDwgMC4wMSk7CiAgICAgICAgYXNzZXJ0ISgoZW5kLnkgKyBlbmQuaCAtIDE0Ny4wKS5hYnMoKSA8IDAuMDEpOwogICAgICAgIGFzc2VydF9lcSEodG9wLngsIDEwLjAgKyAzMDAuMCAtIDMuMCAtIFRISUNLKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBkcmFnZ2luZ190aGVfdGh1bWJfbWFwc19iYWNrX3RvX3RoZV9vZmZzZXQoKSB7CiAgICAgICAgbGV0IGkgPSBpbmZvKDEyMC4wKTsKICAgICAgICBsZXQgYmFjayA9IGkub2Zmc2V0X2ZvcihpLnRodW1iX3N0YXJ0KCkpOwogICAgICAgIGFzc2VydCEoKGJhY2sgLSAxMjAuMCkuYWJzKCkgPCAwLjAxLCAie2JhY2t9Iik7CiAgICAgICAgYXNzZXJ0X2VxIShpLm9mZnNldF9mb3IoLTEwMC4wKSwgMC4wKTsKICAgICAgICBhc3NlcnRfZXEhKGkub2Zmc2V0X2ZvcigxMDAwLjApLCAzMDAuMCk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9zdHJpcF9zY3JvbGxzX2Fsb25nX2l0c19ib3R0b20oKSB7CiAgICAgICAgbGV0IHQgPSBTY3JvbGxJbmZvIHsgaG9yaXpvbnRhbDogdHJ1ZSwgLi5pbmZvKDAuMCkgfS50aHVtYigpLnVud3JhcCgpOwogICAgICAgIGFzc2VydCEodC53ID4gdC5oICYmICh0LnkgKyB0LmggLSAoMTUwLjAgLSAzLjApKS5hYnMoKSA8IDAuMDEpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9wb2ludGVyX25lYXJfdGhlX3RodW1iX2dyYWJzX2l0KCkgewogICAgICAgIGxldCB0ID0gaW5mbygwLjApLnRodW1iKCkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0IShpbmZvKDAuMCkuZ3JhYnModC54ICsgMS4wLCB0LnkgKyA1LjApKTsKICAgICAgICBhc3NlcnQhKGluZm8oMC4wKS5ncmFicyh0LnggLSA0LjAsIHQueSArIDUuMCkpOwogICAgICAgIGFzc2VydCEoIWluZm8oMC4wKS5ncmFicyh0LnggLSA0MC4wLCB0LnkgKyA1LjApKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3JlcG9ydF9pc190YWtlbl9vbmNlKCkgewogICAgICAgIHJlcG9ydChSZWN0Rjo6ZGVmYXVsdCgpLCAxLjAsIDIuMCwgZmFsc2UpOwogICAgICAgIGFzc2VydCEodGFrZSgpLmlzX3NvbWUoKSk7CiAgICAgICAgYXNzZXJ0ISh0YWtlKCkuaXNfbm9uZSgpKTsKICAgIH0KfQo=
+//! What a scrolling tab tells the island about itself, so the island can show
+//! a scrollbar and let it be dragged, whatever the tab is.
+//!
+//! A tab calls `report` while it draws, right where it limits its offset.
+//! The island takes it afterwards (`take`) and moves a thin bar, a
+//! compositor layer, to match. Nothing here draws.
+
+use std::cell::Cell;
+
+use crate::layout::RectF;
+
+/// How thick the bar is (DIP), and how far it sits from the edge.
+pub const THICK: f32 = 3.0;
+const EDGE: f32 = 3.0;
+const MIN_THUMB: f32 = 24.0;
+/// Extra room around the bar that still catches the pointer.
+const GRAB: f32 = 6.0;
+
+#[derive(Clone, Copy, PartialEq, Debug)]
+pub struct ScrollInfo {
+    /// The part of the tab that scrolls.
+    pub view: RectF,
+    /// How far it is scrolled, and how long all of it is, along its way.
+    pub offset: f32,
+    pub content: f32,
+    /// Scrolls sideways (a strip of cards), not up and down.
+    pub horizontal: bool,
+}
+
+thread_local! {
+    static LAST: Cell<Option<ScrollInfo>> = const { Cell::new(None) };
+}
+
+/// A tab says how it is scrolled (called while drawing).
+pub fn report(view: RectF, offset: f32, content: f32, horizontal: bool) {
+    LAST.with(|c| c.set(Some(ScrollInfo { view, offset, content, horizontal })));
+}
+
+/// What the last drawing reported; forgets it, so a tab that does not scroll
+/// reports nothing next time.
+pub fn take() -> Option<ScrollInfo> {
+    LAST.with(|c| c.take())
+}
+
+impl ScrollInfo {
+    fn len(&self) -> f32 {
+        if self.horizontal { self.view.w } else { self.view.h }
+    }
+
+    /// How far it can scroll.
+    pub fn max(&self) -> f32 {
+        (self.content - self.len()).max(0.0)
+    }
+
+    /// The track the thumb runs along: its start and length on the scroll axis.
+    fn track(&self) -> (f32, f32) {
+        let (start, len) = if self.horizontal { (self.view.x, self.view.w) } else { (self.view.y, self.view.h) };
+        (start + EDGE, (len - 2.0 * EDGE).max(1.0))
+    }
+
+    /// The thumb's length and where it starts, on the scroll axis.
+    fn thumb_span(&self) -> (f32, f32) {
+        let (start, track) = self.track();
+        let len = (track * self.len() / self.content.max(1.0)).clamp(MIN_THUMB.min(track), track);
+        let at = if self.max() > 0.0 { start + (track - len) * (self.offset / self.max()).clamp(0.0, 1.0) } else { start };
+        (at, len)
+    }
+
+    /// The thumb, or none when everything fits.
+    pub fn thumb(&self) -> Option<RectF> {
+        if self.max() <= 0.5 {
+            return None;
+        }
+        let (at, len) = self.thumb_span();
+        Some(if self.horizontal {
+            RectF { x: at, y: self.view.y + self.view.h - EDGE - THICK, w: len, h: THICK }
+        } else {
+            RectF { x: self.view.x + self.view.w - EDGE - THICK, y: at, w: THICK, h: len }
+        })
+    }
+
+    /// The pointer is on the thumb, with a little room to spare.
+    pub fn grabs(&self, x: f32, y: f32) -> bool {
+        self.thumb().is_some_and(|t| RectF { x: t.x - GRAB, y: t.y - GRAB, w: t.w + 2.0 * GRAB, h: t.h + 2.0 * GRAB }.contains(x, y))
+    }
+
+    /// Where the pointer is, along the scroll axis.
+    pub fn along(&self, x: f32, y: f32) -> f32 {
+        if self.horizontal { x } else { y }
+    }
+
+    /// Where the thumb starts, on the scroll axis (for grabbing it).
+    pub fn thumb_start(&self) -> f32 {
+        self.thumb_span().0
+    }
+
+    /// The offset that puts the thumb's start at `at`.
+    pub fn offset_for(&self, at: f32) -> f32 {
+        let (start, track) = self.track();
+        let (_, len) = self.thumb_span();
+        let room = (track - len).max(1.0);
+        ((at - start) / room).clamp(0.0, 1.0) * self.max()
+    }
+
+    /// The pointer is over the scrolling part.
+    pub fn over(&self, x: f32, y: f32) -> bool {
+        self.view.contains(x, y)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn info(offset: f32) -> ScrollInfo {
+        ScrollInfo { view: RectF { x: 10.0, y: 50.0, w: 300.0, h: 100.0 }, offset, content: 400.0, horizontal: false }
+    }
+
+    #[test]
+    fn a_list_that_fits_has_no_thumb() {
+        assert!(ScrollInfo { content: 90.0, ..info(0.0) }.thumb().is_none());
+    }
+
+    #[test]
+    fn the_thumb_runs_from_the_top_to_the_bottom_of_the_track() {
+        let (top, end) = (info(0.0).thumb().unwrap(), info(300.0).thumb().unwrap());
+        assert!(top.y < end.y && (top.h - end.h).abs() < 0.01);
+        assert!((top.y - 53.0).abs() < 0.01);
+        assert!((end.y + end.h - 147.0).abs() < 0.01);
+        assert_eq!(top.x, 10.0 + 300.0 - 3.0 - THICK);
+    }
+
+    #[test]
+    fn dragging_the_thumb_maps_back_to_the_offset() {
+        let i = info(120.0);
+        let back = i.offset_for(i.thumb_start());
+        assert!((back - 120.0).abs() < 0.01, "{back}");
+        assert_eq!(i.offset_for(-100.0), 0.0);
+        assert_eq!(i.offset_for(1000.0), 300.0);
+    }
+
+    #[test]
+    fn a_strip_scrolls_along_its_bottom() {
+        let t = ScrollInfo { horizontal: true, ..info(0.0) }.thumb().unwrap();
+        assert!(t.w > t.h && (t.y + t.h - (150.0 - 3.0)).abs() < 0.01);
+    }
+
+    #[test]
+    fn the_pointer_near_the_thumb_grabs_it() {
+        let t = info(0.0).thumb().unwrap();
+        assert!(info(0.0).grabs(t.x + 1.0, t.y + 5.0));
+        assert!(info(0.0).grabs(t.x - 4.0, t.y + 5.0));
+        assert!(!info(0.0).grabs(t.x - 40.0, t.y + 5.0));
+    }
+
+    #[test]
+    fn a_report_is_taken_once() {
+        report(RectF::default(), 1.0, 2.0, false);
+        assert!(take().is_some());
+        assert!(take().is_none());
+    }
+}

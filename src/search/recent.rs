@@ -1,1 +1,165 @@
-Ly8hIFdoYXQgd2FzIG9wZW5lZCBmcm9tIFNlYXJjaCwgdGhlIGxhc3QgZmlyc3Q6IHNob3duIHdoaWxlIG5vdGhpbmcgaXMgdHlwZWQuCgp1c2Ugc3RkOjppbzsKdXNlIHN0ZDo6cGF0aDo6e1BhdGgsIFBhdGhCdWZ9OwoKdXNlIHNlcmRlOjp7RGVzZXJpYWxpemUsIFNlcmlhbGl6ZX07Cgp1c2Ugc3VwZXI6OnBhZ2VzOjpQQUdFUzsKdXNlIHN1cGVyOjp7Rm91bmQsIFRhcmdldH07CnVzZSBjcmF0ZTo6a2VwdDsKdXNlIGNyYXRlOjpsb2c7CgpwdWIgY29uc3QgTU9TVDogdXNpemUgPSAxMDsKCi8vLyBBIHJlc3VsdCBhcyBpdCBpcyBpbiB0aGUgZmlsZS4KI1tkZXJpdmUoU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldCnN0cnVjdCBFbnRyeSB7CiAgICBraW5kOiBLaW5kLAogICAgbmFtZTogU3RyaW5nLAogICAgZGV0YWlsOiBTdHJpbmcsCiAgICAvLy8gVGhlIGFwcCdzIGlkLCB0aGUgcGFnZSdzIGFkZHJlc3MsIHRoZSBwYXRoIG9yIHRoZSB3b3Jkcy4KICAgIHdoYXQ6IFN0cmluZywKfQoKI1tkZXJpdmUoU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldCmVudW0gS2luZCB7CiAgICBBcHAsCiAgICBQYWdlLAogICAgRmlsZSwKICAgIFdlYiwKfQoKaW1wbCBFbnRyeSB7CiAgICAvLy8gTm9uZTogYW4gYW5zd2VyLCB3aGljaCBpcyBub3Qga2VwdC4KICAgIGZuIG9mKGY6ICZGb3VuZCkgLT4gT3B0aW9uPEVudHJ5PiB7CiAgICAgICAgbGV0IChraW5kLCB3aGF0KSA9IG1hdGNoICZmLnRhcmdldCB7CiAgICAgICAgICAgIFRhcmdldDo6QXBwKGlkKSA9PiAoS2luZDo6QXBwLCBpZC5hc19zdHIoKSksCiAgICAgICAgICAgIFRhcmdldDo6UGFnZShhZGRyZXNzKSA9PiAoS2luZDo6UGFnZSwgKmFkZHJlc3MpLAogICAgICAgICAgICBUYXJnZXQ6OkZpbGUocGF0aCkgPT4gKEtpbmQ6OkZpbGUsIHBhdGguYXNfc3RyKCkpLAogICAgICAgICAgICBUYXJnZXQ6OldlYih3b3JkcykgPT4gKEtpbmQ6OldlYiwgd29yZHMuYXNfc3RyKCkpLAogICAgICAgICAgICBUYXJnZXQ6OkFuc3dlcihfKSA9PiByZXR1cm4gTm9uZSwKICAgICAgICB9OwogICAgICAgIFNvbWUoRW50cnkgeyBraW5kLCBuYW1lOiBmLm5hbWUuY2xvbmUoKSwgZGV0YWlsOiBmLmRldGFpbC5jbG9uZSgpLCB3aGF0OiB3aGF0LmludG8oKSB9KQogICAgfQoKICAgIC8vLyBOb25lOiBhIHNldHRpbmdzIHBhZ2UgdGhpcyB2ZXJzaW9uIGRvZXNuJ3QgaGF2ZS4KICAgIGZuIGZvdW5kKHNlbGYpIC0+IE9wdGlvbjxGb3VuZD4gewogICAgICAgIGxldCB0YXJnZXQgPSBtYXRjaCBzZWxmLmtpbmQgewogICAgICAgICAgICBLaW5kOjpBcHAgPT4gVGFyZ2V0OjpBcHAoc2VsZi53aGF0KSwKICAgICAgICAgICAgS2luZDo6UGFnZSA9PiBUYXJnZXQ6OlBhZ2UoUEFHRVMuaXRlcigpLmZpbmQofHB8IHAuYWRkcmVzcyA9PSBzZWxmLndoYXQpPy5hZGRyZXNzKSwKICAgICAgICAgICAgS2luZDo6RmlsZSA9PiBUYXJnZXQ6OkZpbGUoc2VsZi53aGF0KSwKICAgICAgICAgICAgS2luZDo6V2ViID0+IFRhcmdldDo6V2ViKHNlbGYud2hhdCksCiAgICAgICAgfTsKICAgICAgICBTb21lKEZvdW5kIHsgbmFtZTogc2VsZi5uYW1lLCBkZXRhaWw6IHNlbGYuZGV0YWlsLCB0YXJnZXQgfSkKICAgIH0KfQoKLy8vIGBsaXN0YCB3aXRoIGBmYCBhcyBpdHMgZmlyc3QuCmZuIHdpdGgobGlzdDogJltGb3VuZF0sIGY6ICZGb3VuZCkgLT4gVmVjPEZvdW5kPiB7CiAgICBsZXQgbmFtZSA9IG1hdGNoICZmLnRhcmdldCB7CiAgICAgICAgVGFyZ2V0OjpXZWIod29yZHMpID0+IHdvcmRzLmNsb25lKCksCiAgICAgICAgXyA9PiBmLm5hbWUuY2xvbmUoKSwKICAgIH07CiAgICBsZXQgZmlyc3QgPSBGb3VuZCB7IG5hbWUsIC4uZi5jbG9uZSgpIH07CiAgICBzdGQ6Oml0ZXI6Om9uY2UoZmlyc3QpLmNoYWluKGxpc3QuaXRlcigpLmZpbHRlcih8b3wgby50YXJnZXQgIT0gZi50YXJnZXQpLmNsb25lZCgpKS50YWtlKE1PU1QpLmNvbGxlY3QoKQp9CgojW2Rlcml2ZShEZWZhdWx0KV0KcHViIHN0cnVjdCBSZWNlbnQgewogICAgbGlzdDogVmVjPEZvdW5kPiwKICAgIC8vLyBXaGVyZSBpdCBpcyBrZXB0LgogICAgZmlsZTogT3B0aW9uPFBhdGhCdWY+LAp9CgppbXBsIFJlY2VudCB7CiAgICAvLy8gQSBtaXNzaW5nIG9yIHVucmVhZGFibGUgZmlsZSBpcyBhbiBlbXB0eSBsaXN0LgogICAgcHViIGZuIGxvYWQoZmlsZTogUGF0aEJ1ZikgLT4gUmVjZW50IHsKICAgICAgICBsZXQgcmVhZCA9IGtlcHQ6OnJlYWQoJmZpbGUpLm9rKCkuYW5kX3RoZW4ofGJ8IHNlcmRlX2pzb246OmZyb21fc2xpY2U6OjxWZWM8RW50cnk+PigmYikub2soKSkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICBSZWNlbnQgeyBsaXN0OiByZWFkLmludG9faXRlcigpLmZpbHRlcl9tYXAoRW50cnk6OmZvdW5kKS50YWtlKE1PU1QpLmNvbGxlY3QoKSwgZmlsZTogU29tZShmaWxlKSB9CiAgICB9CgogICAgcHViIGZuIGlzX2xvYWRlZCgmc2VsZikgLT4gYm9vbCB7CiAgICAgICAgc2VsZi5maWxlLmlzX3NvbWUoKQogICAgfQoKICAgIHB1YiBmbiBsaXN0KCZzZWxmKSAtPiAmW0ZvdW5kXSB7CiAgICAgICAgJnNlbGYubGlzdAogICAgfQoKICAgIHB1YiBmbiBhZGQoJm11dCBzZWxmLCBmOiAmRm91bmQpIHsKICAgICAgICBpZiBtYXRjaGVzIShmLnRhcmdldCwgVGFyZ2V0OjpBbnN3ZXIoXykpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBzZWxmLnNldCh3aXRoKCZzZWxmLmxpc3QsIGYpKTsKICAgIH0KCiAgICBwdWIgZm4gZm9yZ2V0KCZtdXQgc2VsZiwgdDogJlRhcmdldCkgewogICAgICAgIHNlbGYuc2V0KHNlbGYubGlzdC5pdGVyKCkuZmlsdGVyKHxmfCBmLnRhcmdldCAhPSAqdCkuY2xvbmVkKCkuY29sbGVjdCgpKTsKICAgIH0KCiAgICBwdWIgZm4gY2xlYXIoJm11dCBzZWxmKSB7CiAgICAgICAgc2VsZi5zZXQoVmVjOjpuZXcoKSk7CiAgICB9CgogICAgZm4gc2V0KCZtdXQgc2VsZiwgbGlzdDogVmVjPEZvdW5kPikgewogICAgICAgIHNlbGYubGlzdCA9IGxpc3Q7CiAgICAgICAgbGV0IFNvbWUoZmlsZSkgPSAmc2VsZi5maWxlIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBpZiBsZXQgRXJyKGUpID0gc2F2ZSgmc2VsZi5saXN0LCBmaWxlKSB7CiAgICAgICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoImtlZXBpbmcgd2hhdCB3YXMgc2VhcmNoZWQgZmFpbGVkOiB7ZX0iKSk7CiAgICAgICAgfQogICAgfQp9CgpmbiBzYXZlKGxpc3Q6ICZbRm91bmRdLCBmaWxlOiAmUGF0aCkgLT4gaW86OlJlc3VsdDwoKT4gewogICAgbGV0IGpzb24gPSBzZXJkZV9qc29uOjp0b192ZWMoJmxpc3QuaXRlcigpLmZpbHRlcl9tYXAoRW50cnk6Om9mKS5jb2xsZWN0Ojo8VmVjPF8+PigpKS5tYXBfZXJyKGlvOjpFcnJvcjo6b3RoZXIpPzsKICAgIGtlcHQ6OndyaXRlKGZpbGUsIGpzb24pCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIGFwcChuOiB1c2l6ZSkgLT4gRm91bmQgewogICAgICAgIEZvdW5kIHsgbmFtZTogZm9ybWF0ISgiQXBwIHtufSIpLCBkZXRhaWw6ICJBcHAiLmludG8oKSwgdGFyZ2V0OiBUYXJnZXQ6OkFwcChmb3JtYXQhKCJpZHtufSIpKSB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2xhc3Rfb3BlbmVkX2lzX2ZpcnN0X29uY2VfYW5kX3Rlbl9hcmVfa2VwdCgpIHsKICAgICAgICBsZXQgbXV0IHIgPSBSZWNlbnQ6OmRlZmF1bHQoKTsKICAgICAgICBmb3IgbiBpbiAoMC4uMTQpLmNoYWluKFs5XSkgewogICAgICAgICAgICByLmFkZCgmYXBwKG4pKTsKICAgICAgICB9CiAgICAgICAgYXNzZXJ0X2VxIShyLmxpc3QoKS5sZW4oKSwgTU9TVCk7CiAgICAgICAgYXNzZXJ0X2VxIShyLmxpc3QoKVsuLjNdLCBbYXBwKDkpLCBhcHAoMTMpLCBhcHAoMTIpXSk7CiAgICAgICAgYXNzZXJ0X2VxIShyLmxpc3QoKS5pdGVyKCkuZmlsdGVyKHxmfCAqKmYgPT0gYXBwKDkpKS5jb3VudCgpLCAxKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3dlYl9zZWFyY2hfaXNfbGlzdGVkX2J5X2l0c193b3JkcygpIHsKICAgICAgICBsZXQgbXV0IHIgPSBSZWNlbnQ6OmRlZmF1bHQoKTsKICAgICAgICByLmFkZCgmRm91bmQgeyBuYW1lOiAiU2VhcmNoIHRoZSB3ZWIgZm9yIOKAnHRlYeKAnSIuaW50bygpLCBkZXRhaWw6IFN0cmluZzo6bmV3KCksIHRhcmdldDogVGFyZ2V0OjpXZWIoInRlYSIuaW50bygpKSB9KTsKICAgICAgICBhc3NlcnRfZXEhKHIubGlzdCgpWzBdLm5hbWUsICJ0ZWEiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBpdF9pc19zdGlsbF90aGVyZV9hZnRlcl9hX3Jlc3RhcnRfdW50aWxfY2xlYXJlZCgpIHsKICAgICAgICBsZXQgZGlyID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKCJucC1yZWNlbnQte30iLCBzdGQ6OnByb2Nlc3M6OmlkKCkpKTsKICAgICAgICBzdGQ6OmZzOjpjcmVhdGVfZGlyX2FsbCgmZGlyKS51bndyYXAoKTsKICAgICAgICBsZXQgZmlsZSA9IGRpci5qb2luKCJzZWFyY2guanNvbiIpOwogICAgICAgIGxldCBtdXQgciA9IFJlY2VudDo6bG9hZChmaWxlLmNsb25lKCkpOwogICAgICAgIGxldCBwYWdlID0gRm91bmQgeyBuYW1lOiAiRGlzcGxheSIuaW50bygpLCBkZXRhaWw6ICJTZXR0aW5ncyIuaW50bygpLCB0YXJnZXQ6IFRhcmdldDo6UGFnZSgibXMtc2V0dGluZ3M6ZGlzcGxheSIpIH07CiAgICAgICAgbGV0IGRvYyA9IEZvdW5kIHsgbmFtZTogIuCmmuCmvi50eHQiLmludG8oKSwgZGV0YWlsOiAiRDpcXGEiLmludG8oKSwgdGFyZ2V0OiBUYXJnZXQ6OkZpbGUoIkQ6XFxhXFzgpprgpr4udHh0Ii5pbnRvKCkpIH07CiAgICAgICAgZm9yIGYgaW4gWyZwYWdlLCAmZG9jLCAmYXBwKDEpXSB7CiAgICAgICAgICAgIHIuYWRkKGYpOwogICAgICAgIH0KICAgICAgICBhc3NlcnRfZXEhKFJlY2VudDo6bG9hZChmaWxlLmNsb25lKCkpLmxpc3QoKSwgW2FwcCgxKSwgZG9jLmNsb25lKCksIHBhZ2UuY2xvbmUoKV0pOwogICAgICAgIHIuZm9yZ2V0KCZkb2MudGFyZ2V0KTsKICAgICAgICBhc3NlcnRfZXEhKFJlY2VudDo6bG9hZChmaWxlLmNsb25lKCkpLmxpc3QoKSwgW2FwcCgxKSwgcGFnZV0pOwogICAgICAgIHIuY2xlYXIoKTsKICAgICAgICBhc3NlcnQhKFJlY2VudDo6bG9hZChmaWxlLmNsb25lKCkpLmxpc3QoKS5pc19lbXB0eSgpKTsKICAgICAgICBzdGQ6OmZzOjp3cml0ZSgmZmlsZSwgInsiKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKFJlY2VudDo6bG9hZChmaWxlKS5saXN0KCkuaXNfZW1wdHkoKSk7CiAgICAgICAgbGV0IF8gPSBzdGQ6OmZzOjpyZW1vdmVfZGlyX2FsbCgmZGlyKTsKICAgIH0KfQo=
+//! What was opened from Search, the last first: shown while nothing is typed.
+
+use std::io;
+use std::path::{Path, PathBuf};
+
+use serde::{Deserialize, Serialize};
+
+use super::pages::PAGES;
+use super::{Found, Target};
+use crate::kept;
+use crate::log;
+
+pub const MOST: usize = 10;
+
+/// A result as it is in the file.
+#[derive(Serialize, Deserialize)]
+struct Entry {
+    kind: Kind,
+    name: String,
+    detail: String,
+    /// The app's id, the page's address, the path or the words.
+    what: String,
+}
+
+#[derive(Serialize, Deserialize)]
+enum Kind {
+    App,
+    Page,
+    File,
+    Web,
+}
+
+impl Entry {
+    /// None: an answer, which is not kept.
+    fn of(f: &Found) -> Option<Entry> {
+        let (kind, what) = match &f.target {
+            Target::App(id) => (Kind::App, id.as_str()),
+            Target::Page(address) => (Kind::Page, *address),
+            Target::File(path) => (Kind::File, path.as_str()),
+            Target::Web(words) => (Kind::Web, words.as_str()),
+            Target::Answer(_) => return None,
+        };
+        Some(Entry { kind, name: f.name.clone(), detail: f.detail.clone(), what: what.into() })
+    }
+
+    /// None: a settings page this version doesn't have.
+    fn found(self) -> Option<Found> {
+        let target = match self.kind {
+            Kind::App => Target::App(self.what),
+            Kind::Page => Target::Page(PAGES.iter().find(|p| p.address == self.what)?.address),
+            Kind::File => Target::File(self.what),
+            Kind::Web => Target::Web(self.what),
+        };
+        Some(Found { name: self.name, detail: self.detail, target })
+    }
+}
+
+/// `list` with `f` as its first.
+fn with(list: &[Found], f: &Found) -> Vec<Found> {
+    let name = match &f.target {
+        Target::Web(words) => words.clone(),
+        _ => f.name.clone(),
+    };
+    let first = Found { name, ..f.clone() };
+    std::iter::once(first).chain(list.iter().filter(|o| o.target != f.target).cloned()).take(MOST).collect()
+}
+
+#[derive(Default)]
+pub struct Recent {
+    list: Vec<Found>,
+    /// Where it is kept.
+    file: Option<PathBuf>,
+}
+
+impl Recent {
+    /// A missing or unreadable file is an empty list.
+    pub fn load(file: PathBuf) -> Recent {
+        let read = kept::read(&file).ok().and_then(|b| serde_json::from_slice::<Vec<Entry>>(&b).ok()).unwrap_or_default();
+        Recent { list: read.into_iter().filter_map(Entry::found).take(MOST).collect(), file: Some(file) }
+    }
+
+    pub fn is_loaded(&self) -> bool {
+        self.file.is_some()
+    }
+
+    pub fn list(&self) -> &[Found] {
+        &self.list
+    }
+
+    pub fn add(&mut self, f: &Found) {
+        if matches!(f.target, Target::Answer(_)) {
+            return;
+        }
+        self.set(with(&self.list, f));
+    }
+
+    pub fn forget(&mut self, t: &Target) {
+        self.set(self.list.iter().filter(|f| f.target != *t).cloned().collect());
+    }
+
+    pub fn clear(&mut self) {
+        self.set(Vec::new());
+    }
+
+    fn set(&mut self, list: Vec<Found>) {
+        self.list = list;
+        let Some(file) = &self.file else { return };
+        if let Err(e) = save(&self.list, file) {
+            log::debug(&format!("keeping what was searched failed: {e}"));
+        }
+    }
+}
+
+fn save(list: &[Found], file: &Path) -> io::Result<()> {
+    let json = serde_json::to_vec(&list.iter().filter_map(Entry::of).collect::<Vec<_>>()).map_err(io::Error::other)?;
+    kept::write(file, json)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn app(n: usize) -> Found {
+        Found { name: format!("App {n}"), detail: "App".into(), target: Target::App(format!("id{n}")) }
+    }
+
+    #[test]
+    fn the_last_opened_is_first_once_and_ten_are_kept() {
+        let mut r = Recent::default();
+        for n in (0..14).chain([9]) {
+            r.add(&app(n));
+        }
+        assert_eq!(r.list().len(), MOST);
+        assert_eq!(r.list()[..3], [app(9), app(13), app(12)]);
+        assert_eq!(r.list().iter().filter(|f| **f == app(9)).count(), 1);
+    }
+
+    #[test]
+    fn a_web_search_is_listed_by_its_words() {
+        let mut r = Recent::default();
+        r.add(&Found { name: "Search the web for “tea”".into(), detail: String::new(), target: Target::Web("tea".into()) });
+        assert_eq!(r.list()[0].name, "tea");
+    }
+
+    #[test]
+    fn it_is_still_there_after_a_restart_until_cleared() {
+        let dir = std::env::temp_dir().join(format!("np-recent-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let file = dir.join("search.json");
+        let mut r = Recent::load(file.clone());
+        let page = Found { name: "Display".into(), detail: "Settings".into(), target: Target::Page("ms-settings:display") };
+        let doc = Found { name: "চা.txt".into(), detail: "D:\\a".into(), target: Target::File("D:\\a\\চা.txt".into()) };
+        for f in [&page, &doc, &app(1)] {
+            r.add(f);
+        }
+        assert_eq!(Recent::load(file.clone()).list(), [app(1), doc.clone(), page.clone()]);
+        r.forget(&doc.target);
+        assert_eq!(Recent::load(file.clone()).list(), [app(1), page]);
+        r.clear();
+        assert!(Recent::load(file.clone()).list().is_empty());
+        std::fs::write(&file, "{").unwrap();
+        assert!(Recent::load(file).list().is_empty());
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+}

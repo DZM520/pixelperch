@@ -1,1 +1,10 @@
-Ly8hIFRoZSBDYWxlbmRhciB0YWI6IGEgbW9udGggYXQgYSBnbGFuY2UgYW5kIGhvdyBmYXIgYXdheSBhIGRheSBpcy4KCnB1YiBtb2QgZGF0ZXM7CnB1YiBtb2QgZmVlZHM7CnB1YiBtb2QgaWNzOwpwdWIgbW9kIHBhbmVsOwpwdWIgbW9kIHJlbWluZDsKbW9kIHJlcGVhdDsKcHViIG1vZCB3b3JkczsKbW9kIHpvbmU7Cg==
+//! The Calendar tab: a month at a glance and how far away a day is.
+
+pub mod dates;
+pub mod feeds;
+pub mod ics;
+pub mod panel;
+pub mod remind;
+mod repeat;
+pub mod words;
+mod zone;

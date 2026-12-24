@@ -1,1 +1,3 @@
-IyBUaGUgQyBydW50aW1lIGdvZXMgaW50byB0aGUgZXhlOiBQQ3Mgd2l0aG91dCAiVmlzdWFsIEMrKyBSZWRpc3RyaWJ1dGFibGUiIHJ1biBpdCB0b28uClt0YXJnZXQueDg2XzY0LXBjLXdpbmRvd3MtbXN2Y10KcnVzdGZsYWdzID0gWyItQyIsICJ0YXJnZXQtZmVhdHVyZT0rY3J0LXN0YXRpYyJdCg==
+# The C runtime goes into the exe: PCs without "Visual C++ Redistributable" run it too.
+[target.x86_64-pc-windows-msvc]
+rustflags = ["-C", "target-feature=+crt-static"]

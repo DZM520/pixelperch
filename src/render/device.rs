@@ -1,1 +1,68 @@
-Ly8hIEdyYXBoaWNzIGRldmljZXM6IEQzRDExIG9uIHRoZSBsb3ctcG93ZXIgKGludGVncmF0ZWQpIEdQVSwgRGlyZWN0MkQsCi8vISBEaXJlY3RXcml0ZSwgYW5kIHRoZSBXaW5kb3dzIGNvbXBvc2l0b3Igd2l0aCBpdHMgRDJEIGludGVyb3AgZGV2aWNlLgoKdXNlIHdpbmRvd3M6OkdyYXBoaWNzOjpEaXJlY3RYOjp7RGlyZWN0WEFscGhhTW9kZSwgRGlyZWN0WFBpeGVsRm9ybWF0fTsKdXNlIHdpbmRvd3M6OlVJOjpDb21wb3NpdGlvbjo6e0NvbXBvc2l0aW9uRHJhd2luZ1N1cmZhY2UsIENvbXBvc2l0aW9uR3JhcGhpY3NEZXZpY2UsIENvbXBvc2l0b3J9Owp1c2Ugd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpEaXJlY3QyRDo6e0QyRDFfRkFDVE9SWV9UWVBFX1NJTkdMRV9USFJFQURFRCwgRDJEMUNyZWF0ZUZhY3RvcnksIElEMkQxRGV2aWNlLCBJRDJEMUZhY3RvcnkxfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6RGlyZWN0M0Q6OntEM0RfRFJJVkVSX1RZUEVfVU5LTk9XTiwgRDNEX0ZFQVRVUkVfTEVWRUxfMTBfMCwgRDNEX0ZFQVRVUkVfTEVWRUxfMTFfMCwgRDNEX0ZFQVRVUkVfTEVWRUxfMTFfMX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6R3JhcGhpY3M6OkRpcmVjdDNEMTE6OntEM0QxMV9DUkVBVEVfREVWSUNFX0JHUkFfU1VQUE9SVCwgRDNEMTFfU0RLX1ZFUlNJT04sIEQzRDExQ3JlYXRlRGV2aWNlLCBJRDNEMTFEZXZpY2V9Owp1c2Ugd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpEaXJlY3RXcml0ZTo6e0RXUklURV9GQUNUT1JZX1RZUEVfU0hBUkVELCBEV3JpdGVDcmVhdGVGYWN0b3J5LCBJRFdyaXRlRmFjdG9yeX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6R3JhcGhpY3M6OkR4Z2k6OntDcmVhdGVEWEdJRmFjdG9yeTIsIERYR0lfQ1JFQVRFX0ZBQ1RPUllfRkxBR1MsIERYR0lfR1BVX1BSRUZFUkVOQ0VfTUlOSU1VTV9QT1dFUiwgSURYR0lBZGFwdGVyMSwgSURYR0lEZXZpY2UsIElEWEdJRmFjdG9yeTZ9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6V2luUlQ6OkNvbXBvc2l0aW9uOjpJQ29tcG9zaXRvckludGVyb3A7CnVzZSB3aW5kb3dzOjpjb3JlOjp7SW50ZXJmYWNlLCBSZXN1bHR9OwoKI1tkZXJpdmUoQ2xvbmUpXQpwdWIgc3RydWN0IFJlbmRlckRldmljZSB7CiAgICBwdWIgZDNkOiBJRDNEMTFEZXZpY2UsCiAgICBwdWIgZDJkX2ZhY3Rvcnk6IElEMkQxRmFjdG9yeTEsCiAgICBwdWIgZDJkOiBJRDJEMURldmljZSwKICAgIHB1YiBkd3JpdGU6IElEV3JpdGVGYWN0b3J5LAogICAgcHViIGNvbXBvc2l0b3I6IENvbXBvc2l0b3IsCiAgICBwdWIgZ3JhcGhpY3M6IENvbXBvc2l0aW9uR3JhcGhpY3NEZXZpY2UsCn0KCmltcGwgUmVuZGVyRGV2aWNlIHsKICAgIC8vLyBOZWVkcyBhIERpc3BhdGNoZXJRdWV1ZSBvbiB0aGUgY3VycmVudCB0aHJlYWQgKGNyZWF0ZWQgaW4gYG1haW5gKS4KICAgIHB1YiBmbiBuZXcoKSAtPiBSZXN1bHQ8U2VsZj4gewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIC8vIEludGVncmF0ZWQgR1BVIGZpcnN0LCBzbyB0aGUgTlZJRElBIEdQVSBjYW4gc3RheSBhc2xlZXAuCiAgICAgICAgICAgIGxldCBmYWN0b3J5OiBJRFhHSUZhY3Rvcnk2ID0gQ3JlYXRlRFhHSUZhY3RvcnkyKERYR0lfQ1JFQVRFX0ZBQ1RPUllfRkxBR1MoMCkpPzsKICAgICAgICAgICAgbGV0IGFkYXB0ZXI6IElEWEdJQWRhcHRlcjEgPSBmYWN0b3J5LkVudW1BZGFwdGVyQnlHcHVQcmVmZXJlbmNlKDAsIERYR0lfR1BVX1BSRUZFUkVOQ0VfTUlOSU1VTV9QT1dFUik/OwoKICAgICAgICAgICAgbGV0IGxldmVscyA9IFtEM0RfRkVBVFVSRV9MRVZFTF8xMV8xLCBEM0RfRkVBVFVSRV9MRVZFTF8xMV8wLCBEM0RfRkVBVFVSRV9MRVZFTF8xMF8wXTsKICAgICAgICAgICAgbGV0IG11dCBkM2QgPSBOb25lOwogICAgICAgICAgICBEM0QxMUNyZWF0ZURldmljZSgKICAgICAgICAgICAgICAgICZhZGFwdGVyLAogICAgICAgICAgICAgICAgRDNEX0RSSVZFUl9UWVBFX1VOS05PV04sCiAgICAgICAgICAgICAgICBEZWZhdWx0OjpkZWZhdWx0KCksCiAgICAgICAgICAgICAgICBEM0QxMV9DUkVBVEVfREVWSUNFX0JHUkFfU1VQUE9SVCwKICAgICAgICAgICAgICAgIFNvbWUoJmxldmVscyksCiAgICAgICAgICAgICAgICBEM0QxMV9TREtfVkVSU0lPTiwKICAgICAgICAgICAgICAgIFNvbWUoJm11dCBkM2QpLAogICAgICAgICAgICAgICAgTm9uZSwKICAgICAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgICk/OwogICAgICAgICAgICBsZXQgZDNkOiBJRDNEMTFEZXZpY2UgPSBkM2Qub2tfb3JfZWxzZSh8fCB3aW5kb3dzOjpjb3JlOjpFcnJvcjo6ZnJvbV9ocmVzdWx0KHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjpFX0ZBSUwpKT87CgogICAgICAgICAgICBsZXQgZDJkX2ZhY3Rvcnk6IElEMkQxRmFjdG9yeTEgPSBEMkQxQ3JlYXRlRmFjdG9yeShEMkQxX0ZBQ1RPUllfVFlQRV9TSU5HTEVfVEhSRUFERUQsIE5vbmUpPzsKICAgICAgICAgICAgbGV0IGR4Z2lfZGV2aWNlOiBJRFhHSURldmljZSA9IGQzZC5jYXN0KCk/OwogICAgICAgICAgICBsZXQgZDJkID0gZDJkX2ZhY3RvcnkuQ3JlYXRlRGV2aWNlKCZkeGdpX2RldmljZSk/OwogICAgICAgICAgICBsZXQgZHdyaXRlOiBJRFdyaXRlRmFjdG9yeSA9IERXcml0ZUNyZWF0ZUZhY3RvcnkoRFdSSVRFX0ZBQ1RPUllfVFlQRV9TSEFSRUQpPzsKCiAgICAgICAgICAgIGxldCBjb21wb3NpdG9yID0gQ29tcG9zaXRvcjo6bmV3KCk/OwogICAgICAgICAgICBsZXQgaW50ZXJvcDogSUNvbXBvc2l0b3JJbnRlcm9wID0gY29tcG9zaXRvci5jYXN0KCk/OwogICAgICAgICAgICBsZXQgZ3JhcGhpY3MgPSBpbnRlcm9wLkNyZWF0ZUdyYXBoaWNzRGV2aWNlKCZkMmQpPzsKCiAgICAgICAgICAgIE9rKFNlbGYgeyBkM2QsIGQyZF9mYWN0b3J5LCBkMmQsIGR3cml0ZSwgY29tcG9zaXRvciwgZ3JhcGhpY3MgfSkKICAgICAgICB9CiAgICB9CgogICAgLy8vIEEgcHJlbXVsdGlwbGllZCBCR1JBIHN1cmZhY2UgZm9yIEQyRCBkcmF3aW5nLCBpbiBwaHlzaWNhbCBwaXhlbHMuCiAgICBwdWIgZm4gY3JlYXRlX3N1cmZhY2UoJnNlbGYsIHc6IGYzMiwgaDogZjMyKSAtPiBSZXN1bHQ8Q29tcG9zaXRpb25EcmF3aW5nU3VyZmFjZT4gewogICAgICAgIHNlbGYuZ3JhcGhpY3MuQ3JlYXRlRHJhd2luZ1N1cmZhY2UoCiAgICAgICAgICAgIHdpbmRvd3M6OkZvdW5kYXRpb246OlNpemUgeyBXaWR0aDogdy5tYXgoMS4wKSwgSGVpZ2h0OiBoLm1heCgxLjApIH0sCiAgICAgICAgICAgIERpcmVjdFhQaXhlbEZvcm1hdDo6QjhHOFI4QThVSW50Tm9ybWFsaXplZCwKICAgICAgICAgICAgRGlyZWN0WEFscGhhTW9kZTo6UHJlbXVsdGlwbGllZCwKICAgICAgICApCiAgICB9Cn0K
+//! Graphics devices: D3D11 on the low-power (integrated) GPU, Direct2D,
+//! DirectWrite, and the Windows compositor with its D2D interop device.
+
+use windows::Graphics::DirectX::{DirectXAlphaMode, DirectXPixelFormat};
+use windows::UI::Composition::{CompositionDrawingSurface, CompositionGraphicsDevice, Compositor};
+use windows::Win32::Graphics::Direct2D::{D2D1_FACTORY_TYPE_SINGLE_THREADED, D2D1CreateFactory, ID2D1Device, ID2D1Factory1};
+use windows::Win32::Graphics::Direct3D::{D3D_DRIVER_TYPE_UNKNOWN, D3D_FEATURE_LEVEL_10_0, D3D_FEATURE_LEVEL_11_0, D3D_FEATURE_LEVEL_11_1};
+use windows::Win32::Graphics::Direct3D11::{D3D11_CREATE_DEVICE_BGRA_SUPPORT, D3D11_SDK_VERSION, D3D11CreateDevice, ID3D11Device};
+use windows::Win32::Graphics::DirectWrite::{DWRITE_FACTORY_TYPE_SHARED, DWriteCreateFactory, IDWriteFactory};
+use windows::Win32::Graphics::Dxgi::{CreateDXGIFactory2, DXGI_CREATE_FACTORY_FLAGS, DXGI_GPU_PREFERENCE_MINIMUM_POWER, IDXGIAdapter1, IDXGIDevice, IDXGIFactory6};
+use windows::Win32::System::WinRT::Composition::ICompositorInterop;
+use windows::core::{Interface, Result};
+
+#[derive(Clone)]
+pub struct RenderDevice {
+    pub d3d: ID3D11Device,
+    pub d2d_factory: ID2D1Factory1,
+    pub d2d: ID2D1Device,
+    pub dwrite: IDWriteFactory,
+    pub compositor: Compositor,
+    pub graphics: CompositionGraphicsDevice,
+}
+
+impl RenderDevice {
+    /// Needs a DispatcherQueue on the current thread (created in `main`).
+    pub fn new() -> Result<Self> {
+        unsafe {
+            // Integrated GPU first, so the NVIDIA GPU can stay asleep.
+            let factory: IDXGIFactory6 = CreateDXGIFactory2(DXGI_CREATE_FACTORY_FLAGS(0))?;
+            let adapter: IDXGIAdapter1 = factory.EnumAdapterByGpuPreference(0, DXGI_GPU_PREFERENCE_MINIMUM_POWER)?;
+
+            let levels = [D3D_FEATURE_LEVEL_11_1, D3D_FEATURE_LEVEL_11_0, D3D_FEATURE_LEVEL_10_0];
+            let mut d3d = None;
+            D3D11CreateDevice(
+                &adapter,
+                D3D_DRIVER_TYPE_UNKNOWN,
+                Default::default(),
+                D3D11_CREATE_DEVICE_BGRA_SUPPORT,
+                Some(&levels),
+                D3D11_SDK_VERSION,
+                Some(&mut d3d),
+                None,
+                None,
+            )?;
+            let d3d: ID3D11Device = d3d.ok_or_else(|| windows::core::Error::from_hresult(windows::Win32::Foundation::E_FAIL))?;
+
+            let d2d_factory: ID2D1Factory1 = D2D1CreateFactory(D2D1_FACTORY_TYPE_SINGLE_THREADED, None)?;
+            let dxgi_device: IDXGIDevice = d3d.cast()?;
+            let d2d = d2d_factory.CreateDevice(&dxgi_device)?;
+            let dwrite: IDWriteFactory = DWriteCreateFactory(DWRITE_FACTORY_TYPE_SHARED)?;
+
+            let compositor = Compositor::new()?;
+            let interop: ICompositorInterop = compositor.cast()?;
+            let graphics = interop.CreateGraphicsDevice(&d2d)?;
+
+            Ok(Self { d3d, d2d_factory, d2d, dwrite, compositor, graphics })
+        }
+    }
+
+    /// A premultiplied BGRA surface for D2D drawing, in physical pixels.
+    pub fn create_surface(&self, w: f32, h: f32) -> Result<CompositionDrawingSurface> {
+        self.graphics.CreateDrawingSurface(
+            windows::Foundation::Size { Width: w.max(1.0), Height: h.max(1.0) },
+            DirectXPixelFormat::B8G8R8A8UIntNormalized,
+            DirectXAlphaMode::Premultiplied,
+        )
+    }
+}

@@ -1,1 +1,249 @@
-Ly8hIFRha2luZyBhIHBpY3R1cmUgb2YgdGhlIHNjcmVlbiBhbmQga2VlcGluZyBpdC4KCnVzZSBzdGQ6OnBhdGg6OntQYXRoLCBQYXRoQnVmfTsKCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0hXTkQsIExQQVJBTSwgUkVDVH07CnVzZSB3aW5kb3dzOjpXaW4zMjo6R3JhcGhpY3M6OkR3bTo6e0RXTVdBX0NMT0FLRUQsIERXTVdBX0VYVEVOREVEX0ZSQU1FX0JPVU5EUywgRHdtR2V0V2luZG93QXR0cmlidXRlfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6R2RpOjp7CiAgICBCSV9SR0IsIEJJVE1BUElORk8sIEJJVE1BUElORk9IRUFERVIsIEJpdEJsdCwgQ0FQVFVSRUJMVCwgQ3JlYXRlQ29tcGF0aWJsZURDLCBDcmVhdGVESUJTZWN0aW9uLCBESUJfUkdCX0NPTE9SUywgRGVsZXRlREMsIERlbGV0ZU9iamVjdCwgR2RpRmx1c2gsIEdldERDLAogICAgUmVsZWFzZURDLCBTUkNDT1BZLCBTZWxlY3RPYmplY3QsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpTeXN0ZW1JbmZvcm1hdGlvbjo6R2V0TG9jYWxUaW1lOwp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjp7CiAgICBFbnVtV2luZG93cywgR1dMX0VYU1RZTEUsIEdldENsYXNzTmFtZVcsIEdldFN5c3RlbU1ldHJpY3MsIEdldFdpbmRvd0xvbmdQdHJXLCBJc0ljb25pYywgSXNXaW5kb3dWaXNpYmxlLCBTTV9DWFZJUlRVQUxTQ1JFRU4sIFNNX0NZVklSVFVBTFNDUkVFTiwKICAgIFNNX1hWSVJUVUFMU0NSRUVOLCBTTV9ZVklSVFVBTFNDUkVFTiwgV1NfRVhfVFJBTlNQQVJFTlQsCn07CnVzZSB3aW5kb3dzOjpjb3JlOjp7Qk9PTCwgRXJyb3IsIFJlc3VsdH07Cgp1c2Ugc3VwZXI6Ok5ld3M7CnVzZSBjcmF0ZTo6Y2xpcGJvYXJkOjp3YXRjaDo6ZGliX2Zyb21fYmdyYTsKdXNlIGNyYXRlOjpldmVudHM6OntBcHBFdmVudCwgRXZlbnRTZW5kZXJ9Owp1c2UgY3JhdGU6OmxheW91dDo6UmVjdEk7CnVzZSBjcmF0ZTo6bmV0Owp1c2UgY3JhdGU6OnJlbmRlcjo6cGljdHVyZTo6e3NlbGYsIEZvcm1hdH07CgovLy8gU2NyZWVuc2hvdHMgb24gdmlldyBpbiB0aGUgdGFiLCBhbmQgdGhlaXIgc2l6ZSAocHgpLgpwdWIgY29uc3QgU0hPV046IHVzaXplID0gMjsKY29uc3QgVEhVTUJfUFg6IHUzMiA9IDMyMDsKCi8vLyBUaGUgc2NyZWVuIGFzIGl0IHdhczogc29saWQgQkdSQSByb3dzIGZyb20gdGhlIHRvcCwgYW5kIHdoZXJlIGl0IGlzLgpwdWIgc3RydWN0IFNob3QgewogICAgcHViIGF0OiBSZWN0SSwKICAgIHB1YiBweDogVmVjPHU4PiwKfQoKLy8vIEEgc2NyZWVuc2hvdCBvbiBkaXNrLCBhbmQgd2hhdCBnb2VzIG9uIHRoZSBjbGlwYm9hcmQuCnB1YiBzdHJ1Y3QgU2F2ZWQgewogICAgcHViIGZpbGU6IFBhdGhCdWYsCiAgICBwdWIgcG5nOiBWZWM8dTg+LAogICAgcHViIGRpYjogVmVjPHU4PiwKfQoKaW1wbCBzdGQ6OmZtdDo6RGVidWcgZm9yIFNhdmVkIHsKICAgIGZuIGZtdCgmc2VsZiwgZjogJm11dCBzdGQ6OmZtdDo6Rm9ybWF0dGVyPCdfPikgLT4gc3RkOjpmbXQ6OlJlc3VsdCB7CiAgICAgICAgd3JpdGUhKGYsICJTYXZlZCAoe30gYnl0ZXMpIiwgc2VsZi5wbmcubGVuKCkpCiAgICB9Cn0KCi8vLyBBIGtlcHQgc2NyZWVuc2hvdCwgc21hbGw6IHByZW11bHRpcGxpZWQgQkdSQS4KcHViIHN0cnVjdCBUaHVtYiB7CiAgICBwdWIgZmlsZTogUGF0aEJ1ZiwKICAgIHB1YiBzaXplOiAodTMyLCB1MzIpLAogICAgcHViIHB4OiBWZWM8dTg+LAp9CgppbXBsIHN0ZDo6Zm10OjpEZWJ1ZyBmb3IgVGh1bWIgewogICAgZm4gZm10KCZzZWxmLCBmOiAmbXV0IHN0ZDo6Zm10OjpGb3JtYXR0ZXI8J18+KSAtPiBzdGQ6OmZtdDo6UmVzdWx0IHsKICAgICAgICB3cml0ZSEoZiwgIlRodW1iIHs6P30iLCBzZWxmLnNpemUpCiAgICB9Cn0KCi8vLyBBbGwgc2NyZWVucyB0b2dldGhlci4KcHViIGZuIHdob2xlKCkgLT4gUmVjdEkgewogICAgbGV0IG0gPSB8aXwgdW5zYWZlIHsgR2V0U3lzdGVtTWV0cmljcyhpKSB9OwogICAgbGV0IChsZWZ0LCB0b3ApID0gKG0oU01fWFZJUlRVQUxTQ1JFRU4pLCBtKFNNX1lWSVJUVUFMU0NSRUVOKSk7CiAgICBSZWN0SSB7IGxlZnQsIHRvcCwgcmlnaHQ6IGxlZnQgKyBtKFNNX0NYVklSVFVBTFNDUkVFTiksIGJvdHRvbTogdG9wICsgbShTTV9DWVZJUlRVQUxTQ1JFRU4pIH0KfQoKLy8vIFdoYXQgdGhlIHNjcmVlbiBzaG93cyBpbiBgYXRgIHJpZ2h0IG5vdy4KcHViIGZuIGdyYWIoYXQ6IFJlY3RJKSAtPiBSZXN1bHQ8U2hvdD4gewogICAgbGV0ICh3LCBoKSA9IChhdC53aWR0aCgpLCBhdC5oZWlnaHQoKSk7CiAgICBpZiB3IDw9IDAgfHwgaCA8PSAwIHsKICAgICAgICByZXR1cm4gRXJyKEVycm9yOjplbXB0eSgpKTsKICAgIH0KICAgIGxldCBpbmZvID0gQklUTUFQSU5GTyB7CiAgICAgICAgYm1pSGVhZGVyOiBCSVRNQVBJTkZPSEVBREVSIHsKICAgICAgICAgICAgYmlTaXplOiBzaXplX29mOjo8QklUTUFQSU5GT0hFQURFUj4oKSBhcyB1MzIsCiAgICAgICAgICAgIGJpV2lkdGg6IHcsCiAgICAgICAgICAgIC8vIEZyb20gdGhlIHRvcCBkb3duLgogICAgICAgICAgICBiaUhlaWdodDogLWgsCiAgICAgICAgICAgIGJpUGxhbmVzOiAxLAogICAgICAgICAgICBiaUJpdENvdW50OiAzMiwKICAgICAgICAgICAgYmlDb21wcmVzc2lvbjogQklfUkdCLjAsCiAgICAgICAgICAgIC4uRGVmYXVsdDo6ZGVmYXVsdCgpCiAgICAgICAgfSwKICAgICAgICAuLkRlZmF1bHQ6OmRlZmF1bHQoKQogICAgfTsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IHNjcmVlbiA9IEdldERDKE5vbmUpOwogICAgICAgIGxldCBkYyA9IENyZWF0ZUNvbXBhdGlibGVEQyhTb21lKHNjcmVlbikpOwogICAgICAgIGxldCBtdXQgYml0cyA9IHN0ZDo6cHRyOjpudWxsX211dCgpOwogICAgICAgIGxldCBtYWRlID0gQ3JlYXRlRElCU2VjdGlvbihTb21lKGRjKSwgJmluZm8sIERJQl9SR0JfQ09MT1JTLCAmbXV0IGJpdHMsIE5vbmUsIDApOwogICAgICAgIGxldCBjb3BpZWQgPSBtYWRlLmFuZF90aGVuKHxibXB8IHsKICAgICAgICAgICAgbGV0IG9sZCA9IFNlbGVjdE9iamVjdChkYywgYm1wLmludG8oKSk7CiAgICAgICAgICAgIGxldCBkb25lID0gQml0Qmx0KGRjLCAwLCAwLCB3LCBoLCBTb21lKHNjcmVlbiksIGF0LmxlZnQsIGF0LnRvcCwgU1JDQ09QWSB8IENBUFRVUkVCTFQpOwogICAgICAgICAgICBsZXQgXyA9IEdkaUZsdXNoKCk7CiAgICAgICAgICAgIC8vIFNBRkVUWTogdGhlIHNlY3Rpb24gaG9sZHMgdyDDlyBoIHBpeGVscyBvZiBmb3VyIGJ5dGVzLgogICAgICAgICAgICBsZXQgcHggPSBkb25lLm1hcCh8X3wgc3RkOjpzbGljZTo6ZnJvbV9yYXdfcGFydHMoYml0cy5jYXN0Ojo8dTg+KCksIHcgYXMgdXNpemUgKiBoIGFzIHVzaXplICogNCkudG9fdmVjKCkpOwogICAgICAgICAgICBTZWxlY3RPYmplY3QoZGMsIG9sZCk7CiAgICAgICAgICAgIGxldCBfID0gRGVsZXRlT2JqZWN0KGJtcC5pbnRvKCkpOwogICAgICAgICAgICBweAogICAgICAgIH0pOwogICAgICAgIGxldCBfID0gRGVsZXRlREMoZGMpOwogICAgICAgIFJlbGVhc2VEQyhOb25lLCBzY3JlZW4pOwogICAgICAgIGxldCBtdXQgcHggPSBjb3BpZWQ/OwogICAgICAgIC8vIEdESSBsZWF2ZXMgdGhlIGZvdXJ0aCBieXRlIGF0IGFueXRoaW5nLgogICAgICAgIHB4LmNodW5rc19leGFjdF9tdXQoNCkuZm9yX2VhY2gofHB8IHBbM10gPSAweEZGKTsKICAgICAgICBPayhTaG90IHsgYXQsIHB4IH0pCiAgICB9Cn0KCmltcGwgU2hvdCB7CiAgICAvLy8gVGhlIHBhcnQgb2YgaXQgaW4gYHJgIChzY3JlZW4gcHgpLgogICAgcHViIGZuIGN1dCgmc2VsZiwgcjogUmVjdEkpIC0+IE9wdGlvbjxTaG90PiB7CiAgICAgICAgbGV0IHIgPSBSZWN0SSB7IGxlZnQ6IHIubGVmdC5tYXgoc2VsZi5hdC5sZWZ0KSwgdG9wOiByLnRvcC5tYXgoc2VsZi5hdC50b3ApLCByaWdodDogci5yaWdodC5taW4oc2VsZi5hdC5yaWdodCksIGJvdHRvbTogci5ib3R0b20ubWluKHNlbGYuYXQuYm90dG9tKSB9OwogICAgICAgIGlmIHIud2lkdGgoKSA8PSAwIHx8IHIuaGVpZ2h0KCkgPD0gMCB7CiAgICAgICAgICAgIHJldHVybiBOb25lOwogICAgICAgIH0KICAgICAgICBsZXQgcm93ID0gc2VsZi5hdC53aWR0aCgpIGFzIHVzaXplICogNDsKICAgICAgICBsZXQgKHgsIHcpID0gKChyLmxlZnQgLSBzZWxmLmF0LmxlZnQpIGFzIHVzaXplICogNCwgci53aWR0aCgpIGFzIHVzaXplICogNCk7CiAgICAgICAgbGV0IHB4ID0gKHIudG9wIC0gc2VsZi5hdC50b3AuLnIuYm90dG9tIC0gc2VsZi5hdC50b3ApLmZsYXRfbWFwKHx5fCAmc2VsZi5weFt5IGFzIHVzaXplICogcm93ICsgeC4uXVsuLnddKS5jb3BpZWQoKS5jb2xsZWN0KCk7CiAgICAgICAgU29tZShTaG90IHsgYXQ6IHIsIHB4IH0pCiAgICB9Cn0KCi8vLyBFdmVyeSB3aW5kb3cgb24gdmlldywgdGhlIGZyb250IG9uZSBmaXJzdCwgYXMgaXRzIGVkZ2VzIGxvb2sgKHdpdGhvdXQKLy8vIHRoZSBpbnZpc2libGUgYm9yZGVycyBhbmQgc2hhZG93cykuCnB1YiBmbiB3aW5kb3dzKCkgLT4gVmVjPFJlY3RJPiB7CiAgICB1bnNhZmUgZXh0ZXJuICJzeXN0ZW0iIGZuIGVhY2goaDogSFdORCwgbHA6IExQQVJBTSkgLT4gQk9PTCB7CiAgICAgICAgLy8gU0FGRVRZOiBsUGFyYW0gaXMgdGhlIGxpc3QgYmVsb3csIGFsaXZlIGZvciB0aGUgd2hvbGUgY2FsbC4KICAgICAgICBsZXQgb3V0ID0gdW5zYWZlIHsgJm11dCAqKGxwLjAgYXMgKm11dCBWZWM8UmVjdEk+KSB9OwogICAgICAgIG91dC5leHRlbmQoZWRnZXMoaCkpOwogICAgICAgIEJPT0woMSkKICAgIH0KICAgIGxldCBtdXQgb3V0OiBWZWM8UmVjdEk+ID0gVmVjOjpuZXcoKTsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IF8gPSBFbnVtV2luZG93cyhTb21lKGVhY2gpLCBMUEFSQU0oJnJhdyBtdXQgb3V0IGFzIGlzaXplKSk7CiAgICB9CiAgICBvdXQKfQoKZm4gZWRnZXMoaDogSFdORCkgLT4gT3B0aW9uPFJlY3RJPiB7CiAgICB1bnNhZmUgewogICAgICAgIGlmICFJc1dpbmRvd1Zpc2libGUoaCkuYXNfYm9vbCgpIHx8IElzSWNvbmljKGgpLmFzX2Jvb2woKSB8fCBHZXRXaW5kb3dMb25nUHRyVyhoLCBHV0xfRVhTVFlMRSkgJiBXU19FWF9UUkFOU1BBUkVOVC4wIGFzIGlzaXplICE9IDAgewogICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBjbG9ha2VkID0gMHUzMjsKICAgICAgICBsZXQgXyA9IER3bUdldFdpbmRvd0F0dHJpYnV0ZShoLCBEV01XQV9DTE9BS0VELCAoJnJhdyBtdXQgY2xvYWtlZCkuY2FzdCgpLCBzaXplX29mOjo8dTMyPigpIGFzIHUzMik7CiAgICAgICAgbGV0IG11dCBuYW1lID0gWzB1MTY7IDMyXTsKICAgICAgICBsZXQgbiA9IEdldENsYXNzTmFtZVcoaCwgJm11dCBuYW1lKS5tYXgoMCkgYXMgdXNpemU7CiAgICAgICAgLy8gVGhlIGRlc2t0b3AgaXRzZWxmOiBhIGNsaWNrIHRoZXJlIG1lYW5zIHRoZSB3aG9sZSBzY3JlZW4uCiAgICAgICAgaWYgY2xvYWtlZCAhPSAwIHx8IG1hdGNoZXMhKFN0cmluZzo6ZnJvbV91dGYxNl9sb3NzeSgmbmFtZVsuLm5dKS5hc19zdHIoKSwgIlByb2dtYW4iIHwgIldvcmtlclciKSB7CiAgICAgICAgICAgIHJldHVybiBOb25lOwogICAgICAgIH0KICAgICAgICBsZXQgbXV0IHIgPSBSRUNUOjpkZWZhdWx0KCk7CiAgICAgICAgRHdtR2V0V2luZG93QXR0cmlidXRlKGgsIERXTVdBX0VYVEVOREVEX0ZSQU1FX0JPVU5EUywgKCZyYXcgbXV0IHIpLmNhc3QoKSwgc2l6ZV9vZjo6PFJFQ1Q+KCkgYXMgdTMyKS5vaygpPzsKICAgICAgICAoci5yaWdodCAtIHIubGVmdCA+IDggJiYgci5ib3R0b20gLSByLnRvcCA+IDgpLnRoZW5fc29tZShSZWN0SSB7IGxlZnQ6IHIubGVmdCwgdG9wOiByLnRvcCwgcmlnaHQ6IHIucmlnaHQsIGJvdHRvbTogci5ib3R0b20gfSkKICAgIH0KfQoKLy8vIFdpbmRvd3MnIG93biBTY3JlZW5zaG90cyBmb2xkZXIgKFBpY3R1cmVzXFNjcmVlbnNob3RzKSwgd2hlcmUgU25pcHBpbmcKLy8vIFRvb2wgYW5kIFdpbitQcnRTY24gc2F2ZSB0aGVpcnM6IG9uZSBwbGFjZSBmb3IgYWxsLCBub3RoaW5nIHR3aWNlICgjMjIpLgovLy8gVGhlIGRhdGEgZm9sZGVyIG9ubHkgaWYgV2luZG93cyBjYW4ndCBzYXkgd2hlcmUgdGhhdCBpcy4KcHViIGZuIGZvbGRlcigpIC0+IFBhdGhCdWYgewogICAgbGV0IHdpbmRvd3MgPSBjcmF0ZTo6c2V0dXA6Omluc3RhbGw6Omtub3duKCZ3aW5kb3dzOjpXaW4zMjo6VUk6OlNoZWxsOjpGT0xERVJJRF9TY3JlZW5zaG90cyk7CiAgICB3aW5kb3dzLnVud3JhcF9vcl9lbHNlKHx8IGNyYXRlOjpjb25maWc6OmRhdGFfZGlyKCkuam9pbigic2NyZWVuc2hvdHMiKSkKfQoKLy8vICJTY3JlZW5zaG90IDIwMjYtMTItMDcgYXQgMDMuNDUuMTIiCmZuIHN0ZW0oKSAtPiBTdHJpbmcgewogICAgbGV0IHQgPSB1bnNhZmUgeyBHZXRMb2NhbFRpbWUoKSB9OwogICAgZm9ybWF0ISgiU2NyZWVuc2hvdCB7OjA0fS17OjAyfS17OjAyfSBhdCB7OjAyfS57OjAyfS57OjAyfSIsIHQud1llYXIsIHQud01vbnRoLCB0LndEYXksIHQud0hvdXIsIHQud01pbnV0ZSwgdC53U2Vjb25kKQp9CgpmbiBrZWVwKHNob3Q6ICZTaG90LCBkaXI6ICZQYXRoKSAtPiBzdGQ6OnJlc3VsdDo6UmVzdWx0PFNhdmVkLCBTdHJpbmc+IHsKICAgIGxldCAodywgaCkgPSAoc2hvdC5hdC53aWR0aCgpIGFzIHUzMiwgc2hvdC5hdC5oZWlnaHQoKSBhcyB1MzIpOwogICAgbGV0IHBuZyA9IHBpY3R1cmU6OmZhY3RvcnkoKS5hbmRfdGhlbih8d2ljfCBwaWN0dXJlOjplbmNvZGUoJndpYywgdywgaCwgJnNob3QucHgsIEZvcm1hdDo6UG5nKSkubWFwX2Vycih8ZXwgZS50b19zdHJpbmcoKSk/OwogICAgc3RkOjpmczo6Y3JlYXRlX2Rpcl9hbGwoZGlyKS5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKT87CiAgICBsZXQgZmlsZSA9IHN1cGVyOjpjb252ZXJ0Ojp3cml0ZV9uZXcoZGlyLCAmc3RlbSgpLCAicG5nIiwgJnBuZykubWFwX2Vycih8ZXwgZS50b19zdHJpbmcoKSk/OwogICAgT2soU2F2ZWQgeyBmaWxlLCBwbmcsIGRpYjogZGliX2Zyb21fYmdyYSh3LCBoLCAmc2hvdC5weCkgfSkKfQoKLy8vIEtlZXBzIGEgc2NyZWVuc2hvdCBpbiB0aGUgYmFja2dyb3VuZDsgYE5ld3M6OlNob3RgIHNheXMgaG93IGl0IHdlbnQuCnB1YiBmbiBzYXZlKHNob3Q6IFNob3QsIHR4OiBFdmVudFNlbmRlcikgewogICAgbmV0OjpzcGF3bigic2NyZWVuc2hvdCIsIG1vdmUgfHwgdHguc2VuZChBcHBFdmVudDo6VG9vbChOZXdzOjpTaG90KGtlZXAoJnNob3QsICZmb2xkZXIoKSkpKSkpOwp9CgovLy8gVGhlIG5ld2VzdCBvZiBgZmlsZXNgICh3aXRoIHdoZW4gdGhleSB3ZXJlIGNoYW5nZWQpIGZpcnN0LCBwaWN0dXJlcyBvbmx5LgpmbiBuZXdlc3QobXV0IGZpbGVzOiBWZWM8KFBhdGhCdWYsIHN0ZDo6dGltZTo6U3lzdGVtVGltZSk+KSAtPiBWZWM8UGF0aEJ1Zj4gewogICAgZmlsZXMucmV0YWluKHwocCwgXyl8IHAuZXh0ZW5zaW9uKCkuaXNfc29tZV9hbmQofGV8IGUuZXFfaWdub3JlX2FzY2lpX2Nhc2UoInBuZyIpKSk7CiAgICBmaWxlcy5zb3J0X2J5KHxhLCBifCBiLjEuY21wKCZhLjEpKTsKICAgIGZpbGVzLmludG9faXRlcigpLm1hcCh8KHAsIF8pfCBwKS5jb2xsZWN0KCkKfQoKLy8vIExvb2tzIGF0IHRoZSBsYXN0IHNjcmVlbnNob3RzIGtlcHQ7IGFuc3dlcnMgd2l0aCBgTmV3czo6U2hvdHNgLgpwdWIgZm4gbG9vayh0eDogRXZlbnRTZW5kZXIpIHsKICAgIG5ldDo6c3Bhd24oInNjcmVlbnNob3RzIiwgbW92ZSB8fCB7CiAgICAgICAgLy8gTm8gZm9sZGVyIHlldDogbm8gc2NyZWVuc2hvdHMuCiAgICAgICAgbGV0IGZpbGVzID0gc3RkOjpmczo6cmVhZF9kaXIoZm9sZGVyKCkpLm1hcCh8ZHwgZC5mbGF0dGVuKCkuZmlsdGVyX21hcCh8ZXwgU29tZSgoZS5wYXRoKCksIGUubWV0YWRhdGEoKS5vaygpPy5tb2RpZmllZCgpLm9rKCk/KSkpLmNvbGxlY3QoKSk7CiAgICAgICAgbGV0IHNtYWxsID0gfGZpbGU6IFBhdGhCdWZ8IC0+IFJlc3VsdDxUaHVtYj4gewogICAgICAgICAgICBsZXQgd2ljID0gcGljdHVyZTo6ZmFjdG9yeSgpPzsKICAgICAgICAgICAgbGV0ICh3LCBoLCBweCkgPSBwaWN0dXJlOjpwaXhlbHMoJndpYywgJnBpY3R1cmU6Om9wZW4oJndpYywgJmZpbGUpPywgVEhVTUJfUFgpPzsKICAgICAgICAgICAgT2soVGh1bWIgeyBmaWxlLCBzaXplOiAodywgaCksIHB4IH0pCiAgICAgICAgfTsKICAgICAgICBsZXQgbGlzdCA9IG5ld2VzdChmaWxlcy51bndyYXBfb3JfZGVmYXVsdCgpKS5pbnRvX2l0ZXIoKS50YWtlKFNIT1dOKS5maWx0ZXJfbWFwKHxmfCBzbWFsbChmKS5vaygpKS5jb2xsZWN0KCk7CiAgICAgICAgdHguc2VuZChBcHBFdmVudDo6VG9vbChOZXdzOjpTaG90cyhsaXN0KSkpOwogICAgfSk7Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwogICAgdXNlIHN0ZDo6dGltZTo6e0R1cmF0aW9uLCBTeXN0ZW1UaW1lfTsKCiAgICBmbiBudW1iZXJlZChhdDogUmVjdEkpIC0+IFNob3QgewogICAgICAgIGxldCBweCA9ICgwLi5hdC53aWR0aCgpICogYXQuaGVpZ2h0KCkpLmZsYXRfbWFwKHxpfCBbaSBhcyB1OCwgMCwgMCwgMHhGRl0pLmNvbGxlY3QoKTsKICAgICAgICBTaG90IHsgYXQsIHB4IH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjdXR0aW5nX3Rha2VzX3RoZV9yaWdodF9waXhlbHNfb25fYV9zY3JlZW5fbGVmdF9vZl90aGVfbWFpbl9vbmUoKSB7CiAgICAgICAgbGV0IHMgPSBudW1iZXJlZChSZWN0SSB7IGxlZnQ6IC00LCB0b3A6IDAsIHJpZ2h0OiAwLCBib3R0b206IDMgfSk7CiAgICAgICAgbGV0IGMgPSBzLmN1dChSZWN0SSB7IGxlZnQ6IC0zLCB0b3A6IDEsIHJpZ2h0OiAtMSwgYm90dG9tOiAzIH0pLnVud3JhcCgpOwogICAgICAgIGxldCBmaXJzdHM6IFZlYzx1OD4gPSBjLnB4LmNodW5rc19leGFjdCg0KS5tYXAofHB8IHBbMF0pLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnRfZXEhKGZpcnN0cywgWzUsIDYsIDksIDEwXSk7CiAgICAgICAgLy8gV2hhdCBoYW5ncyBvdmVyIHRoZSBzY3JlZW4ncyBlZGdlIGlzIGxlZnQgb3V0OyBiZXNpZGUgaXQgaXMgbm90aGluZy4KICAgICAgICBhc3NlcnRfZXEhKHMuY3V0KFJlY3RJIHsgbGVmdDogLTIsIHRvcDogMiwgcmlnaHQ6IDksIGJvdHRvbTogOSB9KS51bndyYXAoKS5hdCwgUmVjdEkgeyBsZWZ0OiAtMiwgdG9wOiAyLCByaWdodDogMCwgYm90dG9tOiAzIH0pOwogICAgICAgIGFzc2VydCEocy5jdXQoUmVjdEkgeyBsZWZ0OiA1LCB0b3A6IDAsIHJpZ2h0OiA5LCBib3R0b206IDMgfSkuaXNfbm9uZSgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfbmV3ZXN0X3BpY3R1cmVzX2NvbWVfZmlyc3QoKSB7CiAgICAgICAgbGV0IHQgPSB8c3wgU3lzdGVtVGltZTo6VU5JWF9FUE9DSCArIER1cmF0aW9uOjpmcm9tX3NlY3Mocyk7CiAgICAgICAgbGV0IGZpbGVzID0gdmVjIVsoImEucG5nIi5pbnRvKCksIHQoMSkpLCAoIm5vdGVzLnR4dCIuaW50bygpLCB0KDkpKSwgKCJiLlBORyIuaW50bygpLCB0KDUpKV07CiAgICAgICAgYXNzZXJ0X2VxIShuZXdlc3QoZmlsZXMpLCBbUGF0aEJ1Zjo6ZnJvbSgiYi5QTkciKSwgUGF0aEJ1Zjo6ZnJvbSgiYS5wbmciKV0pOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfc2NyZWVuc2hvdF9pc19rZXB0X2FzX2FfcG5nX29mX2l0c19zaXplKCkgewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBfID0gd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjpDb0luaXRpYWxpemVFeChOb25lLCB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OkNPSU5JVF9NVUxUSVRIUkVBREVEKTsKICAgICAgICB9CiAgICAgICAgbGV0IGRpciA9IHN0ZDo6ZW52Ojp0ZW1wX2RpcigpLmpvaW4oZm9ybWF0ISgibnAtc2hvdC17fSIsIHN0ZDo6cHJvY2Vzczo6aWQoKSkpOwogICAgICAgIGxldCBzID0ga2VlcCgmbnVtYmVyZWQoUmVjdEkgeyBsZWZ0OiAwLCB0b3A6IDAsIHJpZ2h0OiA1LCBib3R0b206IDMgfSksICZkaXIpLnVud3JhcCgpOwogICAgICAgIGxldCB3aWMgPSBwaWN0dXJlOjpmYWN0b3J5KCkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShwaWN0dXJlOjpzaXplKCZwaWN0dXJlOjpvcGVuKCZ3aWMsICZzLmZpbGUpLnVud3JhcCgpKS51bndyYXAoKSwgKDUsIDMpKTsKICAgICAgICBhc3NlcnQhKHMuZmlsZS5maWxlX25hbWUoKS51bndyYXAoKS50b19zdHJpbmdfbG9zc3koKS5zdGFydHNfd2l0aCgiU2NyZWVuc2hvdCAyIikpOwogICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJmRpcik7CiAgICB9Cn0K
+//! Taking a picture of the screen and keeping it.
+
+use std::path::{Path, PathBuf};
+
+use windows::Win32::Foundation::{HWND, LPARAM, RECT};
+use windows::Win32::Graphics::Dwm::{DWMWA_CLOAKED, DWMWA_EXTENDED_FRAME_BOUNDS, DwmGetWindowAttribute};
+use windows::Win32::Graphics::Gdi::{
+    BI_RGB, BITMAPINFO, BITMAPINFOHEADER, BitBlt, CAPTUREBLT, CreateCompatibleDC, CreateDIBSection, DIB_RGB_COLORS, DeleteDC, DeleteObject, GdiFlush, GetDC,
+    ReleaseDC, SRCCOPY, SelectObject,
+};
+use windows::Win32::System::SystemInformation::GetLocalTime;
+use windows::Win32::UI::WindowsAndMessaging::{
+    EnumWindows, GWL_EXSTYLE, GetClassNameW, GetSystemMetrics, GetWindowLongPtrW, IsIconic, IsWindowVisible, SM_CXVIRTUALSCREEN, SM_CYVIRTUALSCREEN,
+    SM_XVIRTUALSCREEN, SM_YVIRTUALSCREEN, WS_EX_TRANSPARENT,
+};
+use windows::core::{BOOL, Error, Result};
+
+use super::News;
+use crate::clipboard::watch::dib_from_bgra;
+use crate::events::{AppEvent, EventSender};
+use crate::layout::RectI;
+use crate::net;
+use crate::render::picture::{self, Format};
+
+/// Screenshots on view in the tab, and their size (px).
+pub const SHOWN: usize = 2;
+const THUMB_PX: u32 = 320;
+
+/// The screen as it was: solid BGRA rows from the top, and where it is.
+pub struct Shot {
+    pub at: RectI,
+    pub px: Vec<u8>,
+}
+
+/// A screenshot on disk, and what goes on the clipboard.
+pub struct Saved {
+    pub file: PathBuf,
+    pub png: Vec<u8>,
+    pub dib: Vec<u8>,
+}
+
+impl std::fmt::Debug for Saved {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(f, "Saved ({} bytes)", self.png.len())
+    }
+}
+
+/// A kept screenshot, small: premultiplied BGRA.
+pub struct Thumb {
+    pub file: PathBuf,
+    pub size: (u32, u32),
+    pub px: Vec<u8>,
+}
+
+impl std::fmt::Debug for Thumb {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        write!(f, "Thumb {:?}", self.size)
+    }
+}
+
+/// All screens together.
+pub fn whole() -> RectI {
+    let m = |i| unsafe { GetSystemMetrics(i) };
+    let (left, top) = (m(SM_XVIRTUALSCREEN), m(SM_YVIRTUALSCREEN));
+    RectI { left, top, right: left + m(SM_CXVIRTUALSCREEN), bottom: top + m(SM_CYVIRTUALSCREEN) }
+}
+
+/// What the screen shows in `at` right now.
+pub fn grab(at: RectI) -> Result<Shot> {
+    let (w, h) = (at.width(), at.height());
+    if w <= 0 || h <= 0 {
+        return Err(Error::empty());
+    }
+    let info = BITMAPINFO {
+        bmiHeader: BITMAPINFOHEADER {
+            biSize: size_of::<BITMAPINFOHEADER>() as u32,
+            biWidth: w,
+            // From the top down.
+            biHeight: -h,
+            biPlanes: 1,
+            biBitCount: 32,
+            biCompression: BI_RGB.0,
+            ..Default::default()
+        },
+        ..Default::default()
+    };
+    unsafe {
+        let screen = GetDC(None);
+        let dc = CreateCompatibleDC(Some(screen));
+        let mut bits = std::ptr::null_mut();
+        let made = CreateDIBSection(Some(dc), &info, DIB_RGB_COLORS, &mut bits, None, 0);
+        let copied = made.and_then(|bmp| {
+            let old = SelectObject(dc, bmp.into());
+            let done = BitBlt(dc, 0, 0, w, h, Some(screen), at.left, at.top, SRCCOPY | CAPTUREBLT);
+            let _ = GdiFlush();
+            // SAFETY: the section holds w × h pixels of four bytes.
+            let px = done.map(|_| std::slice::from_raw_parts(bits.cast::<u8>(), w as usize * h as usize * 4).to_vec());
+            SelectObject(dc, old);
+            let _ = DeleteObject(bmp.into());
+            px
+        });
+        let _ = DeleteDC(dc);
+        ReleaseDC(None, screen);
+        let mut px = copied?;
+        // GDI leaves the fourth byte at anything.
+        px.chunks_exact_mut(4).for_each(|p| p[3] = 0xFF);
+        Ok(Shot { at, px })
+    }
+}
+
+impl Shot {
+    /// The part of it in `r` (screen px).
+    pub fn cut(&self, r: RectI) -> Option<Shot> {
+        let r = RectI { left: r.left.max(self.at.left), top: r.top.max(self.at.top), right: r.right.min(self.at.right), bottom: r.bottom.min(self.at.bottom) };
+        if r.width() <= 0 || r.height() <= 0 {
+            return None;
+        }
+        let row = self.at.width() as usize * 4;
+        let (x, w) = ((r.left - self.at.left) as usize * 4, r.width() as usize * 4);
+        let px = (r.top - self.at.top..r.bottom - self.at.top).flat_map(|y| &self.px[y as usize * row + x..][..w]).copied().collect();
+        Some(Shot { at: r, px })
+    }
+}
+
+/// Every window on view, the front one first, as its edges look (without
+/// the invisible borders and shadows).
+pub fn windows() -> Vec<RectI> {
+    unsafe extern "system" fn each(h: HWND, lp: LPARAM) -> BOOL {
+        // SAFETY: lParam is the list below, alive for the whole call.
+        let out = unsafe { &mut *(lp.0 as *mut Vec<RectI>) };
+        out.extend(edges(h));
+        BOOL(1)
+    }
+    let mut out: Vec<RectI> = Vec::new();
+    unsafe {
+        let _ = EnumWindows(Some(each), LPARAM(&raw mut out as isize));
+    }
+    out
+}
+
+fn edges(h: HWND) -> Option<RectI> {
+    unsafe {
+        if !IsWindowVisible(h).as_bool() || IsIconic(h).as_bool() || GetWindowLongPtrW(h, GWL_EXSTYLE) & WS_EX_TRANSPARENT.0 as isize != 0 {
+            return None;
+        }
+        let mut cloaked = 0u32;
+        let _ = DwmGetWindowAttribute(h, DWMWA_CLOAKED, (&raw mut cloaked).cast(), size_of::<u32>() as u32);
+        let mut name = [0u16; 32];
+        let n = GetClassNameW(h, &mut name).max(0) as usize;
+        // The desktop itself: a click there means the whole screen.
+        if cloaked != 0 || matches!(String::from_utf16_lossy(&name[..n]).as_str(), "Progman" | "WorkerW") {
+            return None;
+        }
+        let mut r = RECT::default();
+        DwmGetWindowAttribute(h, DWMWA_EXTENDED_FRAME_BOUNDS, (&raw mut r).cast(), size_of::<RECT>() as u32).ok()?;
+        (r.right - r.left > 8 && r.bottom - r.top > 8).then_some(RectI { left: r.left, top: r.top, right: r.right, bottom: r.bottom })
+    }
+}
+
+/// Windows' own Screenshots folder (Pictures\Screenshots), where Snipping
+/// Tool and Win+PrtScn save theirs: one place for all, nothing twice (#22).
+/// The data folder only if Windows can't say where that is.
+pub fn folder() -> PathBuf {
+    let windows = crate::setup::install::known(&windows::Win32::UI::Shell::FOLDERID_Screenshots);
+    windows.unwrap_or_else(|| crate::config::data_dir().join("screenshots"))
+}
+
+/// "Screenshot 2026-12-07 at 03.45.12"
+fn stem() -> String {
+    let t = unsafe { GetLocalTime() };
+    format!("Screenshot {:04}-{:02}-{:02} at {:02}.{:02}.{:02}", t.wYear, t.wMonth, t.wDay, t.wHour, t.wMinute, t.wSecond)
+}
+
+fn keep(shot: &Shot, dir: &Path) -> std::result::Result<Saved, String> {
+    let (w, h) = (shot.at.width() as u32, shot.at.height() as u32);
+    let png = picture::factory().and_then(|wic| picture::encode(&wic, w, h, &shot.px, Format::Png)).map_err(|e| e.to_string())?;
+    std::fs::create_dir_all(dir).map_err(|e| e.to_string())?;
+    let file = super::convert::write_new(dir, &stem(), "png", &png).map_err(|e| e.to_string())?;
+    Ok(Saved { file, png, dib: dib_from_bgra(w, h, &shot.px) })
+}
+
+/// Keeps a screenshot in the background; `News::Shot` says how it went.
+pub fn save(shot: Shot, tx: EventSender) {
+    net::spawn("screenshot", move || tx.send(AppEvent::Tool(News::Shot(keep(&shot, &folder())))));
+}
+
+/// The newest of `files` (with when they were changed) first, pictures only.
+fn newest(mut files: Vec<(PathBuf, std::time::SystemTime)>) -> Vec<PathBuf> {
+    files.retain(|(p, _)| p.extension().is_some_and(|e| e.eq_ignore_ascii_case("png")));
+    files.sort_by(|a, b| b.1.cmp(&a.1));
+    files.into_iter().map(|(p, _)| p).collect()
+}
+
+/// Looks at the last screenshots kept; answers with `News::Shots`.
+pub fn look(tx: EventSender) {
+    net::spawn("screenshots", move || {
+        // No folder yet: no screenshots.
+        let files = std::fs::read_dir(folder()).map(|d| d.flatten().filter_map(|e| Some((e.path(), e.metadata().ok()?.modified().ok()?))).collect());
+        let small = |file: PathBuf| -> Result<Thumb> {
+            let wic = picture::factory()?;
+            let (w, h, px) = picture::pixels(&wic, &picture::open(&wic, &file)?, THUMB_PX)?;
+            Ok(Thumb { file, size: (w, h), px })
+        };
+        let list = newest(files.unwrap_or_default()).into_iter().take(SHOWN).filter_map(|f| small(f).ok()).collect();
+        tx.send(AppEvent::Tool(News::Shots(list)));
+    });
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use std::time::{Duration, SystemTime};
+
+    fn numbered(at: RectI) -> Shot {
+        let px = (0..at.width() * at.height()).flat_map(|i| [i as u8, 0, 0, 0xFF]).collect();
+        Shot { at, px }
+    }
+
+    #[test]
+    fn cutting_takes_the_right_pixels_on_a_screen_left_of_the_main_one() {
+        let s = numbered(RectI { left: -4, top: 0, right: 0, bottom: 3 });
+        let c = s.cut(RectI { left: -3, top: 1, right: -1, bottom: 3 }).unwrap();
+        let firsts: Vec<u8> = c.px.chunks_exact(4).map(|p| p[0]).collect();
+        assert_eq!(firsts, [5, 6, 9, 10]);
+        // What hangs over the screen's edge is left out; beside it is nothing.
+        assert_eq!(s.cut(RectI { left: -2, top: 2, right: 9, bottom: 9 }).unwrap().at, RectI { left: -2, top: 2, right: 0, bottom: 3 });
+        assert!(s.cut(RectI { left: 5, top: 0, right: 9, bottom: 3 }).is_none());
+    }
+
+    #[test]
+    fn the_newest_pictures_come_first() {
+        let t = |s| SystemTime::UNIX_EPOCH + Duration::from_secs(s);
+        let files = vec![("a.png".into(), t(1)), ("notes.txt".into(), t(9)), ("b.PNG".into(), t(5))];
+        assert_eq!(newest(files), [PathBuf::from("b.PNG"), PathBuf::from("a.png")]);
+    }
+
+    #[test]
+    fn a_screenshot_is_kept_as_a_png_of_its_size() {
+        unsafe {
+            let _ = windows::Win32::System::Com::CoInitializeEx(None, windows::Win32::System::Com::COINIT_MULTITHREADED);
+        }
+        let dir = std::env::temp_dir().join(format!("np-shot-{}", std::process::id()));
+        let s = keep(&numbered(RectI { left: 0, top: 0, right: 5, bottom: 3 }), &dir).unwrap();
+        let wic = picture::factory().unwrap();
+        assert_eq!(picture::size(&picture::open(&wic, &s.file).unwrap()).unwrap(), (5, 3));
+        assert!(s.file.file_name().unwrap().to_string_lossy().starts_with("Screenshot 2"));
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+}

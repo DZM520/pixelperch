@@ -1,1 +1,315 @@
-Ly8hIFN1bXMgdHlwZWQgaW50byBTZWFyY2ggKCIxMio3KzMiLCAiMjAwKjE1JSIpLCB3b3JrZWQgb3V0IChwdXJlKS4KCi8vLyBUaGUgYW5zd2VyIHRvIGB0ZXh0YCB3aGVuIGl0IGlzIGEgc3VtOyBgTm9uZWAgZm9yIHdvcmRzLCBhIGJhcmUgbnVtYmVyCi8vLyBvciBhIHN1bSB3aXRob3V0IGFuIGFuc3dlciAoMS8wKS4KcHViIGZuIGV2YWwodGV4dDogJnN0cikgLT4gT3B0aW9uPGY2ND4gewogICAgaWYgaXNfZGF0ZSh0ZXh0KSB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBsZXQgbXV0IHMgPSBTdW0geyBjaGFyczogdGV4dC5jaGFycygpLm1hcCh8Y3wgaWYgYyA9PSAn4oiSJyB7ICctJyB9IGVsc2UgeyBjIH0pLmNvbGxlY3QoKSwgYXQ6IDAsIGRlcHRoOiAwLCB3b3JrZWQ6IGZhbHNlIH07CiAgICBsZXQgdiA9IHMuZXhwcigpPzsKICAgIHMuc2tpcF9zcGFjZXMoKTsKICAgIChzLmF0ID09IHMuY2hhcnMubGVuKCkgJiYgcy53b3JrZWQgJiYgdi5pc19maW5pdGUoKSkudGhlbl9zb21lKHYpCn0KCi8vLyAiMjAyNC0xMi0xMiIsICIxMi8xMi8yMDI0IjogYSBmaWxlIGlzIGxvb2tlZCBmb3IsIG5vdCBhIHN1bS4KZm4gaXNfZGF0ZSh0ZXh0OiAmc3RyKSAtPiBib29sIHsKICAgIGxldCB0ZXh0ID0gdGV4dC50cmltKCk7CiAgICBbJy0nLCAnLycsICcuJ10uaXRlcigpLmFueSh8c2VwfCB7CiAgICAgICAgbGV0IHBhcnRzOiBWZWM8JnN0cj4gPSB0ZXh0LnNwbGl0KCpzZXApLmNvbGxlY3QoKTsKICAgICAgICBsZXQgW2EsIGIsIGNdID0gcGFydHMuYXNfc2xpY2UoKSBlbHNlIHsgcmV0dXJuIGZhbHNlIH07CiAgICAgICAgaWYgIXBhcnRzLml0ZXIoKS5hbGwofHB8ICFwLmlzX2VtcHR5KCkgJiYgcC5jaGFycygpLmFsbCh8Y3wgYy5pc19hc2NpaV9kaWdpdCgpKSkgewogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgICAgIC8vIEFsbG93IHllYXIgZmlyc3Qgb3IgbGFzdCwgYW5kIGJvdGggZGF5L21vbnRoIG9yZGVycy4KICAgICAgICBsZXQgeWVhciA9IHxwOiAmc3RyfCBtYXRjaGVzIShwLmxlbigpLCAyIHwgNCk7CiAgICAgICAgbGV0IGRheV9tb250aCA9IHx4OiAmc3RyLCB5OiAmc3RyfCB7CiAgICAgICAgICAgIGlmIHgubGVuKCkgPiAyIHx8IHkubGVuKCkgPiAyIHsKICAgICAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBsZXQgeCA9IHgucGFyc2U6Ojx1OD4oKS51bndyYXBfb3IoMCk7CiAgICAgICAgICAgIGxldCB5ID0geS5wYXJzZTo6PHU4PigpLnVud3JhcF9vcigwKTsKICAgICAgICAgICAgKDEuLj0xMikuY29udGFpbnMoJngubWluKHkpKSAmJiB4Lm1heCh5KSA8PSAzMQogICAgICAgIH07CiAgICAgICAgKHllYXIoYSkgJiYgZGF5X21vbnRoKGIsIGMpKSB8fCAoeWVhcihjKSAmJiBkYXlfbW9udGgoYSwgYikpCiAgICB9KQp9CgovLy8gVGhlIGFuc3dlciBhcyB3cml0dGVuIGluIHRoZSByZXN1bHQgcm93OiBubyBuZWVkbGVzcyB6ZXJvcy4KcHViIGZuIHNob3duKHY6IGY2NCkgLT4gU3RyaW5nIHsKICAgIGlmIHYgIT0gMC4wICYmIHYuYWJzKCkgPCAxZS0xMCB7CiAgICAgICAgcmV0dXJuIGZvcm1hdCEoInt2OmV9Iik7CiAgICB9CiAgICAvLyBTY2FsaW5nIGZpcnN0IGNhbiBhZGQgYSBmcmFjdGlvbmFsIHBhcnQgdG8gYW4gZXhhY3QgaW50ZWdlci4KICAgIGxldCB0ZXh0ID0gZm9ybWF0ISgie3Y6LjEwfSIpOwogICAgbGV0IHRleHQgPSB0ZXh0LnRyaW1fZW5kX21hdGNoZXMoJzAnKS50cmltX2VuZF9tYXRjaGVzKCcuJyk7CiAgICBpZiB0ZXh0ID09ICItMCIgeyAiMCIuaW50bygpIH0gZWxzZSB7IHRleHQuaW50bygpIH0KfQoKLy8vIFJlYWRzIGEgc3VtIGZyb20gbGVmdCB0byByaWdodDsgZWFjaCBsZXZlbCBiaW5kcyB0aWdodGVyIHRoYW4gdGhlIGxhc3QuCnN0cnVjdCBTdW0gewogICAgY2hhcnM6IFZlYzxjaGFyPiwKICAgIGF0OiB1c2l6ZSwKICAgIGRlcHRoOiB1OCwKICAgIC8vLyBUaGVyZSB3YXMgc29tZXRoaW5nIHRvIHdvcmsgb3V0OiBhIGJhcmUgbnVtYmVyIGlzIG5vIHN1bS4KICAgIHdvcmtlZDogYm9vbCwKfQoKZm4gZmluaXRlKHY6IGY2NCkgLT4gT3B0aW9uPGY2ND4gewogICAgdi5pc19maW5pdGUoKS50aGVuX3NvbWUodikKfQoKaW1wbCBTdW0gewogICAgLy8gRWFjaCBuZXN0ZWQgZXhwcmVzc2lvbiB1c2VzIHRoZSBVSSB0aHJlYWQncyBzdGFjay4KICAgIGZuIG5lc3RlZCgmbXV0IHNlbGYsIHJlYWQ6IGZuKCZtdXQgU2VsZikgLT4gT3B0aW9uPGY2ND4pIC0+IE9wdGlvbjxmNjQ+IHsKICAgICAgICBpZiBzZWxmLmRlcHRoID49IDMyIHsKICAgICAgICAgICAgcmV0dXJuIE5vbmU7CiAgICAgICAgfQogICAgICAgIHNlbGYuZGVwdGggKz0gMTsKICAgICAgICBsZXQgcmVzdWx0ID0gcmVhZChzZWxmKTsKICAgICAgICBzZWxmLmRlcHRoIC09IDE7CiAgICAgICAgcmVzdWx0CiAgICB9CgogICAgZm4gc2tpcF9zcGFjZXMoJm11dCBzZWxmKSB7CiAgICAgICAgd2hpbGUgc2VsZi5jaGFycy5nZXQoc2VsZi5hdCkuaXNfc29tZV9hbmQofGN8IGMuaXNfd2hpdGVzcGFjZSgpKSB7CiAgICAgICAgICAgIHNlbGYuYXQgKz0gMTsKICAgICAgICB9CiAgICB9CgogICAgLy8vIFRoZSBuZXh0IHNpZ24sIHBhc3Qgc3BhY2VzLgogICAgZm4gbmV4dCgmbXV0IHNlbGYpIC0+IE9wdGlvbjxjaGFyPiB7CiAgICAgICAgc2VsZi5za2lwX3NwYWNlcygpOwogICAgICAgIHNlbGYucGVlaygpCiAgICB9CgogICAgZm4gcGVlaygmc2VsZikgLT4gT3B0aW9uPGNoYXI+IHsKICAgICAgICBzZWxmLmNoYXJzLmdldChzZWxmLmF0KS5jb3BpZWQoKQogICAgfQoKICAgIGZuIGVhdCgmbXV0IHNlbGYsIGFueTogJltjaGFyXSkgLT4gT3B0aW9uPGNoYXI+IHsKICAgICAgICBsZXQgYyA9IHNlbGYubmV4dCgpLmZpbHRlcih8Y3wgYW55LmNvbnRhaW5zKGMpKT87CiAgICAgICAgc2VsZi5hdCArPSAxOwogICAgICAgIFNvbWUoYykKICAgIH0KCiAgICBmbiBleHByKCZtdXQgc2VsZikgLT4gT3B0aW9uPGY2ND4gewogICAgICAgIGxldCBtdXQgdiA9IHNlbGYudGVybSgpPzsKICAgICAgICB3aGlsZSBsZXQgU29tZShvcCkgPSBzZWxmLmVhdCgmWycrJywgJy0nXSkgewogICAgICAgICAgICBsZXQgciA9IHNlbGYudGVybSgpPzsKICAgICAgICAgICAgdiA9IGZpbml0ZShpZiBvcCA9PSAnKycgeyB2ICsgciB9IGVsc2UgeyB2IC0gciB9KT87CiAgICAgICAgICAgIHNlbGYud29ya2VkID0gdHJ1ZTsKICAgICAgICB9CiAgICAgICAgU29tZSh2KQogICAgfQoKICAgIGZuIHRlcm0oJm11dCBzZWxmKSAtPiBPcHRpb248ZjY0PiB7CiAgICAgICAgbGV0IG11dCB2ID0gc2VsZi51bmFyeSgpPzsKICAgICAgICB3aGlsZSBsZXQgU29tZShvcCkgPSBzZWxmLmVhdCgmWycqJywgJ3gnLCAnWCcsICfDlycsICcvJywgJ8O3J10pIHsKICAgICAgICAgICAgbGV0IHIgPSBzZWxmLnVuYXJ5KCk/OwogICAgICAgICAgICB2ID0gZmluaXRlKGlmIG1hdGNoZXMhKG9wLCAnLycgfCAnw7cnKSB7CiAgICAgICAgICAgICAgICBpZiByID09IDAuMCB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIE5vbmU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB2IC8gcgogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgdiAqIHIKICAgICAgICAgICAgfSk/OwogICAgICAgICAgICBzZWxmLndvcmtlZCA9IHRydWU7CiAgICAgICAgfQogICAgICAgIFNvbWUodikKICAgIH0KCiAgICAvLy8gQSBtaW51cyBpbiBmcm9udCBpcyB0YWtlbiBhZnRlciB0aGUgcG93ZXIsIGFzIGNhbGN1bGF0b3JzIGRvOiAtMl4yIGlzIC00LgogICAgZm4gdW5hcnkoJm11dCBzZWxmKSAtPiBPcHRpb248ZjY0PiB7CiAgICAgICAgaWYgc2VsZi5lYXQoJlsnLSddKS5pc19zb21lKCkgewogICAgICAgICAgICByZXR1cm4gU29tZSgtc2VsZi5uZXN0ZWQoU2VsZjo6dW5hcnkpPyk7CiAgICAgICAgfQogICAgICAgIGlmIHNlbGYuZWF0KCZbJysnXSkuaXNfc29tZSgpIHsKICAgICAgICAgICAgcmV0dXJuIHNlbGYubmVzdGVkKFNlbGY6OnVuYXJ5KTsKICAgICAgICB9CiAgICAgICAgc2VsZi5wb3dlcigpCiAgICB9CgogICAgLy8vIGBeYCBncm91cHMgdG8gdGhlIHJpZ2h0OiAyXjNeMiBpcyAyXjksIGFuZCAyXi0xIGlzIGEgaGFsZi4KICAgIGZuIHBvd2VyKCZtdXQgc2VsZikgLT4gT3B0aW9uPGY2ND4gewogICAgICAgIGxldCBiYXNlID0gc2VsZi5wZXJjZW50KCk/OwogICAgICAgIGlmIHNlbGYuZWF0KCZbJ14nXSkuaXNfbm9uZSgpIHsKICAgICAgICAgICAgcmV0dXJuIFNvbWUoYmFzZSk7CiAgICAgICAgfQogICAgICAgIHNlbGYud29ya2VkID0gdHJ1ZTsKICAgICAgICBmaW5pdGUoYmFzZS5wb3dmKHNlbGYubmVzdGVkKFNlbGY6OnVuYXJ5KT8pKQogICAgfQoKICAgIGZuIHBlcmNlbnQoJm11dCBzZWxmKSAtPiBPcHRpb248ZjY0PiB7CiAgICAgICAgbGV0IHYgPSBzZWxmLmF0b20oKT87CiAgICAgICAgaWYgc2VsZi5lYXQoJlsnJSddKS5pc19zb21lKCkgewogICAgICAgICAgICBzZWxmLndvcmtlZCA9IHRydWU7CiAgICAgICAgICAgIHJldHVybiBTb21lKHYgLyAxMDAuMCk7CiAgICAgICAgfQogICAgICAgIFNvbWUodikKICAgIH0KCiAgICBmbiBhdG9tKCZtdXQgc2VsZikgLT4gT3B0aW9uPGY2ND4gewogICAgICAgIGlmIHNlbGYuZWF0KCZbJygnXSkuaXNfc29tZSgpIHsKICAgICAgICAgICAgbGV0IHYgPSBzZWxmLm5lc3RlZChTZWxmOjpleHByKT87CiAgICAgICAgICAgIHNlbGYuZWF0KCZbJyknXSk/OwogICAgICAgICAgICByZXR1cm4gU29tZSh2KTsKICAgICAgICB9CiAgICAgICAgc2VsZi5za2lwX3NwYWNlcygpOwogICAgICAgIGxldCBzdGFydCA9IHNlbGYuYXQ7CiAgICAgICAgd2hpbGUgc2VsZi5wZWVrKCkuaXNfc29tZV9hbmQofGN8IGMuaXNfYXNjaWlfZGlnaXQoKSB8fCBjID09ICcuJykgewogICAgICAgICAgICBzZWxmLmF0ICs9IDE7CiAgICAgICAgfQogICAgICAgIGlmIG1hdGNoZXMhKHNlbGYucGVlaygpLCBTb21lKCdlJyB8ICdFJykpIHsKICAgICAgICAgICAgc2VsZi5hdCArPSAxOwogICAgICAgICAgICBpZiBtYXRjaGVzIShzZWxmLnBlZWsoKSwgU29tZSgnKycgfCAnLScpKSB7CiAgICAgICAgICAgICAgICBzZWxmLmF0ICs9IDE7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgd2hpbGUgc2VsZi5wZWVrKCkuaXNfc29tZV9hbmQofGN8IGMuaXNfYXNjaWlfZGlnaXQoKSkgewogICAgICAgICAgICAgICAgc2VsZi5hdCArPSAxOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIGZpbml0ZShzZWxmLmNoYXJzW3N0YXJ0Li5zZWxmLmF0XS5pdGVyKCkuY29sbGVjdDo6PFN0cmluZz4oKS5wYXJzZSgpLm9rKCk/KQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBzdW1zX2ZvbGxvd190aGVfdXN1YWxfb3JkZXIoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCIxMio3KzMiKSwgU29tZSg4Ny4wKSk7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCIoMiszKV4yIiksIFNvbWUoMjUuMCkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiMl4zXjIiKSwgU29tZSg1MTIuMCkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiLTQrMTAvNCIpLCBTb21lKC0xLjUpKTsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoIiAxICsgMiAqIDMgIiksIFNvbWUoNy4wKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4geF9hbmRfdGhlX3NpZ25zX29uX2tleXNfd29ya190b28oKSB7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCI2eDciKSwgU29tZSg0Mi4wKSk7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCI2w5c3IiksIFNvbWUoNDIuMCkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiNDLDtzYiKSwgU29tZSg3LjApKTsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoIjEuNSoyIiksIFNvbWUoMy4wKSk7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCIxNSUiKSwgU29tZSgwLjE1KSk7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCIyMDAqMTUlIiksIFNvbWUoMzAuMCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHdvcmRzX2FuZF9iYXJlX251bWJlcnNfYXJlX25vdF9zdW1zKCkgewogICAgICAgIGZvciB0ZXh0IGluIFsiNDIiLCAiLTMiLCAiMjAyNCByZXBvcnQiLCAibm90ZXMiLCAiIiwgIngiLCAiMS8wIiwgIigxKzIiLCAiMSsiLCAiMi4uNSsxIiwgIjBeLTEiXSB7CiAgICAgICAgICAgIGFzc2VydF9lcSEoZXZhbCh0ZXh0KSwgTm9uZSwgInt0ZXh0Oj99Iik7CiAgICAgICAgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfbWludXNfaW5fZnJvbnRfaXNfdGFrZW5fYWZ0ZXJfdGhlX3Bvd2VyKCkgewogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiLTJeMiIpLCBTb21lKC00LjApKTsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoIjJeLTEiKSwgU29tZSgwLjUpKTsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoIigtMileMiIpLCBTb21lKDQuMCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHNwYWNlc19pbnNpZGVfYV9udW1iZXJfbWFrZV9pdF9ub19zdW0oKSB7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCIxIDIrMyIpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoIiAxMiArIDMgIiksIFNvbWUoMTUuMCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRhdGVzX2FyZV9sb29rZWRfZm9yX25vdF93b3JrZWRfb3V0KCkgewogICAgICAgIGZvciB0ZXh0IGluIFsiMjAyNC0xMi0xMiIsICIxMi8xMi8yMDI0IiwgIjIwMjQuMTIuMTIiLCAiMTItMTItMjQiLCAiMzEvMS8yMDI0IiwgIjEvMzEvMjAyNCIsICIyMDI0LTEtMzEiXSB7CiAgICAgICAgICAgIGFzc2VydF9lcSEoZXZhbCh0ZXh0KSwgTm9uZSwgInt0ZXh0Oj99Iik7CiAgICAgICAgfQogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiMTAvMTIiKSwgU29tZSgxMC4wIC8gMTIuMCkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiMjAyNC0xMiIpLCBTb21lKDIwMTIuMCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGNoYWluZWRfc3Vtc190aGF0X2Nhbm5vdF9iZV9kYXRlc19hcmVfd29ya2VkX291dCgpIHsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoIjEwMC0yMC01IiksIFNvbWUoNzUuMCkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiMTAwLzEwLzIiKSwgU29tZSg1LjApKTsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoIjUwLTQwLTEwIiksIFNvbWUoMC4wKSk7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCI4LzIvMiIpLCBTb21lKDIuMCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfbGFyZ2VfaW50ZWdlcl9rZWVwc19pdHNfZGlnaXRzX2luX3RoZV9yZXN1bHRfcm93KCkgewogICAgICAgIGFzc2VydF9lcSEoc2hvd24oZXZhbCgiMTAwMDAwMDAwMDAwMCsxIikudW53cmFwKCkpLCAiMTAwMDAwMDAwMDAwMSIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFuc3dlcnNfYXJlX3dyaXR0ZW5fc2hvcnQoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShzaG93big4Ny4wKSwgIjg3Iik7CiAgICAgICAgYXNzZXJ0X2VxIShzaG93bigtMS41KSwgIi0xLjUiKTsKICAgICAgICBhc3NlcnRfZXEhKHNob3duKDEuMCAvIDMuMCksICIwLjMzMzMzMzMzMzMiKTsKICAgICAgICBhc3NlcnRfZXEhKHNob3duKDFlMjApLCAiMTAwMDAwMDAwMDAwMDAwMDAwMDAwIik7CiAgICAgICAgYXNzZXJ0X2VxIShzaG93bigtMC4wKSwgIjAiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3Bvd2VyX2Nhbm5vdF90dXJuX2RpdmlzaW9uX2J5X3plcm9faW50b19hbl9hbnN3ZXIoKSB7CiAgICAgICAgZm9yIGlucHV0IGluIFsiKDEvMCleMCIsICIxLygyw7cwKSIsICIxLygtMCkiLCAiKDAvMCleMCJdIHsKICAgICAgICAgICAgYXNzZXJ0X2VxIShldmFsKGlucHV0KSwgTm9uZSwgIntpbnB1dH0iKTsKICAgICAgICB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gaW52YWxpZF9wb3dlcnNfYW5kX292ZXJmbG93X2RvX25vdF9kaXNhcHBlYXJfaW5fbGF0ZXJfc3RlcHMoKSB7CiAgICAgICAgZm9yIGlucHV0IGluIFsiKCgtMSleMC41KV4wIiwgIjEvKDEwXjk5OSkiLCAiMS8oMTBeMjAwICogMTBeMjAwKSIsICIxLygxMF4zMDggKyAxMF4zMDgpIl0gewogICAgICAgICAgICBhc3NlcnRfZXEhKGV2YWwoaW5wdXQpLCBOb25lLCAie2lucHV0fSIpOwogICAgICAgIH0KICAgICAgICBhc3NlcnRfZXEhKGV2YWwoJmZvcm1hdCEoIjEve30iLCAiOSIucmVwZWF0KDQwMCkpKSwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZGVlcGx5X25lc3RlZF9pbnB1dF9zdG9wc19idXRfbG9uZ19mbGF0X3N1bXNfc3RpbGxfd29yaygpIHsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoJmZvcm1hdCEoInt9MSsxe30iLCAiKCIucmVwZWF0KDUwMCksICIpIi5yZXBlYXQoNTAwKSkpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoJiIxXiIucmVwZWF0KDUwMCkpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoJmZvcm1hdCEoInt9MSIsICItIi5yZXBlYXQoNTAwKSkpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoJmZvcm1hdCEoInt9MSIsICIxKyIucmVwZWF0KDUwMCkpKSwgU29tZSg1MDEuMCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGV4cG9uZW50c19hcmVfcGFydF9vZl90aGVfbnVtYmVyX2FuZF9zdGlsbF9uZWVkX2Ffc3VtKCkgewogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiMi41ZS0zICogMTAwMCIpLCBTb21lKDIuNSkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiMUUrMy80IiksIFNvbWUoMjUwLjApKTsKICAgICAgICBmb3IgcyBpbiBbIjJlMyIsICIzZSArIDIiLCAiMmUtICsgMSIsICIxZTk5OSsyIiwgIjJlM2U0KzEiXSB7CiAgICAgICAgICAgIGFzc2VydF9lcSEoZXZhbChzKSwgTm9uZSwgIntzfSIpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aW55X3Jlc3VsdHNfY2FuX2JlX2NvcGllZF9iYWNrX2ludG9fYV9zdW0oKSB7CiAgICAgICAgYXNzZXJ0X2VxIShzaG93bigxZS0xMiksICIxZS0xMiIpOwogICAgICAgIGFzc2VydF9lcSEoc2hvd24oLTFlLTEyKSwgIi0xZS0xMiIpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgmZm9ybWF0ISgie30qMWUxMiIsIHNob3duKDFlLTEyKSkpLCBTb21lKDEuMCkpOwogICAgICAgIGFzc2VydF9lcSEoc2hvd24oMWUtMTApLCAiMC4wMDAwMDAwMDAxIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV90eXBlc2V0X21pbnVzX3dvcmtzX2FzX2Ffc2lnbl9vcl9hbl9vcGVyYXRvcigpIHsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoIuKIkjLDlzPiiJI0IiksIFNvbWUoLTEwLjApKTsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoIjJe4oiSMyIpLCBTb21lKDAuMTI1KSk7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCIxZeKIkjMqMTAwMCIpLCBTb21lKDEuMCkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiYeKAk2IiKSwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcG9zaXRpdmVfc2lnbnNfd29ya19pbl9zdW1zX2J1dF9kb19ub3RfdHVybl9waG9uZV9udW1iZXJzX2ludG9fc3VtcygpIHsKICAgICAgICBhc3NlcnRfZXEhKGV2YWwoIigrNCnDlygtMykiKSwgU29tZSgtMTIuMCkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiMl4rMyIpLCBTb21lKDguMCkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiKzEyMzQ1IiksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiMisiKSwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGFyZW50aGVzZXNfZGlzYW1iaWd1YXRlX2NhbGVuZGFyX2RhdGVzX2FuZF9jaGFpbmVkX2RpdmlzaW9uKCkgewogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiMTIvMDMvMjQiKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCIoMTIvMDMpLzI0IiksIFNvbWUoNC4wIC8gMjQuMCkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiLSg1MCUpXjIiKSwgU29tZSgtMC4yNSkpOwogICAgICAgIGFzc2VydF9lcSEoZXZhbCgiKC01MCUpXjIiKSwgU29tZSgwLjI1KSk7CiAgICAgICAgYXNzZXJ0X2VxIShldmFsKCIyXi0yXjIiKSwgU29tZSgwLjA2MjUpKTsKICAgIH0KfQo=
+//! Sums typed into Search ("12*7+3", "200*15%"), worked out (pure).
+
+/// The answer to `text` when it is a sum; `None` for words, a bare number
+/// or a sum without an answer (1/0).
+pub fn eval(text: &str) -> Option<f64> {
+    if is_date(text) {
+        return None;
+    }
+    let mut s = Sum { chars: text.chars().map(|c| if c == '−' { '-' } else { c }).collect(), at: 0, depth: 0, worked: false };
+    let v = s.expr()?;
+    s.skip_spaces();
+    (s.at == s.chars.len() && s.worked && v.is_finite()).then_some(v)
+}
+
+/// "2024-12-12", "12/12/2024": a file is looked for, not a sum.
+fn is_date(text: &str) -> bool {
+    let text = text.trim();
+    ['-', '/', '.'].iter().any(|sep| {
+        let parts: Vec<&str> = text.split(*sep).collect();
+        let [a, b, c] = parts.as_slice() else { return false };
+        if !parts.iter().all(|p| !p.is_empty() && p.chars().all(|c| c.is_ascii_digit())) {
+            return false;
+        }
+        // Allow year first or last, and both day/month orders.
+        let year = |p: &str| matches!(p.len(), 2 | 4);
+        let day_month = |x: &str, y: &str| {
+            if x.len() > 2 || y.len() > 2 {
+                return false;
+            }
+            let x = x.parse::<u8>().unwrap_or(0);
+            let y = y.parse::<u8>().unwrap_or(0);
+            (1..=12).contains(&x.min(y)) && x.max(y) <= 31
+        };
+        (year(a) && day_month(b, c)) || (year(c) && day_month(a, b))
+    })
+}
+
+/// The answer as written in the result row: no needless zeros.
+pub fn shown(v: f64) -> String {
+    if v != 0.0 && v.abs() < 1e-10 {
+        return format!("{v:e}");
+    }
+    // Scaling first can add a fractional part to an exact integer.
+    let text = format!("{v:.10}");
+    let text = text.trim_end_matches('0').trim_end_matches('.');
+    if text == "-0" { "0".into() } else { text.into() }
+}
+
+/// Reads a sum from left to right; each level binds tighter than the last.
+struct Sum {
+    chars: Vec<char>,
+    at: usize,
+    depth: u8,
+    /// There was something to work out: a bare number is no sum.
+    worked: bool,
+}
+
+fn finite(v: f64) -> Option<f64> {
+    v.is_finite().then_some(v)
+}
+
+impl Sum {
+    // Each nested expression uses the UI thread's stack.
+    fn nested(&mut self, read: fn(&mut Self) -> Option<f64>) -> Option<f64> {
+        if self.depth >= 32 {
+            return None;
+        }
+        self.depth += 1;
+        let result = read(self);
+        self.depth -= 1;
+        result
+    }
+
+    fn skip_spaces(&mut self) {
+        while self.chars.get(self.at).is_some_and(|c| c.is_whitespace()) {
+            self.at += 1;
+        }
+    }
+
+    /// The next sign, past spaces.
+    fn next(&mut self) -> Option<char> {
+        self.skip_spaces();
+        self.peek()
+    }
+
+    fn peek(&self) -> Option<char> {
+        self.chars.get(self.at).copied()
+    }
+
+    fn eat(&mut self, any: &[char]) -> Option<char> {
+        let c = self.next().filter(|c| any.contains(c))?;
+        self.at += 1;
+        Some(c)
+    }
+
+    fn expr(&mut self) -> Option<f64> {
+        let mut v = self.term()?;
+        while let Some(op) = self.eat(&['+', '-']) {
+            let r = self.term()?;
+            v = finite(if op == '+' { v + r } else { v - r })?;
+            self.worked = true;
+        }
+        Some(v)
+    }
+
+    fn term(&mut self) -> Option<f64> {
+        let mut v = self.unary()?;
+        while let Some(op) = self.eat(&['*', 'x', 'X', '×', '/', '÷']) {
+            let r = self.unary()?;
+            v = finite(if matches!(op, '/' | '÷') {
+                if r == 0.0 {
+                    return None;
+                }
+                v / r
+            } else {
+                v * r
+            })?;
+            self.worked = true;
+        }
+        Some(v)
+    }
+
+    /// A minus in front is taken after the power, as calculators do: -2^2 is -4.
+    fn unary(&mut self) -> Option<f64> {
+        if self.eat(&['-']).is_some() {
+            return Some(-self.nested(Self::unary)?);
+        }
+        if self.eat(&['+']).is_some() {
+            return self.nested(Self::unary);
+        }
+        self.power()
+    }
+
+    /// `^` groups to the right: 2^3^2 is 2^9, and 2^-1 is a half.
+    fn power(&mut self) -> Option<f64> {
+        let base = self.percent()?;
+        if self.eat(&['^']).is_none() {
+            return Some(base);
+        }
+        self.worked = true;
+        finite(base.powf(self.nested(Self::unary)?))
+    }
+
+    fn percent(&mut self) -> Option<f64> {
+        let v = self.atom()?;
+        if self.eat(&['%']).is_some() {
+            self.worked = true;
+            return Some(v / 100.0);
+        }
+        Some(v)
+    }
+
+    fn atom(&mut self) -> Option<f64> {
+        if self.eat(&['(']).is_some() {
+            let v = self.nested(Self::expr)?;
+            self.eat(&[')'])?;
+            return Some(v);
+        }
+        self.skip_spaces();
+        let start = self.at;
+        while self.peek().is_some_and(|c| c.is_ascii_digit() || c == '.') {
+            self.at += 1;
+        }
+        if matches!(self.peek(), Some('e' | 'E')) {
+            self.at += 1;
+            if matches!(self.peek(), Some('+' | '-')) {
+                self.at += 1;
+            }
+            while self.peek().is_some_and(|c| c.is_ascii_digit()) {
+                self.at += 1;
+            }
+        }
+        finite(self.chars[start..self.at].iter().collect::<String>().parse().ok()?)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn sums_follow_the_usual_order() {
+        assert_eq!(eval("12*7+3"), Some(87.0));
+        assert_eq!(eval("(2+3)^2"), Some(25.0));
+        assert_eq!(eval("2^3^2"), Some(512.0));
+        assert_eq!(eval("-4+10/4"), Some(-1.5));
+        assert_eq!(eval(" 1 + 2 * 3 "), Some(7.0));
+    }
+
+    #[test]
+    fn x_and_the_signs_on_keys_work_too() {
+        assert_eq!(eval("6x7"), Some(42.0));
+        assert_eq!(eval("6×7"), Some(42.0));
+        assert_eq!(eval("42÷6"), Some(7.0));
+        assert_eq!(eval("1.5*2"), Some(3.0));
+        assert_eq!(eval("15%"), Some(0.15));
+        assert_eq!(eval("200*15%"), Some(30.0));
+    }
+
+    #[test]
+    fn words_and_bare_numbers_are_not_sums() {
+        for text in ["42", "-3", "2024 report", "notes", "", "x", "1/0", "(1+2", "1+", "2..5+1", "0^-1"] {
+            assert_eq!(eval(text), None, "{text:?}");
+        }
+    }
+
+    #[test]
+    fn a_minus_in_front_is_taken_after_the_power() {
+        assert_eq!(eval("-2^2"), Some(-4.0));
+        assert_eq!(eval("2^-1"), Some(0.5));
+        assert_eq!(eval("(-2)^2"), Some(4.0));
+    }
+
+    #[test]
+    fn spaces_inside_a_number_make_it_no_sum() {
+        assert_eq!(eval("1 2+3"), None);
+        assert_eq!(eval(" 12 + 3 "), Some(15.0));
+    }
+
+    #[test]
+    fn dates_are_looked_for_not_worked_out() {
+        for text in ["2024-12-12", "12/12/2024", "2024.12.12", "12-12-24", "31/1/2024", "1/31/2024", "2024-1-31"] {
+            assert_eq!(eval(text), None, "{text:?}");
+        }
+        assert_eq!(eval("10/12"), Some(10.0 / 12.0));
+        assert_eq!(eval("2024-12"), Some(2012.0));
+    }
+
+    #[test]
+    fn chained_sums_that_cannot_be_dates_are_worked_out() {
+        assert_eq!(eval("100-20-5"), Some(75.0));
+        assert_eq!(eval("100/10/2"), Some(5.0));
+        assert_eq!(eval("50-40-10"), Some(0.0));
+        assert_eq!(eval("8/2/2"), Some(2.0));
+    }
+
+    #[test]
+    fn a_large_integer_keeps_its_digits_in_the_result_row() {
+        assert_eq!(shown(eval("1000000000000+1").unwrap()), "1000000000001");
+    }
+
+    #[test]
+    fn answers_are_written_short() {
+        assert_eq!(shown(87.0), "87");
+        assert_eq!(shown(-1.5), "-1.5");
+        assert_eq!(shown(1.0 / 3.0), "0.3333333333");
+        assert_eq!(shown(1e20), "100000000000000000000");
+        assert_eq!(shown(-0.0), "0");
+    }
+
+    #[test]
+    fn a_power_cannot_turn_division_by_zero_into_an_answer() {
+        for input in ["(1/0)^0", "1/(2÷0)", "1/(-0)", "(0/0)^0"] {
+            assert_eq!(eval(input), None, "{input}");
+        }
+    }
+
+    #[test]
+    fn invalid_powers_and_overflow_do_not_disappear_in_later_steps() {
+        for input in ["((-1)^0.5)^0", "1/(10^999)", "1/(10^200 * 10^200)", "1/(10^308 + 10^308)"] {
+            assert_eq!(eval(input), None, "{input}");
+        }
+        assert_eq!(eval(&format!("1/{}", "9".repeat(400))), None);
+    }
+
+    #[test]
+    fn deeply_nested_input_stops_but_long_flat_sums_still_work() {
+        assert_eq!(eval(&format!("{}1+1{}", "(".repeat(500), ")".repeat(500))), None);
+        assert_eq!(eval(&"1^".repeat(500)), None);
+        assert_eq!(eval(&format!("{}1", "-".repeat(500))), None);
+        assert_eq!(eval(&format!("{}1", "1+".repeat(500))), Some(501.0));
+    }
+
+    #[test]
+    fn exponents_are_part_of_the_number_and_still_need_a_sum() {
+        assert_eq!(eval("2.5e-3 * 1000"), Some(2.5));
+        assert_eq!(eval("1E+3/4"), Some(250.0));
+        for s in ["2e3", "3e + 2", "2e- + 1", "1e999+2", "2e3e4+1"] {
+            assert_eq!(eval(s), None, "{s}");
+        }
+    }
+
+    #[test]
+    fn tiny_results_can_be_copied_back_into_a_sum() {
+        assert_eq!(shown(1e-12), "1e-12");
+        assert_eq!(shown(-1e-12), "-1e-12");
+        assert_eq!(eval(&format!("{}*1e12", shown(1e-12))), Some(1.0));
+        assert_eq!(shown(1e-10), "0.0000000001");
+    }
+
+    #[test]
+    fn a_typeset_minus_works_as_a_sign_or_an_operator() {
+        assert_eq!(eval("−2×3−4"), Some(-10.0));
+        assert_eq!(eval("2^−3"), Some(0.125));
+        assert_eq!(eval("1e−3*1000"), Some(1.0));
+        assert_eq!(eval("a–b"), None);
+    }
+
+    #[test]
+    fn positive_signs_work_in_sums_but_do_not_turn_phone_numbers_into_sums() {
+        assert_eq!(eval("(+4)×(-3)"), Some(-12.0));
+        assert_eq!(eval("2^+3"), Some(8.0));
+        assert_eq!(eval("+12345"), None);
+        assert_eq!(eval("2+"), None);
+    }
+
+    #[test]
+    fn parentheses_disambiguate_calendar_dates_and_chained_division() {
+        assert_eq!(eval("12/03/24"), None);
+        assert_eq!(eval("(12/03)/24"), Some(4.0 / 24.0));
+        assert_eq!(eval("-(50%)^2"), Some(-0.25));
+        assert_eq!(eval("(-50%)^2"), Some(0.25));
+        assert_eq!(eval("2^-2^2"), Some(0.0625));
+    }
+}

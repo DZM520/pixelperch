@@ -1,1 +1,248 @@
-Ly8hIFRoZSBkb2NrJ3MgbmV0d29yayBidXR0b246IHdoYXQgdGhlIGNvbm5lY3Rpb24gaXMsIGFuZCBob3cgZmFzdCBkYXRhCi8vISBtb3ZlcyB0aHJvdWdoIGl0IChzaG93biBvbiBhIGNsaWNrKS4KCnVzZSBzdGQ6OnN5bmM6Ok9uY2U7CnVzZSBzdGQ6OnN5bmM6OmF0b21pYzo6e0F0b21pY0lzaXplLCBPcmRlcmluZ307Cgp1c2Ugd2luZG93czo6TmV0d29ya2luZzo6Q29ubmVjdGl2aXR5Ojp7TmV0d29ya0Nvbm5lY3Rpdml0eUxldmVsLCBOZXR3b3JrSW5mb3JtYXRpb24sIE5ldHdvcmtTdGF0dXNDaGFuZ2VkRXZlbnRIYW5kbGVyfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7SFdORCwgTFBBUkFNLCBXUEFSQU19Owp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjpQb3N0TWVzc2FnZVc7Cgp1c2Ugc3RkOjp0aW1lOjpJbnN0YW50OwoKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6e0tpbGxUaW1lciwgU2V0VGltZXJ9OwoKdXNlIHN1cGVyOjpiYXI6OntCYXJIaXQsIE5ldH07CnVzZSBzdXBlcjo6aGlkZTo6UGxhY2U7CnVzZSBzdXBlcjo6e0hvc3QsIE5FVF9NUywgVElNRVJfTkVULCBUSU1FUl9ORVRfTElWRX07CnVzZSBjcmF0ZTo6ZXZlbnRzOjpXTV9BUFBfTkVUOwp1c2UgY3JhdGU6OmkxOG46OnRyOwp1c2UgY3JhdGU6OmxvZzsKdXNlIGNyYXRlOjp0YXNrbWdyOjpzeXM6Om5ldF9vY3RldHNfZWFjaF93YXk7CgovLy8gVGhlIHNwZWVkIHBvcHVwIG9mIGEgZG9jaydzIG5ldHdvcmsgYnV0dG9uOiBieXRlcyBlYWNoIHdheSBhdCB0aGUgbGFzdAovLy8gcmVhZGluZywgYW5kIHdoZW4uCnB1YiBzdHJ1Y3QgU3BlZWQgewogICAgYmFyOiB1c2l6ZSwKICAgIGxhc3Q6ICh1NjQsIHU2NCksCiAgICBhdDogSW5zdGFudCwKfQoKLy8vIFRoZSBjb25uZWN0aW9uIFdpbmRvd3MgdXNlcyBmb3IgdGhlIGludGVybmV0LCBhcyB0aGUgYnV0dG9uIHNob3dzIGl0LgpwdWIgZm4gbGluaygpIC0+IE5ldCB7CiAgICBsZXQgT2socCkgPSBOZXR3b3JrSW5mb3JtYXRpb246OkdldEludGVybmV0Q29ubmVjdGlvblByb2ZpbGUoKSBlbHNlIHsgcmV0dXJuIE5ldDo6T2ZmbGluZSB9OwogICAgaWYgcC5HZXROZXR3b3JrQ29ubmVjdGl2aXR5TGV2ZWwoKS5pc19va19hbmQofGx8IGwgPT0gTmV0d29ya0Nvbm5lY3Rpdml0eUxldmVsOjpOb25lKSB7CiAgICAgICAgcmV0dXJuIE5ldDo6T2ZmbGluZTsKICAgIH0KICAgIGlmIHAuSXNXbGFuQ29ubmVjdGlvblByb2ZpbGUoKS51bndyYXBfb3IoZmFsc2UpIHsKICAgICAgICBOZXQ6OldpZmkocC5HZXRTaWduYWxCYXJzKCkub2soKS5hbmRfdGhlbih8YnwgYi5WYWx1ZSgpLm9rKCkpKQogICAgfSBlbHNlIHsKICAgICAgICBOZXQ6OldpcmVkCiAgICB9Cn0KCi8vLyBUaGUgZG9jayB3aW5kb3cgdG9sZCB3aGVuIHRoZSBjb25uZWN0aW9uIGNoYW5nZXM7IDAgZm9yIG5vbmUuCnN0YXRpYyBUQVJHRVQ6IEF0b21pY0lzaXplID0gQXRvbWljSXNpemU6Om5ldygwKTsKc3RhdGljIFdBVENIOiBPbmNlID0gT25jZTo6bmV3KCk7CgovLy8gU2VuZHMgYFdNX0FQUF9ORVRgIHRvIGBod25kYCAoMDogdG8gbm9ib2R5KSB3aGVuIHRoZSBjb25uZWN0aW9uIGNoYW5nZXMuCnB1YiBmbiB3YXRjaChod25kOiBpc2l6ZSkgewogICAgVEFSR0VULnN0b3JlKGh3bmQsIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgIGlmIGh3bmQgPT0gMCB7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgV0FUQ0guY2FsbF9vbmNlKHx8IHsKICAgICAgICBsZXQgaGFuZGxlciA9IE5ldHdvcmtTdGF0dXNDaGFuZ2VkRXZlbnRIYW5kbGVyOjpuZXcofF98IHsKICAgICAgICAgICAgbGV0IHRhcmdldCA9IFRBUkdFVC5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKTsKICAgICAgICAgICAgaWYgdGFyZ2V0ICE9IDAgewogICAgICAgICAgICAgICAgbGV0IF8gPSB1bnNhZmUgeyBQb3N0TWVzc2FnZVcoU29tZShIV05EKHRhcmdldCBhcyAqbXV0IF8pKSwgV01fQVBQX05FVCwgV1BBUkFNKDApLCBMUEFSQU0oMCkpIH07CiAgICAgICAgICAgIH0KICAgICAgICAgICAgT2soKCkpCiAgICAgICAgfSk7CiAgICAgICAgLy8gS2VwdCBmb3IgdGhlIGFwcCdzIGxpZmUsIGxpa2UgdGhlIGRvY2suCiAgICAgICAgaWYgbGV0IEVycihlKSA9IE5ldHdvcmtJbmZvcm1hdGlvbjo6TmV0d29ya1N0YXR1c0NoYW5nZWQoJmhhbmRsZXIpIHsKICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgidGFza2JhcjogY2FuJ3Qgd2F0Y2ggdGhlIG5ldHdvcms6IHtlfSIpKTsKICAgICAgICB9CiAgICB9KTsKfQoKLy8vIEJ5dGVzIHBlciBzZWNvbmQgZnJvbSB0d28gcmVhZGluZ3Mgb2YgYSBjb3VudGVyIGBzZWNzYCBhcGFydC4KcHViIGZuIHBlcl9zZWNvbmQoYmVmb3JlOiB1NjQsIG5vdzogdTY0LCBzZWNzOiBmNjQpIC0+IGY2NCB7CiAgICBpZiBzZWNzIDw9IDAuMCB8fCBub3cgPCBiZWZvcmUgeyAwLjAgfSBlbHNlIHsgKG5vdyAtIGJlZm9yZSkgYXMgZjY0IC8gc2VjcyB9Cn0KCi8vLyBBIHNwZWVkIGluIGJpdHMsIGN1dCBzaG9ydCBmb3IgdGhlIGRvY2s6ICI4NTBLIiwgIjEyLjRNIiwgIjIwME0iLgpwdWIgZm4gc2hvcnRfcmF0ZShieXRlc19wZXJfc2VjOiBmNjQpIC0+IFN0cmluZyB7CiAgICBsZXQga2JwcyA9IGJ5dGVzX3Blcl9zZWMgKiA4LjAgLyAxMDAwLjA7CiAgICBsZXQgKG4sIHVuaXQpID0gbWF0Y2gga2JwcyB7CiAgICAgICAgayBpZiBrIDwgMTAwMC4wID0+IHJldHVybiBmb3JtYXQhKCJ7azouMH1LIiksCiAgICAgICAgayBpZiBrIDwgMV8wMDBfMDAwLjAgPT4gKGsgLyAxMDAwLjAsICdNJyksCiAgICAgICAgayA9PiAoayAvIDFfMDAwXzAwMC4wLCAnRycpLAogICAgfTsKICAgIGlmIG4gPCAxMDAuMCB7IGZvcm1hdCEoIntuOi4xfXt1bml0fSIpIH0gZWxzZSB7IGZvcm1hdCEoIntuOi4wfXt1bml0fSIpIH0KfQoKLy8vIFRoZSBkb2NrJ3MgdHdvIGxpbmVzOiBkb3duLCB0aGVuIHVwLgpwdWIgZm4gc3BlZWRfbGluZXMoKGRvd24sIHVwKTogKGY2NCwgZjY0KSkgLT4gKFN0cmluZywgU3RyaW5nKSB7CiAgICAoZm9ybWF0ISgiXHV7MjE5M30ge30iLCBzaG9ydF9yYXRlKGRvd24pKSwgZm9ybWF0ISgiXHV7MjE5MX0ge30iLCBzaG9ydF9yYXRlKHVwKSkpCn0KCi8vLyBUaGUgc3BlZWQgdGhhdCBhbHdheXMgc2hvd3Mgb24gdGhlIGRvY2s6IHRoZSBjb3VudGVycyBhdCB0aGUgbGFzdAovLy8gcmVhZGluZywgd2hlbiwgYW5kIHRoZSBzcGVlZCB0aGVuLgpwdWIgc3RydWN0IExpdmUgewogICAgbGFzdDogKHU2NCwgdTY0KSwKICAgIGF0OiBJbnN0YW50LAogICAgcHViIHJhdGVzOiAoZjY0LCBmNjQpLAp9CgovLy8gQSBzcGVlZCBpbiBiaXRzLCBhcyBXaW5kb3dzIHNob3dzIG5ldHdvcmsgc3BlZWRzOiAiMTIuNCBNYnBzIi4KcHViIGZuIHJhdGUoYnl0ZXNfcGVyX3NlYzogZjY0KSAtPiBTdHJpbmcgewogICAgbGV0IGticHMgPSBieXRlc19wZXJfc2VjICogOC4wIC8gMTAwMC4wOwogICAgaWYga2JwcyA8IDEwMDAuMCB7CiAgICAgICAgZm9ybWF0ISgie2ticHM6LjB9IEticHMiKQogICAgfSBlbHNlIGlmIGticHMgPCAxXzAwMF8wMDAuMCB7CiAgICAgICAgZm9ybWF0ISgiezouMX0gTWJwcyIsIGticHMgLyAxMDAwLjApCiAgICB9IGVsc2UgewogICAgICAgIGZvcm1hdCEoIns6LjF9IEdicHMiLCBrYnBzIC8gMV8wMDBfMDAwLjApCiAgICB9Cn0KCmltcGwgSG9zdCB7CiAgICAvLy8gVGhlIGNvbm5lY3Rpb24gbWF5IGhhdmUgY2hhbmdlZDogdGhlIGJ1dHRvbiBmb2xsb3dzLgogICAgcHViKHN1cGVyKSBmbiBvbl9uZXRfY2hhbmdlZCgmbXV0IHNlbGYpIHsKICAgICAgICBsZXQgbm93ID0gbGluaygpOwogICAgICAgIGlmIG5vdyAhPSBzZWxmLm5ldCB7CiAgICAgICAgICAgIHNlbGYubmV0ID0gbm93OwogICAgICAgICAgICBzZWxmLnJlZHJhd19hbGwoKTsKICAgICAgICB9CiAgICB9CgogICAgLy8vIFN0YXJ0cyBvciBzdG9wcyB0aGUgc3BlZWQgdGhhdCBhbHdheXMgc2hvd3MsIGFzIHRoZSBzZXR0aW5ncyBzYXkuCiAgICBwdWIoc3VwZXIpIGZuIGFybV9saXZlX3NwZWVkKCZtdXQgc2VsZikgewogICAgICAgIGxldCB3YW50ID0gc2VsZi5jZmcubmV0X3NwZWVkOwogICAgICAgIGxldCBTb21lKGIpID0gc2VsZi5iYXJzLmZpcnN0KCkgZWxzZSB7IHJldHVybiB9OwogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGlmIHdhbnQgewogICAgICAgICAgICAgICAgLy8gQWdhaW4gZWFjaCB0aW1lOiBhIG5ldyBmaXJzdCBkb2NrIG5lZWRzIHRoZSB0aW1lciB0b28uCiAgICAgICAgICAgICAgICBTZXRUaW1lcihTb21lKGIuaHduZCksIFRJTUVSX05FVF9MSVZFLCBORVRfTVMsIE5vbmUpOwogICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgbGV0IF8gPSBLaWxsVGltZXIoU29tZShiLmh3bmQpLCBUSU1FUl9ORVRfTElWRSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgbWF0Y2ggKHdhbnQsIHNlbGYubGl2ZS5pc19zb21lKCkpIHsKICAgICAgICAgICAgKHRydWUsIGZhbHNlKSA9PiBzZWxmLmxpdmUgPSBTb21lKExpdmUgeyBsYXN0OiBuZXRfb2N0ZXRzX2VhY2hfd2F5KCksIGF0OiBJbnN0YW50Ojpub3coKSwgcmF0ZXM6ICgwLjAsIDAuMCkgfSksCiAgICAgICAgICAgIChmYWxzZSwgdHJ1ZSkgPT4gc2VsZi5saXZlID0gTm9uZSwKICAgICAgICAgICAgXyA9PiB7fQogICAgICAgIH0KICAgIH0KCiAgICAvLy8gRWFjaCBzZWNvbmQgd2hpbGUgdGhlIHNwZWVkIGFsd2F5cyBzaG93czogcmVkcmF3cyB3aGVuIGl0cyB0ZXh0IGNoYW5nZXMuCiAgICBwdWIoc3VwZXIpIGZuIG9uX2xpdmVfdGltZXIoJm11dCBzZWxmKSB7CiAgICAgICAgbGV0IFNvbWUobCkgPSAmbXV0IHNlbGYubGl2ZSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgbGV0IG5vdyA9IG5ldF9vY3RldHNfZWFjaF93YXkoKTsKICAgICAgICBsZXQgc2VjcyA9IGwuYXQuZWxhcHNlZCgpLmFzX3NlY3NfZjY0KCk7CiAgICAgICAgbGV0IHJhdGVzID0gKHBlcl9zZWNvbmQobC5sYXN0LjAsIG5vdy4wLCBzZWNzKSwgcGVyX3NlY29uZChsLmxhc3QuMSwgbm93LjEsIHNlY3MpKTsKICAgICAgICAobC5sYXN0LCBsLmF0KSA9IChub3csIEluc3RhbnQ6Om5vdygpKTsKICAgICAgICBsZXQgY2hhbmdlZCA9IHNwZWVkX2xpbmVzKHJhdGVzKSAhPSBzcGVlZF9saW5lcyhsLnJhdGVzKTsKICAgICAgICBsLnJhdGVzID0gcmF0ZXM7CiAgICAgICAgaWYgY2hhbmdlZCB7CiAgICAgICAgICAgIC8vIE9ubHkgdGhlIHNwZWVkJ3MgdGV4dDogbm8gbGF5b3V0LCBubyBob3ZlciBjaGFuZ2UuCiAgICAgICAgICAgIGZvciBpIGluIDAuLnNlbGYuYmFycy5sZW4oKSB7CiAgICAgICAgICAgICAgICBpZiBzZWxmLmJhcnNbaV0uaGlkaW5nLnBsYWNlKCkgPT0gUGxhY2U6Ok91dCB7CiAgICAgICAgICAgICAgICAgICAgc2VsZi5iYXJzW2ldLnNldF9uZXRfcmF0ZXMoJnNlbGYuZGV2LCAmc2VsZi50ZXh0LCAmc2VsZi50aGVtZSwgcmF0ZXMpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8vLyBBIGNsaWNrIG9uIHRoZSBuZXR3b3JrIGJ1dHRvbiBzaG93cyBpdHMgc3BlZWQsIG9yIGhpZGVzIGl0LgogICAgcHViKHN1cGVyKSBmbiB0b2dnbGVfc3BlZWQoJm11dCBzZWxmLCBpOiB1c2l6ZSkgewogICAgICAgIGlmIHNlbGYuc3BlZWQuaXNfc29tZSgpIHsKICAgICAgICAgICAgcmV0dXJuIHNlbGYuc3RvcF9zcGVlZCgpOwogICAgICAgIH0KICAgICAgICBzZWxmLm5ldCA9IGxpbmsoKTsKICAgICAgICBzZWxmLnNwZWVkID0gU29tZShTcGVlZCB7IGJhcjogaSwgbGFzdDogbmV0X29jdGV0c19lYWNoX3dheSgpLCBhdDogSW5zdGFudDo6bm93KCkgfSk7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgU2V0VGltZXIoU29tZShzZWxmLmJhcnNbaV0uaHduZCksIFRJTUVSX05FVCwgTkVUX01TLCBOb25lKTsKICAgICAgICB9CiAgICAgICAgc2VsZi5zaG93X3NwZWVkKE5vbmUpOwogICAgfQoKICAgIC8vLyBFYWNoIHNlY29uZDogdGhlIHNwZWVkIHNpbmNlIHRoZSBsYXN0IHJlYWRpbmcuIEl0IGVuZHMgb25jZSB0aGUKICAgIC8vLyBwb2ludGVyIGxlYXZlcyB0aGUgYnV0dG9uLgogICAgcHViKHN1cGVyKSBmbiBvbl9zcGVlZF90aW1lcigmbXV0IHNlbGYpIHsKICAgICAgICBsZXQgU29tZShzcCkgPSAmbXV0IHNlbGYuc3BlZWQgZWxzZSB7IHJldHVybiB9OwogICAgICAgIGxldCBrZXkgPSBzZWxmLmJhcnMuZ2V0KHNwLmJhcikubWFwKHxifCBiLmh3bmQuMCBhcyBpc2l6ZSk7CiAgICAgICAgaWYgc2VsZi5ob3Zlci5pc19ub25lX29yKHwoaCwgcGFydCl8IFNvbWUoaCkgIT0ga2V5IHx8IHBhcnQgIT0gQmFySGl0OjpOZXQpIHsKICAgICAgICAgICAgcmV0dXJuIHNlbGYuc3RvcF9zcGVlZCgpOwogICAgICAgIH0KICAgICAgICBsZXQgbm93ID0gbmV0X29jdGV0c19lYWNoX3dheSgpOwogICAgICAgIGxldCBzZWNzID0gc3AuYXQuZWxhcHNlZCgpLmFzX3NlY3NfZjY0KCk7CiAgICAgICAgbGV0IHJhdGVzID0gKHBlcl9zZWNvbmQoc3AubGFzdC4wLCBub3cuMCwgc2VjcyksIHBlcl9zZWNvbmQoc3AubGFzdC4xLCBub3cuMSwgc2VjcykpOwogICAgICAgIChzcC5sYXN0LCBzcC5hdCkgPSAobm93LCBJbnN0YW50Ojpub3coKSk7CiAgICAgICAgc2VsZi5zaG93X3NwZWVkKFNvbWUocmF0ZXMpKTsKICAgIH0KCiAgICBmbiBzdG9wX3NwZWVkKCZtdXQgc2VsZikgewogICAgICAgIGlmIGxldCBTb21lKHNwKSA9IHNlbGYuc3BlZWQudGFrZSgpCiAgICAgICAgICAgICYmIGxldCBTb21lKGIpID0gc2VsZi5iYXJzLmdldChzcC5iYXIpCiAgICAgICAgewogICAgICAgICAgICB1bnNhZmUgewogICAgICAgICAgICAgICAgbGV0IF8gPSBLaWxsVGltZXIoU29tZShiLmh3bmQpLCBUSU1FUl9ORVQpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIHNlbGYudGlwLmhpZGUoKTsKICAgIH0KCiAgICBmbiBzaG93X3NwZWVkKCZtdXQgc2VsZiwgcmF0ZXM6IE9wdGlvbjwoZjY0LCBmNjQpPikgewogICAgICAgIGxldCBTb21lKGkpID0gc2VsZi5zcGVlZC5hc19yZWYoKS5tYXAofHN8IHMuYmFyKSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgbGV0IHRleHQgPSBzZWxmLnNwZWVkX3RpcChTb21lKHJhdGVzLnVud3JhcF9vcl9kZWZhdWx0KCkpKTsKICAgICAgICBsZXQgU29tZShhbmNob3IpID0gc2VsZi5iYXJzW2ldLnBhcnRfb25fc2NyZWVuKEJhckhpdDo6TmV0KSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgbGV0IG1vbiA9IHNlbGYuYmFyc1tpXS5tb25pdG9yLmNsb25lKCk7CiAgICAgICAgc2VsZi50aXAudXBkYXRlKCZzZWxmLmRldiwgJnNlbGYudGV4dCwgJnNlbGYudGhlbWUsICZ0ZXh0LCBhbmNob3IsICZtb24sIHNlbGYuc2lkZSk7CiAgICB9CgogICAgLy8vIFRoZSBuZXR3b3JrJ3MgbmFtZSwgYW5kIGl0cyBzcGVlZCBlYWNoIHdheSB3aGVuIGdpdmVuLgogICAgcHViKHN1cGVyKSBmbiBzcGVlZF90aXAoJnNlbGYsIHJhdGVzOiBPcHRpb248KGY2NCwgZjY0KT4pIC0+IFN0cmluZyB7CiAgICAgICAgbGV0IG5hbWUgPSBtYXRjaCBzZWxmLm5ldCB7CiAgICAgICAgICAgIE5ldDo6V2lmaShfKSA9PiBjcmF0ZTo6Y29udHJvbHM6Om5ldHdvcms6OndpZmlfbmFtZSgpLnVud3JhcF9vcl9lbHNlKHx8IHRyKCJXaS1GaSIpLmludG8oKSksCiAgICAgICAgICAgIE5ldDo6V2lyZWQgPT4gdHIoIldpcmVkIikuaW50bygpLAogICAgICAgICAgICBOZXQ6Ok9mZmxpbmUgPT4gcmV0dXJuIHRyKCJOb3QgY29ubmVjdGVkIikuaW50bygpLAogICAgICAgIH07CiAgICAgICAgbWF0Y2ggcmF0ZXMgewogICAgICAgICAgICBTb21lKChkb3duLCB1cCkpID0+IGZvcm1hdCEoIntuYW1lfVxuXHV7MjE5M30ge30gICBcdXsyMTkxfSB7fSIsIHJhdGUoZG93biksIHJhdGUodXApKSwKICAgICAgICAgICAgTm9uZSA9PiBuYW1lLAogICAgICAgIH0KICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gc3BlZWRzX3JlYWRfaW5fYml0c19saWtlX3dpbmRvd3Nfc2hvd3NfdGhlbSgpIHsKICAgICAgICBhc3NlcnRfZXEhKHJhdGUoMC4wKSwgIjAgS2JwcyIpOwogICAgICAgIGFzc2VydF9lcSEocmF0ZSgxXzI1MC4wKSwgIjEwIEticHMiKTsKICAgICAgICBhc3NlcnRfZXEhKHJhdGUoMV81NTBfMDAwLjApLCAiMTIuNCBNYnBzIik7CiAgICAgICAgYXNzZXJ0X2VxIShyYXRlKDI1MF8wMDBfMDAwLjApLCAiMi4wIEdicHMiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfc3BlZWRfb25fdGhlX2RvY2tfaXNfc2hvcnQoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShzaG9ydF9yYXRlKDAuMCksICIwSyIpOwogICAgICAgIGFzc2VydF9lcSEoc2hvcnRfcmF0ZSgxXzI1MC4wKSwgIjEwSyIpOwogICAgICAgIGFzc2VydF9lcSEoc2hvcnRfcmF0ZSgxXzU1MF8wMDAuMCksICIxMi40TSIpOwogICAgICAgIGFzc2VydF9lcSEoc2hvcnRfcmF0ZSgyNV8wMDBfMDAwLjApLCAiMjAwTSIpOwogICAgICAgIGFzc2VydF9lcSEoc2hvcnRfcmF0ZSgyNTBfMDAwXzAwMC4wKSwgIjIuMEciKTsKICAgICAgICBhc3NlcnRfZXEhKHNwZWVkX2xpbmVzKCgxXzU1MF8wMDAuMCwgMV8yNTAuMCkpLCAoIlx1ezIxOTN9IDEyLjRNIi50b19zdHJpbmcoKSwgIlx1ezIxOTF9IDEwSyIudG9fc3RyaW5nKCkpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3NwZWVkX2lzX3doYXRfbW92ZWRfb3Zlcl90aGVfdGltZV9pdF90b29rKCkgewogICAgICAgIGFzc2VydF9lcSEocGVyX3NlY29uZCgxXzAwMCwgM18wMDAsIDIuMCksIDFfMDAwLjApOwogICAgICAgIC8vIEEgY291bnRlciB0aGF0IHdlbnQgYmFjayAoYW4gYWRhcHRlciByZXNldCkgcmVhZHMgYXMgbm90aGluZy4KICAgICAgICBhc3NlcnRfZXEhKHBlcl9zZWNvbmQoNV8wMDAsIDFfMDAwLCAxLjApLCAwLjApOwogICAgICAgIGFzc2VydF9lcSEocGVyX3NlY29uZCgwLCAxMDAsIDAuMCksIDAuMCk7CiAgICB9Cn0K
+//! The dock's network button: what the connection is, and how fast data
+//! moves through it (shown on a click).
+
+use std::sync::Once;
+use std::sync::atomic::{AtomicIsize, Ordering};
+
+use windows::Networking::Connectivity::{NetworkConnectivityLevel, NetworkInformation, NetworkStatusChangedEventHandler};
+use windows::Win32::Foundation::{HWND, LPARAM, WPARAM};
+use windows::Win32::UI::WindowsAndMessaging::PostMessageW;
+
+use std::time::Instant;
+
+use windows::Win32::UI::WindowsAndMessaging::{KillTimer, SetTimer};
+
+use super::bar::{BarHit, Net};
+use super::hide::Place;
+use super::{Host, NET_MS, TIMER_NET, TIMER_NET_LIVE};
+use crate::events::WM_APP_NET;
+use crate::i18n::tr;
+use crate::log;
+use crate::taskmgr::sys::net_octets_each_way;
+
+/// The speed popup of a dock's network button: bytes each way at the last
+/// reading, and when.
+pub struct Speed {
+    bar: usize,
+    last: (u64, u64),
+    at: Instant,
+}
+
+/// The connection Windows uses for the internet, as the button shows it.
+pub fn link() -> Net {
+    let Ok(p) = NetworkInformation::GetInternetConnectionProfile() else { return Net::Offline };
+    if p.GetNetworkConnectivityLevel().is_ok_and(|l| l == NetworkConnectivityLevel::None) {
+        return Net::Offline;
+    }
+    if p.IsWlanConnectionProfile().unwrap_or(false) {
+        Net::Wifi(p.GetSignalBars().ok().and_then(|b| b.Value().ok()))
+    } else {
+        Net::Wired
+    }
+}
+
+/// The dock window told when the connection changes; 0 for none.
+static TARGET: AtomicIsize = AtomicIsize::new(0);
+static WATCH: Once = Once::new();
+
+/// Sends `WM_APP_NET` to `hwnd` (0: to nobody) when the connection changes.
+pub fn watch(hwnd: isize) {
+    TARGET.store(hwnd, Ordering::Relaxed);
+    if hwnd == 0 {
+        return;
+    }
+    WATCH.call_once(|| {
+        let handler = NetworkStatusChangedEventHandler::new(|_| {
+            let target = TARGET.load(Ordering::Relaxed);
+            if target != 0 {
+                let _ = unsafe { PostMessageW(Some(HWND(target as *mut _)), WM_APP_NET, WPARAM(0), LPARAM(0)) };
+            }
+            Ok(())
+        });
+        // Kept for the app's life, like the dock.
+        if let Err(e) = NetworkInformation::NetworkStatusChanged(&handler) {
+            log::debug(&format!("taskbar: can't watch the network: {e}"));
+        }
+    });
+}
+
+/// Bytes per second from two readings of a counter `secs` apart.
+pub fn per_second(before: u64, now: u64, secs: f64) -> f64 {
+    if secs <= 0.0 || now < before { 0.0 } else { (now - before) as f64 / secs }
+}
+
+/// A speed in bits, cut short for the dock: "850K", "12.4M", "200M".
+pub fn short_rate(bytes_per_sec: f64) -> String {
+    let kbps = bytes_per_sec * 8.0 / 1000.0;
+    let (n, unit) = match kbps {
+        k if k < 1000.0 => return format!("{k:.0}K"),
+        k if k < 1_000_000.0 => (k / 1000.0, 'M'),
+        k => (k / 1_000_000.0, 'G'),
+    };
+    if n < 100.0 { format!("{n:.1}{unit}") } else { format!("{n:.0}{unit}") }
+}
+
+/// The dock's two lines: down, then up.
+pub fn speed_lines((down, up): (f64, f64)) -> (String, String) {
+    (format!("\u{2193} {}", short_rate(down)), format!("\u{2191} {}", short_rate(up)))
+}
+
+/// The speed that always shows on the dock: the counters at the last
+/// reading, when, and the speed then.
+pub struct Live {
+    last: (u64, u64),
+    at: Instant,
+    pub rates: (f64, f64),
+}
+
+/// A speed in bits, as Windows shows network speeds: "12.4 Mbps".
+pub fn rate(bytes_per_sec: f64) -> String {
+    let kbps = bytes_per_sec * 8.0 / 1000.0;
+    if kbps < 1000.0 {
+        format!("{kbps:.0} Kbps")
+    } else if kbps < 1_000_000.0 {
+        format!("{:.1} Mbps", kbps / 1000.0)
+    } else {
+        format!("{:.1} Gbps", kbps / 1_000_000.0)
+    }
+}
+
+impl Host {
+    /// The connection may have changed: the button follows.
+    pub(super) fn on_net_changed(&mut self) {
+        let now = link();
+        if now != self.net {
+            self.net = now;
+            self.redraw_all();
+        }
+    }
+
+    /// Starts or stops the speed that always shows, as the settings say.
+    pub(super) fn arm_live_speed(&mut self) {
+        let want = self.cfg.net_speed;
+        let Some(b) = self.bars.first() else { return };
+        unsafe {
+            if want {
+                // Again each time: a new first dock needs the timer too.
+                SetTimer(Some(b.hwnd), TIMER_NET_LIVE, NET_MS, None);
+            } else {
+                let _ = KillTimer(Some(b.hwnd), TIMER_NET_LIVE);
+            }
+        }
+        match (want, self.live.is_some()) {
+            (true, false) => self.live = Some(Live { last: net_octets_each_way(), at: Instant::now(), rates: (0.0, 0.0) }),
+            (false, true) => self.live = None,
+            _ => {}
+        }
+    }
+
+    /// Each second while the speed always shows: redraws when its text changes.
+    pub(super) fn on_live_timer(&mut self) {
+        let Some(l) = &mut self.live else { return };
+        let now = net_octets_each_way();
+        let secs = l.at.elapsed().as_secs_f64();
+        let rates = (per_second(l.last.0, now.0, secs), per_second(l.last.1, now.1, secs));
+        (l.last, l.at) = (now, Instant::now());
+        let changed = speed_lines(rates) != speed_lines(l.rates);
+        l.rates = rates;
+        if changed {
+            // Only the speed's text: no layout, no hover change.
+            for i in 0..self.bars.len() {
+                if self.bars[i].hiding.place() == Place::Out {
+                    self.bars[i].set_net_rates(&self.dev, &self.text, &self.theme, rates);
+                }
+            }
+        }
+    }
+
+    /// A click on the network button shows its speed, or hides it.
+    pub(super) fn toggle_speed(&mut self, i: usize) {
+        if self.speed.is_some() {
+            return self.stop_speed();
+        }
+        self.net = link();
+        self.speed = Some(Speed { bar: i, last: net_octets_each_way(), at: Instant::now() });
+        unsafe {
+            SetTimer(Some(self.bars[i].hwnd), TIMER_NET, NET_MS, None);
+        }
+        self.show_speed(None);
+    }
+
+    /// Each second: the speed since the last reading. It ends once the
+    /// pointer leaves the button.
+    pub(super) fn on_speed_timer(&mut self) {
+        let Some(sp) = &mut self.speed else { return };
+        let key = self.bars.get(sp.bar).map(|b| b.hwnd.0 as isize);
+        if self.hover.is_none_or(|(h, part)| Some(h) != key || part != BarHit::Net) {
+            return self.stop_speed();
+        }
+        let now = net_octets_each_way();
+        let secs = sp.at.elapsed().as_secs_f64();
+        let rates = (per_second(sp.last.0, now.0, secs), per_second(sp.last.1, now.1, secs));
+        (sp.last, sp.at) = (now, Instant::now());
+        self.show_speed(Some(rates));
+    }
+
+    fn stop_speed(&mut self) {
+        if let Some(sp) = self.speed.take()
+            && let Some(b) = self.bars.get(sp.bar)
+        {
+            unsafe {
+                let _ = KillTimer(Some(b.hwnd), TIMER_NET);
+            }
+        }
+        self.tip.hide();
+    }
+
+    fn show_speed(&mut self, rates: Option<(f64, f64)>) {
+        let Some(i) = self.speed.as_ref().map(|s| s.bar) else { return };
+        let text = self.speed_tip(Some(rates.unwrap_or_default()));
+        let Some(anchor) = self.bars[i].part_on_screen(BarHit::Net) else { return };
+        let mon = self.bars[i].monitor.clone();
+        self.tip.update(&self.dev, &self.text, &self.theme, &text, anchor, &mon, self.side);
+    }
+
+    /// The network's name, and its speed each way when given.
+    pub(super) fn speed_tip(&self, rates: Option<(f64, f64)>) -> String {
+        let name = match self.net {
+            Net::Wifi(_) => crate::controls::network::wifi_name().unwrap_or_else(|| tr("Wi-Fi").into()),
+            Net::Wired => tr("Wired").into(),
+            Net::Offline => return tr("Not connected").into(),
+        };
+        match rates {
+            Some((down, up)) => format!("{name}\n\u{2193} {}   \u{2191} {}", rate(down), rate(up)),
+            None => name,
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn speeds_read_in_bits_like_windows_shows_them() {
+        assert_eq!(rate(0.0), "0 Kbps");
+        assert_eq!(rate(1_250.0), "10 Kbps");
+        assert_eq!(rate(1_550_000.0), "12.4 Mbps");
+        assert_eq!(rate(250_000_000.0), "2.0 Gbps");
+    }
+
+    #[test]
+    fn the_speed_on_the_dock_is_short() {
+        assert_eq!(short_rate(0.0), "0K");
+        assert_eq!(short_rate(1_250.0), "10K");
+        assert_eq!(short_rate(1_550_000.0), "12.4M");
+        assert_eq!(short_rate(25_000_000.0), "200M");
+        assert_eq!(short_rate(250_000_000.0), "2.0G");
+        assert_eq!(speed_lines((1_550_000.0, 1_250.0)), ("\u{2193} 12.4M".to_string(), "\u{2191} 10K".to_string()));
+    }
+
+    #[test]
+    fn a_speed_is_what_moved_over_the_time_it_took() {
+        assert_eq!(per_second(1_000, 3_000, 2.0), 1_000.0);
+        // A counter that went back (an adapter reset) reads as nothing.
+        assert_eq!(per_second(5_000, 1_000, 1.0), 0.0);
+        assert_eq!(per_second(0, 100, 0.0), 0.0);
+    }
+}

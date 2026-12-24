@@ -1,1 +1,275 @@
-Ly8hIFBhbmVscyBzaG93biBpbiB0aGUgZXhwYW5kZWQgaXNsYW5kLCBhbmQgdGhlaXIgb3JkZXIgZnJvbSBjb25maWcuDQoNCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6SFdORDsNCnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OklucHV0OjpLZXlib2FyZEFuZE1vdXNlOjpWSVJUVUFMX0tFWTsNCg0KdXNlIGNyYXRlOjpjb25maWc6OntDb25maWcsIFJnYmF9Ow0KdXNlIGNyYXRlOjpldmVudHM6OntBcHBFdmVudCwgRXZlbnRTZW5kZXJ9Ow0KdXNlIGNyYXRlOjpsYXlvdXQ6OlJlY3RGOw0KdXNlIGNyYXRlOjpyZW5kZXI6OmRldmljZTo6UmVuZGVyRGV2aWNlOw0KdXNlIGNyYXRlOjp1aTo6aGl0Ojp7QWN0aW9uLCBIaXRSZWdpb259Ow0KdXNlIGNyYXRlOjp1aTo6cGFpbnRlcjo6UGFpbnRlcjsNCg0KI1tkZXJpdmUoQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRXEsIERlYnVnLCBIYXNoKV0NCnB1YiBlbnVtIFBhbmVsSWQgew0KICAgIE11c2ljLA0KICAgIEFpLA0KICAgIENhbGVuZGFyLA0KICAgIFRvZG8sDQogICAgTm90ZXMsDQogICAgV2lkZ2V0cywNCiAgICBXYWxscGFwZXJzLA0KICAgIFNlYXJjaCwNCiAgICBUb29scywNCiAgICBTaGVsZiwNCiAgICBUYXNrTWdyLA0KICAgIFNjcmVlblRpbWUsDQogICAgQ2xpcGJvYXJkLA0KICAgIE5vdGlmaWNhdGlvbnMsDQogICAgQ29udHJvbHMsDQp9DQoNCmltcGwgUGFuZWxJZCB7DQogICAgcHViIGZuIGNvbmZpZ19uYW1lKHNlbGYpIC0+ICYnc3RhdGljIHN0ciB7DQogICAgICAgIG1hdGNoIHNlbGYgew0KICAgICAgICAgICAgUGFuZWxJZDo6TXVzaWMgPT4gIm11c2ljIiwNCiAgICAgICAgICAgIFBhbmVsSWQ6OkFpID0+ICJhaSIsDQogICAgICAgICAgICBQYW5lbElkOjpDYWxlbmRhciA9PiAiY2FsZW5kYXIiLA0KICAgICAgICAgICAgUGFuZWxJZDo6VG9kbyA9PiAidG9kbyIsDQogICAgICAgICAgICBQYW5lbElkOjpOb3RlcyA9PiAibm90ZXMiLA0KICAgICAgICAgICAgUGFuZWxJZDo6V2lkZ2V0cyA9PiAid2lkZ2V0cyIsDQogICAgICAgICAgICBQYW5lbElkOjpXYWxscGFwZXJzID0+ICJ3YWxscGFwZXJzIiwNCiAgICAgICAgICAgIFBhbmVsSWQ6OlNlYXJjaCA9PiAic2VhcmNoIiwNCiAgICAgICAgICAgIFBhbmVsSWQ6OlRvb2xzID0+ICJ0b29scyIsDQogICAgICAgICAgICBQYW5lbElkOjpTaGVsZiA9PiAic2hlbGYiLA0KICAgICAgICAgICAgUGFuZWxJZDo6VGFza01nciA9PiAidGFza21nciIsDQogICAgICAgICAgICBQYW5lbElkOjpTY3JlZW5UaW1lID0+ICJzY3JlZW50aW1lIiwNCiAgICAgICAgICAgIFBhbmVsSWQ6OkNsaXBib2FyZCA9PiAiY2xpcGJvYXJkIiwNCiAgICAgICAgICAgIFBhbmVsSWQ6Ok5vdGlmaWNhdGlvbnMgPT4gIm5vdGlmaWNhdGlvbnMiLA0KICAgICAgICAgICAgUGFuZWxJZDo6Q29udHJvbHMgPT4gImNvbnRyb2xzIiwNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIHB1YiBmbiBmcm9tX2NvbmZpZ19uYW1lKHM6ICZzdHIpIC0+IE9wdGlvbjxQYW5lbElkPiB7DQogICAgICAgIG1hdGNoIHMudG9fYXNjaWlfbG93ZXJjYXNlKCkuYXNfc3RyKCkgew0KICAgICAgICAgICAgIm11c2ljIiA9PiBTb21lKFBhbmVsSWQ6Ok11c2ljKSwNCiAgICAgICAgICAgICJhaSIgPT4gU29tZShQYW5lbElkOjpBaSksDQogICAgICAgICAgICAiY2FsZW5kYXIiID0+IFNvbWUoUGFuZWxJZDo6Q2FsZW5kYXIpLA0KICAgICAgICAgICAgInRvZG8iID0+IFNvbWUoUGFuZWxJZDo6VG9kbyksDQogICAgICAgICAgICAibm90ZXMiID0+IFNvbWUoUGFuZWxJZDo6Tm90ZXMpLA0KICAgICAgICAgICAgIndpZGdldHMiID0+IFNvbWUoUGFuZWxJZDo6V2lkZ2V0cyksDQogICAgICAgICAgICAid2FsbHBhcGVycyIgPT4gU29tZShQYW5lbElkOjpXYWxscGFwZXJzKSwNCiAgICAgICAgICAgICJzZWFyY2giID0+IFNvbWUoUGFuZWxJZDo6U2VhcmNoKSwNCiAgICAgICAgICAgICJ0b29scyIgPT4gU29tZShQYW5lbElkOjpUb29scyksDQogICAgICAgICAgICAic2hlbGYiID0+IFNvbWUoUGFuZWxJZDo6U2hlbGYpLA0KICAgICAgICAgICAgInRhc2ttZ3IiID0+IFNvbWUoUGFuZWxJZDo6VGFza01nciksDQogICAgICAgICAgICAic2NyZWVudGltZSIgPT4gU29tZShQYW5lbElkOjpTY3JlZW5UaW1lKSwNCiAgICAgICAgICAgICJjbGlwYm9hcmQiID0+IFNvbWUoUGFuZWxJZDo6Q2xpcGJvYXJkKSwNCiAgICAgICAgICAgICJub3RpZmljYXRpb25zIiA9PiBTb21lKFBhbmVsSWQ6Ok5vdGlmaWNhdGlvbnMpLA0KICAgICAgICAgICAgImNvbnRyb2xzIiA9PiBTb21lKFBhbmVsSWQ6OkNvbnRyb2xzKSwNCiAgICAgICAgICAgIF8gPT4gTm9uZSwNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8vLyBUaGUgdGFiJ3MgbmFtZSwgaW4gRW5nbGlzaDogdHJhbnNsYXRlIGl0IHdpdGggYHRyYCB3aGVyZSBpdCBpcyBzaG93bi4NCiAgICBwdWIgZm4gdGl0bGUoc2VsZikgLT4gJidzdGF0aWMgc3RyIHsNCiAgICAgICAgbWF0Y2ggc2VsZiB7DQogICAgICAgICAgICBQYW5lbElkOjpNdXNpYyA9PiBrISgiTXVzaWMiKSwNCiAgICAgICAgICAgIFBhbmVsSWQ6OkFpID0+IGshKCJBSSIpLA0KICAgICAgICAgICAgUGFuZWxJZDo6Q2FsZW5kYXIgPT4gayEoIkNhbGVuZGFyIiksDQogICAgICAgICAgICBQYW5lbElkOjpUb2RvID0+IGshKCJUb2RvIiksDQogICAgICAgICAgICBQYW5lbElkOjpOb3RlcyA9PiBrISgiTm90ZXMiKSwNCiAgICAgICAgICAgIFBhbmVsSWQ6OldpZGdldHMgPT4gayEoIldpZGdldHMiKSwNCiAgICAgICAgICAgIFBhbmVsSWQ6OldhbGxwYXBlcnMgPT4gayEoIldhbGxwYXBlcnMiKSwNCiAgICAgICAgICAgIFBhbmVsSWQ6OlNlYXJjaCA9PiBrISgiU2VhcmNoIiksDQogICAgICAgICAgICBQYW5lbElkOjpUb29scyA9PiBrISgiVG9vbHMiKSwNCiAgICAgICAgICAgIFBhbmVsSWQ6OlNoZWxmID0+IGshKCJGaWxlIHNoZWxmIiksDQogICAgICAgICAgICBQYW5lbElkOjpUYXNrTWdyID0+IGshKCJUYXNrIE1hbmFnZXIiKSwNCiAgICAgICAgICAgIFBhbmVsSWQ6OlNjcmVlblRpbWUgPT4gayEoIlNjcmVlbiB0aW1lIiksDQogICAgICAgICAgICBQYW5lbElkOjpDbGlwYm9hcmQgPT4gayEoIkNsaXBib2FyZCIpLA0KICAgICAgICAgICAgUGFuZWxJZDo6Tm90aWZpY2F0aW9ucyA9PiBrISgiTm90aWZpY2F0aW9ucyIpLA0KICAgICAgICAgICAgUGFuZWxJZDo6Q29udHJvbHMgPT4gayEoIlF1aWNrIENvbnRyb2xzIiksDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gU2Vnb2UgRmx1ZW50IEljb25zIGdseXBoIGZvciB0aGUgdGFiLg0KICAgIHB1YiBmbiBnbHlwaChzZWxmKSAtPiBjaGFyIHsNCiAgICAgICAgbWF0Y2ggc2VsZiB7DQogICAgICAgICAgICBQYW5lbElkOjpNdXNpYyA9PiAnXHV7RThENn0nLA0KICAgICAgICAgICAgUGFuZWxJZDo6QWkgPT4gJ1x1e0U5OUF9JywNCiAgICAgICAgICAgIFBhbmVsSWQ6OkNhbGVuZGFyID0+ICdcdXtFNzg3fScsDQogICAgICAgICAgICBQYW5lbElkOjpUb2RvID0+ICdcdXtFNzNBfScsDQogICAgICAgICAgICBQYW5lbElkOjpOb3RlcyA9PiAnXHV7RTcwQn0nLA0KICAgICAgICAgICAgUGFuZWxJZDo6V2lkZ2V0cyA9PiAnXHV7RUNBNX0nLA0KICAgICAgICAgICAgUGFuZWxJZDo6V2FsbHBhcGVycyA9PiAnXHV7RTkxQn0nLA0KICAgICAgICAgICAgUGFuZWxJZDo6U2VhcmNoID0+ICdcdXtFNzIxfScsDQogICAgICAgICAgICBQYW5lbElkOjpUb29scyA9PiAnXHV7RTkwRn0nLA0KICAgICAgICAgICAgUGFuZWxJZDo6U2hlbGYgPT4gJ1x1e0U3Qjh9JywNCiAgICAgICAgICAgIFBhbmVsSWQ6OlRhc2tNZ3IgPT4gJ1x1e0U5RDl9JywNCiAgICAgICAgICAgIFBhbmVsSWQ6OlNjcmVlblRpbWUgPT4gJ1x1e0U4MjN9JywNCiAgICAgICAgICAgIFBhbmVsSWQ6OkNsaXBib2FyZCA9PiAnXHV7RTc3Rn0nLA0KICAgICAgICAgICAgUGFuZWxJZDo6Tm90aWZpY2F0aW9ucyA9PiAnXHV7RUE4Rn0nLA0KICAgICAgICAgICAgUGFuZWxJZDo6Q29udHJvbHMgPT4gJ1x1e0U3MTN9JywNCiAgICAgICAgfQ0KICAgIH0NCn0NCg0KLy8vIFBhbmVscyBpbiBjb25maWcgb3JkZXI7IHVua25vd24gbmFtZXMgYW5kIGR1cGxpY2F0ZXMgYXJlIGRyb3BwZWQuDQpwdWIgZm4gcGFuZWxfb3JkZXIobmFtZXM6ICZbU3RyaW5nXSkgLT4gVmVjPFBhbmVsSWQ+IHsNCiAgICBsZXQgbXV0IG91dCA9IFZlYzo6bmV3KCk7DQogICAgZm9yIGlkIGluIG5hbWVzLml0ZXIoKS5maWx0ZXJfbWFwKHxufCBQYW5lbElkOjpmcm9tX2NvbmZpZ19uYW1lKG4pKSB7DQogICAgICAgIGlmICFvdXQuY29udGFpbnMoJmlkKSB7DQogICAgICAgICAgICBvdXQucHVzaChpZCk7DQogICAgICAgIH0NCiAgICB9DQogICAgb3V0DQp9DQoNCi8vLyBgbmFtZXNgIHdpdGggdGhlIHRhYnMgaW4gYHNob3duYCBwdXQgaW4gdGhhdCBvcmRlcjsgdGhlIG90aGVycyAoaGlkZGVuIG9uDQovLy8gdGhpcyBQQywgdW5rbm93bikgc3RheSB3aGVyZSB0aGV5IGFyZS4NCnB1YiBmbiByZW9yZGVyZWQobmFtZXM6ICZbU3RyaW5nXSwgc2hvd246ICZbUGFuZWxJZF0pIC0+IFZlYzxTdHJpbmc+IHsNCiAgICBsZXQgbXV0IG5leHQgPSBzaG93bi5pdGVyKCkubWFwKHxpZHwgaWQuY29uZmlnX25hbWUoKS50b19zdHJpbmcoKSk7DQogICAgbGV0IG11dCBvdXQgPSBWZWM6Om5ldygpOw0KICAgIGZvciBuYW1lIGluIG5hbWVzIHsNCiAgICAgICAgbWF0Y2ggUGFuZWxJZDo6ZnJvbV9jb25maWdfbmFtZShuYW1lKSB7DQogICAgICAgICAgICBTb21lKGlkKSBpZiBzaG93bi5jb250YWlucygmaWQpID0+IG91dC5leHRlbmQobmV4dC5uZXh0KCkpLA0KICAgICAgICAgICAgXyA9PiBvdXQucHVzaChuYW1lLmNsb25lKCkpLA0KICAgICAgICB9DQogICAgfQ0KICAgIG91dC5leHRlbmQobmV4dCk7DQogICAgb3V0DQp9DQoNCi8vLyBXaGF0IGEgcGFuZWwgbWF5IHVzZSB3aGlsZSBoYW5kbGluZyBpbnB1dCBvciBldmVudHMuDQpwdWIgc3RydWN0IEN0eDwnYT4gew0KICAgIHB1YiBjZmc6ICYnYSBDb25maWcsDQogICAgcHViIHR4OiAmJ2EgRXZlbnRTZW5kZXIsDQogICAgcHViIGh3bmQ6IEhXTkQsDQogICAgcHViIGRldjogJidhIFJlbmRlckRldmljZSwNCn0NCg0KLy8vIEEgc21hbGwgbGl2ZSBpbmRpY2F0b3Igc2hvd24gb24gdGhlIGNvbGxhcHNlZCBzdHJpcCAobXVzaWMgcGxheWluZywgdW5yZWFkIGRvdCkuDQojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSldDQpwdWIgc3RydWN0IFN0cmlwSW5kaWNhdG9yIHsNCiAgICBwdWIgZ2x5cGg6IGNoYXIsDQogICAgcHViIGNvbG9yOiBSZ2JhLA0KICAgIC8vLyBBIHNtYWxsIGNvdW50IGluIHRoZSBhY2NlbnQgY29sb3VyLCBkcmF3biBpbiBwbGFjZSBvZiB0aGUgZ2x5cGggKCM3MykuDQogICAgcHViIGJhZGdlOiBPcHRpb248U3RyaW5nPiwNCn0NCg0KLy8vIE9uZSB0YWIgb2YgdGhlIGV4cGFuZGVkIGlzbGFuZC4gQm9vbCByZXR1cm5zIG1lYW4gIm5lZWRzIHJlZHJhdyIuDQpwdWIgdHJhaXQgUGFuZWwgew0KICAgIGZuIGlkKCZzZWxmKSAtPiBQYW5lbElkOw0KICAgIGZuIG9uX29wZW4oJm11dCBzZWxmLCBjdHg6ICZtdXQgQ3R4KTsNCiAgICBmbiBvbl9jbG9zZSgmbXV0IHNlbGYsIGN0eDogJm11dCBDdHgpOw0KICAgIGZuIGRyYXcoJm11dCBzZWxmLCBwOiAmbXV0IFBhaW50ZXIsIGFyZWE6IFJlY3RGLCBoaXRzOiAmbXV0IFZlYzxIaXRSZWdpb24+KTsNCiAgICBmbiBvbl9hY3Rpb24oJm11dCBzZWxmLCBhOiAmQWN0aW9uLCBjdHg6ICZtdXQgQ3R4KSAtPiBib29sOw0KICAgIGZuIG9uX2V2ZW50KCZtdXQgc2VsZiwgZTogJkFwcEV2ZW50LCBjdHg6ICZtdXQgQ3R4KSAtPiBib29sOw0KICAgIGZuIHN0cmlwX2luZGljYXRvcigmc2VsZikgLT4gT3B0aW9uPFN0cmlwSW5kaWNhdG9yPiB7DQogICAgICAgIE5vbmUNCiAgICB9DQogICAgLy8vIEhvdyBvZnRlbiB0aGUgb3BlbiBwYW5lbCBuZWVkcyByZWRyYXdpbmcgKGUuZy4gYSBtb3Zpbmcgc2VlayB3YXZlKTsNCiAgICAvLy8gYE5vbmVgIHdoZW4gaXQgb25seSBjaGFuZ2VzIG9uIGV2ZW50cy4NCiAgICBmbiB0aWNrX21zKCZzZWxmKSAtPiBPcHRpb248dTMyPiB7DQogICAgICAgIE5vbmUNCiAgICB9DQogICAgLy8vIFdoaWxlIHRoZSBjbG9zZWQgaXNsYW5kIHNob3dzIHRoaXMgcGFuZWwncyBseXJpY3M6IGhvdyBsb25nIChtcykNCiAgICAvLy8gdW50aWwgdGhlIGxpbmUgc2hvd24gdGhlcmUgY2hhbmdlcy4gYE5vbmVgIHdoZW4gdGhlcmUgaXMgbm8gdGltZWQNCiAgICAvLy8gbGluZSB0byB3YWl0IGZvci4NCiAgICBmbiBseXJpY19kdWVfbXMoJnNlbGYpIC0+IE9wdGlvbjx1MzI+IHsNCiAgICAgICAgTm9uZQ0KICAgIH0NCiAgICAvLy8gQSB0eXBlZCBjaGFyYWN0ZXIgd2hpbGUgdGhlIHBhbmVsIGhhcyBrZXlib2FyZCBmb2N1cy4NCiAgICBmbiBvbl9jaGFyKCZtdXQgc2VsZiwgX2M6IGNoYXIsIF9jdHg6ICZtdXQgQ3R4KSAtPiBib29sIHsNCiAgICAgICAgZmFsc2UNCiAgICB9DQogICAgLy8vIEEga2V5IHRoYXQgdHlwZXMgbm90aGluZyAoYXJyb3dzKSB3aGlsZSB0aGUgcGFuZWwgaGFzIHRoZSBrZXlib2FyZC4NCiAgICBmbiBvbl9rZXkoJm11dCBzZWxmLCBfa2V5OiBWSVJUVUFMX0tFWSwgX2N0eDogJm11dCBDdHgpIC0+IGJvb2wgew0KICAgICAgICBmYWxzZQ0KICAgIH0NCiAgICAvLy8gVGhlIG1vdXNlIGJ1dHRvbiB3ZW50IGRvd24gYXQgYSBwb2ludCBvZiB0aGUgaXNsYW5kOyB0cnVlOiB0aGUgcGFuZWwNCiAgICAvLy8gd2FudHMgdG8ga25vdyB3aGVyZSBpdCBnb2VzIChgb25fcHJlc3NfbW92ZWApIHVudGlsIGl0IGlzIHVwLg0KICAgIGZuIG9uX3ByZXNzKCZtdXQgc2VsZiwgX3g6IGYzMiwgX3k6IGYzMiwgX2N0eDogJm11dCBDdHgpIC0+IGJvb2wgew0KICAgICAgICBmYWxzZQ0KICAgIH0NCiAgICBmbiBvbl9wcmVzc19tb3ZlKCZtdXQgc2VsZiwgX3g6IGYzMiwgX3k6IGYzMikge30NCiAgICAvLy8gVGhlIHByZXNzIGBvbl9wcmVzc2AgdG9vayBpcyBvdmVyOiBsZXQgZ28gKGBsZXRfZ29gKSwgb3IgbG9zdCB0bw0KICAgIC8vLyBhbm90aGVyIHdpbmRvdy4gVHJ1ZTogZHJhdyBhZ2Fpbi4NCiAgICBmbiBvbl9wcmVzc19lbmQoJm11dCBzZWxmLCBfbGV0X2dvOiBib29sLCBfY3R4OiAmbXV0IEN0eCkgLT4gYm9vbCB7DQogICAgICAgIGZhbHNlDQogICAgfQ0KICAgIC8vLyBXaGVyZSB0aGUgcG9pbnRlciBpcyAoYmVmb3JlIGEgd2hlZWwgdHVybikuDQogICAgZm4gb25faG92ZXIoJm11dCBzZWxmLCBfeDogZjMyLCBfeTogZjMyKSB7fQ0KICAgIC8vLyBJbiB1c2UgdGhvdWdoIHRoZSBwb2ludGVyIGlzIGVsc2V3aGVyZTogdGhlIGlzbGFuZCBzdGF5cyBvcGVuLg0KICAgIGZuIGhvbGRzX29wZW4oJnNlbGYpIC0+IGJvb2wgew0KICAgICAgICBmYWxzZQ0KICAgIH0NCiAgICAvLy8gVGhlIHdoZWVsIHNjcm9sbHMgc21vb3RobHkgaGVyZSAoYSBsaXN0IG9yIHN0cmlwIHdpdGggYSBwaXhlbCBvZmZzZXQNCiAgICAvLy8gdGhhdCBgb25fd2hlZWxgIG1heSBiZSBnaXZlbiBpbiBzbWFsbCBzdGVwcykuIFN1Y2ggYSBwYW5lbCBhbHNvDQogICAgLy8vIHJlcG9ydHMgaXRzIGV4dGVudCB3aGlsZSBkcmF3aW5nIChgdWk6OnNjcm9sbDo6cmVwb3J0YCkgYW5kIHRha2VzDQogICAgLy8vIGBzZXRfc2Nyb2xsYCBmcm9tIHRoZSBzY3JvbGxiYXIuDQogICAgZm4gc21vb3RoX3doZWVsKCZzZWxmKSAtPiBib29sIHsNCiAgICAgICAgZmFsc2UNCiAgICB9DQogICAgLy8vIFRoZSBzY3JvbGxiYXIgd2FzIGRyYWdnZWQ6IHRoZSBvZmZzZXQgaXQgYXNrcyBmb3IuDQogICAgZm4gc2V0X3Njcm9sbCgmbXV0IHNlbGYsIF9vZmZzZXQ6IGYzMikge30NCiAgICAvLy8gTW91c2Ugd2hlZWwgb3ZlciB0aGUgb3BlbiBwYW5lbCAoMTIwIHBlciBub3RjaCwgcG9zaXRpdmUgPSBhd2F5KS4NCiAgICBmbiBvbl93aGVlbCgmbXV0IHNlbGYsIF9kZWx0YTogaTMyKSAtPiBib29sIHsNCiAgICAgICAgZmFsc2UNCiAgICB9DQogICAgLy8vIFRoZSBpc2xhbmQgd2FzIHNob3duIG9yIGhpZGRlbiAoZnVsbHNjcmVlbiBhcHAsIHBhdXNlZCkuDQogICAgZm4gb25fdmlzaWJpbGl0eSgmbXV0IHNlbGYsIF92aXNpYmxlOiBib29sKSB7fQ0KICAgIC8vLyBQb3B1cHMgdGhlIHBhbmVsIHdhbnRzIHNob3duIChuZXcgbm90aWZpY2F0aW9ucykuDQogICAgZm4gdGFrZV9wb3B1cHMoJm11dCBzZWxmKSAtPiBWZWM8Y3JhdGU6OnBvcHVwczo6UG9wdXBLaW5kPiB7DQogICAgICAgIFZlYzo6bmV3KCkNCiAgICB9DQogICAgLy8vIEEgY291bnRkb3duIHRvIHNob3cgb24gdGhlIGNsb3NlZCBpc2xhbmQgd2hpbGUgbm90aGluZyBwbGF5cy4NCiAgICBmbiBjb3VudGRvd24oJnNlbGYpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICAgICAgTm9uZQ0KICAgIH0NCiAgICAvLy8gU29tZXRoaW5nIGxpdmUgdG8gc2hvdyBvbiB0aGUgY2xvc2VkIGlzbGFuZCAobXVzaWMgcGxheWluZykuDQogICAgZm4gbGl2ZSgmc2VsZikgLT4gT3B0aW9uPExpdmU+IHsNCiAgICAgICAgTm9uZQ0KICAgIH0NCn0NCg0KLy8vIFdoYXQgdGhlIGNsb3NlZCBpc2xhbmQgc2hvd3MgZm9yIGEgbGl2ZSBhY3Rpdml0eS4NCnB1YiBzdHJ1Y3QgTGl2ZSB7DQogICAgcHViIGFydDogT3B0aW9uPHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6RGlyZWN0MkQ6OklEMkQxQml0bWFwMT4sDQogICAgcHViIGNvbG9yOiBjcmF0ZTo6Y29uZmlnOjpSZ2JhLA0KICAgIHB1YiBwbGF5aW5nOiBib29sLA0KICAgIC8vLyBUaGUgc29uZyBhbmQgd2hvIHNpbmdzIGl0LCBmb3IgdGhlIHdpZGVyIGNsb3NlZCBpc2xhbmQuDQogICAgcHViIHRpdGxlOiBTdHJpbmcsDQogICAgcHViIGFydGlzdDogU3RyaW5nLA0KICAgIC8vLyBUaGUgbGluZSBiZWluZyBzdW5nLCB3aGVuIGx5cmljcyBhcmUgb24gYW5kIGtub3duOiB0aGUgY2xvc2VkIGlzbGFuZA0KICAgIC8vLyBzaG93cyBpdCBpbiBwbGFjZSBvZiB0aGUgYXJ0aXN0Lg0KICAgIHB1YiBseXJpYzogT3B0aW9uPFN0cmluZz4sDQogICAgLy8vIEx5cmljcyBmb3IgdGhpcyB0cmFjayBhcmUga25vd24sIHNvIHRoZSBsaW5lIGFib3ZlIHdpbGwgbW92ZSBvbi4NCiAgICBwdWIgaGFzX2x5cmljczogYm9vbCwNCn0NCg0KI1tjZmcodGVzdCldDQptb2QgdGVzdHMgew0KICAgIHVzZSBzdXBlcjo6KjsNCg0KICAgICNbdGVzdF0NCiAgICBmbiBwYW5lbF9vcmRlcl9rZWVwc19jb25maWdfb3JkZXJfZHJvcHNfdW5rbm93bl9hbmRfZHVwZXMoKSB7DQogICAgICAgIGxldCBuYW1lcyA9IFsiY2xpcGJvYXJkIiwgImJvZ3VzIiwgIm11c2ljIiwgImNsaXBib2FyZCJdLm1hcChTdHJpbmc6OmZyb20pOw0KICAgICAgICBhc3NlcnRfZXEhKHBhbmVsX29yZGVyKCZuYW1lcyksIFtQYW5lbElkOjpDbGlwYm9hcmQsIFBhbmVsSWQ6Ok11c2ljXSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHJlb3JkZXJpbmdfbGVhdmVzX3RhYnNfbm90X3Nob3duX2luX3BsYWNlKCkgew0KICAgICAgICBsZXQgbmFtZXMgPSBbIm11c2ljIiwgImNvbnRyb2xzIiwgIm5vdGVzIl0ubWFwKFN0cmluZzo6ZnJvbSk7DQogICAgICAgIGFzc2VydF9lcSEocmVvcmRlcmVkKCZuYW1lcywgJltQYW5lbElkOjpOb3RlcywgUGFuZWxJZDo6TXVzaWNdKSwgWyJub3RlcyIsICJjb250cm9scyIsICJtdXNpYyJdKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gY29uZmlnX25hbWVzX3JvdW5kX3RyaXAoKSB7DQogICAgICAgIGxldCBuYW1lcyA9IGNyYXRlOjpjb25maWc6OkNvbmZpZzo6ZGVmYXVsdCgpLnBhbmVsczsNCiAgICAgICAgbGV0IG9yZGVyID0gcGFuZWxfb3JkZXIoJm5hbWVzKTsNCiAgICAgICAgYXNzZXJ0X2VxIShvcmRlci5sZW4oKSwgbmFtZXMubGVuKCkpOw0KICAgICAgICBhc3NlcnRfZXEhKG9yZGVyLml0ZXIoKS5tYXAofGlkfCBpZC5jb25maWdfbmFtZSgpKS5jb2xsZWN0Ojo8VmVjPF8+PigpLCBuYW1lcyk7DQogICAgICAgIGFzc2VydF9lcSEoUGFuZWxJZDo6ZnJvbV9jb25maWdfbmFtZSgiTVVTSUMiKSwgU29tZShQYW5lbElkOjpNdXNpYykpOw0KICAgIH0NCn0=
+//! Panels shown in the expanded island, and their order from config.
+
+use windows::Win32::Foundation::HWND;
+use windows::Win32::UI::Input::KeyboardAndMouse::VIRTUAL_KEY;
+
+use crate::config::{Config, Rgba};
+use crate::events::{AppEvent, EventSender};
+use crate::layout::RectF;
+use crate::render::device::RenderDevice;
+use crate::ui::hit::{Action, HitRegion};
+use crate::ui::painter::Painter;
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Hash)]
+pub enum PanelId {
+    Music,
+    Ai,
+    Calendar,
+    Todo,
+    Notes,
+    Widgets,
+    Wallpapers,
+    Search,
+    Tools,
+    Shelf,
+    TaskMgr,
+    ScreenTime,
+    Clipboard,
+    Notifications,
+    Controls,
+}
+
+impl PanelId {
+    pub fn config_name(self) -> &'static str {
+        match self {
+            PanelId::Music => "music",
+            PanelId::Ai => "ai",
+            PanelId::Calendar => "calendar",
+            PanelId::Todo => "todo",
+            PanelId::Notes => "notes",
+            PanelId::Widgets => "widgets",
+            PanelId::Wallpapers => "wallpapers",
+            PanelId::Search => "search",
+            PanelId::Tools => "tools",
+            PanelId::Shelf => "shelf",
+            PanelId::TaskMgr => "taskmgr",
+            PanelId::ScreenTime => "screentime",
+            PanelId::Clipboard => "clipboard",
+            PanelId::Notifications => "notifications",
+            PanelId::Controls => "controls",
+        }
+    }
+
+    pub fn from_config_name(s: &str) -> Option<PanelId> {
+        match s.to_ascii_lowercase().as_str() {
+            "music" => Some(PanelId::Music),
+            "ai" => Some(PanelId::Ai),
+            "calendar" => Some(PanelId::Calendar),
+            "todo" => Some(PanelId::Todo),
+            "notes" => Some(PanelId::Notes),
+            "widgets" => Some(PanelId::Widgets),
+            "wallpapers" => Some(PanelId::Wallpapers),
+            "search" => Some(PanelId::Search),
+            "tools" => Some(PanelId::Tools),
+            "shelf" => Some(PanelId::Shelf),
+            "taskmgr" => Some(PanelId::TaskMgr),
+            "screentime" => Some(PanelId::ScreenTime),
+            "clipboard" => Some(PanelId::Clipboard),
+            "notifications" => Some(PanelId::Notifications),
+            "controls" => Some(PanelId::Controls),
+            _ => None,
+        }
+    }
+
+    /// The tab's name, in English: translate it with `tr` where it is shown.
+    pub fn title(self) -> &'static str {
+        match self {
+            PanelId::Music => k!("Music"),
+            PanelId::Ai => k!("AI"),
+            PanelId::Calendar => k!("Calendar"),
+            PanelId::Todo => k!("Todo"),
+            PanelId::Notes => k!("Notes"),
+            PanelId::Widgets => k!("Widgets"),
+            PanelId::Wallpapers => k!("Wallpapers"),
+            PanelId::Search => k!("Search"),
+            PanelId::Tools => k!("Tools"),
+            PanelId::Shelf => k!("File shelf"),
+            PanelId::TaskMgr => k!("Task Manager"),
+            PanelId::ScreenTime => k!("Screen time"),
+            PanelId::Clipboard => k!("Clipboard"),
+            PanelId::Notifications => k!("Notifications"),
+            PanelId::Controls => k!("Quick Controls"),
+        }
+    }
+
+    /// Segoe Fluent Icons glyph for the tab.
+    pub fn glyph(self) -> char {
+        match self {
+            PanelId::Music => '\u{E8D6}',
+            PanelId::Ai => '\u{E99A}',
+            PanelId::Calendar => '\u{E787}',
+            PanelId::Todo => '\u{E73A}',
+            PanelId::Notes => '\u{E70B}',
+            PanelId::Widgets => '\u{ECA5}',
+            PanelId::Wallpapers => '\u{E91B}',
+            PanelId::Search => '\u{E721}',
+            PanelId::Tools => '\u{E90F}',
+            PanelId::Shelf => '\u{E7B8}',
+            PanelId::TaskMgr => '\u{E9D9}',
+            PanelId::ScreenTime => '\u{E823}',
+            PanelId::Clipboard => '\u{E77F}',
+            PanelId::Notifications => '\u{EA8F}',
+            PanelId::Controls => '\u{E713}',
+        }
+    }
+}
+
+/// Panels in config order; unknown names and duplicates are dropped.
+pub fn panel_order(names: &[String]) -> Vec<PanelId> {
+    let mut out = Vec::new();
+    for id in names.iter().filter_map(|n| PanelId::from_config_name(n)) {
+        if !out.contains(&id) {
+            out.push(id);
+        }
+    }
+    out
+}
+
+/// `names` with the tabs in `shown` put in that order; the others (hidden on
+/// this PC, unknown) stay where they are.
+pub fn reordered(names: &[String], shown: &[PanelId]) -> Vec<String> {
+    let mut next = shown.iter().map(|id| id.config_name().to_string());
+    let mut out = Vec::new();
+    for name in names {
+        match PanelId::from_config_name(name) {
+            Some(id) if shown.contains(&id) => out.extend(next.next()),
+            _ => out.push(name.clone()),
+        }
+    }
+    out.extend(next);
+    out
+}
+
+/// What a panel may use while handling input or events.
+pub struct Ctx<'a> {
+    pub cfg: &'a Config,
+    pub tx: &'a EventSender,
+    pub hwnd: HWND,
+    pub dev: &'a RenderDevice,
+}
+
+/// A small live indicator shown on the collapsed strip (music playing, unread dot).
+#[derive(Clone, Debug, PartialEq)]
+pub struct StripIndicator {
+    pub glyph: char,
+    pub color: Rgba,
+    /// A small count in the accent colour, drawn in place of the glyph (#73).
+    pub badge: Option<String>,
+}
+
+/// One tab of the expanded island. Bool returns mean "needs redraw".
+pub trait Panel {
+    fn id(&self) -> PanelId;
+    fn on_open(&mut self, ctx: &mut Ctx);
+    fn on_close(&mut self, ctx: &mut Ctx);
+    fn draw(&mut self, p: &mut Painter, area: RectF, hits: &mut Vec<HitRegion>);
+    fn on_action(&mut self, a: &Action, ctx: &mut Ctx) -> bool;
+    fn on_event(&mut self, e: &AppEvent, ctx: &mut Ctx) -> bool;
+    fn strip_indicator(&self) -> Option<StripIndicator> {
+        None
+    }
+    /// How often the open panel needs redrawing (e.g. a moving seek wave);
+    /// `None` when it only changes on events.
+    fn tick_ms(&self) -> Option<u32> {
+        None
+    }
+    /// While the closed island shows this panel's lyrics: how long (ms)
+    /// until the line shown there changes. `None` when there is no timed
+    /// line to wait for.
+    fn lyric_due_ms(&self) -> Option<u32> {
+        None
+    }
+    /// A typed character while the panel has keyboard focus.
+    fn on_char(&mut self, _c: char, _ctx: &mut Ctx) -> bool {
+        false
+    }
+    /// A key that types nothing (arrows) while the panel has the keyboard.
+    fn on_key(&mut self, _key: VIRTUAL_KEY, _ctx: &mut Ctx) -> bool {
+        false
+    }
+    /// The mouse button went down at a point of the island; true: the panel
+    /// wants to know where it goes (`on_press_move`) until it is up.
+    fn on_press(&mut self, _x: f32, _y: f32, _ctx: &mut Ctx) -> bool {
+        false
+    }
+    fn on_press_move(&mut self, _x: f32, _y: f32) {}
+    /// The press `on_press` took is over: let go (`let_go`), or lost to
+    /// another window. True: draw again.
+    fn on_press_end(&mut self, _let_go: bool, _ctx: &mut Ctx) -> bool {
+        false
+    }
+    /// Where the pointer is (before a wheel turn).
+    fn on_hover(&mut self, _x: f32, _y: f32) {}
+    /// In use though the pointer is elsewhere: the island stays open.
+    fn holds_open(&self) -> bool {
+        false
+    }
+    /// The wheel scrolls smoothly here (a list or strip with a pixel offset
+    /// that `on_wheel` may be given in small steps). Such a panel also
+    /// reports its extent while drawing (`ui::scroll::report`) and takes
+    /// `set_scroll` from the scrollbar.
+    fn smooth_wheel(&self) -> bool {
+        false
+    }
+    /// The scrollbar was dragged: the offset it asks for.
+    fn set_scroll(&mut self, _offset: f32) {}
+    /// Mouse wheel over the open panel (120 per notch, positive = away).
+    fn on_wheel(&mut self, _delta: i32) -> bool {
+        false
+    }
+    /// The island was shown or hidden (fullscreen app, paused).
+    fn on_visibility(&mut self, _visible: bool) {}
+    /// Popups the panel wants shown (new notifications).
+    fn take_popups(&mut self) -> Vec<crate::popups::PopupKind> {
+        Vec::new()
+    }
+    /// A countdown to show on the closed island while nothing plays.
+    fn countdown(&self) -> Option<String> {
+        None
+    }
+    /// Something live to show on the closed island (music playing).
+    fn live(&self) -> Option<Live> {
+        None
+    }
+}
+
+/// What the closed island shows for a live activity.
+pub struct Live {
+    pub art: Option<windows::Win32::Graphics::Direct2D::ID2D1Bitmap1>,
+    pub color: crate::config::Rgba,
+    pub playing: bool,
+    /// The song and who sings it, for the wider closed island.
+    pub title: String,
+    pub artist: String,
+    /// The line being sung, when lyrics are on and known: the closed island
+    /// shows it in place of the artist.
+    pub lyric: Option<String>,
+    /// Lyrics for this track are known, so the line above will move on.
+    pub has_lyrics: bool,
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn panel_order_keeps_config_order_drops_unknown_and_dupes() {
+        let names = ["clipboard", "bogus", "music", "clipboard"].map(String::from);
+        assert_eq!(panel_order(&names), [PanelId::Clipboard, PanelId::Music]);
+    }
+
+    #[test]
+    fn reordering_leaves_tabs_not_shown_in_place() {
+        let names = ["music", "controls", "notes"].map(String::from);
+        assert_eq!(reordered(&names, &[PanelId::Notes, PanelId::Music]), ["notes", "controls", "music"]);
+    }
+
+    #[test]
+    fn config_names_round_trip() {
+        let names = crate::config::Config::default().panels;
+        let order = panel_order(&names);
+        assert_eq!(order.len(), names.len());
+        assert_eq!(order.iter().map(|id| id.config_name()).collect::<Vec<_>>(), names);
+        assert_eq!(PanelId::from_config_name("MUSIC"), Some(PanelId::Music));
+    }
+}

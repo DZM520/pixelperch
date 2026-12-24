@@ -1,1 +1,224 @@
-Ly8hIERyYWdnaW5nIGFwcCBidXR0b25zLCBhbmQgdHJheSBpY29ucywgYWxvbmcgdGhlIGRvY2sgdG8gcHV0IHRoZW0gaW4KLy8hIGFub3RoZXIgb3JkZXIuIFRoZSBvdGhlcnMgbWFrZSB3YXkgYXMgdGhlIHBvaW50ZXIgcGFzc2VzIHRoZW0uIFBpbm5lZAovLyEgYXBwcyBhbmQgdHJheSBpY29ucyBrZWVwIHRoZWlyIG5ldyBvcmRlciBmb3IgZ29vZDsgdGhlIHJlc3QsIHVudGlsIHRoZXkKLy8hIGNsb3NlLgoKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6SW5wdXQ6OktleWJvYXJkQW5kTW91c2U6OntSZWxlYXNlQ2FwdHVyZSwgU2V0Q2FwdHVyZX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OntHZXRTeXN0ZW1NZXRyaWNzLCBTTV9DWERSQUd9OwoKdXNlIHN1cGVyOjpIb3N0Owp1c2Ugc3VwZXI6OmJhcjo6QmFySGl0Owp1c2Ugc3VwZXI6OnRyYXk6Om9yZGVyX2tleTsKdXNlIGNyYXRlOjpsYXlvdXQ6OlJlY3RGOwoKLy8vIEEgYnV0dG9uIGhlbGQgZG93biwgYW5kIGRyYWdnZWQgb25jZSB0aGUgcG9pbnRlciBoYXMgbW92ZWQgZW5vdWdoLgpwdWIoc3VwZXIpIHN0cnVjdCBQcmVzcyB7CiAgICAvLy8gVGhlIGRvY2sgKGluZGV4KSwgdGhlIGFwcCdzIGdyb3VwIGtleSwgYW5kIHdoZXJlIGl0IHdhcyBwcmVzc2VkIChweCkuCiAgICBiYXI6IHVzaXplLAogICAga2V5OiBTdHJpbmcsCiAgICBhdDogKGkzMiwgaTMyKSwKICAgIGRyYWdnaW5nOiBib29sLAogICAgLy8vIEEgdHJheSBpY29uLCBga2V5YCBpdHMgb3JkZXIga2V5LgogICAgdHJheTogYm9vbCwKfQoKLy8vIFRoZSBidXR0b24gYSBwb2ludGVyIGF0IGBwb3NgIChhbG9uZyB0aGUgZG9jaykgaXMgb24sIHRoZSBlbmRzIHJlYWNoaW5nCi8vLyB0byBpbmZpbml0eS4KcHViIGZuIHNsb3RfYXQoY2VsbHM6ICZbUmVjdEZdLCBwb3M6IGYzMiwgdmVydGljYWw6IGJvb2wpIC0+IE9wdGlvbjx1c2l6ZT4gewogICAgbGV0IGVuZCA9IHxyOiAmUmVjdEZ8IGlmIHZlcnRpY2FsIHsgci55ICsgci5oIH0gZWxzZSB7IHIueCArIHIudyB9OwogICAgbGV0IGxhc3QgPSBjZWxscy5sZW4oKS5jaGVja2VkX3N1YigxKT87CiAgICBTb21lKGNlbGxzLml0ZXIoKS5wb3NpdGlvbih8cnwgcG9zIDwgZW5kKHIpKS51bndyYXBfb3IobGFzdCkpCn0KCi8vLyBUaGUgdHJheSBvcmRlciBhZnRlciBpY29uIGBmcm9tYCBpcyBkcmFnZ2VkIHRvIGB0b2AsIG9uIHRoZSBkb2NrIG9yIChgaW5fbW9yZWApCi8vLyBpbiB0aGUgIl4iIGZseW91dDogdGhlIGRvY2sncyBpY29ucywgdGhlbiB0aGUgZmx5b3V0J3MsIHRoZW4gdGhvc2Ugb2YgYXBwcwovLy8gbm90IHJ1bm5pbmcgbm93LCBhcyBgYmVmb3JlYCBoYWQgdGhlbS4KcHViIGZuIHRyYXlfb3JkZXJfYWZ0ZXIoZG9jazogJltTdHJpbmddLCBtb3JlOiAmW1N0cmluZ10sIGJlZm9yZTogJltTdHJpbmddLCBpbl9tb3JlOiBib29sLCBmcm9tOiB1c2l6ZSwgdG86IHVzaXplKSAtPiBWZWM8U3RyaW5nPiB7CiAgICBsZXQgKGRvY2ssIG1vcmUpID0gaWYgaW5fbW9yZSB7IChkb2NrLnRvX3ZlYygpLCBtb3ZlZChtb3JlLCBmcm9tLCB0bykpIH0gZWxzZSB7IChtb3ZlZChkb2NrLCBmcm9tLCB0byksIG1vcmUudG9fdmVjKCkpIH07CiAgICBsZXQgbXV0IGFsbCA9IFtkb2NrLCBtb3JlXS5jb25jYXQoKTsKICAgIGxldCBhd2F5OiBWZWM8U3RyaW5nPiA9IGJlZm9yZS5pdGVyKCkuZmlsdGVyKHxrfCAhYWxsLmNvbnRhaW5zKGspKS5jbG9uZWQoKS5jb2xsZWN0KCk7CiAgICBhbGwuZXh0ZW5kKGF3YXkpOwogICAgYWxsCn0KCi8vLyBBIHByZXNzIG9uIGFuIGljb24gaW4gdGhlICJeIiBmbHlvdXQ6IHdoaWNoLCB3aGVyZSAocHgpLCBhbmQgd2hldGhlciBpdAovLy8gaXMgYmVpbmcgZHJhZ2dlZC4KI1tkZXJpdmUoQ2xvbmUsIENvcHkpXQpwdWIoc3VwZXIpIHN0cnVjdCBGbHlvdXRQcmVzcyB7CiAgICBpY29uOiB1c2l6ZSwKICAgIGF0OiAoaTMyLCBpMzIpLAogICAgZHJhZ2dpbmc6IGJvb2wsCn0KCi8vLyBgbGlzdGAgd2l0aCB0aGUgaXRlbSBhdCBgZnJvbWAgbW92ZWQgdG8gYHRvYC4KcHViIGZuIG1vdmVkPFQ6IENsb25lPihsaXN0OiAmW1RdLCBmcm9tOiB1c2l6ZSwgdG86IHVzaXplKSAtPiBWZWM8VD4gewogICAgbGV0IG11dCB2ID0gbGlzdC50b192ZWMoKTsKICAgIGlmIGZyb20gPCB2LmxlbigpICYmIHRvIDwgdi5sZW4oKSB7CiAgICAgICAgbGV0IGl0ZW0gPSB2LnJlbW92ZShmcm9tKTsKICAgICAgICB2Lmluc2VydCh0bywgaXRlbSk7CiAgICB9CiAgICB2Cn0KCmltcGwgSG9zdCB7CiAgICAvLy8gVGhlIGJ1dHRvbiB3ZW50IGRvd24gb24gdGhlICJeIiBmbHlvdXQncyBpY29uIGBpY29uYCwgYXQgYGF0YCAocHgpLgogICAgcHViKHN1cGVyKSBmbiBmbHlvdXRfcHJlc3MoJm11dCBzZWxmLCBpY29uOiBPcHRpb248dXNpemU+LCBhdDogKGkzMiwgaTMyKSkgewogICAgICAgIHNlbGYuZmx5b3V0X3ByZXNzID0gaWNvbi5tYXAofGljb258IEZseW91dFByZXNzIHsgaWNvbiwgYXQsIGRyYWdnaW5nOiBmYWxzZSB9KTsKICAgIH0KCiAgICAvLy8gVGhlIHBvaW50ZXIgbW92ZWQgaW4gdGhlICJeIiBmbHlvdXQgd2l0aCB0aGUgYnV0dG9uIGRvd24sIG92ZXIgaWNvbgogICAgLy8vIGBvdmVyYDsgd2hldGhlciBhIGRyYWcgaXMgb24uCiAgICBwdWIoc3VwZXIpIGZuIGZseW91dF9kcmFnKCZtdXQgc2VsZiwgaHduZDogd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OkhXTkQsIGF0OiAoaTMyLCBpMzIpLCBvdmVyOiBPcHRpb248dXNpemU+KSAtPiBib29sIHsKICAgICAgICBsZXQgZmFyID0gdW5zYWZlIHsgR2V0U3lzdGVtTWV0cmljcyhTTV9DWERSQUcpIH0ubWF4KDQpICogMjsKICAgICAgICBsZXQgU29tZShtdXQgcCkgPSBzZWxmLmZseW91dF9wcmVzcyBlbHNlIHsgcmV0dXJuIGZhbHNlIH07CiAgICAgICAgaWYgIXAuZHJhZ2dpbmcgewogICAgICAgICAgICBpZiAoYXQuMCAtIHAuYXQuMCkuYWJzKCkubWF4KChhdC4xIC0gcC5hdC4xKS5hYnMoKSkgPCBmYXIgewogICAgICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHAuZHJhZ2dpbmcgPSB0cnVlOwogICAgICAgICAgICB1bnNhZmUgewogICAgICAgICAgICAgICAgU2V0Q2FwdHVyZShod25kKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBzZWxmLnRpcC5oaWRlKCk7CiAgICAgICAgfQogICAgICAgIGlmIGxldCBTb21lKHRvKSA9IG92ZXIuZmlsdGVyKHx0b3wgKnRvICE9IHAuaWNvbikgewogICAgICAgICAgICBzZWxmLm1vdmVfdHJheV9pY29uKHRydWUsIHAuaWNvbiwgdG8pOwogICAgICAgICAgICBwLmljb24gPSB0bzsKICAgICAgICB9CiAgICAgICAgc2VsZi5mbHlvdXRfcHJlc3MgPSBTb21lKHApOwogICAgICAgIHRydWUKICAgIH0KCiAgICAvLy8gVGhlIGJ1dHRvbiBjYW1lIHVwIGluIHRoZSAiXiIgZmx5b3V0OyB3aGV0aGVyIGl0IGVuZHMgYSBkcmFnIChhbmQgc28KICAgIC8vLyBpc24ndCBhIGNsaWNrKS4KICAgIHB1YihzdXBlcikgZm4gZmx5b3V0X3JlbGVhc2UoJm11dCBzZWxmKSAtPiBib29sIHsKICAgICAgICBsZXQgU29tZShfKSA9IHNlbGYuZmx5b3V0X3ByZXNzLnRha2UoKS5maWx0ZXIofHB8IHAuZHJhZ2dpbmcpIGVsc2UgeyByZXR1cm4gZmFsc2UgfTsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgXyA9IFJlbGVhc2VDYXB0dXJlKCk7CiAgICAgICAgfQogICAgICAgIHNlbGYuc2F2ZV90cmF5X29yZGVyKCk7CiAgICAgICAgdHJ1ZQogICAgfQoKICAgIHB1YihzdXBlcikgZm4gc2F2ZV90cmF5X29yZGVyKCZzZWxmKSB7CiAgICAgICAgc2VsZi5zYXZlKCJ0cmF5X29yZGVyIiwgJmNyYXRlOjpzZXR0aW5nczo6ZWRpdDo6dG9tbF9hcnJheSgmc2VsZi5jZmcudHJheV9vcmRlcikpOwogICAgfQoKICAgIHB1YihzdXBlcikgZm4gb25fcHJlc3MoJm11dCBzZWxmLCBpOiB1c2l6ZSwgeDogaTMyLCB5OiBpMzIpIHsKICAgICAgICBzZWxmLnByZXNzID0gbWF0Y2ggc2VsZi5iYXJzW2ldLmhpdCh4LCB5KSB7CiAgICAgICAgICAgIFNvbWUoQmFySGl0OjpUYXNrKGcpKSA9PiBzZWxmLmJhcl9ncm91cHMoaSkuZ2V0KGcpLm1hcCh8Z3wgUHJlc3MgeyBiYXI6IGksIGtleTogZy5rZXkuY2xvbmUoKSwgYXQ6ICh4LCB5KSwgZHJhZ2dpbmc6IGZhbHNlLCB0cmF5OiBmYWxzZSB9KSwKICAgICAgICAgICAgU29tZShCYXJIaXQ6OlRyYXkoaykpID0+IHNlbGYudHJheV92aWV3LnNob3duLmdldChrKS5tYXAofGljfCBQcmVzcyB7IGJhcjogaSwga2V5OiBvcmRlcl9rZXkoaWMpLCBhdDogKHgsIHkpLCBkcmFnZ2luZzogZmFsc2UsIHRyYXk6IHRydWUgfSksCiAgICAgICAgICAgIF8gPT4gTm9uZSwKICAgICAgICB9OwogICAgfQoKICAgIC8vLyBUaGUgcG9pbnRlciBtb3ZlZCB3aXRoIHRoZSBidXR0b24gZG93bjsgd2hldGhlciBhIGRyYWcgaXMgb24uCiAgICBwdWIoc3VwZXIpIGZuIG9uX2RyYWcoJm11dCBzZWxmLCBpOiB1c2l6ZSwgeDogaTMyLCB5OiBpMzIpIC0+IGJvb2wgewogICAgICAgIGxldCBmYXIgPSB1bnNhZmUgeyBHZXRTeXN0ZW1NZXRyaWNzKFNNX0NYRFJBRykgfS5tYXgoNCkgKiAyOwogICAgICAgIGxldCBTb21lKHApID0gc2VsZi5wcmVzcy5hc19tdXQoKS5maWx0ZXIofHB8IHAuYmFyID09IGkpIGVsc2UgeyByZXR1cm4gZmFsc2UgfTsKICAgICAgICBpZiAhcC5kcmFnZ2luZyB7CiAgICAgICAgICAgIGlmICh4IC0gcC5hdC4wKS5hYnMoKS5tYXgoKHkgLSBwLmF0LjEpLmFicygpKSA8IGZhciB7CiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcC5kcmFnZ2luZyA9IHRydWU7CiAgICAgICAgICAgIGxldCBod25kID0gc2VsZi5iYXJzW2ldLmh3bmQ7CiAgICAgICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgICAgICBTZXRDYXB0dXJlKGh3bmQpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHNlbGYudGlwLmhpZGUoKTsKICAgICAgICAgICAgc2VsZi5jbG9zZV9wZWVrKCk7CiAgICAgICAgfQogICAgICAgIHNlbGYuZHJhZ190byhpLCB4LCB5KTsKICAgICAgICB0cnVlCiAgICB9CgogICAgZm4gZHJhZ190bygmbXV0IHNlbGYsIGk6IHVzaXplLCB4OiBpMzIsIHk6IGkzMikgewogICAgICAgIGxldCBTb21lKChrZXksIHRyYXkpKSA9IHNlbGYucHJlc3MuYXNfcmVmKCkubWFwKHxwfCAocC5rZXkuY2xvbmUoKSwgcC50cmF5KSkgZWxzZSB7IHJldHVybiB9OwogICAgICAgIGxldCB2ZXJ0aWNhbCA9IHNlbGYuc2lkZS5pc192ZXJ0aWNhbCgpOwogICAgICAgIGxldCBwb3MgPSBpZiB2ZXJ0aWNhbCB7IHkgfSBlbHNlIHsgeCB9IGFzIGYzMiAvIHNlbGYuYmFyc1tpXS5tb25pdG9yLnNjYWxlOwogICAgICAgIGlmIHRyYXkgewogICAgICAgICAgICByZXR1cm4gc2VsZi5kcmFnX3RyYXlfdG8oaSwgJmtleSwgcG9zLCB2ZXJ0aWNhbCk7CiAgICAgICAgfQogICAgICAgIGxldCBncm91cHMgPSBzZWxmLmJhcl9ncm91cHMoaSk7CiAgICAgICAgbGV0IFNvbWUodG8pID0gc2xvdF9hdCgmc2VsZi5iYXJzW2ldLnBhcnRzLnRhc2tzLCBwb3MsIHZlcnRpY2FsKSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgbGV0IFNvbWUoZnJvbSkgPSBncm91cHMuaXRlcigpLnBvc2l0aW9uKHxnfCBnLmtleSA9PSBrZXkpIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBsZXQgU29tZSh0YXJnZXQpID0gZ3JvdXBzLmdldCh0bykuZmlsdGVyKHxffCB0byAhPSBmcm9tKS5jbG9uZWQoKSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgbWF0Y2ggKGdyb3Vwc1tmcm9tXS5waW4sIHRhcmdldC5waW4pIHsKICAgICAgICAgICAgKFNvbWUoYSksIFNvbWUoYikpID0+IHsKICAgICAgICAgICAgICAgIGxldCBsaXN0ID0gc2VsZi5jZmcucGlubmVkLmNsb25lKCkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICAgICAgICAgIHNlbGYuY2ZnLnBpbm5lZCA9IFNvbWUobW92ZWQoJmxpc3QsIGEsIGIpKTsKICAgICAgICAgICAgICAgIC8vIFBpbnMgd2l0aG91dCBhbiBhcHAgb2YgdGhlaXIgb3duIGFyZSB0b2xkIGFwYXJ0IGJ5IHBsYWNlLgogICAgICAgICAgICAgICAgaWYgZ3JvdXBzLml0ZXIoKS5hbnkofGd8IGcua2V5LnN0YXJ0c193aXRoKCJwaW46IikpIHsKICAgICAgICAgICAgICAgICAgICBzZWxmLmljb25zLmNsZWFyKCk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBzZWxmLmxvYWRfcGlucygpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIChOb25lLCBOb25lKSA9PiBzZWxmLnRhc2tzLm1vdmVfZ3JvdXAoJmtleSwgJnRhcmdldC5rZXkpLAogICAgICAgICAgICAvLyBQaW5uZWQgYXBwcyBzdGF5IGluIGZyb250IG9mIHRoZSByZXN0LgogICAgICAgICAgICBfID0+IHJldHVybiwKICAgICAgICB9CiAgICAgICAgc2VsZi5yZWRyYXdfYWxsKCk7CiAgICAgICAgc2VsZi5zZXRfaG92ZXIoaSwgU29tZShCYXJIaXQ6OlRhc2sodG8pKSk7CiAgICB9CgogICAgZm4gZHJhZ190cmF5X3RvKCZtdXQgc2VsZiwgaTogdXNpemUsIGtleTogJnN0ciwgcG9zOiBmMzIsIHZlcnRpY2FsOiBib29sKSB7CiAgICAgICAgbGV0IFNvbWUodG8pID0gc2xvdF9hdCgmc2VsZi5iYXJzW2ldLnBhcnRzLnRyYXksIHBvcywgdmVydGljYWwpIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBsZXQgU29tZShmcm9tKSA9IHNlbGYudHJheV92aWV3LnNob3duLml0ZXIoKS5wb3NpdGlvbih8aWN8IG9yZGVyX2tleShpYykgPT0ga2V5KSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgaWYgZnJvbSA9PSB0byB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgc2VsZi5tb3ZlX3RyYXlfaWNvbihmYWxzZSwgZnJvbSwgdG8pOwogICAgICAgIHNlbGYucmVkcmF3X3RyYXlfYmFycygpOwogICAgICAgIHNlbGYuc2V0X2hvdmVyKGksIFNvbWUoQmFySGl0OjpUcmF5KHRvKSkpOwogICAgfQoKICAgIC8vLyBUaGUgYnV0dG9uIGNhbWUgdXAsIG9yIHRoZSBkcmFnIHdhcyBicm9rZW4gb2ZmLiBXaGV0aGVyIGl0IGVuZHMgYQogICAgLy8vIGRyYWcgKGFuZCBzbyBpc24ndCBhIGNsaWNrKS4KICAgIHB1YihzdXBlcikgZm4gZW5kX3ByZXNzKCZtdXQgc2VsZikgLT4gYm9vbCB7CiAgICAgICAgbGV0IFNvbWUocCkgPSBzZWxmLnByZXNzLnRha2UoKS5maWx0ZXIofHB8IHAuZHJhZ2dpbmcpIGVsc2UgeyByZXR1cm4gZmFsc2UgfTsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgXyA9IFJlbGVhc2VDYXB0dXJlKCk7CiAgICAgICAgfQogICAgICAgIGlmIHAudHJheSB7CiAgICAgICAgICAgIHNlbGYuc2F2ZV90cmF5X29yZGVyKCk7CiAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgIH0KICAgICAgICBpZiBzZWxmLnRhc2tzLmdyb3VwcygpLml0ZXIoKS5hbnkofGd8IGcua2V5ID09IHAua2V5ICYmIGcucGluLmlzX3NvbWUoKSkKICAgICAgICAgICAgJiYgbGV0IFNvbWUobGlzdCkgPSBzZWxmLmNmZy5waW5uZWQuY2xvbmUoKQogICAgICAgIHsKICAgICAgICAgICAgc2VsZi5zYXZlKCJwaW5uZWQiLCAmY3JhdGU6OnNldHRpbmdzOjplZGl0Ojp0b21sX2FycmF5KCZsaXN0KSk7CiAgICAgICAgfQogICAgICAgIHRydWUKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX3BvaW50ZXJfaXNfYWx3YXlzX292ZXJfc29tZV9idXR0b24oKSB7CiAgICAgICAgbGV0IGNlbGxzOiBWZWM8UmVjdEY+ID0gKDAuLjMpLm1hcCh8aXwgUmVjdEYgeyB4OiAwLjAsIHk6IDUwLjAgKyAzNi4wICogaSBhcyBmMzIsIHc6IDM2LjAsIGg6IDM2LjAgfSkuY29sbGVjdCgpOwogICAgICAgIGFzc2VydF9lcSEoc2xvdF9hdCgmY2VsbHMsIDAuMCwgdHJ1ZSksIFNvbWUoMCkpOwogICAgICAgIGFzc2VydF9lcSEoc2xvdF9hdCgmY2VsbHMsIDEwMC4wLCB0cnVlKSwgU29tZSgxKSk7CiAgICAgICAgYXNzZXJ0X2VxIShzbG90X2F0KCZjZWxscywgOTAwLjAsIHRydWUpLCBTb21lKDIpKTsKICAgICAgICBhc3NlcnRfZXEhKHNsb3RfYXQoJltdLCAxMC4wLCB0cnVlKSwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV90cmF5X2RyYWdfa2VlcHNfdGhlX29yZGVyX29mX3RoZV9vdGhlcl9wbGFjZV9hbmRfb2ZfYXBwc19ub3RfcnVubmluZygpIHsKICAgICAgICBsZXQgdiA9IHxzOiAmWyZzdHJdfCBzLml0ZXIoKS5tYXAofHh8IHgudG9fc3RyaW5nKCkpLmNvbGxlY3Q6OjxWZWM8Xz4+KCk7CiAgICAgICAgbGV0IChkb2NrLCBtb3JlLCBiZWZvcmUpID0gKHYoJlsiYSIsICJiIl0pLCB2KCZbImMiLCAiZCIsICJlIl0pLCB2KCZbImdvbmUiLCAiYSIsICJiIiwgImMiLCAiZCIsICJlIl0pKTsKICAgICAgICAvLyBJbiB0aGUgIl4iIGZseW91dDogZSBnb2VzIGZpcnN0IHRoZXJlLgogICAgICAgIGFzc2VydF9lcSEodHJheV9vcmRlcl9hZnRlcigmZG9jaywgJm1vcmUsICZiZWZvcmUsIHRydWUsIDIsIDApLCB2KCZbImEiLCAiYiIsICJlIiwgImMiLCAiZCIsICJnb25lIl0pKTsKICAgICAgICAvLyBPbiB0aGUgZG9jay4KICAgICAgICBhc3NlcnRfZXEhKHRyYXlfb3JkZXJfYWZ0ZXIoJmRvY2ssICZtb3JlLCAmYmVmb3JlLCBmYWxzZSwgMCwgMSksIHYoJlsiYiIsICJhIiwgImMiLCAiZCIsICJlIiwgImdvbmUiXSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9vdGhlcnNfbWFrZV93YXkoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShtb3ZlZCgmWyJhIiwgImIiLCAiYyIsICJkIl0sIDAsIDIpLCBbImIiLCAiYyIsICJhIiwgImQiXSk7CiAgICAgICAgYXNzZXJ0X2VxIShtb3ZlZCgmWyJhIiwgImIiLCAiYyIsICJkIl0sIDMsIDEpLCBbImEiLCAiZCIsICJiIiwgImMiXSk7CiAgICAgICAgYXNzZXJ0X2VxIShtb3ZlZCgmWyJhIl0sIDAsIDQpLCBbImEiXSk7CiAgICB9Cn0K
+//! Dragging app buttons, and tray icons, along the dock to put them in
+//! another order. The others make way as the pointer passes them. Pinned
+//! apps and tray icons keep their new order for good; the rest, until they
+//! close.
+
+use windows::Win32::UI::Input::KeyboardAndMouse::{ReleaseCapture, SetCapture};
+use windows::Win32::UI::WindowsAndMessaging::{GetSystemMetrics, SM_CXDRAG};
+
+use super::Host;
+use super::bar::BarHit;
+use super::tray::order_key;
+use crate::layout::RectF;
+
+/// A button held down, and dragged once the pointer has moved enough.
+pub(super) struct Press {
+    /// The dock (index), the app's group key, and where it was pressed (px).
+    bar: usize,
+    key: String,
+    at: (i32, i32),
+    dragging: bool,
+    /// A tray icon, `key` its order key.
+    tray: bool,
+}
+
+/// The button a pointer at `pos` (along the dock) is on, the ends reaching
+/// to infinity.
+pub fn slot_at(cells: &[RectF], pos: f32, vertical: bool) -> Option<usize> {
+    let end = |r: &RectF| if vertical { r.y + r.h } else { r.x + r.w };
+    let last = cells.len().checked_sub(1)?;
+    Some(cells.iter().position(|r| pos < end(r)).unwrap_or(last))
+}
+
+/// The tray order after icon `from` is dragged to `to`, on the dock or (`in_more`)
+/// in the "^" flyout: the dock's icons, then the flyout's, then those of apps
+/// not running now, as `before` had them.
+pub fn tray_order_after(dock: &[String], more: &[String], before: &[String], in_more: bool, from: usize, to: usize) -> Vec<String> {
+    let (dock, more) = if in_more { (dock.to_vec(), moved(more, from, to)) } else { (moved(dock, from, to), more.to_vec()) };
+    let mut all = [dock, more].concat();
+    let away: Vec<String> = before.iter().filter(|k| !all.contains(k)).cloned().collect();
+    all.extend(away);
+    all
+}
+
+/// A press on an icon in the "^" flyout: which, where (px), and whether it
+/// is being dragged.
+#[derive(Clone, Copy)]
+pub(super) struct FlyoutPress {
+    icon: usize,
+    at: (i32, i32),
+    dragging: bool,
+}
+
+/// `list` with the item at `from` moved to `to`.
+pub fn moved<T: Clone>(list: &[T], from: usize, to: usize) -> Vec<T> {
+    let mut v = list.to_vec();
+    if from < v.len() && to < v.len() {
+        let item = v.remove(from);
+        v.insert(to, item);
+    }
+    v
+}
+
+impl Host {
+    /// The button went down on the "^" flyout's icon `icon`, at `at` (px).
+    pub(super) fn flyout_press(&mut self, icon: Option<usize>, at: (i32, i32)) {
+        self.flyout_press = icon.map(|icon| FlyoutPress { icon, at, dragging: false });
+    }
+
+    /// The pointer moved in the "^" flyout with the button down, over icon
+    /// `over`; whether a drag is on.
+    pub(super) fn flyout_drag(&mut self, hwnd: windows::Win32::Foundation::HWND, at: (i32, i32), over: Option<usize>) -> bool {
+        let far = unsafe { GetSystemMetrics(SM_CXDRAG) }.max(4) * 2;
+        let Some(mut p) = self.flyout_press else { return false };
+        if !p.dragging {
+            if (at.0 - p.at.0).abs().max((at.1 - p.at.1).abs()) < far {
+                return false;
+            }
+            p.dragging = true;
+            unsafe {
+                SetCapture(hwnd);
+            }
+            self.tip.hide();
+        }
+        if let Some(to) = over.filter(|to| *to != p.icon) {
+            self.move_tray_icon(true, p.icon, to);
+            p.icon = to;
+        }
+        self.flyout_press = Some(p);
+        true
+    }
+
+    /// The button came up in the "^" flyout; whether it ends a drag (and so
+    /// isn't a click).
+    pub(super) fn flyout_release(&mut self) -> bool {
+        let Some(_) = self.flyout_press.take().filter(|p| p.dragging) else { return false };
+        unsafe {
+            let _ = ReleaseCapture();
+        }
+        self.save_tray_order();
+        true
+    }
+
+    pub(super) fn save_tray_order(&self) {
+        self.save("tray_order", &crate::settings::edit::toml_array(&self.cfg.tray_order));
+    }
+
+    pub(super) fn on_press(&mut self, i: usize, x: i32, y: i32) {
+        self.press = match self.bars[i].hit(x, y) {
+            Some(BarHit::Task(g)) => self.bar_groups(i).get(g).map(|g| Press { bar: i, key: g.key.clone(), at: (x, y), dragging: false, tray: false }),
+            Some(BarHit::Tray(k)) => self.tray_view.shown.get(k).map(|ic| Press { bar: i, key: order_key(ic), at: (x, y), dragging: false, tray: true }),
+            _ => None,
+        };
+    }
+
+    /// The pointer moved with the button down; whether a drag is on.
+    pub(super) fn on_drag(&mut self, i: usize, x: i32, y: i32) -> bool {
+        let far = unsafe { GetSystemMetrics(SM_CXDRAG) }.max(4) * 2;
+        let Some(p) = self.press.as_mut().filter(|p| p.bar == i) else { return false };
+        if !p.dragging {
+            if (x - p.at.0).abs().max((y - p.at.1).abs()) < far {
+                return false;
+            }
+            p.dragging = true;
+            let hwnd = self.bars[i].hwnd;
+            unsafe {
+                SetCapture(hwnd);
+            }
+            self.tip.hide();
+            self.close_peek();
+        }
+        self.drag_to(i, x, y);
+        true
+    }
+
+    fn drag_to(&mut self, i: usize, x: i32, y: i32) {
+        let Some((key, tray)) = self.press.as_ref().map(|p| (p.key.clone(), p.tray)) else { return };
+        let vertical = self.side.is_vertical();
+        let pos = if vertical { y } else { x } as f32 / self.bars[i].monitor.scale;
+        if tray {
+            return self.drag_tray_to(i, &key, pos, vertical);
+        }
+        let groups = self.bar_groups(i);
+        let Some(to) = slot_at(&self.bars[i].parts.tasks, pos, vertical) else { return };
+        let Some(from) = groups.iter().position(|g| g.key == key) else { return };
+        let Some(target) = groups.get(to).filter(|_| to != from).cloned() else { return };
+        match (groups[from].pin, target.pin) {
+            (Some(a), Some(b)) => {
+                let list = self.cfg.pinned.clone().unwrap_or_default();
+                self.cfg.pinned = Some(moved(&list, a, b));
+                // Pins without an app of their own are told apart by place.
+                if groups.iter().any(|g| g.key.starts_with("pin:")) {
+                    self.icons.clear();
+                }
+                self.load_pins();
+            }
+            (None, None) => self.tasks.move_group(&key, &target.key),
+            // Pinned apps stay in front of the rest.
+            _ => return,
+        }
+        self.redraw_all();
+        self.set_hover(i, Some(BarHit::Task(to)));
+    }
+
+    fn drag_tray_to(&mut self, i: usize, key: &str, pos: f32, vertical: bool) {
+        let Some(to) = slot_at(&self.bars[i].parts.tray, pos, vertical) else { return };
+        let Some(from) = self.tray_view.shown.iter().position(|ic| order_key(ic) == key) else { return };
+        if from == to {
+            return;
+        }
+        self.move_tray_icon(false, from, to);
+        self.redraw_tray_bars();
+        self.set_hover(i, Some(BarHit::Tray(to)));
+    }
+
+    /// The button came up, or the drag was broken off. Whether it ends a
+    /// drag (and so isn't a click).
+    pub(super) fn end_press(&mut self) -> bool {
+        let Some(p) = self.press.take().filter(|p| p.dragging) else { return false };
+        unsafe {
+            let _ = ReleaseCapture();
+        }
+        if p.tray {
+            self.save_tray_order();
+            return true;
+        }
+        if self.tasks.groups().iter().any(|g| g.key == p.key && g.pin.is_some())
+            && let Some(list) = self.cfg.pinned.clone()
+        {
+            self.save("pinned", &crate::settings::edit::toml_array(&list));
+        }
+        true
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_pointer_is_always_over_some_button() {
+        let cells: Vec<RectF> = (0..3).map(|i| RectF { x: 0.0, y: 50.0 + 36.0 * i as f32, w: 36.0, h: 36.0 }).collect();
+        assert_eq!(slot_at(&cells, 0.0, true), Some(0));
+        assert_eq!(slot_at(&cells, 100.0, true), Some(1));
+        assert_eq!(slot_at(&cells, 900.0, true), Some(2));
+        assert_eq!(slot_at(&[], 10.0, true), None);
+    }
+
+    #[test]
+    fn a_tray_drag_keeps_the_order_of_the_other_place_and_of_apps_not_running() {
+        let v = |s: &[&str]| s.iter().map(|x| x.to_string()).collect::<Vec<_>>();
+        let (dock, more, before) = (v(&["a", "b"]), v(&["c", "d", "e"]), v(&["gone", "a", "b", "c", "d", "e"]));
+        // In the "^" flyout: e goes first there.
+        assert_eq!(tray_order_after(&dock, &more, &before, true, 2, 0), v(&["a", "b", "e", "c", "d", "gone"]));
+        // On the dock.
+        assert_eq!(tray_order_after(&dock, &more, &before, false, 0, 1), v(&["b", "a", "c", "d", "e", "gone"]));
+    }
+
+    #[test]
+    fn the_others_make_way() {
+        assert_eq!(moved(&["a", "b", "c", "d"], 0, 2), ["b", "c", "a", "d"]);
+        assert_eq!(moved(&["a", "b", "c", "d"], 3, 1), ["a", "d", "b", "c"]);
+        assert_eq!(moved(&["a"], 0, 4), ["a"]);
+    }
+}

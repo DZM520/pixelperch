@@ -1,1 +1,37 @@
-IyBDb2RlIG9mIGNvbmR1Y3QKClBpeGVsUGVyY2ggaXMgbWFkZSBieSBwZW9wbGUgaW4gdGhlaXIgb3duIHRpbWUsIGZvciBwZW9wbGUgYWxsIG92ZXIgdGhlIHdvcmxkLgpFdmVyeW9uZSBpcyB3ZWxjb21lIGhlcmUsIHdoYXRldmVyIHRoZWlyIGV4cGVyaWVuY2UsIGxhbmd1YWdlLCBiYWNrZ3JvdW5kIG9yCmlkZW50aXR5LgoKIyMgUGxlYXNlCgotIEJlIGtpbmQsIHBhdGllbnQgYW5kIGhlbHBmdWwsIGVzcGVjaWFsbHkgd2l0aCBwZW9wbGUgd2hvIGFyZSBuZXcuCi0gQXNzdW1lIGdvb2QgaW50ZW50LiBNYW55IHBlb3BsZSBoZXJlIHdyaXRlIGluIHRoZWlyIHNlY29uZCBsYW5ndWFnZS4KLSBUYWxrIGFib3V0IHRoZSB3b3JrLCBub3QgdGhlIHBlcnNvbi4gRGlzYWdyZWVpbmcgaXMgZmluZTsgYmVpbmcgcnVkZSBpcyBub3QuCi0gQWNjZXB0IHRoYXQgdGhlIG1haW50YWluZXIgZGVjaWRlcyB3aGF0IGdvZXMgaW50byBQaXhlbFBlcmNoLCBhbmQgdGhhdCAibm90CiAgbm93IiBvciAibm90IGZvciB0aGlzIGFwcCIgaXMgYW4gYW5zd2VyIHRvby4KCiMjIE5vdCBhY2NlcHRlZAoKLSBJbnN1bHRzLCBoYXJhc3NtZW50LCB0aHJlYXRzIG9yIHBlcnNvbmFsIGF0dGFja3MuCi0gSGF0ZWZ1bCBvciBzZXh1YWwgbGFuZ3VhZ2Ugb3IgaW1hZ2VzLgotIFNoYXJpbmcgc29tZW9uZSdzIHByaXZhdGUgaW5mb3JtYXRpb24gd2l0aG91dCB0aGVpciBwZXJtaXNzaW9uLgotIFNwYW0sIGFkdmVydGlzaW5nLCBvciBsaW5rcyB0byBtYWx3YXJlIG9yIHBpcmF0ZWQgc29mdHdhcmUuCi0gUmVwZWF0ZWRseSBwdXNoaW5nIGFmdGVyIGEgcmVxdWVzdCBoYXMgYmVlbiBkZWNsaW5lZC4KCiMjIFdoYXQgaGFwcGVucwoKVGhlIG1haW50YWluZXIgbWF5IGVkaXQgb3IgZGVsZXRlIGNvbW1lbnRzLCBsb2NrIG9yIGNsb3NlIGlzc3VlcyBhbmQKZGlzY3Vzc2lvbnMsIGFuZCBibG9jayBwZW9wbGUgZnJvbSB0aGUgcHJvamVjdCB3aG8gZG9uJ3QgZm9sbG93IHRoaXMgY29kZS4KVXN1YWxseSBhIGZyaWVuZGx5IHJlbWluZGVyIGNvbWVzIGZpcnN0LgoKIyMgUmVwb3J0aW5nCgpJZiBzb21lb25lIG1ha2VzIHlvdSB1bmNvbWZvcnRhYmxlLCB1c2UgKipSZXBvcnQgY29udGVudCoqIGluIHRoZSAqKi4uLioqIG1lbnUKb2YgdGhlaXIgY29tbWVudC4gRm9yIGFueXRoaW5nIHNlcmlvdXMgb3IgcHJpdmF0ZSwgeW91IGNhbiBhbHNvIG9wZW4gYQpbcHJpdmF0ZSByZXBvcnRdKGh0dHBzOi8vZ2l0aHViLmNvbS9Sb3ZlcjEyMTgvUGl4ZWxQZXJjaC9zZWN1cml0eS9hZHZpc29yaWVzL25ldykKYW5kIHNheSBpdCdzIGFib3V0IGNvbmR1Y3QuIFJlcG9ydHMgYXJlIGtlcHQgcHJpdmF0ZS4KClRoaXMgY29kZSBhcHBsaWVzIGluIHRoZSBpc3N1ZXMsIHB1bGwgcmVxdWVzdHMsIGRpc2N1c3Npb25zIGFuZCBhbnl3aGVyZSBlbHNlCmluIHRoaXMgcHJvamVjdC4K
+# Code of conduct
+
+PixelPerch is made by people in their own time, for people all over the world.
+Everyone is welcome here, whatever their experience, language, background or
+identity.
+
+## Please
+
+- Be kind, patient and helpful, especially with people who are new.
+- Assume good intent. Many people here write in their second language.
+- Talk about the work, not the person. Disagreeing is fine; being rude is not.
+- Accept that the maintainer decides what goes into PixelPerch, and that "not
+  now" or "not for this app" is an answer too.
+
+## Not accepted
+
+- Insults, harassment, threats or personal attacks.
+- Hateful or sexual language or images.
+- Sharing someone's private information without their permission.
+- Spam, advertising, or links to malware or pirated software.
+- Repeatedly pushing after a request has been declined.
+
+## What happens
+
+The maintainer may edit or delete comments, lock or close issues and
+discussions, and block people from the project who don't follow this code.
+Usually a friendly reminder comes first.
+
+## Reporting
+
+If someone makes you uncomfortable, use **Report content** in the **...** menu
+of their comment. For anything serious or private, you can also open a
+[private report](https://github.com/Rover1218/PixelPerch/security/advisories/new)
+and say it's about conduct. Reports are kept private.
+
+This code applies in the issues, pull requests, discussions and anywhere else
+in this project.

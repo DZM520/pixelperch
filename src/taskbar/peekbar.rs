@@ -1,1 +1,254 @@
-Ly8hIFdoZW4gdGhlIHByZXZpZXdzIChzZWUgYHBlZWtgKSBvcGVuIGFuZCBjbG9zZSwgYW5kIGNsaWNrcyBvbiB0aGVtLgoKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7TFBBUkFNLCBMUkVTVUxULCBQT0lOVH07CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OklucHV0OjpLZXlib2FyZEFuZE1vdXNlOjp7VE1FX0xFQVZFLCBUUkFDS01PVVNFRVZFTlQsIFRyYWNrTW91c2VFdmVudH07CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OntHZXRDdXJzb3JQb3MsIEtpbGxUaW1lciwgU2V0VGltZXIsIFdNX0xCVVRUT05VUCwgV01fTUJVVFRPTlVQLCBXTV9NT1VTRU1PVkV9OwoKdXNlIHN1cGVyOjpiYXI6OkJhckhpdDsKdXNlIHN1cGVyOjpnZW9tZXRyeTo6U2lkZTsKdXNlIHN1cGVyOjpwZWVrOjp7c2VsZiwgUGVlaywgUGVla0hpdCwgUGVla09mfTsKdXNlIHN1cGVyOjp7SG9zdCwgV01fTU9VU0VMRUFWRSwgcG9pbnQsIHdpbndhdGNofTsKdXNlIGNyYXRlOjpsYXlvdXQ6OlJlY3RJOwp1c2UgY3JhdGU6OmxvZzsKCi8vLyBMb29rcyB3aGV0aGVyIHRoZSBwb2ludGVyIGhhcyBsZWZ0IHRoZSBwcmV2aWV3cyBhbmQgdGhlaXIgYnV0dG9uLgpwdWIoc3VwZXIpIGNvbnN0IFRJTUVSX1BFRUs6IHVzaXplID0gNjsKY29uc3QgUEVFS19NUzogdTMyID0gMTIwOwovLy8gV2FpdHMgb24gYSBidXR0b24gY3Jvc3NlZCBvbiB0aGUgd2F5IHRvIHRoZSBwcmV2aWV3cy4KcHViKHN1cGVyKSBjb25zdCBUSU1FUl9BSU06IHVzaXplID0gMTA7Ci8vLyBIb3cgbG9uZyB0aGUgcG9pbnRlciBtdXN0IHN0YXkgb24gaXQgZm9yIGl0cyBwcmV2aWV3cyB0byBzaG93Lgpjb25zdCBBSU1fTVM6IHUzMiA9IDMwMDsKLy8vIExvb2tzIGluIGEgcm93IHRoYXQgbXVzdCBmaW5kIGl0IGVsc2V3aGVyZTogbG9uZyBlbm91Z2ggdG8gY3Jvc3MgdGhlIGdhcAovLy8gYmV0d2VlbiB0aGUgZG9jayBhbmQgdGhlIHByZXZpZXdzLgpjb25zdCBBV0FZX0xPT0tTOiB1MzIgPSAzOwoKLy8vIFdoZXRoZXIgdGhlIHBvaW50ZXIsIG1vdmluZyBgZnJvbWAg4oaSIGB0b2AgKHNjcmVlbiBweCksIGlzIGhlYWRpbmcgZm9yCi8vLyBwcmV2aWV3cyBhdCBgdGFyZ2V0YCBiZXNpZGUgYSBkb2NrIG9uIGBzaWRlYDogaXQgaXMgaW5zaWRlIHRoZSB0cmlhbmdsZQovLy8gZnJvbSB3aGVyZSBpdCB3YXMgdG8gdGhlaXIgbmVhciBlZGdlLiBDcm9zc2luZyBhbm90aGVyIGJ1dHRvbiBvbiB0aGUKLy8vIHdheSB0aGVyZSB0aGVuIGRvZXNuJ3Qgc3dhcCB0aGVtLgpwdWIoc3VwZXIpIGZuIGFpbXNfYXQoZnJvbTogKGkzMiwgaTMyKSwgdG86IChpMzIsIGkzMiksIHRhcmdldDogUmVjdEksIHNpZGU6IFNpZGUpIC0+IGJvb2wgewogICAgaWYgZnJvbSA9PSB0byB7CiAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgfQogICAgbGV0IChiLCBjKSA9IG1hdGNoIHNpZGUgewogICAgICAgIFNpZGU6OkJvdHRvbSA9PiAoKHRhcmdldC5sZWZ0LCB0YXJnZXQuYm90dG9tKSwgKHRhcmdldC5yaWdodCwgdGFyZ2V0LmJvdHRvbSkpLAogICAgICAgIFNpZGU6OlRvcCA9PiAoKHRhcmdldC5sZWZ0LCB0YXJnZXQudG9wKSwgKHRhcmdldC5yaWdodCwgdGFyZ2V0LnRvcCkpLAogICAgICAgIFNpZGU6OkxlZnQgPT4gKCh0YXJnZXQubGVmdCwgdGFyZ2V0LnRvcCksICh0YXJnZXQubGVmdCwgdGFyZ2V0LmJvdHRvbSkpLAogICAgICAgIFNpZGU6OlJpZ2h0ID0+ICgodGFyZ2V0LnJpZ2h0LCB0YXJnZXQudG9wKSwgKHRhcmdldC5yaWdodCwgdGFyZ2V0LmJvdHRvbSkpLAogICAgfTsKICAgIGluX3RyaWFuZ2xlKHRvLCBmcm9tLCBiLCBjKQp9CgovLy8gYHBgIGluc2lkZSBvciBvbiB0aGUgdHJpYW5nbGUgYGFgLCBgYmAsIGBjYC4KZm4gaW5fdHJpYW5nbGUocDogKGkzMiwgaTMyKSwgYTogKGkzMiwgaTMyKSwgYjogKGkzMiwgaTMyKSwgYzogKGkzMiwgaTMyKSkgLT4gYm9vbCB7CiAgICBsZXQgdHVybiA9IHxvOiAoaTMyLCBpMzIpLCB1OiAoaTMyLCBpMzIpfCBpNjQ6OmZyb20odS4wIC0gby4wKSAqIGk2NDo6ZnJvbShwLjEgLSBvLjEpIC0gaTY0Ojpmcm9tKHUuMSAtIG8uMSkgKiBpNjQ6OmZyb20ocC4wIC0gby4wKTsKICAgIGxldCAoZDEsIGQyLCBkMykgPSAodHVybihhLCBiKSwgdHVybihiLCBjKSwgdHVybihjLCBhKSk7CiAgICBsZXQgbGVmdCA9IGQxIDwgMCB8fCBkMiA8IDAgfHwgZDMgPCAwOwogICAgbGV0IHJpZ2h0ID0gZDEgPiAwIHx8IGQyID4gMCB8fCBkMyA+IDA7CiAgICAhKGxlZnQgJiYgcmlnaHQpCn0KCmZuIHBvaW50ZXJfaW4ocjogUmVjdEkpIC0+IGJvb2wgewogICAgbGV0IG11dCBwID0gUE9JTlQ6OmRlZmF1bHQoKTsKICAgIHVuc2FmZSB7IEdldEN1cnNvclBvcygmbXV0IHApIH0uaXNfb2soKSAmJiByLmNvbnRhaW5zKHAueCwgcC55KQp9CgppbXBsIEhvc3QgewogICAgLy8vIE9wZW5zIHRoZSBwcmV2aWV3cyBvZiBhcHAgYGdgIGJlc2lkZSBpdHMgYnV0dG9uIG9uIGRvY2sgYGlgLiBXaGV0aGVyCiAgICAvLy8gaXQgZGlkOiBhbiBhcHAgd2l0aG91dCB3aW5kb3dzLCBvciB3aXRoIHRvbyBtYW55LCBoYXMgbm9uZS4KICAgIHB1YihzdXBlcikgZm4gc2hvd19wZWVrKCZtdXQgc2VsZiwgaTogdXNpemUsIGc6IHVzaXplKSAtPiBib29sIHsKICAgICAgICBsZXQgU29tZShncm91cCkgPSBzZWxmLmJhcl9ncm91cHMoaSkuZ2V0KGcpLmNsb25lZCgpIGVsc2UgeyByZXR1cm4gZmFsc2UgfTsKICAgICAgICBsZXQgKGtleSwgd2luZG93cykgPSAoZ3JvdXAua2V5LCBncm91cC53aW5kb3dzKTsKICAgICAgICBsZXQgU29tZShhbmNob3IpID0gc2VsZi5iYXJzW2ldLnBhcnRfb25fc2NyZWVuKEJhckhpdDo6VGFzayhnKSkgZWxzZSB7IHJldHVybiBmYWxzZSB9OwogICAgICAgIGlmIHNlbGYucGVlay5hc19yZWYoKS5pc19zb21lX2FuZCh8cHwgcC5rZXkgPT0ga2V5ICYmIHAuYmFyID09IGkgJiYgcC53aW5kb3dzID09IHdpbmRvd3MpIHsKICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgfQogICAgICAgIHNlbGYub3Blbl9wZWVrKGksIGtleSwgd2luZG93cywgYW5jaG9yKQogICAgfQoKICAgIGZuIG9wZW5fcGVlaygmbXV0IHNlbGYsIGk6IHVzaXplLCBrZXk6IFN0cmluZywgd2luZG93czogVmVjPGlzaXplPiwgYW5jaG9yOiBSZWN0SSkgLT4gYm9vbCB7CiAgICAgICAgbGV0IG1vbiA9IHNlbGYuYmFyc1tpXS5tb25pdG9yLmNsb25lKCk7CiAgICAgICAgbGV0IHZlcnRpY2FsID0gc2VsZi5zaWRlLmlzX3ZlcnRpY2FsKCk7CiAgICAgICAgbGV0IHJvb20gPSBpZiB2ZXJ0aWNhbCB7IG1vbi5yZWN0LmhlaWdodCgpIH0gZWxzZSB7IG1vbi5yZWN0LndpZHRoKCkgfSBhcyBmMzIgLyBtb24uc2NhbGU7CiAgICAgICAgaWYgIXBlZWs6OmZpdHMod2luZG93cy5sZW4oKSwgdmVydGljYWwsIHJvb20pIHsKICAgICAgICAgICAgc2VsZi5jbG9zZV9wZWVrKCk7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICAgICAgc2VsZi50aXAuaGlkZSgpOwogICAgICAgIGxldCBvZiA9IFBlZWtPZiB7IGtleTogJmtleSwgYmFyOiBpLCBhbmNob3IsIG1vbml0b3I6ICZtb24sIHNpZGU6IHNlbGYuc2lkZSwgd2luZG93cyB9OwogICAgICAgIG1hdGNoIFBlZWs6Om9wZW4oJnNlbGYuZGV2LCAmc2VsZi50aGVtZSwgb2YpIHsKICAgICAgICAgICAgT2socCkgPT4gewogICAgICAgICAgICAgICAgc2VsZi5kcmF3X3BlZWsoJnApOwogICAgICAgICAgICAgICAgcC5zaG93KCk7CiAgICAgICAgICAgICAgICBzZWxmLnBlZWsgPSBTb21lKHApOwogICAgICAgICAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgICAgICAgICBTZXRUaW1lcihTb21lKHNlbGYuYmFyc1tpXS5od25kKSwgVElNRVJfUEVFSywgUEVFS19NUywgTm9uZSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB0cnVlCiAgICAgICAgICAgIH0KICAgICAgICAgICAgRXJyKGUpID0+IHsKICAgICAgICAgICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoInRhc2tiYXIgcHJldmlld3MgZmFpbGVkOiB7ZX0iKSk7CiAgICAgICAgICAgICAgICBmYWxzZQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIGZuIGRyYXdfcGVlaygmc2VsZiwgcDogJlBlZWspIHsKICAgICAgICBsZXQgYWN0aXZlID0gc2VsZi50YXNrcy5hY3RpdmUoKTsKICAgICAgICBsZXQgdGl0bGVzOiBWZWM8KFN0cmluZywgYm9vbCk+ID0KICAgICAgICAgICAgcC53aW5kb3dzLml0ZXIoKS5tYXAofGh8IChzZWxmLnRhc2tzLndpbmRvdygqaCkubWFwKHx3fCB3LnRpdGxlLmNsb25lKCkpLnVud3JhcF9vcl9kZWZhdWx0KCksIFNvbWUoKmgpID09IGFjdGl2ZSkpLmNvbGxlY3QoKTsKICAgICAgICBwLmRyYXcoJnNlbGYuZGV2LCAmc2VsZi50ZXh0LCAmc2VsZi50aGVtZSwgJnRpdGxlcyk7CiAgICB9CgogICAgcHViKHN1cGVyKSBmbiBjbG9zZV9wZWVrKCZtdXQgc2VsZikgewogICAgICAgIGxldCBTb21lKHApID0gc2VsZi5wZWVrLnRha2UoKSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgLy8gVGhlIGRvY2sgc3RheWVkIGFzIGl0IHdhcyBmb3IgdGhlbSAoc2VlIGBvbl9iYXJfbGVmdGApLgogICAgICAgIGxldCBsZWZ0ID0gc2VsZi5iYXJzLmdldChwLmJhcikuaXNfc29tZV9hbmQofGJ8ICFwb2ludGVyX2luKGIucmVjdCkpOwogICAgICAgIGlmIGxlZnQgJiYgc2VsZi5ob3Zlci5pc19ub25lKCkgewogICAgICAgICAgICBzZWxmLm1vdmVfbGVucyhwLmJhciwgTm9uZSk7CiAgICAgICAgICAgIHNlbGYuYmFyc1twLmJhcl0uc2hvd19ob3ZlcihOb25lLCAmc2VsZi50aGVtZSk7CiAgICAgICAgfQogICAgfQoKICAgIC8vLyBUaGUgcG9pbnRlciBsZWZ0IGRvY2sgYGlgLiBPbiBpdHMgd2F5IHRvIHRoZSBidXR0b24ncyBwcmV2aWV3cywgdGhlCiAgICAvLy8gZG9jayBzdGF5cyBzd29sbGVuIGFuZCB0aGUgYnV0dG9uIGxpdDogZ29pbmcgYmFjayBhbmQgZm9ydGggYmV0d2VlbgogICAgLy8vIHRoZW0gd291bGQgb3RoZXJ3aXNlIG1ha2UgaXQgc2hyaW5rIGFuZCBncm93IGV2ZXJ5IHRpbWUuIFRoZSBob3ZlciBpcwogICAgLy8vIGZvcmdvdHRlbiBhbGwgdGhlIHNhbWUsIHNvIGNvbWluZyBiYWNrIHRvIHRoZSBidXR0b24gdHJhY2tzIGl0IGFnYWluLgogICAgcHViKHN1cGVyKSBmbiBvbl9iYXJfbGVmdCgmbXV0IHNlbGYsIGk6IHVzaXplKSB7CiAgICAgICAgaWYgc2VsZi5wZWVrLmFzX3JlZigpLmlzX3NvbWVfYW5kKHxwfCBwLmJhciA9PSBpKSB7CiAgICAgICAgICAgIHNlbGYuaG92ZXIgPSBOb25lOwogICAgICAgICAgICBzZWxmLnRpcC5oaWRlKCk7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgc2VsZi5tb3ZlX2xlbnMoaSwgTm9uZSk7CiAgICAgICAgc2VsZi5zZXRfaG92ZXIoaSwgTm9uZSk7CiAgICB9CgogICAgLy8vIEtlZXBzIG9wZW4gcHJldmlld3MgaW4gc3RlcCB3aXRoIHRoZSBhcHAncyB3aW5kb3dzLgogICAgcHViKHN1cGVyKSBmbiByZWZyZXNoX3BlZWsoJm11dCBzZWxmKSB7CiAgICAgICAgbGV0IFNvbWUocCkgPSAmc2VsZi5wZWVrIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBsZXQgbm93ID0gc2VsZi5iYXJfZ3JvdXBzKHAuYmFyKS5pbnRvX2l0ZXIoKS5maW5kKHxnfCBnLmtleSA9PSBwLmtleSkubWFwKHxnfCBnLndpbmRvd3MpLnVud3JhcF9vcl9kZWZhdWx0KCk7CiAgICAgICAgaWYgbm93ID09IHAud2luZG93cyB7CiAgICAgICAgICAgIHNlbGYuZHJhd19wZWVrKHApOwogICAgICAgIH0gZWxzZSBpZiBub3cuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgIHNlbGYuY2xvc2VfcGVlaygpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGxldCAoaSwga2V5LCBhbmNob3IpID0gKHAuYmFyLCBwLmtleS5jbG9uZSgpLCBwLmFuY2hvcik7CiAgICAgICAgICAgIHNlbGYub3Blbl9wZWVrKGksIGtleSwgbm93LCBhbmNob3IpOwogICAgICAgIH0KICAgIH0KCiAgICAvLy8gV2l0aCBwcmV2aWV3cyB1cCwgYW5vdGhlciBhcHAncyBidXR0b24gc2hvd3MgaXRzIG93biBhdCBvbmNlLAogICAgLy8vIHVubGVzcyB0aGUgcG9pbnRlciBpcyBvbmx5IGNyb3NzaW5nIGl0IG9uIGl0cyB3YXkgdG8gdGhlIHByZXZpZXdzLgogICAgcHViKHN1cGVyKSBmbiBwZWVrX2ZvbGxvd3MoJm11dCBzZWxmLCBpOiB1c2l6ZSwgcGFydDogT3B0aW9uPEJhckhpdD4pIHsKICAgICAgICBsZXQgbXV0IHAgPSBQT0lOVDo6ZGVmYXVsdCgpOwogICAgICAgIGxldCBub3cgPSB1bnNhZmUgeyBHZXRDdXJzb3JQb3MoJm11dCBwKSB9LmlzX29rKCkudGhlbl9zb21lKChwLngsIHAueSkpOwogICAgICAgIGxldCBmcm9tID0gc3RkOjptZW06OnJlcGxhY2UoJm11dCBzZWxmLmFpbSwgbm93KTsKICAgICAgICBzZWxmLmFpbV93YWl0ID0gTm9uZTsKICAgICAgICBsZXQgU29tZShzaG93bikgPSAmc2VsZi5wZWVrIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBsZXQgU29tZShCYXJIaXQ6OlRhc2soZykpID0gcGFydCBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgaWYgbGV0IChTb21lKGYpLCBTb21lKHQpKSA9IChmcm9tLCBub3cpCiAgICAgICAgICAgICYmIGFpbXNfYXQoZiwgdCwgc2hvd24ucmVjdCwgc2VsZi5zaWRlKQogICAgICAgIHsKICAgICAgICAgICAgc2VsZi5haW1fd2FpdCA9IFNvbWUoKGksIGcpKTsKICAgICAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgICAgIFNldFRpbWVyKFNvbWUoc2VsZi5iYXJzW2ldLmh3bmQpLCBUSU1FUl9BSU0sIEFJTV9NUywgTm9uZSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBpZiAhc2VsZi5zaG93X3BlZWsoaSwgZykgewogICAgICAgICAgICBzZWxmLmNsb3NlX3BlZWsoKTsKICAgICAgICB9CiAgICB9CgogICAgLy8vIFRoZSBwb2ludGVyIHN0YXllZCBvbiBhIGJ1dHRvbiBpdCBjcm9zc2VkOiBpdHMgcHJldmlld3Mgc2hvdyBub3csCiAgICAvLy8gdW5sZXNzIGl0IHdlbnQgb24gaW50byB0aGUgcHJldmlld3MuCiAgICBwdWIoc3VwZXIpIGZuIG9uX2FpbV90aW1lcigmbXV0IHNlbGYsIGk6IHVzaXplKSB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBLaWxsVGltZXIoU29tZShzZWxmLmJhcnNbaV0uaHduZCksIFRJTUVSX0FJTSk7CiAgICAgICAgfQogICAgICAgIGxldCBTb21lKChiLCBnKSkgPSBzZWxmLmFpbV93YWl0LnRha2UoKSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgbGV0IHN0aWxsID0gc2VsZi5ob3ZlciA9PSBTb21lKChzZWxmLmJhcnNbYl0uaHduZC4wIGFzIGlzaXplLCBCYXJIaXQ6OlRhc2soZykpKTsKICAgICAgICBpZiBzdGlsbCAmJiBzZWxmLnBlZWsuYXNfcmVmKCkuaXNfc29tZV9hbmQofHB8ICFwb2ludGVyX2luKHAucmVjdCkpICYmICFzZWxmLnNob3dfcGVlayhiLCBnKSB7CiAgICAgICAgICAgIHNlbGYuY2xvc2VfcGVlaygpOwogICAgICAgIH0KICAgIH0KCiAgICBwdWIoc3VwZXIpIGZuIG9uX3BlZWtfdGltZXIoJm11dCBzZWxmLCBpOiB1c2l6ZSkgewogICAgICAgIGlmIGxldCBTb21lKHApID0gJm11dCBzZWxmLnBlZWsgewogICAgICAgICAgICBwLmF3YXkgPSBpZiBwb2ludGVyX2luKHAucmVjdCkgfHwgcG9pbnRlcl9pbihwLmFuY2hvcikgeyAwIH0gZWxzZSB7IHAuYXdheSArIDEgfTsKICAgICAgICAgICAgaWYgcC5hd2F5IDwgQVdBWV9MT09LUyB7CiAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBLaWxsVGltZXIoU29tZShzZWxmLmJhcnNbaV0uaHduZCksIFRJTUVSX1BFRUspOwogICAgICAgIH0KICAgICAgICBzZWxmLmNsb3NlX3BlZWsoKTsKICAgIH0KCiAgICAvLy8gTWVzc2FnZXMgZm9yIHRoZSBwcmV2aWV3cycgd2luZG93LgogICAgcHViKHN1cGVyKSBmbiBvbl9wZWVrKCZtdXQgc2VsZiwgbXNnOiB1MzIsIGxwOiBMUEFSQU0pIC0+IE9wdGlvbjxMUkVTVUxUPiB7CiAgICAgICAgbGV0IHRoZW1lID0gc2VsZi50aGVtZS5jbG9uZSgpOwogICAgICAgIGxldCBwID0gc2VsZi5wZWVrLmFzX211dCgpPzsKICAgICAgICBsZXQgKHgsIHkpID0gcG9pbnQobHApOwogICAgICAgIG1hdGNoIG1zZyB7CiAgICAgICAgICAgIFdNX01PVVNFTU9WRSA9PiB7CiAgICAgICAgICAgICAgICBpZiAhcC50cmFja2luZyB7CiAgICAgICAgICAgICAgICAgICAgbGV0IG11dCB0ID0gVFJBQ0tNT1VTRUVWRU5UIHsgY2JTaXplOiBzaXplX29mOjo8VFJBQ0tNT1VTRUVWRU5UPigpIGFzIHUzMiwgZHdGbGFnczogVE1FX0xFQVZFLCBod25kVHJhY2s6IHAuaHduZCwgZHdIb3ZlclRpbWU6IDAgfTsKICAgICAgICAgICAgICAgICAgICBwLnRyYWNraW5nID0gdW5zYWZlIHsgVHJhY2tNb3VzZUV2ZW50KCZtdXQgdCkgfS5pc19vaygpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgbGV0IGhpdCA9IHAuaGl0KHgsIHkpOwogICAgICAgICAgICAgICAgaWYgaGl0ICE9IHAuaG92ZXIgewogICAgICAgICAgICAgICAgICAgIHAuaG92ZXIgPSBoaXQ7CiAgICAgICAgICAgICAgICAgICAgcC5zaG93X2hvdmVyKCZ0aGVtZSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgV01fTU9VU0VMRUFWRSA9PiB7CiAgICAgICAgICAgICAgICBwLnRyYWNraW5nID0gZmFsc2U7CiAgICAgICAgICAgICAgICBwLmhvdmVyID0gTm9uZTsKICAgICAgICAgICAgICAgIHAuc2hvd19ob3ZlcigmdGhlbWUpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIFdNX0xCVVRUT05VUCB8IFdNX01CVVRUT05VUCA9PiBtYXRjaCBwLmhpdCh4LCB5KSB7CiAgICAgICAgICAgICAgICBTb21lKFBlZWtIaXQ6Ok9wZW4oaykpIGlmIG1zZyA9PSBXTV9MQlVUVE9OVVAgPT4gewogICAgICAgICAgICAgICAgICAgIGxldCBoID0gcC53aW5kb3dzW2tdOwogICAgICAgICAgICAgICAgICAgIHNlbGYuY2xvc2VfcGVlaygpOwogICAgICAgICAgICAgICAgICAgIHdpbndhdGNoOjphY3RpdmF0ZShoKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC8vIFRoZSBtaWRkbGUgYnV0dG9uIGNsb3NlcyBhIHdpbmRvdywgYXMgaW4gV2luZG93cy4KICAgICAgICAgICAgICAgIFNvbWUoUGVla0hpdDo6T3BlbihrKSB8IFBlZWtIaXQ6OkNsb3NlKGspKSA9PiB3aW53YXRjaDo6Y2xvc2UocC53aW5kb3dzW2tdKSwKICAgICAgICAgICAgICAgIE5vbmUgPT4ge30KICAgICAgICAgICAgfSwKICAgICAgICAgICAgXyA9PiByZXR1cm4gTm9uZSwKICAgICAgICB9CiAgICAgICAgU29tZShMUkVTVUxUKDApKQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAvLy8gUHJldmlld3MgYWJvdmUgYSBib3R0b20gZG9jazogZnJvbSB4IDQwMCB0byA4MDAsIHRoZWlyIGJvdHRvbSBhdCB5IDkwMC4KICAgIGNvbnN0IEFCT1ZFOiBSZWN0SSA9IFJlY3RJIHsgbGVmdDogNDAwLCB0b3A6IDYwMCwgcmlnaHQ6IDgwMCwgYm90dG9tOiA5MDAgfTsKCiAgICAjW3Rlc3RdCiAgICBmbiBtb3ZpbmdfdXBfYW5kX2Fjcm9zc190b3dhcmRzX3RoZV9wcmV2aWV3c19pc19haW1pbmdfYXRfdGhlbSgpIHsKICAgICAgICAvLyBGcm9tIHRoZSBidXR0b24gYXQgKDQ1MCwgMTAwMCksIHVwIGFuZCB0byB0aGUgcmlnaHQuCiAgICAgICAgYXNzZXJ0IShhaW1zX2F0KCg0NTAsIDEwMDApLCAoNDgwLCA5ODApLCBBQk9WRSwgU2lkZTo6Qm90dG9tKSk7CiAgICAgICAgLy8gU3RyYWlnaHQgYWxvbmcgdGhlIGRvY2sgdG8gdGhlIG5leHQgYnV0dG9uIGlzIG5vdC4KICAgICAgICBhc3NlcnQhKCFhaW1zX2F0KCg0NTAsIDEwMDApLCAoNTAwLCAxMDAwKSwgQUJPVkUsIFNpZGU6OkJvdHRvbSkpOwogICAgICAgIC8vIERvd24sIGF3YXkgZnJvbSB0aGVtLCBpcyBub3QuCiAgICAgICAgYXNzZXJ0ISghYWltc19hdCgoNDUwLCAxMDAwKSwgKDQ2MCwgMTAxMCksIEFCT1ZFLCBTaWRlOjpCb3R0b20pKTsKICAgICAgICAvLyBOb3QgbW92aW5nIGF0IGFsbCBpcyBub3QuCiAgICAgICAgYXNzZXJ0ISghYWltc19hdCgoNDUwLCAxMDAwKSwgKDQ1MCwgMTAwMCksIEFCT1ZFLCBTaWRlOjpCb3R0b20pKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvbl9hX3NpZGVfZG9ja190aGVfcHJldmlld3NfYXJlX2FpbWVkX2F0X3NpZGV3YXlzKCkgewogICAgICAgIC8vIFByZXZpZXdzIHJpZ2h0IG9mIGEgbGVmdCBkb2NrOiB0aGVpciBsZWZ0IGVkZ2UgYXQgeCAxMDAuCiAgICAgICAgbGV0IHJpZ2h0ID0gUmVjdEkgeyBsZWZ0OiAxMDAsIHRvcDogMzAwLCByaWdodDogNDAwLCBib3R0b206IDcwMCB9OwogICAgICAgIGFzc2VydCEoYWltc19hdCgoMzAsIDM1MCksICg1MCwgMzgwKSwgcmlnaHQsIFNpZGU6OkxlZnQpKTsKICAgICAgICBhc3NlcnQhKCFhaW1zX2F0KCgzMCwgMzUwKSwgKDMwLCA0MDApLCByaWdodCwgU2lkZTo6TGVmdCkpOwogICAgfQp9Cg==
+//! When the previews (see `peek`) open and close, and clicks on them.
+
+use windows::Win32::Foundation::{LPARAM, LRESULT, POINT};
+use windows::Win32::UI::Input::KeyboardAndMouse::{TME_LEAVE, TRACKMOUSEEVENT, TrackMouseEvent};
+use windows::Win32::UI::WindowsAndMessaging::{GetCursorPos, KillTimer, SetTimer, WM_LBUTTONUP, WM_MBUTTONUP, WM_MOUSEMOVE};
+
+use super::bar::BarHit;
+use super::geometry::Side;
+use super::peek::{self, Peek, PeekHit, PeekOf};
+use super::{Host, WM_MOUSELEAVE, point, winwatch};
+use crate::layout::RectI;
+use crate::log;
+
+/// Looks whether the pointer has left the previews and their button.
+pub(super) const TIMER_PEEK: usize = 6;
+const PEEK_MS: u32 = 120;
+/// Waits on a button crossed on the way to the previews.
+pub(super) const TIMER_AIM: usize = 10;
+/// How long the pointer must stay on it for its previews to show.
+const AIM_MS: u32 = 300;
+/// Looks in a row that must find it elsewhere: long enough to cross the gap
+/// between the dock and the previews.
+const AWAY_LOOKS: u32 = 3;
+
+/// Whether the pointer, moving `from` → `to` (screen px), is heading for
+/// previews at `target` beside a dock on `side`: it is inside the triangle
+/// from where it was to their near edge. Crossing another button on the
+/// way there then doesn't swap them.
+pub(super) fn aims_at(from: (i32, i32), to: (i32, i32), target: RectI, side: Side) -> bool {
+    if from == to {
+        return false;
+    }
+    let (b, c) = match side {
+        Side::Bottom => ((target.left, target.bottom), (target.right, target.bottom)),
+        Side::Top => ((target.left, target.top), (target.right, target.top)),
+        Side::Left => ((target.left, target.top), (target.left, target.bottom)),
+        Side::Right => ((target.right, target.top), (target.right, target.bottom)),
+    };
+    in_triangle(to, from, b, c)
+}
+
+/// `p` inside or on the triangle `a`, `b`, `c`.
+fn in_triangle(p: (i32, i32), a: (i32, i32), b: (i32, i32), c: (i32, i32)) -> bool {
+    let turn = |o: (i32, i32), u: (i32, i32)| i64::from(u.0 - o.0) * i64::from(p.1 - o.1) - i64::from(u.1 - o.1) * i64::from(p.0 - o.0);
+    let (d1, d2, d3) = (turn(a, b), turn(b, c), turn(c, a));
+    let left = d1 < 0 || d2 < 0 || d3 < 0;
+    let right = d1 > 0 || d2 > 0 || d3 > 0;
+    !(left && right)
+}
+
+fn pointer_in(r: RectI) -> bool {
+    let mut p = POINT::default();
+    unsafe { GetCursorPos(&mut p) }.is_ok() && r.contains(p.x, p.y)
+}
+
+impl Host {
+    /// Opens the previews of app `g` beside its button on dock `i`. Whether
+    /// it did: an app without windows, or with too many, has none.
+    pub(super) fn show_peek(&mut self, i: usize, g: usize) -> bool {
+        let Some(group) = self.bar_groups(i).get(g).cloned() else { return false };
+        let (key, windows) = (group.key, group.windows);
+        let Some(anchor) = self.bars[i].part_on_screen(BarHit::Task(g)) else { return false };
+        if self.peek.as_ref().is_some_and(|p| p.key == key && p.bar == i && p.windows == windows) {
+            return true;
+        }
+        self.open_peek(i, key, windows, anchor)
+    }
+
+    fn open_peek(&mut self, i: usize, key: String, windows: Vec<isize>, anchor: RectI) -> bool {
+        let mon = self.bars[i].monitor.clone();
+        let vertical = self.side.is_vertical();
+        let room = if vertical { mon.rect.height() } else { mon.rect.width() } as f32 / mon.scale;
+        if !peek::fits(windows.len(), vertical, room) {
+            self.close_peek();
+            return false;
+        }
+        self.tip.hide();
+        let of = PeekOf { key: &key, bar: i, anchor, monitor: &mon, side: self.side, windows };
+        match Peek::open(&self.dev, &self.theme, of) {
+            Ok(p) => {
+                self.draw_peek(&p);
+                p.show();
+                self.peek = Some(p);
+                unsafe {
+                    SetTimer(Some(self.bars[i].hwnd), TIMER_PEEK, PEEK_MS, None);
+                }
+                true
+            }
+            Err(e) => {
+                log::debug(&format!("taskbar previews failed: {e}"));
+                false
+            }
+        }
+    }
+
+    fn draw_peek(&self, p: &Peek) {
+        let active = self.tasks.active();
+        let titles: Vec<(String, bool)> =
+            p.windows.iter().map(|h| (self.tasks.window(*h).map(|w| w.title.clone()).unwrap_or_default(), Some(*h) == active)).collect();
+        p.draw(&self.dev, &self.text, &self.theme, &titles);
+    }
+
+    pub(super) fn close_peek(&mut self) {
+        let Some(p) = self.peek.take() else { return };
+        // The dock stayed as it was for them (see `on_bar_left`).
+        let left = self.bars.get(p.bar).is_some_and(|b| !pointer_in(b.rect));
+        if left && self.hover.is_none() {
+            self.move_lens(p.bar, None);
+            self.bars[p.bar].show_hover(None, &self.theme);
+        }
+    }
+
+    /// The pointer left dock `i`. On its way to the button's previews, the
+    /// dock stays swollen and the button lit: going back and forth between
+    /// them would otherwise make it shrink and grow every time. The hover is
+    /// forgotten all the same, so coming back to the button tracks it again.
+    pub(super) fn on_bar_left(&mut self, i: usize) {
+        if self.peek.as_ref().is_some_and(|p| p.bar == i) {
+            self.hover = None;
+            self.tip.hide();
+            return;
+        }
+        self.move_lens(i, None);
+        self.set_hover(i, None);
+    }
+
+    /// Keeps open previews in step with the app's windows.
+    pub(super) fn refresh_peek(&mut self) {
+        let Some(p) = &self.peek else { return };
+        let now = self.bar_groups(p.bar).into_iter().find(|g| g.key == p.key).map(|g| g.windows).unwrap_or_default();
+        if now == p.windows {
+            self.draw_peek(p);
+        } else if now.is_empty() {
+            self.close_peek();
+        } else {
+            let (i, key, anchor) = (p.bar, p.key.clone(), p.anchor);
+            self.open_peek(i, key, now, anchor);
+        }
+    }
+
+    /// With previews up, another app's button shows its own at once,
+    /// unless the pointer is only crossing it on its way to the previews.
+    pub(super) fn peek_follows(&mut self, i: usize, part: Option<BarHit>) {
+        let mut p = POINT::default();
+        let now = unsafe { GetCursorPos(&mut p) }.is_ok().then_some((p.x, p.y));
+        let from = std::mem::replace(&mut self.aim, now);
+        self.aim_wait = None;
+        let Some(shown) = &self.peek else { return };
+        let Some(BarHit::Task(g)) = part else { return };
+        if let (Some(f), Some(t)) = (from, now)
+            && aims_at(f, t, shown.rect, self.side)
+        {
+            self.aim_wait = Some((i, g));
+            unsafe {
+                SetTimer(Some(self.bars[i].hwnd), TIMER_AIM, AIM_MS, None);
+            }
+            return;
+        }
+        if !self.show_peek(i, g) {
+            self.close_peek();
+        }
+    }
+
+    /// The pointer stayed on a button it crossed: its previews show now,
+    /// unless it went on into the previews.
+    pub(super) fn on_aim_timer(&mut self, i: usize) {
+        unsafe {
+            let _ = KillTimer(Some(self.bars[i].hwnd), TIMER_AIM);
+        }
+        let Some((b, g)) = self.aim_wait.take() else { return };
+        let still = self.hover == Some((self.bars[b].hwnd.0 as isize, BarHit::Task(g)));
+        if still && self.peek.as_ref().is_some_and(|p| !pointer_in(p.rect)) && !self.show_peek(b, g) {
+            self.close_peek();
+        }
+    }
+
+    pub(super) fn on_peek_timer(&mut self, i: usize) {
+        if let Some(p) = &mut self.peek {
+            p.away = if pointer_in(p.rect) || pointer_in(p.anchor) { 0 } else { p.away + 1 };
+            if p.away < AWAY_LOOKS {
+                return;
+            }
+        }
+        unsafe {
+            let _ = KillTimer(Some(self.bars[i].hwnd), TIMER_PEEK);
+        }
+        self.close_peek();
+    }
+
+    /// Messages for the previews' window.
+    pub(super) fn on_peek(&mut self, msg: u32, lp: LPARAM) -> Option<LRESULT> {
+        let theme = self.theme.clone();
+        let p = self.peek.as_mut()?;
+        let (x, y) = point(lp);
+        match msg {
+            WM_MOUSEMOVE => {
+                if !p.tracking {
+                    let mut t = TRACKMOUSEEVENT { cbSize: size_of::<TRACKMOUSEEVENT>() as u32, dwFlags: TME_LEAVE, hwndTrack: p.hwnd, dwHoverTime: 0 };
+                    p.tracking = unsafe { TrackMouseEvent(&mut t) }.is_ok();
+                }
+                let hit = p.hit(x, y);
+                if hit != p.hover {
+                    p.hover = hit;
+                    p.show_hover(&theme);
+                }
+            }
+            WM_MOUSELEAVE => {
+                p.tracking = false;
+                p.hover = None;
+                p.show_hover(&theme);
+            }
+            WM_LBUTTONUP | WM_MBUTTONUP => match p.hit(x, y) {
+                Some(PeekHit::Open(k)) if msg == WM_LBUTTONUP => {
+                    let h = p.windows[k];
+                    self.close_peek();
+                    winwatch::activate(h);
+                }
+                // The middle button closes a window, as in Windows.
+                Some(PeekHit::Open(k) | PeekHit::Close(k)) => winwatch::close(p.windows[k]),
+                None => {}
+            },
+            _ => return None,
+        }
+        Some(LRESULT(0))
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Previews above a bottom dock: from x 400 to 800, their bottom at y 900.
+    const ABOVE: RectI = RectI { left: 400, top: 600, right: 800, bottom: 900 };
+
+    #[test]
+    fn moving_up_and_across_towards_the_previews_is_aiming_at_them() {
+        // From the button at (450, 1000), up and to the right.
+        assert!(aims_at((450, 1000), (480, 980), ABOVE, Side::Bottom));
+        // Straight along the dock to the next button is not.
+        assert!(!aims_at((450, 1000), (500, 1000), ABOVE, Side::Bottom));
+        // Down, away from them, is not.
+        assert!(!aims_at((450, 1000), (460, 1010), ABOVE, Side::Bottom));
+        // Not moving at all is not.
+        assert!(!aims_at((450, 1000), (450, 1000), ABOVE, Side::Bottom));
+    }
+
+    #[test]
+    fn on_a_side_dock_the_previews_are_aimed_at_sideways() {
+        // Previews right of a left dock: their left edge at x 100.
+        let right = RectI { left: 100, top: 300, right: 400, bottom: 700 };
+        assert!(aims_at((30, 350), (50, 380), right, Side::Left));
+        assert!(!aims_at((30, 350), (30, 400), right, Side::Left));
+    }
+}

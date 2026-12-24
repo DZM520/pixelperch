@@ -1,1 +1,402 @@
-Ly8hIFB1cmUgbGF5b3V0IG9mIG9uZSBkb2NrOiBTdGFydCBhbmQgdGhlIGFwcCBpY29ucywgYSBkaXZpZGVyLCB0aGVuIHRoZQovLyEgIl4iIGJ1dHRvbiwgdHJheSBpY29ucywgYmF0dGVyeSBhbmQgY2xvY2suCi8vIQovLyEgQSBkb2NrIGxheXMgb3V0IGFsb25nIGl0cyBsZW5ndGg6IGxlZnQgdG8gcmlnaHQgb24gYSBib3R0b20gb3IgdG9wCi8vISBkb2NrLCB0b3AgdG8gYm90dG9tIG9uIGEgbGVmdCBvciByaWdodCBvbmUuIEJlbG93LCAiYWxvbmciIHNpemVzIGFyZQovLyEgbWVhc3VyZWQgdGhhdCB3YXk7IGV2ZXJ5IGNlbGwgc3BhbnMgdGhlIGRvY2sncyBmdWxsIHRoaWNrbmVzcywgYW5kCi8vISBwb3NpdGlvbnMgYXJlIHJlbGF0aXZlIHRvIHRoZSBkb2NrJ3Mgb3duIGNvcm5lci4KCnVzZSBjcmF0ZTo6bGF5b3V0OjpSZWN0RjsKCi8vLyBTcGFjZSBiZWZvcmUgdGhlIGZpcnN0IGNlbGwgYW5kIGFmdGVyIHRoZSBsYXN0LgpwdWIgY29uc3QgRE9DS19QQUQ6IGYzMiA9IDYuMDsKcHViIGNvbnN0IEJVVFRPTl9XOiBmMzIgPSAzNi4wOwovLy8gVGhlIHNsb3QgaG9sZGluZyB0aGUgdGhpbiBsaW5lIGJldHdlZW4gdGhlIGFwcHMgYW5kIHRoZSByZXN0LgpwdWIgY29uc3QgRElWSURFUjogZjMyID0gMTMuMDsKcHViIGNvbnN0IENIRVZST05fVzogZjMyID0gMjYuMDsKcHViIGNvbnN0IFRSQVlfVzogZjMyID0gMzAuMDsKLy8vIEJhdHRlcnkgaWNvbiBhbmQgcGVyY2VudGFnZSwgc2lkZSBieSBzaWRlIChzdGFja2VkIG9uIGEgdmVydGljYWwgZG9jaykuCnB1YiBjb25zdCBCQVRURVJZX0xFTjogZjMyID0gNjIuMDsKcHViIGNvbnN0IEJBVFRFUllfTEVOX1Y6IGYzMiA9IDQwLjA7Ci8vLyBUaW1lIG92ZXIgZGF0ZSAodGhlIHNob3J0IHR3by1saW5lIGNsb2NrIG9uIGEgdmVydGljYWwgZG9jaykuCnB1YiBjb25zdCBDTE9DS19MRU46IGYzMiA9IDc0LjA7CnB1YiBjb25zdCBDTE9DS19MRU5fVjogZjMyID0gNDAuMDsKLy8vIFRoZSBrZXlib2FyZCBsYW5ndWFnZTogdGhyZWUgbGV0dGVycyBvdmVyIHR3byAob25lIGxpbmUgZG93biBhIHNpZGUpLgpwdWIgY29uc3QgTEFOR19MRU46IGYzMiA9IDQ4LjA7CnB1YiBjb25zdCBMQU5HX0xFTl9WOiBmMzIgPSAzNi4wOwovLy8gVGhlIG5ldHdvcmsncyBzcGVlZCBiZXNpZGUgaXRzIGljb24gKHVuZGVyIGl0IGRvd24gYSBzaWRlKSwgd2hlbiBpdAovLy8gYWx3YXlzIHNob3dzLgpwdWIgY29uc3QgU1BFRURfTEVOOiBmMzIgPSA0Ni4wOwpwdWIgY29uc3QgU1BFRURfTEVOX1Y6IGYzMiA9IDM0LjA7Ci8vLyBUaGUgc3BlZWQgb24gaXRzIG93biwgd2l0aCB0aGUgbmV0d29yayBpY29uIHR1cm5lZCBvZmYuCnB1YiBjb25zdCBTUEVFRF9BTE9ORV9MRU46IGYzMiA9IDUyLjA7Ci8vLyBUaGUgc3RyaXAgdGhhdCBzaG93cyB0aGUgZGVza3RvcCwgYXQgdGhlIHZlcnkgZW5kLgpwdWIgY29uc3QgREVTS1RPUF9XOiBmMzIgPSAyMi4wOwoKLy8vIFdoZXJlIGV2ZXJ5dGhpbmcgb24gb25lIGRvY2sgZ29lcyAoRElQcywgZnJvbSB0aGUgZG9jaydzIGNvcm5lcikuCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxLCBEZWZhdWx0KV0KcHViIHN0cnVjdCBEb2NrUGFydHMgewogICAgLy8vIFRoZSBkb2NrJ3MgbGVuZ3RoLgogICAgcHViIGxlbjogZjMyLAogICAgcHViIHN0YXJ0OiBSZWN0RiwKICAgIC8vLyBOb25lIHdoZW4gaXQncyBzd2l0Y2hlZCBvZmYuCiAgICBwdWIgc2VhcmNoOiBPcHRpb248UmVjdEY+LAogICAgcHViIHRhc2tzOiBWZWM8UmVjdEY+LAogICAgLy8vIFNob3duIHdoZW4gbm90IGV2ZXJ5IGFwcCBmaXRzOyBsaXN0cyB0aGUgcmVzdC4KICAgIHB1YiBtb3JlOiBPcHRpb248UmVjdEY+LAogICAgcHViIGRpdmlkZXI6IFJlY3RGLAogICAgLy8vIFRoZSAiXiIgYnV0dG9uIGZvciB0cmF5IGljb25zIGtlcHQgb2ZmIHRoZSBkb2NrLgogICAgcHViIGNoZXZyb246IE9wdGlvbjxSZWN0Rj4sCiAgICBwdWIgdHJheTogVmVjPFJlY3RGPiwKICAgIC8vLyBOb25lIG9uIGEgUEMgd2l0aG91dCBhIG1pY3JvcGhvbmUsIG9yIHdoZW4gaXQncyBzd2l0Y2hlZCBvZmYuCiAgICBwdWIgbWljOiBPcHRpb248UmVjdEY+LAogICAgLy8vIE9ubHkgd2l0aCBtb3JlIHRoYW4gb25lIGtleWJvYXJkIGxhbmd1YWdlLgogICAgcHViIGxhbmc6IE9wdGlvbjxSZWN0Rj4sCiAgICAvLy8gVGhlIG5ldHdvcms6IGl0cyBzcGVlZCBvbiBhIGNsaWNrLgogICAgcHViIG5ldDogT3B0aW9uPFJlY3RGPiwKICAgIC8vLyBUaGUgc3BlYWtlcjogaXRzIGxldmVsLCB0aGUgdm9sdW1lIG9uIGEgY2xpY2sgKCMzNykuCiAgICBwdWIgc291bmQ6IE9wdGlvbjxSZWN0Rj4sCiAgICAvLy8gUXVpY2sgc2V0dGluZ3MsIG9uIGEgUEMgd2l0aG91dCBhIGJhdHRlcnkuCiAgICBwdWIgcXVpY2s6IE9wdGlvbjxSZWN0Rj4sCiAgICAvLy8gTm9uZSBvbiBhIFBDIHdpdGhvdXQgYSBiYXR0ZXJ5LgogICAgcHViIGJhdHRlcnk6IE9wdGlvbjxSZWN0Rj4sCiAgICAvLy8gT25seSB3aGVuIGl0J3Mgc3dpdGNoZWQgb24gKHRoZSBub3RjaCBzaG93cyB0aGUgdGltZSB0b28pLgogICAgcHViIGNsb2NrOiBPcHRpb248UmVjdEY+LAogICAgLy8vIFRoZSAiU2hvdyBkZXNrdG9wIiBzdHJpcCwgd2hlbiBpdCdzIHN3aXRjaGVkIG9uLgogICAgcHViIGRlc2t0b3A6IE9wdGlvbjxSZWN0Rj4sCn0KCi8vLyBXaGF0IGEgZG9jayBob2xkcyBiZXNpZGVzIFN0YXJ0LgojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIERlZmF1bHQpXQpwdWIgc3RydWN0IENvbnRlbnRzIHsKICAgIC8vLyBTdGFydCdzIGJ1dHRvbiBzd2l0Y2hlZCBvZmY6IGl0IHRha2VzIG5vIHJvb20gKCM0MCkuCiAgICBwdWIgbm9fc3RhcnQ6IGJvb2wsCiAgICBwdWIgc2VhcmNoOiBib29sLAogICAgcHViIHRhc2tzOiB1c2l6ZSwKICAgIHB1YiB0cmF5OiB1c2l6ZSwKICAgIHB1YiBjaGV2cm9uOiBib29sLAogICAgcHViIG1pYzogYm9vbCwKICAgIHB1YiBsYW5nOiBib29sLAogICAgLy8vIFRoZSBuZXR3b3JrJ3MgaWNvbi4KICAgIHB1YiBuZXQ6IGJvb2wsCiAgICAvLy8gVGhlIG5ldHdvcmsncyBzcGVlZCBhbHdheXMgc2hvd3M6IGJlc2lkZSBpdHMgaWNvbiwgb3IgYWxvbmUuCiAgICBwdWIgbmV0X3NwZWVkOiBib29sLAogICAgcHViIHNvdW5kOiBib29sLAogICAgcHViIHF1aWNrOiBib29sLAogICAgcHViIGJhdHRlcnk6IGJvb2wsCiAgICBwdWIgY2xvY2s6IGJvb2wsCiAgICBwdWIgZGVza3RvcDogYm9vbCwKfQoKLy8vIExheXMgb3V0IGEgZG9jayBgdGhpY2tgIERJUHMgdGhpY2sgdGhhdCBtYXkgYmUgYXQgbW9zdCBgbWF4X2xlbmAgbG9uZywKLy8vIHdpdGggU3RhcnQncyBhbmQgdGhlIGFwcHMnIGJ1dHRvbnMgYGJ1dHRvbmAgbG9uZy4KcHViIGZuIGxheW91dF9kb2NrKHRoaWNrOiBmMzIsIG1heF9sZW46IGYzMiwgdmVydGljYWw6IGJvb2wsIGNvbnRlbnRzOiBDb250ZW50cywgYnV0dG9uOiBmMzIpIC0+IERvY2tQYXJ0cyB7CiAgICBsZXQgQ29udGVudHMgeyBub19zdGFydCwgc2VhcmNoLCB0YXNrcywgdHJheSwgY2hldnJvbiwgbWljLCBsYW5nLCBuZXQsIG5ldF9zcGVlZCwgc291bmQsIHF1aWNrLCBiYXR0ZXJ5LCBjbG9jaywgZGVza3RvcCB9ID0gY29udGVudHM7CiAgICBsZXQgY2VsbCA9IHxhdDogZjMyLCBzaXplOiBmMzJ8IHsKICAgICAgICBpZiB2ZXJ0aWNhbCB7IFJlY3RGIHsgeDogMC4wLCB5OiBhdCwgdzogdGhpY2ssIGg6IHNpemUgfSB9IGVsc2UgeyBSZWN0RiB7IHg6IGF0LCB5OiAwLjAsIHc6IHNpemUsIGg6IHRoaWNrIH0gfQogICAgfTsKICAgIGxldCAoYmF0dGVyeV9sZW4sIGNsb2NrX2xlbikgPSBpZiB2ZXJ0aWNhbCB7IChCQVRURVJZX0xFTl9WLCBDTE9DS19MRU5fVikgfSBlbHNlIHsgKEJBVFRFUllfTEVOLCBDTE9DS19MRU4pIH07CiAgICBsZXQgYmF0dGVyeV9sZW4gPSBpZiBiYXR0ZXJ5IHsgYmF0dGVyeV9sZW4gfSBlbHNlIHsgMC4wIH07CiAgICBsZXQgY2xvY2tfbGVuID0gaWYgY2xvY2sgeyBjbG9ja19sZW4gfSBlbHNlIHsgMC4wIH07CiAgICAvLyBXaXRoIG5vdGhpbmcgYWZ0ZXIgaXQsIHRoZXJlIGlzIG5vdGhpbmcgdG8gZGl2aWRlLgogICAgbGV0IGRpdmlkZXJfbGVuID0gaWYgdHJheSA+IDAgfHwgY2hldnJvbiB8fCBtaWMgfHwgbGFuZyB8fCBuZXQgfHwgc291bmQgfHwgcXVpY2sgfHwgYmF0dGVyeSB8fCBjbG9jayB8fCBkZXNrdG9wIHsgRElWSURFUiB9IGVsc2UgeyAwLjAgfTsKICAgIGxldCBkZXNrdG9wX2xlbiA9IGlmIGRlc2t0b3AgeyBERVNLVE9QX1cgfSBlbHNlIHsgMC4wIH07CiAgICBsZXQgbWljX2xlbiA9IGlmIG1pYyB7IFRSQVlfVyB9IGVsc2UgeyAwLjAgfTsKICAgIGxldCBuZXRfbGVuID0gbWF0Y2ggKG5ldCwgbmV0X3NwZWVkLCB2ZXJ0aWNhbCkgewogICAgICAgIChfLCBmYWxzZSwgXykgPT4gVFJBWV9XLAogICAgICAgICh0cnVlLCB0cnVlLCBmYWxzZSkgPT4gVFJBWV9XICsgU1BFRURfTEVOLAogICAgICAgICh0cnVlLCB0cnVlLCB0cnVlKSA9PiBUUkFZX1cgKyBTUEVFRF9MRU5fViwKICAgICAgICAoZmFsc2UsIHRydWUsIGZhbHNlKSA9PiBTUEVFRF9BTE9ORV9MRU4sCiAgICAgICAgKGZhbHNlLCB0cnVlLCB0cnVlKSA9PiBTUEVFRF9MRU5fViwKICAgIH07CiAgICBsZXQgbmV0ID0gbmV0IHx8IG5ldF9zcGVlZDsKICAgIGxldCBpY29uc19sZW4gPSBpZiBuZXQgeyBuZXRfbGVuIH0gZWxzZSB7IDAuMCB9ICsgVFJBWV9XICogKHVzaXplOjpmcm9tKHNvdW5kKSArIHVzaXplOjpmcm9tKHF1aWNrKSkgYXMgZjMyOwogICAgbGV0IGxhbmdfbGVuID0gbWF0Y2ggKGxhbmcsIHZlcnRpY2FsKSB7CiAgICAgICAgKGZhbHNlLCBfKSA9PiAwLjAsCiAgICAgICAgKHRydWUsIGZhbHNlKSA9PiBMQU5HX0xFTiwKICAgICAgICAodHJ1ZSwgdHJ1ZSkgPT4gTEFOR19MRU5fViwKICAgIH07CiAgICBsZXQgdGFpbCA9IGRpdmlkZXJfbGVuICsgaWYgY2hldnJvbiB7IENIRVZST05fVyB9IGVsc2UgeyAwLjAgfSArIFRSQVlfVyAqIHRyYXkgYXMgZjMyICsgbWljX2xlbiArIGxhbmdfbGVuICsgaWNvbnNfbGVuICsgYmF0dGVyeV9sZW4gKyBjbG9ja19sZW4gKyBkZXNrdG9wX2xlbjsKICAgIGxldCBzZWFyY2hfbGVuID0gaWYgc2VhcmNoIHsgYnV0dG9uIH0gZWxzZSB7IDAuMCB9OwogICAgbGV0IHN0YXJ0X2xlbiA9IGlmIG5vX3N0YXJ0IHsgMC4wIH0gZWxzZSB7IGJ1dHRvbiB9OwogICAgbGV0IGZpeGVkID0gRE9DS19QQUQgKyBzdGFydF9sZW4gKyBzZWFyY2hfbGVuICsgdGFpbCArIERPQ0tfUEFEOwoKICAgIC8vIFdoZW4gdGhlIGFwcHMgZG9uJ3QgZml0LCBrZWVwIGEgc2xvdCBmb3IgIm1vcmUiLgogICAgbGV0IChzaG93biwgbW9yZSkgPSBpZiBmaXhlZCArIGJ1dHRvbiAqIHRhc2tzIGFzIGYzMiA8PSBtYXhfbGVuIHsKICAgICAgICAodGFza3MsIGZhbHNlKQogICAgfSBlbHNlIHsKICAgICAgICAoKCgobWF4X2xlbiAtIGZpeGVkIC0gYnV0dG9uKSAvIGJ1dHRvbikuZmxvb3IoKS5tYXgoMC4wKSBhcyB1c2l6ZSkubWluKHRhc2tzKSwgdHJ1ZSkKICAgIH07CgogICAgbGV0IG11dCBhdCA9IERPQ0tfUEFEOwogICAgbGV0IG11dCB0YWtlID0gfHNpemU6IGYzMnwgewogICAgICAgIGxldCByID0gY2VsbChhdCwgc2l6ZSk7CiAgICAgICAgYXQgKz0gc2l6ZTsKICAgICAgICByCiAgICB9OwogICAgbGV0IHN0YXJ0ID0gdGFrZShzdGFydF9sZW4pOwogICAgbGV0IHNlYXJjaCA9IHNlYXJjaC50aGVuKHx8IHRha2Uoc2VhcmNoX2xlbikpOwogICAgbGV0IHRhc2tfY2VsbHMgPSAoMC4uc2hvd24pLm1hcCh8X3wgdGFrZShidXR0b24pKS5jb2xsZWN0KCk7CiAgICBsZXQgbW9yZSA9IG1vcmUudGhlbih8fCB0YWtlKGJ1dHRvbikpOwogICAgbGV0IGRpdmlkZXIgPSB0YWtlKGRpdmlkZXJfbGVuKTsKICAgIGxldCBjaGV2cm9uID0gY2hldnJvbi50aGVuKHx8IHRha2UoQ0hFVlJPTl9XKSk7CiAgICBsZXQgdHJheV9jZWxscyA9ICgwLi50cmF5KS5tYXAofF98IHRha2UoVFJBWV9XKSkuY29sbGVjdCgpOwogICAgbGV0IG1pYyA9IG1pYy50aGVuKHx8IHRha2UobWljX2xlbikpOwogICAgbGV0IGxhbmcgPSBsYW5nLnRoZW4ofHwgdGFrZShsYW5nX2xlbikpOwogICAgbGV0IG5ldCA9IG5ldC50aGVuKHx8IHRha2UobmV0X2xlbikpOwogICAgbGV0IHNvdW5kID0gc291bmQudGhlbih8fCB0YWtlKFRSQVlfVykpOwogICAgbGV0IHF1aWNrID0gcXVpY2sudGhlbih8fCB0YWtlKFRSQVlfVykpOwogICAgbGV0IGJhdHRlcnkgPSBiYXR0ZXJ5LnRoZW4ofHwgdGFrZShiYXR0ZXJ5X2xlbikpOwogICAgbGV0IGNsb2NrID0gY2xvY2sudGhlbih8fCB0YWtlKGNsb2NrX2xlbikpOwogICAgbGV0IGRlc2t0b3AgPSBkZXNrdG9wLnRoZW4ofHwgdGFrZShkZXNrdG9wX2xlbikpOwogICAgRG9ja1BhcnRzIHsgbGVuOiBhdCArIERPQ0tfUEFELCBzdGFydCwgc2VhcmNoLCB0YXNrczogdGFza19jZWxscywgbW9yZSwgZGl2aWRlciwgY2hldnJvbiwgdHJheTogdHJheV9jZWxscywgbWljLCBsYW5nLCBuZXQsIHNvdW5kLCBxdWljaywgYmF0dGVyeSwgY2xvY2ssIGRlc2t0b3AgfQp9CgovLy8gVGhlIHNhbWUgZG9jayBzdHJldGNoZWQgdG8gYHNwYW5gIChESVApOiBTdGFydCBhbmQgdGhlIGFwcHMKLy8vIGNlbnRyZWQgb24gaXQsIGFuZCBmcm9tIHRoZSBkaXZpZGVyIG9uIGF0IGl0cyBmYXIgZW5kLCBhcyBXaW5kb3dzJwovLy8gdGFza2JhciBoYXMgdGhlbS4gQXBwcyB0aGF0IGNhbid0IGJlIGNlbnRyZWQgc3RvcCBiZWZvcmUgdGhlIGRpdmlkZXIuCnB1YiBmbiBzdHJldGNoKHBhcnRzOiAmRG9ja1BhcnRzLCBzcGFuOiBmMzIsIHZlcnRpY2FsOiBib29sKSAtPiBEb2NrUGFydHMgewogICAgbGV0IHJvb20gPSBzcGFuIC0gcGFydHMubGVuOwogICAgaWYgcm9vbSA8PSAwLjAgewogICAgICAgIHJldHVybiBwYXJ0cy5jbG9uZSgpOwogICAgfQogICAgbGV0IGFsb25nID0gfHI6ICZSZWN0RnwgaWYgdmVydGljYWwgeyAoci55LCByLmgpIH0gZWxzZSB7IChyLngsIHIudykgfTsKICAgIGxldCBsYXN0ID0gcGFydHMubW9yZS5vcihwYXJ0cy50YXNrcy5sYXN0KCkuY29waWVkKCkpLnVud3JhcF9vcihwYXJ0cy5zdGFydCk7CiAgICBsZXQgKGZyb20sIF8pID0gYWxvbmcoJnBhcnRzLnN0YXJ0KTsKICAgIGxldCAoYXQsIGxlbikgPSBhbG9uZygmbGFzdCk7CiAgICBsZXQgaGVhZCA9ICgoc3BhbiAtIGZyb20gLSAoYXQgKyBsZW4pKSAvIDIuMCkuY2xhbXAoMC4wLCByb29tKTsKICAgIGxldCBzaGlmdCA9IHxieTogZjMyfCBtb3ZlIHxyOiBSZWN0RnwgaWYgdmVydGljYWwgeyBSZWN0RiB7IHk6IHIueSArIGJ5LCAuLnIgfSB9IGVsc2UgeyBSZWN0RiB7IHg6IHIueCArIGJ5LCAuLnIgfSB9OwogICAgbGV0IChoLCB0KSA9IChzaGlmdChoZWFkKSwgc2hpZnQocm9vbSkpOwogICAgRG9ja1BhcnRzIHsKICAgICAgICBsZW46IHNwYW4sCiAgICAgICAgc3RhcnQ6IGgocGFydHMuc3RhcnQpLAogICAgICAgIHNlYXJjaDogcGFydHMuc2VhcmNoLm1hcChoKSwKICAgICAgICB0YXNrczogcGFydHMudGFza3MuaXRlcigpLmNvcGllZCgpLm1hcChoKS5jb2xsZWN0KCksCiAgICAgICAgbW9yZTogcGFydHMubW9yZS5tYXAoaCksCiAgICAgICAgZGl2aWRlcjogdChwYXJ0cy5kaXZpZGVyKSwKICAgICAgICBjaGV2cm9uOiBwYXJ0cy5jaGV2cm9uLm1hcCh0KSwKICAgICAgICB0cmF5OiBwYXJ0cy50cmF5Lml0ZXIoKS5jb3BpZWQoKS5tYXAodCkuY29sbGVjdCgpLAogICAgICAgIG1pYzogcGFydHMubWljLm1hcCh0KSwKICAgICAgICBsYW5nOiBwYXJ0cy5sYW5nLm1hcCh0KSwKICAgICAgICBuZXQ6IHBhcnRzLm5ldC5tYXAodCksCiAgICAgICAgc291bmQ6IHBhcnRzLnNvdW5kLm1hcCh0KSwKICAgICAgICBxdWljazogcGFydHMucXVpY2subWFwKHQpLAogICAgICAgIGJhdHRlcnk6IHBhcnRzLmJhdHRlcnkubWFwKHQpLAogICAgICAgIGNsb2NrOiBwYXJ0cy5jbG9jay5tYXAodCksCiAgICAgICAgZGVza3RvcDogcGFydHMuZGVza3RvcC5tYXAodCksCiAgICB9Cn0KCmltcGwgRG9ja1BhcnRzIHsKICAgIC8vLyBUaGUgc2FtZSBwYXJ0cyB3aXRoIGV2ZXJ5IGNlbGwgbW92ZWQgYnkgKGBkeGAsIGBkeWApOiBmcm9tIHRoZSBkb2NrJ3MKICAgIC8vLyBjb3JuZXIgdG8gaXRzIHBsYWNlIGluIGEgbGFyZ2VyIHdpbmRvdy4KICAgIHB1YiBmbiBtb3ZlZCgmc2VsZiwgZHg6IGYzMiwgZHk6IGYzMikgLT4gRG9ja1BhcnRzIHsKICAgICAgICBsZXQgbSA9IHxyOiBSZWN0RnwgUmVjdEYgeyB4OiByLnggKyBkeCwgeTogci55ICsgZHksIC4uciB9OwogICAgICAgIERvY2tQYXJ0cyB7CiAgICAgICAgICAgIGxlbjogc2VsZi5sZW4sCiAgICAgICAgICAgIHN0YXJ0OiBtKHNlbGYuc3RhcnQpLAogICAgICAgICAgICBzZWFyY2g6IHNlbGYuc2VhcmNoLm1hcChtKSwKICAgICAgICAgICAgdGFza3M6IHNlbGYudGFza3MuaXRlcigpLmNvcGllZCgpLm1hcChtKS5jb2xsZWN0KCksCiAgICAgICAgICAgIG1vcmU6IHNlbGYubW9yZS5tYXAobSksCiAgICAgICAgICAgIGRpdmlkZXI6IG0oc2VsZi5kaXZpZGVyKSwKICAgICAgICAgICAgY2hldnJvbjogc2VsZi5jaGV2cm9uLm1hcChtKSwKICAgICAgICAgICAgdHJheTogc2VsZi50cmF5Lml0ZXIoKS5jb3BpZWQoKS5tYXAobSkuY29sbGVjdCgpLAogICAgICAgICAgICBtaWM6IHNlbGYubWljLm1hcChtKSwKICAgICAgICAgICAgbGFuZzogc2VsZi5sYW5nLm1hcChtKSwKICAgICAgICAgICAgbmV0OiBzZWxmLm5ldC5tYXAobSksCiAgICAgICAgICAgIHNvdW5kOiBzZWxmLnNvdW5kLm1hcChtKSwKICAgICAgICAgICAgcXVpY2s6IHNlbGYucXVpY2subWFwKG0pLAogICAgICAgICAgICBiYXR0ZXJ5OiBzZWxmLmJhdHRlcnkubWFwKG0pLAogICAgICAgICAgICBjbG9jazogc2VsZi5jbG9jay5tYXAobSksCiAgICAgICAgICAgIGRlc2t0b3A6IHNlbGYuZGVza3RvcC5tYXAobSksCiAgICAgICAgfQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAvLy8gSnVzdCB0aGUgYmF0dGVyeSBhbmQgdGhlIGNsb2NrLgogICAgY29uc3QgRU5EUzogQ29udGVudHMgPSBDb250ZW50cyB7IG5vX3N0YXJ0OiBmYWxzZSwgc2VhcmNoOiBmYWxzZSwgdGFza3M6IDAsIHRyYXk6IDAsIGNoZXZyb246IGZhbHNlLCBtaWM6IGZhbHNlLCBsYW5nOiBmYWxzZSwgbmV0OiBmYWxzZSwgc291bmQ6IGZhbHNlLCBuZXRfc3BlZWQ6IGZhbHNlLCBxdWljazogZmFsc2UsIGJhdHRlcnk6IHRydWUsIGNsb2NrOiB0cnVlLCBkZXNrdG9wOiBmYWxzZSB9OwoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9zaG93X2Rlc2t0b3Bfc3RyaXBfZW5kc190aGVfZG9jaygpIHsKICAgICAgICBsZXQgYWxsID0gQ29udGVudHMgeyBub19zdGFydDogZmFsc2UsIHNlYXJjaDogZmFsc2UsIHRhc2tzOiAzLCB0cmF5OiAxLCBjaGV2cm9uOiB0cnVlLCBtaWM6IHRydWUsIGxhbmc6IGZhbHNlLCBuZXQ6IGZhbHNlLCBzb3VuZDogZmFsc2UsIG5ldF9zcGVlZDogZmFsc2UsIHF1aWNrOiBmYWxzZSwgYmF0dGVyeTogdHJ1ZSwgY2xvY2s6IHRydWUsIGRlc2t0b3A6IGZhbHNlIH07CiAgICAgICAgbGV0IHdpdGhvdXQgPSBsYXlvdXRfZG9jayg0OC4wLCAxNTM2LjAsIGZhbHNlLCBhbGwsIEJVVFRPTl9XKTsKICAgICAgICBsZXQgd2l0aCA9IGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIENvbnRlbnRzIHsgZGVza3RvcDogdHJ1ZSwgLi5hbGwgfSwgQlVUVE9OX1cpOwogICAgICAgIGxldCBkID0gd2l0aC5kZXNrdG9wLmV4cGVjdCgidGhlIHN0cmlwIik7CiAgICAgICAgYXNzZXJ0X2VxISh3aXRoLmxlbiwgd2l0aG91dC5sZW4gKyBERVNLVE9QX1cpOwogICAgICAgIGFzc2VydF9lcSEoKGQueCwgZC53LCBkLmgpLCAod2l0aC5sZW4gLSBET0NLX1BBRCAtIERFU0tUT1BfVywgREVTS1RPUF9XLCA0OC4wKSk7CiAgICAgICAgYXNzZXJ0X2VxISh3aXRob3V0LmRlc2t0b3AsIE5vbmUpOwogICAgICAgIC8vIE9uIGl0cyBvd24gaXQgc3RpbGwgaGFzIGEgZGl2aWRlciBiZWZvcmUgaXQuCiAgICAgICAgbGV0IGFsb25lID0gbGF5b3V0X2RvY2soNDguMCwgMTUzNi4wLCBmYWxzZSwgQ29udGVudHMgeyBkZXNrdG9wOiB0cnVlLCAuLkNvbnRlbnRzOjpkZWZhdWx0KCkgfSwgQlVUVE9OX1cpOwogICAgICAgIGFzc2VydF9lcSEoYWxvbmUuZGl2aWRlci53LCBESVZJREVSKTsKICAgICAgICAvLyBEb3duIGEgc2lkZSBkb2NrIGl0IGVuZHMgdGhlIGNvbHVtbi4KICAgICAgICBsZXQgdiA9IGxheW91dF9kb2NrKDQ4LjAsIDkwMC4wLCB0cnVlLCBDb250ZW50cyB7IGRlc2t0b3A6IHRydWUsIC4uYWxsIH0sIEJVVFRPTl9XKS5kZXNrdG9wLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoKHYudywgdi5oKSwgKDQ4LjAsIERFU0tUT1BfVykpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9rZXlib2FyZF9sYW5ndWFnZV9zaXRzX2JldHdlZW5fdGhlX21pY3JvcGhvbmVfYW5kX3RoZV9iYXR0ZXJ5KCkgewogICAgICAgIGxldCBhbGwgPSBDb250ZW50cyB7IG5vX3N0YXJ0OiBmYWxzZSwgc2VhcmNoOiBmYWxzZSwgdGFza3M6IDMsIHRyYXk6IDEsIGNoZXZyb246IHRydWUsIG1pYzogdHJ1ZSwgbGFuZzogZmFsc2UsIG5ldDogZmFsc2UsIHNvdW5kOiBmYWxzZSwgbmV0X3NwZWVkOiBmYWxzZSwgcXVpY2s6IGZhbHNlLCBiYXR0ZXJ5OiB0cnVlLCBjbG9jazogdHJ1ZSwgZGVza3RvcDogZmFsc2UgfTsKICAgICAgICBsZXQgd2l0aG91dCA9IGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIGFsbCwgQlVUVE9OX1cpOwogICAgICAgIGxldCB3aXRoID0gbGF5b3V0X2RvY2soNDguMCwgMTUzNi4wLCBmYWxzZSwgQ29udGVudHMgeyBsYW5nOiB0cnVlLCAuLmFsbCB9LCBCVVRUT05fVyk7CiAgICAgICAgbGV0IGwgPSB3aXRoLmxhbmcuZXhwZWN0KCJ0aGUgbGFuZ3VhZ2UiKTsKICAgICAgICBhc3NlcnRfZXEhKHdpdGgubGVuLCB3aXRob3V0LmxlbiArIExBTkdfTEVOKTsKICAgICAgICBhc3NlcnRfZXEhKChsLngsIGwudyksICgyMTkuMCArIFRSQVlfVywgTEFOR19MRU4pKTsKICAgICAgICBhc3NlcnRfZXEhKHdpdGguYmF0dGVyeS5tYXAofGJ8IGIueCksIHdpdGhvdXQuYmF0dGVyeS5tYXAofGJ8IGIueCArIExBTkdfTEVOKSk7CiAgICAgICAgYXNzZXJ0X2VxISh3aXRob3V0LmxhbmcsIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEod2l0aC5tb3ZlZCgxMC4wLCAwLjApLmxhbmcubWFwKHxtfCBtLngpLCBTb21lKGwueCArIDEwLjApKTsKICAgICAgICBsZXQgdiA9IGxheW91dF9kb2NrKDQ4LjAsIDkwMC4wLCB0cnVlLCBDb250ZW50cyB7IGxhbmc6IHRydWUsIC4uYWxsIH0sIEJVVFRPTl9XKS5sYW5nLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoKHYudywgdi5oKSwgKDQ4LjAsIExBTkdfTEVOX1YpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX2Z1bGxfd2lkdGhfZG9ja19rZWVwc19pdHNfYXBwc19jZW50cmVkX2FuZF90aGVfcmVzdF9hdF90aGVfZW5kKCkgewogICAgICAgIGxldCBhbGwgPSBDb250ZW50cyB7IG5vX3N0YXJ0OiBmYWxzZSwgc2VhcmNoOiBmYWxzZSwgdGFza3M6IDMsIHRyYXk6IDEsIGNoZXZyb246IHRydWUsIG1pYzogdHJ1ZSwgbGFuZzogdHJ1ZSwgbmV0OiBmYWxzZSwgc291bmQ6IGZhbHNlLCBuZXRfc3BlZWQ6IGZhbHNlLCBxdWljazogZmFsc2UsIGJhdHRlcnk6IHRydWUsIGNsb2NrOiB0cnVlLCBkZXNrdG9wOiB0cnVlIH07CiAgICAgICAgbGV0IGZpdCA9IGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIGFsbCwgQlVUVE9OX1cpOwogICAgICAgIGxldCBmdWxsID0gc3RyZXRjaCgmZml0LCAxNTM2LjAsIGZhbHNlKTsKICAgICAgICBhc3NlcnRfZXEhKGZ1bGwubGVuLCAxNTM2LjApOwogICAgICAgIC8vIFN0YXJ0IGFuZCB0aGUgYXBwcywgY2VudHJlZCBvbiB0aGUgZG9jay4KICAgICAgICBsZXQgKGhlYWRfc3RhcnQsIGhlYWRfZW5kKSA9IChmdWxsLnN0YXJ0LngsIGZ1bGwudGFza3NbMl0ueCArIGZ1bGwudGFza3NbMl0udyk7CiAgICAgICAgYXNzZXJ0ISgoKGhlYWRfc3RhcnQgKyBoZWFkX2VuZCkgLyAyLjAgLSA3NjguMCkuYWJzKCkgPCAwLjAxKTsKICAgICAgICBhc3NlcnRfZXEhKGZ1bGwudGFza3NbMF0ueCAtIGZ1bGwuc3RhcnQueCwgZml0LnRhc2tzWzBdLnggLSBmaXQuc3RhcnQueCk7CiAgICAgICAgLy8gVGhlIHRyYXkgYW5kIHRoZSByZXN0LCBhdCB0aGUgZW5kLCBhcyB0aGV5IHdlcmUgbGFpZCBvdXQuCiAgICAgICAgbGV0IGVuZCA9IGZ1bGwuZGVza3RvcC51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKGVuZC54ICsgZW5kLncsIDE1MzYuMCAtIERPQ0tfUEFEKTsKICAgICAgICBhc3NlcnRfZXEhKGZ1bGwuY2xvY2sudW53cmFwKCkueCAtIGZ1bGwuZGl2aWRlci54LCBmaXQuY2xvY2sudW53cmFwKCkueCAtIGZpdC5kaXZpZGVyLngpOwogICAgICAgIC8vIERvd24gYSBzaWRlLCB0aGUgc2FtZSBhbG9uZyBpdHMgbGVuZ3RoLgogICAgICAgIGxldCB2ID0gc3RyZXRjaCgmbGF5b3V0X2RvY2soNDguMCwgOTAwLjAsIHRydWUsIGFsbCwgQlVUVE9OX1cpLCA5MDAuMCwgdHJ1ZSk7CiAgICAgICAgYXNzZXJ0X2VxISh2LmRlc2t0b3AubWFwKHxkfCBkLnkgKyBkLmgpLCBTb21lKDkwMC4wIC0gRE9DS19QQUQpKTsKICAgICAgICBhc3NlcnRfZXEhKHYuc3RhcnQueCwgMC4wKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX2RvY2tfd2l0aF9ub19yb29tX3RvX3N0cmV0Y2hfc3RheXNfYXNfaXRfaXMoKSB7CiAgICAgICAgbGV0IGZpdCA9IGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIENvbnRlbnRzIHsgc2VhcmNoOiBmYWxzZSwgdGFza3M6IDMwLCAuLkVORFMgfSwgQlVUVE9OX1cpOwogICAgICAgIGFzc2VydF9lcSEoc3RyZXRjaCgmZml0LCBmaXQubGVuLCBmYWxzZSksIGZpdCk7CiAgICAgICAgYXNzZXJ0X2VxIShzdHJldGNoKCZmaXQsIGZpdC5sZW4gLSA1MC4wLCBmYWxzZSksIGZpdCk7CiAgICAgICAgLy8gQXBwcyB0b28gbWFueSB0byBjZW50cmU6IHRoZXkgc3RvcCBiZWZvcmUgdGhlIHRyYXksIG5ldmVyIG9uIGl0LgogICAgICAgIGxldCBjcm93ZGVkID0gbGF5b3V0X2RvY2soNDguMCwgNDAwLjAsIGZhbHNlLCBDb250ZW50cyB7IHNlYXJjaDogZmFsc2UsIHRhc2tzOiA3LCAuLkVORFMgfSwgQlVUVE9OX1cpOwogICAgICAgIGxldCBmdWxsID0gc3RyZXRjaCgmY3Jvd2RlZCwgY3Jvd2RlZC5sZW4gKyAxMC4wLCBmYWxzZSk7CiAgICAgICAgbGV0IGxhc3QgPSBmdWxsLnRhc2tzLmxhc3QoKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKGxhc3QueCArIGxhc3QudyA8PSBmdWxsLmRpdmlkZXIueCArIDAuMDEpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9uZXR3b3JrX2FuZF9xdWlja19zZXR0aW5nc19idXR0b25zX3NpdF9iZWZvcmVfdGhlX2JhdHRlcnkoKSB7CiAgICAgICAgbGV0IHAgPSBsYXlvdXRfZG9jayg0OC4wLCAxNTM2LjAsIGZhbHNlLCBDb250ZW50cyB7IG5ldDogdHJ1ZSwgc291bmQ6IGZhbHNlLCBuZXRfc3BlZWQ6IGZhbHNlLCBxdWljazogdHJ1ZSwgLi5FTkRTIH0sIEJVVFRPTl9XKTsKICAgICAgICBsZXQgKG5ldCwgcXVpY2ssIGJhdHRlcnkpID0gKHAubmV0LnVud3JhcCgpLCBwLnF1aWNrLnVud3JhcCgpLCBwLmJhdHRlcnkudW53cmFwKCkpOwogICAgICAgIGFzc2VydF9lcSEoKG5ldC53LCBxdWljay53KSwgKFRSQVlfVywgVFJBWV9XKSk7CiAgICAgICAgYXNzZXJ0X2VxISgobmV0LnggKyBuZXQudywgcXVpY2sueCArIHF1aWNrLncpLCAocXVpY2sueCwgYmF0dGVyeS54KSk7CiAgICAgICAgYXNzZXJ0X2VxIShwLmxlbiwgbGF5b3V0X2RvY2soNDguMCwgMTUzNi4wLCBmYWxzZSwgRU5EUywgQlVUVE9OX1cpLmxlbiArIDIuMCAqIFRSQVlfVyk7CiAgICAgICAgbGV0IG1vdmVkID0gc3RyZXRjaCgmcCwgcC5sZW4gKyAxMDAuMCwgZmFsc2UpOwogICAgICAgIGFzc2VydF9lcSEobW92ZWQubmV0Lm1hcCh8cnwgci54KSwgU29tZShuZXQueCArIDEwMC4wKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX25ldHdvcmtfd2lkZW5zX2Zvcl9pdHNfc3BlZWRfb25seV93aGVuX3RoYXRfaXNfb24oKSB7CiAgICAgICAgbGV0IG9mZiA9IGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIENvbnRlbnRzIHsgbmV0OiB0cnVlLCAuLkVORFMgfSwgQlVUVE9OX1cpOwogICAgICAgIGxldCBvbiA9IGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIENvbnRlbnRzIHsgbmV0OiB0cnVlLCBuZXRfc3BlZWQ6IHRydWUsIC4uRU5EUyB9LCBCVVRUT05fVyk7CiAgICAgICAgYXNzZXJ0X2VxIShvZmYubmV0LnVud3JhcCgpLncsIFRSQVlfVyk7CiAgICAgICAgYXNzZXJ0X2VxIShvbi5uZXQudW53cmFwKCkudywgVFJBWV9XICsgU1BFRURfTEVOKTsKICAgICAgICBhc3NlcnRfZXEhKG9uLmxlbiwgb2ZmLmxlbiArIFNQRUVEX0xFTik7CiAgICAgICAgYXNzZXJ0X2VxIShvbi5uZXQubWFwKHxufCBuLnggKyBuLncpLCBvbi5iYXR0ZXJ5Lm1hcCh8YnwgYi54KSk7CiAgICAgICAgbGV0IHYgPSBsYXlvdXRfZG9jayg0OC4wLCA5MDAuMCwgdHJ1ZSwgQ29udGVudHMgeyBuZXQ6IHRydWUsIG5ldF9zcGVlZDogdHJ1ZSwgLi5FTkRTIH0sIEJVVFRPTl9XKS5uZXQudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxISgodi53LCB2LmgpLCAoNDguMCwgVFJBWV9XICsgU1BFRURfTEVOX1YpLCAiZG93biBhIHNpZGUsIHRoZSBzcGVlZCBnb2VzIHVuZGVyIHRoZSBpY29uIik7CiAgICAgICAgLy8gV2l0aG91dCB0aGUgbmV0d29yayBpY29uIHRoZSBzcGVlZCBzaG93cyBhbG9uZS4KICAgICAgICBsZXQgYWxvbmUgPSBsYXlvdXRfZG9jayg0OC4wLCAxNTM2LjAsIGZhbHNlLCBDb250ZW50cyB7IG5ldF9zcGVlZDogdHJ1ZSwgLi5FTkRTIH0sIEJVVFRPTl9XKTsKICAgICAgICBhc3NlcnRfZXEhKGFsb25lLm5ldC51bndyYXAoKS53LCBTUEVFRF9BTE9ORV9MRU4pOwogICAgICAgIGFzc2VydF9lcSEoYWxvbmUubGVuLCBvZmYubGVuIC0gVFJBWV9XICsgU1BFRURfQUxPTkVfTEVOKTsKICAgICAgICBsZXQgdiA9IGxheW91dF9kb2NrKDQ4LjAsIDkwMC4wLCB0cnVlLCBDb250ZW50cyB7IG5ldF9zcGVlZDogdHJ1ZSwgLi5FTkRTIH0sIEJVVFRPTl9XKS5uZXQudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxISh2LmgsIFNQRUVEX0xFTl9WKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfc291bmRfYnV0dG9uX3NpdHNfcmlnaHRfYWZ0ZXJfdGhlX25ldHdvcmsoKSB7CiAgICAgICAgbGV0IHAgPSBsYXlvdXRfZG9jayg0OC4wLCAxNTM2LjAsIGZhbHNlLCBDb250ZW50cyB7IG5ldDogdHJ1ZSwgc291bmQ6IHRydWUsIHF1aWNrOiB0cnVlLCAuLkVORFMgfSwgQlVUVE9OX1cpOwogICAgICAgIGxldCAobmV0LCBzb3VuZCwgcXVpY2spID0gKHAubmV0LnVud3JhcCgpLCBwLnNvdW5kLnVud3JhcCgpLCBwLnF1aWNrLnVud3JhcCgpKTsKICAgICAgICBhc3NlcnRfZXEhKHNvdW5kLncsIFRSQVlfVyk7CiAgICAgICAgYXNzZXJ0X2VxISgobmV0LnggKyBuZXQudywgc291bmQueCArIHNvdW5kLncpLCAoc291bmQueCwgcXVpY2sueCksICJXaS1GaSwgc291bmQsIHRoZW4gdGhlIHJlc3QsIGFzIFdpbmRvd3MgaGFzIHRoZW0gKCMzNykiKTsKICAgICAgICBsZXQgd2l0aG91dCA9IGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIENvbnRlbnRzIHsgbmV0OiB0cnVlLCBzb3VuZDogZmFsc2UsIG5ldF9zcGVlZDogZmFsc2UsIHF1aWNrOiB0cnVlLCAuLkVORFMgfSwgQlVUVE9OX1cpOwogICAgICAgIGFzc2VydF9lcSEoKHdpdGhvdXQuc291bmQsIHdpdGhvdXQubGVuKSwgKE5vbmUsIHAubGVuIC0gVFJBWV9XKSk7CiAgICAgICAgbGV0IGFsb25lID0gbGF5b3V0X2RvY2soNDguMCwgMTUzNi4wLCBmYWxzZSwgQ29udGVudHMgeyBzb3VuZDogdHJ1ZSwgLi5Db250ZW50czo6ZGVmYXVsdCgpIH0sIEJVVFRPTl9XKTsKICAgICAgICBhc3NlcnRfZXEhKGFsb25lLmRpdmlkZXIudywgRElWSURFUiwgIml0IG5lZWRzIHRoZSBkaXZpZGVyIGJlZm9yZSBpdCIpOwogICAgICAgIGFzc2VydF9lcSEoc3RyZXRjaCgmcCwgcC5sZW4gKyAxMDAuMCwgZmFsc2UpLnNvdW5kLm1hcCh8cnwgci54KSwgU29tZShzb3VuZC54ICsgMTAwLjApKTsKICAgICAgICBhc3NlcnRfZXEhKHAubW92ZWQoNS4wLCAwLjApLnNvdW5kLm1hcCh8cnwgci54KSwgU29tZShzb3VuZC54ICsgNS4wKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZG9ja19pc19hc19sb25nX2FzX2l0c19jb250ZW50cygpIHsKICAgICAgICBsZXQgYWxsID0gQ29udGVudHMgeyBub19zdGFydDogZmFsc2UsIHNlYXJjaDogZmFsc2UsIHRhc2tzOiAzLCB0cmF5OiAxLCBjaGV2cm9uOiB0cnVlLCBtaWM6IHRydWUsIGxhbmc6IGZhbHNlLCBuZXQ6IGZhbHNlLCBzb3VuZDogZmFsc2UsIG5ldF9zcGVlZDogZmFsc2UsIHF1aWNrOiBmYWxzZSwgYmF0dGVyeTogdHJ1ZSwgY2xvY2s6IHRydWUsIGRlc2t0b3A6IGZhbHNlIH07CiAgICAgICAgbGV0IHAgPSBsYXlvdXRfZG9jayg0OC4wLCAxNTM2LjAsIGZhbHNlLCBhbGwsIEJVVFRPTl9XKTsKICAgICAgICBhc3NlcnRfZXEhKHAubGVuLCAzOTEuMCk7CiAgICAgICAgYXNzZXJ0X2VxISgocC5zdGFydC54LCBwLnRhc2tzWzJdLngsIHAuZGl2aWRlci54LCBwLmNsb2NrLm1hcCh8Y3wgYy54KSksICg2LjAsIDExNC4wLCAxNTAuMCwgU29tZSgzMTEuMCkpKTsKICAgICAgICAvLyBUaGUgbWljcm9waG9uZSBzaXRzIGJldHdlZW4gdGhlIHRyYXkgaWNvbnMgYW5kIHRoZSBiYXR0ZXJ5LgogICAgICAgIGFzc2VydF9lcSEocC5taWMubWFwKHxtfCAobS54LCBtLncpKSwgU29tZSgoMjE5LjAsIFRSQVlfVykpKTsKICAgICAgICAvLyBXaXRob3V0IHRoZSBjbG9jayBpdCBlbmRzIGFmdGVyIHRoZSBiYXR0ZXJ5LgogICAgICAgIGxldCBwID0gbGF5b3V0X2RvY2soNDguMCwgMTUzNi4wLCBmYWxzZSwgQ29udGVudHMgeyBjbG9jazogZmFsc2UsIC4uYWxsIH0sIEJVVFRPTl9XKTsKICAgICAgICBhc3NlcnRfZXEhKChwLmxlbiwgcC5jbG9jayksICgzMTcuMCwgTm9uZSkpOwogICAgICAgIGxldCBwID0gbGF5b3V0X2RvY2soNDguMCwgMTUzNi4wLCBmYWxzZSwgQ29udGVudHMgeyBtaWM6IGZhbHNlLCAuLmFsbCB9LCBCVVRUT05fVyk7CiAgICAgICAgYXNzZXJ0X2VxISgocC5sZW4sIHAubWljKSwgKDM2MS4wLCBOb25lKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gd2l0aG91dF9zdGFydF90aGVfYXBwc19iZWdpbl9hdF90aGVfZWRnZSgpIHsKICAgICAgICBsZXQgd2l0aCA9IGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIENvbnRlbnRzIHsgdGFza3M6IDIsIC4uRU5EUyB9LCBCVVRUT05fVyk7CiAgICAgICAgbGV0IHdpdGhvdXQgPSBsYXlvdXRfZG9jayg0OC4wLCAxNTM2LjAsIGZhbHNlLCBDb250ZW50cyB7IHRhc2tzOiAyLCBub19zdGFydDogdHJ1ZSwgLi5FTkRTIH0sIEJVVFRPTl9XKTsKICAgICAgICBhc3NlcnRfZXEhKHdpdGhvdXQuc3RhcnQudywgMC4wLCAibm8gcm9vbSBmb3IgaXQgKCM0MCkiKTsKICAgICAgICBhc3NlcnRfZXEhKHdpdGhvdXQudGFza3NbMF0ueCwgRE9DS19QQUQpOwogICAgICAgIGFzc2VydF9lcSEod2l0aG91dC5sZW4sIHdpdGgubGVuIC0gQlVUVE9OX1cpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHNlYXJjaF9jb21lc19yaWdodF9hZnRlcl9zdGFydF9hbmRfdGhlX2FwcHNfbWFrZV9yb29tKCkgewogICAgICAgIGxldCBwID0gbGF5b3V0X2RvY2soNDguMCwgMTUzNi4wLCBmYWxzZSwgQ29udGVudHMgeyBzZWFyY2g6IHRydWUsIHRhc2tzOiAyLCAuLkVORFMgfSwgQlVUVE9OX1cpOwogICAgICAgIGxldCB3aXRob3V0ID0gbGF5b3V0X2RvY2soNDguMCwgMTUzNi4wLCBmYWxzZSwgQ29udGVudHMgeyBzZWFyY2g6IGZhbHNlLCB0YXNrczogMiwgLi5FTkRTIH0sIEJVVFRPTl9XKTsKICAgICAgICBhc3NlcnRfZXEhKChwLnNlYXJjaC5tYXAofHN8IHMueCksIHAudGFza3NbMF0ueCwgcC5sZW4pLCAoU29tZSg0Mi4wKSwgNzguMCwgd2l0aG91dC5sZW4gKyBCVVRUT05fVykpOwogICAgICAgIGFzc2VydF9lcSEocC5tb3ZlZCgxMC4wLCAwLjApLnNlYXJjaC5tYXAofHN8IHMueCksIFNvbWUoNTIuMCkpOwogICAgICAgIC8vIEEgZnVsbCBkb2NrIHN0aWxsIGVuZHMgYXQgdGhlIHNpZGUuCiAgICAgICAgbGV0IHAgPSBsYXlvdXRfZG9jayg0OC4wLCA2MDAuMCwgZmFsc2UsIENvbnRlbnRzIHsgc2VhcmNoOiB0cnVlLCB0YXNrczogMzAsIC4uRU5EUyB9LCBCVVRUT05fVyk7CiAgICAgICAgYXNzZXJ0IShwLmxlbiA8PSA2MDAuMCAmJiBwLm1vcmUuaXNfc29tZSgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB3aXRoX29ubHlfYXBwc190aGVyZV9pc19ub19kaXZpZGVyKCkgewogICAgICAgIGxldCBwID0gbGF5b3V0X2RvY2soNDguMCwgMTUzNi4wLCBmYWxzZSwgQ29udGVudHMgeyBzZWFyY2g6IGZhbHNlLCB0YXNrczogMSwgLi5Db250ZW50czo6ZGVmYXVsdCgpIH0sIEJVVFRPTl9XKTsKICAgICAgICBhc3NlcnRfZXEhKChwLmRpdmlkZXIudywgcC5sZW4pLCAoMC4wLCA4NC4wKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gY3Jvd2RlZF9kb2NrX3N0b3BzX2F0X3RoZV9zaWRlX2FuZF9zaG93c19tb3JlKCkgewogICAgICAgIGxldCBwID0gbGF5b3V0X2RvY2soNDguMCwgNjAwLjAsIGZhbHNlLCBDb250ZW50cyB7IHNlYXJjaDogZmFsc2UsIHRhc2tzOiAzMCwgLi5FTkRTIH0sIEJVVFRPTl9XKTsKICAgICAgICBhc3NlcnQhKHAubGVuIDw9IDYwMC4wICYmIHAubW9yZS5pc19zb21lKCkgJiYgcC50YXNrcy5sZW4oKSA8IDMwKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB2ZXJ0aWNhbF9kb2NrX3J1bnNfdG9wX3RvX2JvdHRvbSgpIHsKICAgICAgICBsZXQgcCA9IGxheW91dF9kb2NrKDQ4LjAsIDg2NC4wLCB0cnVlLCBDb250ZW50cyB7IHNlYXJjaDogZmFsc2UsIHRhc2tzOiAyLCAuLkVORFMgfSwgQlVUVE9OX1cpOwogICAgICAgIGFzc2VydF9lcSEocC5zdGFydCwgUmVjdEYgeyB4OiAwLjAsIHk6IDYuMCwgdzogNDguMCwgaDogMzYuMCB9KTsKICAgICAgICBhc3NlcnRfZXEhKChwLmJhdHRlcnkubWFwKHxifCBiLmgpLCBwLmNsb2NrLm1hcCh8Y3wgYy5oKSwgcC5sZW4pLCAoU29tZSg0MC4wKSwgU29tZSg0MC4wKSwgMjEzLjApKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBub19iYXR0ZXJ5X21lYW5zX25vX2JhdHRlcnlfY2VsbCgpIHsKICAgICAgICBhc3NlcnQhKGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIENvbnRlbnRzOjpkZWZhdWx0KCksIEJVVFRPTl9XKS5iYXR0ZXJ5LmlzX25vbmUoKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gbW92ZWRfcGFydHNfa2VlcF90aGVpcl9zaXplcygpIHsKICAgICAgICBsZXQgcCA9IGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIENvbnRlbnRzIHsgc2VhcmNoOiBmYWxzZSwgdGFza3M6IDEsIC4uRU5EUyB9LCBCVVRUT05fVyk7CiAgICAgICAgbGV0IG0gPSBwLm1vdmVkKDEwLjAsIDIuMCk7CiAgICAgICAgYXNzZXJ0X2VxIShtLnN0YXJ0LCBSZWN0RiB7IHg6IDE2LjAsIHk6IDIuMCwgdzogMzYuMCwgaDogNDguMCB9KTsKICAgICAgICBhc3NlcnRfZXEhKChtLnRhc2tzWzBdLngsIG0ubGVuKSwgKDUyLjAsIHAubGVuKSk7CiAgICAgICAgYXNzZXJ0X2VxISgobS5iYXR0ZXJ5Lm1hcCh8YnwgYi54KSwgbS5jbG9jay5tYXAofGN8IGMueCkpLCAocC5iYXR0ZXJ5Lm1hcCh8YnwgYi54ICsgMTAuMCksIHAuY2xvY2subWFwKHxjfCBjLnggKyAxMC4wKSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHplcm9fdGFza3Nfc3RpbGxfcGxhY2VfdGhlX3N0YXJ0X2J1dHRvbigpIHsKICAgICAgICBhc3NlcnRfZXEhKGxheW91dF9kb2NrKDQ4LjAsIDE1MzYuMCwgZmFsc2UsIEVORFMsIEJVVFRPTl9XKS5zdGFydC53LCAzNi4wKTsKICAgIH0KfQo=
+//! Pure layout of one dock: Start and the app icons, a divider, then the
+//! "^" button, tray icons, battery and clock.
+//!
+//! A dock lays out along its length: left to right on a bottom or top
+//! dock, top to bottom on a left or right one. Below, "along" sizes are
+//! measured that way; every cell spans the dock's full thickness, and
+//! positions are relative to the dock's own corner.
+
+use crate::layout::RectF;
+
+/// Space before the first cell and after the last.
+pub const DOCK_PAD: f32 = 6.0;
+pub const BUTTON_W: f32 = 36.0;
+/// The slot holding the thin line between the apps and the rest.
+pub const DIVIDER: f32 = 13.0;
+pub const CHEVRON_W: f32 = 26.0;
+pub const TRAY_W: f32 = 30.0;
+/// Battery icon and percentage, side by side (stacked on a vertical dock).
+pub const BATTERY_LEN: f32 = 62.0;
+pub const BATTERY_LEN_V: f32 = 40.0;
+/// Time over date (the short two-line clock on a vertical dock).
+pub const CLOCK_LEN: f32 = 74.0;
+pub const CLOCK_LEN_V: f32 = 40.0;
+/// The keyboard language: three letters over two (one line down a side).
+pub const LANG_LEN: f32 = 48.0;
+pub const LANG_LEN_V: f32 = 36.0;
+/// The network's speed beside its icon (under it down a side), when it
+/// always shows.
+pub const SPEED_LEN: f32 = 46.0;
+pub const SPEED_LEN_V: f32 = 34.0;
+/// The speed on its own, with the network icon turned off.
+pub const SPEED_ALONE_LEN: f32 = 52.0;
+/// The strip that shows the desktop, at the very end.
+pub const DESKTOP_W: f32 = 22.0;
+
+/// Where everything on one dock goes (DIPs, from the dock's corner).
+#[derive(Clone, Debug, PartialEq, Default)]
+pub struct DockParts {
+    /// The dock's length.
+    pub len: f32,
+    pub start: RectF,
+    /// None when it's switched off.
+    pub search: Option<RectF>,
+    pub tasks: Vec<RectF>,
+    /// Shown when not every app fits; lists the rest.
+    pub more: Option<RectF>,
+    pub divider: RectF,
+    /// The "^" button for tray icons kept off the dock.
+    pub chevron: Option<RectF>,
+    pub tray: Vec<RectF>,
+    /// None on a PC without a microphone, or when it's switched off.
+    pub mic: Option<RectF>,
+    /// Only with more than one keyboard language.
+    pub lang: Option<RectF>,
+    /// The network: its speed on a click.
+    pub net: Option<RectF>,
+    /// The speaker: its level, the volume on a click (#37).
+    pub sound: Option<RectF>,
+    /// Quick settings, on a PC without a battery.
+    pub quick: Option<RectF>,
+    /// None on a PC without a battery.
+    pub battery: Option<RectF>,
+    /// Only when it's switched on (the notch shows the time too).
+    pub clock: Option<RectF>,
+    /// The "Show desktop" strip, when it's switched on.
+    pub desktop: Option<RectF>,
+}
+
+/// What a dock holds besides Start.
+#[derive(Clone, Copy, Debug, Default)]
+pub struct Contents {
+    /// Start's button switched off: it takes no room (#40).
+    pub no_start: bool,
+    pub search: bool,
+    pub tasks: usize,
+    pub tray: usize,
+    pub chevron: bool,
+    pub mic: bool,
+    pub lang: bool,
+    /// The network's icon.
+    pub net: bool,
+    /// The network's speed always shows: beside its icon, or alone.
+    pub net_speed: bool,
+    pub sound: bool,
+    pub quick: bool,
+    pub battery: bool,
+    pub clock: bool,
+    pub desktop: bool,
+}
+
+/// Lays out a dock `thick` DIPs thick that may be at most `max_len` long,
+/// with Start's and the apps' buttons `button` long.
+pub fn layout_dock(thick: f32, max_len: f32, vertical: bool, contents: Contents, button: f32) -> DockParts {
+    let Contents { no_start, search, tasks, tray, chevron, mic, lang, net, net_speed, sound, quick, battery, clock, desktop } = contents;
+    let cell = |at: f32, size: f32| {
+        if vertical { RectF { x: 0.0, y: at, w: thick, h: size } } else { RectF { x: at, y: 0.0, w: size, h: thick } }
+    };
+    let (battery_len, clock_len) = if vertical { (BATTERY_LEN_V, CLOCK_LEN_V) } else { (BATTERY_LEN, CLOCK_LEN) };
+    let battery_len = if battery { battery_len } else { 0.0 };
+    let clock_len = if clock { clock_len } else { 0.0 };
+    // With nothing after it, there is nothing to divide.
+    let divider_len = if tray > 0 || chevron || mic || lang || net || sound || quick || battery || clock || desktop { DIVIDER } else { 0.0 };
+    let desktop_len = if desktop { DESKTOP_W } else { 0.0 };
+    let mic_len = if mic { TRAY_W } else { 0.0 };
+    let net_len = match (net, net_speed, vertical) {
+        (_, false, _) => TRAY_W,
+        (true, true, false) => TRAY_W + SPEED_LEN,
+        (true, true, true) => TRAY_W + SPEED_LEN_V,
+        (false, true, false) => SPEED_ALONE_LEN,
+        (false, true, true) => SPEED_LEN_V,
+    };
+    let net = net || net_speed;
+    let icons_len = if net { net_len } else { 0.0 } + TRAY_W * (usize::from(sound) + usize::from(quick)) as f32;
+    let lang_len = match (lang, vertical) {
+        (false, _) => 0.0,
+        (true, false) => LANG_LEN,
+        (true, true) => LANG_LEN_V,
+    };
+    let tail = divider_len + if chevron { CHEVRON_W } else { 0.0 } + TRAY_W * tray as f32 + mic_len + lang_len + icons_len + battery_len + clock_len + desktop_len;
+    let search_len = if search { button } else { 0.0 };
+    let start_len = if no_start { 0.0 } else { button };
+    let fixed = DOCK_PAD + start_len + search_len + tail + DOCK_PAD;
+
+    // When the apps don't fit, keep a slot for "more".
+    let (shown, more) = if fixed + button * tasks as f32 <= max_len {
+        (tasks, false)
+    } else {
+        ((((max_len - fixed - button) / button).floor().max(0.0) as usize).min(tasks), true)
+    };
+
+    let mut at = DOCK_PAD;
+    let mut take = |size: f32| {
+        let r = cell(at, size);
+        at += size;
+        r
+    };
+    let start = take(start_len);
+    let search = search.then(|| take(search_len));
+    let task_cells = (0..shown).map(|_| take(button)).collect();
+    let more = more.then(|| take(button));
+    let divider = take(divider_len);
+    let chevron = chevron.then(|| take(CHEVRON_W));
+    let tray_cells = (0..tray).map(|_| take(TRAY_W)).collect();
+    let mic = mic.then(|| take(mic_len));
+    let lang = lang.then(|| take(lang_len));
+    let net = net.then(|| take(net_len));
+    let sound = sound.then(|| take(TRAY_W));
+    let quick = quick.then(|| take(TRAY_W));
+    let battery = battery.then(|| take(battery_len));
+    let clock = clock.then(|| take(clock_len));
+    let desktop = desktop.then(|| take(desktop_len));
+    DockParts { len: at + DOCK_PAD, start, search, tasks: task_cells, more, divider, chevron, tray: tray_cells, mic, lang, net, sound, quick, battery, clock, desktop }
+}
+
+/// The same dock stretched to `span` (DIP): Start and the apps
+/// centred on it, and from the divider on at its far end, as Windows'
+/// taskbar has them. Apps that can't be centred stop before the divider.
+pub fn stretch(parts: &DockParts, span: f32, vertical: bool) -> DockParts {
+    let room = span - parts.len;
+    if room <= 0.0 {
+        return parts.clone();
+    }
+    let along = |r: &RectF| if vertical { (r.y, r.h) } else { (r.x, r.w) };
+    let last = parts.more.or(parts.tasks.last().copied()).unwrap_or(parts.start);
+    let (from, _) = along(&parts.start);
+    let (at, len) = along(&last);
+    let head = ((span - from - (at + len)) / 2.0).clamp(0.0, room);
+    let shift = |by: f32| move |r: RectF| if vertical { RectF { y: r.y + by, ..r } } else { RectF { x: r.x + by, ..r } };
+    let (h, t) = (shift(head), shift(room));
+    DockParts {
+        len: span,
+        start: h(parts.start),
+        search: parts.search.map(h),
+        tasks: parts.tasks.iter().copied().map(h).collect(),
+        more: parts.more.map(h),
+        divider: t(parts.divider),
+        chevron: parts.chevron.map(t),
+        tray: parts.tray.iter().copied().map(t).collect(),
+        mic: parts.mic.map(t),
+        lang: parts.lang.map(t),
+        net: parts.net.map(t),
+        sound: parts.sound.map(t),
+        quick: parts.quick.map(t),
+        battery: parts.battery.map(t),
+        clock: parts.clock.map(t),
+        desktop: parts.desktop.map(t),
+    }
+}
+
+impl DockParts {
+    /// The same parts with every cell moved by (`dx`, `dy`): from the dock's
+    /// corner to its place in a larger window.
+    pub fn moved(&self, dx: f32, dy: f32) -> DockParts {
+        let m = |r: RectF| RectF { x: r.x + dx, y: r.y + dy, ..r };
+        DockParts {
+            len: self.len,
+            start: m(self.start),
+            search: self.search.map(m),
+            tasks: self.tasks.iter().copied().map(m).collect(),
+            more: self.more.map(m),
+            divider: m(self.divider),
+            chevron: self.chevron.map(m),
+            tray: self.tray.iter().copied().map(m).collect(),
+            mic: self.mic.map(m),
+            lang: self.lang.map(m),
+            net: self.net.map(m),
+            sound: self.sound.map(m),
+            quick: self.quick.map(m),
+            battery: self.battery.map(m),
+            clock: self.clock.map(m),
+            desktop: self.desktop.map(m),
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Just the battery and the clock.
+    const ENDS: Contents = Contents { no_start: false, search: false, tasks: 0, tray: 0, chevron: false, mic: false, lang: false, net: false, sound: false, net_speed: false, quick: false, battery: true, clock: true, desktop: false };
+
+    #[test]
+    fn the_show_desktop_strip_ends_the_dock() {
+        let all = Contents { no_start: false, search: false, tasks: 3, tray: 1, chevron: true, mic: true, lang: false, net: false, sound: false, net_speed: false, quick: false, battery: true, clock: true, desktop: false };
+        let without = layout_dock(48.0, 1536.0, false, all, BUTTON_W);
+        let with = layout_dock(48.0, 1536.0, false, Contents { desktop: true, ..all }, BUTTON_W);
+        let d = with.desktop.expect("the strip");
+        assert_eq!(with.len, without.len + DESKTOP_W);
+        assert_eq!((d.x, d.w, d.h), (with.len - DOCK_PAD - DESKTOP_W, DESKTOP_W, 48.0));
+        assert_eq!(without.desktop, None);
+        // On its own it still has a divider before it.
+        let alone = layout_dock(48.0, 1536.0, false, Contents { desktop: true, ..Contents::default() }, BUTTON_W);
+        assert_eq!(alone.divider.w, DIVIDER);
+        // Down a side dock it ends the column.
+        let v = layout_dock(48.0, 900.0, true, Contents { desktop: true, ..all }, BUTTON_W).desktop.unwrap();
+        assert_eq!((v.w, v.h), (48.0, DESKTOP_W));
+    }
+
+    #[test]
+    fn the_keyboard_language_sits_between_the_microphone_and_the_battery() {
+        let all = Contents { no_start: false, search: false, tasks: 3, tray: 1, chevron: true, mic: true, lang: false, net: false, sound: false, net_speed: false, quick: false, battery: true, clock: true, desktop: false };
+        let without = layout_dock(48.0, 1536.0, false, all, BUTTON_W);
+        let with = layout_dock(48.0, 1536.0, false, Contents { lang: true, ..all }, BUTTON_W);
+        let l = with.lang.expect("the language");
+        assert_eq!(with.len, without.len + LANG_LEN);
+        assert_eq!((l.x, l.w), (219.0 + TRAY_W, LANG_LEN));
+        assert_eq!(with.battery.map(|b| b.x), without.battery.map(|b| b.x + LANG_LEN));
+        assert_eq!(without.lang, None);
+        assert_eq!(with.moved(10.0, 0.0).lang.map(|m| m.x), Some(l.x + 10.0));
+        let v = layout_dock(48.0, 900.0, true, Contents { lang: true, ..all }, BUTTON_W).lang.unwrap();
+        assert_eq!((v.w, v.h), (48.0, LANG_LEN_V));
+    }
+
+    #[test]
+    fn a_full_width_dock_keeps_its_apps_centred_and_the_rest_at_the_end() {
+        let all = Contents { no_start: false, search: false, tasks: 3, tray: 1, chevron: true, mic: true, lang: true, net: false, sound: false, net_speed: false, quick: false, battery: true, clock: true, desktop: true };
+        let fit = layout_dock(48.0, 1536.0, false, all, BUTTON_W);
+        let full = stretch(&fit, 1536.0, false);
+        assert_eq!(full.len, 1536.0);
+        // Start and the apps, centred on the dock.
+        let (head_start, head_end) = (full.start.x, full.tasks[2].x + full.tasks[2].w);
+        assert!(((head_start + head_end) / 2.0 - 768.0).abs() < 0.01);
+        assert_eq!(full.tasks[0].x - full.start.x, fit.tasks[0].x - fit.start.x);
+        // The tray and the rest, at the end, as they were laid out.
+        let end = full.desktop.unwrap();
+        assert_eq!(end.x + end.w, 1536.0 - DOCK_PAD);
+        assert_eq!(full.clock.unwrap().x - full.divider.x, fit.clock.unwrap().x - fit.divider.x);
+        // Down a side, the same along its length.
+        let v = stretch(&layout_dock(48.0, 900.0, true, all, BUTTON_W), 900.0, true);
+        assert_eq!(v.desktop.map(|d| d.y + d.h), Some(900.0 - DOCK_PAD));
+        assert_eq!(v.start.x, 0.0);
+    }
+
+    #[test]
+    fn a_dock_with_no_room_to_stretch_stays_as_it_is() {
+        let fit = layout_dock(48.0, 1536.0, false, Contents { search: false, tasks: 30, ..ENDS }, BUTTON_W);
+        assert_eq!(stretch(&fit, fit.len, false), fit);
+        assert_eq!(stretch(&fit, fit.len - 50.0, false), fit);
+        // Apps too many to centre: they stop before the tray, never on it.
+        let crowded = layout_dock(48.0, 400.0, false, Contents { search: false, tasks: 7, ..ENDS }, BUTTON_W);
+        let full = stretch(&crowded, crowded.len + 10.0, false);
+        let last = full.tasks.last().unwrap();
+        assert!(last.x + last.w <= full.divider.x + 0.01);
+    }
+
+    #[test]
+    fn the_network_and_quick_settings_buttons_sit_before_the_battery() {
+        let p = layout_dock(48.0, 1536.0, false, Contents { net: true, sound: false, net_speed: false, quick: true, ..ENDS }, BUTTON_W);
+        let (net, quick, battery) = (p.net.unwrap(), p.quick.unwrap(), p.battery.unwrap());
+        assert_eq!((net.w, quick.w), (TRAY_W, TRAY_W));
+        assert_eq!((net.x + net.w, quick.x + quick.w), (quick.x, battery.x));
+        assert_eq!(p.len, layout_dock(48.0, 1536.0, false, ENDS, BUTTON_W).len + 2.0 * TRAY_W);
+        let moved = stretch(&p, p.len + 100.0, false);
+        assert_eq!(moved.net.map(|r| r.x), Some(net.x + 100.0));
+    }
+
+    #[test]
+    fn the_network_widens_for_its_speed_only_when_that_is_on() {
+        let off = layout_dock(48.0, 1536.0, false, Contents { net: true, ..ENDS }, BUTTON_W);
+        let on = layout_dock(48.0, 1536.0, false, Contents { net: true, net_speed: true, ..ENDS }, BUTTON_W);
+        assert_eq!(off.net.unwrap().w, TRAY_W);
+        assert_eq!(on.net.unwrap().w, TRAY_W + SPEED_LEN);
+        assert_eq!(on.len, off.len + SPEED_LEN);
+        assert_eq!(on.net.map(|n| n.x + n.w), on.battery.map(|b| b.x));
+        let v = layout_dock(48.0, 900.0, true, Contents { net: true, net_speed: true, ..ENDS }, BUTTON_W).net.unwrap();
+        assert_eq!((v.w, v.h), (48.0, TRAY_W + SPEED_LEN_V), "down a side, the speed goes under the icon");
+        // Without the network icon the speed shows alone.
+        let alone = layout_dock(48.0, 1536.0, false, Contents { net_speed: true, ..ENDS }, BUTTON_W);
+        assert_eq!(alone.net.unwrap().w, SPEED_ALONE_LEN);
+        assert_eq!(alone.len, off.len - TRAY_W + SPEED_ALONE_LEN);
+        let v = layout_dock(48.0, 900.0, true, Contents { net_speed: true, ..ENDS }, BUTTON_W).net.unwrap();
+        assert_eq!(v.h, SPEED_LEN_V);
+    }
+
+    #[test]
+    fn the_sound_button_sits_right_after_the_network() {
+        let p = layout_dock(48.0, 1536.0, false, Contents { net: true, sound: true, quick: true, ..ENDS }, BUTTON_W);
+        let (net, sound, quick) = (p.net.unwrap(), p.sound.unwrap(), p.quick.unwrap());
+        assert_eq!(sound.w, TRAY_W);
+        assert_eq!((net.x + net.w, sound.x + sound.w), (sound.x, quick.x), "Wi-Fi, sound, then the rest, as Windows has them (#37)");
+        let without = layout_dock(48.0, 1536.0, false, Contents { net: true, sound: false, net_speed: false, quick: true, ..ENDS }, BUTTON_W);
+        assert_eq!((without.sound, without.len), (None, p.len - TRAY_W));
+        let alone = layout_dock(48.0, 1536.0, false, Contents { sound: true, ..Contents::default() }, BUTTON_W);
+        assert_eq!(alone.divider.w, DIVIDER, "it needs the divider before it");
+        assert_eq!(stretch(&p, p.len + 100.0, false).sound.map(|r| r.x), Some(sound.x + 100.0));
+        assert_eq!(p.moved(5.0, 0.0).sound.map(|r| r.x), Some(sound.x + 5.0));
+    }
+
+    #[test]
+    fn dock_is_as_long_as_its_contents() {
+        let all = Contents { no_start: false, search: false, tasks: 3, tray: 1, chevron: true, mic: true, lang: false, net: false, sound: false, net_speed: false, quick: false, battery: true, clock: true, desktop: false };
+        let p = layout_dock(48.0, 1536.0, false, all, BUTTON_W);
+        assert_eq!(p.len, 391.0);
+        assert_eq!((p.start.x, p.tasks[2].x, p.divider.x, p.clock.map(|c| c.x)), (6.0, 114.0, 150.0, Some(311.0)));
+        // The microphone sits between the tray icons and the battery.
+        assert_eq!(p.mic.map(|m| (m.x, m.w)), Some((219.0, TRAY_W)));
+        // Without the clock it ends after the battery.
+        let p = layout_dock(48.0, 1536.0, false, Contents { clock: false, ..all }, BUTTON_W);
+        assert_eq!((p.len, p.clock), (317.0, None));
+        let p = layout_dock(48.0, 1536.0, false, Contents { mic: false, ..all }, BUTTON_W);
+        assert_eq!((p.len, p.mic), (361.0, None));
+    }
+
+    #[test]
+    fn without_start_the_apps_begin_at_the_edge() {
+        let with = layout_dock(48.0, 1536.0, false, Contents { tasks: 2, ..ENDS }, BUTTON_W);
+        let without = layout_dock(48.0, 1536.0, false, Contents { tasks: 2, no_start: true, ..ENDS }, BUTTON_W);
+        assert_eq!(without.start.w, 0.0, "no room for it (#40)");
+        assert_eq!(without.tasks[0].x, DOCK_PAD);
+        assert_eq!(without.len, with.len - BUTTON_W);
+    }
+
+    #[test]
+    fn search_comes_right_after_start_and_the_apps_make_room() {
+        let p = layout_dock(48.0, 1536.0, false, Contents { search: true, tasks: 2, ..ENDS }, BUTTON_W);
+        let without = layout_dock(48.0, 1536.0, false, Contents { search: false, tasks: 2, ..ENDS }, BUTTON_W);
+        assert_eq!((p.search.map(|s| s.x), p.tasks[0].x, p.len), (Some(42.0), 78.0, without.len + BUTTON_W));
+        assert_eq!(p.moved(10.0, 0.0).search.map(|s| s.x), Some(52.0));
+        // A full dock still ends at the side.
+        let p = layout_dock(48.0, 600.0, false, Contents { search: true, tasks: 30, ..ENDS }, BUTTON_W);
+        assert!(p.len <= 600.0 && p.more.is_some());
+    }
+
+    #[test]
+    fn with_only_apps_there_is_no_divider() {
+        let p = layout_dock(48.0, 1536.0, false, Contents { search: false, tasks: 1, ..Contents::default() }, BUTTON_W);
+        assert_eq!((p.divider.w, p.len), (0.0, 84.0));
+    }
+
+    #[test]
+    fn crowded_dock_stops_at_the_side_and_shows_more() {
+        let p = layout_dock(48.0, 600.0, false, Contents { search: false, tasks: 30, ..ENDS }, BUTTON_W);
+        assert!(p.len <= 600.0 && p.more.is_some() && p.tasks.len() < 30);
+    }
+
+    #[test]
+    fn vertical_dock_runs_top_to_bottom() {
+        let p = layout_dock(48.0, 864.0, true, Contents { search: false, tasks: 2, ..ENDS }, BUTTON_W);
+        assert_eq!(p.start, RectF { x: 0.0, y: 6.0, w: 48.0, h: 36.0 });
+        assert_eq!((p.battery.map(|b| b.h), p.clock.map(|c| c.h), p.len), (Some(40.0), Some(40.0), 213.0));
+    }
+
+    #[test]
+    fn no_battery_means_no_battery_cell() {
+        assert!(layout_dock(48.0, 1536.0, false, Contents::default(), BUTTON_W).battery.is_none());
+    }
+
+    #[test]
+    fn moved_parts_keep_their_sizes() {
+        let p = layout_dock(48.0, 1536.0, false, Contents { search: false, tasks: 1, ..ENDS }, BUTTON_W);
+        let m = p.moved(10.0, 2.0);
+        assert_eq!(m.start, RectF { x: 16.0, y: 2.0, w: 36.0, h: 48.0 });
+        assert_eq!((m.tasks[0].x, m.len), (52.0, p.len));
+        assert_eq!((m.battery.map(|b| b.x), m.clock.map(|c| c.x)), (p.battery.map(|b| b.x + 10.0), p.clock.map(|c| c.x + 10.0)));
+    }
+
+    #[test]
+    fn zero_tasks_still_place_the_start_button() {
+        assert_eq!(layout_dock(48.0, 1536.0, false, ENDS, BUTTON_W).start.w, 36.0);
+    }
+}

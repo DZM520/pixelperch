@@ -1,1 +1,111 @@
-Ly8hIFNldHRpbmcgUGl4ZWxQZXJjaCB1cCBvbiBhIFBDLiBUaGVyZSBpcyBvbmUgcHJvZ3JhbTogcmVsZWFzZWQgYXMKLy8hIFBpeGVsUGVyY2gtU2V0dXAuZXhlIGl0IG9wZW5zIGEgd2luZG93IHRoYXQgcHV0cyBhIGNvcHkgb2YgaXRzZWxmIHdoZXJlCi8vISB0aGUgdXNlciB3YW50cyBpdDsgdGhhdCBjb3B5IGlzIHRoZSBhcHAsIGFuZCBjYW4gdXBkYXRlIGFuZCByZW1vdmUgaXRzZWxmLgoKcHViIG1vZCBpZGVudGl0eTsKcHViIG1vZCBpbnN0YWxsOwpwdWIgbW9kIHdpbmRvdzsKCnVzZSBzdGQ6OnBhdGg6OntQYXRoLCBQYXRoQnVmfTsKCnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OntDT0lOSVRfTVVMVElUSFJFQURFRCwgQ29Jbml0aWFsaXplRXh9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6TGlicmFyeUxvYWRlcjo6e0xPQURfTElCUkFSWV9TRUFSQ0hfU1lTVEVNMzIsIFNldERlZmF1bHREbGxEaXJlY3Rvcmllc307Cgp1c2UgY3JhdGU6OmxvZzsKCi8vLyBSZXBsYWNlIHRoZSBhcHAgaW4gdGhlIGZvbGRlciB0aGF0IGZvbGxvd3MsIHdpdGhvdXQgYSB3aW5kb3cuCnB1YiBjb25zdCBVUERBVEU6ICZzdHIgPSAiLS11cGRhdGUiOwovLy8gVGhlIHNhbWUgZm9yIGEgZmlyc3QgaW5zdGFsbC4KcHViIGNvbnN0IElOU1RBTExfVE86ICZzdHIgPSAiLS1pbnN0YWxsLXRvIjsKLy8vIEZyb20gV2luZG93cycgbGlzdCBvZiBhcHBzLgpwdWIgY29uc3QgVU5JTlNUQUxMOiAmc3RyID0gIi0tdW5pbnN0YWxsIjsKLy8vIFRoZSBzYW1lLCBhcyBhIGNvcHkgb3V0c2lkZSB0aGUgZm9sZGVyIHRoYXQgZm9sbG93cy4KcHViIGNvbnN0IFVOSU5TVEFMTF9GUk9NOiAmc3RyID0gIi0tdW5pbnN0YWxsLWZyb20iOwovLy8gQXMgYW4gYWRtaW5pc3RyYXRvcjogdGhlIGNlcnRpZmljYXRlIGZvciBub3RpZmljYXRpb25zLgpwdWIgY29uc3QgVFJVU1Q6ICZzdHIgPSAiLS10cnVzdCI7CnB1YiBjb25zdCBVTlRSVVNUOiAmc3RyID0gIi0tdW50cnVzdCI7CgojW2Rlcml2ZShEZWJ1ZywgUGFydGlhbEVxKV0KcHViIGVudW0gSm9iIHsKICAgIEluc3RhbGwsCiAgICBJbnN0YWxsVG8oUGF0aEJ1ZiksCiAgICBVcGRhdGUoUGF0aEJ1ZiksCiAgICBVbmluc3RhbGwsCiAgICBVbmluc3RhbGxGcm9tKFBhdGhCdWYpLAogICAgVHJ1c3QoYm9vbCksCn0KCi8vLyBXaGF0IHRoaXMgc3RhcnQgaXMgZm9yOyBOb25lOiBpdCBpcyB0aGUgYXBwLiBgYXJnc2Agd2l0aG91dCB0aGUgcHJvZ3JhbS4KcHViIGZuIGpvYihleGU6ICZQYXRoLCBhcmdzOiAmW1N0cmluZ10pIC0+IE9wdGlvbjxKb2I+IHsKICAgIGlmIGNyYXRlOjpzdG9yZTo6U1RPUkUgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgbGV0IGZvbGRlciA9IHx8IGFyZ3MuZ2V0KDEpLm1hcChQYXRoQnVmOjpmcm9tKS5maWx0ZXIofHB8IHAuaXNfYWJzb2x1dGUoKSk7CiAgICBtYXRjaCBhcmdzLmZpcnN0KCkubWFwKFN0cmluZzo6YXNfc3RyKSB7CiAgICAgICAgU29tZShVUERBVEUpID0+IGZvbGRlcigpLm1hcChKb2I6OlVwZGF0ZSksCiAgICAgICAgU29tZShJTlNUQUxMX1RPKSA9PiBmb2xkZXIoKS5tYXAoSm9iOjpJbnN0YWxsVG8pLAogICAgICAgIFNvbWUoVU5JTlNUQUxMKSA9PiBTb21lKEpvYjo6VW5pbnN0YWxsKSwKICAgICAgICBTb21lKFVOSU5TVEFMTF9GUk9NKSA9PiBmb2xkZXIoKS5tYXAoSm9iOjpVbmluc3RhbGxGcm9tKSwKICAgICAgICBTb21lKFRSVVNUKSA9PiBTb21lKEpvYjo6VHJ1c3QodHJ1ZSkpLAogICAgICAgIFNvbWUoVU5UUlVTVCkgPT4gU29tZShKb2I6OlRydXN0KGZhbHNlKSksCiAgICAgICAgU29tZShfKSA9PiBOb25lLAogICAgICAgIC8vIEJyb3dzZXJzIGFkZCBhIG51bWJlciB0byBhIHNlY29uZCBkb3dubG9hZCdzIG5hbWUuCiAgICAgICAgTm9uZSA9PiBleGUuZmlsZV9zdGVtKCkuaXNfc29tZV9hbmQofG58IG4udG9fc3RyaW5nX2xvc3N5KCkudG9fbG93ZXJjYXNlKCkuY29udGFpbnMoInNldHVwIikpLnRoZW5fc29tZShKb2I6Okluc3RhbGwpLAogICAgfQp9CgovLy8gRG9lcyBpdDsgdGhlIGV4aXQgY29kZS4KcHViIGZuIHJ1bihqb2I6IEpvYikgLT4gaTMyIHsKICAgIC8vIFdoYXQgaXMgbG9hZGVkIGxhdGVyIGNvbWVzIGZyb20gU3lzdGVtMzIgdG9vIChzZWUgYnVpbGQucnMpLgogICAgaWYgbGV0IEVycihlKSA9IHVuc2FmZSB7IFNldERlZmF1bHREbGxEaXJlY3RvcmllcyhMT0FEX0xJQlJBUllfU0VBUkNIX1NZU1RFTTMyKSB9IHsKICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJzZXR1cDoge2V9IikpOwogICAgICAgIHJldHVybiAxOwogICAgfQogICAgaWYgIW1hdGNoZXMhKGpvYiwgSm9iOjpJbnN0YWxsIHwgSm9iOjpVbmluc3RhbGxGcm9tKF8pKSB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBDb0luaXRpYWxpemVFeChOb25lLCBDT0lOSVRfTVVMVElUSFJFQURFRCk7CiAgICAgICAgfQogICAgfQogICAgbGV0IGRvbmUgPSBtYXRjaCBqb2IgewogICAgICAgIEpvYjo6SW5zdGFsbCA9PiB3aW5kb3c6OnNob3cod2luZG93OjpQYWdlOjppbnN0YWxsKCkpLAogICAgICAgIEpvYjo6VW5pbnN0YWxsRnJvbShkaXIpID0+IHdpbmRvdzo6c2hvdyh3aW5kb3c6OlBhZ2U6OnJlbW92ZShkaXIpKSwKICAgICAgICBKb2I6Okluc3RhbGxUbyhkaXIpID0+IGluc3RhbGw6Omluc3RhbGwoJmRpciwgZmFsc2UpLm1hcCh8X3wgKCkpLAogICAgICAgIEpvYjo6VXBkYXRlKGRpcikgPT4gaW5zdGFsbDo6dXBkYXRlKCZkaXIpLAogICAgICAgIEpvYjo6VW5pbnN0YWxsID0+IGluc3RhbGw6OmxlYXZlX2FuZF91bmluc3RhbGwoKSwKICAgICAgICBKb2I6OlRydXN0KG9uKSA9PiBpZGVudGl0eTo6dHJ1c3Qob24pLm1hcF9lcnIofGV8IGUudG9fc3RyaW5nKCkpLAogICAgfTsKICAgIG1hdGNoIGRvbmUgewogICAgICAgIE9rKCgpKSA9PiAwLAogICAgICAgIEVycihlKSA9PiB7CiAgICAgICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoInNldHVwOiB7ZX0iKSk7CiAgICAgICAgICAgIDEKICAgICAgICB9CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIGFza2VkKGV4ZTogJnN0ciwgYXJnczogJlsmc3RyXSkgLT4gT3B0aW9uPEpvYj4gewogICAgICAgIGpvYihQYXRoOjpuZXcoZXhlKSwgJmFyZ3MuaXRlcigpLm1hcCh8YXwgYS50b19zdHJpbmcoKSkuY29sbGVjdDo6PFZlYzxfPj4oKSkKICAgIH0KCiAgICAjW3Rlc3RdCiAgICAjW2NmZ19hdHRyKGZlYXR1cmUgPSAic3RvcmUiLCBpZ25vcmUgPSAidGhlIFN0b3JlIHNldHMgaXQgdXAiKV0KICAgIGZuIHRoZV9kb3dubG9hZF9pbnN0YWxsc19hbmRfdGhlX2NvcHlfaXNfdGhlX2FwcCgpIHsKICAgICAgICBhc3NlcnRfZXEhKGFza2VkKHIiQzpcRFxQaXhlbFBlcmNoLVNldHVwLmV4ZSIsICZbXSksIFNvbWUoSm9iOjpJbnN0YWxsKSk7CiAgICAgICAgYXNzZXJ0X2VxIShhc2tlZChyIkM6XERccGl4ZWxwZXJjaC1zZXR1cCAoMikuZXhlIiwgJltdKSwgU29tZShKb2I6Okluc3RhbGwpKTsKICAgICAgICBhc3NlcnRfZXEhKGFza2VkKHIiQzpcU2V0dXBccGl4ZWxwZXJjaC5leGUiLCAmW10pLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGFza2VkKHIiQzpcUFxwaXhlbHBlcmNoLmV4ZSIsICZbIi0tc2V0dGluZ3MiXSksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgICNbY2ZnX2F0dHIoZmVhdHVyZSA9ICJzdG9yZSIsIGlnbm9yZSA9ICJ0aGUgU3RvcmUgc2V0cyBpdCB1cCIpXQogICAgZm4gZm9sZGVyc19tdXN0X2JlX3dob2xlX3BhdGhzKCkgewogICAgICAgIGFzc2VydF9lcSEoYXNrZWQociJDOlxUXFBpeGVsUGVyY2gtU2V0dXAuZXhlIiwgJltVUERBVEUsIHIiRDpcUCJdKSwgU29tZShKb2I6OlVwZGF0ZShyIkQ6XFAiLmludG8oKSkpKTsKICAgICAgICBhc3NlcnRfZXEhKGFza2VkKHIiQzpcVFxQaXhlbFBlcmNoLVNldHVwLmV4ZSIsICZbVVBEQVRFXSksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEoYXNrZWQociJDOlxUXFBpeGVsUGVyY2gtU2V0dXAuZXhlIiwgJltVTklOU1RBTExfRlJPTSwgIlAiXSksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEoYXNrZWQociJDOlxUXFBpeGVsUGVyY2gtU2V0dXAuZXhlIiwgJltUUlVTVF0pLCBTb21lKEpvYjo6VHJ1c3QodHJ1ZSkpKTsKICAgIH0KfQo=
+//! Setting PixelPerch up on a PC. There is one program: released as
+//! PixelPerch-Setup.exe it opens a window that puts a copy of itself where
+//! the user wants it; that copy is the app, and can update and remove itself.
+
+pub mod identity;
+pub mod install;
+pub mod window;
+
+use std::path::{Path, PathBuf};
+
+use windows::Win32::System::Com::{COINIT_MULTITHREADED, CoInitializeEx};
+use windows::Win32::System::LibraryLoader::{LOAD_LIBRARY_SEARCH_SYSTEM32, SetDefaultDllDirectories};
+
+use crate::log;
+
+/// Replace the app in the folder that follows, without a window.
+pub const UPDATE: &str = "--update";
+/// The same for a first install.
+pub const INSTALL_TO: &str = "--install-to";
+/// From Windows' list of apps.
+pub const UNINSTALL: &str = "--uninstall";
+/// The same, as a copy outside the folder that follows.
+pub const UNINSTALL_FROM: &str = "--uninstall-from";
+/// As an administrator: the certificate for notifications.
+pub const TRUST: &str = "--trust";
+pub const UNTRUST: &str = "--untrust";
+
+#[derive(Debug, PartialEq)]
+pub enum Job {
+    Install,
+    InstallTo(PathBuf),
+    Update(PathBuf),
+    Uninstall,
+    UninstallFrom(PathBuf),
+    Trust(bool),
+}
+
+/// What this start is for; None: it is the app. `args` without the program.
+pub fn job(exe: &Path, args: &[String]) -> Option<Job> {
+    if crate::store::STORE {
+        return None;
+    }
+    let folder = || args.get(1).map(PathBuf::from).filter(|p| p.is_absolute());
+    match args.first().map(String::as_str) {
+        Some(UPDATE) => folder().map(Job::Update),
+        Some(INSTALL_TO) => folder().map(Job::InstallTo),
+        Some(UNINSTALL) => Some(Job::Uninstall),
+        Some(UNINSTALL_FROM) => folder().map(Job::UninstallFrom),
+        Some(TRUST) => Some(Job::Trust(true)),
+        Some(UNTRUST) => Some(Job::Trust(false)),
+        Some(_) => None,
+        // Browsers add a number to a second download's name.
+        None => exe.file_stem().is_some_and(|n| n.to_string_lossy().to_lowercase().contains("setup")).then_some(Job::Install),
+    }
+}
+
+/// Does it; the exit code.
+pub fn run(job: Job) -> i32 {
+    // What is loaded later comes from System32 too (see build.rs).
+    if let Err(e) = unsafe { SetDefaultDllDirectories(LOAD_LIBRARY_SEARCH_SYSTEM32) } {
+        log::debug(&format!("setup: {e}"));
+        return 1;
+    }
+    if !matches!(job, Job::Install | Job::UninstallFrom(_)) {
+        unsafe {
+            let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+        }
+    }
+    let done = match job {
+        Job::Install => window::show(window::Page::install()),
+        Job::UninstallFrom(dir) => window::show(window::Page::remove(dir)),
+        Job::InstallTo(dir) => install::install(&dir, false).map(|_| ()),
+        Job::Update(dir) => install::update(&dir),
+        Job::Uninstall => install::leave_and_uninstall(),
+        Job::Trust(on) => identity::trust(on).map_err(|e| e.to_string()),
+    };
+    match done {
+        Ok(()) => 0,
+        Err(e) => {
+            log::debug(&format!("setup: {e}"));
+            1
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn asked(exe: &str, args: &[&str]) -> Option<Job> {
+        job(Path::new(exe), &args.iter().map(|a| a.to_string()).collect::<Vec<_>>())
+    }
+
+    #[test]
+    #[cfg_attr(feature = "store", ignore = "the Store sets it up")]
+    fn the_download_installs_and_the_copy_is_the_app() {
+        assert_eq!(asked(r"C:\D\PixelPerch-Setup.exe", &[]), Some(Job::Install));
+        assert_eq!(asked(r"C:\D\pixelperch-setup (2).exe", &[]), Some(Job::Install));
+        assert_eq!(asked(r"C:\Setup\pixelperch.exe", &[]), None);
+        assert_eq!(asked(r"C:\P\pixelperch.exe", &["--settings"]), None);
+    }
+
+    #[test]
+    #[cfg_attr(feature = "store", ignore = "the Store sets it up")]
+    fn folders_must_be_whole_paths() {
+        assert_eq!(asked(r"C:\T\PixelPerch-Setup.exe", &[UPDATE, r"D:\P"]), Some(Job::Update(r"D:\P".into())));
+        assert_eq!(asked(r"C:\T\PixelPerch-Setup.exe", &[UPDATE]), None);
+        assert_eq!(asked(r"C:\T\PixelPerch-Setup.exe", &[UNINSTALL_FROM, "P"]), None);
+        assert_eq!(asked(r"C:\T\PixelPerch-Setup.exe", &[TRUST]), Some(Job::Trust(true)));
+    }
+}

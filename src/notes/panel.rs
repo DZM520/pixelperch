@@ -1,1 +1,378 @@
-Ly8hIFRoZSBub3RlcyBhdCB0aGUgbGVmdCwgdGhlIG9wZW4gb25lIGF0IHRoZSByaWdodCwgcmVhZHkgdG8gd3JpdGUgaW4uCgp1c2Ugc3RkOjpwYXRoOjpQYXRoQnVmOwoKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6SW5wdXQ6OktleWJvYXJkQW5kTW91c2U6OlZJUlRVQUxfS0VZOwoKdXNlIHN1cGVyOjp7TU9TVCwgTm90ZSwgdGlkaWVkfTsKdXNlIGNyYXRlOjpjbGlwYm9hcmQ6OnBhbmVsOjp7Y2xlYXJfY29uZmlybWVkLCBub3dfdW5peF9tcywgcmVsYXRpdmVfdGltZSwgdGlja19tc307CnVzZSBjcmF0ZTo6Y29uZmlnOjp7UmdiYSwgZGF0YV9kaXJ9Owp1c2UgY3JhdGU6OmV2ZW50czo6QXBwRXZlbnQ7CnVzZSBjcmF0ZTo6aTE4bjo6e3RyLCB0cmZ9Owp1c2UgY3JhdGU6OmtlcHQ7CnVzZSBjcmF0ZTo6bGF5b3V0OjpSZWN0RjsKdXNlIGNyYXRlOjpsb2c7CnVzZSBjcmF0ZTo6cGFuZWxzOjp7Q3R4LCBQYW5lbCwgUGFuZWxJZH07CnVzZSBjcmF0ZTo6dWk6OmhpdDo6e0FjdGlvbiwgSGl0UmVnaW9ufTsKdXNlIGNyYXRlOjp1aTo6cGFpbnRlcjo6e0FsaWduLCBQYWludGVyLCBUZXh0U3R5bGV9Owp1c2UgY3JhdGU6OnVpOjp0ZXh0Ym94OjpUZXh0Qm94OwoKY29uc3QgTElTVF9XOiBmMzIgPSAxNTguMDsKY29uc3QgR0FQOiBmMzIgPSAxMC4wOwpjb25zdCBST1dfSDogZjMyID0gMzAuMDsKY29uc3QgUk9XX0dBUDogZjMyID0gMy4wOwpjb25zdCBSQURJVVM6IGYzMiA9IDE0LjA7CmNvbnN0IFBBRDogZjMyID0gMTIuMDsKY29uc3QgRk9PVF9IOiBmMzIgPSAyMi4wOwpjb25zdCBURVhUOiBmMzIgPSAxMy41Owpjb25zdCBXSEVFTF9TVEVQOiBmMzIgPSAzMy4wOwovLy8gV2hhdCB3YXMgd3JpdHRlbiBpcyBrZXB0IHRoaXMgbG9uZyBhZnRlciBhdCB0aGUgbGF0ZXN0Lgpjb25zdCBTQVZFX01TOiB1NjQgPSAxMDAwOwpjb25zdCBEQU5HRVI6IFJnYmEgPSBSZ2JhKDB4RkYsIDB4NkIsIDB4NjIsIDB4RkYpOwoKY29uc3QgR0xZUEhfTkVXOiBjaGFyID0gJ1x1e0U3MTB9JzsKY29uc3QgR0xZUEhfREVMRVRFOiBjaGFyID0gJ1x1e0U3NER9JzsKCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIGVudW0gTm90ZUFjdGlvbiB7CiAgICBOZXcsCiAgICBPcGVuKHVzaXplKSwKICAgIC8vLyBUaGUgb3BlbiBvbmU7IG9ubHkgdGhlIHNlY29uZCBjbGljayBkb2VzIGl0LgogICAgRGVsZXRlLAp9CgojW2Rlcml2ZShEZWZhdWx0KV0KcHViIHN0cnVjdCBOb3Rlc1BhbmVsIHsKICAgIG5vdGVzOiBWZWM8Tm90ZT4sCiAgICBvcGVuOiB1c2l6ZSwKICAgIHRleHQ6IFRleHRCb3gsCiAgICAvLy8gV2hlcmUgdGhleSBhcmUga2VwdCwgb25jZSByZWFkLgogICAgZmlsZTogT3B0aW9uPFBhdGhCdWY+LAogICAgLy8vIFdyaXR0ZW4gaW4gc2luY2UgaXQgd2FzIHNhdmVkLgogICAgZGlydHk6IGJvb2wsCiAgICBzYXZlZF9hdDogdTY0LAogICAgZGVsZXRlX2FybWVkOiBPcHRpb248dTY0PiwKICAgIHNjcm9sbDogZjMyLAogICAgLy8vIFRoZSBsaXN0IGFzIGRyYXduIGxhc3QsIHRvIGtub3cgd2hhdCB0aGUgd2hlZWwgaXMgb3Zlci4KICAgIGxpc3Q6IFJlY3RGLAogICAgb3Zlcl9saXN0OiBib29sLAp9CgpmbiBmYWludChjOiBSZ2JhLCBhOiB1OCkgLT4gUmdiYSB7CiAgICBSZ2JhKGMuMCwgYy4xLCBjLjIsIGEpCn0KCmltcGwgTm90ZXNQYW5lbCB7CiAgICBwdWIgZm4gbmV3KCkgLT4gU2VsZiB7CiAgICAgICAgU2VsZjo6ZGVmYXVsdCgpCiAgICB9CgogICAgZm4gbG9hZCgmbXV0IHNlbGYsIGZpbGU6IFBhdGhCdWYpIHsKICAgICAgICBzZWxmLm5vdGVzID0gdGlkaWVkKCZrZXB0Ojpsb2FkOjo8VmVjPE5vdGU+PigmZmlsZSkpOwogICAgICAgIHNlbGYuZmlsZSA9IFNvbWUoZmlsZSk7CiAgICAgICAgc2VsZi5vcGVuX25vdGUoMCk7CiAgICB9CgogICAgLy8vIFRoZXJlIGFsd2F5cyBpcyBhbiBvcGVuIG9uZTogYSBibGFuayBvbmUgd2hlbiB0aGVyZSBhcmUgbm9uZS4KICAgIGZuIG9wZW5fbm90ZSgmbXV0IHNlbGYsIGk6IHVzaXplKSB7CiAgICAgICAgaWYgc2VsZi5ub3Rlcy5pc19lbXB0eSgpIHsKICAgICAgICAgICAgc2VsZi5ub3Rlcy5wdXNoKE5vdGUgeyB0ZXh0OiBTdHJpbmc6Om5ldygpLCBhdF9tczogbm93X3VuaXhfbXMoKSB9KTsKICAgICAgICB9CiAgICAgICAgc2VsZi5vcGVuID0gaS5taW4oc2VsZi5ub3Rlcy5sZW4oKSAtIDEpOwogICAgICAgIHNlbGYudGV4dC5zZXQoJnNlbGYubm90ZXNbc2VsZi5vcGVuXS50ZXh0KTsKICAgICAgICBzZWxmLmRlbGV0ZV9hcm1lZCA9IE5vbmU7CiAgICB9CgogICAgLy8vIFRha2VzIHdoYXQgaXMgaW4gdGhlIHRleHQgYm94IG92ZXIgaW50byB0aGUgb3BlbiBub3RlLgogICAgZm4gd3JpdHRlbigmbXV0IHNlbGYpIHsKICAgICAgICBsZXQgU29tZShuKSA9IHNlbGYubm90ZXMuZ2V0X211dChzZWxmLm9wZW4pIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBpZiBuLnRleHQgIT0gc2VsZi50ZXh0LnRleHQoKSB7CiAgICAgICAgICAgICpuID0gTm90ZSB7IHRleHQ6IHNlbGYudGV4dC50ZXh0KCkudG9fc3RyaW5nKCksIGF0X21zOiBub3dfdW5peF9tcygpIH07CiAgICAgICAgICAgIHNlbGYuZGlydHkgPSB0cnVlOwogICAgICAgIH0KICAgIH0KCiAgICBmbiBzYXZlKCZtdXQgc2VsZiwgYXRfb25jZTogYm9vbCkgewogICAgICAgIGlmICFzZWxmLmRpcnR5IHx8ICghYXRfb25jZSAmJiB0aWNrX21zKCkuc2F0dXJhdGluZ19zdWIoc2VsZi5zYXZlZF9hdCkgPCBTQVZFX01TKSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgbGV0IFNvbWUoZmlsZSkgPSAmc2VsZi5maWxlIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBzZWxmLnNhdmVkX2F0ID0gdGlja19tcygpOwogICAgICAgIG1hdGNoIGtlcHQ6OnNhdmUoZmlsZSwgJnRpZGllZCgmc2VsZi5ub3RlcykpIHsKICAgICAgICAgICAgT2soKCkpID0+IHNlbGYuZGlydHkgPSBmYWxzZSwKICAgICAgICAgICAgRXJyKGUpID0+IGxvZzo6ZGVidWcoJmZvcm1hdCEoImtlZXBpbmcgdGhlIG5vdGVzIGZhaWxlZDoge2V9IikpLAogICAgICAgIH0KICAgIH0KCiAgICBmbiBuZXdfbm90ZSgmbXV0IHNlbGYpIHsKICAgICAgICBpZiBzZWxmLm5vdGVzLml0ZXIoKS5maWx0ZXIofG58ICFuLmlzX2JsYW5rKCkpLmNvdW50KCkgPj0gTU9TVCB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgc2VsZi5ub3Rlcy5yZXRhaW4ofG58ICFuLmlzX2JsYW5rKCkpOwogICAgICAgIHNlbGYubm90ZXMuaW5zZXJ0KDAsIE5vdGUgeyB0ZXh0OiBTdHJpbmc6Om5ldygpLCBhdF9tczogbm93X3VuaXhfbXMoKSB9KTsKICAgICAgICBzZWxmLnNjcm9sbCA9IDAuMDsKICAgICAgICBzZWxmLm9wZW5fbm90ZSgwKTsKICAgIH0KCiAgICBmbiBkZWxldGUoJm11dCBzZWxmKSB7CiAgICAgICAgaWYgIWNsZWFyX2NvbmZpcm1lZChzZWxmLmRlbGV0ZV9hcm1lZCwgdGlja19tcygpKSB7CiAgICAgICAgICAgIHNlbGYuZGVsZXRlX2FybWVkID0gU29tZSh0aWNrX21zKCkpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIHNlbGYubm90ZXMucmVtb3ZlKHNlbGYub3Blbik7CiAgICAgICAgc2VsZi5kaXJ0eSA9IHRydWU7CiAgICAgICAgc2VsZi5vcGVuX25vdGUoc2VsZi5vcGVuKTsKICAgICAgICBzZWxmLnNhdmUodHJ1ZSk7CiAgICB9CgogICAgZm4gZHJhd19saXN0KCZtdXQgc2VsZiwgcDogJm11dCBQYWludGVyLCByOiBSZWN0RiwgaGl0czogJm11dCBWZWM8SGl0UmVnaW9uPikgewogICAgICAgIGxldCB0aGVtZSA9IHAudGhlbWUuY2xvbmUoKTsKICAgICAgICBsZXQgbmV3ID0gUmVjdEYgeyBoOiBST1dfSCwgLi5yIH07CiAgICAgICAgcC5yb3VuZF9yZWN0KG5ldywgUk9XX0ggLyAyLjAsIGZhaW50KHRoZW1lLnRleHQsIDB4MUMpKTsKICAgICAgICBwLmljb24oR0xZUEhfTkVXLCBSZWN0RiB7IHg6IG5ldy54ICsgMTAuMCwgdzogMTYuMCwgLi5uZXcgfSwgMTEuMCwgdGhlbWUuYWNjZW50KTsKICAgICAgICBsZXQgZnVsbCA9IHNlbGYubm90ZXMuaXRlcigpLmZpbHRlcih8bnwgIW4uaXNfYmxhbmsoKSkuY291bnQoKSA+PSBNT1NUOwogICAgICAgIHAudGV4dChpZiBmdWxsIHsgdHIoIk5vIG1vcmUgZml0IikgfSBlbHNlIHsgdHIoIk5ldyBub3RlIikgfSwgUmVjdEYgeyB4OiBuZXcueCArIDM0LjAsIHc6IG5ldy53IC0gNDAuMCwgLi5uZXcgfSwgJlRleHRTdHlsZSB7IHNpemU6IDEyLjUsIHdlaWdodDogNjAwLCBjb2xvcjogdGhlbWUudGV4dCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9KTsKICAgICAgICBoaXRzLnB1c2goSGl0UmVnaW9uIHsgcmVjdDogbmV3LCBhY3Rpb246IEFjdGlvbjo6Tm90ZShOb3RlQWN0aW9uOjpOZXcpLCBkcmFnOiBmYWxzZSB9KTsKCiAgICAgICAgbGV0IGxpc3QgPSBSZWN0RiB7IHk6IHIueSArIFJPV19IICsgNi4wLCBoOiByLmggLSBST1dfSCAtIDYuMCwgLi5yIH07CiAgICAgICAgc2VsZi5saXN0ID0gbGlzdDsKICAgICAgICBsZXQgYWxsID0gc2VsZi5ub3Rlcy5sZW4oKSBhcyBmMzIgKiAoUk9XX0ggKyBST1dfR0FQKSAtIFJPV19HQVA7CiAgICAgICAgc2VsZi5zY3JvbGwgPSBzZWxmLnNjcm9sbC5taW4oYWxsIC0gbGlzdC5oKS5tYXgoMC4wKTsKICAgICAgICBjcmF0ZTo6dWk6OnNjcm9sbDo6cmVwb3J0KGxpc3QsIHNlbGYuc2Nyb2xsLCBhbGwsIGZhbHNlKTsKICAgICAgICBwLnB1c2hfY2xpcChsaXN0KTsKICAgICAgICBmb3IgKGksIG4pIGluIHNlbGYubm90ZXMuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICAgICAgbGV0IHJvdyA9IFJlY3RGIHsgeTogbGlzdC55ICsgaSBhcyBmMzIgKiAoUk9XX0ggKyBST1dfR0FQKSAtIHNlbGYuc2Nyb2xsLCBoOiBST1dfSCwgLi5saXN0IH07CiAgICAgICAgICAgIGlmIHJvdy55ICsgcm93LmggPD0gbGlzdC55IHx8IHJvdy55ID49IGxpc3QueSArIGxpc3QuaCB7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBsZXQgb24gPSBpID09IHNlbGYub3BlbjsKICAgICAgICAgICAgaWYgb24gewogICAgICAgICAgICAgICAgcC5yb3VuZF9yZWN0KHJvdywgOS4wLCBmYWludCh0aGVtZS50ZXh0LCAweDFDKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgbGV0IGNvbG9yID0gaWYgb24geyB0aGVtZS50ZXh0IH0gZWxzZSB7IHRoZW1lLnN1YnRleHQgfTsKICAgICAgICAgICAgcC50ZXh0KG4udGl0bGUoKSwgUmVjdEYgeyB4OiByb3cueCArIDEyLjAsIHc6IHJvdy53IC0gMjAuMCwgLi5yb3cgfSwgJlRleHRTdHlsZSB7IHNpemU6IDEyLjUsIHdlaWdodDogaWYgb24geyA2MDAgfSBlbHNlIHsgNDAwIH0sIGNvbG9yLCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH0pOwogICAgICAgICAgICBsZXQgdG9wID0gcm93LnkubWF4KGxpc3QueSk7CiAgICAgICAgICAgIGxldCBzZWVuID0gUmVjdEYgeyB5OiB0b3AsIGg6IChyb3cueSArIHJvdy5oKS5taW4obGlzdC55ICsgbGlzdC5oKSAtIHRvcCwgLi5yb3cgfTsKICAgICAgICAgICAgaGl0cy5wdXNoKEhpdFJlZ2lvbiB7IHJlY3Q6IHNlZW4sIGFjdGlvbjogQWN0aW9uOjpOb3RlKE5vdGVBY3Rpb246Ok9wZW4oaSkpLCBkcmFnOiBmYWxzZSB9KTsKICAgICAgICB9CiAgICAgICAgcC5wb3BfY2xpcCgpOwogICAgfQoKICAgIGZuIGRyYXdfbm90ZSgmbXV0IHNlbGYsIHA6ICZtdXQgUGFpbnRlciwgcjogUmVjdEYsIGhpdHM6ICZtdXQgVmVjPEhpdFJlZ2lvbj4pIHsKICAgICAgICBsZXQgdGhlbWUgPSBwLnRoZW1lLmNsb25lKCk7CiAgICAgICAgcC5yb3VuZF9yZWN0KHIsIFJBRElVUywgZmFpbnQodGhlbWUudGV4dCwgaWYgc2VsZi50ZXh0LmtleXMuYWN0aXZlKCkgeyAweDFDIH0gZWxzZSB7IDB4MTIgfSkpOwogICAgICAgIGxldCBmb290ID0gUmVjdEYgeyB4OiByLnggKyBQQUQsIHk6IHIueSArIHIuaCAtIEZPT1RfSCAtIDYuMCwgdzogci53IC0gMi4wICogUEFELCBoOiBGT09UX0ggfTsKICAgICAgICBsZXQgYXJlYSA9IFJlY3RGIHsgeDogci54ICsgUEFELCB5OiByLnkgKyBQQUQgLSAyLjAsIHc6IHIudyAtIDIuMCAqIFBBRCwgaDogZm9vdC55IC0gci55IC0gUEFEIC0gMi4wIH07CiAgICAgICAgc2VsZi50ZXh0LmRyYXcocCwgYXJlYSwgdHIoIldyaXRlIHNvbWV0aGluZyBkb3du4oCmIiksIFRFWFQpOwogICAgICAgIGxldCBTb21lKG4pID0gc2VsZi5ub3Rlcy5nZXQoc2VsZi5vcGVuKS5maWx0ZXIofG58ICFuLmlzX2JsYW5rKCkpIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBsZXQgc21hbGwgPSBUZXh0U3R5bGUgeyBzaXplOiAxMS4wLCBjb2xvcjogdGhlbWUuc3VidGV4dCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgICAgIGxldCBub3cgPSBub3dfdW5peF9tcygpOwogICAgICAgIGxldCB3b3JkcyA9IGlmIG5vdyAtIG4uYXRfbXMgPCA2MF8wMDAgeyB0cigiU2F2ZWQganVzdCBub3ciKS50b19zdHJpbmcoKSB9IGVsc2UgeyB0cmYoIlNhdmVkIHt9IGFnbyIsICZbJnJlbGF0aXZlX3RpbWUobm93LCBuLmF0X21zKV0pIH07CiAgICAgICAgcC50ZXh0KGlmIHNlbGYuZGlydHkgeyAi4oCmIiB9IGVsc2UgeyAmd29yZHMgfSwgUmVjdEYgeyB3OiBmb290LncgLSAxMTAuMCwgLi5mb290IH0sICZzbWFsbCk7CiAgICAgICAgbGV0IGJpbiA9IGlmIGNsZWFyX2NvbmZpcm1lZChzZWxmLmRlbGV0ZV9hcm1lZCwgdGlja19tcygpKSB7CiAgICAgICAgICAgIGxldCBiID0gUmVjdEYgeyB4OiBmb290LnggKyBmb290LncgLSA5Ni4wLCB3OiAxMDAuMCwgLi5mb290IH07CiAgICAgICAgICAgIHAucm91bmRfcmVjdChiLCBiLmggLyAyLjAsIGZhaW50KERBTkdFUiwgMHgzMykpOwogICAgICAgICAgICBwLnRleHQodHIoIkRlbGV0ZSBpdD8iKSwgYiwgJlRleHRTdHlsZSB7IHdlaWdodDogNjAwLCBjb2xvcjogREFOR0VSLCBhbGlnbjogQWxpZ246OkNlbnRlciwgLi5zbWFsbCB9KTsKICAgICAgICAgICAgYgogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIGxldCBiID0gUmVjdEYgeyB4OiBmb290LnggKyBmb290LncgLSAyMC4wLCB3OiAyNC4wLCAuLmZvb3QgfTsKICAgICAgICAgICAgcC5pY29uKEdMWVBIX0RFTEVURSwgYiwgMTIuMCwgdGhlbWUuc3VidGV4dCk7CiAgICAgICAgICAgIGIKICAgICAgICB9OwogICAgICAgIGhpdHMucHVzaChIaXRSZWdpb24geyByZWN0OiBiaW4sIGFjdGlvbjogQWN0aW9uOjpOb3RlKE5vdGVBY3Rpb246OkRlbGV0ZSksIGRyYWc6IGZhbHNlIH0pOwogICAgfQp9CgppbXBsIFBhbmVsIGZvciBOb3Rlc1BhbmVsIHsKICAgIGZuIGlkKCZzZWxmKSAtPiBQYW5lbElkIHsKICAgICAgICBQYW5lbElkOjpOb3RlcwogICAgfQoKICAgIGZuIG9uX29wZW4oJm11dCBzZWxmLCBfY3R4OiAmbXV0IEN0eCkgewogICAgICAgIGlmIHNlbGYuZmlsZS5pc19ub25lKCkgewogICAgICAgICAgICBzZWxmLmxvYWQoZGF0YV9kaXIoKS5qb2luKCJub3Rlcy5qc29uIikpOwogICAgICAgIH0KICAgIH0KCiAgICBmbiBvbl9jbG9zZSgmbXV0IHNlbGYsIF9jdHg6ICZtdXQgQ3R4KSB7CiAgICAgICAgc2VsZi50ZXh0LmtleXMucmVsZWFzZSgpOwogICAgICAgIHNlbGYud3JpdHRlbigpOwogICAgICAgIHNlbGYuc2F2ZSh0cnVlKTsKICAgICAgICAvLyBJbiBvcmRlciBhZ2FpbiBuZXh0IHRpbWUsIHdpdGggdGhlIHNhbWUgb25lIG9wZW4uCiAgICAgICAgbGV0IHNhbWUgPSBzZWxmLm5vdGVzLmdldChzZWxmLm9wZW4pLmNsb25lZCgpOwogICAgICAgIHNlbGYubm90ZXMgPSB0aWRpZWQoJnNlbGYubm90ZXMpOwogICAgICAgIHNlbGYub3BlbiA9IHNhbWUuYW5kX3RoZW4ofHN8IHNlbGYubm90ZXMuaXRlcigpLnBvc2l0aW9uKHxufCAqbiA9PSBzKSkudW53cmFwX29yKDApOwogICAgICAgIHNlbGYub3Blbl9ub3RlKHNlbGYub3Blbik7CiAgICAgICAgc2VsZi5zY3JvbGwgPSAwLjA7CiAgICB9CgogICAgZm4gZHJhdygmbXV0IHNlbGYsIHA6ICZtdXQgUGFpbnRlciwgYXJlYTogUmVjdEYsIGhpdHM6ICZtdXQgVmVjPEhpdFJlZ2lvbj4pIHsKICAgICAgICBzZWxmLnNhdmUoZmFsc2UpOwogICAgICAgIHNlbGYuZGVsZXRlX2FybWVkID0gc2VsZi5kZWxldGVfYXJtZWQuZmlsdGVyKHx0fCBjbGVhcl9jb25maXJtZWQoU29tZSgqdCksIHRpY2tfbXMoKSkpOwogICAgICAgIHNlbGYuZHJhd19saXN0KHAsIFJlY3RGIHsgdzogTElTVF9XLCAuLmFyZWEgfSwgaGl0cyk7CiAgICAgICAgc2VsZi5kcmF3X25vdGUocCwgUmVjdEYgeyB4OiBhcmVhLnggKyBMSVNUX1cgKyBHQVAsIHc6IGFyZWEudyAtIExJU1RfVyAtIEdBUCwgLi5hcmVhIH0sIGhpdHMpOwogICAgfQoKICAgIGZuIG9uX2FjdGlvbigmbXV0IHNlbGYsIGE6ICZBY3Rpb24sIGN0eDogJm11dCBDdHgpIC0+IGJvb2wgewogICAgICAgIGxldCBBY3Rpb246Ok5vdGUoYSkgPSBhIGVsc2UgeyByZXR1cm4gZmFsc2UgfTsKICAgICAgICBzZWxmLndyaXR0ZW4oKTsKICAgICAgICBtYXRjaCBhIHsKICAgICAgICAgICAgTm90ZUFjdGlvbjo6TmV3ID0+IHsKICAgICAgICAgICAgICAgIHNlbGYubmV3X25vdGUoKTsKICAgICAgICAgICAgICAgIHNlbGYudGV4dC5rZXlzLmZvY3VzKGN0eC5od25kKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBOb3RlQWN0aW9uOjpPcGVuKGkpID0+IHNlbGYub3Blbl9ub3RlKCppKSwKICAgICAgICAgICAgTm90ZUFjdGlvbjo6RGVsZXRlID0+IHNlbGYuZGVsZXRlKCksCiAgICAgICAgfQogICAgICAgIHRydWUKICAgIH0KCiAgICBmbiBvbl9ldmVudCgmbXV0IHNlbGYsIF9lOiAmQXBwRXZlbnQsIF9jdHg6ICZtdXQgQ3R4KSAtPiBib29sIHsKICAgICAgICBmYWxzZQogICAgfQoKICAgIC8vLyBPbmx5IHVudGlsIHdoYXQgd2FzIHdyaXR0ZW4gaXMga2VwdCwgb3IgdGhlIHF1ZXN0aW9uIGlzIGdvbmUuCiAgICBmbiB0aWNrX21zKCZzZWxmKSAtPiBPcHRpb248dTMyPiB7CiAgICAgICAgKHNlbGYuZGlydHkgfHwgc2VsZi5kZWxldGVfYXJtZWQuaXNfc29tZSgpKS50aGVuX3NvbWUoNTAwKQogICAgfQoKICAgIGZuIG9uX2NoYXIoJm11dCBzZWxmLCBjOiBjaGFyLCBjdHg6ICZtdXQgQ3R4KSAtPiBib29sIHsKICAgICAgICBpZiAhc2VsZi50ZXh0LmtleXMuYWN0aXZlKCkgewogICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgfQogICAgICAgIGlmIGMgPT0gJ1x1ezFifScgewogICAgICAgICAgICBzZWxmLnRleHQua2V5cy5yZWxlYXNlKCk7CiAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgIH0KICAgICAgICBzZWxmLnRleHQub25fY2hhcihjLCBjdHguaHduZCk7CiAgICAgICAgc2VsZi53cml0dGVuKCk7CiAgICAgICAgdHJ1ZQogICAgfQoKICAgIGZuIG9uX2tleSgmbXV0IHNlbGYsIGtleTogVklSVFVBTF9LRVksIF9jdHg6ICZtdXQgQ3R4KSAtPiBib29sIHsKICAgICAgICBsZXQgbWVhbnQgPSBzZWxmLnRleHQua2V5cy5hY3RpdmUoKSAmJiBzZWxmLnRleHQub25fa2V5KGtleSk7CiAgICAgICAgc2VsZi53cml0dGVuKCk7CiAgICAgICAgbWVhbnQKICAgIH0KCiAgICBmbiBvbl9wcmVzcygmbXV0IHNlbGYsIHg6IGYzMiwgeTogZjMyLCBjdHg6ICZtdXQgQ3R4KSAtPiBib29sIHsKICAgICAgICBpZiAhc2VsZi50ZXh0LnByZXNzKHgsIHkpIHsKICAgICAgICAgICAgcmV0dXJuIGZhbHNlOwogICAgICAgIH0KICAgICAgICBzZWxmLnRleHQua2V5cy5mb2N1cyhjdHguaHduZCk7CiAgICAgICAgdHJ1ZQogICAgfQoKICAgIGZuIG9uX3ByZXNzX21vdmUoJm11dCBzZWxmLCB4OiBmMzIsIHk6IGYzMikgewogICAgICAgIHNlbGYudGV4dC5kcmFnKHgsIHkpOwogICAgfQoKICAgIGZuIG9uX2hvdmVyKCZtdXQgc2VsZiwgeDogZjMyLCB5OiBmMzIpIHsKICAgICAgICBzZWxmLm92ZXJfbGlzdCA9IHNlbGYubGlzdC5jb250YWlucyh4LCB5KTsKICAgIH0KCiAgICBmbiBob2xkc19vcGVuKCZzZWxmKSAtPiBib29sIHsKICAgICAgICBzZWxmLnRleHQua2V5cy5oYXNfa2V5Ym9hcmQoKQogICAgfQoKICAgIGZuIHNtb290aF93aGVlbCgmc2VsZikgLT4gYm9vbCB7CiAgICAgICAgdHJ1ZQogICAgfQoKICAgIGZuIHNldF9zY3JvbGwoJm11dCBzZWxmLCB2OiBmMzIpIHsKICAgICAgICBzZWxmLnNjcm9sbCA9IHY7CiAgICB9CgogICAgZm4gb25fd2hlZWwoJm11dCBzZWxmLCBkZWx0YTogaTMyKSAtPiBib29sIHsKICAgICAgICBpZiBzZWxmLm92ZXJfbGlzdCB7CiAgICAgICAgICAgIHNlbGYuc2Nyb2xsIC09IGRlbHRhIGFzIGYzMiAvIDEyMC4wICogV0hFRUxfU1RFUDsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzZWxmLnRleHQub25fd2hlZWwoZGVsdGEpOwogICAgICAgIH0KICAgICAgICB0cnVlCiAgICB9Cn0KCmltcGwgRHJvcCBmb3IgTm90ZXNQYW5lbCB7CiAgICBmbiBkcm9wKCZtdXQgc2VsZikgewogICAgICAgIHNlbGYud3JpdHRlbigpOwogICAgICAgIHNlbGYuc2F2ZSh0cnVlKTsKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CiAgICB1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OkhXTkQ7CgogICAgZm4gcGFuZWwobmFtZTogJnN0cikgLT4gTm90ZXNQYW5lbCB7CiAgICAgICAgbGV0IG11dCBuID0gTm90ZXNQYW5lbDo6bmV3KCk7CiAgICAgICAgbi5sb2FkKGtlcHQ6OnRlc3RfZmlsZShuYW1lKSk7CiAgICAgICAgbgogICAgfQoKICAgIGZuIHdyaXRlKG46ICZtdXQgTm90ZXNQYW5lbCwgczogJnN0cikgewogICAgICAgIHMuY2hhcnMoKS5mb3JfZWFjaCh8Y3wgbi50ZXh0Lm9uX2NoYXIoYywgSFdORDo6ZGVmYXVsdCgpKSk7CiAgICAgICAgbi53cml0dGVuKCk7CiAgICB9CgogICAgZm4gdGl0bGVzKG46ICZOb3Rlc1BhbmVsKSAtPiBWZWM8JnN0cj4gewogICAgICAgIG4ubm90ZXMuaXRlcigpLm1hcChOb3RlOjp0aXRsZSkuY29sbGVjdCgpCiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gd2hhdF9pc193cml0dGVuX2lzX3RoZXJlX2FnYWluX25leHRfdGltZSgpIHsKICAgICAgICBsZXQgbXV0IG4gPSBwYW5lbCgibm90ZXMtYWdhaW4iKTsKICAgICAgICB3cml0ZSgmbXV0IG4sICJNaWxrIik7CiAgICAgICAgbi5uZXdfbm90ZSgpOwogICAgICAgIHdyaXRlKCZtdXQgbiwgIkNhbGxcbnRoZSBiYW5rIik7CiAgICAgICAgZHJvcChuKTsKICAgICAgICBsZXQgbiA9IHBhbmVsKCJub3Rlcy1hZ2FpbiIpOwogICAgICAgIGFzc2VydF9lcSEodGl0bGVzKCZuKS5sZW4oKSwgMik7CiAgICAgICAgYXNzZXJ0ISh0aXRsZXMoJm4pLmNvbnRhaW5zKCYiQ2FsbCIpICYmIHRpdGxlcygmbikuY29udGFpbnMoJiJNaWxrIikpOwogICAgICAgIHN0ZDo6ZnM6OnJlbW92ZV9maWxlKGtlcHQ6OnRlc3RfZmlsZSgibm90ZXMtYWdhaW4iKSkudW53cmFwKCk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gbmV3X29uZXNfZG9udF9waWxlX3VwX3doaWxlX2JsYW5rKCkgewogICAgICAgIGxldCBtdXQgbiA9IHBhbmVsKCJub3Rlcy1ibGFuayIpOwogICAgICAgIG4ubmV3X25vdGUoKTsKICAgICAgICBuLm5ld19ub3RlKCk7CiAgICAgICAgYXNzZXJ0X2VxIShuLm5vdGVzLmxlbigpLCAxKTsKICAgICAgICB3cml0ZSgmbXV0IG4sICJhIik7CiAgICAgICAgbi5uZXdfbm90ZSgpOwogICAgICAgIGFzc2VydF9lcSEoKG4ubm90ZXMubGVuKCksIG4ub3BlbiksICgyLCAwKSk7CiAgICAgICAgbi5kaXJ0eSA9IGZhbHNlOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRlbGV0aW5nX2Fza3NfZmlyc3RfYW5kX29wZW5zX3RoZV9uZXh0KCkgewogICAgICAgIGxldCBtdXQgbiA9IHBhbmVsKCJub3Rlcy1kZWxldGUiKTsKICAgICAgICB3cml0ZSgmbXV0IG4sICJhIik7CiAgICAgICAgbi5uZXdfbm90ZSgpOwogICAgICAgIHdyaXRlKCZtdXQgbiwgImIiKTsKICAgICAgICBuLmRlbGV0ZSgpOwogICAgICAgIGFzc2VydF9lcSEobi5ub3Rlcy5sZW4oKSwgMik7CiAgICAgICAgbi5kZWxldGUoKTsKICAgICAgICBhc3NlcnRfZXEhKCh0aXRsZXMoJm4pLCBuLnRleHQudGV4dCgpKSwgKHZlYyFbImEiXSwgImEiKSk7CiAgICAgICAgbi5kZWxldGUoKTsKICAgICAgICBuLmRlbGV0ZSgpOwogICAgICAgIGFzc2VydF9lcSEoKG4ubm90ZXMubGVuKCksIG4udGV4dC50ZXh0KCkpLCAoMSwgIiIpKTsKICAgICAgICBzdGQ6OmZzOjpyZW1vdmVfZmlsZShrZXB0Ojp0ZXN0X2ZpbGUoIm5vdGVzLWRlbGV0ZSIpKS51bndyYXAoKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICAjW2lnbm9yZSA9ICJhIHBpY3R1cmUgZm9yIHRoZSBSRUFETUUiXQogICAgZm4gcGljdHVyZV9ub3RlcygpIHsKICAgICAgICBsZXQgYWdvID0gfHRleHQ6ICZzdHIsIG06IGk2NHwgTm90ZSB7IHRleHQ6IHRleHQuaW50bygpLCBhdF9tczogbm93X3VuaXhfbXMoKSAtIG0gKiA2MF8wMDAgfTsKICAgICAgICBsZXQgbXV0IG4gPSBOb3Rlc1BhbmVsOjpuZXcoKTsKICAgICAgICBuLm5vdGVzID0gdmVjIVsKICAgICAgICAgICAgYWdvKCJUcmlwIHRvIHRoZSBoaWxsc1xuXG5UaWNrZXRzOiBjb2FjaCBCLCBzZWF0cyAxNCBhbmQgMTVcblRha2U6IHRvcmNoLCByYWluIGphY2tldCwgY2hhcmdlclxuXG5Bc2sgTWlyYSBhYm91dCB0aGUgZ3Vlc3QgaG91c2UiLCAyKSwKICAgICAgICAgICAgYWdvKCJTaG9wcGluZyIsIDkwKSwKICAgICAgICAgICAgYWdvKCJCb29rcyB0byByZWFkIiwgNjAgKiAyNiksCiAgICAgICAgICAgIGFnbygiV2ktRmkgYXQgdGhlIGNhZsOpIGlzIHNsb3cgYmVmb3JlIG5vb24iLCA2MCAqIDUwKSwKICAgICAgICBdOwogICAgICAgIG4ub3Blbl9ub3RlKDApOwogICAgICAgIGNyYXRlOjp1aTo6cGFpbnRlcjo6c2hvdDo6dGFiKFBhbmVsSWQ6Ok5vdGVzLCB8cCwgYXJlYSwgaGl0c3wgbi5kcmF3KHAsIGFyZWEsIGhpdHMpKTsKICAgIH0KfQo=
+//! The notes at the left, the open one at the right, ready to write in.
+
+use std::path::PathBuf;
+
+use windows::Win32::UI::Input::KeyboardAndMouse::VIRTUAL_KEY;
+
+use super::{MOST, Note, tidied};
+use crate::clipboard::panel::{clear_confirmed, now_unix_ms, relative_time, tick_ms};
+use crate::config::{Rgba, data_dir};
+use crate::events::AppEvent;
+use crate::i18n::{tr, trf};
+use crate::kept;
+use crate::layout::RectF;
+use crate::log;
+use crate::panels::{Ctx, Panel, PanelId};
+use crate::ui::hit::{Action, HitRegion};
+use crate::ui::painter::{Align, Painter, TextStyle};
+use crate::ui::textbox::TextBox;
+
+const LIST_W: f32 = 158.0;
+const GAP: f32 = 10.0;
+const ROW_H: f32 = 30.0;
+const ROW_GAP: f32 = 3.0;
+const RADIUS: f32 = 14.0;
+const PAD: f32 = 12.0;
+const FOOT_H: f32 = 22.0;
+const TEXT: f32 = 13.5;
+const WHEEL_STEP: f32 = 33.0;
+/// What was written is kept this long after at the latest.
+const SAVE_MS: u64 = 1000;
+const DANGER: Rgba = Rgba(0xFF, 0x6B, 0x62, 0xFF);
+
+const GLYPH_NEW: char = '\u{E710}';
+const GLYPH_DELETE: char = '\u{E74D}';
+
+#[derive(Clone, Debug, PartialEq)]
+pub enum NoteAction {
+    New,
+    Open(usize),
+    /// The open one; only the second click does it.
+    Delete,
+}
+
+#[derive(Default)]
+pub struct NotesPanel {
+    notes: Vec<Note>,
+    open: usize,
+    text: TextBox,
+    /// Where they are kept, once read.
+    file: Option<PathBuf>,
+    /// Written in since it was saved.
+    dirty: bool,
+    saved_at: u64,
+    delete_armed: Option<u64>,
+    scroll: f32,
+    /// The list as drawn last, to know what the wheel is over.
+    list: RectF,
+    over_list: bool,
+}
+
+fn faint(c: Rgba, a: u8) -> Rgba {
+    Rgba(c.0, c.1, c.2, a)
+}
+
+impl NotesPanel {
+    pub fn new() -> Self {
+        Self::default()
+    }
+
+    fn load(&mut self, file: PathBuf) {
+        self.notes = tidied(&kept::load::<Vec<Note>>(&file));
+        self.file = Some(file);
+        self.open_note(0);
+    }
+
+    /// There always is an open one: a blank one when there are none.
+    fn open_note(&mut self, i: usize) {
+        if self.notes.is_empty() {
+            self.notes.push(Note { text: String::new(), at_ms: now_unix_ms() });
+        }
+        self.open = i.min(self.notes.len() - 1);
+        self.text.set(&self.notes[self.open].text);
+        self.delete_armed = None;
+    }
+
+    /// Takes what is in the text box over into the open note.
+    fn written(&mut self) {
+        let Some(n) = self.notes.get_mut(self.open) else { return };
+        if n.text != self.text.text() {
+            *n = Note { text: self.text.text().to_string(), at_ms: now_unix_ms() };
+            self.dirty = true;
+        }
+    }
+
+    fn save(&mut self, at_once: bool) {
+        if !self.dirty || (!at_once && tick_ms().saturating_sub(self.saved_at) < SAVE_MS) {
+            return;
+        }
+        let Some(file) = &self.file else { return };
+        self.saved_at = tick_ms();
+        match kept::save(file, &tidied(&self.notes)) {
+            Ok(()) => self.dirty = false,
+            Err(e) => log::debug(&format!("keeping the notes failed: {e}")),
+        }
+    }
+
+    fn new_note(&mut self) {
+        if self.notes.iter().filter(|n| !n.is_blank()).count() >= MOST {
+            return;
+        }
+        self.notes.retain(|n| !n.is_blank());
+        self.notes.insert(0, Note { text: String::new(), at_ms: now_unix_ms() });
+        self.scroll = 0.0;
+        self.open_note(0);
+    }
+
+    fn delete(&mut self) {
+        if !clear_confirmed(self.delete_armed, tick_ms()) {
+            self.delete_armed = Some(tick_ms());
+            return;
+        }
+        self.notes.remove(self.open);
+        self.dirty = true;
+        self.open_note(self.open);
+        self.save(true);
+    }
+
+    fn draw_list(&mut self, p: &mut Painter, r: RectF, hits: &mut Vec<HitRegion>) {
+        let theme = p.theme.clone();
+        let new = RectF { h: ROW_H, ..r };
+        p.round_rect(new, ROW_H / 2.0, faint(theme.text, 0x1C));
+        p.icon(GLYPH_NEW, RectF { x: new.x + 10.0, w: 16.0, ..new }, 11.0, theme.accent);
+        let full = self.notes.iter().filter(|n| !n.is_blank()).count() >= MOST;
+        p.text(if full { tr("No more fit") } else { tr("New note") }, RectF { x: new.x + 34.0, w: new.w - 40.0, ..new }, &TextStyle { size: 12.5, weight: 600, color: theme.text, ..TextStyle::default() });
+        hits.push(HitRegion { rect: new, action: Action::Note(NoteAction::New), drag: false });
+
+        let list = RectF { y: r.y + ROW_H + 6.0, h: r.h - ROW_H - 6.0, ..r };
+        self.list = list;
+        let all = self.notes.len() as f32 * (ROW_H + ROW_GAP) - ROW_GAP;
+        self.scroll = self.scroll.min(all - list.h).max(0.0);
+        crate::ui::scroll::report(list, self.scroll, all, false);
+        p.push_clip(list);
+        for (i, n) in self.notes.iter().enumerate() {
+            let row = RectF { y: list.y + i as f32 * (ROW_H + ROW_GAP) - self.scroll, h: ROW_H, ..list };
+            if row.y + row.h <= list.y || row.y >= list.y + list.h {
+                continue;
+            }
+            let on = i == self.open;
+            if on {
+                p.round_rect(row, 9.0, faint(theme.text, 0x1C));
+            }
+            let color = if on { theme.text } else { theme.subtext };
+            p.text(n.title(), RectF { x: row.x + 12.0, w: row.w - 20.0, ..row }, &TextStyle { size: 12.5, weight: if on { 600 } else { 400 }, color, ..TextStyle::default() });
+            let top = row.y.max(list.y);
+            let seen = RectF { y: top, h: (row.y + row.h).min(list.y + list.h) - top, ..row };
+            hits.push(HitRegion { rect: seen, action: Action::Note(NoteAction::Open(i)), drag: false });
+        }
+        p.pop_clip();
+    }
+
+    fn draw_note(&mut self, p: &mut Painter, r: RectF, hits: &mut Vec<HitRegion>) {
+        let theme = p.theme.clone();
+        p.round_rect(r, RADIUS, faint(theme.text, if self.text.keys.active() { 0x1C } else { 0x12 }));
+        let foot = RectF { x: r.x + PAD, y: r.y + r.h - FOOT_H - 6.0, w: r.w - 2.0 * PAD, h: FOOT_H };
+        let area = RectF { x: r.x + PAD, y: r.y + PAD - 2.0, w: r.w - 2.0 * PAD, h: foot.y - r.y - PAD - 2.0 };
+        self.text.draw(p, area, tr("Write something down…"), TEXT);
+        let Some(n) = self.notes.get(self.open).filter(|n| !n.is_blank()) else { return };
+        let small = TextStyle { size: 11.0, color: theme.subtext, ..TextStyle::default() };
+        let now = now_unix_ms();
+        let words = if now - n.at_ms < 60_000 { tr("Saved just now").to_string() } else { trf("Saved {} ago", &[&relative_time(now, n.at_ms)]) };
+        p.text(if self.dirty { "…" } else { &words }, RectF { w: foot.w - 110.0, ..foot }, &small);
+        let bin = if clear_confirmed(self.delete_armed, tick_ms()) {
+            let b = RectF { x: foot.x + foot.w - 96.0, w: 100.0, ..foot };
+            p.round_rect(b, b.h / 2.0, faint(DANGER, 0x33));
+            p.text(tr("Delete it?"), b, &TextStyle { weight: 600, color: DANGER, align: Align::Center, ..small });
+            b
+        } else {
+            let b = RectF { x: foot.x + foot.w - 20.0, w: 24.0, ..foot };
+            p.icon(GLYPH_DELETE, b, 12.0, theme.subtext);
+            b
+        };
+        hits.push(HitRegion { rect: bin, action: Action::Note(NoteAction::Delete), drag: false });
+    }
+}
+
+impl Panel for NotesPanel {
+    fn id(&self) -> PanelId {
+        PanelId::Notes
+    }
+
+    fn on_open(&mut self, _ctx: &mut Ctx) {
+        if self.file.is_none() {
+            self.load(data_dir().join("notes.json"));
+        }
+    }
+
+    fn on_close(&mut self, _ctx: &mut Ctx) {
+        self.text.keys.release();
+        self.written();
+        self.save(true);
+        // In order again next time, with the same one open.
+        let same = self.notes.get(self.open).cloned();
+        self.notes = tidied(&self.notes);
+        self.open = same.and_then(|s| self.notes.iter().position(|n| *n == s)).unwrap_or(0);
+        self.open_note(self.open);
+        self.scroll = 0.0;
+    }
+
+    fn draw(&mut self, p: &mut Painter, area: RectF, hits: &mut Vec<HitRegion>) {
+        self.save(false);
+        self.delete_armed = self.delete_armed.filter(|t| clear_confirmed(Some(*t), tick_ms()));
+        self.draw_list(p, RectF { w: LIST_W, ..area }, hits);
+        self.draw_note(p, RectF { x: area.x + LIST_W + GAP, w: area.w - LIST_W - GAP, ..area }, hits);
+    }
+
+    fn on_action(&mut self, a: &Action, ctx: &mut Ctx) -> bool {
+        let Action::Note(a) = a else { return false };
+        self.written();
+        match a {
+            NoteAction::New => {
+                self.new_note();
+                self.text.keys.focus(ctx.hwnd);
+            }
+            NoteAction::Open(i) => self.open_note(*i),
+            NoteAction::Delete => self.delete(),
+        }
+        true
+    }
+
+    fn on_event(&mut self, _e: &AppEvent, _ctx: &mut Ctx) -> bool {
+        false
+    }
+
+    /// Only until what was written is kept, or the question is gone.
+    fn tick_ms(&self) -> Option<u32> {
+        (self.dirty || self.delete_armed.is_some()).then_some(500)
+    }
+
+    fn on_char(&mut self, c: char, ctx: &mut Ctx) -> bool {
+        if !self.text.keys.active() {
+            return false;
+        }
+        if c == '\u{1b}' {
+            self.text.keys.release();
+            return true;
+        }
+        self.text.on_char(c, ctx.hwnd);
+        self.written();
+        true
+    }
+
+    fn on_key(&mut self, key: VIRTUAL_KEY, _ctx: &mut Ctx) -> bool {
+        let meant = self.text.keys.active() && self.text.on_key(key);
+        self.written();
+        meant
+    }
+
+    fn on_press(&mut self, x: f32, y: f32, ctx: &mut Ctx) -> bool {
+        if !self.text.press(x, y) {
+            return false;
+        }
+        self.text.keys.focus(ctx.hwnd);
+        true
+    }
+
+    fn on_press_move(&mut self, x: f32, y: f32) {
+        self.text.drag(x, y);
+    }
+
+    fn on_hover(&mut self, x: f32, y: f32) {
+        self.over_list = self.list.contains(x, y);
+    }
+
+    fn holds_open(&self) -> bool {
+        self.text.keys.has_keyboard()
+    }
+
+    fn smooth_wheel(&self) -> bool {
+        true
+    }
+
+    fn set_scroll(&mut self, v: f32) {
+        self.scroll = v;
+    }
+
+    fn on_wheel(&mut self, delta: i32) -> bool {
+        if self.over_list {
+            self.scroll -= delta as f32 / 120.0 * WHEEL_STEP;
+        } else {
+            self.text.on_wheel(delta);
+        }
+        true
+    }
+}
+
+impl Drop for NotesPanel {
+    fn drop(&mut self) {
+        self.written();
+        self.save(true);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use windows::Win32::Foundation::HWND;
+
+    fn panel(name: &str) -> NotesPanel {
+        let mut n = NotesPanel::new();
+        n.load(kept::test_file(name));
+        n
+    }
+
+    fn write(n: &mut NotesPanel, s: &str) {
+        s.chars().for_each(|c| n.text.on_char(c, HWND::default()));
+        n.written();
+    }
+
+    fn titles(n: &NotesPanel) -> Vec<&str> {
+        n.notes.iter().map(Note::title).collect()
+    }
+
+    #[test]
+    fn what_is_written_is_there_again_next_time() {
+        let mut n = panel("notes-again");
+        write(&mut n, "Milk");
+        n.new_note();
+        write(&mut n, "Call\nthe bank");
+        drop(n);
+        let n = panel("notes-again");
+        assert_eq!(titles(&n).len(), 2);
+        assert!(titles(&n).contains(&"Call") && titles(&n).contains(&"Milk"));
+        std::fs::remove_file(kept::test_file("notes-again")).unwrap();
+    }
+
+    #[test]
+    fn new_ones_dont_pile_up_while_blank() {
+        let mut n = panel("notes-blank");
+        n.new_note();
+        n.new_note();
+        assert_eq!(n.notes.len(), 1);
+        write(&mut n, "a");
+        n.new_note();
+        assert_eq!((n.notes.len(), n.open), (2, 0));
+        n.dirty = false;
+    }
+
+    #[test]
+    fn deleting_asks_first_and_opens_the_next() {
+        let mut n = panel("notes-delete");
+        write(&mut n, "a");
+        n.new_note();
+        write(&mut n, "b");
+        n.delete();
+        assert_eq!(n.notes.len(), 2);
+        n.delete();
+        assert_eq!((titles(&n), n.text.text()), (vec!["a"], "a"));
+        n.delete();
+        n.delete();
+        assert_eq!((n.notes.len(), n.text.text()), (1, ""));
+        std::fs::remove_file(kept::test_file("notes-delete")).unwrap();
+    }
+
+    #[test]
+    #[ignore = "a picture for the README"]
+    fn picture_notes() {
+        let ago = |text: &str, m: i64| Note { text: text.into(), at_ms: now_unix_ms() - m * 60_000 };
+        let mut n = NotesPanel::new();
+        n.notes = vec![
+            ago("Trip to the hills\n\nTickets: coach B, seats 14 and 15\nTake: torch, rain jacket, charger\n\nAsk Mira about the guest house", 2),
+            ago("Shopping", 90),
+            ago("Books to read", 60 * 26),
+            ago("Wi-Fi at the café is slow before noon", 60 * 50),
+        ];
+        n.open_note(0);
+        crate::ui::painter::shot::tab(PanelId::Notes, |p, area, hits| n.draw(p, area, hits));
+    }
+}

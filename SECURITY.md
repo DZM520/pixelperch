@@ -1,1 +1,32 @@
-IyBTZWN1cml0eSBwb2xpY3kKCiMjIFN1cHBvcnRlZCB2ZXJzaW9ucwoKT25seSB0aGUgbGF0ZXN0IHZlcnNpb24gb2YgUGl4ZWxQZXJjaCBnZXRzIGZpeGVzLCBvbiBHaXRIdWIgYW5kIGluIHRoZQpNaWNyb3NvZnQgU3RvcmUuIEluc3RhbGxlZCBjb3BpZXMgdXBkYXRlIHRoZW1zZWx2ZXMsIHNvIHBsZWFzZSBjaGVjayB0aGF0IGEKcHJvYmxlbSBpcyBzdGlsbCB0aGVyZSBpbiB0aGUKW2xhdGVzdCByZWxlYXNlXShodHRwczovL2dpdGh1Yi5jb20vUm92ZXIxMjE4L1BpeGVsUGVyY2gvcmVsZWFzZXMvbGF0ZXN0KS4KCiMjIFJlcG9ydGluZyBhIHByb2JsZW0KClBsZWFzZSAqKmRvbid0Kiogb3BlbiBhIHB1YmxpYyBpc3N1ZSBmb3IgYSBzZWN1cml0eSBwcm9ibGVtLgoKUmVwb3J0IGl0IHByaXZhdGVseSBpbnN0ZWFkOgpbU2VjdXJpdHkg4oaSIFJlcG9ydCBhIHZ1bG5lcmFiaWxpdHldKGh0dHBzOi8vZ2l0aHViLmNvbS9Sb3ZlcjEyMTgvUGl4ZWxQZXJjaC9zZWN1cml0eS9hZHZpc29yaWVzL25ldykuCk9ubHkgdGhlIG1haW50YWluZXIgY2FuIHNlZSBpdC4KClBsZWFzZSBpbmNsdWRlOgoKLSB3aGF0IHRoZSBwcm9ibGVtIGlzIGFuZCB3aGF0IHNvbWVvbmUgY291bGQgZG8gd2l0aCBpdDsKLSB0aGUgc3RlcHMgdG8gc2hvdyBpdCwgYW5kIHRoZSBQaXhlbFBlcmNoIGFuZCBXaW5kb3dzIHZlcnNpb25zOwotIGhvdyB5b3UgaW5zdGFsbGVkIFBpeGVsUGVyY2ggKHNldHVwLCBwb3J0YWJsZSB6aXAgb3IgdGhlIE1pY3Jvc29mdCBTdG9yZSkuCgpZb3UnbGwgZ2V0IGEgcmVwbHkgYXMgc29vbiBhcyBwb3NzaWJsZS4gT25jZSBhIGZpeCBpcyBvdXQsIHRoZSByZXBvcnQgY2FuIGJlCm1hZGUgcHVibGljLCB3aXRoIGNyZWRpdCB0byB5b3UgaWYgeW91J2QgbGlrZS4KCiMjIEdvb2QgdG8ga25vdwoKLSBVcGRhdGVzIGFyZSBvbmx5IGluc3RhbGxlZCB3aGVuIHRoZXkgYXJlIHNpZ25lZCB3aXRoIFBpeGVsUGVyY2gncyBvd24ga2V5LAogIGFuZCBvbmx5IHdoZW4geW91IHNheSBzby4KLSBQaXhlbFBlcmNoJ3MgZGF0YSBzdGF5cyBvbiB5b3VyIFBDLiBXaGF0IGRvZXMgZ28gb25saW5lLCBhbmQgd2hlbiwgaXMgaW4gdGhlCiAgW1JFQURNRV0oUkVBRE1FLm1kI3doYXQtZ29lcy1vbmxpbmUpIGFuZCBbUFJJVkFDWS5tZF0oUFJJVkFDWS5tZCkuCg==
+# Security policy
+
+## Supported versions
+
+Only the latest version of PixelPerch gets fixes, on GitHub and in the
+Microsoft Store. Installed copies update themselves, so please check that a
+problem is still there in the
+[latest release](https://github.com/Rover1218/PixelPerch/releases/latest).
+
+## Reporting a problem
+
+Please **don't** open a public issue for a security problem.
+
+Report it privately instead:
+[Security → Report a vulnerability](https://github.com/Rover1218/PixelPerch/security/advisories/new).
+Only the maintainer can see it.
+
+Please include:
+
+- what the problem is and what someone could do with it;
+- the steps to show it, and the PixelPerch and Windows versions;
+- how you installed PixelPerch (setup, portable zip or the Microsoft Store).
+
+You'll get a reply as soon as possible. Once a fix is out, the report can be
+made public, with credit to you if you'd like.
+
+## Good to know
+
+- Updates are only installed when they are signed with PixelPerch's own key,
+  and only when you say so.
+- PixelPerch's data stays on your PC. What does go online, and when, is in the
+  [README](README.md#what-goes-online) and [PRIVACY.md](PRIVACY.md).

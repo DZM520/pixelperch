@@ -1,1 +1,49 @@
-IyBNZWFzdXJlcyBQaXhlbFBlcmNoJ3MgbWVtb3J5IGFuZCBDUFUgb3ZlciBhIHBlcmlvZCBhbmQgYXBwZW5kcyBhIHJvdyB0byBkb2NzL2Zvb3RwcmludC5tZC4KIyAgIHBvd2Vyc2hlbGwgLUZpbGUgc2NyaXB0cy9tZWFzdXJlLnBzMSAtU2Vjb25kcyA2MCAtTGFiZWwgImNvbGxhcHNlZCBpZGxlIgojCiMgIlRNIG1lbW9yeSIgaXMgcHJpdmF0ZSB3b3JraW5nIHNldDogdGhlIG51bWJlciBXaW5kb3dzIFRhc2sgTWFuYWdlciBzaG93cyBpbgojIGl0cyBNZW1vcnkgY29sdW1uLiAiUHJpdmF0ZSBieXRlcyIgYWxzbyBjb3VudHMgY29tbWl0dGVkLWJ1dC1wYWdlZC1vdXQgbWVtb3J5LAojIG1vc3Qgb2Ygd2hpY2ggaXMgdGhlIGdyYXBoaWNzIGRyaXZlciAoSW50ZWwncyBzaGFkZXIgY29tcGlsZXIgYWxvbmUgaXMgbGFyZ2UpLgpwYXJhbSgKICAgIFtpbnRdJFNlY29uZHMgPSA2MCwKICAgIFtQYXJhbWV0ZXIoTWFuZGF0b3J5ID0gJHRydWUpXVtzdHJpbmddJExhYmVsLAogICAgW3N0cmluZ10kUHJvY2Vzc05hbWUgPSAncGl4ZWxwZXJjaCcKKQokRXJyb3JBY3Rpb25QcmVmZXJlbmNlID0gJ1N0b3AnCiRyb290ID0gU3BsaXQtUGF0aCAkUFNTY3JpcHRSb290IC1QYXJlbnQKJG91dCA9IEpvaW4tUGF0aCAkcm9vdCAnZG9jc1xmb290cHJpbnQubWQnCgokcCA9IEdldC1Qcm9jZXNzICRQcm9jZXNzTmFtZSAtRXJyb3JBY3Rpb24gU2lsZW50bHlDb250aW51ZSB8IFNlbGVjdC1PYmplY3QgLUZpcnN0IDEKaWYgKC1ub3QgJHApIHsgdGhyb3cgIiRQcm9jZXNzTmFtZSBpcyBub3QgcnVubmluZyIgfQoKJGNwdXMgPSBbRW52aXJvbm1lbnRdOjpQcm9jZXNzb3JDb3VudAokY3B1U3RhcnQgPSAkcC5Ub3RhbFByb2Nlc3NvclRpbWUKJHdhbGxTdGFydCA9IEdldC1EYXRlCiRjb3VudGVycyA9IEAoIlxQcm9jZXNzKCRQcm9jZXNzTmFtZSlcV29ya2luZyBTZXQgLSBQcml2YXRlIiwgIlxQcm9jZXNzKCRQcm9jZXNzTmFtZSlcUHJpdmF0ZSBCeXRlcyIpCiRzYW1wbGVzID0gR2V0LUNvdW50ZXIgLUNvdW50ZXIgJGNvdW50ZXJzIC1TYW1wbGVJbnRlcnZhbCAxIC1NYXhTYW1wbGVzICRTZWNvbmRzCiRwLlJlZnJlc2goKQokZWxhcHNlZCA9ICgoR2V0LURhdGUpIC0gJHdhbGxTdGFydCkuVG90YWxTZWNvbmRzCiRjcHVQY3QgPSAoJHAuVG90YWxQcm9jZXNzb3JUaW1lIC0gJGNwdVN0YXJ0KS5Ub3RhbFNlY29uZHMgLyAoJGVsYXBzZWQgKiAkY3B1cykgKiAxMDAKCiR2YWx1ZXMgPSB7IHBhcmFtKCRuYW1lKSAkc2FtcGxlcy5Db3VudGVyU2FtcGxlcyB8IFdoZXJlLU9iamVjdCB7ICRfLlBhdGggLWxpa2UgIiokbmFtZSIgfSB8IEZvckVhY2gtT2JqZWN0IENvb2tlZFZhbHVlIH0KJG1iID0geyBwYXJhbSgkYikgW21hdGhdOjpSb3VuZCgkYiAvIDFNQiwgMSkgfQokdG0gPSAmICR2YWx1ZXMgJ3dvcmtpbmcgc2V0IC0gcHJpdmF0ZScKJHBiID0gJiAkdmFsdWVzICdwcml2YXRlIGJ5dGVzJwokYXZnVG0gPSAmICRtYiAoKCR0bSB8IE1lYXN1cmUtT2JqZWN0IC1BdmVyYWdlKS5BdmVyYWdlKQokbWF4VG0gPSAmICRtYiAoKCR0bSB8IE1lYXN1cmUtT2JqZWN0IC1NYXhpbXVtKS5NYXhpbXVtKQokYXZnUGIgPSAmICRtYiAoKCRwYiB8IE1lYXN1cmUtT2JqZWN0IC1BdmVyYWdlKS5BdmVyYWdlKQokY3B1VGV4dCA9IFttYXRoXTo6Um91bmQoJGNwdVBjdCwgMykKCmlmICgtbm90IChUZXN0LVBhdGggJG91dCkpIHsKICAgIEAoCiAgICAgICAgJyMgRm9vdHByaW50IG1lYXN1cmVtZW50cycsCiAgICAgICAgJycsCiAgICAgICAgJ1RNIG1lbW9yeSA9IHByaXZhdGUgd29ya2luZyBzZXQgKHdoYXQgVGFzayBNYW5hZ2VyIHNob3dzKS4gUHJpdmF0ZSBieXRlcyA9IGNvbW1pdHRlZCBtZW1vcnkgaW5jbC4gZ3JhcGhpY3MgZHJpdmVyLiBDUFUgPSBhdmVyYWdlIG92ZXIgdGhlIHJ1biwgYXMgJSBvZiBhbGwgbG9naWNhbCBDUFVzLicsCiAgICAgICAgJycsCiAgICAgICAgJ3wgTGFiZWwgfCBEYXRlIHwgU2Vjb25kcyB8IEF2ZyBUTSBtZW1vcnkgTUIgfCBNYXggVE0gbWVtb3J5IE1CIHwgQXZnIHByaXZhdGUgYnl0ZXMgTUIgfCBBdmcgQ1BVICUgfCcsCiAgICAgICAgJ3wtLS18LS0tfC0tLXwtLS18LS0tfC0tLXwtLS18JwogICAgKSB8IFNldC1Db250ZW50IC1QYXRoICRvdXQgLUVuY29kaW5nIHV0ZjgKfQokcm93ID0gInwgJExhYmVsIHwgJChHZXQtRGF0ZSAtRm9ybWF0ICd5eXl5LU1NLWRkIEhIOm1tJykgfCAkU2Vjb25kcyB8ICRhdmdUbSB8ICRtYXhUbSB8ICRhdmdQYiB8ICRjcHVUZXh0IHwiCkFkZC1Db250ZW50IC1QYXRoICRvdXQgLVZhbHVlICRyb3cgLUVuY29kaW5nIHV0ZjgKV3JpdGUtSG9zdCAkcm93Cg==
+# Measures PixelPerch's memory and CPU over a period and appends a row to docs/footprint.md.
+#   powershell -File scripts/measure.ps1 -Seconds 60 -Label "collapsed idle"
+#
+# "TM memory" is private working set: the number Windows Task Manager shows in
+# its Memory column. "Private bytes" also counts committed-but-paged-out memory,
+# most of which is the graphics driver (Intel's shader compiler alone is large).
+param(
+    [int]$Seconds = 60,
+    [Parameter(Mandatory = $true)][string]$Label,
+    [string]$ProcessName = 'pixelperch'
+)
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot -Parent
+$out = Join-Path $root 'docs\footprint.md'
+
+$p = Get-Process $ProcessName -ErrorAction SilentlyContinue | Select-Object -First 1
+if (-not $p) { throw "$ProcessName is not running" }
+
+$cpus = [Environment]::ProcessorCount
+$cpuStart = $p.TotalProcessorTime
+$wallStart = Get-Date
+$counters = @("\Process($ProcessName)\Working Set - Private", "\Process($ProcessName)\Private Bytes")
+$samples = Get-Counter -Counter $counters -SampleInterval 1 -MaxSamples $Seconds
+$p.Refresh()
+$elapsed = ((Get-Date) - $wallStart).TotalSeconds
+$cpuPct = ($p.TotalProcessorTime - $cpuStart).TotalSeconds / ($elapsed * $cpus) * 100
+
+$values = { param($name) $samples.CounterSamples | Where-Object { $_.Path -like "*$name" } | ForEach-Object CookedValue }
+$mb = { param($b) [math]::Round($b / 1MB, 1) }
+$tm = & $values 'working set - private'
+$pb = & $values 'private bytes'
+$avgTm = & $mb (($tm | Measure-Object -Average).Average)
+$maxTm = & $mb (($tm | Measure-Object -Maximum).Maximum)
+$avgPb = & $mb (($pb | Measure-Object -Average).Average)
+$cpuText = [math]::Round($cpuPct, 3)
+
+if (-not (Test-Path $out)) {
+    @(
+        '# Footprint measurements',
+        '',
+        'TM memory = private working set (what Task Manager shows). Private bytes = committed memory incl. graphics driver. CPU = average over the run, as % of all logical CPUs.',
+        '',
+        '| Label | Date | Seconds | Avg TM memory MB | Max TM memory MB | Avg private bytes MB | Avg CPU % |',
+        '|---|---|---|---|---|---|---|'
+    ) | Set-Content -Path $out -Encoding utf8
+}
+$row = "| $Label | $(Get-Date -Format 'yyyy-MM-dd HH:mm') | $Seconds | $avgTm | $maxTm | $avgPb | $cpuText |"
+Add-Content -Path $out -Value $row -Encoding utf8
+Write-Host $row

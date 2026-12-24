@@ -1,1 +1,334 @@
-Ly8hIEljb25zIFdpbmRvd3MnIHRhc2tiYXIgYWxyZWFkeSBob2xkcyB0aGF0IHRoZWlyIGFwcHMgbmV2ZXIgc2VudCB1cy4KLy8hCi8vISBXaGVuIG91ciBiYXIgc3RhcnRzIGl0IGFza3MgcnVubmluZyBhcHBzIHRvIGFkZCB0aGVpciBpY29ucyBhZ2FpbiwgYnV0Ci8vISBXaW5kb3dzIGtlZXBzIHRoYXQgcmVxdWVzdCBmcm9tIGFwcHMgcnVubmluZyBhcyBhZG1pbmlzdHJhdG9yLCBhIGZldyBhcHBzCi8vISBpZ25vcmUgaXQsIGFuZCBhdCBzaWduLWluIG90aGVycyBhbnN3ZXIgd2hpbGUgV2luZG93cycgdGFza2JhciBpcyBpbiBmcm9udAovLyEgb2Ygb3Vycy4gRXhwbG9yZXIgc3RpbGwgaGFzIHRoZWlyIGljb25zLCBhbmQgV2luZG93cycgc2V0dGluZ3Mga2VlcCBlYWNoCi8vISBvbmUncyBwaWN0dXJlIGFuZCB0aXAsIHNvIHdlIHRha2UgdGhlbSBmcm9tIHRoZXJlLiBXaGVyZSB0aGVpciBjbGlja3MgZ28KLy8hIGlzbid0IGtlcHQgYW55d2hlcmU6IGBhc2tfYWdhaW5gIGhhcyB0aGVpciBhcHBzIHNheSBpdC4KCnVzZSBzdGQ6OnN5bmM6OkFyYzsKCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0VfSU5WQUxJREFSRywgSFdORCwgTFBBUkFNLCBXUEFSQU19Owp1c2Ugd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpJbWFnaW5nOjp7CiAgICBDTFNJRF9XSUNJbWFnaW5nRmFjdG9yeSwgR1VJRF9XSUNQaXhlbEZvcm1hdDMyYnBwQkdSQSwgSVdJQ0ltYWdpbmdGYWN0b3J5LCBXSUNCaXRtYXBEaXRoZXJUeXBlTm9uZSwgV0lDQml0bWFwUGFsZXR0ZVR5cGVNZWRpYW5DdXQsCiAgICBXSUNEZWNvZGVNZXRhZGF0YUNhY2hlT25EZW1hbmQsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OntDTFNDVFhfSU5QUk9DX1NFUlZFUiwgQ09JTklUX01VTFRJVEhSRUFERUQsIENvQ3JlYXRlSW5zdGFuY2UsIENvSW5pdGlhbGl6ZUV4LCBDb1VuaW5pdGlhbGl6ZX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpEYXRhRXhjaGFuZ2U6OkNPUFlEQVRBU1RSVUNUOwp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjp7CiAgICBDcmVhdGVJY29uRnJvbVJlc291cmNlRXgsIEZpbmRXaW5kb3dFeFcsIEdldFNoZWxsV2luZG93LCBHZXRXaW5kb3dUaHJlYWRQcm9jZXNzSWQsIEhXTkRfTUVTU0FHRSwgTFJfREVGQVVMVENPTE9SLCBQb3N0TWVzc2FnZVcsIFJlZ2lzdGVyV2luZG93TWVzc2FnZVcsCiAgICBTTVRPX0FCT1JUSUZIVU5HLCBTZW5kTWVzc2FnZVRpbWVvdXRXLCBXTV9DT1BZREFUQSwgV01fTU9VU0VNT1ZFLCBXTV9VU0VSLAp9OwoKdXNlIHN1cGVyOjpjbGljazo6VkVSU0lPTl8zOwp1c2Ugc3VwZXI6Omhvc3Q6OntEQVRBX0lDT05fUkVDVCwgRklSU1RfUkVHSVNURVJFRCwgSWNvbiwgT3duZWRJY29uLCBRVUVSWV9TSVpFfTsKdXNlIHN1cGVyOjpwYXJzZTo6e1RyYXlJZCwgaWNvbl9xdWVyeX07CnVzZSBzdXBlcjo6c2V0dGluZ3M6OntJY29uU2V0dGluZywgcmVhZF9sb29rfTsKdXNlIHN1cGVyOjp3aWRlX2hhbmRsZTsKdXNlIGNyYXRlOjpldmVudHM6OldNX0FQUF9UUkFZOwp1c2UgY3JhdGU6OmxvZzsKdXNlIGNyYXRlOjp0YXNrbWdyOjpzeXM7CnVzZSB3aW5kb3dzOjpjb3JlOjp7UmVzdWx0LCB3fTsKCi8vLyBIb3cgbG9uZyBFeHBsb3JlciBnZXRzIHRvIGFuc3dlciBlYWNoIHF1ZXN0aW9uLgpjb25zdCBBU0tfTVM6IHUzMiA9IDUwMDsKLy8vIFRoZSBpY29uIGZvcm1hdCBDcmVhdGVJY29uRnJvbVJlc291cmNlRXggcmVhZHMgKGFsc28gZm9yIFBORyBkYXRhKS4KY29uc3QgSUNPTl9GT1JNQVQ6IHUzMiA9IDB4MDAwM18wMDAwOwovLy8gVGhlIGxhcmdlc3Qgc2F2ZWQgcGljdHVyZSB3b3J0aCByZWFkaW5nIChweDsgV2luZG93cyBrZWVwcyB1cCB0byAyNTYpLgpjb25zdCBNQVhfUElDVFVSRTogdTMyID0gNTEyOwovLy8gSG93IGZhciBhcGFydCBhIGdyZXkncyBjaGFubmVscyBtYXkgYmUuCmNvbnN0IEdSRVlfU1BSRUFEOiB1OCA9IDQ7CgovLy8gQSB3aW5kb3cgYW5kIHRoZSBmaWxlIG5hbWUgb2YgaXRzIHByb2dyYW0uCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIHN0cnVjdCBPd25lciB7CiAgICBwdWIgaHduZDogdTMyLAogICAgcHViIHBpZDogdTMyLAogICAgcHViIGltYWdlOiBTdHJpbmcsCn0KCi8vLyBUaGUgd2luZG93cyB0aGF0IG1heSBvd24gdGhlIGljb24gb2YgYHNgOiB0aG9zZSBvZiBpdHMgcHJvZ3JhbS4gSWNvbnMKLy8vIGtub3duIGJ5IEdVSUQgb25seSBjYW4ndCBiZSBhc2tlZCBhYm91dCB0aGlzIHdheS4KcHViIGZuIGNhbmRpZGF0ZXM8J2E+KHM6ICZJY29uU2V0dGluZywgd2luZG93czogJidhIFtPd25lcl0pIC0+IFZlYzwmJ2EgT3duZXI+IHsKICAgIGxldCBmaWxlID0gcy5leGUucnNwbGl0KFsnXFwnLCAnLyddKS5uZXh0KCkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgIGlmIHMudWlkLmlzX25vbmUoKSB8fCBmaWxlLmlzX2VtcHR5KCkgewogICAgICAgIHJldHVybiBWZWM6Om5ldygpOwogICAgfQogICAgd2luZG93cy5pdGVyKCkuZmlsdGVyKHx3fCB3LmltYWdlLmVxX2lnbm9yZV9hc2NpaV9jYXNlKGZpbGUpKS5jb2xsZWN0KCkKfQoKLy8vIFRoZSBtZXNzYWdlIGFuIGljb24ncyBhcHAgdGFrZXMgaXRzIGNsaWNrcyBhcywgZ2l2ZW4gd2hpY2ggbWVzc2FnZXMKLy8vIFdpbmRvd3MgbGV0cyB0aHJvdWdoIHRvIGl0OiB0aGUgaWNvbidzIG93biBpcyB0aGUgb25seSBvbmUgb3BlbmVkLgpwdWIgZm4gY2xpY2tfbWVzc2FnZShsZXRzX2luOiAmbXV0IGR5biBGbk11dCh1MzIpIC0+IGJvb2wpIC0+IE9wdGlvbjx1MzI+IHsKICAgIGxldCBtdXQgb3BlbiA9IChXTV9VU0VSLi5GSVJTVF9SRUdJU1RFUkVEKS5maWx0ZXIofCZtfCBsZXRzX2luKG0pKTsKICAgIGxldCBmaXJzdCA9IG9wZW4ubmV4dCgpPzsKICAgIG9wZW4ubmV4dCgpLmlzX25vbmUoKS50aGVuX3NvbWUoZmlyc3QpCn0KCi8vLyBFdmVyeSBpY29uIEV4cGxvcmVyIGhvbGRzIHRoYXQgaXNuJ3QgYW1vbmcgYGtub3duYC4gUnVucyBvbiBhIHRocmVhZCBvZgovLy8gaXRzIG93biAoaXQgd2FpdHMgZm9yIEV4cGxvcmVyLCBhbmQgc2V0cyB1cCBDT00gZm9yIHRoZSBwaWN0dXJlcykuCnB1YiBmbiBtaXNzaW5nX2ljb25zKHNldHRpbmdzOiAmW0ljb25TZXR0aW5nXSwgZXhwbG9yZXI6IEhXTkQsIGtub3duOiAmW1RyYXlJZF0pIC0+IFZlYzxJY29uPiB7CiAgICBsZXQgY29tID0gdW5zYWZlIHsgQ29Jbml0aWFsaXplRXgoTm9uZSwgQ09JTklUX01VTFRJVEhSRUFERUQpIH07CiAgICBsZXQgaWNvbnMgPSBmaW5kX21pc3Npbmcoc2V0dGluZ3MsIGV4cGxvcmVyLCBrbm93bik7CiAgICBpZiBjb20uaXNfb2soKSB7CiAgICAgICAgdW5zYWZlIHsgQ29VbmluaXRpYWxpemUoKSB9OwogICAgfQogICAgaWNvbnMKfQoKZm4gZmluZF9taXNzaW5nKHNldHRpbmdzOiAmW0ljb25TZXR0aW5nXSwgZXhwbG9yZXI6IEhXTkQsIGtub3duOiAmW1RyYXlJZF0pIC0+IFZlYzxJY29uPiB7CiAgICBsZXQgd2luZG93cyA9IGFsbF93aW5kb3dzKCk7CiAgICBsZXQgbXV0IG91dDogVmVjPEljb24+ID0gVmVjOjpuZXcoKTsKICAgIGZvciBzIGluIHNldHRpbmdzIHsKICAgICAgICBsZXQgU29tZSh1aWQpID0gcy51aWQgZWxzZSB7IGNvbnRpbnVlIH07CiAgICAgICAgZm9yIHcgaW4gY2FuZGlkYXRlcyhzLCAmd2luZG93cykgewogICAgICAgICAgICBsZXQgaWQgPSBUcmF5SWQ6OldpbmRvdyh3Lmh3bmQsIHVpZCk7CiAgICAgICAgICAgIGlmIGtub3duLmNvbnRhaW5zKCZpZCkgfHwgb3V0Lml0ZXIoKS5hbnkofGl8IGkuaWQgPT0gaWQpIHx8ICFob2xkcyhleHBsb3Jlciwgdy5od25kLCB1aWQpIHsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIG91dC5wdXNoKGhlbGRfaWNvbihzLCB3LCB1aWQpKTsKICAgICAgICB9CiAgICB9CiAgICBvdXQKfQoKLy8vIEFza3MgdGhlIGFwcHMgb2YgdGhlc2Ugd2luZG93cyB0byBhZGQgdGhlaXIgaWNvbnMgYWdhaW4sIGFzIFdpbmRvd3MgZG9lcwovLy8gYWZ0ZXIgRXhwbG9yZXIgcmVzdGFydHMuIFRoZSB3aW5kb3cgdGhhdCBsaXN0ZW5zIGlzIG9mdGVuIGFub3RoZXIgb25lIG9mCi8vLyB0aGUgc2FtZSBhcHAsIHNvIGFsbCBpdHMgd2luZG93cyBhcmUgYXNrZWQuCnB1YiBmbiBhc2tfYWdhaW4oaHduZHM6ICZbdTMyXSkgewogICAgbGV0IHBpZF9vZiA9IHxoOiBIV05EfCB7CiAgICAgICAgbGV0IG11dCBwaWQgPSAwdTMyOwogICAgICAgIHVuc2FmZSB7IEdldFdpbmRvd1RocmVhZFByb2Nlc3NJZChoLCBTb21lKCZtdXQgcGlkKSkgfTsKICAgICAgICBwaWQKICAgIH07CiAgICAvLyBFeHBsb3JlciBpcyB3aGF0IHdvdWxkIGhhdmUgcmVzdGFydGVkOiBpdCBpc24ndCBhc2tlZC4KICAgIGxldCBzaGVsbCA9IHBpZF9vZih1bnNhZmUgeyBHZXRTaGVsbFdpbmRvdygpIH0pOwogICAgbGV0IHBpZHM6IFZlYzx1MzI+ID0gaHduZHMuaXRlcigpLm1hcCh8Jmh8IHBpZF9vZihIV05EKHdpZGVfaGFuZGxlKGgpIGFzICptdXQgXykpKS5maWx0ZXIofCZwfCBwICE9IDAgJiYgcCAhPSBzaGVsbCkuY29sbGVjdCgpOwogICAgaWYgcGlkcy5pc19lbXB0eSgpIHsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBsZXQgY3JlYXRlZCA9IHVuc2FmZSB7IFJlZ2lzdGVyV2luZG93TWVzc2FnZVcodyEoIlRhc2tiYXJDcmVhdGVkIikpIH07CiAgICBsZXQgbXV0IGFmdGVyID0gTm9uZTsKICAgIHdoaWxlIGxldCBPayhoKSA9IHVuc2FmZSB7IEZpbmRXaW5kb3dFeFcoTm9uZSwgYWZ0ZXIsIE5vbmUsIE5vbmUpIH0gewogICAgICAgIGlmIHBpZHMuY29udGFpbnMoJnBpZF9vZihoKSkgewogICAgICAgICAgICAvLyBSZWZ1c2VkIGJ5IG1vc3QgYWRtaW5pc3RyYXRvciBhcHBzLgogICAgICAgICAgICBsZXQgXyA9IHVuc2FmZSB7IFBvc3RNZXNzYWdlVyhTb21lKGgpLCBjcmVhdGVkLCBXUEFSQU0oMCksIExQQVJBTSgwKSkgfTsKICAgICAgICB9CiAgICAgICAgYWZ0ZXIgPSBTb21lKGgpOwogICAgfQp9CgpmbiBoZWxkX2ljb24oczogJkljb25TZXR0aW5nLCB3OiAmT3duZXIsIHVpZDogdTMyKSAtPiBJY29uIHsKICAgIGxldCAodGlwLCBwbmcpID0gcmVhZF9sb29rKCZzLmtleSk7CiAgICBsZXQgaHduZCA9IEhXTkQod2lkZV9oYW5kbGUody5od25kKSBhcyAqbXV0IF8pOwogICAgLy8gQW55IG1lc3NhZ2UgcmVhY2hlcyBhbiBvcmRpbmFyeSBhcHAsIHNvIG9ubHkgYW4gYWRtaW4gYXBwJ3MgY2FuIGJlIHRvbGQuCiAgICBsZXQgY2FsbGJhY2sgPSBpZiB3LnBpZCA9PSBzdGQ6OnByb2Nlc3M6OmlkKCkgewogICAgICAgIFNvbWUoV01fQVBQX1RSQVkpCiAgICB9IGVsc2UgaWYgc3lzOjpuZWVkc19hZG1pbih3LnBpZCkgewogICAgICAgIC8vIEEgcG9pbnRlciBwYXNzaW5nIG92ZXIgdGhlIGljb246IHdoYXQgV2luZG93cyBpdHNlbGYgc2VuZHMuCiAgICAgICAgY2xpY2tfbWVzc2FnZSgmbXV0IHxtfCB1bnNhZmUgeyBQb3N0TWVzc2FnZVcoU29tZShod25kKSwgbSwgV1BBUkFNKHVpZCBhcyB1c2l6ZSksIExQQVJBTShXTV9NT1VTRU1PVkUgYXMgaXNpemUpKSB9LmlzX29rKCkpCiAgICB9IGVsc2UgewogICAgICAgIE5vbmUKICAgIH07CiAgICBJY29uIHsKICAgICAgICBpZDogVHJheUlkOjpXaW5kb3cody5od25kLCB1aWQpLAogICAgICAgIGh3bmQ6IHcuaHduZCwKICAgICAgICB1aWQsCiAgICAgICAgY2FsbGJhY2s6IGNhbGxiYWNrLnVud3JhcF9vcigwKSwKICAgICAgICBpY29uOiBwbmcuYW5kX3RoZW4ofGJ8IGljb25fZnJvbV9wbmcoJmIpKSwKICAgICAgICB0aXAsCiAgICAgICAgaGlkZGVuOiBmYWxzZSwKICAgICAgICAvLyBOb3Qga2VwdCBlaXRoZXI6IHdpdGggdGhpcyBvbmUgdGhlIGFwcCBnZXRzIGV2ZXJ5IG1lc3NhZ2UgaXQgbWF5IGJlCiAgICAgICAgLy8gd2FpdGluZyBmb3IuCiAgICAgICAgdmVyc2lvbjogVkVSU0lPTl8zLAogICAgICAgIGV4ZTogcy5leGUuY2xvbmUoKSwKICAgIH0KfQoKZm4gaWNvbl9mcm9tX3BuZyhwbmc6ICZbdThdKSAtPiBPcHRpb248QXJjPE93bmVkSWNvbj4+IHsKICAgIGxldCAodywgaCwgcHgpID0gZGVjb2RlKHBuZykubWFwX2Vycih8ZXwgbG9nOjpkZWJ1ZygmZm9ybWF0ISgidHJheTogc2F2ZWQgcGljdHVyZSBmYWlsZWQ6IHtlfSIpKSkub2soKT87CiAgICBsZXQgZGF0YSA9IGljb25fcmVzb3VyY2UodywgaCwgJndpdGhvdXRfYmFja2luZyh3IGFzIHVzaXplLCBoIGFzIHVzaXplLCBweCkpOwogICAgbGV0IGljb24gPSB1bnNhZmUgeyBDcmVhdGVJY29uRnJvbVJlc291cmNlRXgoJmRhdGEsIHRydWUsIElDT05fRk9STUFULCB3IGFzIGkzMiwgaCBhcyBpMzIsIExSX0RFRkFVTFRDT0xPUikgfS5vaygpPzsKICAgIFNvbWUoQXJjOjpuZXcoT3duZWRJY29uOjpuZXcoaWNvbikpKQp9CgovLy8gQSBQTkcgYXMgKHdpZHRoLCBoZWlnaHQsIEJHUkEpLgpmbiBkZWNvZGUocG5nOiAmW3U4XSkgLT4gUmVzdWx0PCh1MzIsIHUzMiwgVmVjPHU4Pik+IHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IHdpYzogSVdJQ0ltYWdpbmdGYWN0b3J5ID0gQ29DcmVhdGVJbnN0YW5jZSgmQ0xTSURfV0lDSW1hZ2luZ0ZhY3RvcnksIE5vbmUsIENMU0NUWF9JTlBST0NfU0VSVkVSKT87CiAgICAgICAgbGV0IHN0cmVhbSA9IHdpYy5DcmVhdGVTdHJlYW0oKT87CiAgICAgICAgc3RyZWFtLkluaXRpYWxpemVGcm9tTWVtb3J5KHBuZyk/OwogICAgICAgIGxldCBmcmFtZSA9IHdpYy5DcmVhdGVEZWNvZGVyRnJvbVN0cmVhbSgmc3RyZWFtLCBzdGQ6OnB0cjo6bnVsbCgpLCBXSUNEZWNvZGVNZXRhZGF0YUNhY2hlT25EZW1hbmQpPy5HZXRGcmFtZSgwKT87CiAgICAgICAgbGV0IGNvbnYgPSB3aWMuQ3JlYXRlRm9ybWF0Q29udmVydGVyKCk/OwogICAgICAgIGNvbnYuSW5pdGlhbGl6ZSgmZnJhbWUsICZHVUlEX1dJQ1BpeGVsRm9ybWF0MzJicHBCR1JBLCBXSUNCaXRtYXBEaXRoZXJUeXBlTm9uZSwgTm9uZSwgMC4wLCBXSUNCaXRtYXBQYWxldHRlVHlwZU1lZGlhbkN1dCk/OwogICAgICAgIGxldCAobXV0IHcsIG11dCBoKSA9ICgwdTMyLCAwdTMyKTsKICAgICAgICBjb252LkdldFNpemUoJm11dCB3LCAmbXV0IGgpPzsKICAgICAgICBpZiB3Lm1heChoKSA+IE1BWF9QSUNUVVJFIHsKICAgICAgICAgICAgcmV0dXJuIEVycihFX0lOVkFMSURBUkcuaW50bygpKTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBweCA9IHZlYyFbMHU4OyAodyAqIGggKiA0KSBhcyB1c2l6ZV07CiAgICAgICAgY29udi5Db3B5UGl4ZWxzKHN0ZDo6cHRyOjpudWxsKCksIHcgKiA0LCAmbXV0IHB4KT87CiAgICAgICAgT2soKHcsIGgsIHB4KSkKICAgIH0KfQoKLy8vIEJHUkEgcGl4ZWxzIGluIHRoZSBmb3JtIGFuIGljb24gaXMgc3RvcmVkIGluIGEgcHJvZ3JhbTogYSBiaXRtYXAgaGVhZGVyCi8vLyAodHdpY2UgdGhlIGhlaWdodCksIHRoZSByb3dzIGJvdHRvbS11cCwgYW5kIGFuIGVtcHR5IG1hc2suCmZuIGljb25fcmVzb3VyY2UodzogdTMyLCBoOiB1MzIsIHB4OiAmW3U4XSkgLT4gVmVjPHU4PiB7CiAgICBsZXQgaGVhZGVyOiBbdTMyOyAxMF0gPSBbNDAsIHcsIGggKiAyLCAxIHwgKDMyIDw8IDE2KSwgMCwgMCwgMCwgMCwgMCwgMF07CiAgICBsZXQgbWFzayA9ICh3LmRpdl9jZWlsKDMyKSAqIDQgKiBoKSBhcyB1c2l6ZTsKICAgIGxldCBtdXQgb3V0OiBWZWM8dTg+ID0gaGVhZGVyLml0ZXIoKS5mbGF0X21hcCh8dnwgdi50b19sZV9ieXRlcygpKS5jb2xsZWN0KCk7CiAgICBweC5jaHVua3NfZXhhY3QoKHcgKiA0KSBhcyB1c2l6ZSkucmV2KCkuZm9yX2VhY2gofHJvd3wgb3V0LmV4dGVuZF9mcm9tX3NsaWNlKHJvdykpOwogICAgb3V0LnJlc2l6ZShvdXQubGVuKCkgKyBtYXNrLCAwKTsKICAgIG91dAp9CgovLy8gYHB4YCAoQkdSQSkgd2l0aG91dCB0aGUgcGxhaW4gZ3JleSBiYWNraW5nIFdpbmRvd3MgYmFrZXMgaW50byBzb21lIHNhdmVkCi8vLyBwaWN0dXJlczogd2hhdCBkaWZmZXJzIGZyb20gdGhlIGJhY2tpbmcgc3RheXMsIGFzIHN0cm9uZ2x5IGFzIGl0IGRvZXMuCi8vLyBBbnl0aGluZyBlbHNlIGNvbWVzIGJhY2sgYXMgaXQgaXMuCmZuIHdpdGhvdXRfYmFja2luZyh3OiB1c2l6ZSwgaDogdXNpemUsIHB4OiBWZWM8dTg+KSAtPiBWZWM8dTg+IHsKICAgIGxldCBhdCA9IHx4OiB1c2l6ZSwgeTogdXNpemV8IHB4LmdldCgoeSAqIHcgKyB4KSAqIDQuLih5ICogdyArIHgpICogNCArIDQpOwogICAgaWYgdyA9PSAwIHx8IGggPT0gMCB8fCBweC5sZW4oKSAhPSB3ICogaCAqIDQgewogICAgICAgIHJldHVybiBweDsKICAgIH0KICAgIGxldCBTb21lKCZbYiwgZywgciwgYV0pID0gYXQoMCwgMCkgZWxzZSB7IHJldHVybiBweCB9OwogICAgbGV0IGNvcm5lcnMgPSBbYXQodyAtIDEsIDApLCBhdCgwLCBoIC0gMSksIGF0KHcgLSAxLCBoIC0gMSldOwogICAgbGV0IGdyZXkgPSBiLm1heChnKS5tYXgocikgLSBiLm1pbihnKS5taW4ocikgPD0gR1JFWV9TUFJFQUQ7CiAgICBpZiBhICE9IDI1NSB8fCAhZ3JleSB8fCBjb3JuZXJzLml0ZXIoKS5hbnkofGN8ICpjICE9IGF0KDAsIDApKSB7CiAgICAgICAgcmV0dXJuIHB4OwogICAgfQogICAgbGV0IGJhY2sgPSBbYiwgZywgcl0ubWFwKHx2fCB2IGFzIGYzMik7CiAgICBweC5jaHVua3NfZXhhY3QoNCkuZmxhdF9tYXAofHB8IGxpZnRlZChwLCBiYWNrKSkuY29sbGVjdCgpCn0KCi8vLyBPbmUgcGl4ZWwgbGlmdGVkIG9mZiBgYmFja2A6IHRoZSBsZWFzdCBhbHBoYSB0aGF0IHN0aWxsIGdpdmVzIGl0cyBjb2xvdXIuCmZuIGxpZnRlZChwOiAmW3U4XSwgYmFjazogW2YzMjsgM10pIC0+IFt1ODsgNF0gewogICAgbGV0IHBhcnQgPSB8aTogdXNpemV8IHsKICAgICAgICBsZXQgZCA9IHBbaV0gYXMgZjMyIC0gYmFja1tpXTsKICAgICAgICBkLmFicygpIC8gKGlmIGQgPiAwLjAgeyAyNTUuMCAtIGJhY2tbaV0gfSBlbHNlIHsgYmFja1tpXSB9KS5tYXgoMS4wKQogICAgfTsKICAgIGxldCBhbHBoYSA9IHBhcnQoMCkubWF4KHBhcnQoMSkpLm1heChwYXJ0KDIpKS5taW4oMS4wKTsKICAgIGlmIGFscGhhID09IDAuMCB7CiAgICAgICAgcmV0dXJuIFswOyA0XTsKICAgIH0KICAgIGxldCBjID0gfGk6IHVzaXplfCAoYmFja1tpXSArIChwW2ldIGFzIGYzMiAtIGJhY2tbaV0pIC8gYWxwaGEpLnJvdW5kKCkuY2xhbXAoMC4wLCAyNTUuMCkgYXMgdTg7CiAgICBbYygwKSwgYygxKSwgYygyKSwgKGFscGhhICogMjU1LjApLnJvdW5kKCkgYXMgdThdCn0KCi8vLyBXaGV0aGVyIEV4cGxvcmVyIGhhcyBhbiBpY29uIGB1aWRgIG9mIHdpbmRvdyBgaHduZGAuCmZuIGhvbGRzKGV4cGxvcmVyOiBIV05ELCBod25kOiB1MzIsIHVpZDogdTMyKSAtPiBib29sIHsKICAgIHN0aWxsX2hvbGRzKGV4cGxvcmVyLCBod25kLCB1aWQpID09IFNvbWUodHJ1ZSkKfQoKLy8vIFRoZSBzYW1lOyBOb25lIHdoZW4gRXhwbG9yZXIgZGlkbid0IGFuc3dlci4KcHViIGZuIHN0aWxsX2hvbGRzKGV4cGxvcmVyOiBIV05ELCBod25kOiB1MzIsIHVpZDogdTMyKSAtPiBPcHRpb248Ym9vbD4gewogICAgbGV0IHEgPSBpY29uX3F1ZXJ5KFFVRVJZX1NJWkUsIGh3bmQsIHVpZCk7CiAgICBsZXQgY2RzID0gQ09QWURBVEFTVFJVQ1QgeyBkd0RhdGE6IERBVEFfSUNPTl9SRUNULCBjYkRhdGE6IHEubGVuKCkgYXMgdTMyLCBscERhdGE6IHEuYXNfcHRyKCkgYXMgKm11dCBfIH07CiAgICBsZXQgbXV0IGFuc3dlciA9IDB1c2l6ZTsKICAgIGxldCAod3AsIGxwKSA9IChXUEFSQU0od2lkZV9oYW5kbGUoaHduZCkgYXMgdXNpemUpLCBMUEFSQU0oJmNkcyBhcyAqY29uc3QgQ09QWURBVEFTVFJVQ1QgYXMgaXNpemUpKTsKICAgIGxldCBzZW50ID0gdW5zYWZlIHsgU2VuZE1lc3NhZ2VUaW1lb3V0VyhleHBsb3JlciwgV01fQ09QWURBVEEsIHdwLCBscCwgU01UT19BQk9SVElGSFVORywgQVNLX01TLCBTb21lKCZtdXQgYW5zd2VyKSkgfTsKICAgIChzZW50LjAgIT0gMCkudGhlbl9zb21lKGFuc3dlciAhPSAwKQp9CgovLy8gRXZlcnkgdG9wLWxldmVsIGFuZCBtZXNzYWdlLW9ubHkgd2luZG93LCB3aXRoIGl0cyBwcm9ncmFtJ3MgZmlsZSBuYW1lCi8vLyAoYWRtaW4gYXBwcycgcGF0aHMgY2FuJ3QgYmUgcmVhZCwgdGhlaXIgbmFtZXMgY2FuKS4KZm4gYWxsX3dpbmRvd3MoKSAtPiBWZWM8T3duZXI+IHsKICAgIGxldCBuYW1lczogc3RkOjpjb2xsZWN0aW9uczo6SGFzaE1hcDx1MzIsIFN0cmluZz4gPQogICAgICAgIHN5czo6UHJvY1JlYWRlcjo6ZGVmYXVsdCgpLnJlYWQoKS5pbnRvX2l0ZXIoKS5tYXAofHB8IChwLmlkLnBpZCwgcC5pbWFnZSkpLmNvbGxlY3QoKTsKICAgIGxldCBtdXQgb3V0ID0gVmVjOjpuZXcoKTsKICAgIGZvciBwYXJlbnQgaW4gW05vbmUsIFNvbWUoSFdORF9NRVNTQUdFKV0gewogICAgICAgIGxldCBtdXQgYWZ0ZXIgPSBOb25lOwogICAgICAgIHdoaWxlIGxldCBPayhoKSA9IHVuc2FmZSB7IEZpbmRXaW5kb3dFeFcocGFyZW50LCBhZnRlciwgTm9uZSwgTm9uZSkgfSB7CiAgICAgICAgICAgIGxldCBtdXQgcGlkID0gMHUzMjsKICAgICAgICAgICAgdW5zYWZlIHsgR2V0V2luZG93VGhyZWFkUHJvY2Vzc0lkKGgsIFNvbWUoJm11dCBwaWQpKSB9OwogICAgICAgICAgICBpZiBsZXQgU29tZShpbWFnZSkgPSBuYW1lcy5nZXQoJnBpZCkgewogICAgICAgICAgICAgICAgb3V0LnB1c2goT3duZXIgeyBod25kOiBoLjAgYXMgaXNpemUgYXMgdTMyLCBwaWQsIGltYWdlOiBpbWFnZS5jbG9uZSgpIH0pOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGFmdGVyID0gU29tZShoKTsKICAgICAgICB9CiAgICB9CiAgICBvdXQKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgZm4gb3duZXIoaHduZDogdTMyLCBpbWFnZTogJnN0cikgLT4gT3duZXIgewogICAgICAgIE93bmVyIHsgaHduZCwgcGlkOiAxLCBpbWFnZTogaW1hZ2UuaW50bygpIH0KICAgIH0KCiAgICBmbiBzZXR0aW5nKHVpZDogT3B0aW9uPHUzMj4sIGV4ZTogJnN0cikgLT4gSWNvblNldHRpbmcgewogICAgICAgIEljb25TZXR0aW5nIHsga2V5OiBTdHJpbmc6Om5ldygpLCBndWlkOiBOb25lLCB1aWQsIGV4ZTogZXhlLmludG8oKSwgcHJvbW90ZWQ6IGZhbHNlIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhbl9pY29uX2JlbG9uZ3NfdG9fYV93aW5kb3dfb2ZfaXRzX3Byb2dyYW0oKSB7CiAgICAgICAgbGV0IHdpbnMgPSBbb3duZXIoMSwgIkZhbi5FWEUiKSwgb3duZXIoMiwgIm90aGVyZmFuLmV4ZSIpLCBvd25lcigzLCAiZmFuLmV4ZSIpLCBvd25lcig0LCAiIildOwogICAgICAgIGxldCBod25kcyA9IHxzOiAmSWNvblNldHRpbmd8IGNhbmRpZGF0ZXMocywgJndpbnMpLml0ZXIoKS5tYXAofHd8IHcuaHduZCkuY29sbGVjdDo6PFZlYzxfPj4oKTsKICAgICAgICBhc3NlcnRfZXEhKGh3bmRzKCZzZXR0aW5nKFNvbWUoMSksIHIiQzpcVG9vbHNcZmFuLmV4ZSIpKSwgdmVjIVsxLCAzXSk7CiAgICAgICAgYXNzZXJ0IShod25kcygmc2V0dGluZyhOb25lLCByIkM6XFRvb2xzXGZhbi5leGUiKSkuaXNfZW1wdHkoKSk7CiAgICAgICAgYXNzZXJ0IShod25kcygmc2V0dGluZyhTb21lKDEpLCAiIikpLmlzX2VtcHR5KCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfcGljdHVyZV9pc19zdG9yZWRfYm90dG9tX3VwX3dpdGhfYV9tYXNrKCkgewogICAgICAgIGxldCByID0gaWNvbl9yZXNvdXJjZSgxLCAyLCAmWzEsIDIsIDMsIDQsIDUsIDYsIDcsIDhdKTsKICAgICAgICBhc3NlcnRfZXEhKChyLmxlbigpLCByWzBdLCByWzRdLCByWzhdLCByWzEyXSwgclsxNF0pLCAoNDAgKyA4ICsgOCwgNDAsIDEsIDQsIDEsIDMyKSk7CiAgICAgICAgYXNzZXJ0X2VxIShyWzQwLi40OF0sIFs1LCA2LCA3LCA4LCAxLCAyLCAzLCA0XSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9zYXZlZF9waWN0dXJlc19ncmV5X2JhY2tpbmdfaXNfcmVtb3ZlZCgpIHsKICAgICAgICBsZXQgZ3JleSA9IFszMHU4LCAzMCwgMjksIDI1NV07CiAgICAgICAgbGV0IG11dCBweCA9IGdyZXkucmVwZWF0KDkpOwogICAgICAgIHB4WzE2Li4yMF0uY29weV9mcm9tX3NsaWNlKCZbMCwgMjU1LCAwLCAyNTVdKTsKICAgICAgICBsZXQgb3V0ID0gd2l0aG91dF9iYWNraW5nKDMsIDMsIHB4KTsKICAgICAgICBhc3NlcnRfZXEhKG91dFswLi40XSwgWzAsIDAsIDAsIDBdKTsKICAgICAgICBhc3NlcnRfZXEhKG91dFsxNi4uMjBdLCBbMCwgMjU1LCAwLCAyNTVdKTsKICAgICAgICAvLyBDbGVhciBjb3JuZXJzLCBvciBhIGNvbG91cmVkIHRpbGU6IHRoZSBwaWN0dXJlIGlzIGl0cyBvd24uCiAgICAgICAgbGV0IG11dCBjbGVhciA9IGdyZXkucmVwZWF0KDkpOwogICAgICAgIGNsZWFyWzNdID0gMDsKICAgICAgICBhc3NlcnRfZXEhKHdpdGhvdXRfYmFja2luZygzLCAzLCBjbGVhci5jbG9uZSgpKSwgY2xlYXIpOwogICAgICAgIGxldCB0aWxlID0gWzIwMHU4LCA4MCwgMjAsIDI1NV0ucmVwZWF0KDkpOwogICAgICAgIGFzc2VydF9lcSEod2l0aG91dF9iYWNraW5nKDMsIDMsIHRpbGUuY2xvbmUoKSksIHRpbGUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9vbmVfbWVzc2FnZV9sZXRfaW5faXNfdGhlX2ljb25zKCkgewogICAgICAgIGFzc2VydF9lcSEoY2xpY2tfbWVzc2FnZSgmbXV0IHxtfCBtID09IDB4QjAwKSwgU29tZSgweEIwMCkpOwogICAgICAgIGFzc2VydF9lcSEoY2xpY2tfbWVzc2FnZSgmbXV0IHxffCBmYWxzZSksIE5vbmUpOwogICAgICAgIC8vIEFuIGFwcCB0aGF0IHRha2VzIGFueXRoaW5nOiBub25lIGNhbiBiZSB0b2xkIGFwYXJ0LCBhbmQgaXQgaXNuJ3QKICAgICAgICAvLyBmbG9vZGVkIHdpdGggZ3Vlc3Nlcy4KICAgICAgICBsZXQgbXV0IHNlbnQgPSAwOwogICAgICAgIGFzc2VydF9lcSEoY2xpY2tfbWVzc2FnZSgmbXV0IHxffCB7IHNlbnQgKz0gMTsgdHJ1ZSB9KSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShzZW50LCAyKTsKICAgIH0KCiAgICAvLy8gTGl2ZSBjaGVjayAocnVuIHdpdGggLS1pZ25vcmVkKTogd2l0aCB0aGUgdHJheSBqdXN0IHN0YXJ0ZWQsIHdoYXQKICAgIC8vLyBFeHBsb3JlciBob2xkcyBhbmQgd2UgZG9uJ3QgaXMgZm91bmQuIENvdW50cyBvbmx5LgogICAgI1t0ZXN0XQogICAgI1tpZ25vcmVdCiAgICBmbiBsaXZlX2hlbGRfaWNvbnNfYXJlX2ZvdW5kKCkgewogICAgICAgIGxldCBleHBsb3JlciA9IGNyYXRlOjp0YXNrYmFyOjpleHBsb3Jlcjo6ZXhwbG9yZXJfbWFpbl90cmF5KCkuZXhwZWN0KCJ0YXNrYmFyIik7CiAgICAgICAgbGV0IGljb25zID0gbWlzc2luZ19pY29ucygmc3VwZXI6OnN1cGVyOjpzZXR0aW5nczo6cmVhZF9zZXR0aW5ncygpLCBleHBsb3JlciwgJltdKTsKICAgICAgICBsZXQgbiA9IHxmOiAmZHluIEZuKCZJY29uKSAtPiBib29sfCBpY29ucy5pdGVyKCkuZmlsdGVyKHxpfCBmKGkpKS5jb3VudCgpOwogICAgICAgIHByaW50bG4hKCJoZWxkIHt9LCB3aXRoIHBpY3R1cmUge30sIHdpdGggdGlwIHt9LCBjbGlja2FibGUge30iLCBpY29ucy5sZW4oKSwgbigmfGl8IGkuaWNvbi5pc19zb21lKCkpLCBuKCZ8aXwgIWkudGlwLmlzX2VtcHR5KCkpLCBuKCZ8aXwgaS5jYWxsYmFjayAhPSAwKSk7CiAgICAgICAgYXNzZXJ0ISghaWNvbnMuaXNfZW1wdHkoKSk7CiAgICAgICAgYXNzZXJ0IShpY29ucy5pdGVyKCkuYWxsKHxpfCBpLmljb24uaXNfc29tZSgpKSk7CiAgICB9CgogICAgLy8vIExpdmUgY2hlY2sgKHJ1biB3aXRoIC0taWdub3JlZCk6IGhvdyBtYW55IG9mIEV4cGxvcmVyJ3Mgb3duIGljb25zCiAgICAvLy8gKEJsdWV0b290aCdzIGFtb25nIHRoZW0pIGl0IGhvbGRzIG5vdy4gQ291bnRzIG9ubHkuCiAgICAjW3Rlc3RdCiAgICAjW2lnbm9yZV0KICAgIGZuIGxpdmVfZXhwbG9yZXJzX293bl9pY29uc19oZWxkKCkgewogICAgICAgIGxldCBleHBsb3JlciA9IGNyYXRlOjp0YXNrYmFyOjpleHBsb3Jlcjo6ZXhwbG9yZXJfbWFpbl90cmF5KCkuZXhwZWN0KCJ0YXNrYmFyIik7CiAgICAgICAgbGV0IHNldHRpbmdzID0gc3VwZXI6OnN1cGVyOjpzZXR0aW5nczo6cmVhZF9zZXR0aW5ncygpOwogICAgICAgIGxldCBvd246IFZlYzxfPiA9IHNldHRpbmdzLml0ZXIoKS5maWx0ZXIofHN8IHMuZXhlLnRvX2FzY2lpX2xvd2VyY2FzZSgpLmVuZHNfd2l0aCgiXFxleHBsb3Jlci5leGUiKSAmJiBzLnVpZC5pc19zb21lKCkpLmNvbGxlY3QoKTsKICAgICAgICBsZXQgd2luZG93cyA9IGFsbF93aW5kb3dzKCk7CiAgICAgICAgbGV0IGhlbGQ6IHVzaXplID0gb3duLml0ZXIoKS5tYXAofHN8IGNhbmRpZGF0ZXMocywgJndpbmRvd3MpLml0ZXIoKS5maWx0ZXIofHd8IHMudWlkLmlzX3NvbWVfYW5kKHx1fCBob2xkcyhleHBsb3Jlciwgdy5od25kLCB1KSkpLmNvdW50KCkpLnN1bSgpOwogICAgICAgIHByaW50bG4hKCJFeHBsb3JlcidzIG93biBpY29uczoga25vd24ge30sIGhlbGQgbm93IHt9Iiwgb3duLmxlbigpLCBoZWxkKTsKICAgIH0KfQo=
+//! Icons Windows' taskbar already holds that their apps never sent us.
+//!
+//! When our bar starts it asks running apps to add their icons again, but
+//! Windows keeps that request from apps running as administrator, a few apps
+//! ignore it, and at sign-in others answer while Windows' taskbar is in front
+//! of ours. Explorer still has their icons, and Windows' settings keep each
+//! one's picture and tip, so we take them from there. Where their clicks go
+//! isn't kept anywhere: `ask_again` has their apps say it.
+
+use std::sync::Arc;
+
+use windows::Win32::Foundation::{E_INVALIDARG, HWND, LPARAM, WPARAM};
+use windows::Win32::Graphics::Imaging::{
+    CLSID_WICImagingFactory, GUID_WICPixelFormat32bppBGRA, IWICImagingFactory, WICBitmapDitherTypeNone, WICBitmapPaletteTypeMedianCut,
+    WICDecodeMetadataCacheOnDemand,
+};
+use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, COINIT_MULTITHREADED, CoCreateInstance, CoInitializeEx, CoUninitialize};
+use windows::Win32::System::DataExchange::COPYDATASTRUCT;
+use windows::Win32::UI::WindowsAndMessaging::{
+    CreateIconFromResourceEx, FindWindowExW, GetShellWindow, GetWindowThreadProcessId, HWND_MESSAGE, LR_DEFAULTCOLOR, PostMessageW, RegisterWindowMessageW,
+    SMTO_ABORTIFHUNG, SendMessageTimeoutW, WM_COPYDATA, WM_MOUSEMOVE, WM_USER,
+};
+
+use super::click::VERSION_3;
+use super::host::{DATA_ICON_RECT, FIRST_REGISTERED, Icon, OwnedIcon, QUERY_SIZE};
+use super::parse::{TrayId, icon_query};
+use super::settings::{IconSetting, read_look};
+use super::wide_handle;
+use crate::events::WM_APP_TRAY;
+use crate::log;
+use crate::taskmgr::sys;
+use windows::core::{Result, w};
+
+/// How long Explorer gets to answer each question.
+const ASK_MS: u32 = 500;
+/// The icon format CreateIconFromResourceEx reads (also for PNG data).
+const ICON_FORMAT: u32 = 0x0003_0000;
+/// The largest saved picture worth reading (px; Windows keeps up to 256).
+const MAX_PICTURE: u32 = 512;
+/// How far apart a grey's channels may be.
+const GREY_SPREAD: u8 = 4;
+
+/// A window and the file name of its program.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Owner {
+    pub hwnd: u32,
+    pub pid: u32,
+    pub image: String,
+}
+
+/// The windows that may own the icon of `s`: those of its program. Icons
+/// known by GUID only can't be asked about this way.
+pub fn candidates<'a>(s: &IconSetting, windows: &'a [Owner]) -> Vec<&'a Owner> {
+    let file = s.exe.rsplit(['\\', '/']).next().unwrap_or_default();
+    if s.uid.is_none() || file.is_empty() {
+        return Vec::new();
+    }
+    windows.iter().filter(|w| w.image.eq_ignore_ascii_case(file)).collect()
+}
+
+/// The message an icon's app takes its clicks as, given which messages
+/// Windows lets through to it: the icon's own is the only one opened.
+pub fn click_message(lets_in: &mut dyn FnMut(u32) -> bool) -> Option<u32> {
+    let mut open = (WM_USER..FIRST_REGISTERED).filter(|&m| lets_in(m));
+    let first = open.next()?;
+    open.next().is_none().then_some(first)
+}
+
+/// Every icon Explorer holds that isn't among `known`. Runs on a thread of
+/// its own (it waits for Explorer, and sets up COM for the pictures).
+pub fn missing_icons(settings: &[IconSetting], explorer: HWND, known: &[TrayId]) -> Vec<Icon> {
+    let com = unsafe { CoInitializeEx(None, COINIT_MULTITHREADED) };
+    let icons = find_missing(settings, explorer, known);
+    if com.is_ok() {
+        unsafe { CoUninitialize() };
+    }
+    icons
+}
+
+fn find_missing(settings: &[IconSetting], explorer: HWND, known: &[TrayId]) -> Vec<Icon> {
+    let windows = all_windows();
+    let mut out: Vec<Icon> = Vec::new();
+    for s in settings {
+        let Some(uid) = s.uid else { continue };
+        for w in candidates(s, &windows) {
+            let id = TrayId::Window(w.hwnd, uid);
+            if known.contains(&id) || out.iter().any(|i| i.id == id) || !holds(explorer, w.hwnd, uid) {
+                continue;
+            }
+            out.push(held_icon(s, w, uid));
+        }
+    }
+    out
+}
+
+/// Asks the apps of these windows to add their icons again, as Windows does
+/// after Explorer restarts. The window that listens is often another one of
+/// the same app, so all its windows are asked.
+pub fn ask_again(hwnds: &[u32]) {
+    let pid_of = |h: HWND| {
+        let mut pid = 0u32;
+        unsafe { GetWindowThreadProcessId(h, Some(&mut pid)) };
+        pid
+    };
+    // Explorer is what would have restarted: it isn't asked.
+    let shell = pid_of(unsafe { GetShellWindow() });
+    let pids: Vec<u32> = hwnds.iter().map(|&h| pid_of(HWND(wide_handle(h) as *mut _))).filter(|&p| p != 0 && p != shell).collect();
+    if pids.is_empty() {
+        return;
+    }
+    let created = unsafe { RegisterWindowMessageW(w!("TaskbarCreated")) };
+    let mut after = None;
+    while let Ok(h) = unsafe { FindWindowExW(None, after, None, None) } {
+        if pids.contains(&pid_of(h)) {
+            // Refused by most administrator apps.
+            let _ = unsafe { PostMessageW(Some(h), created, WPARAM(0), LPARAM(0)) };
+        }
+        after = Some(h);
+    }
+}
+
+fn held_icon(s: &IconSetting, w: &Owner, uid: u32) -> Icon {
+    let (tip, png) = read_look(&s.key);
+    let hwnd = HWND(wide_handle(w.hwnd) as *mut _);
+    // Any message reaches an ordinary app, so only an admin app's can be told.
+    let callback = if w.pid == std::process::id() {
+        Some(WM_APP_TRAY)
+    } else if sys::needs_admin(w.pid) {
+        // A pointer passing over the icon: what Windows itself sends.
+        click_message(&mut |m| unsafe { PostMessageW(Some(hwnd), m, WPARAM(uid as usize), LPARAM(WM_MOUSEMOVE as isize)) }.is_ok())
+    } else {
+        None
+    };
+    Icon {
+        id: TrayId::Window(w.hwnd, uid),
+        hwnd: w.hwnd,
+        uid,
+        callback: callback.unwrap_or(0),
+        icon: png.and_then(|b| icon_from_png(&b)),
+        tip,
+        hidden: false,
+        // Not kept either: with this one the app gets every message it may be
+        // waiting for.
+        version: VERSION_3,
+        exe: s.exe.clone(),
+    }
+}
+
+fn icon_from_png(png: &[u8]) -> Option<Arc<OwnedIcon>> {
+    let (w, h, px) = decode(png).map_err(|e| log::debug(&format!("tray: saved picture failed: {e}"))).ok()?;
+    let data = icon_resource(w, h, &without_backing(w as usize, h as usize, px));
+    let icon = unsafe { CreateIconFromResourceEx(&data, true, ICON_FORMAT, w as i32, h as i32, LR_DEFAULTCOLOR) }.ok()?;
+    Some(Arc::new(OwnedIcon::new(icon)))
+}
+
+/// A PNG as (width, height, BGRA).
+fn decode(png: &[u8]) -> Result<(u32, u32, Vec<u8>)> {
+    unsafe {
+        let wic: IWICImagingFactory = CoCreateInstance(&CLSID_WICImagingFactory, None, CLSCTX_INPROC_SERVER)?;
+        let stream = wic.CreateStream()?;
+        stream.InitializeFromMemory(png)?;
+        let frame = wic.CreateDecoderFromStream(&stream, std::ptr::null(), WICDecodeMetadataCacheOnDemand)?.GetFrame(0)?;
+        let conv = wic.CreateFormatConverter()?;
+        conv.Initialize(&frame, &GUID_WICPixelFormat32bppBGRA, WICBitmapDitherTypeNone, None, 0.0, WICBitmapPaletteTypeMedianCut)?;
+        let (mut w, mut h) = (0u32, 0u32);
+        conv.GetSize(&mut w, &mut h)?;
+        if w.max(h) > MAX_PICTURE {
+            return Err(E_INVALIDARG.into());
+        }
+        let mut px = vec![0u8; (w * h * 4) as usize];
+        conv.CopyPixels(std::ptr::null(), w * 4, &mut px)?;
+        Ok((w, h, px))
+    }
+}
+
+/// BGRA pixels in the form an icon is stored in a program: a bitmap header
+/// (twice the height), the rows bottom-up, and an empty mask.
+fn icon_resource(w: u32, h: u32, px: &[u8]) -> Vec<u8> {
+    let header: [u32; 10] = [40, w, h * 2, 1 | (32 << 16), 0, 0, 0, 0, 0, 0];
+    let mask = (w.div_ceil(32) * 4 * h) as usize;
+    let mut out: Vec<u8> = header.iter().flat_map(|v| v.to_le_bytes()).collect();
+    px.chunks_exact((w * 4) as usize).rev().for_each(|row| out.extend_from_slice(row));
+    out.resize(out.len() + mask, 0);
+    out
+}
+
+/// `px` (BGRA) without the plain grey backing Windows bakes into some saved
+/// pictures: what differs from the backing stays, as strongly as it does.
+/// Anything else comes back as it is.
+fn without_backing(w: usize, h: usize, px: Vec<u8>) -> Vec<u8> {
+    let at = |x: usize, y: usize| px.get((y * w + x) * 4..(y * w + x) * 4 + 4);
+    if w == 0 || h == 0 || px.len() != w * h * 4 {
+        return px;
+    }
+    let Some(&[b, g, r, a]) = at(0, 0) else { return px };
+    let corners = [at(w - 1, 0), at(0, h - 1), at(w - 1, h - 1)];
+    let grey = b.max(g).max(r) - b.min(g).min(r) <= GREY_SPREAD;
+    if a != 255 || !grey || corners.iter().any(|c| *c != at(0, 0)) {
+        return px;
+    }
+    let back = [b, g, r].map(|v| v as f32);
+    px.chunks_exact(4).flat_map(|p| lifted(p, back)).collect()
+}
+
+/// One pixel lifted off `back`: the least alpha that still gives its colour.
+fn lifted(p: &[u8], back: [f32; 3]) -> [u8; 4] {
+    let part = |i: usize| {
+        let d = p[i] as f32 - back[i];
+        d.abs() / (if d > 0.0 { 255.0 - back[i] } else { back[i] }).max(1.0)
+    };
+    let alpha = part(0).max(part(1)).max(part(2)).min(1.0);
+    if alpha == 0.0 {
+        return [0; 4];
+    }
+    let c = |i: usize| (back[i] + (p[i] as f32 - back[i]) / alpha).round().clamp(0.0, 255.0) as u8;
+    [c(0), c(1), c(2), (alpha * 255.0).round() as u8]
+}
+
+/// Whether Explorer has an icon `uid` of window `hwnd`.
+fn holds(explorer: HWND, hwnd: u32, uid: u32) -> bool {
+    still_holds(explorer, hwnd, uid) == Some(true)
+}
+
+/// The same; None when Explorer didn't answer.
+pub fn still_holds(explorer: HWND, hwnd: u32, uid: u32) -> Option<bool> {
+    let q = icon_query(QUERY_SIZE, hwnd, uid);
+    let cds = COPYDATASTRUCT { dwData: DATA_ICON_RECT, cbData: q.len() as u32, lpData: q.as_ptr() as *mut _ };
+    let mut answer = 0usize;
+    let (wp, lp) = (WPARAM(wide_handle(hwnd) as usize), LPARAM(&cds as *const COPYDATASTRUCT as isize));
+    let sent = unsafe { SendMessageTimeoutW(explorer, WM_COPYDATA, wp, lp, SMTO_ABORTIFHUNG, ASK_MS, Some(&mut answer)) };
+    (sent.0 != 0).then_some(answer != 0)
+}
+
+/// Every top-level and message-only window, with its program's file name
+/// (admin apps' paths can't be read, their names can).
+fn all_windows() -> Vec<Owner> {
+    let names: std::collections::HashMap<u32, String> =
+        sys::ProcReader::default().read().into_iter().map(|p| (p.id.pid, p.image)).collect();
+    let mut out = Vec::new();
+    for parent in [None, Some(HWND_MESSAGE)] {
+        let mut after = None;
+        while let Ok(h) = unsafe { FindWindowExW(parent, after, None, None) } {
+            let mut pid = 0u32;
+            unsafe { GetWindowThreadProcessId(h, Some(&mut pid)) };
+            if let Some(image) = names.get(&pid) {
+                out.push(Owner { hwnd: h.0 as isize as u32, pid, image: image.clone() });
+            }
+            after = Some(h);
+        }
+    }
+    out
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn owner(hwnd: u32, image: &str) -> Owner {
+        Owner { hwnd, pid: 1, image: image.into() }
+    }
+
+    fn setting(uid: Option<u32>, exe: &str) -> IconSetting {
+        IconSetting { key: String::new(), guid: None, uid, exe: exe.into(), promoted: false }
+    }
+
+    #[test]
+    fn an_icon_belongs_to_a_window_of_its_program() {
+        let wins = [owner(1, "Fan.EXE"), owner(2, "otherfan.exe"), owner(3, "fan.exe"), owner(4, "")];
+        let hwnds = |s: &IconSetting| candidates(s, &wins).iter().map(|w| w.hwnd).collect::<Vec<_>>();
+        assert_eq!(hwnds(&setting(Some(1), r"C:\Tools\fan.exe")), vec![1, 3]);
+        assert!(hwnds(&setting(None, r"C:\Tools\fan.exe")).is_empty());
+        assert!(hwnds(&setting(Some(1), "")).is_empty());
+    }
+
+    #[test]
+    fn a_picture_is_stored_bottom_up_with_a_mask() {
+        let r = icon_resource(1, 2, &[1, 2, 3, 4, 5, 6, 7, 8]);
+        assert_eq!((r.len(), r[0], r[4], r[8], r[12], r[14]), (40 + 8 + 8, 40, 1, 4, 1, 32));
+        assert_eq!(r[40..48], [5, 6, 7, 8, 1, 2, 3, 4]);
+    }
+
+    #[test]
+    fn a_saved_pictures_grey_backing_is_removed() {
+        let grey = [30u8, 30, 29, 255];
+        let mut px = grey.repeat(9);
+        px[16..20].copy_from_slice(&[0, 255, 0, 255]);
+        let out = without_backing(3, 3, px);
+        assert_eq!(out[0..4], [0, 0, 0, 0]);
+        assert_eq!(out[16..20], [0, 255, 0, 255]);
+        // Clear corners, or a coloured tile: the picture is its own.
+        let mut clear = grey.repeat(9);
+        clear[3] = 0;
+        assert_eq!(without_backing(3, 3, clear.clone()), clear);
+        let tile = [200u8, 80, 20, 255].repeat(9);
+        assert_eq!(without_backing(3, 3, tile.clone()), tile);
+    }
+
+    #[test]
+    fn the_one_message_let_in_is_the_icons() {
+        assert_eq!(click_message(&mut |m| m == 0xB00), Some(0xB00));
+        assert_eq!(click_message(&mut |_| false), None);
+        // An app that takes anything: none can be told apart, and it isn't
+        // flooded with guesses.
+        let mut sent = 0;
+        assert_eq!(click_message(&mut |_| { sent += 1; true }), None);
+        assert_eq!(sent, 2);
+    }
+
+    /// Live check (run with --ignored): with the tray just started, what
+    /// Explorer holds and we don't is found. Counts only.
+    #[test]
+    #[ignore]
+    fn live_held_icons_are_found() {
+        let explorer = crate::taskbar::explorer::explorer_main_tray().expect("taskbar");
+        let icons = missing_icons(&super::super::settings::read_settings(), explorer, &[]);
+        let n = |f: &dyn Fn(&Icon) -> bool| icons.iter().filter(|i| f(i)).count();
+        println!("held {}, with picture {}, with tip {}, clickable {}", icons.len(), n(&|i| i.icon.is_some()), n(&|i| !i.tip.is_empty()), n(&|i| i.callback != 0));
+        assert!(!icons.is_empty());
+        assert!(icons.iter().all(|i| i.icon.is_some()));
+    }
+
+    /// Live check (run with --ignored): how many of Explorer's own icons
+    /// (Bluetooth's among them) it holds now. Counts only.
+    #[test]
+    #[ignore]
+    fn live_explorers_own_icons_held() {
+        let explorer = crate::taskbar::explorer::explorer_main_tray().expect("taskbar");
+        let settings = super::super::settings::read_settings();
+        let own: Vec<_> = settings.iter().filter(|s| s.exe.to_ascii_lowercase().ends_with("\\explorer.exe") && s.uid.is_some()).collect();
+        let windows = all_windows();
+        let held: usize = own.iter().map(|s| candidates(s, &windows).iter().filter(|w| s.uid.is_some_and(|u| holds(explorer, w.hwnd, u))).count()).sum();
+        println!("Explorer's own icons: known {}, held now {}", own.len(), held);
+    }
+}

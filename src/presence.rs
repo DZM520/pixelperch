@@ -1,1 +1,216 @@
-Ly8hIFdoZXRoZXIgdGhlIGlzbGFuZCBzaG91bGQgYmUgaGlkZGVuLCBzbGltIG9yIG5vcm1hbCwgYW5kIGhvdmVyIGR3ZWxsLg0KLy8hIFB1cmUgbG9naWM7IHRoZSBXaW4zMiBzaWRlIGxpdmVzIGluIGBhcHAucnNgLg0KDQp1c2UgY3JhdGU6OmNvbmZpZzo6e0RvZGdlLCBJZGxlLCBJc2xhbmRDZmd9Ow0KdXNlIGNyYXRlOjpsYXlvdXQ6OntSZWN0SSwgU2l6ZUNsYXNzfTsNCg0KI1tkZXJpdmUoQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRXEsIERlYnVnKV0NCnB1YiBlbnVtIFByZXNlbmNlIHsNCiAgICAvLy8gTm90IHNob3duIGF0IGFsbCAoZnVsbHNjcmVlbiBhcHAsIHdpdGggYGhpZGVfaW5fZnVsbHNjcmVlbmApLg0KICAgIEhpZGRlbiwNCiAgICAvLy8gQSB0aGluIGxpbmUgYXQgdGhlIHRvcCBlZGdlIChhIG1heGltaXplZCB3aW5kb3cgaXMgdW5kZXIgdGhlIGlzbGFuZCkuDQogICAgU2xpbSwNCiAgICBOb3JtYWwsDQp9DQoNCi8vLyBEZWNpZGVzIGhvdyB0aGUgaXNsYW5kIHNob3dzIGdpdmVuIHdoYXQgaXMgb24gaXRzIG1vbml0b3IuDQpwdWIgZm4gcHJlc2VuY2UoZnVsbHNjcmVlbjogYm9vbCwgbWF4aW1pemVkOiBib29sLCBjZmc6ICZJc2xhbmRDZmcpIC0+IFByZXNlbmNlIHsNCiAgICBpZiBmdWxsc2NyZWVuICYmIGNmZy5oaWRlX2luX2Z1bGxzY3JlZW4gew0KICAgICAgICByZXR1cm4gUHJlc2VuY2U6OkhpZGRlbjsNCiAgICB9DQogICAgaWYgKGZ1bGxzY3JlZW4gfHwgbWF4aW1pemVkKSAmJiBjZmcuZG9kZ2UgPT0gRG9kZ2U6OlNsaW0gew0KICAgICAgICByZXR1cm4gUHJlc2VuY2U6OlNsaW07DQogICAgfQ0KICAgIFByZXNlbmNlOjpOb3JtYWwNCn0NCg0KLy8vIFRoZSBzaXplIHRoZSBpc2xhbmQgdGFrZXMgd2hpbGUgY2xvc2VkOyBgbGl2ZWAgaXMgd2hldGhlciBzb21ldGhpbmcNCi8vLyAobXVzaWMpIGlzIGdvaW5nIG9uLCBhbmQgYG11c2ljX2xpbmVgIGtlZXBzIHRoZSB0aGluIGxpbmUgdGhyb3VnaCBpdC4NCnB1YiBmbiByZXN0X3NpemUocHJlc2VuY2U6IFByZXNlbmNlLCBsaXZlOiBib29sLCBpZGxlOiBJZGxlLCBtdXNpY19saW5lOiBib29sLCBtdXNpY190aXRsZTogYm9vbCkgLT4gU2l6ZUNsYXNzIHsNCiAgICBtYXRjaCAocHJlc2VuY2UsIGxpdmUsIGlkbGUpIHsNCiAgICAgICAgKFByZXNlbmNlOjpTbGltLCBfLCBfKSB8IChfLCBmYWxzZSwgSWRsZTo6TGluZSB8IElkbGU6OkhpZGRlbikgPT4gU2l6ZUNsYXNzOjpTbGltLA0KICAgICAgICAoXywgdHJ1ZSwgXykgaWYgbXVzaWNfbGluZSA9PiBTaXplQ2xhc3M6OlNsaW0sDQogICAgICAgIChfLCB0cnVlLCBfKSBpZiBtdXNpY190aXRsZSA9PiBTaXplQ2xhc3M6Ok11c2ljLA0KICAgICAgICAoXywgZmFsc2UsIElkbGU6OkNsb2NrKSA9PiBTaXplQ2xhc3M6OklkbGUsDQogICAgICAgIF8gPT4gU2l6ZUNsYXNzOjpDb2xsYXBzZWQsDQogICAgfQ0KfQ0KDQovLy8gV2hldGhlciB0aGUgaXNsYW5kIGluIGBzaXplYCBpcyBub3QgZHJhd24gYXQgYWxsOiBub3RoaW5nIGlzIGdvaW5nIG9uDQovLy8gKGBsaXZlYCkgYW5kIHRoYXQgc2hvdWxkIHNob3cgbm90aGluZy4gSXRzIHdpbmRvdyBzdGF5cyB3aGVyZSB0aGUgdGhpbg0KLy8vIGxpbmUgaXMsIHNvIHBvaW50aW5nIHRoZXJlIG9wZW5zIGl0Lg0KcHViIGZuIHVuc2VlbihzaXplOiBTaXplQ2xhc3MsIGxpdmU6IGJvb2wsIGlkbGU6IElkbGUpIC0+IGJvb2wgew0KICAgIHNpemUgPT0gU2l6ZUNsYXNzOjpTbGltICYmICFsaXZlICYmIGlkbGUgPT0gSWRsZTo6SGlkZGVuDQp9DQoNCi8vLyBUcmFja3MgaG93IGxvbmcgdGhlIHBvaW50ZXIgaGFzIHJlc3RlZCBvbiB0aGUgY2xvc2VkIGlzbGFuZC4NCiNbZGVyaXZlKERlZmF1bHQpXQ0KcHViIHN0cnVjdCBIb3ZlckR3ZWxsIHsNCiAgICBzaW5jZTogT3B0aW9uPHU2ND4sDQogICAgZmlyZWQ6IGJvb2wsDQogICAgLy8vIFNldCBhZnRlciB0aGUgaXNsYW5kIGNsb3NlczogdGhlIHBvaW50ZXIgbXVzdCBsZWF2ZSBiZWZvcmUgaXQgY2FuDQogICAgLy8vIG9wZW4gYWdhaW4gKG90aGVyd2lzZSBhIHBvaW50ZXIgcmVzdGluZyBvbiB0aGUgY2xvc2VkIGlzbGFuZCB3b3VsZA0KICAgIC8vLyByZW9wZW4gaXQgc3RyYWlnaHQgYXdheSwgb3ZlciBhbmQgb3ZlcikuDQogICAgYmxvY2tlZDogYm9vbCwNCn0NCg0KaW1wbCBIb3ZlckR3ZWxsIHsNCiAgICAvLy8gRmVlZCB0aGUgcG9pbnRlciBzdGF0ZSBhdCBgbm93X21zYDsgcmV0dXJucyB0cnVlIG9uY2UgcGVyIHN0YXksIHdoZW4NCiAgICAvLy8gdGhlIHBvaW50ZXIgaGFzIGJlZW4gaW5zaWRlIGZvciBhdCBsZWFzdCBgZGVsYXlfbXNgLg0KICAgIHB1YiBmbiB1cGRhdGUoJm11dCBzZWxmLCBpbnNpZGU6IGJvb2wsIG5vd19tczogdTY0LCBkZWxheV9tczogdTMyKSAtPiBib29sIHsNCiAgICAgICAgaWYgIWluc2lkZSB7DQogICAgICAgICAgICAqc2VsZiA9IFNlbGY6OmRlZmF1bHQoKTsNCiAgICAgICAgICAgIHJldHVybiBmYWxzZTsNCiAgICAgICAgfQ0KICAgICAgICBpZiBzZWxmLmJsb2NrZWQgew0KICAgICAgICAgICAgcmV0dXJuIGZhbHNlOw0KICAgICAgICB9DQogICAgICAgIGxldCBzaW5jZSA9ICpzZWxmLnNpbmNlLmdldF9vcl9pbnNlcnQobm93X21zKTsNCiAgICAgICAgaWYgIXNlbGYuZmlyZWQgJiYgbm93X21zIC0gc2luY2UgPj0gZGVsYXlfbXMgYXMgdTY0IHsNCiAgICAgICAgICAgIHNlbGYuZmlyZWQgPSB0cnVlOw0KICAgICAgICAgICAgcmV0dXJuIHRydWU7DQogICAgICAgIH0NCiAgICAgICAgZmFsc2UNCiAgICB9DQoNCiAgICBwdWIgZm4gYmxvY2tfdW50aWxfbGVhdmUoJm11dCBzZWxmKSB7DQogICAgICAgIHNlbGYuYmxvY2tlZCA9IHRydWU7DQogICAgfQ0KfQ0KDQovLy8gVGhlIGFyZWEgdGhhdCBjb3VudHMgYXMgIm9uIHRoZSBpc2xhbmQiIHdoaWxlIGl0IGlzIG9wZW46IGl0cyB3aW5kb3cNCi8vLyBwbHVzIHRoZSBzdHJpcCBhYm92ZSBpdCB1cCB0byB0aGUgbW9uaXRvcidzIHRvcCBlZGdlICh3aGVyZSB0aGUgc2xpbSBsaW5lDQovLy8gYW5kIHRoZSBzY3JlZW4gZWRnZSBhcmUpLCBzbyByZXN0aW5nIHRoZXJlIGRvZXNuJ3QgY2xvc2UgaXQuDQpwdWIgZm4gaG92ZXJfem9uZSh3aW5kb3c6IFJlY3RJLCBtb25pdG9yX3RvcDogaTMyKSAtPiBSZWN0SSB7DQogICAgUmVjdEkgeyB0b3A6IG1vbml0b3JfdG9wLm1pbih3aW5kb3cudG9wKSwgLi53aW5kb3cgfQ0KfQ0KDQovLy8gVGhlIGFyZWEgdGhhdCBjb3VudHMgYXMgIm9uIiB0aGUgY2xvc2VkIGlzbGFuZC4gQXQgdGhlIHNjcmVlbidzIHRvcCBlZGdlDQovLy8gdGhhdCBpcyB0aGUgaXNsYW5kOiB0aGUgZWRnZSBzdG9wcyB0aGUgcG9pbnRlciBvbiBpdC4gQmVsb3cgYSBiYXINCi8vLyAoYGFyZWFfdG9wYCBsb3dlciB0aGFuIGBtb25pdG9yX3RvcGApIG5vdGhpbmcgc3RvcHMgaXQgdGhlcmUsIGFuZCB0aGUgc2xpbQ0KLy8vIGxpbmUgaXMgYSBmZXcgcHggdGFsbCwgc28gdGhlIHN0cmlwIHJ1bnMgZnJvbSB0aGUgYmFyJ3MgZWRnZSAoYGNsZWFyYCBweA0KLy8vIHVwKSB0byBhdCBsZWFzdCBgY2F0Y2hgIHB4IGJlbG93IHRoZSBpc2xhbmQncyB0b3AuDQpwdWIgZm4gY2F0Y2hfem9uZShpc2xhbmQ6IFJlY3RJLCBhcmVhX3RvcDogaTMyLCBtb25pdG9yX3RvcDogaTMyLCBjbGVhcjogaTMyLCBjYXRjaDogaTMyKSAtPiBSZWN0SSB7DQogICAgaWYgYXJlYV90b3AgPD0gbW9uaXRvcl90b3Agew0KICAgICAgICByZXR1cm4gaXNsYW5kOw0KICAgIH0NCiAgICBSZWN0SSB7IHRvcDogYXJlYV90b3AgLSBjbGVhciwgYm90dG9tOiBpc2xhbmQuYm90dG9tLm1heChhcmVhX3RvcCArIGNhdGNoKSwgLi5pc2xhbmQgfQ0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGJlbG93X2FfYmFyX3RoZV9jbG9zZWRfaXNsYW5kX2NhdGNoZXNfdGhlX3BvaW50ZXJfaW5fYV90YWxsZXJfc3RyaXAoKSB7DQogICAgICAgIGxldCBsaW5lID0gUmVjdEkgeyBsZWZ0OiA5MDAsIHRvcDogNTMsIHJpZ2h0OiAxMDIwLCBib3R0b206IDU3IH07DQogICAgICAgIC8vIEF0IHRoZSBzY3JlZW4ncyB0b3AgZWRnZSB0aGUgZWRnZSBzdG9wcyB0aGUgcG9pbnRlcjogdGhlIGlzbGFuZCBhcyBpdCBpcy4NCiAgICAgICAgYXNzZXJ0X2VxIShjYXRjaF96b25lKGxpbmUsIDAsIDAsIDUsIDM1KSwgbGluZSk7DQogICAgICAgIC8vIEJlbG93IGEgYmFyOiBmcm9tIHRoZSBiYXIncyBlZGdlIGRvd24gdG8gYGNhdGNoYCBiZWxvdyBpdC4NCiAgICAgICAgYXNzZXJ0X2VxIShjYXRjaF96b25lKGxpbmUsIDUzLCAwLCA1LCAzNSksIFJlY3RJIHsgdG9wOiA0OCwgYm90dG9tOiA4OCwgLi5saW5lIH0pOw0KICAgICAgICAvLyBBbiBpc2xhbmQgdGFsbGVyIHRoYW4gdGhhdCBrZWVwcyBpdHMgb3duIGhlaWdodC4NCiAgICAgICAgbGV0IHRhbGwgPSBSZWN0SSB7IGJvdHRvbTogMTIwLCAuLmxpbmUgfTsNCiAgICAgICAgYXNzZXJ0X2VxIShjYXRjaF96b25lKHRhbGwsIDUzLCAwLCA1LCAzNSksIFJlY3RJIHsgdG9wOiA0OCwgLi50YWxsIH0pOw0KICAgIH0NCg0KICAgIGZuIGNmZyhoaWRlOiBib29sLCBkb2RnZTogRG9kZ2UpIC0+IElzbGFuZENmZyB7DQogICAgICAgIElzbGFuZENmZyB7IGhpZGVfaW5fZnVsbHNjcmVlbjogaGlkZSwgZG9kZ2UsIC4uSXNsYW5kQ2ZnOjpkZWZhdWx0KCkgfQ0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBmdWxsc2NyZWVuX2hpZGVzX3doZW5fZW5hYmxlZCgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShwcmVzZW5jZSh0cnVlLCBmYWxzZSwgJmNmZyh0cnVlLCBEb2RnZTo6U2xpbSkpLCBQcmVzZW5jZTo6SGlkZGVuKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gZnVsbHNjcmVlbl93aXRob3V0X2hpZGVfZmFsbHNfYmFja190b19kb2RnZSgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShwcmVzZW5jZSh0cnVlLCBmYWxzZSwgJmNmZyhmYWxzZSwgRG9kZ2U6OlNsaW0pKSwgUHJlc2VuY2U6OlNsaW0pOw0KICAgICAgICBhc3NlcnRfZXEhKHByZXNlbmNlKHRydWUsIGZhbHNlLCAmY2ZnKGZhbHNlLCBEb2RnZTo6T2ZmKSksIFByZXNlbmNlOjpOb3JtYWwpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB3aXRoX25vdGhpbmdfZ29pbmdfb25fdGhlX2VtcHR5X3BpbGxfZ29lcygpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShyZXN0X3NpemUoUHJlc2VuY2U6Ok5vcm1hbCwgZmFsc2UsIElkbGU6OkNsb2NrLCBmYWxzZSwgZmFsc2UpLCBTaXplQ2xhc3M6OklkbGUpOw0KICAgICAgICBhc3NlcnRfZXEhKHJlc3Rfc2l6ZShQcmVzZW5jZTo6Tm9ybWFsLCBmYWxzZSwgSWRsZTo6TGluZSwgZmFsc2UsIGZhbHNlKSwgU2l6ZUNsYXNzOjpTbGltKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyZXN0X3NpemUoUHJlc2VuY2U6Ok5vcm1hbCwgZmFsc2UsIElkbGU6OlBpbGwsIGZhbHNlLCBmYWxzZSksIFNpemVDbGFzczo6Q29sbGFwc2VkKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyZXN0X3NpemUoUHJlc2VuY2U6Ok5vcm1hbCwgdHJ1ZSwgSWRsZTo6TGluZSwgZmFsc2UsIGZhbHNlKSwgU2l6ZUNsYXNzOjpDb2xsYXBzZWQpOw0KICAgICAgICBhc3NlcnRfZXEhKHJlc3Rfc2l6ZShQcmVzZW5jZTo6U2xpbSwgdHJ1ZSwgSWRsZTo6Q2xvY2ssIGZhbHNlLCBmYWxzZSksIFNpemVDbGFzczo6U2xpbSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGhpZGRlbl9sZWF2ZXNfbm90aGluZ19vbl90aGVfc2NyZWVuX3doaWxlX25vdGhpbmdfcGxheXMoKSB7DQogICAgICAgIGxldCBzZWVuID0gfHByZXNlbmNlLCBsaXZlLCBtdXNpY19saW5lfCAhdW5zZWVuKHJlc3Rfc2l6ZShwcmVzZW5jZSwgbGl2ZSwgSWRsZTo6SGlkZGVuLCBtdXNpY19saW5lLCBmYWxzZSksIGxpdmUsIElkbGU6OkhpZGRlbik7DQogICAgICAgIGFzc2VydCEoIXNlZW4oUHJlc2VuY2U6Ok5vcm1hbCwgZmFsc2UsIGZhbHNlKSk7DQogICAgICAgIGFzc2VydCEoIXNlZW4oUHJlc2VuY2U6OlNsaW0sIGZhbHNlLCBmYWxzZSksICJvdmVyIGEgbWF4aW1pc2VkIHdpbmRvdyB0b28iKTsNCiAgICAgICAgLy8gV2l0aCBtdXNpYyBvbiBpdCBzaG93cyBhcyBpdHMgb3RoZXIgc2V0dGluZ3Mgc2F5OiB0aGUgcGlsbCwgb3IgdGhlIGxpbmUuDQogICAgICAgIGFzc2VydCEoc2VlbihQcmVzZW5jZTo6Tm9ybWFsLCB0cnVlLCBmYWxzZSkpOw0KICAgICAgICBhc3NlcnQhKHNlZW4oUHJlc2VuY2U6OlNsaW0sIHRydWUsIGZhbHNlKSwgInRoZSB0aGluIGxpbmUgb3ZlciBhIG1heGltaXNlZCB3aW5kb3ciKTsNCiAgICAgICAgYXNzZXJ0IShzZWVuKFByZXNlbmNlOjpOb3JtYWwsIHRydWUsIHRydWUpLCAidGhlIHRoaW4gbGluZSB3aGlsZSBtdXNpYyBwbGF5cyIpOw0KICAgICAgICAvLyBPcGVuIGFuZCBwb3B1cHMgYXJlIGFsd2F5cyBkcmF3biwgYW5kIHRoZSBwbGFpbiB0aGluIGxpbmUgdG9vLg0KICAgICAgICBhc3NlcnQhKCF1bnNlZW4oU2l6ZUNsYXNzOjpFeHBhbmRlZCwgZmFsc2UsIElkbGU6OkhpZGRlbikgJiYgIXVuc2VlbihTaXplQ2xhc3M6OlBvcHVwLCBmYWxzZSwgSWRsZTo6SGlkZGVuKSk7DQogICAgICAgIGFzc2VydCEoIXVuc2VlbihTaXplQ2xhc3M6OlNsaW0sIGZhbHNlLCBJZGxlOjpMaW5lKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIG11c2ljX2Nhbl9rZWVwX3RoZV90aGluX2xpbmUoKSB7DQogICAgICAgIGFzc2VydF9lcSEocmVzdF9zaXplKFByZXNlbmNlOjpOb3JtYWwsIHRydWUsIElkbGU6OkxpbmUsIHRydWUsIGZhbHNlKSwgU2l6ZUNsYXNzOjpTbGltKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyZXN0X3NpemUoUHJlc2VuY2U6Ok5vcm1hbCwgdHJ1ZSwgSWRsZTo6Q2xvY2ssIHRydWUsIGZhbHNlKSwgU2l6ZUNsYXNzOjpTbGltKTsNCiAgICAgICAgLy8gV2l0aG91dCBtdXNpYyB0aGUgaWRsZSBjaG9pY2Ugc3RpbGwgZGVjaWRlcy4NCiAgICAgICAgYXNzZXJ0X2VxIShyZXN0X3NpemUoUHJlc2VuY2U6Ok5vcm1hbCwgZmFsc2UsIElkbGU6OkNsb2NrLCB0cnVlLCBmYWxzZSksIFNpemVDbGFzczo6SWRsZSk7DQogICAgICAgIGFzc2VydF9lcSEocmVzdF9zaXplKFByZXNlbmNlOjpOb3JtYWwsIHRydWUsIElkbGU6OkxpbmUsIGZhbHNlLCBmYWxzZSksIFNpemVDbGFzczo6Q29sbGFwc2VkKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gbXVzaWNfY2FuX3Nob3dfaXRzX3RpdGxlX29uX2Ffd2lkZXJfY2xvc2VkX2lzbGFuZCgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShyZXN0X3NpemUoUHJlc2VuY2U6Ok5vcm1hbCwgdHJ1ZSwgSWRsZTo6Q2xvY2ssIGZhbHNlLCB0cnVlKSwgU2l6ZUNsYXNzOjpNdXNpYyk7DQogICAgICAgIGFzc2VydF9lcSEocmVzdF9zaXplKFByZXNlbmNlOjpOb3JtYWwsIHRydWUsIElkbGU6OlBpbGwsIGZhbHNlLCB0cnVlKSwgU2l6ZUNsYXNzOjpNdXNpYyk7DQogICAgICAgIC8vIFRoZSB0aGluIGxpbmUsIGFza2VkIGZvciwgc3RpbGwgd2luczsgYW5kIHdpdGhvdXQgbXVzaWMgbm90aGluZyBjaGFuZ2VzLg0KICAgICAgICBhc3NlcnRfZXEhKHJlc3Rfc2l6ZShQcmVzZW5jZTo6Tm9ybWFsLCB0cnVlLCBJZGxlOjpDbG9jaywgdHJ1ZSwgdHJ1ZSksIFNpemVDbGFzczo6U2xpbSk7DQogICAgICAgIGFzc2VydF9lcSEocmVzdF9zaXplKFByZXNlbmNlOjpOb3JtYWwsIGZhbHNlLCBJZGxlOjpQaWxsLCBmYWxzZSwgdHJ1ZSksIFNpemVDbGFzczo6Q29sbGFwc2VkKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyZXN0X3NpemUoUHJlc2VuY2U6OlNsaW0sIHRydWUsIElkbGU6OkNsb2NrLCBmYWxzZSwgdHJ1ZSksIFNpemVDbGFzczo6U2xpbSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIG1heGltaXplZF9nb2VzX3NsaW1fdW5sZXNzX2RvZGdlX29mZigpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShwcmVzZW5jZShmYWxzZSwgdHJ1ZSwgJmNmZyh0cnVlLCBEb2RnZTo6U2xpbSkpLCBQcmVzZW5jZTo6U2xpbSk7DQogICAgICAgIGFzc2VydF9lcSEocHJlc2VuY2UoZmFsc2UsIHRydWUsICZjZmcodHJ1ZSwgRG9kZ2U6Ok9mZikpLCBQcmVzZW5jZTo6Tm9ybWFsKTsNCiAgICAgICAgYXNzZXJ0X2VxIShwcmVzZW5jZShmYWxzZSwgZmFsc2UsICZjZmcodHJ1ZSwgRG9kZ2U6OlNsaW0pKSwgUHJlc2VuY2U6Ok5vcm1hbCk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGR3ZWxsX2ZpcmVzX29uY2VfYWZ0ZXJfZGVsYXlfYW5kX3Jlc2V0c19vbl9sZWF2ZSgpIHsNCiAgICAgICAgbGV0IG11dCBkID0gSG92ZXJEd2VsbDo6ZGVmYXVsdCgpOw0KICAgICAgICBhc3NlcnQhKCFkLnVwZGF0ZSh0cnVlLCAxMDAwLCAyNTApKTsNCiAgICAgICAgYXNzZXJ0ISghZC51cGRhdGUodHJ1ZSwgMTIwMCwgMjUwKSk7DQogICAgICAgIGFzc2VydCEoZC51cGRhdGUodHJ1ZSwgMTI1MCwgMjUwKSk7DQogICAgICAgIGFzc2VydCEoIWQudXBkYXRlKHRydWUsIDE0MDAsIDI1MCksICJmaXJlcyBvbmNlIHBlciBzdGF5Iik7DQogICAgICAgIGFzc2VydCEoIWQudXBkYXRlKGZhbHNlLCAxNTAwLCAyNTApKTsNCiAgICAgICAgYXNzZXJ0ISghZC51cGRhdGUodHJ1ZSwgMTYwMCwgMjUwKSk7DQogICAgICAgIGFzc2VydCEoZC51cGRhdGUodHJ1ZSwgMTg1MCwgMjUwKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGJsb2NrZWRfZHdlbGxfbmVlZHNfYV9sZWF2ZV9iZWZvcmVfZmlyaW5nX2FnYWluKCkgew0KICAgICAgICBsZXQgbXV0IGQgPSBIb3ZlckR3ZWxsOjpkZWZhdWx0KCk7DQogICAgICAgIGQuYmxvY2tfdW50aWxfbGVhdmUoKTsNCiAgICAgICAgYXNzZXJ0ISghZC51cGRhdGUodHJ1ZSwgMCwgMCkpOw0KICAgICAgICBhc3NlcnQhKCFkLnVwZGF0ZSh0cnVlLCAxMDAwLCAyNTApLCAic3RpbGwgYmxvY2tlZCB3aGlsZSB0aGUgcG9pbnRlciBuZXZlciBsZWZ0Iik7DQogICAgICAgIGFzc2VydCEoIWQudXBkYXRlKGZhbHNlLCAxMTAwLCAyNTApKTsNCiAgICAgICAgYXNzZXJ0ISghZC51cGRhdGUodHJ1ZSwgMTIwMCwgMjUwKSk7DQogICAgICAgIGFzc2VydCEoZC51cGRhdGUodHJ1ZSwgMTQ1MCwgMjUwKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGhvdmVyX3pvbmVfcmVhY2hlc190aGVfbW9uaXRvcl90b3AoKSB7DQogICAgICAgIGxldCB3ID0gUmVjdEkgeyBsZWZ0OiA2MDAsIHRvcDogMTAsIHJpZ2h0OiAxMzAwLCBib3R0b206IDMzNSB9Ow0KICAgICAgICBsZXQgeiA9IGhvdmVyX3pvbmUodywgMCk7DQogICAgICAgIGFzc2VydF9lcSEoeiwgUmVjdEkgeyBsZWZ0OiA2MDAsIHRvcDogMCwgcmlnaHQ6IDEzMDAsIGJvdHRvbTogMzM1IH0pOw0KICAgICAgICBhc3NlcnQhKHouY29udGFpbnMoOTAwLCAzKSwgInBvaW50ZXIgb24gdGhlIHNsaW0gbGluZSBjb3VudHMgYXMgaW5zaWRlIHRoZSBvcGVuIGlzbGFuZCIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB6ZXJvX2RlbGF5X2ZpcmVzX2ltbWVkaWF0ZWx5KCkgew0KICAgICAgICBsZXQgbXV0IGQgPSBIb3ZlckR3ZWxsOjpkZWZhdWx0KCk7DQogICAgICAgIGFzc2VydCEoZC51cGRhdGUodHJ1ZSwgNSwgMCkpOw0KICAgIH0NCn0NCg==
+//! Whether the island should be hidden, slim or normal, and hover dwell.
+//! Pure logic; the Win32 side lives in `app.rs`.
+
+use crate::config::{Dodge, Idle, IslandCfg};
+use crate::layout::{RectI, SizeClass};
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Presence {
+    /// Not shown at all (fullscreen app, with `hide_in_fullscreen`).
+    Hidden,
+    /// A thin line at the top edge (a maximized window is under the island).
+    Slim,
+    Normal,
+}
+
+/// Decides how the island shows given what is on its monitor.
+pub fn presence(fullscreen: bool, maximized: bool, cfg: &IslandCfg) -> Presence {
+    if fullscreen && cfg.hide_in_fullscreen {
+        return Presence::Hidden;
+    }
+    if (fullscreen || maximized) && cfg.dodge == Dodge::Slim {
+        return Presence::Slim;
+    }
+    Presence::Normal
+}
+
+/// The size the island takes while closed; `live` is whether something
+/// (music) is going on, and `music_line` keeps the thin line through it.
+pub fn rest_size(presence: Presence, live: bool, idle: Idle, music_line: bool, music_title: bool) -> SizeClass {
+    match (presence, live, idle) {
+        (Presence::Slim, _, _) | (_, false, Idle::Line | Idle::Hidden) => SizeClass::Slim,
+        (_, true, _) if music_line => SizeClass::Slim,
+        (_, true, _) if music_title => SizeClass::Music,
+        (_, false, Idle::Clock) => SizeClass::Idle,
+        _ => SizeClass::Collapsed,
+    }
+}
+
+/// Whether the island in `size` is not drawn at all: nothing is going on
+/// (`live`) and that should show nothing. Its window stays where the thin
+/// line is, so pointing there opens it.
+pub fn unseen(size: SizeClass, live: bool, idle: Idle) -> bool {
+    size == SizeClass::Slim && !live && idle == Idle::Hidden
+}
+
+/// Tracks how long the pointer has rested on the closed island.
+#[derive(Default)]
+pub struct HoverDwell {
+    since: Option<u64>,
+    fired: bool,
+    /// Set after the island closes: the pointer must leave before it can
+    /// open again (otherwise a pointer resting on the closed island would
+    /// reopen it straight away, over and over).
+    blocked: bool,
+}
+
+impl HoverDwell {
+    /// Feed the pointer state at `now_ms`; returns true once per stay, when
+    /// the pointer has been inside for at least `delay_ms`.
+    pub fn update(&mut self, inside: bool, now_ms: u64, delay_ms: u32) -> bool {
+        if !inside {
+            *self = Self::default();
+            return false;
+        }
+        if self.blocked {
+            return false;
+        }
+        let since = *self.since.get_or_insert(now_ms);
+        if !self.fired && now_ms - since >= delay_ms as u64 {
+            self.fired = true;
+            return true;
+        }
+        false
+    }
+
+    pub fn block_until_leave(&mut self) {
+        self.blocked = true;
+    }
+}
+
+/// The area that counts as "on the island" while it is open: its window
+/// plus the strip above it up to the monitor's top edge (where the slim line
+/// and the screen edge are), so resting there doesn't close it.
+pub fn hover_zone(window: RectI, monitor_top: i32) -> RectI {
+    RectI { top: monitor_top.min(window.top), ..window }
+}
+
+/// The area that counts as "on" the closed island. At the screen's top edge
+/// that is the island: the edge stops the pointer on it. Below a bar
+/// (`area_top` lower than `monitor_top`) nothing stops it there, and the slim
+/// line is a few px tall, so the strip runs from the bar's edge (`clear` px
+/// up) to at least `catch` px below the island's top.
+pub fn catch_zone(island: RectI, area_top: i32, monitor_top: i32, clear: i32, catch: i32) -> RectI {
+    if area_top <= monitor_top {
+        return island;
+    }
+    RectI { top: area_top - clear, bottom: island.bottom.max(area_top + catch), ..island }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn below_a_bar_the_closed_island_catches_the_pointer_in_a_taller_strip() {
+        let line = RectI { left: 900, top: 53, right: 1020, bottom: 57 };
+        // At the screen's top edge the edge stops the pointer: the island as it is.
+        assert_eq!(catch_zone(line, 0, 0, 5, 35), line);
+        // Below a bar: from the bar's edge down to `catch` below it.
+        assert_eq!(catch_zone(line, 53, 0, 5, 35), RectI { top: 48, bottom: 88, ..line });
+        // An island taller than that keeps its own height.
+        let tall = RectI { bottom: 120, ..line };
+        assert_eq!(catch_zone(tall, 53, 0, 5, 35), RectI { top: 48, ..tall });
+    }
+
+    fn cfg(hide: bool, dodge: Dodge) -> IslandCfg {
+        IslandCfg { hide_in_fullscreen: hide, dodge, ..IslandCfg::default() }
+    }
+
+    #[test]
+    fn fullscreen_hides_when_enabled() {
+        assert_eq!(presence(true, false, &cfg(true, Dodge::Slim)), Presence::Hidden);
+    }
+
+    #[test]
+    fn fullscreen_without_hide_falls_back_to_dodge() {
+        assert_eq!(presence(true, false, &cfg(false, Dodge::Slim)), Presence::Slim);
+        assert_eq!(presence(true, false, &cfg(false, Dodge::Off)), Presence::Normal);
+    }
+
+    #[test]
+    fn with_nothing_going_on_the_empty_pill_goes() {
+        assert_eq!(rest_size(Presence::Normal, false, Idle::Clock, false, false), SizeClass::Idle);
+        assert_eq!(rest_size(Presence::Normal, false, Idle::Line, false, false), SizeClass::Slim);
+        assert_eq!(rest_size(Presence::Normal, false, Idle::Pill, false, false), SizeClass::Collapsed);
+        assert_eq!(rest_size(Presence::Normal, true, Idle::Line, false, false), SizeClass::Collapsed);
+        assert_eq!(rest_size(Presence::Slim, true, Idle::Clock, false, false), SizeClass::Slim);
+    }
+
+    #[test]
+    fn hidden_leaves_nothing_on_the_screen_while_nothing_plays() {
+        let seen = |presence, live, music_line| !unseen(rest_size(presence, live, Idle::Hidden, music_line, false), live, Idle::Hidden);
+        assert!(!seen(Presence::Normal, false, false));
+        assert!(!seen(Presence::Slim, false, false), "over a maximised window too");
+        // With music on it shows as its other settings say: the pill, or the line.
+        assert!(seen(Presence::Normal, true, false));
+        assert!(seen(Presence::Slim, true, false), "the thin line over a maximised window");
+        assert!(seen(Presence::Normal, true, true), "the thin line while music plays");
+        // Open and popups are always drawn, and the plain thin line too.
+        assert!(!unseen(SizeClass::Expanded, false, Idle::Hidden) && !unseen(SizeClass::Popup, false, Idle::Hidden));
+        assert!(!unseen(SizeClass::Slim, false, Idle::Line));
+    }
+
+    #[test]
+    fn music_can_keep_the_thin_line() {
+        assert_eq!(rest_size(Presence::Normal, true, Idle::Line, true, false), SizeClass::Slim);
+        assert_eq!(rest_size(Presence::Normal, true, Idle::Clock, true, false), SizeClass::Slim);
+        // Without music the idle choice still decides.
+        assert_eq!(rest_size(Presence::Normal, false, Idle::Clock, true, false), SizeClass::Idle);
+        assert_eq!(rest_size(Presence::Normal, true, Idle::Line, false, false), SizeClass::Collapsed);
+    }
+
+    #[test]
+    fn music_can_show_its_title_on_a_wider_closed_island() {
+        assert_eq!(rest_size(Presence::Normal, true, Idle::Clock, false, true), SizeClass::Music);
+        assert_eq!(rest_size(Presence::Normal, true, Idle::Pill, false, true), SizeClass::Music);
+        // The thin line, asked for, still wins; and without music nothing changes.
+        assert_eq!(rest_size(Presence::Normal, true, Idle::Clock, true, true), SizeClass::Slim);
+        assert_eq!(rest_size(Presence::Normal, false, Idle::Pill, false, true), SizeClass::Collapsed);
+        assert_eq!(rest_size(Presence::Slim, true, Idle::Clock, false, true), SizeClass::Slim);
+    }
+
+    #[test]
+    fn maximized_goes_slim_unless_dodge_off() {
+        assert_eq!(presence(false, true, &cfg(true, Dodge::Slim)), Presence::Slim);
+        assert_eq!(presence(false, true, &cfg(true, Dodge::Off)), Presence::Normal);
+        assert_eq!(presence(false, false, &cfg(true, Dodge::Slim)), Presence::Normal);
+    }
+
+    #[test]
+    fn dwell_fires_once_after_delay_and_resets_on_leave() {
+        let mut d = HoverDwell::default();
+        assert!(!d.update(true, 1000, 250));
+        assert!(!d.update(true, 1200, 250));
+        assert!(d.update(true, 1250, 250));
+        assert!(!d.update(true, 1400, 250), "fires once per stay");
+        assert!(!d.update(false, 1500, 250));
+        assert!(!d.update(true, 1600, 250));
+        assert!(d.update(true, 1850, 250));
+    }
+
+    #[test]
+    fn blocked_dwell_needs_a_leave_before_firing_again() {
+        let mut d = HoverDwell::default();
+        d.block_until_leave();
+        assert!(!d.update(true, 0, 0));
+        assert!(!d.update(true, 1000, 250), "still blocked while the pointer never left");
+        assert!(!d.update(false, 1100, 250));
+        assert!(!d.update(true, 1200, 250));
+        assert!(d.update(true, 1450, 250));
+    }
+
+    #[test]
+    fn hover_zone_reaches_the_monitor_top() {
+        let w = RectI { left: 600, top: 10, right: 1300, bottom: 335 };
+        let z = hover_zone(w, 0);
+        assert_eq!(z, RectI { left: 600, top: 0, right: 1300, bottom: 335 });
+        assert!(z.contains(900, 3), "pointer on the slim line counts as inside the open island");
+    }
+
+    #[test]
+    fn zero_delay_fires_immediately() {
+        let mut d = HoverDwell::default();
+        assert!(d.update(true, 5, 0));
+    }
+}

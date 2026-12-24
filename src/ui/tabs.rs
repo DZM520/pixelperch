@@ -1,1 +1,282 @@
-Ly8hIFRoZSByb3cgb2YgcGFuZWwgdGFicyBhdCB0aGUgdG9wIG9mIHRoZSBleHBhbmRlZCBpc2xhbmQuDQoNCnVzZSBjcmF0ZTo6aTE4bjo6dHI7DQp1c2UgY3JhdGU6OmxheW91dDo6UmVjdEY7DQp1c2UgY3JhdGU6OnBhbmVsczo6UGFuZWxJZDsNCnVzZSBjcmF0ZTo6dWk6OmhpdDo6e0FjdGlvbiwgSGl0UmVnaW9ufTsNCnVzZSBjcmF0ZTo6Y29uZmlnOjpSZ2JhOw0KdXNlIGNyYXRlOjp1aTo6cGFpbnRlcjo6e0FsaWduLCBQYWludGVyLCBUZXh0U3R5bGV9Ow0KDQpwdWIgY29uc3QgVEFCX1JPV19IRUlHSFQ6IGYzMiA9IDQwLjA7DQpjb25zdCBUQUJfU0laRTogZjMyID0gMzIuMDsNCi8vLyBUaGUgcm9vbSBiZXR3ZWVuIGEgdGFiJ3MgY29udGVudCBhbmQgdGhlIGlzbGFuZCdzIHNpZGVzIGFuZCBib3R0b20uDQpjb25zdCBQQU5FTF9JTlNFVDogZjMyID0gMTYuMDsNCmNvbnN0IFRBQl9HQVA6IGYzMiA9IDQuMDsNCi8vLyBUaGUgY29ybmVycyBvZiB0aGUgbGlnaHQgYXJvdW5kIGEgdGFiJ3MgaWNvbi4NCmNvbnN0IFRBQl9MSUdIVF9SOiBmMzIgPSA5LjA7DQoNCi8vLyBLZXB0IGZyZWUgb24gYm90aCBzaWRlcyBvZiB0aGUgdGFiczogYW4gYXJyb3cgdG8gdXBkYXRlIHdpdGggZml0cyB0aGVyZS4NCmNvbnN0IFNJREU6IGYzMiA9IDQ0LjA7DQoNCmNvbnN0IFVQREFURV9XOiBmMzIgPSA2NC4wOw0KY29uc3QgQVJST1dfVzogZjMyID0gMjQuMDsNCmNvbnN0IFJFU0VUX1NJWkU6IGYzMiA9IDI0LjA7DQpjb25zdCBJTks6IFJnYmEgPSBSZ2JhKDB4MTAsIDB4MTAsIDB4MTIsIDB4RkYpOw0KDQovLy8gV2hlcmUgYHRhYnNgIHRhYnMgZ286IHRoZSBmaXJzdCBvbmUncyBsZWZ0IGVkZ2UsIGFuZCBob3cgZmFyIGl0IGlzIGZyb20NCi8vLyBvbmUgdG8gdGhlIG5leHQuIE1hbnkgbW92ZSBjbG9zZXIgdG9nZXRoZXIuDQpmbiByb3coZnVsbDogUmVjdEYsIHRhYnM6IHVzaXplKSAtPiAoZjMyLCBmMzIpIHsNCiAgICBsZXQgbiA9IHRhYnMubWF4KDEpIGFzIGYzMjsNCiAgICBsZXQgc3RlcCA9ICgoZnVsbC53IC0gMi4wICogU0lERSkgLyBuKS5taW4oVEFCX1NJWkUgKyBUQUJfR0FQKTsNCiAgICAoZnVsbC54ICsgKGZ1bGwudyAtIG4gKiBzdGVwKSAvIDIuMCwgc3RlcCkNCn0NCg0KLy8vIFRoZSB1cGRhdGUgYnV0dG9uJ3MgcGxhY2UgcmlnaHQgb2YgYHRhYnNgIHRhYnM6IGEgd29yZCwgb3Igb25seSBhbiBhcnJvdw0KLy8vIHdoZXJlIHRoZXJlIGlzIGxpdHRsZSByb29tLg0KZm4gdXBkYXRlX3BsYWNlKGZ1bGw6IFJlY3RGLCB0YWJzOiB1c2l6ZSwgd29yZF93OiBmMzIpIC0+IFJlY3RGIHsNCiAgICBsZXQgZnJlZSA9IHJvdyhmdWxsLCB0YWJzKS4wIC0gZnVsbC54IC0gMTQuMDsNCiAgICBsZXQgd2lkZSA9IHdvcmRfdy5tYXgoVVBEQVRFX1cpOw0KICAgIGxldCB3ID0gaWYgZnJlZSA+PSB3aWRlICsgNC4wIHsgd2lkZSB9IGVsc2UgeyBBUlJPV19XIH07DQogICAgUmVjdEYgeyB4OiBmdWxsLnggKyBmdWxsLncgLSAxNC4wIC0gdywgeTogZnVsbC55ICsgMTEuMCwgdywgaDogMjQuMCB9DQp9DQoNCi8vLyBUaGUgcmVzZXQgYnV0dG9uJ3MgcGxhY2UgaW4gdGhlIGZyZWUgbWFyZ2luIGxlZnQgb2YgdGhlIHRhYnMuDQpmbiByZXNldF9wbGFjZShmdWxsOiBSZWN0RikgLT4gUmVjdEYgew0KICAgIFJlY3RGIHsgeDogZnVsbC54ICsgMTQuMCwgeTogZnVsbC55ICsgMTEuMCwgdzogUkVTRVRfU0laRSwgaDogUkVTRVRfU0laRSB9DQp9DQoNCi8vLyBBIGNvdW50ZXItY2xvY2t3aXNlIGFycm93IHRoYXQgcHV0cyBhIG1vdmVkIGlzbGFuZCBiYWNrIGF0IHRoZSB0b3AgY2VudHJlLg0KcHViIGZuIGRyYXdfcmVzZXQocDogJm11dCBQYWludGVyLCBmdWxsOiBSZWN0RiwgYXRfaG9tZTogYm9vbCwgaGl0czogJm11dCBWZWM8SGl0UmVnaW9uPikgew0KICAgIGxldCB0aGVtZSA9IHAudGhlbWUuY2xvbmUoKTsNCiAgICBsZXQgciA9IHJlc2V0X3BsYWNlKGZ1bGwpOw0KICAgIGlmIGF0X2hvbWUgew0KICAgICAgICBwLmljb24oJ1x1e0U3QTd9JywgciwgMTIuNSwgdGhlbWUuc3VidGV4dCk7DQogICAgfSBlbHNlIHsNCiAgICAgICAgcC5yb3VuZF9yZWN0KHIsIHIuaCAvIDIuMCwgdGhlbWUudGludCk7DQogICAgICAgIHAuaWNvbignXHV7RTdBN30nLCByLCAxMi41LCB0aGVtZS50ZXh0KTsNCiAgICB9DQogICAgaGl0cy5wdXNoKEhpdFJlZ2lvbiB7IHJlY3Q6IHIsIGFjdGlvbjogQWN0aW9uOjpSZXNldElzbGFuZCwgZHJhZzogZmFsc2UgfSk7DQp9DQoNCi8vLyBBIG5ldyB2ZXJzaW9uIGNhbiBiZSBwdXQgaW4gcGxhY2UuDQpwdWIgZm4gZHJhd191cGRhdGUocDogJm11dCBQYWludGVyLCBmdWxsOiBSZWN0RiwgdGFiczogdXNpemUsIGhpdHM6ICZtdXQgVmVjPEhpdFJlZ2lvbj4pIHsNCiAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiAxMS41LCB3ZWlnaHQ6IDcwMCwgY29sb3I6IElOSywgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsNCiAgICBsZXQgd29yZCA9IHRyKCJVcGRhdGUiKTsNCiAgICBsZXQgciA9IHVwZGF0ZV9wbGFjZShmdWxsLCB0YWJzLCBwLnRleHRfd2lkdGgod29yZCwgJnN0KS5jZWlsKCkgKyAyMC4wKTsNCiAgICBsZXQgYWNjZW50ID0gcC50aGVtZS5hY2NlbnQ7DQogICAgcC5yb3VuZF9yZWN0KHIsIHIuaCAvIDIuMCwgYWNjZW50KTsNCiAgICBpZiByLncgPCBVUERBVEVfVyB7DQogICAgICAgIHAuaWNvbignXHV7RTg5Nn0nLCByLCAxMS4wLCBJTkspOw0KICAgIH0gZWxzZSB7DQogICAgICAgIHAudGV4dCh3b3JkLCByLCAmc3QpOw0KICAgIH0NCiAgICBoaXRzLnB1c2goSGl0UmVnaW9uIHsgcmVjdDogciwgYWN0aW9uOiBBY3Rpb246OlVwZGF0ZSwgZHJhZzogZmFsc2UgfSk7DQp9DQoNCmNvbnN0IFNMSURFX01TOiB1NjQgPSAxODA7DQoNCi8vLyBQb3NpdGlvbiBpbiB0YWIgc2xvdHMsIHNvIHRoZSBtYXJrZXIgZm9sbG93cyB0aGUgcm93IGF0IGFueSB3aWR0aC4NCiNbZGVyaXZlKENsb25lLCBDb3B5LCBEZWJ1ZywgUGFydGlhbEVxKV0NCnB1YiBzdHJ1Y3QgTWFya2VyIHsNCiAgICBzbG90OiBmMzIsDQogICAgc3RyZXRjaDogZjMyLA0KfQ0KDQppbXBsIE1hcmtlciB7DQogICAgZm4gcmVzdGluZyhpbmRleDogdXNpemUpIC0+IFNlbGYgew0KICAgICAgICBTZWxmIHsgc2xvdDogaW5kZXggYXMgZjMyLCBzdHJldGNoOiAwLjAgfQ0KICAgIH0NCn0NCg0KI1tkZXJpdmUoRGVmYXVsdCldDQpwdWIgc3RydWN0IFRhYlNsaWRlIHsNCiAgICBzbGlkZTogT3B0aW9uPChNYXJrZXIsIHVzaXplLCB1NjQpPiwNCiAgICAvLy8gSG9sZHMgdGhlIDEgbXMgdGltZXIgcmVzb2x1dGlvbiB3aGlsZSB0aGUgbWFya2VyIG1vdmVzLg0KICAgIGhpOiBPcHRpb248Y3JhdGU6OnRpbWVyX3Jlczo6U2NvcGU+LA0KfQ0KDQppbXBsIFRhYlNsaWRlIHsNCiAgICBwdWIgZm4gc3RhcnQoJm11dCBzZWxmLCBvbGQ6IHVzaXplLCBuZXc6IHVzaXplLCBub3c6IHU2NCkgew0KICAgICAgICAvLyBBIHNlY29uZCB3aGVlbCBzdGVwIGNhbiBhcnJpdmUgYmVmb3JlIHRoZSBmaXJzdCBvbmUgZmluaXNoZXMuDQogICAgICAgIGxldCBmcm9tID0gc2VsZi5mcmFtZShub3cpLnVud3JhcF9vcl9lbHNlKHx8IE1hcmtlcjo6cmVzdGluZyhvbGQpKTsNCiAgICAgICAgaWYgc2VsZi5oaS5pc19ub25lKCkgew0KICAgICAgICAgICAgc2VsZi5oaSA9IFNvbWUoY3JhdGU6OnRpbWVyX3Jlczo6U2NvcGU6Om5ldygpKTsNCiAgICAgICAgfQ0KICAgICAgICBzZWxmLnNsaWRlID0gU29tZSgoZnJvbSwgbmV3LCBub3cpKTsNCiAgICB9DQoNCiAgICBwdWIgZm4gZnJhbWUoJm11dCBzZWxmLCBub3c6IHU2NCkgLT4gT3B0aW9uPE1hcmtlcj4gew0KICAgICAgICBsZXQgKGZyb20sIHRvLCBzdGFydCkgPSBzZWxmLnNsaWRlPzsNCiAgICAgICAgbGV0IGVsYXBzZWQgPSBub3cuc2F0dXJhdGluZ19zdWIoc3RhcnQpOw0KICAgICAgICBpZiBlbGFwc2VkID49IFNMSURFX01TIHsNCiAgICAgICAgICAgIHNlbGYuc2xpZGUgPSBOb25lOw0KICAgICAgICAgICAgc2VsZi5oaSA9IE5vbmU7DQogICAgICAgICAgICByZXR1cm4gTm9uZTsNCiAgICAgICAgfQ0KICAgICAgICBsZXQgdCA9IGVsYXBzZWQgYXMgZjMyIC8gU0xJREVfTVMgYXMgZjMyOw0KICAgICAgICBsZXQgZWFzZSA9IHQgKiB0ICogKDMuMCAtIDIuMCAqIHQpOw0KICAgICAgICBsZXQgc2xvdCA9IGZyb20uc2xvdCArICh0byBhcyBmMzIgLSBmcm9tLnNsb3QpICogZWFzZTsNCiAgICAgICAgbGV0IHN0cmV0Y2ggPSAoNC4wICogdCAqICgxLjAgLSB0KSkubWF4KGZyb20uc3RyZXRjaCAqICgxLjAgLSBlYXNlKSk7DQogICAgICAgIFNvbWUoTWFya2VyIHsgc2xvdCwgc3RyZXRjaCB9KQ0KICAgIH0NCg0KICAgIHB1YiBmbiBydW5uaW5nKCZzZWxmKSAtPiBib29sIHsNCiAgICAgICAgc2VsZi5zbGlkZS5pc19zb21lKCkNCiAgICB9DQp9DQoNCi8vLyBEcmF3cyB0YWIgaWNvbnMgY2VudHJlZCBpbiB0aGUgdG9wIHJvdyAodGhlIGFjdGl2ZSBvbmUgYnJpZ2h0IHdpdGggYSBkb3QNCi8vLyB1bmRlciBpdCkgYW5kIHJldHVybnMgdGhlIHJlbWFpbmluZyBhcmVhLg0KcHViIGZuIGRyYXdfdGFicyhwOiAmbXV0IFBhaW50ZXIsIGZ1bGw6IFJlY3RGLCBvcmRlcjogJltQYW5lbElkXSwgYWN0aXZlOiBQYW5lbElkLCBtYXJrZXI6IE9wdGlvbjxNYXJrZXI+LCBoaXRzOiAmbXV0IFZlYzxIaXRSZWdpb24+KSAtPiBSZWN0RiB7DQogICAgbGV0IChtdXQgeCwgc3RlcCkgPSByb3coZnVsbCwgb3JkZXIubGVuKCkpOw0KICAgIGxldCB5ID0gZnVsbC55ICsgKFRBQl9ST1dfSEVJR0hUIC0gVEFCX1NJWkUpIC8gMi4wICsgNC4wOw0KICAgIGxldCB0aGVtZSA9IHAudGhlbWUuY2xvbmUoKTsNCiAgICBsZXQgbGVmdCA9IHg7DQogICAgZm9yIChpbmRleCwgJmlkKSBpbiBvcmRlci5pdGVyKCkuZW51bWVyYXRlKCkgew0KICAgICAgICBsZXQgciA9IFJlY3RGIHsgeCwgeSwgdzogc3RlcCwgaDogVEFCX1NJWkUgfTsNCiAgICAgICAgbGV0IHNlbGVjdGVkID0gaWQgPT0gYWN0aXZlOw0KICAgICAgICBsZXQgY29sb3IgPSBpZiBzZWxlY3RlZCB7IHRoZW1lLnRleHQgfSBlbHNlIHsgdGhlbWUuc3VidGV4dCB9Ow0KICAgICAgICAvLyBUaGUgZG90J3Mgcm9vbSBpcyBiZWxvdyB0aGUgaWNvbiwgc28gdGhlIGljb24ncyBtaWRkbGUgaXMgbm90IHRoZSBjZWxsJ3MuDQogICAgICAgIGxldCBpY29uID0gUmVjdEYgeyBoOiBUQUJfU0laRSAtIDYuMCwgLi5yIH07DQogICAgICAgIHAuaWNvbihpZC5nbHlwaCgpLCBpY29uLCAxNS4wLCBjb2xvcik7DQogICAgICAgIHAubGlnaHRfYXMoUmVjdEYgeyB4OiBpY29uLnggKyAxLjAsIHc6IGljb24udyAtIDIuMCwgLi5pY29uIH0sIFRBQl9MSUdIVF9SKTsNCiAgICAgICAgaWYgc2VsZWN0ZWQgew0KICAgICAgICAgICAgbGV0IGRvdCA9IG1hcmtlci51bndyYXBfb3JfZWxzZSh8fCBNYXJrZXI6OnJlc3RpbmcoaW5kZXgpKTsNCiAgICAgICAgICAgIGxldCBjZW50ZXIgPSBsZWZ0ICsgKGRvdC5zbG90ICsgMC41KSAqIHN0ZXA7DQogICAgICAgICAgICBsZXQgdyA9IDQuMCArIDEwLjAgKiBkb3Quc3RyZXRjaDsNCiAgICAgICAgICAgIGxldCByZWN0ID0gUmVjdEYgeyB4OiBjZW50ZXIgLSB3IC8gMi4wLCB5OiByLnkgKyBUQUJfU0laRSAtIDYuMCwgdywgaDogNC4wIH07DQogICAgICAgICAgICBwLnJvdW5kX3JlY3QocmVjdCwgMS4wICsgZG90LnN0cmV0Y2gsIHRoZW1lLnRleHQpOw0KICAgICAgICB9DQogICAgICAgIGhpdHMucHVzaChIaXRSZWdpb24geyByZWN0OiByLCBhY3Rpb246IEFjdGlvbjo6U2VsZWN0VGFiKGlkKSwgZHJhZzogZmFsc2UgfSk7DQogICAgICAgIHggKz0gc3RlcDsNCiAgICB9DQogICAgLy8gVGhlIHNhbWUgcm9vbSBhdCB0aGUgc2lkZXMgYW5kIGJlbG93ICgjMjIpLg0KICAgIFJlY3RGIHsgeDogZnVsbC54ICsgUEFORUxfSU5TRVQsIHk6IGZ1bGwueSArIFRBQl9ST1dfSEVJR0hUICsgNi4wLCB3OiBmdWxsLncgLSAyLjAgKiBQQU5FTF9JTlNFVCwgaDogZnVsbC5oIC0gVEFCX1JPV19IRUlHSFQgLSA2LjAgLSBQQU5FTF9JTlNFVCB9DQp9DQoNCi8vLyBPbmUgd2hlZWwgbm90Y2ggKFdpbmRvd3MnIFdIRUVMX0RFTFRBKS4NCmNvbnN0IE5PVENIOiBpMzIgPSAxMjA7DQoNCi8vLyBUdXJucyB3aGVlbCBhbmQgdG91Y2hwYWQgc3RlcHMgaW50byB0YWIgbW92ZXM6IG9uZSB0YWIgcGVyIG5vdGNoLCBzbyBhDQovLy8gc3dpcGUgZ29lcyBhcyBmYXIgYXMgdGhlIGZpbmdlcnMgZG8uDQojW2Rlcml2ZShEZWZhdWx0KV0NCnB1YiBzdHJ1Y3QgVGFiV2hlZWwgew0KICAgIGFjYzogaTMyLA0KfQ0KDQppbXBsIFRhYldoZWVsIHsNCiAgICAvLy8gQWRkcyBgZGVsdGFgIChwb3NpdGl2ZTogdG93YXJkcyB0aGUgbmV4dCB0YWIpOyByZXR1cm5zIGhvdyBtYW55IHRhYnMNCiAgICAvLy8gdG8gbW92ZS4NCiAgICBwdWIgZm4gdHVybigmbXV0IHNlbGYsIGRlbHRhOiBpMzIpIC0+IGkzMiB7DQogICAgICAgIC8vIFR1cm5pbmcgYmFjayBkcm9wcyB3aGF0IHdhcyBsZWZ0IG9mIHRoZSBvdGhlciB3YXkuDQogICAgICAgIGlmIGRlbHRhLnNpZ251bSgpID09IC1zZWxmLmFjYy5zaWdudW0oKSB7DQogICAgICAgICAgICBzZWxmLmFjYyA9IDA7DQogICAgICAgIH0NCiAgICAgICAgc2VsZi5hY2MgKz0gZGVsdGE7DQogICAgICAgIGxldCBzdGVwcyA9IHNlbGYuYWNjIC8gTk9UQ0g7DQogICAgICAgIHNlbGYuYWNjIC09IHN0ZXBzICogTk9UQ0g7DQogICAgICAgIHN0ZXBzDQogICAgfQ0KfQ0KDQovLy8gVGhlIHRhYiBgc3RlcGAgYXdheSBmcm9tIGBhY3RpdmVgIGFtb25nIGBjb3VudGAsIHN0b3BwaW5nIGF0IHRoZSBlbmRzLg0KcHViIGZuIHN0ZXBfdGFiKGFjdGl2ZTogdXNpemUsIGNvdW50OiB1c2l6ZSwgc3RlcDogaTMyKSAtPiB1c2l6ZSB7DQogICAgKGFjdGl2ZSBhcyBpNjQgKyBzdGVwIGFzIGk2NCkuY2xhbXAoMCwgY291bnQuc2F0dXJhdGluZ19zdWIoMSkgYXMgaTY0KSBhcyB1c2l6ZQ0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHRoZV9tYXJrZXJfc3RyZXRjaGVzX3RoZW5fcmV0dXJuc190b19yZXN0KCkgew0KICAgICAgICBsZXQgbXV0IHNsaWRlID0gVGFiU2xpZGU6OmRlZmF1bHQoKTsNCiAgICAgICAgc2xpZGUuc3RhcnQoMSwgNSwgMTAwKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzbGlkZS5mcmFtZSgxMDApLCBTb21lKE1hcmtlcjo6cmVzdGluZygxKSkpOw0KICAgICAgICBhc3NlcnRfZXEhKHNsaWRlLmZyYW1lKDEwMCArIFNMSURFX01TIC8gMiksIFNvbWUoTWFya2VyIHsgc2xvdDogMy4wLCBzdHJldGNoOiAxLjAgfSkpOw0KICAgICAgICBhc3NlcnRfZXEhKHNsaWRlLmZyYW1lKDEwMCArIFNMSURFX01TKSwgTm9uZSk7DQogICAgICAgIGFzc2VydCEoIXNsaWRlLnJ1bm5pbmcoKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfcXVpY2tfcmV2ZXJzYWxfc3RhcnRzX3doZXJlX3RoZV9tYXJrZXJfaXMoKSB7DQogICAgICAgIGxldCBtdXQgc2xpZGUgPSBUYWJTbGlkZTo6ZGVmYXVsdCgpOw0KICAgICAgICBzbGlkZS5zdGFydCgwLCA0LCAwKTsNCiAgICAgICAgbGV0IG5vdyA9IFNMSURFX01TIC8gMjsNCiAgICAgICAgbGV0IGJlZm9yZSA9IHNsaWRlLmZyYW1lKG5vdyk7DQogICAgICAgIHNsaWRlLnN0YXJ0KDQsIDAsIG5vdyk7DQogICAgICAgIGFzc2VydF9lcSEoc2xpZGUuZnJhbWUobm93KSwgYmVmb3JlKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzbGlkZS5mcmFtZShub3cgKyBTTElERV9NUyAvIDIpLnVud3JhcCgpLnNsb3QsIDEuMCk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHRoZV9yZXNldF9idXR0b25fc3RheXNfY2xlYXJfb2ZfdGhlX3RhYnMoKSB7DQogICAgICAgIGxldCBmdWxsID0gfHd8IFJlY3RGIHsgeDogMC4wLCB5OiAwLjAsIHcsIGg6IDI2MC4wIH07DQogICAgICAgIGZvciAodywgbikgaW4gWyg1NjAuMCwgMTQpLCAoNTIwLjAsIDE0KSwgKDUyMC4wLCA2KSwgKDUyMC4wLCAxKV0gew0KICAgICAgICAgICAgbGV0IHIgPSByZXNldF9wbGFjZShmdWxsKHcpKTsNCiAgICAgICAgICAgIGxldCAoeCwgXykgPSByb3coZnVsbCh3KSwgbik7DQogICAgICAgICAgICBhc3NlcnQhKHIueCA+PSAxNC4wICYmIHIueCArIHIudyA8PSB4LCAie3d9IHtufTogcmVzZXQgZW5kcyBhdCB7fSwgdGFicyBzdGFydCBhdCB7eH0iLCByLnggKyByLncpOw0KICAgICAgICAgICAgYXNzZXJ0IShyLnkgPj0gMC4wICYmIHIueSArIHIuaCA8PSBUQUJfUk9XX0hFSUdIVCk7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdGhlX3VwZGF0ZV9idXR0b25fc3RheXNfY2xlYXJfb2ZfdGhlX3RhYnMoKSB7DQogICAgICAgIGxldCBmdWxsID0gfHd8IFJlY3RGIHsgeDogMC4wLCB5OiAwLjAsIHcsIGg6IDI2MC4wIH07DQogICAgICAgIGZvciAodywgbikgaW4gWyg1NjAuMCwgMTQpLCAoNTIwLjAsIDE0KSwgKDgwMC4wLCAxNCksICg1MjAuMCwgNiksICg1MjAuMCwgMSldIHsNCiAgICAgICAgICAgIGxldCAoeCwgc3RlcCkgPSByb3coZnVsbCh3KSwgbik7DQogICAgICAgICAgICBsZXQgciA9IHVwZGF0ZV9wbGFjZShmdWxsKHcpLCBuLCBVUERBVEVfVyk7DQogICAgICAgICAgICBhc3NlcnQhKHIueCA+PSB4ICsgbiBhcyBmMzIgKiBzdGVwICYmIHIueCArIHIudyA8PSB3LCAie3d9IHtufSIpOw0KICAgICAgICB9DQogICAgICAgIGFzc2VydF9lcSEodXBkYXRlX3BsYWNlKGZ1bGwoNTYwLjApLCA2LCBVUERBVEVfVykudywgVVBEQVRFX1cpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBtYW55X3RhYnNfbW92ZV90b2dldGhlcl9hbmRfZmV3X2RvbnRfc3ByZWFkKCkgew0KICAgICAgICBsZXQgZnVsbCA9IFJlY3RGIHsgeDogMTAuMCwgeTogMC4wLCB3OiA1MjAuMCwgaDogMjYwLjAgfTsNCiAgICAgICAgbGV0ICh4LCBzdGVwKSA9IHJvdyhmdWxsLCAxNCk7DQogICAgICAgIGFzc2VydCEoc3RlcCA+IDI4LjAgJiYgc3RlcCA8IFRBQl9TSVpFICYmIHggPj0gMTAuMCArIFNJREUpOw0KICAgICAgICBhc3NlcnRfZXEhKHJvdyhmdWxsLCA0KS4xLCBUQUJfU0laRSArIFRBQl9HQVApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBvbmVfd2hlZWxfbm90Y2hfbW92ZXNfb25lX3RhYl9hbmRfc3RvcHNfYXRfdGhlX2VuZHMoKSB7DQogICAgICAgIGxldCBtdXQgdyA9IFRhYldoZWVsOjpkZWZhdWx0KCk7DQogICAgICAgIGFzc2VydF9lcSEody50dXJuKDEyMCksIDEpOw0KICAgICAgICBhc3NlcnRfZXEhKHN0ZXBfdGFiKDAsIDUsIDEpLCAxKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzdGVwX3RhYig0LCA1LCAxKSwgNCk7DQogICAgICAgIGFzc2VydF9lcSEoc3RlcF90YWIoMCwgNSwgLTEpLCAwKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzdGVwX3RhYigzLCA1LCAtMSksIDIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX3RvdWNocGFkX3N3aXBlX21vdmVzX2FzX2Zhcl9hc190aGVfZmluZ2Vyc19nbygpIHsNCiAgICAgICAgbGV0IG11dCB3ID0gVGFiV2hlZWw6OmRlZmF1bHQoKTsNCiAgICAgICAgLy8gNzUwIGluIHNtYWxsIHN0ZXBzOiBzaXggdGFicywgYXMgc2l4IHdoZWVsIG5vdGNoZXMgd291bGQuDQogICAgICAgIGxldCBtb3ZlZDogaTMyID0gKDAuLjMwKS5tYXAofF98IHcudHVybigtMjUpKS5zdW0oKTsNCiAgICAgICAgYXNzZXJ0X2VxIShtb3ZlZCwgLTYpOw0KICAgICAgICAvLyBUdXJuaW5nIGJhY2sgc3RhcnRzIGFmcmVzaCwgd2l0aG91dCB0aGUgcmVzdCBvZiB0aGUgbGFzdCBzd2lwZS4NCiAgICAgICAgbGV0IGJhY2s6IGkzMiA9ICgwLi4xMCkubWFwKHxffCB3LnR1cm4oMjUpKS5zdW0oKTsNCiAgICAgICAgYXNzZXJ0X2VxIShiYWNrLCAyKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYV9mYXN0X3doZWVsX3NwaW5fbW92ZXNfb25lX3RhYl9wZXJfbm90Y2goKSB7DQogICAgICAgIGxldCBtdXQgdyA9IFRhYldoZWVsOjpkZWZhdWx0KCk7DQogICAgICAgIGxldCBtb3ZlZDogaTMyID0gKDAuLjUpLm1hcCh8X3wgdy50dXJuKDEyMCkpLnN1bSgpOw0KICAgICAgICBhc3NlcnRfZXEhKG1vdmVkLCA1KTsNCiAgICAgICAgLy8gV2luZG93cyBtYXkgam9pbiBhIGZhc3Qgc3BpbidzIG5vdGNoZXMgaW50byBvbmUgbWVzc2FnZS4NCiAgICAgICAgYXNzZXJ0X2VxISh3LnR1cm4oMzYwKSwgMyk7DQogICAgICAgIGFzc2VydF9lcSEody50dXJuKC0xMjApLCAtMSk7DQogICAgICAgIC8vIEEgd2hlZWwgbm90Y2ggcmlnaHQgYWZ0ZXIgYSB0b3VjaHBhZCBzd2lwZSBzdGlsbCBjb3VudHMuDQogICAgICAgIGxldCBtdXQgdyA9IFRhYldoZWVsOjpkZWZhdWx0KCk7DQogICAgICAgIGxldCBfOiBpMzIgPSAoMC4uOCkubWFwKHxffCB3LnR1cm4oMjUpKS5zdW0oKTsNCiAgICAgICAgYXNzZXJ0X2VxISh3LnR1cm4oMTIwKSwgMSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfc21hbGxfbnVkZ2VfbW92ZXNfbm9fdGFiKCkgew0KICAgICAgICBsZXQgbXV0IHcgPSBUYWJXaGVlbDo6ZGVmYXVsdCgpOw0KICAgICAgICBhc3NlcnRfZXEhKHcudHVybig0MCkgKyB3LnR1cm4oNDApLCAwKTsNCiAgICB9DQp9DQo=
+//! The row of panel tabs at the top of the expanded island.
+
+use crate::i18n::tr;
+use crate::layout::RectF;
+use crate::panels::PanelId;
+use crate::ui::hit::{Action, HitRegion};
+use crate::config::Rgba;
+use crate::ui::painter::{Align, Painter, TextStyle};
+
+pub const TAB_ROW_HEIGHT: f32 = 40.0;
+const TAB_SIZE: f32 = 32.0;
+/// The room between a tab's content and the island's sides and bottom.
+const PANEL_INSET: f32 = 16.0;
+const TAB_GAP: f32 = 4.0;
+/// The corners of the light around a tab's icon.
+const TAB_LIGHT_R: f32 = 9.0;
+
+/// Kept free on both sides of the tabs: an arrow to update with fits there.
+const SIDE: f32 = 44.0;
+
+const UPDATE_W: f32 = 64.0;
+const ARROW_W: f32 = 24.0;
+const RESET_SIZE: f32 = 24.0;
+const INK: Rgba = Rgba(0x10, 0x10, 0x12, 0xFF);
+
+/// Where `tabs` tabs go: the first one's left edge, and how far it is from
+/// one to the next. Many move closer together.
+fn row(full: RectF, tabs: usize) -> (f32, f32) {
+    let n = tabs.max(1) as f32;
+    let step = ((full.w - 2.0 * SIDE) / n).min(TAB_SIZE + TAB_GAP);
+    (full.x + (full.w - n * step) / 2.0, step)
+}
+
+/// The update button's place right of `tabs` tabs: a word, or only an arrow
+/// where there is little room.
+fn update_place(full: RectF, tabs: usize, word_w: f32) -> RectF {
+    let free = row(full, tabs).0 - full.x - 14.0;
+    let wide = word_w.max(UPDATE_W);
+    let w = if free >= wide + 4.0 { wide } else { ARROW_W };
+    RectF { x: full.x + full.w - 14.0 - w, y: full.y + 11.0, w, h: 24.0 }
+}
+
+/// The reset button's place in the free margin left of the tabs.
+fn reset_place(full: RectF) -> RectF {
+    RectF { x: full.x + 14.0, y: full.y + 11.0, w: RESET_SIZE, h: RESET_SIZE }
+}
+
+/// A counter-clockwise arrow that puts a moved island back at the top centre.
+pub fn draw_reset(p: &mut Painter, full: RectF, at_home: bool, hits: &mut Vec<HitRegion>) {
+    let theme = p.theme.clone();
+    let r = reset_place(full);
+    if at_home {
+        p.icon('\u{E7A7}', r, 12.5, theme.subtext);
+    } else {
+        p.round_rect(r, r.h / 2.0, theme.tint);
+        p.icon('\u{E7A7}', r, 12.5, theme.text);
+    }
+    hits.push(HitRegion { rect: r, action: Action::ResetIsland, drag: false });
+}
+
+/// A new version can be put in place.
+pub fn draw_update(p: &mut Painter, full: RectF, tabs: usize, hits: &mut Vec<HitRegion>) {
+    let st = TextStyle { size: 11.5, weight: 700, color: INK, align: Align::Center, ..TextStyle::default() };
+    let word = tr("Update");
+    let r = update_place(full, tabs, p.text_width(word, &st).ceil() + 20.0);
+    let accent = p.theme.accent;
+    p.round_rect(r, r.h / 2.0, accent);
+    if r.w < UPDATE_W {
+        p.icon('\u{E896}', r, 11.0, INK);
+    } else {
+        p.text(word, r, &st);
+    }
+    hits.push(HitRegion { rect: r, action: Action::Update, drag: false });
+}
+
+const SLIDE_MS: u64 = 180;
+
+/// Position in tab slots, so the marker follows the row at any width.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub struct Marker {
+    slot: f32,
+    stretch: f32,
+}
+
+impl Marker {
+    fn resting(index: usize) -> Self {
+        Self { slot: index as f32, stretch: 0.0 }
+    }
+}
+
+#[derive(Default)]
+pub struct TabSlide {
+    slide: Option<(Marker, usize, u64)>,
+    /// Holds the 1 ms timer resolution while the marker moves.
+    hi: Option<crate::timer_res::Scope>,
+}
+
+impl TabSlide {
+    pub fn start(&mut self, old: usize, new: usize, now: u64) {
+        // A second wheel step can arrive before the first one finishes.
+        let from = self.frame(now).unwrap_or_else(|| Marker::resting(old));
+        if self.hi.is_none() {
+            self.hi = Some(crate::timer_res::Scope::new());
+        }
+        self.slide = Some((from, new, now));
+    }
+
+    pub fn frame(&mut self, now: u64) -> Option<Marker> {
+        let (from, to, start) = self.slide?;
+        let elapsed = now.saturating_sub(start);
+        if elapsed >= SLIDE_MS {
+            self.slide = None;
+            self.hi = None;
+            return None;
+        }
+        let t = elapsed as f32 / SLIDE_MS as f32;
+        let ease = t * t * (3.0 - 2.0 * t);
+        let slot = from.slot + (to as f32 - from.slot) * ease;
+        let stretch = (4.0 * t * (1.0 - t)).max(from.stretch * (1.0 - ease));
+        Some(Marker { slot, stretch })
+    }
+
+    pub fn running(&self) -> bool {
+        self.slide.is_some()
+    }
+}
+
+/// Draws tab icons centred in the top row (the active one bright with a dot
+/// under it) and returns the remaining area.
+pub fn draw_tabs(p: &mut Painter, full: RectF, order: &[PanelId], active: PanelId, marker: Option<Marker>, hits: &mut Vec<HitRegion>) -> RectF {
+    let (mut x, step) = row(full, order.len());
+    let y = full.y + (TAB_ROW_HEIGHT - TAB_SIZE) / 2.0 + 4.0;
+    let theme = p.theme.clone();
+    let left = x;
+    for (index, &id) in order.iter().enumerate() {
+        let r = RectF { x, y, w: step, h: TAB_SIZE };
+        let selected = id == active;
+        let color = if selected { theme.text } else { theme.subtext };
+        // The dot's room is below the icon, so the icon's middle is not the cell's.
+        let icon = RectF { h: TAB_SIZE - 6.0, ..r };
+        p.icon(id.glyph(), icon, 15.0, color);
+        p.light_as(RectF { x: icon.x + 1.0, w: icon.w - 2.0, ..icon }, TAB_LIGHT_R);
+        if selected {
+            let dot = marker.unwrap_or_else(|| Marker::resting(index));
+            let center = left + (dot.slot + 0.5) * step;
+            let w = 4.0 + 10.0 * dot.stretch;
+            let rect = RectF { x: center - w / 2.0, y: r.y + TAB_SIZE - 6.0, w, h: 4.0 };
+            p.round_rect(rect, 1.0 + dot.stretch, theme.text);
+        }
+        hits.push(HitRegion { rect: r, action: Action::SelectTab(id), drag: false });
+        x += step;
+    }
+    // The same room at the sides and below (#22).
+    RectF { x: full.x + PANEL_INSET, y: full.y + TAB_ROW_HEIGHT + 6.0, w: full.w - 2.0 * PANEL_INSET, h: full.h - TAB_ROW_HEIGHT - 6.0 - PANEL_INSET }
+}
+
+/// One wheel notch (Windows' WHEEL_DELTA).
+const NOTCH: i32 = 120;
+
+/// Turns wheel and touchpad steps into tab moves: one tab per notch, so a
+/// swipe goes as far as the fingers do.
+#[derive(Default)]
+pub struct TabWheel {
+    acc: i32,
+}
+
+impl TabWheel {
+    /// Adds `delta` (positive: towards the next tab); returns how many tabs
+    /// to move.
+    pub fn turn(&mut self, delta: i32) -> i32 {
+        // Turning back drops what was left of the other way.
+        if delta.signum() == -self.acc.signum() {
+            self.acc = 0;
+        }
+        self.acc += delta;
+        let steps = self.acc / NOTCH;
+        self.acc -= steps * NOTCH;
+        steps
+    }
+}
+
+/// The tab `step` away from `active` among `count`, stopping at the ends.
+pub fn step_tab(active: usize, count: usize, step: i32) -> usize {
+    (active as i64 + step as i64).clamp(0, count.saturating_sub(1) as i64) as usize
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_marker_stretches_then_returns_to_rest() {
+        let mut slide = TabSlide::default();
+        slide.start(1, 5, 100);
+        assert_eq!(slide.frame(100), Some(Marker::resting(1)));
+        assert_eq!(slide.frame(100 + SLIDE_MS / 2), Some(Marker { slot: 3.0, stretch: 1.0 }));
+        assert_eq!(slide.frame(100 + SLIDE_MS), None);
+        assert!(!slide.running());
+    }
+
+    #[test]
+    fn a_quick_reversal_starts_where_the_marker_is() {
+        let mut slide = TabSlide::default();
+        slide.start(0, 4, 0);
+        let now = SLIDE_MS / 2;
+        let before = slide.frame(now);
+        slide.start(4, 0, now);
+        assert_eq!(slide.frame(now), before);
+        assert_eq!(slide.frame(now + SLIDE_MS / 2).unwrap().slot, 1.0);
+    }
+
+    #[test]
+    fn the_reset_button_stays_clear_of_the_tabs() {
+        let full = |w| RectF { x: 0.0, y: 0.0, w, h: 260.0 };
+        for (w, n) in [(560.0, 14), (520.0, 14), (520.0, 6), (520.0, 1)] {
+            let r = reset_place(full(w));
+            let (x, _) = row(full(w), n);
+            assert!(r.x >= 14.0 && r.x + r.w <= x, "{w} {n}: reset ends at {}, tabs start at {x}", r.x + r.w);
+            assert!(r.y >= 0.0 && r.y + r.h <= TAB_ROW_HEIGHT);
+        }
+    }
+
+    #[test]
+    fn the_update_button_stays_clear_of_the_tabs() {
+        let full = |w| RectF { x: 0.0, y: 0.0, w, h: 260.0 };
+        for (w, n) in [(560.0, 14), (520.0, 14), (800.0, 14), (520.0, 6), (520.0, 1)] {
+            let (x, step) = row(full(w), n);
+            let r = update_place(full(w), n, UPDATE_W);
+            assert!(r.x >= x + n as f32 * step && r.x + r.w <= w, "{w} {n}");
+        }
+        assert_eq!(update_place(full(560.0), 6, UPDATE_W).w, UPDATE_W);
+    }
+
+    #[test]
+    fn many_tabs_move_together_and_few_dont_spread() {
+        let full = RectF { x: 10.0, y: 0.0, w: 520.0, h: 260.0 };
+        let (x, step) = row(full, 14);
+        assert!(step > 28.0 && step < TAB_SIZE && x >= 10.0 + SIDE);
+        assert_eq!(row(full, 4).1, TAB_SIZE + TAB_GAP);
+    }
+
+    #[test]
+    fn one_wheel_notch_moves_one_tab_and_stops_at_the_ends() {
+        let mut w = TabWheel::default();
+        assert_eq!(w.turn(120), 1);
+        assert_eq!(step_tab(0, 5, 1), 1);
+        assert_eq!(step_tab(4, 5, 1), 4);
+        assert_eq!(step_tab(0, 5, -1), 0);
+        assert_eq!(step_tab(3, 5, -1), 2);
+    }
+
+    #[test]
+    fn a_touchpad_swipe_moves_as_far_as_the_fingers_go() {
+        let mut w = TabWheel::default();
+        // 750 in small steps: six tabs, as six wheel notches would.
+        let moved: i32 = (0..30).map(|_| w.turn(-25)).sum();
+        assert_eq!(moved, -6);
+        // Turning back starts afresh, without the rest of the last swipe.
+        let back: i32 = (0..10).map(|_| w.turn(25)).sum();
+        assert_eq!(back, 2);
+    }
+
+    #[test]
+    fn a_fast_wheel_spin_moves_one_tab_per_notch() {
+        let mut w = TabWheel::default();
+        let moved: i32 = (0..5).map(|_| w.turn(120)).sum();
+        assert_eq!(moved, 5);
+        // Windows may join a fast spin's notches into one message.
+        assert_eq!(w.turn(360), 3);
+        assert_eq!(w.turn(-120), -1);
+        // A wheel notch right after a touchpad swipe still counts.
+        let mut w = TabWheel::default();
+        let _: i32 = (0..8).map(|_| w.turn(25)).sum();
+        assert_eq!(w.turn(120), 1);
+    }
+
+    #[test]
+    fn a_small_nudge_moves_no_tab() {
+        let mut w = TabWheel::default();
+        assert_eq!(w.turn(40) + w.turn(40), 0);
+    }
+}

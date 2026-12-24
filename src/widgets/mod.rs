@@ -1,1 +1,7 @@
-Ly8hIFRoZSBXaWRnZXRzIHRhYjogd2VhdGhlciwgdGhlIGRyaXZlcywgYW5kIGEgdGltZXIuCgpwdWIgbW9kIGRyaXZlczsKcHViIG1vZCBwYW5lbDsKcHViIG1vZCBza3k7CnB1YiBtb2QgdGltZXI7CnB1YiBtb2Qgd2VhdGhlcjsK
+//! The Widgets tab: weather, the drives, and a timer.
+
+pub mod drives;
+pub mod panel;
+pub mod sky;
+pub mod timer;
+pub mod weather;

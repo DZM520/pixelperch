@@ -1,1 +1,443 @@
-Ly8hIERvY3VtZW50cywgc3ByZWFkc2hlZXRzIGFuZCBwcmVzZW50YXRpb25zIGludG8gb3RoZXIgZm9ybWF0cywgYnkgdGhlCi8vISBNaWNyb3NvZnQgT2ZmaWNlIG9uIHRoaXMgUEMuIEl0IHdvcmtzIHVuc2Vlbiwgb24gYSBjb3B5LCBhbmQgcnVucyBubwovLyEgbWFjcm9zOyBhbiBPZmZpY2UgdGhlIHVzZXIgaXMgd29ya2luZyBpbiBpcyBsZWZ0IGFzIGl0IGlzLgoKdXNlIHN0ZDo6cGF0aDo6e1BhdGgsIFBhdGhCdWZ9Owp1c2Ugc3RkOjpzeW5jOjphdG9taWM6OntBdG9taWNCb29sLCBBdG9taWNVMzIsIE9yZGVyaW5nfTsKdXNlIHN0ZDo6dGltZTo6e0R1cmF0aW9uLCBJbnN0YW50fTsKCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0Nsb3NlSGFuZGxlLCBESVNQX0VfUEFSQU1OT1RGT1VORCwgSFdORCwgTFBBUkFNLCBSUENfRV9DQUxMX1JFSkVDVEVELCBSUENfRV9TRVJWRVJDQUxMX1JFVFJZTEFURVJ9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjp7CiAgICBDTFNDVFhfTE9DQUxfU0VSVkVSLCBDTFNJREZyb21Qcm9nSUQsIENvQ3JlYXRlSW5zdGFuY2UsIERJU1BBVENIX0ZMQUdTLCBESVNQQVRDSF9NRVRIT0QsIERJU1BBVENIX1BST1BFUlRZR0VULCBESVNQQVRDSF9QUk9QRVJUWVBVVCwgRElTUFBBUkFNUywgRVhDRVBJTkZPLCBJRGlzcGF0Y2gsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpEaWFnbm9zdGljczo6VG9vbEhlbHA6OntDcmVhdGVUb29saGVscDMyU25hcHNob3QsIFBST0NFU1NFTlRSWTMyVywgUHJvY2VzczMyRmlyc3RXLCBQcm9jZXNzMzJOZXh0VywgVEgzMkNTX1NOQVBQUk9DRVNTfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06Ok9sZTo6RElTUElEX1BST1BFUlRZUFVUOwp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6VGhyZWFkaW5nOjp7T3BlblByb2Nlc3MsIFBST0NFU1NfU1lOQ0hST05JWkUsIFBST0NFU1NfVEVSTUlOQVRFLCBUZXJtaW5hdGVQcm9jZXNzLCBXYWl0Rm9yU2luZ2xlT2JqZWN0fTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlZhcmlhbnQ6OntWQVJJQU5ULCBWQVJJQU5UXzAsIFZBUklBTlRfMF8wLCBWQVJJQU5UXzBfMF8wLCBWVF9FUlJPUn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OntFbnVtV2luZG93cywgR2V0Q2xhc3NOYW1lVywgR2V0V2luZG93VGhyZWFkUHJvY2Vzc0lkLCBJc1dpbmRvd1Zpc2libGV9Owp1c2Ugd2luZG93czo6Y29yZTo6e0JPT0wsIEVycm9yLCBHVUlELCBIUkVTVUxULCBIU1RSSU5HLCBQQ1dTVFIsIFJlc3VsdH07Cgp1c2Ugc3VwZXI6OmNvbnZlcnQ6OntLaW5kLCBUb307CnVzZSBjcmF0ZTo6bG9nOwoKLy8vIEEgYnVzeSBPZmZpY2UgaXMgYXNrZWQgYWdhaW4gdGhpcyBvZnRlbiwgZm9yIHRoaXMgbG9uZyAob3IsIHdoZW4gaXQgc2hvdWxkCi8vLyBzdG9wLCBqdXN0IGxvbmcgZW5vdWdoIHRvIHRpZHkgdXApLgpjb25zdCBBR0FJTjogRHVyYXRpb24gPSBEdXJhdGlvbjo6ZnJvbV9taWxsaXMoMTAwKTsKY29uc3QgUEFUSUVOQ0U6IER1cmF0aW9uID0gRHVyYXRpb246OmZyb21fc2Vjcyg2MCk7CmNvbnN0IEhVUlJZOiBEdXJhdGlvbiA9IER1cmF0aW9uOjpmcm9tX3NlY3MoMik7Ci8vLyBFeGNlbCdzIG93biB3b3JkIGZvciBiZWluZyBidXN5Lgpjb25zdCBFWENFTF9CVVNZOiBIUkVTVUxUID0gSFJFU1VMVCgweDgwMEFDNDcyX3UzMiBhcyBpMzIpOwovLy8gQW4gT2ZmaWNlIHRoYXQgd2FzIHRvbGQgdG8gcXVpdCBpcyBnb25lIGJ5IHRoZW4uCmNvbnN0IExFQVZJTkc6IER1cmF0aW9uID0gRHVyYXRpb246OmZyb21fc2Vjcyg1KTsKLy8vIE5ldmVyIGEgcmVhbCBvbmU6IGEgbG9ja2VkIGZpbGUgaXMgdGhlbiByZWZ1c2VkIGluc3RlYWQgb2YgYXNrZWQgYWJvdXQuCmNvbnN0IE5PX1BBU1NXT1JEOiAmc3RyID0gIlx1ezF9bm9uZSI7Cgpjb25zdCBNQUNST1NfT0ZGOiBpMzIgPSAzOwpjb25zdCBVVEY4OiBpMzIgPSA2NTAwMTsKCi8vLyBUaGUgT2ZmaWNlIHByb2dyYW0gZm9yIGEga2luZCBvZiBmaWxlLgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcpXQplbnVtIFByb2dyYW0gewogICAgV29yZCwKICAgIEV4Y2VsLAogICAgUG93ZXJQb2ludCwKfQoKaW1wbCBQcm9ncmFtIHsKICAgIGZuIG9mKGtpbmQ6IEtpbmQpIC0+IE9wdGlvbjxQcm9ncmFtPiB7CiAgICAgICAgbWF0Y2gga2luZCB7CiAgICAgICAgICAgIEtpbmQ6OkRvY3VtZW50IHwgS2luZDo6UGRmID0+IFNvbWUoUHJvZ3JhbTo6V29yZCksCiAgICAgICAgICAgIEtpbmQ6OlNoZWV0ID0+IFNvbWUoUHJvZ3JhbTo6RXhjZWwpLAogICAgICAgICAgICBLaW5kOjpTbGlkZXMgPT4gU29tZShQcm9ncmFtOjpQb3dlclBvaW50KSwKICAgICAgICAgICAgS2luZDo6UGljdHVyZSB8IEtpbmQ6OlNvdW5kIHwgS2luZDo6VmlkZW8gPT4gTm9uZSwKICAgICAgICB9CiAgICB9CgogICAgZm4gY2xhc3Moc2VsZikgLT4gUmVzdWx0PEdVSUQ+IHsKICAgICAgICBsZXQgbmFtZSA9IG1hdGNoIHNlbGYgewogICAgICAgICAgICBQcm9ncmFtOjpXb3JkID0+ICJXb3JkLkFwcGxpY2F0aW9uIiwKICAgICAgICAgICAgUHJvZ3JhbTo6RXhjZWwgPT4gIkV4Y2VsLkFwcGxpY2F0aW9uIiwKICAgICAgICAgICAgUHJvZ3JhbTo6UG93ZXJQb2ludCA9PiAiUG93ZXJQb2ludC5BcHBsaWNhdGlvbiIsCiAgICAgICAgfTsKICAgICAgICB1bnNhZmUgeyBDTFNJREZyb21Qcm9nSUQoJkhTVFJJTkc6OmZyb20obmFtZSkpIH0KICAgIH0KCiAgICBmbiBleGUoc2VsZikgLT4gJidzdGF0aWMgc3RyIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgUHJvZ3JhbTo6V29yZCA9PiAiV0lOV09SRC5FWEUiLAogICAgICAgICAgICBQcm9ncmFtOjpFeGNlbCA9PiAiRVhDRUwuRVhFIiwKICAgICAgICAgICAgUHJvZ3JhbTo6UG93ZXJQb2ludCA9PiAiUE9XRVJQTlQuRVhFIiwKICAgICAgICB9CiAgICB9CgogICAgLy8vIFRoZSBjb2xsZWN0aW9uIG9mIGl0cyBvcGVuIGZpbGVzLgogICAgZm4gZmlsZXMoc2VsZikgLT4gJidzdGF0aWMgc3RyIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgUHJvZ3JhbTo6V29yZCA9PiAiRG9jdW1lbnRzIiwKICAgICAgICAgICAgUHJvZ3JhbTo6RXhjZWwgPT4gIldvcmtib29rcyIsCiAgICAgICAgICAgIFByb2dyYW06OlBvd2VyUG9pbnQgPT4gIlByZXNlbnRhdGlvbnMiLAogICAgICAgIH0KICAgIH0KCiAgICAvLy8gYERpc3BsYXlBbGVydHNgIHRoYXQgYXNrcyBub3RoaW5nLgogICAgZm4gcXVpZXQoc2VsZikgLT4gVkFSSUFOVCB7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIFByb2dyYW06OldvcmQgPT4gMC5pbnRvKCksCiAgICAgICAgICAgIFByb2dyYW06OkV4Y2VsID0+IGZhbHNlLmludG8oKSwKICAgICAgICAgICAgUHJvZ3JhbTo6UG93ZXJQb2ludCA9PiAxLmludG8oKSwKICAgICAgICB9CiAgICB9Cn0KCi8vLyBPZmZpY2UgY2FuIGNvbnZlcnQgdGhpcyBraW5kIGhlcmUuCnB1YiBmbiBjYW4oa2luZDogS2luZCkgLT4gYm9vbCB7CiAgICBQcm9ncmFtOjpvZihraW5kKS5pc19zb21lX2FuZCh8cHwgcC5jbGFzcygpLmlzX29rKCkpCn0KCi8vLyBBIGxlZnQtb3V0IGFyZ3VtZW50LgpmbiBub25lKCkgLT4gVkFSSUFOVCB7CiAgICBsZXQgaW5uZXIgPSBWQVJJQU5UXzBfMCB7IHZ0OiBWVF9FUlJPUiwgd1Jlc2VydmVkMTogMCwgd1Jlc2VydmVkMjogMCwgd1Jlc2VydmVkMzogMCwgQW5vbnltb3VzOiBWQVJJQU5UXzBfMF8wIHsgc2NvZGU6IERJU1BfRV9QQVJBTU5PVEZPVU5ELjAgfSB9OwogICAgVkFSSUFOVCB7IEFub255bW91czogVkFSSUFOVF8wIHsgQW5vbnltb3VzOiBzdGQ6Om1lbTo6TWFudWFsbHlEcm9wOjpuZXcoaW5uZXIpIH0gfQp9CgpmbiB0ZXh0KHA6ICZQYXRoKSAtPiBWQVJJQU5UIHsKICAgIFZBUklBTlQ6OmZyb20ocC50b19zdHJpbmdfbG9zc3koKS5hc19yZWYoKSkKfQoKLy8vIEFuIE9mZmljZSBvYmplY3QsIHVzZWQgYnkgdGhlIG5hbWVzIG9mIGl0cyBtZW1iZXJzOyBhbmQgd2hldGhlciB0byBodXJyeS4Kc3RydWN0IE9iajwnYT4oSURpc3BhdGNoLCAmJ2EgQXRvbWljQm9vbCk7CgppbXBsPCdhPiBPYmo8J2E+IHsKICAgIGZuIGludm9rZSgmc2VsZiwgbmFtZTogJnN0ciwgZmxhZ3M6IERJU1BBVENIX0ZMQUdTLCBhcmdzOiAmW1ZBUklBTlRdKSAtPiBSZXN1bHQ8VkFSSUFOVD4gewogICAgICAgIC8vIEFyZ3VtZW50cyBnbyBsYXN0IHRvIGZpcnN0LgogICAgICAgIGxldCBtdXQgYXJnczogVmVjPFZBUklBTlQ+ID0gYXJncy5pdGVyKCkucmV2KCkuY2xvbmVkKCkuY29sbGVjdCgpOwogICAgICAgIGxldCBtdXQgcHV0ID0gRElTUElEX1BST1BFUlRZUFVUOwogICAgICAgIGxldCBtdXQgcGFyYW1zID0gRElTUFBBUkFNUyB7IHJndmFyZzogYXJncy5hc19tdXRfcHRyKCksIGNBcmdzOiBhcmdzLmxlbigpIGFzIHUzMiwgLi5EZWZhdWx0OjpkZWZhdWx0KCkgfTsKICAgICAgICBpZiBmbGFncyA9PSBESVNQQVRDSF9QUk9QRVJUWVBVVCB7CiAgICAgICAgICAgIHBhcmFtcy5yZ2Rpc3BpZE5hbWVkQXJncyA9ICZtdXQgcHV0OwogICAgICAgICAgICBwYXJhbXMuY05hbWVkQXJncyA9IDE7CiAgICAgICAgfQogICAgICAgIGxldCBuYW1lID0gSFNUUklORzo6ZnJvbShuYW1lKTsKICAgICAgICBsZXQgc2luY2UgPSBJbnN0YW50Ojpub3coKTsKICAgICAgICBsb29wIHsKICAgICAgICAgICAgbGV0IG11dCBpZCA9IDA7CiAgICAgICAgICAgIGxldCBtdXQgb3V0ID0gVkFSSUFOVDo6ZGVmYXVsdCgpOwogICAgICAgICAgICBsZXQgbXV0IHdoYXQgPSBFWENFUElORk86OmRlZmF1bHQoKTsKICAgICAgICAgICAgLy8gU0FGRVRZOiBldmVyeXRoaW5nIHBvaW50ZWQgYXQgbGl2ZXMgdG8gdGhlIGVuZCBvZiB0aGlzIHR1cm4uCiAgICAgICAgICAgIGxldCBkb25lID0gdW5zYWZlIHsKICAgICAgICAgICAgICAgIHNlbGYuMAogICAgICAgICAgICAgICAgICAgIC5HZXRJRHNPZk5hbWVzKCZHVUlEOjp6ZXJvZWQoKSwgJlBDV1NUUihuYW1lLmFzX3B0cigpKSwgMSwgMCwgJm11dCBpZCkKICAgICAgICAgICAgICAgICAgICAuYW5kX3RoZW4ofCgpfCBzZWxmLjAuSW52b2tlKGlkLCAmR1VJRDo6emVyb2VkKCksIDAsIGZsYWdzLCAmcGFyYW1zLCBTb21lKCZtdXQgb3V0KSwgU29tZSgmbXV0IHdoYXQpLCBOb25lKSkKICAgICAgICAgICAgfTsKICAgICAgICAgICAgbGV0IGNvZGUgPSBtYXRjaCAoJmRvbmUsIHdoYXQuc2NvZGUpIHsKICAgICAgICAgICAgICAgIChFcnIoZSksIDApID0+IGUuY29kZSgpLAogICAgICAgICAgICAgICAgKF8sIGNvZGUpID0+IEhSRVNVTFQoY29kZSksCiAgICAgICAgICAgIH07CiAgICAgICAgICAgIC8vIFNBRkVUWTogZmlsbGVkIGJ5IHRoaXMgY2FsbCBvciBlbXB0eSwgYW5kIG5vdCB1c2VkIGFmdGVyIHRoaXMuCiAgICAgICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgICAgICBzdGQ6Om1lbTo6TWFudWFsbHlEcm9wOjpkcm9wKCZtdXQgd2hhdC5ic3RyU291cmNlKTsKICAgICAgICAgICAgICAgIHN0ZDo6bWVtOjpNYW51YWxseURyb3A6OmRyb3AoJm11dCB3aGF0LmJzdHJEZXNjcmlwdGlvbik7CiAgICAgICAgICAgICAgICBzdGQ6Om1lbTo6TWFudWFsbHlEcm9wOjpkcm9wKCZtdXQgd2hhdC5ic3RySGVscEZpbGUpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCBwYXRpZW5jZSA9IGlmIHNlbGYuMS5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSB7IEhVUlJZIH0gZWxzZSB7IFBBVElFTkNFIH07CiAgICAgICAgICAgIG1hdGNoIGRvbmUgewogICAgICAgICAgICAgICAgT2soKCkpID0+IHJldHVybiBPayhvdXQpLAogICAgICAgICAgICAgICAgRXJyKF8pIGlmIFtSUENfRV9DQUxMX1JFSkVDVEVELCBSUENfRV9TRVJWRVJDQUxMX1JFVFJZTEFURVIsIEVYQ0VMX0JVU1ldLmNvbnRhaW5zKCZjb2RlKSAmJiBzaW5jZS5lbGFwc2VkKCkgPCBwYXRpZW5jZSA9PiBzdGQ6OnRocmVhZDo6c2xlZXAoQUdBSU4pLAogICAgICAgICAgICAgICAgLy8gSXRzIGRlc2NyaXB0aW9uIG5hbWVzIHRoZSBmaWxlOiB0aGF0IHN0YXlzIG91dCBvZiB0aGUgbG9nLgogICAgICAgICAgICAgICAgRXJyKF8pID0+IHJldHVybiBFcnIoRXJyb3I6Om5ldyhjb2RlLCBuYW1lLnRvX3N0cmluZ19sb3NzeSgpKSksCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgZm4gY2FsbCgmc2VsZiwgbmFtZTogJnN0ciwgYXJnczogJltWQVJJQU5UXSkgLT4gUmVzdWx0PFZBUklBTlQ+IHsKICAgICAgICBzZWxmLmludm9rZShuYW1lLCBESVNQQVRDSF9NRVRIT0QgfCBESVNQQVRDSF9QUk9QRVJUWUdFVCwgYXJncykKICAgIH0KCiAgICBmbiBzZXQoJnNlbGYsIG5hbWU6ICZzdHIsIHY6IFZBUklBTlQpIC0+IFJlc3VsdDwoKT4gewogICAgICAgIHNlbGYuaW52b2tlKG5hbWUsIERJU1BBVENIX1BST1BFUlRZUFVULCAmW3ZdKS5tYXAofF98ICgpKQogICAgfQoKICAgIGZuIG9iamVjdCgmc2VsZiwgbmFtZTogJnN0ciwgYXJnczogJltWQVJJQU5UXSkgLT4gUmVzdWx0PE9iajwnYT4+IHsKICAgICAgICBJRGlzcGF0Y2g6OnRyeV9mcm9tKCZzZWxmLmNhbGwobmFtZSwgYXJncyk/KS5tYXAofG98IE9iaihvLCBzZWxmLjEpKQogICAgfQoKICAgIGZuIG51bWJlcigmc2VsZiwgbmFtZTogJnN0cikgLT4gUmVzdWx0PGkzMj4gewogICAgICAgIGkzMjo6dHJ5X2Zyb20oJnNlbGYuY2FsbChuYW1lLCAmW10pPykKICAgIH0KCiAgICBmbiB3b3Jkcygmc2VsZiwgbmFtZTogJnN0cikgLT4gUmVzdWx0PFN0cmluZz4gewogICAgICAgIHdpbmRvd3M6OmNvcmU6OkJTVFI6OnRyeV9mcm9tKCZzZWxmLmNhbGwobmFtZSwgJltdKT8pLm1hcCh8c3wgU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZzKSkKICAgIH0KfQoKLy8vIFRoZSBydW5uaW5nIHByb2dyYW1zOiBudW1iZXIsIHBhcmVudCdzIG51bWJlciwgbmFtZS4KZm4gcHJvY2Vzc2VzKCkgLT4gVmVjPCh1MzIsIHUzMiwgU3RyaW5nKT4gewogICAgbGV0IG11dCBvdXQgPSBWZWM6Om5ldygpOwogICAgdW5zYWZlIHsKICAgICAgICBsZXQgT2soYWxsKSA9IENyZWF0ZVRvb2xoZWxwMzJTbmFwc2hvdChUSDMyQ1NfU05BUFBST0NFU1MsIDApIGVsc2UgeyByZXR1cm4gb3V0IH07CiAgICAgICAgbGV0IG11dCBlID0gUFJPQ0VTU0VOVFJZMzJXIHsgZHdTaXplOiBzaXplX29mOjo8UFJPQ0VTU0VOVFJZMzJXPigpIGFzIHUzMiwgLi5EZWZhdWx0OjpkZWZhdWx0KCkgfTsKICAgICAgICBsZXQgbXV0IG1vcmUgPSBQcm9jZXNzMzJGaXJzdFcoYWxsLCAmbXV0IGUpLmlzX29rKCk7CiAgICAgICAgd2hpbGUgbW9yZSB7CiAgICAgICAgICAgIGxldCBsZW4gPSBlLnN6RXhlRmlsZS5pdGVyKCkucG9zaXRpb24ofGN8ICpjID09IDApLnVud3JhcF9vcihlLnN6RXhlRmlsZS5sZW4oKSk7CiAgICAgICAgICAgIG91dC5wdXNoKChlLnRoMzJQcm9jZXNzSUQsIGUudGgzMlBhcmVudFByb2Nlc3NJRCwgU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZlLnN6RXhlRmlsZVsuLmxlbl0pKSk7CiAgICAgICAgICAgIG1vcmUgPSBQcm9jZXNzMzJOZXh0VyhhbGwsICZtdXQgZSkuaXNfb2soKTsKICAgICAgICB9CiAgICAgICAgbGV0IF8gPSBDbG9zZUhhbmRsZShhbGwpOwogICAgfQogICAgb3V0Cn0KCi8vLyBUaGUgYGV4ZWAgV2luZG93cyBzdGFydGVkIGZvciB1czogbmV3IHNpbmNlIGBiZWZvcmVgLCBhbmQgc3RhcnRlZCBieSBhCi8vLyBXaW5kb3dzIHNlcnZpY2UsIGFzIG5vIHByb2dyYW0gaXMgdGhhdCB0aGUgdXNlciBvcGVucy4KZm4gb3VycyhleGU6ICZzdHIsIGJlZm9yZTogJlt1MzJdLCBub3c6ICZbKHUzMiwgdTMyLCBTdHJpbmcpXSkgLT4gT3B0aW9uPHUzMj4gewogICAgbGV0IGlzID0gfG5hbWU6ICZzdHIsIHdhbnQ6ICZzdHJ8IG5hbWUuZXFfaWdub3JlX2FzY2lpX2Nhc2Uod2FudCk7CiAgICBsZXQgYnlfc2VydmljZSA9IHxwYXJlbnQ6IHUzMnwgbm93Lml0ZXIoKS5hbnkofChpZCwgXywgbmFtZSl8ICppZCA9PSBwYXJlbnQgJiYgaXMobmFtZSwgInN2Y2hvc3QuZXhlIikpOwogICAgbm93Lml0ZXIoKS5maW5kKHwoaWQsIHBhcmVudCwgbmFtZSl8IGlzKG5hbWUsIGV4ZSkgJiYgIWJlZm9yZS5jb250YWlucyhpZCkgJiYgYnlfc2VydmljZSgqcGFyZW50KSkubWFwKHxwfCBwLjApCn0KCi8vLyBUaGUgdXNlciBzZWVzIGFuIE9mZmljZSB3aW5kb3cgb2YgYHBpZGA7IGEgbWVyZSBxdWVzdGlvbiBpc24ndCBvbmUuCmZuIHNob3dzX2Ffd2luZG93KHBpZDogdTMyKSAtPiBib29sIHsKICAgIGNvbnN0IE1BSU46IFsmc3RyOyA0XSA9IFsiT3B1c0FwcCIsICJYTE1BSU4iLCAiUFBURnJhbWVDbGFzcyIsICJQUDEyRnJhbWVDbGFzcyJdOwoKICAgIHVuc2FmZSBleHRlcm4gInN5c3RlbSIgZm4gbG9vayhoOiBIV05ELCBsOiBMUEFSQU0pIC0+IEJPT0wgewogICAgICAgIC8vIFNBRkVUWTogYGxgIGlzIHRoZSBwYWlyIGJlbG93LCB3aGljaCBvdXRsaXZlcyB0aGUgY2FsbC4KICAgICAgICBsZXQgKHBpZCwgZm91bmQpID0gdW5zYWZlIHsgJm11dCAqKGwuMCBhcyAqbXV0ICh1MzIsIGJvb2wpKSB9OwogICAgICAgIGxldCBtdXQgb2YgPSAwOwogICAgICAgIHVuc2FmZSB7IEdldFdpbmRvd1RocmVhZFByb2Nlc3NJZChoLCBTb21lKCZtdXQgb2YpKSB9OwogICAgICAgIGlmIG9mID09ICpwaWQgJiYgdW5zYWZlIHsgSXNXaW5kb3dWaXNpYmxlKGgpIH0uYXNfYm9vbCgpIHsKICAgICAgICAgICAgbGV0IG11dCBjbGFzcyA9IFswdTE2OyAzMl07CiAgICAgICAgICAgIGxldCBuID0gdW5zYWZlIHsgR2V0Q2xhc3NOYW1lVyhoLCAmbXV0IGNsYXNzKSB9Lm1heCgwKSBhcyB1c2l6ZTsKICAgICAgICAgICAgKmZvdW5kIHw9IE1BSU4uY29udGFpbnMoJlN0cmluZzo6ZnJvbV91dGYxNl9sb3NzeSgmY2xhc3NbLi5uXSkuYXNfc3RyKCkpOwogICAgICAgIH0KICAgICAgICBCT09MOjpmcm9tKCEqZm91bmQpCiAgICB9CiAgICBsZXQgbXV0IGFzayA9IChwaWQsIGZhbHNlKTsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IF8gPSBFbnVtV2luZG93cyhTb21lKGxvb2spLCBMUEFSQU0oJnJhdyBtdXQgYXNrIGFzIGlzaXplKSk7CiAgICB9CiAgICBhc2suMQp9CgovLy8gRW5kcyB0aGUgT2ZmaWNlIHdlIHN0YXJ0ZWQsIHVubGVzcyB0aGUgdXNlciBzZWVzIHNvbWV0aGluZyBpbiBpdDogYSBmaWxlCi8vLyB0aGV5IG9wZW5lZCBtZWFud2hpbGUgbWF5IGhhdmUgbGFuZGVkIHRoZXJlLgpwdWIgZm4gZW5kKHBpZDogdTMyKSB7CiAgICBpZiBwaWQgPT0gMCB8fCBzaG93c19hX3dpbmRvdyhwaWQpIHsKICAgICAgICByZXR1cm47CiAgICB9CiAgICB1bnNhZmUgewogICAgICAgIGlmIGxldCBPayhoKSA9IE9wZW5Qcm9jZXNzKFBST0NFU1NfVEVSTUlOQVRFLCBmYWxzZSwgcGlkKSB7CiAgICAgICAgICAgIGxldCBfID0gVGVybWluYXRlUHJvY2VzcyhoLCAxKTsKICAgICAgICAgICAgbGV0IF8gPSBDbG9zZUhhbmRsZShoKTsKICAgICAgICB9CiAgICB9Cn0KCi8vLyBXYWl0cyB1bnRpbCBhIHByb2dyYW0gdGhhdCB3YXMgdG9sZCB0byBxdWl0IGlzIGdvbmU6IHRoZSBuZXh0IGZpbGUgbXVzdAovLy8gbm90IGdvIHRvIG9uZSB0aGF0IGlzIGNsb3NpbmcuCmZuIHdhaXRfZ29uZShwaWQ6IHUzMikgewogICAgdW5zYWZlIHsKICAgICAgICBpZiBsZXQgT2soaCkgPSBPcGVuUHJvY2VzcyhQUk9DRVNTX1NZTkNIUk9OSVpFLCBmYWxzZSwgcGlkKSB7CiAgICAgICAgICAgIFdhaXRGb3JTaW5nbGVPYmplY3QoaCwgTEVBVklORy5hc19taWxsaXMoKSBhcyB1MzIpOwogICAgICAgICAgICBsZXQgXyA9IENsb3NlSGFuZGxlKGgpOwogICAgICAgIH0KICAgIH0KfQoKLy8vIEFuIE9mZmljZSBwcm9ncmFtIGF0IHdvcmsuCnN0cnVjdCBPZmZpY2U8J2E+IHsKICAgIHByb2dyYW06IFByb2dyYW0sCiAgICBhcHA6IE9iajwnYT4sCiAgICAvLy8gTm9ib2R5IGVsc2UgdXNlcyBpdDogaXQgd2FzIHN0YXJ0ZWQgZm9yIHRoaXMgYW5kIGNhbiBnbyBhZnRlciBpdC4KICAgIG93bjogYm9vbCwKfQoKaW1wbDwnYT4gT2ZmaWNlPCdhPiB7CiAgICBmbiBvcGVuKHByb2dyYW06IFByb2dyYW0sIHBpZDogJkF0b21pY1UzMiwgaGFsdDogJidhIEF0b21pY0Jvb2wpIC0+IFJlc3VsdDxPZmZpY2U8J2E+PiB7CiAgICAgICAgbGV0IGNsYXNzID0gcHJvZ3JhbS5jbGFzcygpPzsKICAgICAgICBsZXQgZXhlID0gcHJvZ3JhbS5leGUoKTsKICAgICAgICBsZXQgYmVmb3JlOiBWZWM8dTMyPiA9IHByb2Nlc3NlcygpLml0ZXIoKS5maWx0ZXIofHB8IHAuMi5lcV9pZ25vcmVfYXNjaWlfY2FzZShleGUpKS5tYXAofHB8IHAuMCkuY29sbGVjdCgpOwogICAgICAgIGxldCBhcHAgPSBPYmoodW5zYWZlIHsgQ29DcmVhdGVJbnN0YW5jZSgmY2xhc3MsIE5vbmUsIENMU0NUWF9MT0NBTF9TRVJWRVIpIH0/LCBoYWx0KTsKICAgICAgICBwaWQuc3RvcmUob3VycyhleGUsICZiZWZvcmUsICZwcm9jZXNzZXMoKSkudW53cmFwX29yKDApLCBPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgbGV0IGZpbGVzID0gYXBwLm9iamVjdChwcm9ncmFtLmZpbGVzKCksICZbXSk/Lm51bWJlcigiQ291bnQiKT87CiAgICAgICAgLy8gUG93ZXJQb2ludCBzYXlzIC0xIGZvciB5ZXMsIHRoZSBvdGhlcnMgdHJ1ZSAoLTEgdG9vLCBhcyBhIG51bWJlcikuCiAgICAgICAgbGV0IHNlZW4gPSBhcHAubnVtYmVyKCJWaXNpYmxlIik/ICE9IDA7CiAgICAgICAgbGV0IG9mZmljZSA9IE9mZmljZSB7IHByb2dyYW0sIGFwcCwgb3duOiAhc2VlbiAmJiBmaWxlcyA9PSAwIH07CiAgICAgICAgaWYgb2ZmaWNlLm93biB7CiAgICAgICAgICAgIG9mZmljZS5hcHAuc2V0KCJEaXNwbGF5QWxlcnRzIiwgcHJvZ3JhbS5xdWlldCgpKT87CiAgICAgICAgfSBlbHNlIGlmIHByb2dyYW0gIT0gUHJvZ3JhbTo6UG93ZXJQb2ludCB7CiAgICAgICAgICAgIC8vIFRoZXJlIGlzIG9ubHkgZXZlciBvbmUgUG93ZXJQb2ludCwgYW5kIGl0IG9wZW5zIGZpbGVzIHdpdGhvdXQgYQogICAgICAgICAgICAvLyB3aW5kb3c7IGluIHRoZSB1c2VyJ3MgV29yZCBvciBFeGNlbCB0aGUgY29weSB3b3VsZCBwb3AgdXAuCiAgICAgICAgICAgIHJldHVybiBFcnIoRXJyb3I6Om5ldyhSUENfRV9DQUxMX1JFSkVDVEVELCAiaW4gdXNlIikpOwogICAgICAgIH0KICAgICAgICBPayhvZmZpY2UpCiAgICB9CgogICAgLy8vIE9wZW5zIGl0IHdpdGggbWFjcm9zIG9mZi4gV2hhdCB0aGUgcHJvZ3JhbSBkaWQgYWJvdXQgdGhlbSBiZWZvcmUgaXMKICAgIC8vLyBwdXQgYmFjayBhdCBvbmNlLgogICAgZm4gb3Blbl9maWxlKCZzZWxmLCBmaWxlOiAmUGF0aCkgLT4gUmVzdWx0PE9iajwnYT4+IHsKICAgICAgICBjb25zdCBNQUNST1M6ICZzdHIgPSAiQXV0b21hdGlvblNlY3VyaXR5IjsKICAgICAgICBsZXQgd2FzID0gc2VsZi5hcHAuY2FsbChNQUNST1MsICZbXSk/OwogICAgICAgIHNlbGYuYXBwLnNldChNQUNST1MsIE1BQ1JPU19PRkYuaW50bygpKT87CiAgICAgICAgbGV0IG9wZW5lZCA9IHNlbGYub3Blbl9zYWZlKGZpbGUpOwogICAgICAgIGlmIGxldCBFcnIoZSkgPSBzZWxmLmFwcC5zZXQoTUFDUk9TLCB3YXMpIHsKICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgib2ZmaWNlOiB7ZX0iKSk7CiAgICAgICAgfQogICAgICAgIG9wZW5lZAogICAgfQoKICAgIGZuIG9wZW5fc2FmZSgmc2VsZiwgZmlsZTogJlBhdGgpIC0+IFJlc3VsdDxPYmo8J2E+PiB7CiAgICAgICAgbGV0IGZpbGVzID0gc2VsZi5hcHAub2JqZWN0KHNlbGYucHJvZ3JhbS5maWxlcygpLCAmW10pPzsKICAgICAgICBtYXRjaCBzZWxmLnByb2dyYW0gewogICAgICAgICAgICAvLyBObyBxdWVzdGlvbnMgYWJvdXQgY29udmVydGluZywgcmVhZCBvbmx5LCBub3QgaW4gInJlY2VudCIuCiAgICAgICAgICAgIFByb2dyYW06OldvcmQgPT4gZmlsZXMub2JqZWN0KCJPcGVuIiwgJlt0ZXh0KGZpbGUpLCBmYWxzZS5pbnRvKCksIHRydWUuaW50bygpLCBmYWxzZS5pbnRvKCksIE5PX1BBU1NXT1JELmludG8oKV0pLAogICAgICAgICAgICAvLyBXaXRob3V0IHVwZGF0aW5nIGxpbmtzLCByZWFkIG9ubHkuCiAgICAgICAgICAgIFByb2dyYW06OkV4Y2VsID0+IGZpbGVzLm9iamVjdCgiT3BlbiIsICZbdGV4dChmaWxlKSwgMC5pbnRvKCksIHRydWUuaW50bygpLCBub25lKCksIE5PX1BBU1NXT1JELmludG8oKV0pLAogICAgICAgICAgICAvLyBSZWFkIG9ubHksIHdpdGhvdXQgYSB3aW5kb3cuCiAgICAgICAgICAgIFByb2dyYW06OlBvd2VyUG9pbnQgPT4gewogICAgICAgICAgICAgICAgbGV0IHdpdGhfcGFzc3dvcmQgPSBmb3JtYXQhKCJ7fTo6e05PX1BBU1NXT1JEfTo6IiwgZmlsZS50b19zdHJpbmdfbG9zc3koKSk7CiAgICAgICAgICAgICAgICBmaWxlcy5vYmplY3QoIk9wZW4iLCAmW3dpdGhfcGFzc3dvcmQuYXNfc3RyKCkuaW50bygpLCAoLTEpLmludG8oKSwgMC5pbnRvKCksIDAuaW50bygpXSkKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCiAgICBmbiBjbG9zZV9maWxlKCZzZWxmLCBmaWxlOiAmT2JqKSAtPiBSZXN1bHQ8VkFSSUFOVD4gewogICAgICAgIG1hdGNoIHNlbGYucHJvZ3JhbSB7CiAgICAgICAgICAgIFByb2dyYW06OlBvd2VyUG9pbnQgPT4gZmlsZS5jYWxsKCJDbG9zZSIsICZbXSksCiAgICAgICAgICAgIC8vIFdpdGhvdXQgc2F2aW5nLgogICAgICAgICAgICBfID0+IGZpbGUuY2FsbCgiQ2xvc2UiLCAmWzAuaW50bygpXSksCiAgICAgICAgfQogICAgfQp9CgppbXBsIERyb3AgZm9yIE9mZmljZTwnXz4gewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICBpZiAhc2VsZi5vd24gewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGxldCBsZWZ0ID0gc2VsZi5hcHAub2JqZWN0KHNlbGYucHJvZ3JhbS5maWxlcygpLCAmW10pLmFuZF90aGVuKHxmfCBmLm51bWJlcigiQ291bnQiKSk7CiAgICAgICAgbGV0IGVuZGVkID0gbWF0Y2ggbGVmdCB7CiAgICAgICAgICAgIE9rKDApID0+IHNlbGYuYXBwLmNhbGwoIlF1aXQiLCAmW10pLm1hcCh8X3wgKCkpLAogICAgICAgICAgICAvLyBUaGUgdXNlciBvcGVuZWQgc29tZXRoaW5nIGFuZCBPZmZpY2UgcHV0IGl0IGluIGhlcmU6IHRoZWlycyBub3cuCiAgICAgICAgICAgIE9rKF8pID0+IHsKICAgICAgICAgICAgICAgIC8vIChUaGUgbnVtYmVyIGZvciAiYXNrIGV2ZXJ5dGhpbmciIGluIFdvcmQ7IHRydWUgaW4gRXhjZWwuKQogICAgICAgICAgICAgICAgbGV0IGFzayA9IGlmIHNlbGYucHJvZ3JhbSA9PSBQcm9ncmFtOjpQb3dlclBvaW50IHsgMiB9IGVsc2UgeyAtMSB9OwogICAgICAgICAgICAgICAgc2VsZi5hcHAuc2V0KCJEaXNwbGF5QWxlcnRzIiwgYXNrLmludG8oKSkuYW5kX3RoZW4ofCgpfCBzZWxmLmFwcC5zZXQoIlZpc2libGUiLCAoLTEpLmludG8oKSkpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy8gRW5kZWQgYnkgYGVuZGAuCiAgICAgICAgICAgIEVycihlKSA9PiBFcnIoZSksCiAgICAgICAgfTsKICAgICAgICBpZiBsZXQgRXJyKGUpID0gZW5kZWQgewogICAgICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJvZmZpY2U6IHtlfSIpKTsKICAgICAgICB9CiAgICB9Cn0KCi8vLyBBIGZpbGUgbWFkZSBpbiBgb3V0YCwgYW5kIHdoYXQgdG8gYWRkIHRvIGl0cyBuYW1lIGlmIHRoZXJlIGFyZSBzZXZlcmFsLgpwdWIgdHlwZSBNYWRlID0gKFBhdGhCdWYsIFN0cmluZyk7CgpmbiB3b3JkKGRvYzogJk9iaiwgdG86IFRvLCBvdXQ6ICZQYXRoKSAtPiBSZXN1bHQ8VmVjPE1hZGU+PiB7CiAgICBsZXQgZmlsZSA9IG91dC5qb2luKGZvcm1hdCEoIm1hZGUue30iLCB0by5lbmRpbmcoKSkpOwogICAgbWF0Y2ggdG8gewogICAgICAgIFRvOjpEb2N4IHwgVG86OlJ0ZiB8IFRvOjpUeHQgPT4gewogICAgICAgICAgICBsZXQgZm9ybWF0ID0gbWF0Y2ggdG8gewogICAgICAgICAgICAgICAgVG86OkRvY3ggPT4gMTYsCiAgICAgICAgICAgICAgICBUbzo6UnRmID0+IDYsCiAgICAgICAgICAgICAgICBfID0+IDcsCiAgICAgICAgICAgIH07CiAgICAgICAgICAgIC8vIFRoZSBmaWZ0aDogbm90IGFtb25nIHRoZSByZWNlbnQgZmlsZXMuCiAgICAgICAgICAgIGxldCBtdXQgYXJncyA9IHZlYyFbdGV4dCgmZmlsZSksIGZvcm1hdC5pbnRvKCksIG5vbmUoKSwgbm9uZSgpLCBmYWxzZS5pbnRvKCldOwogICAgICAgICAgICBpZiB0byA9PSBUbzo6VHh0IHsKICAgICAgICAgICAgICAgIGFyZ3MuZXh0ZW5kKCgwLi42KS5tYXAofF98IG5vbmUoKSkpOwogICAgICAgICAgICAgICAgYXJncy5wdXNoKFVURjguaW50bygpKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBkb2MuY2FsbCgiU2F2ZUFzMiIsICZhcmdzKT8KICAgICAgICB9CiAgICAgICAgXyA9PiBkb2MuY2FsbCgiRXhwb3J0QXNGaXhlZEZvcm1hdCIsICZbdGV4dCgmZmlsZSksIDE3LmludG8oKV0pPywKICAgIH07CiAgICBPayh2ZWMhWyhmaWxlLCBTdHJpbmc6Om5ldygpKV0pCn0KCi8vLyBDU1YgaG9sZHMgb25lIHNoZWV0OiBlYWNoIGdldHMgYSBmaWxlLgpmbiBleGNlbChib29rOiAmT2JqLCB0bzogVG8sIG91dDogJlBhdGgpIC0+IFJlc3VsdDxWZWM8TWFkZT4+IHsKICAgIGxldCBmaWxlID0gb3V0LmpvaW4oZm9ybWF0ISgibWFkZS57fSIsIHRvLmVuZGluZygpKSk7CiAgICBtYXRjaCB0byB7CiAgICAgICAgVG86Olhsc3ggPT4gYm9vay5jYWxsKCJTYXZlQXMiLCAmW3RleHQoJmZpbGUpLCA1MS5pbnRvKCldKT8sCiAgICAgICAgVG86OkNzdiA9PiB7CiAgICAgICAgICAgIGxldCBzaGVldHMgPSBib29rLm9iamVjdCgiV29ya3NoZWV0cyIsICZbXSk/OwogICAgICAgICAgICByZXR1cm4gKDEuLj1zaGVldHMubnVtYmVyKCJDb3VudCIpPykKICAgICAgICAgICAgICAgIC5tYXAofGl8IHsKICAgICAgICAgICAgICAgICAgICBsZXQgc2hlZXQgPSBzaGVldHMub2JqZWN0KCJJdGVtIiwgJltpLmludG8oKV0pPzsKICAgICAgICAgICAgICAgICAgICBsZXQgbmFtZSA9IHNoZWV0LndvcmRzKCJOYW1lIik/OwogICAgICAgICAgICAgICAgICAgIGxldCBmaWxlID0gb3V0LmpvaW4oZm9ybWF0ISgie2l9LmNzdiIpKTsKICAgICAgICAgICAgICAgICAgICBzaGVldC5jYWxsKCJTYXZlQXMiLCAmW3RleHQoJmZpbGUpLCA2Mi5pbnRvKCldKT87CiAgICAgICAgICAgICAgICAgICAgT2soKGZpbGUsIG5hbWUpKQogICAgICAgICAgICAgICAgfSkKICAgICAgICAgICAgICAgIC5jb2xsZWN0KCk7CiAgICAgICAgfQogICAgICAgIF8gPT4gYm9vay5jYWxsKCJFeHBvcnRBc0ZpeGVkRm9ybWF0IiwgJlswLmludG8oKSwgdGV4dCgmZmlsZSldKT8sCiAgICB9OwogICAgT2sodmVjIVsoZmlsZSwgU3RyaW5nOjpuZXcoKSldKQp9CgpmbiBwb3dlcnBvaW50KHNob3c6ICZPYmosIHRvOiBUbywgb3V0OiAmUGF0aCkgLT4gUmVzdWx0PFZlYzxNYWRlPj4gewogICAgbGV0IGZpbGUgPSBvdXQuam9pbihmb3JtYXQhKCJtYWRlLnt9IiwgdG8uZW5kaW5nKCkpKTsKICAgIGxldCBmb3JtYXQgPSBpZiB0byA9PSBUbzo6UHB0eCB7IDI0IH0gZWxzZSB7IDMyIH07CiAgICBzaG93LmNhbGwoIlNhdmVBcyIsICZbdGV4dCgmZmlsZSksIGZvcm1hdC5pbnRvKCldKT87CiAgICBPayh2ZWMhWyhmaWxlLCBTdHJpbmc6Om5ldygpKV0pCn0KCi8vLyBNYWtlcyBgdG9gIG91dCBvZiBgZmlsZWAsIGludG8gdGhlIGZvbGRlciBgb3V0YC4gYHBpZGAgdGVsbHMgd2hpY2gKLy8vIHByb2dyYW0gaXMgYXQgd29yaywgZm9yIGBlbmRgLgpwdWIgZm4gbWFrZShraW5kOiBLaW5kLCBmaWxlOiAmUGF0aCwgdG86IFRvLCBvdXQ6ICZQYXRoLCBwaWQ6ICZBdG9taWNVMzIsIHN0b3A6ICZBdG9taWNCb29sKSAtPiBSZXN1bHQ8VmVjPE1hZGU+PiB7CiAgICBsZXQgcHJvZ3JhbSA9IFByb2dyYW06Om9mKGtpbmQpLm9rX29yX2Vsc2UoRXJyb3I6OmVtcHR5KT87CiAgICBsZXQgb2ZmaWNlID0gT2ZmaWNlOjpvcGVuKHByb2dyYW0sIHBpZCwgc3RvcCk/OwogICAgbGV0IG1hZGUgPSBpZiBzdG9wLmxvYWQoT3JkZXJpbmc6OlJlbGF4ZWQpIHsgT2soVmVjOjpuZXcoKSkgfSBlbHNlIHsgd29yaygmb2ZmaWNlLCBmaWxlLCB0bywgb3V0KSB9OwogICAgbGV0IG93biA9IG9mZmljZS5vd247CiAgICAvLyBQb3dlclBvaW50IG9ubHkgZ29lcyBvbmNlIG5vdGhpbmcgaG9sZHMgb24gdG8gaXQuCiAgICBkcm9wKG9mZmljZSk7CiAgICBpZiBvd24gewogICAgICAgIHdhaXRfZ29uZShwaWQubG9hZChPcmRlcmluZzo6UmVsYXhlZCkpOwogICAgfQogICAgbWFkZQp9CgpmbiB3b3JrKG9mZmljZTogJk9mZmljZSwgZmlsZTogJlBhdGgsIHRvOiBUbywgb3V0OiAmUGF0aCkgLT4gUmVzdWx0PFZlYzxNYWRlPj4gewogICAgbGV0IG9wZW5lZCA9IG9mZmljZS5vcGVuX2ZpbGUoZmlsZSk/OwogICAgbGV0IG1hZGUgPSBtYXRjaCBvZmZpY2UucHJvZ3JhbSB7CiAgICAgICAgUHJvZ3JhbTo6V29yZCA9PiB3b3JkKCZvcGVuZWQsIHRvLCBvdXQpLAogICAgICAgIFByb2dyYW06OkV4Y2VsID0+IGV4Y2VsKCZvcGVuZWQsIHRvLCBvdXQpLAogICAgICAgIFByb2dyYW06OlBvd2VyUG9pbnQgPT4gcG93ZXJwb2ludCgmb3BlbmVkLCB0bywgb3V0KSwKICAgIH07CiAgICBpZiBsZXQgRXJyKGUpID0gb2ZmaWNlLmNsb3NlX2ZpbGUoJm9wZW5lZCkgewogICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoIm9mZmljZToge2V9IikpOwogICAgfQogICAgbWFkZQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBvbmx5X2FuX29mZmljZV9zdGFydGVkX2Zvcl91c19pc19vdXJzKCkgewogICAgICAgIGxldCBwID0gfGlkLCBwYXJlbnQsIG5hbWU6ICZzdHJ8IChpZCwgcGFyZW50LCBuYW1lLnRvX3N0cmluZygpKTsKICAgICAgICBsZXQgbm93ID0gW3AoMSwgMCwgInN2Y2hvc3QuZXhlIiksIHAoMiwgMCwgImV4cGxvcmVyLmV4ZSIpLCBwKDEwLCAxLCAiV0lOV09SRC5FWEUiKSwgcCgxMSwgMiwgIndpbndvcmQuZXhlIiksIHAoMTIsIDEsICJXaW5Xb3JkLmV4ZSIpXTsKICAgICAgICAvLyAxMCB3YXMgdGhlcmUgYmVmb3JlOyAxMSB3YXMgb3BlbmVkIGJ5IHRoZSB1c2VyIG1lYW53aGlsZS4KICAgICAgICBhc3NlcnRfZXEhKG91cnMoIldJTldPUkQuRVhFIiwgJlsxMF0sICZub3cpLCBTb21lKDEyKSk7CiAgICAgICAgYXNzZXJ0X2VxIShvdXJzKCJXSU5XT1JELkVYRSIsICZbMTAsIDEyXSwgJm5vdyksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEob3VycygiRVhDRUwuRVhFIiwgJltdLCAmbm93KSwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhpc190ZXN0X2lzX2Ftb25nX3RoZV9ydW5uaW5nX3Byb2dyYW1zKCkgewogICAgICAgIGxldCBtZSA9IHN0ZDo6cHJvY2Vzczo6aWQoKTsKICAgICAgICBhc3NlcnQhKHByb2Nlc3NlcygpLml0ZXIoKS5hbnkofHB8IHAuMCA9PSBtZSkpOwogICAgICAgIGFzc2VydCEoIXNob3dzX2Ffd2luZG93KG1lKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGljdHVyZXNfc291bmRfYW5kX3ZpZGVvX25lZWRfbm9fb2ZmaWNlKCkgewogICAgICAgIGFzc2VydCEoUHJvZ3JhbTo6b2YoS2luZDo6UGljdHVyZSkuaXNfbm9uZSgpICYmICFjYW4oS2luZDo6VmlkZW8pKTsKICAgICAgICBhc3NlcnRfZXEhKFByb2dyYW06Om9mKEtpbmQ6OlBkZiksIFNvbWUoUHJvZ3JhbTo6V29yZCkpOwogICAgfQp9Cg==
+//! Documents, spreadsheets and presentations into other formats, by the
+//! Microsoft Office on this PC. It works unseen, on a copy, and runs no
+//! macros; an Office the user is working in is left as it is.
+
+use std::path::{Path, PathBuf};
+use std::sync::atomic::{AtomicBool, AtomicU32, Ordering};
+use std::time::{Duration, Instant};
+
+use windows::Win32::Foundation::{CloseHandle, DISP_E_PARAMNOTFOUND, HWND, LPARAM, RPC_E_CALL_REJECTED, RPC_E_SERVERCALL_RETRYLATER};
+use windows::Win32::System::Com::{
+    CLSCTX_LOCAL_SERVER, CLSIDFromProgID, CoCreateInstance, DISPATCH_FLAGS, DISPATCH_METHOD, DISPATCH_PROPERTYGET, DISPATCH_PROPERTYPUT, DISPPARAMS, EXCEPINFO, IDispatch,
+};
+use windows::Win32::System::Diagnostics::ToolHelp::{CreateToolhelp32Snapshot, PROCESSENTRY32W, Process32FirstW, Process32NextW, TH32CS_SNAPPROCESS};
+use windows::Win32::System::Ole::DISPID_PROPERTYPUT;
+use windows::Win32::System::Threading::{OpenProcess, PROCESS_SYNCHRONIZE, PROCESS_TERMINATE, TerminateProcess, WaitForSingleObject};
+use windows::Win32::System::Variant::{VARIANT, VARIANT_0, VARIANT_0_0, VARIANT_0_0_0, VT_ERROR};
+use windows::Win32::UI::WindowsAndMessaging::{EnumWindows, GetClassNameW, GetWindowThreadProcessId, IsWindowVisible};
+use windows::core::{BOOL, Error, GUID, HRESULT, HSTRING, PCWSTR, Result};
+
+use super::convert::{Kind, To};
+use crate::log;
+
+/// A busy Office is asked again this often, for this long (or, when it should
+/// stop, just long enough to tidy up).
+const AGAIN: Duration = Duration::from_millis(100);
+const PATIENCE: Duration = Duration::from_secs(60);
+const HURRY: Duration = Duration::from_secs(2);
+/// Excel's own word for being busy.
+const EXCEL_BUSY: HRESULT = HRESULT(0x800AC472_u32 as i32);
+/// An Office that was told to quit is gone by then.
+const LEAVING: Duration = Duration::from_secs(5);
+/// Never a real one: a locked file is then refused instead of asked about.
+const NO_PASSWORD: &str = "\u{1}none";
+
+const MACROS_OFF: i32 = 3;
+const UTF8: i32 = 65001;
+
+/// The Office program for a kind of file.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+enum Program {
+    Word,
+    Excel,
+    PowerPoint,
+}
+
+impl Program {
+    fn of(kind: Kind) -> Option<Program> {
+        match kind {
+            Kind::Document | Kind::Pdf => Some(Program::Word),
+            Kind::Sheet => Some(Program::Excel),
+            Kind::Slides => Some(Program::PowerPoint),
+            Kind::Picture | Kind::Sound | Kind::Video => None,
+        }
+    }
+
+    fn class(self) -> Result<GUID> {
+        let name = match self {
+            Program::Word => "Word.Application",
+            Program::Excel => "Excel.Application",
+            Program::PowerPoint => "PowerPoint.Application",
+        };
+        unsafe { CLSIDFromProgID(&HSTRING::from(name)) }
+    }
+
+    fn exe(self) -> &'static str {
+        match self {
+            Program::Word => "WINWORD.EXE",
+            Program::Excel => "EXCEL.EXE",
+            Program::PowerPoint => "POWERPNT.EXE",
+        }
+    }
+
+    /// The collection of its open files.
+    fn files(self) -> &'static str {
+        match self {
+            Program::Word => "Documents",
+            Program::Excel => "Workbooks",
+            Program::PowerPoint => "Presentations",
+        }
+    }
+
+    /// `DisplayAlerts` that asks nothing.
+    fn quiet(self) -> VARIANT {
+        match self {
+            Program::Word => 0.into(),
+            Program::Excel => false.into(),
+            Program::PowerPoint => 1.into(),
+        }
+    }
+}
+
+/// Office can convert this kind here.
+pub fn can(kind: Kind) -> bool {
+    Program::of(kind).is_some_and(|p| p.class().is_ok())
+}
+
+/// A left-out argument.
+fn none() -> VARIANT {
+    let inner = VARIANT_0_0 { vt: VT_ERROR, wReserved1: 0, wReserved2: 0, wReserved3: 0, Anonymous: VARIANT_0_0_0 { scode: DISP_E_PARAMNOTFOUND.0 } };
+    VARIANT { Anonymous: VARIANT_0 { Anonymous: std::mem::ManuallyDrop::new(inner) } }
+}
+
+fn text(p: &Path) -> VARIANT {
+    VARIANT::from(p.to_string_lossy().as_ref())
+}
+
+/// An Office object, used by the names of its members; and whether to hurry.
+struct Obj<'a>(IDispatch, &'a AtomicBool);
+
+impl<'a> Obj<'a> {
+    fn invoke(&self, name: &str, flags: DISPATCH_FLAGS, args: &[VARIANT]) -> Result<VARIANT> {
+        // Arguments go last to first.
+        let mut args: Vec<VARIANT> = args.iter().rev().cloned().collect();
+        let mut put = DISPID_PROPERTYPUT;
+        let mut params = DISPPARAMS { rgvarg: args.as_mut_ptr(), cArgs: args.len() as u32, ..Default::default() };
+        if flags == DISPATCH_PROPERTYPUT {
+            params.rgdispidNamedArgs = &mut put;
+            params.cNamedArgs = 1;
+        }
+        let name = HSTRING::from(name);
+        let since = Instant::now();
+        loop {
+            let mut id = 0;
+            let mut out = VARIANT::default();
+            let mut what = EXCEPINFO::default();
+            // SAFETY: everything pointed at lives to the end of this turn.
+            let done = unsafe {
+                self.0
+                    .GetIDsOfNames(&GUID::zeroed(), &PCWSTR(name.as_ptr()), 1, 0, &mut id)
+                    .and_then(|()| self.0.Invoke(id, &GUID::zeroed(), 0, flags, &params, Some(&mut out), Some(&mut what), None))
+            };
+            let code = match (&done, what.scode) {
+                (Err(e), 0) => e.code(),
+                (_, code) => HRESULT(code),
+            };
+            // SAFETY: filled by this call or empty, and not used after this.
+            unsafe {
+                std::mem::ManuallyDrop::drop(&mut what.bstrSource);
+                std::mem::ManuallyDrop::drop(&mut what.bstrDescription);
+                std::mem::ManuallyDrop::drop(&mut what.bstrHelpFile);
+            }
+            let patience = if self.1.load(Ordering::Relaxed) { HURRY } else { PATIENCE };
+            match done {
+                Ok(()) => return Ok(out),
+                Err(_) if [RPC_E_CALL_REJECTED, RPC_E_SERVERCALL_RETRYLATER, EXCEL_BUSY].contains(&code) && since.elapsed() < patience => std::thread::sleep(AGAIN),
+                // Its description names the file: that stays out of the log.
+                Err(_) => return Err(Error::new(code, name.to_string_lossy())),
+            }
+        }
+    }
+
+    fn call(&self, name: &str, args: &[VARIANT]) -> Result<VARIANT> {
+        self.invoke(name, DISPATCH_METHOD | DISPATCH_PROPERTYGET, args)
+    }
+
+    fn set(&self, name: &str, v: VARIANT) -> Result<()> {
+        self.invoke(name, DISPATCH_PROPERTYPUT, &[v]).map(|_| ())
+    }
+
+    fn object(&self, name: &str, args: &[VARIANT]) -> Result<Obj<'a>> {
+        IDispatch::try_from(&self.call(name, args)?).map(|o| Obj(o, self.1))
+    }
+
+    fn number(&self, name: &str) -> Result<i32> {
+        i32::try_from(&self.call(name, &[])?)
+    }
+
+    fn words(&self, name: &str) -> Result<String> {
+        windows::core::BSTR::try_from(&self.call(name, &[])?).map(|s| String::from_utf16_lossy(&s))
+    }
+}
+
+/// The running programs: number, parent's number, name.
+fn processes() -> Vec<(u32, u32, String)> {
+    let mut out = Vec::new();
+    unsafe {
+        let Ok(all) = CreateToolhelp32Snapshot(TH32CS_SNAPPROCESS, 0) else { return out };
+        let mut e = PROCESSENTRY32W { dwSize: size_of::<PROCESSENTRY32W>() as u32, ..Default::default() };
+        let mut more = Process32FirstW(all, &mut e).is_ok();
+        while more {
+            let len = e.szExeFile.iter().position(|c| *c == 0).unwrap_or(e.szExeFile.len());
+            out.push((e.th32ProcessID, e.th32ParentProcessID, String::from_utf16_lossy(&e.szExeFile[..len])));
+            more = Process32NextW(all, &mut e).is_ok();
+        }
+        let _ = CloseHandle(all);
+    }
+    out
+}
+
+/// The `exe` Windows started for us: new since `before`, and started by a
+/// Windows service, as no program is that the user opens.
+fn ours(exe: &str, before: &[u32], now: &[(u32, u32, String)]) -> Option<u32> {
+    let is = |name: &str, want: &str| name.eq_ignore_ascii_case(want);
+    let by_service = |parent: u32| now.iter().any(|(id, _, name)| *id == parent && is(name, "svchost.exe"));
+    now.iter().find(|(id, parent, name)| is(name, exe) && !before.contains(id) && by_service(*parent)).map(|p| p.0)
+}
+
+/// The user sees an Office window of `pid`; a mere question isn't one.
+fn shows_a_window(pid: u32) -> bool {
+    const MAIN: [&str; 4] = ["OpusApp", "XLMAIN", "PPTFrameClass", "PP12FrameClass"];
+
+    unsafe extern "system" fn look(h: HWND, l: LPARAM) -> BOOL {
+        // SAFETY: `l` is the pair below, which outlives the call.
+        let (pid, found) = unsafe { &mut *(l.0 as *mut (u32, bool)) };
+        let mut of = 0;
+        unsafe { GetWindowThreadProcessId(h, Some(&mut of)) };
+        if of == *pid && unsafe { IsWindowVisible(h) }.as_bool() {
+            let mut class = [0u16; 32];
+            let n = unsafe { GetClassNameW(h, &mut class) }.max(0) as usize;
+            *found |= MAIN.contains(&String::from_utf16_lossy(&class[..n]).as_str());
+        }
+        BOOL::from(!*found)
+    }
+    let mut ask = (pid, false);
+    unsafe {
+        let _ = EnumWindows(Some(look), LPARAM(&raw mut ask as isize));
+    }
+    ask.1
+}
+
+/// Ends the Office we started, unless the user sees something in it: a file
+/// they opened meanwhile may have landed there.
+pub fn end(pid: u32) {
+    if pid == 0 || shows_a_window(pid) {
+        return;
+    }
+    unsafe {
+        if let Ok(h) = OpenProcess(PROCESS_TERMINATE, false, pid) {
+            let _ = TerminateProcess(h, 1);
+            let _ = CloseHandle(h);
+        }
+    }
+}
+
+/// Waits until a program that was told to quit is gone: the next file must
+/// not go to one that is closing.
+fn wait_gone(pid: u32) {
+    unsafe {
+        if let Ok(h) = OpenProcess(PROCESS_SYNCHRONIZE, false, pid) {
+            WaitForSingleObject(h, LEAVING.as_millis() as u32);
+            let _ = CloseHandle(h);
+        }
+    }
+}
+
+/// An Office program at work.
+struct Office<'a> {
+    program: Program,
+    app: Obj<'a>,
+    /// Nobody else uses it: it was started for this and can go after it.
+    own: bool,
+}
+
+impl<'a> Office<'a> {
+    fn open(program: Program, pid: &AtomicU32, halt: &'a AtomicBool) -> Result<Office<'a>> {
+        let class = program.class()?;
+        let exe = program.exe();
+        let before: Vec<u32> = processes().iter().filter(|p| p.2.eq_ignore_ascii_case(exe)).map(|p| p.0).collect();
+        let app = Obj(unsafe { CoCreateInstance(&class, None, CLSCTX_LOCAL_SERVER) }?, halt);
+        pid.store(ours(exe, &before, &processes()).unwrap_or(0), Ordering::Relaxed);
+        let files = app.object(program.files(), &[])?.number("Count")?;
+        // PowerPoint says -1 for yes, the others true (-1 too, as a number).
+        let seen = app.number("Visible")? != 0;
+        let office = Office { program, app, own: !seen && files == 0 };
+        if office.own {
+            office.app.set("DisplayAlerts", program.quiet())?;
+        } else if program != Program::PowerPoint {
+            // There is only ever one PowerPoint, and it opens files without a
+            // window; in the user's Word or Excel the copy would pop up.
+            return Err(Error::new(RPC_E_CALL_REJECTED, "in use"));
+        }
+        Ok(office)
+    }
+
+    /// Opens it with macros off. What the program did about them before is
+    /// put back at once.
+    fn open_file(&self, file: &Path) -> Result<Obj<'a>> {
+        const MACROS: &str = "AutomationSecurity";
+        let was = self.app.call(MACROS, &[])?;
+        self.app.set(MACROS, MACROS_OFF.into())?;
+        let opened = self.open_safe(file);
+        if let Err(e) = self.app.set(MACROS, was) {
+            log::debug(&format!("office: {e}"));
+        }
+        opened
+    }
+
+    fn open_safe(&self, file: &Path) -> Result<Obj<'a>> {
+        let files = self.app.object(self.program.files(), &[])?;
+        match self.program {
+            // No questions about converting, read only, not in "recent".
+            Program::Word => files.object("Open", &[text(file), false.into(), true.into(), false.into(), NO_PASSWORD.into()]),
+            // Without updating links, read only.
+            Program::Excel => files.object("Open", &[text(file), 0.into(), true.into(), none(), NO_PASSWORD.into()]),
+            // Read only, without a window.
+            Program::PowerPoint => {
+                let with_password = format!("{}::{NO_PASSWORD}::", file.to_string_lossy());
+                files.object("Open", &[with_password.as_str().into(), (-1).into(), 0.into(), 0.into()])
+            }
+        }
+    }
+
+    fn close_file(&self, file: &Obj) -> Result<VARIANT> {
+        match self.program {
+            Program::PowerPoint => file.call("Close", &[]),
+            // Without saving.
+            _ => file.call("Close", &[0.into()]),
+        }
+    }
+}
+
+impl Drop for Office<'_> {
+    fn drop(&mut self) {
+        if !self.own {
+            return;
+        }
+        let left = self.app.object(self.program.files(), &[]).and_then(|f| f.number("Count"));
+        let ended = match left {
+            Ok(0) => self.app.call("Quit", &[]).map(|_| ()),
+            // The user opened something and Office put it in here: theirs now.
+            Ok(_) => {
+                // (The number for "ask everything" in Word; true in Excel.)
+                let ask = if self.program == Program::PowerPoint { 2 } else { -1 };
+                self.app.set("DisplayAlerts", ask.into()).and_then(|()| self.app.set("Visible", (-1).into()))
+            }
+            // Ended by `end`.
+            Err(e) => Err(e),
+        };
+        if let Err(e) = ended {
+            log::debug(&format!("office: {e}"));
+        }
+    }
+}
+
+/// A file made in `out`, and what to add to its name if there are several.
+pub type Made = (PathBuf, String);
+
+fn word(doc: &Obj, to: To, out: &Path) -> Result<Vec<Made>> {
+    let file = out.join(format!("made.{}", to.ending()));
+    match to {
+        To::Docx | To::Rtf | To::Txt => {
+            let format = match to {
+                To::Docx => 16,
+                To::Rtf => 6,
+                _ => 7,
+            };
+            // The fifth: not among the recent files.
+            let mut args = vec![text(&file), format.into(), none(), none(), false.into()];
+            if to == To::Txt {
+                args.extend((0..6).map(|_| none()));
+                args.push(UTF8.into());
+            }
+            doc.call("SaveAs2", &args)?
+        }
+        _ => doc.call("ExportAsFixedFormat", &[text(&file), 17.into()])?,
+    };
+    Ok(vec![(file, String::new())])
+}
+
+/// CSV holds one sheet: each gets a file.
+fn excel(book: &Obj, to: To, out: &Path) -> Result<Vec<Made>> {
+    let file = out.join(format!("made.{}", to.ending()));
+    match to {
+        To::Xlsx => book.call("SaveAs", &[text(&file), 51.into()])?,
+        To::Csv => {
+            let sheets = book.object("Worksheets", &[])?;
+            return (1..=sheets.number("Count")?)
+                .map(|i| {
+                    let sheet = sheets.object("Item", &[i.into()])?;
+                    let name = sheet.words("Name")?;
+                    let file = out.join(format!("{i}.csv"));
+                    sheet.call("SaveAs", &[text(&file), 62.into()])?;
+                    Ok((file, name))
+                })
+                .collect();
+        }
+        _ => book.call("ExportAsFixedFormat", &[0.into(), text(&file)])?,
+    };
+    Ok(vec![(file, String::new())])
+}
+
+fn powerpoint(show: &Obj, to: To, out: &Path) -> Result<Vec<Made>> {
+    let file = out.join(format!("made.{}", to.ending()));
+    let format = if to == To::Pptx { 24 } else { 32 };
+    show.call("SaveAs", &[text(&file), format.into()])?;
+    Ok(vec![(file, String::new())])
+}
+
+/// Makes `to` out of `file`, into the folder `out`. `pid` tells which
+/// program is at work, for `end`.
+pub fn make(kind: Kind, file: &Path, to: To, out: &Path, pid: &AtomicU32, stop: &AtomicBool) -> Result<Vec<Made>> {
+    let program = Program::of(kind).ok_or_else(Error::empty)?;
+    let office = Office::open(program, pid, stop)?;
+    let made = if stop.load(Ordering::Relaxed) { Ok(Vec::new()) } else { work(&office, file, to, out) };
+    let own = office.own;
+    // PowerPoint only goes once nothing holds on to it.
+    drop(office);
+    if own {
+        wait_gone(pid.load(Ordering::Relaxed));
+    }
+    made
+}
+
+fn work(office: &Office, file: &Path, to: To, out: &Path) -> Result<Vec<Made>> {
+    let opened = office.open_file(file)?;
+    let made = match office.program {
+        Program::Word => word(&opened, to, out),
+        Program::Excel => excel(&opened, to, out),
+        Program::PowerPoint => powerpoint(&opened, to, out),
+    };
+    if let Err(e) = office.close_file(&opened) {
+        log::debug(&format!("office: {e}"));
+    }
+    made
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn only_an_office_started_for_us_is_ours() {
+        let p = |id, parent, name: &str| (id, parent, name.to_string());
+        let now = [p(1, 0, "svchost.exe"), p(2, 0, "explorer.exe"), p(10, 1, "WINWORD.EXE"), p(11, 2, "winword.exe"), p(12, 1, "WinWord.exe")];
+        // 10 was there before; 11 was opened by the user meanwhile.
+        assert_eq!(ours("WINWORD.EXE", &[10], &now), Some(12));
+        assert_eq!(ours("WINWORD.EXE", &[10, 12], &now), None);
+        assert_eq!(ours("EXCEL.EXE", &[], &now), None);
+    }
+
+    #[test]
+    fn this_test_is_among_the_running_programs() {
+        let me = std::process::id();
+        assert!(processes().iter().any(|p| p.0 == me));
+        assert!(!shows_a_window(me));
+    }
+
+    #[test]
+    fn pictures_sound_and_video_need_no_office() {
+        assert!(Program::of(Kind::Picture).is_none() && !can(Kind::Video));
+        assert_eq!(Program::of(Kind::Pdf), Some(Program::Word));
+    }
+}

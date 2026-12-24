@@ -1,1 +1,194 @@
-Ly8hIEtlZXBzIGBsYW5nL2tleXMudHh0YCBpbiBzdGVwIHdpdGggdGhlIGNvZGUsIGFuZCBjaGVja3MgdGhlIGxhbmd1YWdlCi8vISBmaWxlcyBhZ2FpbnN0IGl0LiBUaGUga2V5cyBhcmUgZm91bmQgYnkgcmVhZGluZyB0aGUgc291cmNlIGZvcgovLyEgYHRyKCLigKYiKWAsIGB0cmYoIuKApiIpYCBhbmQgYGshKCLigKYiKWAgd2l0aCBhIHN0cmluZyBsaXRlcmFsLgoKdXNlIHN0ZDo6Y29sbGVjdGlvbnM6OntCVHJlZU1hcCwgQlRyZWVTZXR9Owp1c2Ugc3RkOjpwYXRoOjpQYXRoOwoKdXNlIHN1cGVyOjp7TGFuZywgZW50cnksIHBsYWNlaG9sZGVyc307Cgpjb25zdCBLRVlTOiAmc3RyID0gaW5jbHVkZV9zdHIhKCJsYW5nL2tleXMudHh0Iik7CgovLy8gVGhlIHN0cmluZyBsaXRlcmFscyBtYXJrZWQgaW4gYHNyY2A6IChrZXksIHdoZXJlIGl0IGlzKS4KcHViIGZuIHNjYW4oc3JjOiAmc3RyKSAtPiBWZWM8U3RyaW5nPiB7CiAgICBsZXQgYnl0ZXMgPSBzcmMuYXNfYnl0ZXMoKTsKICAgIGxldCBtdXQgb3V0ID0gVmVjOjpuZXcoKTsKICAgIGZvciBtYXJrZXIgaW4gWyJ0cigiLCAidHJmKCIsICJrISgiXSB7CiAgICAgICAgbGV0IG11dCBmcm9tID0gMDsKICAgICAgICB3aGlsZSBsZXQgU29tZShhdCkgPSBzcmNbZnJvbS4uXS5maW5kKG1hcmtlcikubWFwKHxpfCBpICsgZnJvbSkgewogICAgICAgICAgICBmcm9tID0gYXQgKyBtYXJrZXIubGVuKCk7CiAgICAgICAgICAgIC8vIGBzdHIoYCwgYGF0dHIoYOKApjogcGFydCBvZiBhIGxvbmdlciBuYW1lLgogICAgICAgICAgICBpZiBhdCA+IDAgJiYgKGJ5dGVzW2F0IC0gMV0uaXNfYXNjaWlfYWxwaGFudW1lcmljKCkgfHwgYnl0ZXNbYXQgLSAxXSA9PSBiJ18nKSB7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBsZXQgcmVzdCA9IHNyY1tmcm9tLi5dLnRyaW1fc3RhcnQoKTsKICAgICAgICAgICAgaWYgbGV0IFNvbWUobGl0KSA9IHJlc3Quc3RyaXBfcHJlZml4KCciJykKICAgICAgICAgICAgICAgICYmIGxldCBTb21lKHMpID0gbGl0ZXJhbChsaXQpCiAgICAgICAgICAgIHsKICAgICAgICAgICAgICAgIG91dC5wdXNoKHMpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgb3V0Cn0KCi8vLyBUaGUgdGV4dCBvZiBhIHN0cmluZyBsaXRlcmFsIHdob3NlIG9wZW5pbmcgcXVvdGUgaXMganVzdCBiZWZvcmUgYHNgLgpmbiBsaXRlcmFsKHM6ICZzdHIpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgIGxldCBtdXQgb3V0ID0gU3RyaW5nOjpuZXcoKTsKICAgIGxldCBtdXQgY2hhcnMgPSBzLmNoYXJzKCkucGVla2FibGUoKTsKICAgIHdoaWxlIGxldCBTb21lKGMpID0gY2hhcnMubmV4dCgpIHsKICAgICAgICBtYXRjaCBjIHsKICAgICAgICAgICAgJyInID0+IHJldHVybiBTb21lKG91dCksCiAgICAgICAgICAgICdcXCcgPT4gbWF0Y2ggY2hhcnMubmV4dCgpPyB7CiAgICAgICAgICAgICAgICAnbicgPT4gb3V0LnB1c2goJ1xuJyksCiAgICAgICAgICAgICAgICAndCcgPT4gb3V0LnB1c2goJ1x0JyksCiAgICAgICAgICAgICAgICAncicgPT4gb3V0LnB1c2goJ1xyJyksCiAgICAgICAgICAgICAgICAnMCcgPT4gb3V0LnB1c2goJ1wwJyksCiAgICAgICAgICAgICAgICAnXFwnID0+IG91dC5wdXNoKCdcXCcpLAogICAgICAgICAgICAgICAgJyInID0+IG91dC5wdXNoKCciJyksCiAgICAgICAgICAgICAgICAnXCcnID0+IG91dC5wdXNoKCdcJycpLAogICAgICAgICAgICAgICAgJ3UnID0+IHsKICAgICAgICAgICAgICAgICAgICBsZXQgaGV4OiBTdHJpbmcgPSBjaGFycy5ieV9yZWYoKS5za2lwKDEpLnRha2Vfd2hpbGUofGN8ICpjICE9ICd9JykuY29sbGVjdCgpOwogICAgICAgICAgICAgICAgICAgIG91dC5wdXNoKGNoYXI6OmZyb21fdTMyKHUzMjo6ZnJvbV9zdHJfcmFkaXgoJmhleCwgMTYpLm9rKCk/KT8pOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICAgICAgJ1xuJyB8ICdccicgPT4gewogICAgICAgICAgICAgICAgICAgIHdoaWxlIGNoYXJzLnBlZWsoKS5pc19zb21lX2FuZCh8Y3wgYy5pc193aGl0ZXNwYWNlKCkpIHsKICAgICAgICAgICAgICAgICAgICAgICAgY2hhcnMubmV4dCgpOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIG90aGVyID0+IG91dC5wdXNoKG90aGVyKSwKICAgICAgICAgICAgfSwKICAgICAgICAgICAgYyA9PiBvdXQucHVzaChjKSwKICAgICAgICB9CiAgICB9CiAgICBOb25lCn0KCi8vLyBFdmVyeSBrZXkgbWFya2VkIGluIHRoZSBzb3VyY2UgZmlsZXMgdW5kZXIgYGRpcmAgKGJ1dCBub3QgdGhpcyBtb2R1bGUncwovLy8gb3duLCB3aG9zZSBleGFtcGxlcyBhcmUgbm8ga2V5cyksIHdpdGggdGhlIGZpbGUgb2YgaXRzIGZpcnN0IHVzZS4KZm4ga2V5c19pbihkaXI6ICZQYXRoLCBmb3VuZDogJm11dCBCVHJlZU1hcDxTdHJpbmcsIFN0cmluZz4pIHsKICAgIGxldCBPayhlbnRyaWVzKSA9IHN0ZDo6ZnM6OnJlYWRfZGlyKGRpcikgZWxzZSB7IHJldHVybiB9OwogICAgZm9yIGUgaW4gZW50cmllcy5mbGF0dGVuKCkgewogICAgICAgIGxldCBwYXRoID0gZS5wYXRoKCk7CiAgICAgICAgaWYgcGF0aC5pc19kaXIoKSB7CiAgICAgICAgICAgIGlmIHBhdGguZmlsZV9uYW1lKCkuaXNfc29tZV9hbmQofG58IG4gIT0gImkxOG4iKSB7CiAgICAgICAgICAgICAgICBrZXlzX2luKCZwYXRoLCBmb3VuZCk7CiAgICAgICAgICAgIH0KICAgICAgICB9IGVsc2UgaWYgcGF0aC5leHRlbnNpb24oKS5pc19zb21lX2FuZCh8eHwgeCA9PSAicnMiKSB7CiAgICAgICAgICAgIGxldCB0ZXh0ID0gc3RkOjpmczo6cmVhZF90b19zdHJpbmcoJnBhdGgpLnVud3JhcF9vcl9kZWZhdWx0KCk7CiAgICAgICAgICAgIGZvciBrIGluIHNjYW4oJnRleHQpIHsKICAgICAgICAgICAgICAgIGZvdW5kLmVudHJ5KGspLm9yX2luc2VydF93aXRoKHx8IHBhdGguc3RyaXBfcHJlZml4KGVudiEoIkNBUkdPX01BTklGRVNUX0RJUiIpKS51bndyYXBfb3IoJnBhdGgpLmRpc3BsYXkoKS50b19zdHJpbmcoKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCmZuIGNvZGVfa2V5cygpIC0+IEJUcmVlTWFwPFN0cmluZywgU3RyaW5nPiB7CiAgICBsZXQgbXV0IGZvdW5kID0gQlRyZWVNYXA6Om5ldygpOwogICAga2V5c19pbigmUGF0aDo6bmV3KGVudiEoIkNBUkdPX01BTklGRVNUX0RJUiIpKS5qb2luKCJzcmMiKSwgJm11dCBmb3VuZCk7CiAgICBmb3VuZAp9CgpmbiBsaXN0ZWRfa2V5cygpIC0+IEJUcmVlU2V0PCYnc3RhdGljIHN0cj4gewogICAgS0VZUy5saW5lcygpLm1hcCh8bHwgbC50cmltX2VuZF9tYXRjaGVzKCdccicpKS5maWx0ZXIofGx8ICFsLmlzX2VtcHR5KCkgJiYgIWwuc3RhcnRzX3dpdGgoJyMnKSkuY29sbGVjdCgpCn0KCiNbdGVzdF0KZm4gdGhlX3NjYW5fZmluZHNfbWFya2VkX2xpdGVyYWxzKCkgewogICAgbGV0IHNyYyA9IHIjIgogICAgICAgIHAudGV4dCh0cigiV2ktRmkiKSwgcik7CiAgICAgICAgbGV0IHMgPSB0cmYoICJWb2x1bWUge30lIiwgJlsmdl0pOwogICAgICAgIGNvbnN0IE86ICZbKCZzdHIsICZzdHIpXSA9ICZbKCJhIiwgayEoIlRoaW4gbGluZSIpKV07CiAgICAgICAgbGV0IG4gPSBzdHIoIm5vdCB0aGlzIik7IGF0dHIoIm5vciB0aGlzIik7IHRyKG5hbWUpOwogICAgICAgIGNyYXRlOjppMThuOjp0cigiU2F5IFwiaGlcIlx1ezIwMjZ9Iik7CiAgICAgICAgdHIoIkxvbmcgXAogICAgICAgICAgICBsaW5lIik7CiAgICAiIzsKICAgIGFzc2VydF9lcSEoc2NhbihzcmMpLCBbIldpLUZpIiwgIlNheSBcImhpXCLigKYiLCAiTG9uZyBsaW5lIiwgIlZvbHVtZSB7fSUiLCAiVGhpbiBsaW5lIl0pOwp9CgojW3Rlc3RdCmZuIGtleXNfYXJlX3NpbmdsZV9saW5lc193aXRob3V0X3NwYWNlc19hdF90aGVfZW5kcygpIHsKICAgIGZvciAoaywgZmlsZSkgaW4gY29kZV9rZXlzKCkgewogICAgICAgIGFzc2VydCEoIWsuaXNfZW1wdHkoKSwgImFuIGVtcHR5IGtleSBpbiB7ZmlsZX0iKTsKICAgICAgICBhc3NlcnQhKCFrLmNvbnRhaW5zKFsnXG4nLCAnXHInLCAnXHQnXSksICJ7azo/fSBpbiB7ZmlsZX06IGEga2V5IGlzIG9uZSBsaW5lIHdpdGhvdXQgdGFicyIpOwogICAgICAgIGFzc2VydF9lcSEoay50cmltKCksIGssICJ7azo/fSBpbiB7ZmlsZX06IG5vIHNwYWNlcyBhdCBpdHMgZW5kcyIpOwogICAgICAgIGFzc2VydCEoIWsuc3RhcnRzX3dpdGgoJyMnKSwgIntrOj99IGluIHtmaWxlfTogd291bGQgYmUgYSBjb21tZW50Iik7CiAgICB9Cn0KCi8vLyBFdmVyeSBrZXkgaW4gdGhlIGNvZGUgaXMgaW4ga2V5cy50eHQsIGFuZCBub3RoaW5nIGVsc2UuIEFmdGVyIGNoYW5naW5nCi8vLyBzdHJpbmdzLCBgTlBfV1JJVEVfS0VZUz0xIGNhcmdvIHRlc3Qga2V5c190eHRgIHdyaXRlcyBpdCBhZ2Fpbi4KI1t0ZXN0XQpmbiBrZXlzX3R4dF9saXN0c19ldmVyeV9rZXlfaW5fdGhlX2NvZGUoKSB7CiAgICBsZXQgY29kZSA9IGNvZGVfa2V5cygpOwogICAgaWYgc3RkOjplbnY6OnZhcl9vcygiTlBfV1JJVEVfS0VZUyIpLmlzX3NvbWUoKSB7CiAgICAgICAgbGV0IG11dCB0ZXh0OiBTdHJpbmcgPSBjb2RlLmtleXMoKS5tYXAofGt8IGZvcm1hdCEoIntrfVxuIikpLmNvbGxlY3QoKTsKICAgICAgICBpZiB0ZXh0LmlzX2VtcHR5KCkgewogICAgICAgICAgICB0ZXh0LnB1c2goJ1xuJyk7CiAgICAgICAgfQogICAgICAgIHN0ZDo6ZnM6OndyaXRlKFBhdGg6Om5ldyhlbnYhKCJDQVJHT19NQU5JRkVTVF9ESVIiKSkuam9pbigic3JjL2kxOG4vbGFuZy9rZXlzLnR4dCIpLCB0ZXh0KS51bndyYXAoKTsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBsZXQgbGlzdGVkID0gbGlzdGVkX2tleXMoKTsKICAgIGxldCBtaXNzaW5nOiBWZWM8U3RyaW5nPiA9IGNvZGUuaXRlcigpLmZpbHRlcih8KGssIF8pfCAhbGlzdGVkLmNvbnRhaW5zKGsuYXNfc3RyKCkpKS5tYXAofChrLCBmKXwgZm9ybWF0ISgie2s6P30gKHtmfSkiKSkuY29sbGVjdCgpOwogICAgbGV0IHVudXNlZDogVmVjPCYmc3RyPiA9IGxpc3RlZC5pdGVyKCkuZmlsdGVyKHxrfCAhY29kZS5jb250YWluc19rZXkoKiprKSkuY29sbGVjdCgpOwogICAgYXNzZXJ0IShtaXNzaW5nLmlzX2VtcHR5KCkgJiYgdW51c2VkLmlzX2VtcHR5KCksICJrZXlzLnR4dCBpcyBvdXQgb2YgZGF0ZSAoTlBfV1JJVEVfS0VZUz0xIGNhcmdvIHRlc3Qga2V5c190eHQpOlxubWlzc2luZzoge21pc3Npbmc6Iz99XG5ub3QgaW4gdGhlIGNvZGU6IHt1bnVzZWQ6Iz99Iik7CiAgICBsZXQgbGluZXM6IFZlYzwmc3RyPiA9IEtFWVMubGluZXMoKS5jb2xsZWN0KCk7CiAgICBsZXQgbXV0IHNvcnRlZCA9IGxpbmVzLmNsb25lKCk7CiAgICBzb3J0ZWQuc29ydCgpOwogICAgc29ydGVkLmRlZHVwKCk7CiAgICBhc3NlcnRfZXEhKGxpbmVzLCBzb3J0ZWQsICJrZXlzLnR4dCBpcyBzb3J0ZWQsIG9uZSBrZXkgcGVyIGxpbmUiKTsKfQoKLy8vIEVhY2ggbGluZSBvZiBlYWNoIGxhbmd1YWdlIGZpbGUgaXMgYSBrbm93biBrZXksIGEgVEFCIGFuZCBpdHMKLy8vIHRyYW5zbGF0aW9uIHdpdGggYXMgbWFueSBge31gIGFzIHRoZSBrZXkuCiNbdGVzdF0KZm4gbGFuZ3VhZ2VfZmlsZXNfYXJlX3dlbGxfZm9ybWVkKCkgewogICAgbGV0IGxpc3RlZCA9IGxpc3RlZF9rZXlzKCk7CiAgICBsZXQgbXV0IHByb2JsZW1zID0gVmVjOjpuZXcoKTsKICAgIGZvciBsYW5nIGluIExhbmc6OkFMTC5pbnRvX2l0ZXIoKS5maWx0ZXIofGx8ICpsICE9IExhbmc6OkVuKSB7CiAgICAgICAgbGV0IG11dCBzZWVuID0gQlRyZWVTZXQ6Om5ldygpOwogICAgICAgIGZvciAobiwgbGluZSkgaW4gbGFuZy5maWxlKCkuc3RyaXBfcHJlZml4KCdcdXtGRUZGfScpLnVud3JhcF9vcihsYW5nLmZpbGUoKSkubGluZXMoKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgICAgIGxldCBsaW5lID0gbGluZS50cmltX2VuZF9tYXRjaGVzKCdccicpOwogICAgICAgICAgICBsZXQgYXQgPSBmb3JtYXQhKCJ7fS50eHQgbGluZSB7fSIsIGxhbmcuY29kZSgpLCBuICsgMSk7CiAgICAgICAgICAgIGlmIGxpbmUuaXNfZW1wdHkoKSB8fCBsaW5lLnN0YXJ0c193aXRoKCcjJykgewogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgbGluZS5tYXRjaGVzKCdcdCcpLmNvdW50KCkgIT0gMSB7CiAgICAgICAgICAgICAgICBwcm9ibGVtcy5wdXNoKGZvcm1hdCEoInthdH06IG5lZWRzIGV4YWN0bHkgb25lIFRBQiBiZXR3ZWVuIHRoZSBFbmdsaXNoIGFuZCB0aGUgdHJhbnNsYXRpb24iKSk7CiAgICAgICAgICAgICAgICBjb250aW51ZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBsZXQgU29tZSgoa2V5LCB0ZXh0KSkgPSBlbnRyeShsaW5lKSBlbHNlIHsKICAgICAgICAgICAgICAgIHByb2JsZW1zLnB1c2goZm9ybWF0ISgie2F0fTogdGhlIEVuZ2xpc2ggb3IgdGhlIHRyYW5zbGF0aW9uIGlzIGVtcHR5IikpOwogICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgIH07CiAgICAgICAgICAgIGlmICFsaXN0ZWQuY29udGFpbnMoa2V5KSB7CiAgICAgICAgICAgICAgICBwcm9ibGVtcy5wdXNoKGZvcm1hdCEoInthdH06IHtrZXk6P30gaXMgbm90IGluIGtleXMudHh0IikpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIHBsYWNlaG9sZGVycyhrZXkpICE9IHBsYWNlaG9sZGVycyh0ZXh0KSB7CiAgICAgICAgICAgICAgICBwcm9ibGVtcy5wdXNoKGZvcm1hdCEoInthdH06IHtrZXk6P30gaGFzIHt9IHt7fX0gYnV0IHRoZSB0cmFuc2xhdGlvbiBoYXMge30iLCBwbGFjZWhvbGRlcnMoa2V5KSwgcGxhY2Vob2xkZXJzKHRleHQpKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgIXNlZW4uaW5zZXJ0KGtleSkgewogICAgICAgICAgICAgICAgcHJvYmxlbXMucHVzaChmb3JtYXQhKCJ7YXR9OiB7a2V5Oj99IGlzIHRoZXJlIHR3aWNlIikpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQogICAgYXNzZXJ0IShwcm9ibGVtcy5pc19lbXB0eSgpLCAie30iLCBwcm9ibGVtcy5qb2luKCJcbiIpKTsKfQoKLy8vIFVuLWlnbm9yZSB3aGVuIHRoZSB0cmFuc2xhdGlvbnMgYXJlIGRvbmU6IGV2ZXJ5IGtleSBoYXMgYSB0cmFuc2xhdGlvbgovLy8gaW4gZXZlcnkgbGFuZ3VhZ2UgZmlsZS4KI1t0ZXN0XQpmbiBldmVyeV9rZXlfaXNfdHJhbnNsYXRlZF9pbl9ldmVyeV9sYW5ndWFnZSgpIHsKICAgIGxldCBsaXN0ZWQgPSBsaXN0ZWRfa2V5cygpOwogICAgbGV0IG11dCByZXBvcnQgPSBWZWM6Om5ldygpOwogICAgZm9yIGxhbmcgaW4gTGFuZzo6QUxMLmludG9faXRlcigpLmZpbHRlcih8bHwgKmwgIT0gTGFuZzo6RW4pIHsKICAgICAgICBsZXQgdGFibGUgPSBzdXBlcjo6cGFyc2UobGFuZy5maWxlKCkpOwogICAgICAgIGxldCBtaXNzaW5nOiBWZWM8JiZzdHI+ID0gbGlzdGVkLml0ZXIoKS5maWx0ZXIofGt8ICF0YWJsZS5jb250YWluc19rZXkoKiprKSkuY29sbGVjdCgpOwogICAgICAgIGlmICFtaXNzaW5nLmlzX2VtcHR5KCkgewogICAgICAgICAgICByZXBvcnQucHVzaChmb3JtYXQhKCJ7fToge30gb2Yge30gbWlzc2luZywgZS5nLiB7Oj99IiwgbGFuZy5jb2RlKCksIG1pc3NpbmcubGVuKCksIGxpc3RlZC5sZW4oKSwgJm1pc3NpbmdbLi5taXNzaW5nLmxlbigpLm1pbig1KV0pKTsKICAgICAgICB9CiAgICB9CiAgICBhc3NlcnQhKHJlcG9ydC5pc19lbXB0eSgpLCAie30iLCByZXBvcnQuam9pbigiXG4iKSk7Cn0K
+//! Keeps `lang/keys.txt` in step with the code, and checks the language
+//! files against it. The keys are found by reading the source for
+//! `tr("…")`, `trf("…")` and `k!("…")` with a string literal.
+
+use std::collections::{BTreeMap, BTreeSet};
+use std::path::Path;
+
+use super::{Lang, entry, placeholders};
+
+const KEYS: &str = include_str!("lang/keys.txt");
+
+/// The string literals marked in `src`: (key, where it is).
+pub fn scan(src: &str) -> Vec<String> {
+    let bytes = src.as_bytes();
+    let mut out = Vec::new();
+    for marker in ["tr(", "trf(", "k!("] {
+        let mut from = 0;
+        while let Some(at) = src[from..].find(marker).map(|i| i + from) {
+            from = at + marker.len();
+            // `str(`, `attr(`…: part of a longer name.
+            if at > 0 && (bytes[at - 1].is_ascii_alphanumeric() || bytes[at - 1] == b'_') {
+                continue;
+            }
+            let rest = src[from..].trim_start();
+            if let Some(lit) = rest.strip_prefix('"')
+                && let Some(s) = literal(lit)
+            {
+                out.push(s);
+            }
+        }
+    }
+    out
+}
+
+/// The text of a string literal whose opening quote is just before `s`.
+fn literal(s: &str) -> Option<String> {
+    let mut out = String::new();
+    let mut chars = s.chars().peekable();
+    while let Some(c) = chars.next() {
+        match c {
+            '"' => return Some(out),
+            '\\' => match chars.next()? {
+                'n' => out.push('\n'),
+                't' => out.push('\t'),
+                'r' => out.push('\r'),
+                '0' => out.push('\0'),
+                '\\' => out.push('\\'),
+                '"' => out.push('"'),
+                '\'' => out.push('\''),
+                'u' => {
+                    let hex: String = chars.by_ref().skip(1).take_while(|c| *c != '}').collect();
+                    out.push(char::from_u32(u32::from_str_radix(&hex, 16).ok()?)?);
+                }
+                '\n' | '\r' => {
+                    while chars.peek().is_some_and(|c| c.is_whitespace()) {
+                        chars.next();
+                    }
+                }
+                other => out.push(other),
+            },
+            c => out.push(c),
+        }
+    }
+    None
+}
+
+/// Every key marked in the source files under `dir` (but not this module's
+/// own, whose examples are no keys), with the file of its first use.
+fn keys_in(dir: &Path, found: &mut BTreeMap<String, String>) {
+    let Ok(entries) = std::fs::read_dir(dir) else { return };
+    for e in entries.flatten() {
+        let path = e.path();
+        if path.is_dir() {
+            if path.file_name().is_some_and(|n| n != "i18n") {
+                keys_in(&path, found);
+            }
+        } else if path.extension().is_some_and(|x| x == "rs") {
+            let text = std::fs::read_to_string(&path).unwrap_or_default();
+            for k in scan(&text) {
+                found.entry(k).or_insert_with(|| path.strip_prefix(env!("CARGO_MANIFEST_DIR")).unwrap_or(&path).display().to_string());
+            }
+        }
+    }
+}
+
+fn code_keys() -> BTreeMap<String, String> {
+    let mut found = BTreeMap::new();
+    keys_in(&Path::new(env!("CARGO_MANIFEST_DIR")).join("src"), &mut found);
+    found
+}
+
+fn listed_keys() -> BTreeSet<&'static str> {
+    KEYS.lines().map(|l| l.trim_end_matches('\r')).filter(|l| !l.is_empty() && !l.starts_with('#')).collect()
+}
+
+#[test]
+fn the_scan_finds_marked_literals() {
+    let src = r#"
+        p.text(tr("Wi-Fi"), r);
+        let s = trf( "Volume {}%", &[&v]);
+        const O: &[(&str, &str)] = &[("a", k!("Thin line"))];
+        let n = str("not this"); attr("nor this"); tr(name);
+        crate::i18n::tr("Say \"hi\"\u{2026}");
+        tr("Long \
+            line");
+    "#;
+    assert_eq!(scan(src), ["Wi-Fi", "Say \"hi\"…", "Long line", "Volume {}%", "Thin line"]);
+}
+
+#[test]
+fn keys_are_single_lines_without_spaces_at_the_ends() {
+    for (k, file) in code_keys() {
+        assert!(!k.is_empty(), "an empty key in {file}");
+        assert!(!k.contains(['\n', '\r', '\t']), "{k:?} in {file}: a key is one line without tabs");
+        assert_eq!(k.trim(), k, "{k:?} in {file}: no spaces at its ends");
+        assert!(!k.starts_with('#'), "{k:?} in {file}: would be a comment");
+    }
+}
+
+/// Every key in the code is in keys.txt, and nothing else. After changing
+/// strings, `NP_WRITE_KEYS=1 cargo test keys_txt` writes it again.
+#[test]
+fn keys_txt_lists_every_key_in_the_code() {
+    let code = code_keys();
+    if std::env::var_os("NP_WRITE_KEYS").is_some() {
+        let mut text: String = code.keys().map(|k| format!("{k}\n")).collect();
+        if text.is_empty() {
+            text.push('\n');
+        }
+        std::fs::write(Path::new(env!("CARGO_MANIFEST_DIR")).join("src/i18n/lang/keys.txt"), text).unwrap();
+        return;
+    }
+    let listed = listed_keys();
+    let missing: Vec<String> = code.iter().filter(|(k, _)| !listed.contains(k.as_str())).map(|(k, f)| format!("{k:?} ({f})")).collect();
+    let unused: Vec<&&str> = listed.iter().filter(|k| !code.contains_key(**k)).collect();
+    assert!(missing.is_empty() && unused.is_empty(), "keys.txt is out of date (NP_WRITE_KEYS=1 cargo test keys_txt):\nmissing: {missing:#?}\nnot in the code: {unused:#?}");
+    let lines: Vec<&str> = KEYS.lines().collect();
+    let mut sorted = lines.clone();
+    sorted.sort();
+    sorted.dedup();
+    assert_eq!(lines, sorted, "keys.txt is sorted, one key per line");
+}
+
+/// Each line of each language file is a known key, a TAB and its
+/// translation with as many `{}` as the key.
+#[test]
+fn language_files_are_well_formed() {
+    let listed = listed_keys();
+    let mut problems = Vec::new();
+    for lang in Lang::ALL.into_iter().filter(|l| *l != Lang::En) {
+        let mut seen = BTreeSet::new();
+        for (n, line) in lang.file().strip_prefix('\u{FEFF}').unwrap_or(lang.file()).lines().enumerate() {
+            let line = line.trim_end_matches('\r');
+            let at = format!("{}.txt line {}", lang.code(), n + 1);
+            if line.is_empty() || line.starts_with('#') {
+                continue;
+            }
+            if line.matches('\t').count() != 1 {
+                problems.push(format!("{at}: needs exactly one TAB between the English and the translation"));
+                continue;
+            }
+            let Some((key, text)) = entry(line) else {
+                problems.push(format!("{at}: the English or the translation is empty"));
+                continue;
+            };
+            if !listed.contains(key) {
+                problems.push(format!("{at}: {key:?} is not in keys.txt"));
+            }
+            if placeholders(key) != placeholders(text) {
+                problems.push(format!("{at}: {key:?} has {} {{}} but the translation has {}", placeholders(key), placeholders(text)));
+            }
+            if !seen.insert(key) {
+                problems.push(format!("{at}: {key:?} is there twice"));
+            }
+        }
+    }
+    assert!(problems.is_empty(), "{}", problems.join("\n"));
+}
+
+/// Un-ignore when the translations are done: every key has a translation
+/// in every language file.
+#[test]
+fn every_key_is_translated_in_every_language() {
+    let listed = listed_keys();
+    let mut report = Vec::new();
+    for lang in Lang::ALL.into_iter().filter(|l| *l != Lang::En) {
+        let table = super::parse(lang.file());
+        let missing: Vec<&&str> = listed.iter().filter(|k| !table.contains_key(**k)).collect();
+        if !missing.is_empty() {
+            report.push(format!("{}: {} of {} missing, e.g. {:?}", lang.code(), missing.len(), listed.len(), &missing[..missing.len().min(5)]));
+        }
+    }
+    assert!(report.is_empty(), "{}", report.join("\n"));
+}

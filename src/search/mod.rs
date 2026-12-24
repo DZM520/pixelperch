@@ -1,1 +1,458 @@
-Ly8hIFF1aWNrIHNlYXJjaDogYXBwcywgV2luZG93cycgc2V0dGluZ3MgcGFnZXMgYW5kIGZpbGVzIGJ5IG5hbWUsIGFzIHlvdQovLyEgdHlwZS4gRXZlcnl0aGluZyBpcyBsb29rZWQgdXAgb24gdGhpcyBQQzsgb25seSAiU2VhcmNoIHRoZSB3ZWIiIGdvZXMKLy8hIG91dCwgYW5kIG9ubHkgd2hlbiBpdCBpcyBwaWNrZWQuCgpwdWIgbW9kIGNhbGM7CnB1YiBtb2QgaW5kZXg7CnB1YiBtb2QgcGFnZXM7CnB1YiBtb2QgcGFuZWw7CnB1YiBtb2QgcmVjZW50OwpwdWIgbW9kIHNoZWxsOwoKdXNlIHN0ZDo6Y29sbGVjdGlvbnM6Okhhc2hNYXA7Cgp1c2UgY3JhdGU6OmkxOG46OntMYW5nLCB0ciwgdHJmfTsKdXNlIHBhZ2VzOjpQQUdFUzsKCi8vLyBBbiBhcHAgZnJvbSBXaW5kb3dzJyBBcHBsaWNhdGlvbnMgZm9sZGVyLgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBzdHJ1Y3QgQXBwSXRlbSB7CiAgICBwdWIgbmFtZTogU3RyaW5nLAogICAgcHViIGlkOiBTdHJpbmcsCn0KCi8vLyBXaGF0IGEgcmVzdWx0IG9wZW5zLgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBlbnVtIFRhcmdldCB7CiAgICBBcHAoU3RyaW5nKSwKICAgIC8vLyBBIHNldHRpbmdzIHBhZ2UncyBhZGRyZXNzLgogICAgUGFnZSgmJ3N0YXRpYyBzdHIpLAogICAgLy8vIEEgZmlsZSdzIG9yIGZvbGRlcidzIHBhdGguCiAgICBGaWxlKFN0cmluZyksCiAgICAvLy8gVGhlIHdvcmRzIHRvIGxvb2sgZm9yIG9uIHRoZSB3ZWIuCiAgICBXZWIoU3RyaW5nKSwKICAgIC8vLyBUaGUgYW5zd2VyIHRvIGEgdHlwZWQgc3VtLCB0byBjb3B5LgogICAgQW5zd2VyKFN0cmluZyksCn0KCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIHN0cnVjdCBGb3VuZCB7CiAgICAvLy8gQSBzZXR0aW5ncyBwYWdlJ3MgaW4gRW5nbGlzaCAoc2VlIGBzaG93bl9uYW1lYCkuCiAgICBwdWIgbmFtZTogU3RyaW5nLAogICAgLy8vIFdoYXQgaXQgaXM6ICJBcHAiLCAiU2V0dGluZ3MiIChpbiBFbmdsaXNoLCBzZWUgYHNob3duX2RldGFpbGApLCBvcgogICAgLy8vIHRoZSBmb2xkZXIgYSBmaWxlIGlzIGluLgogICAgcHViIGRldGFpbDogU3RyaW5nLAogICAgcHViIHRhcmdldDogVGFyZ2V0LAp9CgppbXBsIEZvdW5kIHsKICAgIC8vLyBUaGUgbmFtZSBhcyBzaG93bjogYSBzZXR0aW5ncyBwYWdlJ3MgaW4gdGhlIGN1cnJlbnQgbGFuZ3VhZ2UuCiAgICBwdWIgZm4gc2hvd25fbmFtZSgmc2VsZikgLT4gJnN0ciB7CiAgICAgICAgbWF0Y2ggc2VsZi50YXJnZXQgewogICAgICAgICAgICBUYXJnZXQ6OlBhZ2UoXykgPT4gdHIoJnNlbGYubmFtZSksCiAgICAgICAgICAgIF8gPT4gJnNlbGYubmFtZSwKICAgICAgICB9CiAgICB9CgogICAgLy8vIFdoYXQgaXQgaXMsIGFzIHNob3duOiBhIGZpbGUncyBmb2xkZXIgYXMgaXQgaXMsICJBcHAiIGFuZAogICAgLy8vICJTZXR0aW5ncyIgaW4gdGhlIGN1cnJlbnQgbGFuZ3VhZ2UuCiAgICBwdWIgZm4gc2hvd25fZGV0YWlsKCZzZWxmKSAtPiAmc3RyIHsKICAgICAgICBtYXRjaCBzZWxmLnRhcmdldCB7CiAgICAgICAgICAgIFRhcmdldDo6RmlsZShfKSA9PiAmc2VsZi5kZXRhaWwsCiAgICAgICAgICAgIF8gPT4gdHIoJnNlbGYuZGV0YWlsKSwKICAgICAgICB9CiAgICB9Cn0KCi8vLyBOZXdzIGZyb20gdGhlIGJhY2tncm91bmQuCiNbZGVyaXZlKERlYnVnKV0KcHViIGVudW0gTmV3cyB7CiAgICBBcHBzKFZlYzxBcHBJdGVtPiksCiAgICAvLy8gUGF0aHMgZm9yIHF1ZXN0aW9uIG51bWJlciBgYXNrZWRgLCBuZXdlc3QgZmlyc3Q7IGBOb25lYCB3aGVuIFdpbmRvd3MnCiAgICAvLy8gc2VhcmNoIGNhbid0IGJlIGFza2VkLgogICAgRmlsZXMgeyBhc2tlZDogdTY0LCBwYXRoczogT3B0aW9uPFZlYzxTdHJpbmc+PiB9LAogICAgLy8vIEFuIGljb24ncyBwaXhlbHMgKHByZW11bHRpcGxpZWQgQkdSQSksIGJ5IHdoYXQgaXQgYmVsb25ncyB0by4KICAgIEljb24geyBvZjogU3RyaW5nLCBzaXplOiAodTMyLCB1MzIpLCBwaXhlbHM6IFZlYzx1OD4gfSwKfQoKLy8vIE1vc3QgcmVzdWx0cyBrZXB0Lgpjb25zdCBNT1NUOiB1c2l6ZSA9IDE0OwovLy8gV2hlcmUgYSBmaWxlIHN0YW5kcyBhZ2FpbnN0IGFuIGFwcCB0aGF0IG1hdGNoZXMgYXMgd2VsbC4KY29uc3QgUEFHRV9BRlRFUjogdTMyID0gMjsKY29uc3QgRklMRV9BRlRFUjogdTMyID0gNDsKLy8vIEZpbGVzIG9mIG9uZSBuYW1lIHNob3duIGF0IG1vc3QuCmNvbnN0IFNBTUVfTkFNRTogdXNpemUgPSAyOwoKLy8vIEhvdyB3ZWxsIGBuYW1lYCBhbnN3ZXJzIGBxdWVyeWAsIGxvd2VyIGJlaW5nIGJldHRlcjsgYE5vbmVgOiBub3QgYXQgYWxsLgpwdWIgZm4gc2NvcmUobmFtZTogJnN0ciwgcXVlcnk6ICZzdHIpIC0+IE9wdGlvbjx1MzI+IHsKICAgIGxldCAobmFtZSwgcXVlcnkpID0gKG5hbWUudG9fbG93ZXJjYXNlKCksIHF1ZXJ5LnRyaW0oKS50b19sb3dlcmNhc2UoKSk7CiAgICBpZiBxdWVyeS5pc19lbXB0eSgpIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIGlmIG5hbWUgPT0gcXVlcnkgewogICAgICAgIHJldHVybiBTb21lKDApOwogICAgfQogICAgaWYgbmFtZS5zdGFydHNfd2l0aCgmcXVlcnkpIHsKICAgICAgICByZXR1cm4gU29tZSgxMCk7CiAgICB9CiAgICBsZXQgd29yZHM6IFZlYzwmc3RyPiA9IG5hbWUuc3BsaXQofGM6IGNoYXJ8ICFjLmlzX2FscGhhbnVtZXJpYygpKS5maWx0ZXIofHd8ICF3LmlzX2VtcHR5KCkpLmNvbGxlY3QoKTsKICAgIGxldCBhc2tlZDogVmVjPCZzdHI+ID0gcXVlcnkuc3BsaXRfd2hpdGVzcGFjZSgpLmNvbGxlY3QoKTsKICAgIGlmIGFza2VkLml0ZXIoKS5hbGwofHF8IHdvcmRzLml0ZXIoKS5hbnkofHd8IHcuc3RhcnRzX3dpdGgocSkpKSB7CiAgICAgICAgcmV0dXJuIFNvbWUoMjApOwogICAgfQogICAgbGV0IGluaXRpYWxzOiBTdHJpbmcgPSB3b3Jkcy5pdGVyKCkuZmlsdGVyX21hcCh8d3wgdy5jaGFycygpLm5leHQoKSkuY29sbGVjdCgpOwogICAgaWYgcXVlcnkuY2hhcnMoKS5jb3VudCgpID4gMSAmJiBpbml0aWFscy5zdGFydHNfd2l0aCgmcXVlcnkpIHsKICAgICAgICByZXR1cm4gU29tZSgzMCk7CiAgICB9CiAgICAvLyBPbmUgb3IgdHdvIGxldHRlcnMgaW5zaWRlIGEgd29yZCBtYXRjaCBuZWFybHkgZXZlcnl0aGluZy4KICAgIChxdWVyeS5jaGFycygpLmNvdW50KCkgPiAyICYmIGFza2VkLml0ZXIoKS5hbGwofHF8IG5hbWUuY29udGFpbnMocSkpKS50aGVuX3NvbWUoNTApCn0KCi8vLyBBIHBhdGgncyBsYXN0IHBhcnQsIGFuZCB0aGUgZm9sZGVyIGl0IGlzIGluLgpwdWIgZm4gc3BsaXRfcGF0aChwYXRoOiAmc3RyKSAtPiAoJnN0ciwgJnN0cikgewogICAgcGF0aC5yc3BsaXRfb25jZSgnXFwnKS5tYXBfb3IoKHBhdGgsICIiKSwgfChkaXIsIG5hbWUpfCAobmFtZSwgZGlyKSkKfQoKLy8vIEEgZm9sZGVyIHdpdGggaXRzIG1pZGRsZSBsZWZ0IG91dDogdGhlIGRyaXZlIGFuZCB0aGUgbGFzdCB0d28gbmFtZXMuCmZuIHNob3J0X2ZvbGRlcihkaXI6ICZzdHIpIC0+IFN0cmluZyB7CiAgICBsZXQgcGFydHM6IFZlYzwmc3RyPiA9IGRpci5zcGxpdCgnXFwnKS5jb2xsZWN0KCk7CiAgICBtYXRjaCBwYXJ0cy5hc19zbGljZSgpIHsKICAgICAgICBbZHJpdmUsIF8sIC4uLCBhLCBiXSA9PiBmb3JtYXQhKCJ7ZHJpdmV9XFzigKZcXHthfVxce2J9IiksCiAgICAgICAgXyA9PiBkaXIudG9fc3RyaW5nKCksCiAgICB9Cn0KCi8vLyBDb21tb24gcmVxdWVzdHMgaW4gdGhlIFVJIGxhbmd1YWdlLiBVc2UgZXhhY3QgcGhyYXNlcyBzbyBhIHNob3J0Ci8vLyBmcmFnbWVudCBkb2VzIG5vdCBjcm93ZCBhcHBzIG9yIGZpbGVzIG91dCBvZiB0aGUgbGlzdC4KZm4gbG9jYWxfcGFnZShsYW5nOiBMYW5nLCBxdWVyeTogJnN0cikgLT4gT3B0aW9uPCYnc3RhdGljIHN0cj4gewogICAgaWYgbGFuZyA9PSBMYW5nOjpFbiB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBsZXQgbXV0IHEgPSBxdWVyeS50cmltKCkudG9fbG93ZXJjYXNlKCk7CiAgICBpZiBsYW5nID09IExhbmc6OlRyIHsKICAgICAgICBxID0gcS5yZXBsYWNlKCJpXHV7MzA3fSIsICJpIik7CiAgICB9CiAgICBtYXRjaCAobGFuZywgcS5hc19zdHIoKSkgewogICAgICAgIChMYW5nOjpaaENuLCAi5Y246L296L2v5Lu2IikgPT4gU29tZSgiSW5zdGFsbGVkIGFwcHMiKSwKICAgICAgICAoTGFuZzo6WmhDbiwgIuWIhui+qOeOhyIpID0+IFNvbWUoIkRpc3BsYXkiKSwKICAgICAgICAoTGFuZzo6WmhDbiwgIua3seiJsuaooeW8jyIpID0+IFNvbWUoIkNvbG9ycyIpLAogICAgICAgIChMYW5nOjpaaENuLCAi5aOB57q4IikgPT4gU29tZSgiQmFja2dyb3VuZCIpLAogICAgICAgIChMYW5nOjpaaENuLCAi6Z+z6aKR6L6T5Ye6IikgPT4gU29tZSgiU291bmQiKSwKICAgICAgICAoTGFuZzo6WmhDbiwgIuaXoOe6v+e9kee7nCIpID0+IFNvbWUoIldpLUZpIiksCiAgICAgICAgKExhbmc6OlpoQ24sICLoioLnlLXmqKHlvI8iKSA9PiBTb21lKCJQb3dlciBhbmQgYmF0dGVyeSIpLAogICAgICAgIChMYW5nOjpaaENuLCAi5a2X5Y+3IikgPT4gU29tZSgiVGV4dCBzaXplIiksCiAgICAgICAgKExhbmc6OlpoQ24sICLml7bljLoiKSA9PiBTb21lKCJEYXRlIGFuZCB0aW1lIiksCiAgICAgICAgKExhbmc6OlZpLCAiZ+G7oSDhu6luZyBk4bulbmciKSA9PiBTb21lKCJJbnN0YWxsZWQgYXBwcyIpLAogICAgICAgIChMYW5nOjpWaSwgIsSR4buZIHBow6JuIGdp4bqjaSIpID0+IFNvbWUoIkRpc3BsYXkiKSwKICAgICAgICAoTGFuZzo6VmksICJjaOG6vyDEkeG7mSB04buRaSIpID0+IFNvbWUoIkNvbG9ycyIpLAogICAgICAgIChMYW5nOjpWaSwgImjDrG5oIG7hu4FuIG3DoXkgdMOtbmgiKSA9PiBTb21lKCJCYWNrZ3JvdW5kIiksCiAgICAgICAgKExhbmc6OlZpLCAixJHhuqd1IHJhIMOibSB0aGFuaCIpID0+IFNvbWUoIlNvdW5kIiksCiAgICAgICAgKExhbmc6OlZpLCAibeG6oW5nIGtow7RuZyBkw6J5IikgPT4gU29tZSgiV2ktRmkiKSwKICAgICAgICAoTGFuZzo6VmksICJ0aeG6v3Qga2nhu4dtIHBpbiIpID0+IFNvbWUoIlBvd2VyIGFuZCBiYXR0ZXJ5IiksCiAgICAgICAgKExhbmc6OlZpLCAiY+G7oSBjaOG7ryIpID0+IFNvbWUoIlRleHQgc2l6ZSIpLAogICAgICAgIChMYW5nOjpWaSwgIm3DumkgZ2nhu50iKSA9PiBTb21lKCJEYXRlIGFuZCB0aW1lIiksCiAgICAgICAgKExhbmc6OlJ1LCAi0YPQtNCw0LvQuNGC0Ywg0L/RgNC+0LPRgNCw0LzQvNGDIikgPT4gU29tZSgiSW5zdGFsbGVkIGFwcHMiKSwKICAgICAgICAoTGFuZzo6UnUsICLRgNCw0LfRgNC10YjQtdC90LjQtSDRjdC60YDQsNC90LAiKSA9PiBTb21lKCJEaXNwbGF5IiksCiAgICAgICAgKExhbmc6OlJ1LCAi0YLRkdC80L3QsNGPINGC0LXQvNCwIikgPT4gU29tZSgiQ29sb3JzIiksCiAgICAgICAgKExhbmc6OlJ1LCAi0L7QsdC+0LgiKSA9PiBTb21lKCJCYWNrZ3JvdW5kIiksCiAgICAgICAgKExhbmc6OlJ1LCAi0LLRi9Cy0L7QtCDQt9Cy0YPQutCwIikgPT4gU29tZSgiU291bmQiKSwKICAgICAgICAoTGFuZzo6UnUsICLQsdC10YHQv9GA0L7QstC+0LTQvdCw0Y8g0YHQtdGC0YwiKSA9PiBTb21lKCJXaS1GaSIpLAogICAgICAgIChMYW5nOjpSdSwgItGN0LrQvtC90L7QvNC40Y8g0LfQsNGA0Y/QtNCwIikgPT4gU29tZSgiUG93ZXIgYW5kIGJhdHRlcnkiKSwKICAgICAgICAoTGFuZzo6UnUsICLRgNCw0LfQvNC10YAg0YjRgNC40YTRgtCwIikgPT4gU29tZSgiVGV4dCBzaXplIiksCiAgICAgICAgKExhbmc6OlJ1LCAi0YfQsNGB0L7QstC+0Lkg0L/QvtGP0YEiKSA9PiBTb21lKCJEYXRlIGFuZCB0aW1lIiksCiAgICAgICAgKExhbmc6OktvLCAi7ZSE66Gc6re4656oIOygnOqxsCIpID0+IFNvbWUoIkluc3RhbGxlZCBhcHBzIiksCiAgICAgICAgKExhbmc6OktvLCAi7ZW07IOB64+EIikgPT4gU29tZSgiRGlzcGxheSIpLAogICAgICAgIChMYW5nOjpLbywgIuuLpO2BrCDrqqjrk5wiKSA9PiBTb21lKCJDb2xvcnMiKSwKICAgICAgICAoTGFuZzo6S28sICLrsJTtg5Ug7ZmU66m0IOuwsOqyvSIpID0+IFNvbWUoIkJhY2tncm91bmQiKSwKICAgICAgICAoTGFuZzo6S28sICLsmKTrlJTsmKQg7Lac66ClIikgPT4gU29tZSgiU291bmQiKSwKICAgICAgICAoTGFuZzo6S28sICLrrLTshKAg64Sk7Yq47JuM7YGsIikgPT4gU29tZSgiV2ktRmkiKSwKICAgICAgICAoTGFuZzo6S28sICLrsLDthLDrpqwg7KCI7JW9IikgPT4gU29tZSgiUG93ZXIgYW5kIGJhdHRlcnkiKSwKICAgICAgICAoTGFuZzo6S28sICLquIDsnpAg7YGs6riwIikgPT4gU29tZSgiVGV4dCBzaXplIiksCiAgICAgICAgKExhbmc6OktvLCAi7Iuc6rCE64yAIikgPT4gU29tZSgiRGF0ZSBhbmQgdGltZSIpLAogICAgICAgIChMYW5nOjpKYSwgIuOCouODs+OCpOODs+OCueODiOODvOODqyIpID0+IFNvbWUoIkluc3RhbGxlZCBhcHBzIiksCiAgICAgICAgKExhbmc6OkphLCAi6Kej5YOP5bqmIikgPT4gU29tZSgiRGlzcGxheSIpLAogICAgICAgIChMYW5nOjpKYSwgIuODgOODvOOCr+ODouODvOODiSIpID0+IFNvbWUoIkNvbG9ycyIpLAogICAgICAgIChMYW5nOjpKYSwgIuWjgee0mSIpID0+IFNvbWUoIkJhY2tncm91bmQiKSwKICAgICAgICAoTGFuZzo6SmEsICLpn7Plo7Dlh7rlipsiKSA9PiBTb21lKCJTb3VuZCIpLAogICAgICAgIChMYW5nOjpKYSwgIueEoee3mmxhbiIpID0+IFNvbWUoIldpLUZpIiksCiAgICAgICAgKExhbmc6OkphLCAi44OQ44OD44OG44Oq44O856+A57SEIikgPT4gU29tZSgiUG93ZXIgYW5kIGJhdHRlcnkiKSwKICAgICAgICAoTGFuZzo6SmEsICLmloflrZfjgrXjgqTjgroiKSA9PiBTb21lKCJUZXh0IHNpemUiKSwKICAgICAgICAoTGFuZzo6SmEsICLjgr/jgqTjg6Djgr7jg7zjg7MiKSA9PiBTb21lKCJEYXRlIGFuZCB0aW1lIiksCiAgICAgICAgKExhbmc6OkhpLCAi4KSQ4KSqIOCkueCkn+CkvuCkj+CkgSIpID0+IFNvbWUoIkluc3RhbGxlZCBhcHBzIiksCiAgICAgICAgKExhbmc6OkhpLCAi4KS44KWN4KSV4KWN4KSw4KWA4KSoIOCksOCkv+CknOCkvOClieCksuCljeCkr+ClguCktuCkqCIpID0+IFNvbWUoIkRpc3BsYXkiKSwKICAgICAgICAoTGFuZzo6SGksICLgpKHgpL7gpLDgpY3gpJUg4KSu4KWL4KShIikgPT4gU29tZSgiQ29sb3JzIiksCiAgICAgICAgKExhbmc6OkhpLCAi4KS14KWJ4KSy4KSq4KWH4KSq4KSwIikgPT4gU29tZSgiQmFja2dyb3VuZCIpLAogICAgICAgIChMYW5nOjpIaSwgIuCkkeCkoeCkv+Ckr+CliyDgpIbgpIngpJ/gpKrgpYHgpJ8iKSA9PiBTb21lKCJTb3VuZCIpLAogICAgICAgIChMYW5nOjpIaSwgIuCkteCkvuCkiOCkq+CkvuCkiCIpID0+IFNvbWUoIldpLUZpIiksCiAgICAgICAgKExhbmc6OkhpLCAi4KSs4KWI4KSf4KSw4KWAIOCkuOClh+CkteCksCIpID0+IFNvbWUoIlBvd2VyIGFuZCBiYXR0ZXJ5IiksCiAgICAgICAgKExhbmc6OkhpLCAi4KSr4KS84KWJ4KSo4KWN4KSfIOCkleCkviDgpIbgpJXgpL7gpLAiKSA9PiBTb21lKCJUZXh0IHNpemUiKSwKICAgICAgICAoTGFuZzo6SGksICLgpLjgpK7gpK8g4KSV4KWN4KS34KWH4KSk4KWN4KSwIikgPT4gU29tZSgiRGF0ZSBhbmQgdGltZSIpLAogICAgICAgIChMYW5nOjpQdEJyLCAiZGVzaW5zdGFsYXIgcHJvZ3JhbWEiKSA9PiBTb21lKCJJbnN0YWxsZWQgYXBwcyIpLAogICAgICAgIChMYW5nOjpQdEJyLCAicmVzb2x1w6fDo28iKSA9PiBTb21lKCJEaXNwbGF5IiksCiAgICAgICAgKExhbmc6OlB0QnIsICJtb2RvIGVzY3VybyIpID0+IFNvbWUoIkNvbG9ycyIpLAogICAgICAgIChMYW5nOjpQdEJyLCAicGFwZWwgZGUgcGFyZWRlIikgPT4gU29tZSgiQmFja2dyb3VuZCIpLAogICAgICAgIChMYW5nOjpQdEJyLCAic2HDrWRhIGRlIMOhdWRpbyIpID0+IFNvbWUoIlNvdW5kIiksCiAgICAgICAgKExhbmc6OlB0QnIsICJyZWRlIHNlbSBmaW8iKSA9PiBTb21lKCJXaS1GaSIpLAogICAgICAgIChMYW5nOjpQdEJyLCAiZWNvbm9taWEgZGUgYmF0ZXJpYSIpID0+IFNvbWUoIlBvd2VyIGFuZCBiYXR0ZXJ5IiksCiAgICAgICAgKExhbmc6OlB0QnIsICJ0YW1hbmhvIGRhIGZvbnRlIikgPT4gU29tZSgiVGV4dCBzaXplIiksCiAgICAgICAgKExhbmc6OlB0QnIsICJmdXNvIGhvcsOhcmlvIikgPT4gU29tZSgiRGF0ZSBhbmQgdGltZSIpLAogICAgICAgIChMYW5nOjpFcywgImRlc2luc3RhbGFyIHByb2dyYW1hIikgPT4gU29tZSgiSW5zdGFsbGVkIGFwcHMiKSwKICAgICAgICAoTGFuZzo6RXMsICJyZXNvbHVjacOzbiIpID0+IFNvbWUoIkRpc3BsYXkiKSwKICAgICAgICAoTGFuZzo6RXMsICJtb2RvIG9zY3VybyIpID0+IFNvbWUoIkNvbG9ycyIpLAogICAgICAgIChMYW5nOjpFcywgImZvbmRvIGRlIHBhbnRhbGxhIikgPT4gU29tZSgiQmFja2dyb3VuZCIpLAogICAgICAgIChMYW5nOjpFcywgInNhbGlkYSBkZSBhdWRpbyIpID0+IFNvbWUoIlNvdW5kIiksCiAgICAgICAgKExhbmc6OkVzLCAicmVkIGluYWzDoW1icmljYSIpID0+IFNvbWUoIldpLUZpIiksCiAgICAgICAgKExhbmc6OkVzLCAiYWhvcnJvIGRlIGJhdGVyw61hIikgPT4gU29tZSgiUG93ZXIgYW5kIGJhdHRlcnkiKSwKICAgICAgICAoTGFuZzo6RXMsICJ0YW1hw7FvIGRlIGxldHJhIikgPT4gU29tZSgiVGV4dCBzaXplIiksCiAgICAgICAgKExhbmc6OkVzLCAiem9uYSBob3JhcmlhIikgPT4gU29tZSgiRGF0ZSBhbmQgdGltZSIpLAogICAgICAgIChMYW5nOjpGciwgImTDqXNpbnN0YWxsZXIgdW5lIGFwcGxpY2F0aW9uIikgPT4gU29tZSgiSW5zdGFsbGVkIGFwcHMiKSwKICAgICAgICAoTGFuZzo6RnIsICJyw6lzb2x1dGlvbiIpID0+IFNvbWUoIkRpc3BsYXkiKSwKICAgICAgICAoTGFuZzo6RnIsICJtb2RlIHNvbWJyZSIpID0+IFNvbWUoIkNvbG9ycyIpLAogICAgICAgIChMYW5nOjpGciwgImZvbmQgZOKAmcOpY3JhbiIgfCAiZm9uZCBkJ8OpY3JhbiIpID0+IFNvbWUoIkJhY2tncm91bmQiKSwKICAgICAgICAoTGFuZzo6RnIsICJzb3J0aWUgYXVkaW8iKSA9PiBTb21lKCJTb3VuZCIpLAogICAgICAgIChMYW5nOjpGciwgInLDqXNlYXUgc2FucyBmaWwiKSA9PiBTb21lKCJXaS1GaSIpLAogICAgICAgIChMYW5nOjpGciwgIsOpY29ub21pc2V1ciBkZSBiYXR0ZXJpZSIpID0+IFNvbWUoIlBvd2VyIGFuZCBiYXR0ZXJ5IiksCiAgICAgICAgKExhbmc6OkZyLCAidGFpbGxlIGRlIHBvbGljZSIpID0+IFNvbWUoIlRleHQgc2l6ZSIpLAogICAgICAgIChMYW5nOjpGciwgImZ1c2VhdSBob3JhaXJlIikgPT4gU29tZSgiRGF0ZSBhbmQgdGltZSIpLAogICAgICAgIChMYW5nOjpEZSwgInByb2dyYW1tIGRlaW5zdGFsbGllcmVuIikgPT4gU29tZSgiSW5zdGFsbGVkIGFwcHMiKSwKICAgICAgICAoTGFuZzo6RGUsICJhdWZsw7ZzdW5nIikgPT4gU29tZSgiRGlzcGxheSIpLAogICAgICAgIChMYW5nOjpEZSwgImR1bmtsZXIgbW9kdXMiKSA9PiBTb21lKCJDb2xvcnMiKSwKICAgICAgICAoTGFuZzo6RGUsICJoaW50ZXJncnVuZGJpbGQiKSA9PiBTb21lKCJCYWNrZ3JvdW5kIiksCiAgICAgICAgKExhbmc6OkRlLCAiYXVkaW9hdXNnYWJlIikgPT4gU29tZSgiU291bmQiKSwKICAgICAgICAoTGFuZzo6RGUsICJmdW5rbmV0eiIpID0+IFNvbWUoIldpLUZpIiksCiAgICAgICAgKExhbmc6OkRlLCAiZW5lcmdpZXNwYXJtb2R1cyIpID0+IFNvbWUoIlBvd2VyIGFuZCBiYXR0ZXJ5IiksCiAgICAgICAgKExhbmc6OkRlLCAic2NocmlmdGdyw7bDn2UiKSA9PiBTb21lKCJUZXh0IHNpemUiKSwKICAgICAgICAoTGFuZzo6RGUsICJ6ZWl0em9uZSIpID0+IFNvbWUoIkRhdGUgYW5kIHRpbWUiKSwKICAgICAgICAoTGFuZzo6VHIsICJwcm9ncmFtIGthbGTEsXIiKSA9PiBTb21lKCJJbnN0YWxsZWQgYXBwcyIpLAogICAgICAgIChMYW5nOjpUciwgImVrcmFuIMOnw7Z6w7xuw7xybMO8xJ/DvCIpID0+IFNvbWUoIkRpc3BsYXkiKSwKICAgICAgICAoTGFuZzo6VHIsICJrb3l1IG1vZCIpID0+IFNvbWUoIkNvbG9ycyIpLAogICAgICAgIChMYW5nOjpUciwgImR1dmFyIGthxJ/EsWTEsSIpID0+IFNvbWUoIkJhY2tncm91bmQiKSwKICAgICAgICAoTGFuZzo6VHIsICJzZXMgw6fEsWvEscWfxLEiKSA9PiBTb21lKCJTb3VuZCIpLAogICAgICAgIChMYW5nOjpUciwgImthYmxvc3V6IGHEnyIpID0+IFNvbWUoIldpLUZpIiksCiAgICAgICAgKExhbmc6OlRyLCAicGlsIHRhc2FycnVmdSIpID0+IFNvbWUoIlBvd2VyIGFuZCBiYXR0ZXJ5IiksCiAgICAgICAgKExhbmc6OlRyLCAieWF6xLEgYm95dXR1IikgPT4gU29tZSgiVGV4dCBzaXplIiksCiAgICAgICAgKExhbmc6OlRyLCAic2FhdCBkaWxpbWkiKSA9PiBTb21lKCJEYXRlIGFuZCB0aW1lIiksCiAgICAgICAgXyA9PiBOb25lLAogICAgfQp9CgovLy8gVGhlIHJlc3VsdHMgZm9yIGBxdWVyeWAsIHRoZSBiZXN0IGZpcnN0LiBgZmlsZXNgIGFyZSBwYXRocyB0aGF0IGFscmVhZHkKLy8vIG1hdGNoLCB0aGUgbmV3ZXN0IGZpcnN0LgpwdWIgZm4gcmFuayhhcHBzOiAmW0FwcEl0ZW1dLCBmaWxlczogJltTdHJpbmddLCBxdWVyeTogJnN0cikgLT4gVmVjPEZvdW5kPiB7CiAgICByYW5rX2luKGFwcHMsIGZpbGVzLCBxdWVyeSwgY3JhdGU6OmkxOG46OmN1cnJlbnQoKSkKfQoKZm4gcmFua19pbihhcHBzOiAmW0FwcEl0ZW1dLCBmaWxlczogJltTdHJpbmddLCBxdWVyeTogJnN0ciwgbGFuZzogTGFuZykgLT4gVmVjPEZvdW5kPiB7CiAgICBsZXQgcXVlcnkgPSBxdWVyeS50cmltKCk7CiAgICBpZiBxdWVyeS5pc19lbXB0eSgpIHsKICAgICAgICByZXR1cm4gVmVjOjpuZXcoKTsKICAgIH0KICAgIGxldCBvZl9hcHBzID0gYXBwcy5pdGVyKCkuZmlsdGVyX21hcCh8YXwgewogICAgICAgIGxldCBzID0gc2NvcmUoJmEubmFtZSwgcXVlcnkpPzsKICAgICAgICBTb21lKChzLCBGb3VuZCB7IG5hbWU6IGEubmFtZS5jbG9uZSgpLCBkZXRhaWw6IGshKCJBcHAiKS5pbnRvKCksIHRhcmdldDogVGFyZ2V0OjpBcHAoYS5pZC5jbG9uZSgpKSB9KSkKICAgIH0pOwogICAgbGV0IGxvY2FsID0gbG9jYWxfcGFnZShsYW5nLCBxdWVyeSk7CiAgICBsZXQgb2ZfcGFnZXMgPSBQQUdFUy5pdGVyKCkuZmlsdGVyX21hcCh8cHwgewogICAgICAgIC8vIFdoYXQgaXQgaXMgYWxzbyBjYWxsZWQgY291bnRzIGEgbGl0dGxlIGxlc3MgdGhhbiBpdHMgbmFtZS4KICAgICAgICAvLyBJdHMgbmFtZSBpbiB0aGUgbGFuZ3VhZ2Ugc2hvd24sIG9yIGluIEVuZ2xpc2guCiAgICAgICAgbGV0IG5hbWVkID0gc2NvcmUodHIocC5uYW1lKSwgcXVlcnkpLmludG9faXRlcigpLmNoYWluKHNjb3JlKHAubmFtZSwgcXVlcnkpKS5taW4oKTsKICAgICAgICBsZXQgYWxpYXMgPSBpZiBsb2NhbCA9PSBTb21lKHAubmFtZSkgeyBTb21lKDUpIH0gZWxzZSB7IE5vbmUgfTsKICAgICAgICBsZXQgcyA9IG5hbWVkLmludG9faXRlcigpLmNoYWluKGFsaWFzKS5taW4oKQogICAgICAgICAgICAub3JfZWxzZSh8fCBwLmFsc28uc3BsaXQoJywnKS5maWx0ZXJfbWFwKHx3fCBzY29yZSh3LCBxdWVyeSkpLm1pbigpLm1hcCh8c3wgcyArIDUpKT87CiAgICAgICAgU29tZSgocyArIFBBR0VfQUZURVIsIEZvdW5kIHsgbmFtZTogcC5uYW1lLmludG8oKSwgZGV0YWlsOiBrISgiU2V0dGluZ3MiKS5pbnRvKCksIHRhcmdldDogVGFyZ2V0OjpQYWdlKHAuYWRkcmVzcykgfSkpCiAgICB9KTsKICAgIGxldCBtdXQgc2VlbjogSGFzaE1hcDxTdHJpbmcsIHVzaXplPiA9IEhhc2hNYXA6Om5ldygpOwogICAgbGV0IG9mX2ZpbGVzID0gZmlsZXMuaXRlcigpLmZpbHRlcl9tYXAofHBhdGh8IHsKICAgICAgICBsZXQgKG5hbWUsIGRpcikgPSBzcGxpdF9wYXRoKHBhdGgpOwogICAgICAgIGxldCB0aW1lcyA9IHNlZW4uZW50cnkobmFtZS50b19sb3dlcmNhc2UoKSkub3JfZGVmYXVsdCgpOwogICAgICAgICp0aW1lcyArPSAxOwogICAgICAgIC8vIEEgZmlsZSdzIHdob2xlIG5hbWUgaXMgbm8gYmV0dGVyIHRoYW4gdGhlIHN0YXJ0IG9mIGFuIGFwcCdzLgogICAgICAgIGxldCBzID0gc2NvcmUobmFtZSwgcXVlcnkpLnVud3JhcF9vcig0MCkubWF4KDEwKTsKICAgICAgICAoKnRpbWVzIDw9IFNBTUVfTkFNRSkudGhlbih8fCAocyArIEZJTEVfQUZURVIsIEZvdW5kIHsgbmFtZTogbmFtZS5pbnRvKCksIGRldGFpbDogc2hvcnRfZm9sZGVyKGRpciksIHRhcmdldDogVGFyZ2V0OjpGaWxlKHBhdGguY2xvbmUoKSkgfSkpCiAgICB9KTsKICAgIGxldCBtdXQgYWxsOiBWZWM8KHUzMiwgRm91bmQpPiA9IG9mX2FwcHMuY2hhaW4ob2ZfcGFnZXMpLmNoYWluKG9mX2ZpbGVzKS5jb2xsZWN0KCk7CiAgICAvLyBFcXVhbHMga2VlcCB0aGVpciBvcmRlciAoZmlsZXM6IHRoZSBuZXdlc3QgZmlyc3QpLgogICAgYWxsLnNvcnRfYnlfa2V5KHwocywgXyl8ICpzKTsKICAgIGxldCB3ZWIgPSBGb3VuZCB7IG5hbWU6IHRyZigiU2VhcmNoIHRoZSB3ZWIgZm9yIOKAnHt94oCdIiwgJlsmcXVlcnldKSwgZGV0YWlsOiBTdHJpbmc6Om5ldygpLCB0YXJnZXQ6IFRhcmdldDo6V2ViKHF1ZXJ5LmludG8oKSkgfTsKICAgIGxldCBhbnN3ZXIgPSBjYWxjOjpldmFsKHF1ZXJ5KS5tYXAofHZ8IEZvdW5kIHsgbmFtZTogZm9ybWF0ISgiPSB7fSIsIGNhbGM6OnNob3duKHYpKSwgZGV0YWlsOiBrISgiQ29weSIpLmludG8oKSwgdGFyZ2V0OiBUYXJnZXQ6OkFuc3dlcihjYWxjOjpzaG93bih2KSkgfSk7CiAgICBhbnN3ZXIuaW50b19pdGVyKCkuY2hhaW4oYWxsLmludG9faXRlcigpLm1hcCh8KF8sIGYpfCBmKS50YWtlKE1PU1QpKS5jaGFpbihbd2ViXSkuY29sbGVjdCgpCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIGFwcChuYW1lOiAmc3RyKSAtPiBBcHBJdGVtIHsKICAgICAgICBBcHBJdGVtIHsgbmFtZTogbmFtZS5pbnRvKCksIGlkOiBmb3JtYXQhKCJpZC17bmFtZX0iKSB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2Nsb3Nlcl90aGVfbmFtZV90aGVfYmV0dGVyX3RoZV9zY29yZSgpIHsKICAgICAgICBsZXQgcyA9IHxxfCBzY29yZSgiVmlzdWFsIFN0dWRpbyBDb2RlIiwgcSk7CiAgICAgICAgYXNzZXJ0X2VxIShzKCJ2aXN1YWwgc3R1ZGlvIGNvZGUiKSwgU29tZSgwKSk7CiAgICAgICAgYXNzZXJ0IShzKCJ2aXMiKSA8IHMoImNvZGUiKSAmJiBzKCJjb2RlIikgPCBzKCJ2c2MiKSAmJiBzKCJ2c2MiKSA8IHMoInVkaW8iKSk7CiAgICAgICAgYXNzZXJ0IShzKCJzdHUgY28iKS5pc19zb21lKCkpOwogICAgICAgIGFzc2VydF9lcSEoKHMoInh5eiIpLCBzKCIiKSwgcygiICAiKSksIChOb25lLCBOb25lLCBOb25lKSk7CiAgICAgICAgLy8gVHdvIGxldHRlcnMgc29tZXdoZXJlIGluc2lkZSBhcmUgbm8gbWF0Y2guCiAgICAgICAgYXNzZXJ0X2VxIShzKCJkaSIpLCBOb25lKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3N1bV9pc19hbnN3ZXJlZF9maXJzdF9hbmRfd29yZHNfYXJlX25vdCgpIHsKICAgICAgICBsZXQgciA9IHJhbmsoJlthcHAoIkNhbGN1bGF0b3IiKV0sICZbXSwgIjYqNyIpOwogICAgICAgIGFzc2VydF9lcSEoKHJbMF0ubmFtZS5hc19zdHIoKSwgJnJbMF0udGFyZ2V0KSwgKCI9IDQyIiwgJlRhcmdldDo6QW5zd2VyKCI0MiIuaW50bygpKSkpOwogICAgICAgIGFzc2VydCEocmFuaygmW2FwcCgiQ2FsY3VsYXRvciIpXSwgJltdLCAiY2FsYyIpLml0ZXIoKS5hbGwofGZ8ICFtYXRjaGVzIShmLnRhcmdldCwgVGFyZ2V0OjpBbnN3ZXIoXykpKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gbGV0dGVyc19iZXlvbmRfZW5nbGlzaF9tYXRjaF90b28oKSB7CiAgICAgICAgYXNzZXJ0X2VxIShzY29yZSgiw4lkaXRldXIiLCAiw6lkIiksIFNvbWUoMTApKTsKICAgICAgICBhc3NlcnRfZXEhKHNjb3JlKCLgppXgp43gpq/gpr7gprLgppXgp4HgprLgp4fgpp/gprAiLCAi4KaV4KeN4Kav4Ka+4KayIiksIFNvbWUoMTApKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhbl9hcHBfc3RhbmRzX2JlZm9yZV9hX2ZpbGVfb2ZfdGhlX3NhbWVfbmFtZV9hbmRfdGhlX3dlYl9pc19sYXN0KCkgewogICAgICAgIGxldCBmaWxlcyA9IFsiRDpcXGFcXG5vdGVzLnR4dCIudG9fc3RyaW5nKCksICJEOlxcYlxcTm90ZXBhZCBndWlkZS5wZGYiLnRvX3N0cmluZygpXTsKICAgICAgICBsZXQgciA9IHJhbmsoJlthcHAoIlBhaW50IiksIGFwcCgiTm90ZXBhZCIpXSwgJmZpbGVzLCAibm90ZSIpOwogICAgICAgIGxldCBraW5kczogVmVjPCZzdHI+ID0gci5pdGVyKCkubWFwKHxmfCBmLm5hbWUuYXNfc3RyKCkpLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnRfZXEhKGtpbmRzLCBbIk5vdGVwYWQiLCAibm90ZXMudHh0IiwgIk5vdGVwYWQgZ3VpZGUucGRmIiwgIlNlYXJjaCB0aGUgd2ViIGZvciDigJxub3Rl4oCdIl0pOwogICAgICAgIGFzc2VydF9lcSEoclsxXS5kZXRhaWwsICJEOlxcYSIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGZpbGVzX29mX29uZV9uYW1lX2RvbnRfcHVzaF9vdXRfdGhlX3NldHRpbmdzX3BhZ2UoKSB7CiAgICAgICAgbGV0IGZpbGVzOiBWZWM8U3RyaW5nPiA9ICgwLi4yMCkubWFwKHxpfCBmb3JtYXQhKCJEOlxce2l9XFxCbHVldG9vdGgiKSkuY29sbGVjdCgpOwogICAgICAgIGxldCByID0gcmFuaygmW10sICZmaWxlcywgImJsdWV0b290aCIpOwogICAgICAgIGFzc2VydF9lcSEoclswXS50YXJnZXQsIFRhcmdldDo6UGFnZSgibXMtc2V0dGluZ3M6Ymx1ZXRvb3RoIikpOwogICAgICAgIGFzc2VydF9lcSEoci5pdGVyKCkuZmlsdGVyKHxmfCBmLm5hbWUgPT0gIkJsdWV0b290aCIpLmNvdW50KCksIDIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGxvbmdfZm9sZGVyc19rZWVwX3RoZWlyX2VuZHMoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShzaG9ydF9mb2xkZXIoIkQ6XFxhIiksICJEOlxcYSIpOwogICAgICAgIGFzc2VydF9lcSEoc2hvcnRfZm9sZGVyKCJEOlxcYVxcYiIpLCAiRDpcXGFcXGIiKTsKICAgICAgICBhc3NlcnRfZXEhKHNob3J0X2ZvbGRlcigiRDpcXGFcXGJcXGNcXGQiKSwgIkQ6XFzigKZcXGNcXGQiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBzZXR0aW5nc19wYWdlc19hcmVfZm91bmRfYnlfd2hhdF9wZW9wbGVfY2FsbF90aGVtKCkgewogICAgICAgIGxldCBmaXJzdCA9IHxxOiAmc3RyfCByYW5rKCZbXSwgJltdLCBxKVswXS50YXJnZXQuY2xvbmUoKTsKICAgICAgICBhc3NlcnRfZXEhKGZpcnN0KCJibHVldG9vdGgiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpibHVldG9vdGgiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShmaXJzdCgid2lmaSIpLCBUYXJnZXQ6OlBhZ2UoIm1zLXNldHRpbmdzOm5ldHdvcmstd2lmaSIpKTsKICAgICAgICBhc3NlcnRfZXEhKGZpcnN0KCJ1bmluc3RhbGwiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczphcHBzZmVhdHVyZXMiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShmaXJzdCgibWljcm9waG9uZSIpLCBUYXJnZXQ6OlBhZ2UoY3JhdGU6OnRhc2tiYXI6OnRyYXk6Ok1JQ19TRVRUSU5HUykpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG5vdGhpbmdfdHlwZWRfZmluZHNfbm90aGluZ19hbmRfbG9uZ19saXN0c19hcmVfY3V0KCkgewogICAgICAgIGFzc2VydCEocmFuaygmW2FwcCgiUGFpbnQiKV0sICZbXSwgIiAiKS5pc19lbXB0eSgpKTsKICAgICAgICBsZXQgbWFueTogVmVjPEFwcEl0ZW0+ID0gKDAuLjQwKS5tYXAofGl8IGFwcCgmZm9ybWF0ISgiUGFpbnQge2l9IikpKS5jb2xsZWN0KCk7CiAgICAgICAgYXNzZXJ0X2VxIShyYW5rKCZtYW55LCAmW10sICJwYWludCIpLmxlbigpLCBNT1NUICsgMSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9wYXRoX3NwbGl0c19pbnRvX25hbWVfYW5kX2ZvbGRlcigpIHsKICAgICAgICBhc3NlcnRfZXEhKHNwbGl0X3BhdGgoIkM6XFxhXFxiLnR4dCIpLCAoImIudHh0IiwgIkM6XFxhIikpOwogICAgICAgIGFzc2VydF9lcSEoc3BsaXRfcGF0aCgiYi50eHQiKSwgKCJiLnR4dCIsICIiKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdHJfcGhyYXNlc19vcGVuX3RoZV9leHBlY3RlZF9zZXR0aW5nc19wYWdlcygpIHsKICAgICAgICBsZXQgcGFnZSA9IHxxfCByYW5rX2luKCZbXSwgJltdLCBxLCBMYW5nOjpUcilbMF0udGFyZ2V0LmNsb25lKCk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCJwcm9ncmFtIGthbGTEsXIiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczphcHBzZmVhdHVyZXMiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCJla3JhbiDDp8O2esO8bsO8cmzDvMSfw7wiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkaXNwbGF5IikpOwogICAgICAgIGFzc2VydF9lcSEocGFnZSgic2FhdCBkaWxpbWkiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkYXRlYW5kdGltZSIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBkZV9waHJhc2VzX29wZW5fdGhlX2V4cGVjdGVkX3NldHRpbmdzX3BhZ2VzKCkgewogICAgICAgIGxldCBwYWdlID0gfHF8IHJhbmtfaW4oJltdLCAmW10sIHEsIExhbmc6OkRlKVswXS50YXJnZXQuY2xvbmUoKTsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2UoInByb2dyYW1tIGRlaW5zdGFsbGllcmVuIiksIFRhcmdldDo6UGFnZSgibXMtc2V0dGluZ3M6YXBwc2ZlYXR1cmVzIikpOwogICAgICAgIGFzc2VydF9lcSEocGFnZSgiYXVmbMO2c3VuZyIpLCBUYXJnZXQ6OlBhZ2UoIm1zLXNldHRpbmdzOmRpc3BsYXkiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCJ6ZWl0em9uZSIpLCBUYXJnZXQ6OlBhZ2UoIm1zLXNldHRpbmdzOmRhdGVhbmR0aW1lIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGZyX3BocmFzZXNfb3Blbl90aGVfZXhwZWN0ZWRfc2V0dGluZ3NfcGFnZXMoKSB7CiAgICAgICAgbGV0IHBhZ2UgPSB8cXwgcmFua19pbigmW10sICZbXSwgcSwgTGFuZzo6RnIpWzBdLnRhcmdldC5jbG9uZSgpOwogICAgICAgIGFzc2VydF9lcSEocGFnZSgiZMOpc2luc3RhbGxlciB1bmUgYXBwbGljYXRpb24iKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczphcHBzZmVhdHVyZXMiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCJyw6lzb2x1dGlvbiIpLCBUYXJnZXQ6OlBhZ2UoIm1zLXNldHRpbmdzOmRpc3BsYXkiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCJmdXNlYXUgaG9yYWlyZSIpLCBUYXJnZXQ6OlBhZ2UoIm1zLXNldHRpbmdzOmRhdGVhbmR0aW1lIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGVzX3BocmFzZXNfb3Blbl90aGVfZXhwZWN0ZWRfc2V0dGluZ3NfcGFnZXMoKSB7CiAgICAgICAgbGV0IHBhZ2UgPSB8cXwgcmFua19pbigmW10sICZbXSwgcSwgTGFuZzo6RXMpWzBdLnRhcmdldC5jbG9uZSgpOwogICAgICAgIGFzc2VydF9lcSEocGFnZSgiZGVzaW5zdGFsYXIgcHJvZ3JhbWEiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczphcHBzZmVhdHVyZXMiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCJyZXNvbHVjacOzbiIpLCBUYXJnZXQ6OlBhZ2UoIm1zLXNldHRpbmdzOmRpc3BsYXkiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCJ6b25hIGhvcmFyaWEiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkYXRlYW5kdGltZSIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBwdGJyX3BocmFzZXNfb3Blbl90aGVfZXhwZWN0ZWRfc2V0dGluZ3NfcGFnZXMoKSB7CiAgICAgICAgbGV0IHBhZ2UgPSB8cXwgcmFua19pbigmW10sICZbXSwgcSwgTGFuZzo6UHRCcilbMF0udGFyZ2V0LmNsb25lKCk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCJkZXNpbnN0YWxhciBwcm9ncmFtYSIpLCBUYXJnZXQ6OlBhZ2UoIm1zLXNldHRpbmdzOmFwcHNmZWF0dXJlcyIpKTsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2UoInJlc29sdcOnw6NvIiksIFRhcmdldDo6UGFnZSgibXMtc2V0dGluZ3M6ZGlzcGxheSIpKTsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2UoImZ1c28gaG9yw6FyaW8iKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkYXRlYW5kdGltZSIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBoaV9waHJhc2VzX29wZW5fdGhlX2V4cGVjdGVkX3NldHRpbmdzX3BhZ2VzKCkgewogICAgICAgIGxldCBwYWdlID0gfHF8IHJhbmtfaW4oJltdLCAmW10sIHEsIExhbmc6OkhpKVswXS50YXJnZXQuY2xvbmUoKTsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2UoIuCkkOCkqiDgpLngpJ/gpL7gpI/gpIEiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczphcHBzZmVhdHVyZXMiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCLgpLjgpY3gpJXgpY3gpLDgpYDgpKgg4KSw4KS/4KSc4KS84KWJ4KSy4KWN4KSv4KWC4KS24KSoIiksIFRhcmdldDo6UGFnZSgibXMtc2V0dGluZ3M6ZGlzcGxheSIpKTsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2UoIuCkuOCkruCkryDgpJXgpY3gpLfgpYfgpKTgpY3gpLAiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkYXRlYW5kdGltZSIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBqYV9waHJhc2VzX29wZW5fdGhlX2V4cGVjdGVkX3NldHRpbmdzX3BhZ2VzKCkgewogICAgICAgIGxldCBwYWdlID0gfHF8IHJhbmtfaW4oJltdLCAmW10sIHEsIExhbmc6OkphKVswXS50YXJnZXQuY2xvbmUoKTsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2UoIuOCouODs+OCpOODs+OCueODiOODvOODqyIpLCBUYXJnZXQ6OlBhZ2UoIm1zLXNldHRpbmdzOmFwcHNmZWF0dXJlcyIpKTsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2UoIuino+WDj+W6piIpLCBUYXJnZXQ6OlBhZ2UoIm1zLXNldHRpbmdzOmRpc3BsYXkiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCLjgr/jgqTjg6Djgr7jg7zjg7MiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkYXRlYW5kdGltZSIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBrb19waHJhc2VzX29wZW5fdGhlX2V4cGVjdGVkX3NldHRpbmdzX3BhZ2VzKCkgewogICAgICAgIGxldCBwYWdlID0gfHF8IHJhbmtfaW4oJltdLCAmW10sIHEsIExhbmc6OktvKVswXS50YXJnZXQuY2xvbmUoKTsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2UoIu2UhOuhnOq3uOueqCDsoJzqsbAiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczphcHBzZmVhdHVyZXMiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCLtlbTsg4Hrj4QiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkaXNwbGF5IikpOwogICAgICAgIGFzc2VydF9lcSEocGFnZSgi7Iuc6rCE64yAIiksIFRhcmdldDo6UGFnZSgibXMtc2V0dGluZ3M6ZGF0ZWFuZHRpbWUiKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcnVfcGhyYXNlc19vcGVuX3RoZV9leHBlY3RlZF9zZXR0aW5nc19wYWdlcygpIHsKICAgICAgICBsZXQgcGFnZSA9IHxxfCByYW5rX2luKCZbXSwgJltdLCBxLCBMYW5nOjpSdSlbMF0udGFyZ2V0LmNsb25lKCk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCLRg9C00LDQu9C40YLRjCDQv9GA0L7Qs9GA0LDQvNC80YMiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczphcHBzZmVhdHVyZXMiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCLRgNCw0LfRgNC10YjQtdC90LjQtSDRjdC60YDQsNC90LAiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkaXNwbGF5IikpOwogICAgICAgIGFzc2VydF9lcSEocGFnZSgi0YfQsNGB0L7QstC+0Lkg0L/QvtGP0YEiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkYXRlYW5kdGltZSIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB2aV9waHJhc2VzX29wZW5fdGhlX2V4cGVjdGVkX3NldHRpbmdzX3BhZ2VzKCkgewogICAgICAgIGxldCBwYWdlID0gfHF8IHJhbmtfaW4oJltdLCAmW10sIHEsIExhbmc6OlZpKVswXS50YXJnZXQuY2xvbmUoKTsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2UoImfhu6Eg4bupbmcgZOG7pW5nIiksIFRhcmdldDo6UGFnZSgibXMtc2V0dGluZ3M6YXBwc2ZlYXR1cmVzIikpOwogICAgICAgIGFzc2VydF9lcSEocGFnZSgixJHhu5kgcGjDom4gZ2nhuqNpIiksIFRhcmdldDo6UGFnZSgibXMtc2V0dGluZ3M6ZGlzcGxheSIpKTsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2UoIm3DumkgZ2nhu50iKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkYXRlYW5kdGltZSIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB6aGNuX3BocmFzZXNfb3Blbl90aGVfZXhwZWN0ZWRfc2V0dGluZ3NfcGFnZXMoKSB7CiAgICAgICAgbGV0IHBhZ2UgPSB8cXwgcmFua19pbigmW10sICZbXSwgcSwgTGFuZzo6WmhDbilbMF0udGFyZ2V0LmNsb25lKCk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCLljbjovb3ova/ku7YiKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczphcHBzZmVhdHVyZXMiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlKCLliIbovqjnjociKSwgVGFyZ2V0OjpQYWdlKCJtcy1zZXR0aW5nczpkaXNwbGF5IikpOwogICAgICAgIGFzc2VydF9lcSEocGFnZSgi5pe25Yy6IiksIFRhcmdldDo6UGFnZSgibXMtc2V0dGluZ3M6ZGF0ZWFuZHRpbWUiKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYW5fZXhhY3RfYXBwX21hdGNoX3N0YXlzX2FoZWFkX29mX2FfbG9jYWxfc2V0dGluZ3NfYWxpYXMoKSB7CiAgICAgICAgbGV0IHIgPSByYW5rX2luKCZbYXBwKCJLb3l1IE1vZCIpXSwgJltdLCAiICBLT1lVIE1PRCAiLCBMYW5nOjpUcik7CiAgICAgICAgYXNzZXJ0IShtYXRjaGVzIShyWzBdLnRhcmdldCwgVGFyZ2V0OjpBcHAoXykpKTsKICAgICAgICBhc3NlcnRfZXEhKHJbMV0udGFyZ2V0LCBUYXJnZXQ6OlBhZ2UoIm1zLXNldHRpbmdzOmNvbG9ycyIpKTsKICAgICAgICBhc3NlcnRfZXEhKHIubGFzdCgpLnVud3JhcCgpLnRhcmdldCwgVGFyZ2V0OjpXZWIoIktPWVUgTU9EIi5pbnRvKCkpKTsKICAgICAgICBhc3NlcnRfZXEhKGxvY2FsX3BhZ2UoTGFuZzo6RW4sICJrb3l1IG1vZCIpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGxvY2FsX3BhZ2UoTGFuZzo6VHIsICJrb3l1IiksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEobG9jYWxfcGFnZShMYW5nOjpUciwgIlNBQVQgRMSwTMSwTcSwIiksIFNvbWUoIkRhdGUgYW5kIHRpbWUiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShsb2NhbF9wYWdlKExhbmc6OkZyLCAiZm9uZCBkJ8OpY3JhbiIpLCBTb21lKCJCYWNrZ3JvdW5kIikpOwogICAgfQp9Cg==
+//! Quick search: apps, Windows' settings pages and files by name, as you
+//! type. Everything is looked up on this PC; only "Search the web" goes
+//! out, and only when it is picked.
+
+pub mod calc;
+pub mod index;
+pub mod pages;
+pub mod panel;
+pub mod recent;
+pub mod shell;
+
+use std::collections::HashMap;
+
+use crate::i18n::{Lang, tr, trf};
+use pages::PAGES;
+
+/// An app from Windows' Applications folder.
+#[derive(Clone, Debug, PartialEq)]
+pub struct AppItem {
+    pub name: String,
+    pub id: String,
+}
+
+/// What a result opens.
+#[derive(Clone, Debug, PartialEq)]
+pub enum Target {
+    App(String),
+    /// A settings page's address.
+    Page(&'static str),
+    /// A file's or folder's path.
+    File(String),
+    /// The words to look for on the web.
+    Web(String),
+    /// The answer to a typed sum, to copy.
+    Answer(String),
+}
+
+#[derive(Clone, Debug, PartialEq)]
+pub struct Found {
+    /// A settings page's in English (see `shown_name`).
+    pub name: String,
+    /// What it is: "App", "Settings" (in English, see `shown_detail`), or
+    /// the folder a file is in.
+    pub detail: String,
+    pub target: Target,
+}
+
+impl Found {
+    /// The name as shown: a settings page's in the current language.
+    pub fn shown_name(&self) -> &str {
+        match self.target {
+            Target::Page(_) => tr(&self.name),
+            _ => &self.name,
+        }
+    }
+
+    /// What it is, as shown: a file's folder as it is, "App" and
+    /// "Settings" in the current language.
+    pub fn shown_detail(&self) -> &str {
+        match self.target {
+            Target::File(_) => &self.detail,
+            _ => tr(&self.detail),
+        }
+    }
+}
+
+/// News from the background.
+#[derive(Debug)]
+pub enum News {
+    Apps(Vec<AppItem>),
+    /// Paths for question number `asked`, newest first; `None` when Windows'
+    /// search can't be asked.
+    Files { asked: u64, paths: Option<Vec<String>> },
+    /// An icon's pixels (premultiplied BGRA), by what it belongs to.
+    Icon { of: String, size: (u32, u32), pixels: Vec<u8> },
+}
+
+/// Most results kept.
+const MOST: usize = 14;
+/// Where a file stands against an app that matches as well.
+const PAGE_AFTER: u32 = 2;
+const FILE_AFTER: u32 = 4;
+/// Files of one name shown at most.
+const SAME_NAME: usize = 2;
+
+/// How well `name` answers `query`, lower being better; `None`: not at all.
+pub fn score(name: &str, query: &str) -> Option<u32> {
+    let (name, query) = (name.to_lowercase(), query.trim().to_lowercase());
+    if query.is_empty() {
+        return None;
+    }
+    if name == query {
+        return Some(0);
+    }
+    if name.starts_with(&query) {
+        return Some(10);
+    }
+    let words: Vec<&str> = name.split(|c: char| !c.is_alphanumeric()).filter(|w| !w.is_empty()).collect();
+    let asked: Vec<&str> = query.split_whitespace().collect();
+    if asked.iter().all(|q| words.iter().any(|w| w.starts_with(q))) {
+        return Some(20);
+    }
+    let initials: String = words.iter().filter_map(|w| w.chars().next()).collect();
+    if query.chars().count() > 1 && initials.starts_with(&query) {
+        return Some(30);
+    }
+    // One or two letters inside a word match nearly everything.
+    (query.chars().count() > 2 && asked.iter().all(|q| name.contains(q))).then_some(50)
+}
+
+/// A path's last part, and the folder it is in.
+pub fn split_path(path: &str) -> (&str, &str) {
+    path.rsplit_once('\\').map_or((path, ""), |(dir, name)| (name, dir))
+}
+
+/// A folder with its middle left out: the drive and the last two names.
+fn short_folder(dir: &str) -> String {
+    let parts: Vec<&str> = dir.split('\\').collect();
+    match parts.as_slice() {
+        [drive, _, .., a, b] => format!("{drive}\\…\\{a}\\{b}"),
+        _ => dir.to_string(),
+    }
+}
+
+/// Common requests in the UI language. Use exact phrases so a short
+/// fragment does not crowd apps or files out of the list.
+fn local_page(lang: Lang, query: &str) -> Option<&'static str> {
+    if lang == Lang::En {
+        return None;
+    }
+    let mut q = query.trim().to_lowercase();
+    if lang == Lang::Tr {
+        q = q.replace("i\u{307}", "i");
+    }
+    match (lang, q.as_str()) {
+        (Lang::ZhCn, "卸载软件") => Some("Installed apps"),
+        (Lang::ZhCn, "分辨率") => Some("Display"),
+        (Lang::ZhCn, "深色模式") => Some("Colors"),
+        (Lang::ZhCn, "壁纸") => Some("Background"),
+        (Lang::ZhCn, "音频输出") => Some("Sound"),
+        (Lang::ZhCn, "无线网络") => Some("Wi-Fi"),
+        (Lang::ZhCn, "节电模式") => Some("Power and battery"),
+        (Lang::ZhCn, "字号") => Some("Text size"),
+        (Lang::ZhCn, "时区") => Some("Date and time"),
+        (Lang::Vi, "gỡ ứng dụng") => Some("Installed apps"),
+        (Lang::Vi, "độ phân giải") => Some("Display"),
+        (Lang::Vi, "chế độ tối") => Some("Colors"),
+        (Lang::Vi, "hình nền máy tính") => Some("Background"),
+        (Lang::Vi, "đầu ra âm thanh") => Some("Sound"),
+        (Lang::Vi, "mạng không dây") => Some("Wi-Fi"),
+        (Lang::Vi, "tiết kiệm pin") => Some("Power and battery"),
+        (Lang::Vi, "cỡ chữ") => Some("Text size"),
+        (Lang::Vi, "múi giờ") => Some("Date and time"),
+        (Lang::Ru, "удалить программу") => Some("Installed apps"),
+        (Lang::Ru, "разрешение экрана") => Some("Display"),
+        (Lang::Ru, "тёмная тема") => Some("Colors"),
+        (Lang::Ru, "обои") => Some("Background"),
+        (Lang::Ru, "вывод звука") => Some("Sound"),
+        (Lang::Ru, "беспроводная сеть") => Some("Wi-Fi"),
+        (Lang::Ru, "экономия заряда") => Some("Power and battery"),
+        (Lang::Ru, "размер шрифта") => Some("Text size"),
+        (Lang::Ru, "часовой пояс") => Some("Date and time"),
+        (Lang::Ko, "프로그램 제거") => Some("Installed apps"),
+        (Lang::Ko, "해상도") => Some("Display"),
+        (Lang::Ko, "다크 모드") => Some("Colors"),
+        (Lang::Ko, "바탕 화면 배경") => Some("Background"),
+        (Lang::Ko, "오디오 출력") => Some("Sound"),
+        (Lang::Ko, "무선 네트워크") => Some("Wi-Fi"),
+        (Lang::Ko, "배터리 절약") => Some("Power and battery"),
+        (Lang::Ko, "글자 크기") => Some("Text size"),
+        (Lang::Ko, "시간대") => Some("Date and time"),
+        (Lang::Ja, "アンインストール") => Some("Installed apps"),
+        (Lang::Ja, "解像度") => Some("Display"),
+        (Lang::Ja, "ダークモード") => Some("Colors"),
+        (Lang::Ja, "壁紙") => Some("Background"),
+        (Lang::Ja, "音声出力") => Some("Sound"),
+        (Lang::Ja, "無線lan") => Some("Wi-Fi"),
+        (Lang::Ja, "バッテリー節約") => Some("Power and battery"),
+        (Lang::Ja, "文字サイズ") => Some("Text size"),
+        (Lang::Ja, "タイムゾーン") => Some("Date and time"),
+        (Lang::Hi, "ऐप हटाएँ") => Some("Installed apps"),
+        (Lang::Hi, "स्क्रीन रिज़ॉल्यूशन") => Some("Display"),
+        (Lang::Hi, "डार्क मोड") => Some("Colors"),
+        (Lang::Hi, "वॉलपेपर") => Some("Background"),
+        (Lang::Hi, "ऑडियो आउटपुट") => Some("Sound"),
+        (Lang::Hi, "वाईफाई") => Some("Wi-Fi"),
+        (Lang::Hi, "बैटरी सेवर") => Some("Power and battery"),
+        (Lang::Hi, "फ़ॉन्ट का आकार") => Some("Text size"),
+        (Lang::Hi, "समय क्षेत्र") => Some("Date and time"),
+        (Lang::PtBr, "desinstalar programa") => Some("Installed apps"),
+        (Lang::PtBr, "resolução") => Some("Display"),
+        (Lang::PtBr, "modo escuro") => Some("Colors"),
+        (Lang::PtBr, "papel de parede") => Some("Background"),
+        (Lang::PtBr, "saída de áudio") => Some("Sound"),
+        (Lang::PtBr, "rede sem fio") => Some("Wi-Fi"),
+        (Lang::PtBr, "economia de bateria") => Some("Power and battery"),
+        (Lang::PtBr, "tamanho da fonte") => Some("Text size"),
+        (Lang::PtBr, "fuso horário") => Some("Date and time"),
+        (Lang::Es, "desinstalar programa") => Some("Installed apps"),
+        (Lang::Es, "resolución") => Some("Display"),
+        (Lang::Es, "modo oscuro") => Some("Colors"),
+        (Lang::Es, "fondo de pantalla") => Some("Background"),
+        (Lang::Es, "salida de audio") => Some("Sound"),
+        (Lang::Es, "red inalámbrica") => Some("Wi-Fi"),
+        (Lang::Es, "ahorro de batería") => Some("Power and battery"),
+        (Lang::Es, "tamaño de letra") => Some("Text size"),
+        (Lang::Es, "zona horaria") => Some("Date and time"),
+        (Lang::Fr, "désinstaller une application") => Some("Installed apps"),
+        (Lang::Fr, "résolution") => Some("Display"),
+        (Lang::Fr, "mode sombre") => Some("Colors"),
+        (Lang::Fr, "fond d’écran" | "fond d'écran") => Some("Background"),
+        (Lang::Fr, "sortie audio") => Some("Sound"),
+        (Lang::Fr, "réseau sans fil") => Some("Wi-Fi"),
+        (Lang::Fr, "économiseur de batterie") => Some("Power and battery"),
+        (Lang::Fr, "taille de police") => Some("Text size"),
+        (Lang::Fr, "fuseau horaire") => Some("Date and time"),
+        (Lang::De, "programm deinstallieren") => Some("Installed apps"),
+        (Lang::De, "auflösung") => Some("Display"),
+        (Lang::De, "dunkler modus") => Some("Colors"),
+        (Lang::De, "hintergrundbild") => Some("Background"),
+        (Lang::De, "audioausgabe") => Some("Sound"),
+        (Lang::De, "funknetz") => Some("Wi-Fi"),
+        (Lang::De, "energiesparmodus") => Some("Power and battery"),
+        (Lang::De, "schriftgröße") => Some("Text size"),
+        (Lang::De, "zeitzone") => Some("Date and time"),
+        (Lang::Tr, "program kaldır") => Some("Installed apps"),
+        (Lang::Tr, "ekran çözünürlüğü") => Some("Display"),
+        (Lang::Tr, "koyu mod") => Some("Colors"),
+        (Lang::Tr, "duvar kağıdı") => Some("Background"),
+        (Lang::Tr, "ses çıkışı") => Some("Sound"),
+        (Lang::Tr, "kablosuz ağ") => Some("Wi-Fi"),
+        (Lang::Tr, "pil tasarrufu") => Some("Power and battery"),
+        (Lang::Tr, "yazı boyutu") => Some("Text size"),
+        (Lang::Tr, "saat dilimi") => Some("Date and time"),
+        _ => None,
+    }
+}
+
+/// The results for `query`, the best first. `files` are paths that already
+/// match, the newest first.
+pub fn rank(apps: &[AppItem], files: &[String], query: &str) -> Vec<Found> {
+    rank_in(apps, files, query, crate::i18n::current())
+}
+
+fn rank_in(apps: &[AppItem], files: &[String], query: &str, lang: Lang) -> Vec<Found> {
+    let query = query.trim();
+    if query.is_empty() {
+        return Vec::new();
+    }
+    let of_apps = apps.iter().filter_map(|a| {
+        let s = score(&a.name, query)?;
+        Some((s, Found { name: a.name.clone(), detail: k!("App").into(), target: Target::App(a.id.clone()) }))
+    });
+    let local = local_page(lang, query);
+    let of_pages = PAGES.iter().filter_map(|p| {
+        // What it is also called counts a little less than its name.
+        // Its name in the language shown, or in English.
+        let named = score(tr(p.name), query).into_iter().chain(score(p.name, query)).min();
+        let alias = if local == Some(p.name) { Some(5) } else { None };
+        let s = named.into_iter().chain(alias).min()
+            .or_else(|| p.also.split(',').filter_map(|w| score(w, query)).min().map(|s| s + 5))?;
+        Some((s + PAGE_AFTER, Found { name: p.name.into(), detail: k!("Settings").into(), target: Target::Page(p.address) }))
+    });
+    let mut seen: HashMap<String, usize> = HashMap::new();
+    let of_files = files.iter().filter_map(|path| {
+        let (name, dir) = split_path(path);
+        let times = seen.entry(name.to_lowercase()).or_default();
+        *times += 1;
+        // A file's whole name is no better than the start of an app's.
+        let s = score(name, query).unwrap_or(40).max(10);
+        (*times <= SAME_NAME).then(|| (s + FILE_AFTER, Found { name: name.into(), detail: short_folder(dir), target: Target::File(path.clone()) }))
+    });
+    let mut all: Vec<(u32, Found)> = of_apps.chain(of_pages).chain(of_files).collect();
+    // Equals keep their order (files: the newest first).
+    all.sort_by_key(|(s, _)| *s);
+    let web = Found { name: trf("Search the web for “{}”", &[&query]), detail: String::new(), target: Target::Web(query.into()) };
+    let answer = calc::eval(query).map(|v| Found { name: format!("= {}", calc::shown(v)), detail: k!("Copy").into(), target: Target::Answer(calc::shown(v)) });
+    answer.into_iter().chain(all.into_iter().map(|(_, f)| f).take(MOST)).chain([web]).collect()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn app(name: &str) -> AppItem {
+        AppItem { name: name.into(), id: format!("id-{name}") }
+    }
+
+    #[test]
+    fn the_closer_the_name_the_better_the_score() {
+        let s = |q| score("Visual Studio Code", q);
+        assert_eq!(s("visual studio code"), Some(0));
+        assert!(s("vis") < s("code") && s("code") < s("vsc") && s("vsc") < s("udio"));
+        assert!(s("stu co").is_some());
+        assert_eq!((s("xyz"), s(""), s("  ")), (None, None, None));
+        // Two letters somewhere inside are no match.
+        assert_eq!(s("di"), None);
+    }
+
+    #[test]
+    fn a_sum_is_answered_first_and_words_are_not() {
+        let r = rank(&[app("Calculator")], &[], "6*7");
+        assert_eq!((r[0].name.as_str(), &r[0].target), ("= 42", &Target::Answer("42".into())));
+        assert!(rank(&[app("Calculator")], &[], "calc").iter().all(|f| !matches!(f.target, Target::Answer(_))));
+    }
+
+    #[test]
+    fn letters_beyond_english_match_too() {
+        assert_eq!(score("Éditeur", "éd"), Some(10));
+        assert_eq!(score("ক্যালকুলেটর", "ক্যাল"), Some(10));
+    }
+
+    #[test]
+    fn an_app_stands_before_a_file_of_the_same_name_and_the_web_is_last() {
+        let files = ["D:\\a\\notes.txt".to_string(), "D:\\b\\Notepad guide.pdf".to_string()];
+        let r = rank(&[app("Paint"), app("Notepad")], &files, "note");
+        let kinds: Vec<&str> = r.iter().map(|f| f.name.as_str()).collect();
+        assert_eq!(kinds, ["Notepad", "notes.txt", "Notepad guide.pdf", "Search the web for “note”"]);
+        assert_eq!(r[1].detail, "D:\\a");
+    }
+
+    #[test]
+    fn files_of_one_name_dont_push_out_the_settings_page() {
+        let files: Vec<String> = (0..20).map(|i| format!("D:\\{i}\\Bluetooth")).collect();
+        let r = rank(&[], &files, "bluetooth");
+        assert_eq!(r[0].target, Target::Page("ms-settings:bluetooth"));
+        assert_eq!(r.iter().filter(|f| f.name == "Bluetooth").count(), 2);
+    }
+
+    #[test]
+    fn long_folders_keep_their_ends() {
+        assert_eq!(short_folder("D:\\a"), "D:\\a");
+        assert_eq!(short_folder("D:\\a\\b"), "D:\\a\\b");
+        assert_eq!(short_folder("D:\\a\\b\\c\\d"), "D:\\…\\c\\d");
+    }
+
+    #[test]
+    fn settings_pages_are_found_by_what_people_call_them() {
+        let first = |q: &str| rank(&[], &[], q)[0].target.clone();
+        assert_eq!(first("bluetooth"), Target::Page("ms-settings:bluetooth"));
+        assert_eq!(first("wifi"), Target::Page("ms-settings:network-wifi"));
+        assert_eq!(first("uninstall"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(first("microphone"), Target::Page(crate::taskbar::tray::MIC_SETTINGS));
+    }
+
+    #[test]
+    fn nothing_typed_finds_nothing_and_long_lists_are_cut() {
+        assert!(rank(&[app("Paint")], &[], " ").is_empty());
+        let many: Vec<AppItem> = (0..40).map(|i| app(&format!("Paint {i}"))).collect();
+        assert_eq!(rank(&many, &[], "paint").len(), MOST + 1);
+    }
+
+    #[test]
+    fn a_path_splits_into_name_and_folder() {
+        assert_eq!(split_path("C:\\a\\b.txt"), ("b.txt", "C:\\a"));
+        assert_eq!(split_path("b.txt"), ("b.txt", ""));
+    }
+
+    #[test]
+    fn tr_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::Tr)[0].target.clone();
+        assert_eq!(page("program kaldır"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("ekran çözünürlüğü"), Target::Page("ms-settings:display"));
+        assert_eq!(page("saat dilimi"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn de_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::De)[0].target.clone();
+        assert_eq!(page("programm deinstallieren"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("auflösung"), Target::Page("ms-settings:display"));
+        assert_eq!(page("zeitzone"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn fr_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::Fr)[0].target.clone();
+        assert_eq!(page("désinstaller une application"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("résolution"), Target::Page("ms-settings:display"));
+        assert_eq!(page("fuseau horaire"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn es_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::Es)[0].target.clone();
+        assert_eq!(page("desinstalar programa"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("resolución"), Target::Page("ms-settings:display"));
+        assert_eq!(page("zona horaria"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn ptbr_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::PtBr)[0].target.clone();
+        assert_eq!(page("desinstalar programa"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("resolução"), Target::Page("ms-settings:display"));
+        assert_eq!(page("fuso horário"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn hi_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::Hi)[0].target.clone();
+        assert_eq!(page("ऐप हटाएँ"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("स्क्रीन रिज़ॉल्यूशन"), Target::Page("ms-settings:display"));
+        assert_eq!(page("समय क्षेत्र"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn ja_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::Ja)[0].target.clone();
+        assert_eq!(page("アンインストール"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("解像度"), Target::Page("ms-settings:display"));
+        assert_eq!(page("タイムゾーン"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn ko_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::Ko)[0].target.clone();
+        assert_eq!(page("프로그램 제거"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("해상도"), Target::Page("ms-settings:display"));
+        assert_eq!(page("시간대"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn ru_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::Ru)[0].target.clone();
+        assert_eq!(page("удалить программу"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("разрешение экрана"), Target::Page("ms-settings:display"));
+        assert_eq!(page("часовой пояс"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn vi_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::Vi)[0].target.clone();
+        assert_eq!(page("gỡ ứng dụng"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("độ phân giải"), Target::Page("ms-settings:display"));
+        assert_eq!(page("múi giờ"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn zhcn_phrases_open_the_expected_settings_pages() {
+        let page = |q| rank_in(&[], &[], q, Lang::ZhCn)[0].target.clone();
+        assert_eq!(page("卸载软件"), Target::Page("ms-settings:appsfeatures"));
+        assert_eq!(page("分辨率"), Target::Page("ms-settings:display"));
+        assert_eq!(page("时区"), Target::Page("ms-settings:dateandtime"));
+    }
+
+    #[test]
+    fn an_exact_app_match_stays_ahead_of_a_local_settings_alias() {
+        let r = rank_in(&[app("Koyu Mod")], &[], "  KOYU MOD ", Lang::Tr);
+        assert!(matches!(r[0].target, Target::App(_)));
+        assert_eq!(r[1].target, Target::Page("ms-settings:colors"));
+        assert_eq!(r.last().unwrap().target, Target::Web("KOYU MOD".into()));
+        assert_eq!(local_page(Lang::En, "koyu mod"), None);
+        assert_eq!(local_page(Lang::Tr, "koyu"), None);
+        assert_eq!(local_page(Lang::Tr, "SAAT DİLİMİ"), Some("Date and time"));
+        assert_eq!(local_page(Lang::Fr, "fond d'écran"), Some("Background"));
+    }
+}

@@ -1,1 +1,250 @@
-Ly8hIFBvc2l0aW9uIGVzdGltYXRpb24gYW5kIGNob29zaW5nIHdoaWNoIG1lZGlhIHNlc3Npb24gdG8gc2hvdy4NCg0KdXNlIHN1cGVyOjpNZWRpYVNuYXBzaG90Ow0KDQovLy8gT25lIG1lZGlhIHNlc3Npb24gYXMgc2VlbiBieSB0aGUgcGlja2VyLg0KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEpXQ0KcHViIHN0cnVjdCBTZXNzaW9uU3RhdGUgew0KICAgIHB1YiBpZDogU3RyaW5nLA0KICAgIHB1YiBwbGF5aW5nOiBib29sLA0KICAgIC8vLyBXaGVuIGl0IGxhc3Qgc3RhcnRlZCBwbGF5aW5nIG9yIGNoYW5nZWQgdHJhY2sgKHRpY2sgbXMpLg0KICAgIHB1YiBsYXN0X2FjdGl2ZV9tczogdTY0LA0KfQ0KDQovLy8gV2hlcmUgcGxheWJhY2sgaXMgYXQgYG5vd19tc2A6IGZyb3plbiB3aGlsZSBwYXVzZWQsIGFkdmFuY2luZyBieQ0KLy8vIGVsYXBzZWQgdGltZSB4IHJhdGUgd2hpbGUgcGxheWluZywgbmV2ZXIgcGFzdCB0aGUgZW5kIG9yIGJlZm9yZSB0aGUNCi8vLyBsYXN0IHJlcG9ydGVkIHBvc2l0aW9uLg0KcHViIGZuIGVzdGltYXRlX3Bvc2l0aW9uKHM6ICZNZWRpYVNuYXBzaG90LCBub3dfbXM6IHU2NCkgLT4gdTY0IHsNCiAgICBsZXQgbXV0IHBvcyA9IHMucG9zaXRpb25fbXM7DQogICAgaWYgcy5wbGF5aW5nICYmIHMucmF0ZS5pc19maW5pdGUoKSAmJiBzLnJhdGUgPiAwLjAgew0KICAgICAgICBsZXQgZWxhcHNlZCA9IG5vd19tcy5zYXR1cmF0aW5nX3N1YihzLnVwZGF0ZWRfYXRfbXMpIGFzIGY2NDsNCiAgICAgICAgcG9zID0gcG9zLnNhdHVyYXRpbmdfYWRkKChlbGFwc2VkICogcy5yYXRlKSBhcyB1NjQpOw0KICAgIH0NCiAgICBpZiBzLmR1cmF0aW9uX21zID4gMCB7IHBvcy5taW4ocy5kdXJhdGlvbl9tcykgfSBlbHNlIHsgcG9zIH0NCn0NCg0KLy8vIEhvdyBmYXIgYmFjayBhIGxhdGUgcG9zaXRpb24gcmVwb3J0IG1heSBwdWxsIHRoZSBzaG93biB0aW1lIGJlZm9yZSBpdA0KLy8vIGNvdW50cyBhcyBhIHJlYWwgc2Vlay4NCnB1YiBjb25zdCBCQUNLX0pJVFRFUl9NUzogdTY0ID0gMV81MDA7DQoNCi8vLyBUaGUgcG9zaXRpb24gdG8gc2hvdzogd2hpbGUgcGxheWluZywgYSBzbWFsbCBzdGVwIGJhY2sgKGEgcGxheWVyJ3MNCi8vLyByZXBvcnQgYXJyaXZpbmcgbGF0ZSkgaXMgaGVsZCB1bnRpbCB0aGUgZXN0aW1hdGUgY2F0Y2hlcyB1cCwgc28gdGhlDQovLy8gdGltZSBuZXZlciB0aWNrcyBiYWNrIGFuZCBmb3J0aCBvdmVyIGEgc2Vjb25kOyBhIHJlYWwgc2VlayBtb3ZlcyBhdCBvbmNlLg0KcHViIGZuIHN0ZWFkeV9wb3NpdGlvbihsYXN0X3Nob3duOiBPcHRpb248dTY0PiwgZXN0aW1hdGU6IHU2NCwgcGxheWluZzogYm9vbCkgLT4gdTY0IHsNCiAgICBtYXRjaCBsYXN0X3Nob3duIHsNCiAgICAgICAgU29tZShwKSBpZiBwbGF5aW5nICYmIGVzdGltYXRlIDwgcCAmJiBwIC0gZXN0aW1hdGUgPD0gQkFDS19KSVRURVJfTVMgPT4gcCwNCiAgICAgICAgXyA9PiBlc3RpbWF0ZSwNCiAgICB9DQp9DQoNCi8vLyBXaGljaCBzZXNzaW9uIHRvIHNob3c6IGEgcGxheWluZyBvbmUgKHRoZSBtb3N0IHJlY2VudGx5IHN0YXJ0ZWQpLCBlbHNlDQovLy8gdGhlIG9uZSBXaW5kb3dzIGNhbGxzIGN1cnJlbnQsIGVsc2UgdGhlIG1vc3QgcmVjZW50bHkgYWN0aXZlLg0KcHViIGZuIHBpY2tfc2Vzc2lvbihsaXN0OiAmW1Nlc3Npb25TdGF0ZV0sIGN1cnJlbnQ6IE9wdGlvbjwmc3RyPikgLT4gT3B0aW9uPHVzaXplPiB7DQogICAgbGV0IGlzX2N1cnJlbnQgPSB8czogJlNlc3Npb25TdGF0ZXwgY3VycmVudC5pc19zb21lX2FuZCh8aWR8IGlkLmVxX2lnbm9yZV9hc2NpaV9jYXNlKCZzLmlkKSk7DQogICAgLy8gV2luZG93cyBkZWNpZGVzIGJldHdlZW4gcGF1c2VkIHBsYXllcnMuIER1cmluZyBwbGF5YmFjayBpdCBvbmx5IGJyZWFrcyB0aWVzLg0KICAgIGxpc3QuaXRlcigpLmVudW1lcmF0ZSgpLm1heF9ieV9rZXkofChfLCBzKXwgew0KICAgICAgICBsZXQgYWN0aXZlID0gaXNfY3VycmVudChzKTsNCiAgICAgICAgKHMucGxheWluZywgIXMucGxheWluZyAmJiBhY3RpdmUsIHMubGFzdF9hY3RpdmVfbXMsIGFjdGl2ZSkNCiAgICB9KS5tYXAofChpLCBfKXwgaSkNCn0NCg0KLy8vIFRoZSBzZXNzaW9uIG9mIHRoZSBwbGF5ZXIgdGhlIHVzZXIgY2hvc2UgKCMyNyksIHdoZW4gaXQgaGFzIG9uZTogYW1vbmcNCi8vLyBzZXZlcmFsIG9mIGl0cyBvd24gKGJyb3dzZXIgdGFicyksIHRoZSBwbGF5aW5nIG9uZSwgZWxzZSB0aGUgbGF0ZXN0Lg0KcHViIGZuIHByZWZlcihsaXN0OiAmW1Nlc3Npb25TdGF0ZV0sIHBsYXllcjogJnN0cikgLT4gT3B0aW9uPHVzaXplPiB7DQogICAgaWYgcGxheWVyLmlzX2VtcHR5KCkgew0KICAgICAgICByZXR1cm4gTm9uZTsNCiAgICB9DQogICAgbGlzdC5pdGVyKCkNCiAgICAgICAgLmVudW1lcmF0ZSgpDQogICAgICAgIC5maWx0ZXIofChfLCBzKXwgcy5pZC5lcV9pZ25vcmVfYXNjaWlfY2FzZShwbGF5ZXIpKQ0KICAgICAgICAubWF4X2J5X2tleSh8KF8sIHMpfCAocy5wbGF5aW5nLCBzLmxhc3RfYWN0aXZlX21zKSkNCiAgICAgICAgLm1hcCh8KGksIF8pfCBpKQ0KfQ0KDQovLy8gSG93IG1hbnkgdGltZXMgdG8gbG9vayBhZ2FpbiBmb3IgYXJ0IHRoYXQgYSBwbGF5ZXIgc2VuZHMgbGF0ZS4NCnB1YiBjb25zdCBBUlRfUkVUUklFUzogdTggPSA0Ow0KDQovLy8gV2hldGhlciB0byByZWFkIHRoZSB0cmFjayBhZ2FpbiBmb3IgYWxidW0gYXJ0OiBicm93c2VycyBvZnRlbiBzZW5kIHRoZQ0KLy8vIHRpdGxlIGZpcnN0IGFuZCB0aGUgdGh1bWJuYWlsIGEgbW9tZW50IGxhdGVyLCB3aXRob3V0IGFub3RoZXIgZXZlbnQgKGFuZA0KLy8vIHVudGlsIHRoZW4gc3RpbGwgdGhlIGxhc3QgdHJhY2sncykuDQpwdWIgZm4gYXJ0X3JldHJ5X2R1ZSh0cmllczogdTgpIC0+IGJvb2wgew0KICAgIHRyaWVzIDwgQVJUX1JFVFJJRVMNCn0NCg0KLy8vIFRoZSBwaWN0dXJlIHRvIHNob3cgb25jZSB0aGUgdGh1bWJuYWlsIHdhcyBgcmVhZGAgYWdhaW46IG5vdCB0aGUgbGFzdA0KLy8vIHRyYWNrJ3MgKGBiZWZvcmVgKSB1bnRpbCB0aGUgbGFzdCBsb29rIChgc2V0dGxlZGApLCBhbmQgd2hhdCBpcyBzaG93bg0KLy8vIChgY3VycmVudGApIHN0YXlzIHdoZW4gbm90aGluZyB3YXMgcmVhZC4NCnB1YiBmbiBjaG9vc2VfYXJ0PFQ6IFBhcnRpYWxFcT4ocmVhZDogT3B0aW9uPFQ+LCBjdXJyZW50OiBPcHRpb248VD4sIGJlZm9yZTogT3B0aW9uPCZUPiwgc2V0dGxlZDogYm9vbCkgLT4gT3B0aW9uPFQ+IHsNCiAgICBtYXRjaCByZWFkIHsNCiAgICAgICAgTm9uZSA9PiBjdXJyZW50LA0KICAgICAgICBTb21lKGEpIGlmICFzZXR0bGVkICYmIGJlZm9yZSA9PSBTb21lKCZhKSA9PiBjdXJyZW50LA0KICAgICAgICBTb21lKGEpID0+IFNvbWUoYSksDQogICAgfQ0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgZm4gc2Vzc2lvbihpZDogJnN0ciwgcGxheWluZzogYm9vbCwgbGFzdF9hY3RpdmVfbXM6IHU2NCkgLT4gU2Vzc2lvblN0YXRlIHsNCiAgICAgICAgU2Vzc2lvblN0YXRlIHsgaWQ6IGlkLmludG8oKSwgcGxheWluZywgbGFzdF9hY3RpdmVfbXMgfQ0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB0aGVfY2hvc2VuX3BsYXllcl9pc19zaG93bl9ldmVuX3doaWxlX2Fub3RoZXJfcGxheXMoKSB7DQogICAgICAgIGxldCBsaXN0ID0gW3Nlc3Npb24oIkNocm9tZSIsIHRydWUsIDUwKSwgc2Vzc2lvbigieXRtLmV4ZSIsIGZhbHNlLCAxMCksIHNlc3Npb24oInl0bS5leGUiLCBmYWxzZSwgMjApXTsNCiAgICAgICAgYXNzZXJ0X2VxIShwcmVmZXIoJmxpc3QsICJZVE0uZXhlIiksIFNvbWUoMikpOw0KICAgICAgICBhc3NlcnRfZXEhKHByZWZlcigmbGlzdCwgIiIpLCBOb25lKTsNCiAgICAgICAgYXNzZXJ0X2VxIShwcmVmZXIoJmxpc3QsICJTcG90aWZ5LmV4ZSIpLCBOb25lLCAibm90IG9wZW46IHRoZSB1c3VhbCBydWxlIHBpY2tzIik7DQogICAgICAgIGxldCBib3RoID0gW3Nlc3Npb24oInl0bS5leGUiLCBmYWxzZSwgOTApLCBzZXNzaW9uKCJ5dG0uZXhlIiwgdHJ1ZSwgMTApXTsNCiAgICAgICAgYXNzZXJ0X2VxIShwcmVmZXIoJmJvdGgsICJ5dG0uZXhlIiksIFNvbWUoMSksICJpdHMgcGxheWluZyBzZXNzaW9uIGZpcnN0Iik7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFydF9pc19sb29rZWRfYXRfYV9mZXdfdGltZXNfYWZ0ZXJfZWFjaF9uZXdfdHJhY2soKSB7DQogICAgICAgIGFzc2VydCEoYXJ0X3JldHJ5X2R1ZSgwKSk7DQogICAgICAgIGFzc2VydCEoYXJ0X3JldHJ5X2R1ZShBUlRfUkVUUklFUyAtIDEpKTsNCiAgICAgICAgYXNzZXJ0ISghYXJ0X3JldHJ5X2R1ZShBUlRfUkVUUklFUykpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB0aGVfbGFzdF90cmFja3NfcGljdHVyZV9pc19ub3RfdGFrZW5fZm9yX3RoZV9uZXdfb25lcygpIHsNCiAgICAgICAgbGV0IChvbGQsIG5ldykgPSAoIm9sZCIsICJuZXciKTsNCiAgICAgICAgLy8gVGhlIGJyb3dzZXIgc3RpbGwgZ2l2ZXMgdGhlIG9sZCBwaWN0dXJlOiBub25lIGZvciBub3cuDQogICAgICAgIGFzc2VydF9lcSEoY2hvb3NlX2FydChTb21lKG9sZCksIE5vbmUsIFNvbWUoJm9sZCksIGZhbHNlKSwgTm9uZSk7DQogICAgICAgIC8vIFRoZW4gdGhlIG5ldyBvbmUuDQogICAgICAgIGFzc2VydF9lcSEoY2hvb3NlX2FydChTb21lKG5ldyksIE5vbmUsIFNvbWUoJm9sZCksIGZhbHNlKSwgU29tZShuZXcpKTsNCiAgICAgICAgLy8gU3RpbGwgdGhlIHNhbWUgYXQgdGhlIGxhc3QgbG9vazogdGhlIG5ldyB0cmFjayBoYXMgdGhlIHNhbWUgcGljdHVyZS4NCiAgICAgICAgYXNzZXJ0X2VxIShjaG9vc2VfYXJ0KFNvbWUob2xkKSwgTm9uZSwgU29tZSgmb2xkKSwgdHJ1ZSksIFNvbWUob2xkKSk7DQogICAgICAgIC8vIE5vdGhpbmcgcmVhZCB0aGlzIHRpbWU6IHdoYXQgaXMgc2hvd24gc3RheXMuDQogICAgICAgIGFzc2VydF9lcSEoY2hvb3NlX2FydChOb25lLCBTb21lKG5ldyksIFNvbWUoJm9sZCksIGZhbHNlKSwgU29tZShuZXcpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShjaG9vc2VfYXJ0KFNvbWUobmV3KSwgTm9uZSwgTm9uZSwgZmFsc2UpLCBTb21lKG5ldykpOw0KICAgIH0NCg0KICAgIGZuIHNuYXAocGxheWluZzogYm9vbCwgcG9zOiB1NjQsIGR1cjogdTY0LCBhdDogdTY0LCByYXRlOiBmNjQpIC0+IE1lZGlhU25hcHNob3Qgew0KICAgICAgICBNZWRpYVNuYXBzaG90IHsgcGxheWluZywgcG9zaXRpb25fbXM6IHBvcywgZHVyYXRpb25fbXM6IGR1ciwgdXBkYXRlZF9hdF9tczogYXQsIHJhdGUsIC4uRGVmYXVsdDo6ZGVmYXVsdCgpIH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gc21hbGxfbGF0ZV9jb3JyZWN0aW9uc19uZXZlcl90aWNrX3RoZV90aW1lX2JhY2t3YXJkcygpIHsNCiAgICAgICAgLy8gQSByZXBvcnQgYXJyaXZpbmcgbGF0ZSBwdWxscyB0aGUgZXN0aW1hdGUgYmFjayAzMDAgbXM6IGhvbGQuDQogICAgICAgIGFzc2VydF9lcSEoc3RlYWR5X3Bvc2l0aW9uKFNvbWUoNjlfMTAwKSwgNjhfODAwLCB0cnVlKSwgNjlfMTAwKTsNCiAgICAgICAgLy8gQ2F1Z2h0IHVwIGFnYWluOiBmb2xsb3cgdGhlIGVzdGltYXRlLg0KICAgICAgICBhc3NlcnRfZXEhKHN0ZWFkeV9wb3NpdGlvbihTb21lKDY5XzEwMCksIDY5XzQwMCwgdHJ1ZSksIDY5XzQwMCk7DQogICAgICAgIC8vIEEgcmVhbCBzZWVrIGJhY2sgbW92ZXMgYXQgb25jZS4NCiAgICAgICAgYXNzZXJ0X2VxIShzdGVhZHlfcG9zaXRpb24oU29tZSg2OV8xMDApLCAzMF8wMDAsIHRydWUpLCAzMF8wMDApOw0KICAgICAgICAvLyBQYXVzZWQsIG9yIG5vdGhpbmcgc2hvd24geWV0OiB0aGUgZXN0aW1hdGUgYXMgaXMuDQogICAgICAgIGFzc2VydF9lcSEoc3RlYWR5X3Bvc2l0aW9uKFNvbWUoNjlfMTAwKSwgNjhfODAwLCBmYWxzZSksIDY4XzgwMCk7DQogICAgICAgIGFzc2VydF9lcSEoc3RlYWR5X3Bvc2l0aW9uKE5vbmUsIDY4XzgwMCwgdHJ1ZSksIDY4XzgwMCk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHBhdXNlZF9wb3NpdGlvbl9kb2VzX25vdF9hZHZhbmNlKCkgew0KICAgICAgICBhc3NlcnRfZXEhKGVzdGltYXRlX3Bvc2l0aW9uKCZzbmFwKGZhbHNlLCAzMF8wMDAsIDIwMF8wMDAsIDFfMDAwLCAxLjApLCA2MV8wMDApLCAzMF8wMDApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwbGF5aW5nX2FkdmFuY2VzX2J5X2VsYXBzZWRfdGltZXNfcmF0ZSgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShlc3RpbWF0ZV9wb3NpdGlvbigmc25hcCh0cnVlLCAzMF8wMDAsIDIwMF8wMDAsIDFfMDAwLCAxLjApLCAxMV8wMDApLCA0MF8wMDApOw0KICAgICAgICBhc3NlcnRfZXEhKGVzdGltYXRlX3Bvc2l0aW9uKCZzbmFwKHRydWUsIDMwXzAwMCwgMjAwXzAwMCwgMV8wMDAsIDIuMCksIDExXzAwMCksIDUwXzAwMCk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHBvc2l0aW9uX2NsYW1wc190b19kdXJhdGlvbigpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShlc3RpbWF0ZV9wb3NpdGlvbigmc25hcCh0cnVlLCAxOTBfMDAwLCAyMDBfMDAwLCAwLCAxLjApLCA2MF8wMDApLCAyMDBfMDAwKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gY2xvY2tfYmVmb3JlX3VwZGF0ZV9kb2VzX25vdF9nb19iYWNrd2FyZHMoKSB7DQogICAgICAgIGFzc2VydF9lcSEoZXN0aW1hdGVfcG9zaXRpb24oJnNuYXAodHJ1ZSwgNV8wMDAsIDIwMF8wMDAsIDEwXzAwMCwgMS4wKSwgOV8wMDApLCA1XzAwMCk7DQogICAgfQ0KDQogICAgZm4gcyhpZDogJnN0ciwgcGxheWluZzogYm9vbCwgYXQ6IHU2NCkgLT4gU2Vzc2lvblN0YXRlIHsNCiAgICAgICAgU2Vzc2lvblN0YXRlIHsgaWQ6IGlkLmludG8oKSwgcGxheWluZywgbGFzdF9hY3RpdmVfbXM6IGF0IH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gcGlja2VyX3ByZWZlcnNfcGxheWluZ19zZXNzaW9uX292ZXJfd2luZG93c19jdXJyZW50KCkgew0KICAgICAgICBsZXQgbGlzdCA9IFtzKCJzcG90aWZ5IiwgZmFsc2UsIDUwKSwgcygiY2hyb21lIiwgdHJ1ZSwgMTApXTsNCiAgICAgICAgYXNzZXJ0X2VxIShwaWNrX3Nlc3Npb24oJmxpc3QsIFNvbWUoInNwb3RpZnkiKSksIFNvbWUoMSkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwaWNrZXJfdGFrZXNfbW9zdF9yZWNlbnRseV9zdGFydGVkX29mX3NldmVyYWxfcGxheWluZygpIHsNCiAgICAgICAgbGV0IGxpc3QgPSBbcygiYSIsIHRydWUsIDEwKSwgcygiYiIsIHRydWUsIDkwKSwgcygiYyIsIHRydWUsIDQwKV07DQogICAgICAgIGFzc2VydF9lcSEocGlja19zZXNzaW9uKCZsaXN0LCBOb25lKSwgU29tZSgxKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHBpY2tlcl9mYWxsc19iYWNrX3RvX2N1cnJlbnRfdGhlbl9tb3N0X3JlY2VudCgpIHsNCiAgICAgICAgbGV0IGxpc3QgPSBbcygiYSIsIGZhbHNlLCAxMCksIHMoImIiLCBmYWxzZSwgOTApXTsNCiAgICAgICAgYXNzZXJ0X2VxIShwaWNrX3Nlc3Npb24oJmxpc3QsIFNvbWUoImEiKSksIFNvbWUoMCkpOw0KICAgICAgICBhc3NlcnRfZXEhKHBpY2tfc2Vzc2lvbigmbGlzdCwgTm9uZSksIFNvbWUoMSkpOw0KICAgICAgICBhc3NlcnRfZXEhKHBpY2tfc2Vzc2lvbigmW10sIE5vbmUpLCBOb25lKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gbm9uX2Zpbml0ZV9yYXRlc19jYW5ub3RfanVtcF90b190aGVfZW5kX29yX3Jlc2V0X3RoZV90aW1lKCkgew0KICAgICAgICBmb3IgcmF0ZSBpbiBbZjY0OjpJTkZJTklUWSwgZjY0OjpORUdfSU5GSU5JVFksIGY2NDo6TkFOLCAtMS4wLCAwLjBdIHsNCiAgICAgICAgICAgIGxldCB0cmFjayA9IHNuYXAodHJ1ZSwgNDIwMCwgODAwMCwgNTAsIHJhdGUpOw0KICAgICAgICAgICAgYXNzZXJ0X2VxIShlc3RpbWF0ZV9wb3NpdGlvbigmdHJhY2ssIDUwKSwgNDIwMCk7DQogICAgICAgICAgICBhc3NlcnRfZXEhKGVzdGltYXRlX3Bvc2l0aW9uKCZ0cmFjaywgMTA1MCksIDQyMDApOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGxhcmdlX3N0cmVhbV9wb3NpdGlvbnNfa2VlcF90aGVpcl9sb3dfYml0c19hbmRfc2F0dXJhdGUoKSB7DQogICAgICAgIGxldCBwb3MgPSAoMXU2NCA8PCA1MykgKyAxOw0KICAgICAgICBhc3NlcnRfZXEhKGVzdGltYXRlX3Bvc2l0aW9uKCZzbmFwKGZhbHNlLCBwb3MsIDAsIDAsIDEuMCksIDUpLCBwb3MpOw0KICAgICAgICBhc3NlcnRfZXEhKGVzdGltYXRlX3Bvc2l0aW9uKCZzbmFwKHRydWUsIHBvcywgMCwgMCwgMC41KSwgMyksIHBvcyArIDEpOw0KICAgICAgICBhc3NlcnRfZXEhKGVzdGltYXRlX3Bvc2l0aW9uKCZzbmFwKHRydWUsIHU2NDo6TUFYIC0gMSwgMCwgMCwgMi4wKSwgMyksIHU2NDo6TUFYKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdGhlX2N1cnJlbnRfcGxheWVyX3dpbnNfYV90aWVfcmVnYXJkbGVzc19vZl9lbnVtZXJhdGlvbl9vcmRlcigpIHsNCiAgICAgICAgbGV0IG11dCBwbGF5ZXJzID0gW3MoIm11c2ljIiwgdHJ1ZSwgODApLCBzKCJicm93c2VyIiwgdHJ1ZSwgODApXTsNCiAgICAgICAgYXNzZXJ0X2VxIShwaWNrX3Nlc3Npb24oJnBsYXllcnMsIFNvbWUoIm11c2ljIikpLCBTb21lKDApKTsNCiAgICAgICAgcGxheWVycy5yZXZlcnNlKCk7DQogICAgICAgIGFzc2VydF9lcSEocGlja19zZXNzaW9uKCZwbGF5ZXJzLCBTb21lKCJtdXNpYyIpKSwgU29tZSgxKSk7DQogICAgICAgIHBsYXllcnNbMF0ubGFzdF9hY3RpdmVfbXMgKz0gMTsNCiAgICAgICAgYXNzZXJ0X2VxIShwaWNrX3Nlc3Npb24oJnBsYXllcnMsIFNvbWUoIm11c2ljIikpLCBTb21lKDApKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYV9jYXNlX2NoYW5nZV9kb2VzX25vdF9sb3NlX3RoZV9jdXJyZW50X2FwcGxpY2F0aW9uKCkgew0KICAgICAgICBsZXQgbGlzdCA9IFtzKCJUdW5lcy5FWEUiLCBmYWxzZSwgMSksIHMoIm90aGVyIiwgZmFsc2UsIDIpXTsNCiAgICAgICAgYXNzZXJ0X2VxIShwaWNrX3Nlc3Npb24oJmxpc3QsIFNvbWUoInR1bmVzLmV4ZSIpKSwgU29tZSgwKSk7DQogICAgICAgIGFzc2VydF9lcSEocGlja19zZXNzaW9uKCZsaXN0LCBTb21lKCJjbG9zZWQiKSksIFNvbWUoMSkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX3BhdXNlZF9jdXJyZW50X3Nlc3Npb25fZG9lc19ub3Rfd2luX2FnYWluc3RfYWN0aXZlX3BsYXliYWNrKCkgew0KICAgICAgICBsZXQgbGlzdCA9IFtzKCJicm93c2VyIiwgZmFsc2UsIDEwMCksIHMoIm11c2ljIiwgdHJ1ZSwgMiksIHMoIm90aGVyIiwgdHJ1ZSwgMSldOw0KICAgICAgICBhc3NlcnRfZXEhKHBpY2tfc2Vzc2lvbigmbGlzdCwgU29tZSgiYnJvd3NlciIpKSwgU29tZSgxKSk7DQogICAgICAgIGFzc2VydF9lcSEocGlja19zZXNzaW9uKCZsaXN0LCBOb25lKSwgU29tZSgxKSk7DQogICAgICAgIGFzc2VydF9lcSEocGlja19zZXNzaW9uKCZbXSwgU29tZSgiYnJvd3NlciIpKSwgTm9uZSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfc2Vla19qdXN0X2JleW9uZF90aGVfaml0dGVyX3dpbmRvd19tb3Zlc19pbW1lZGlhdGVseSgpIHsNCiAgICAgICAgbGV0IGxhc3QgPSAxMF8wMDA7DQogICAgICAgIGxldCBlZGdlID0gbGFzdCAtIEJBQ0tfSklUVEVSX01TOw0KICAgICAgICBhc3NlcnRfZXEhKHN0ZWFkeV9wb3NpdGlvbihTb21lKGxhc3QpLCBlZGdlLCB0cnVlKSwgbGFzdCk7DQogICAgICAgIGFzc2VydF9lcSEoc3RlYWR5X3Bvc2l0aW9uKFNvbWUobGFzdCksIGVkZ2UgLSAxLCB0cnVlKSwgZWRnZSAtIDEpOw0KICAgICAgICBhc3NlcnRfZXEhKHN0ZWFkeV9wb3NpdGlvbihTb21lKGxhc3QpLCBlZGdlLCBmYWxzZSksIGVkZ2UpOw0KICAgICAgICBhc3NlcnRfZXEhKHN0ZWFkeV9wb3NpdGlvbihTb21lKGxhc3QpLCBsYXN0ICsgMSwgdHJ1ZSksIGxhc3QgKyAxKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYV9zdGFsZV90aHVtYm5haWxfY2Fubm90X3JlcGxhY2VfbmV3X2FydF9kdXJpbmdfcmV0cmllcygpIHsNCiAgICAgICAgbGV0IG9sZCA9ICJwcmV2aW91cyI7DQogICAgICAgIGxldCBtdXQgc2hvd24gPSBTb21lKCJjdXJyZW50Iik7DQogICAgICAgIGZvciBhdHRlbXB0IGluIDAuLkFSVF9SRVRSSUVTIHsNCiAgICAgICAgICAgIGFzc2VydCEoYXJ0X3JldHJ5X2R1ZShhdHRlbXB0KSk7DQogICAgICAgICAgICBzaG93biA9IGNob29zZV9hcnQoU29tZShvbGQpLCBzaG93biwgU29tZSgmb2xkKSwgZmFsc2UpOw0KICAgICAgICAgICAgYXNzZXJ0X2VxIShzaG93biwgU29tZSgiY3VycmVudCIpKTsNCiAgICAgICAgfQ0KICAgICAgICBhc3NlcnRfZXEhKGNob29zZV9hcnQoTm9uZSwgc2hvd24sIFNvbWUoJm9sZCksIHRydWUpLCBTb21lKCJjdXJyZW50IikpOw0KICAgICAgICBhc3NlcnRfZXEhKGNob29zZV9hcnQoU29tZSgiYmV0dGVyIiksIHNob3duLCBTb21lKCZvbGQpLCB0cnVlKSwgU29tZSgiYmV0dGVyIikpOw0KICAgIH0NCn0NCg==
+//! Position estimation and choosing which media session to show.
+
+use super::MediaSnapshot;
+
+/// One media session as seen by the picker.
+#[derive(Clone, Debug, PartialEq)]
+pub struct SessionState {
+    pub id: String,
+    pub playing: bool,
+    /// When it last started playing or changed track (tick ms).
+    pub last_active_ms: u64,
+}
+
+/// Where playback is at `now_ms`: frozen while paused, advancing by
+/// elapsed time x rate while playing, never past the end or before the
+/// last reported position.
+pub fn estimate_position(s: &MediaSnapshot, now_ms: u64) -> u64 {
+    let mut pos = s.position_ms;
+    if s.playing && s.rate.is_finite() && s.rate > 0.0 {
+        let elapsed = now_ms.saturating_sub(s.updated_at_ms) as f64;
+        pos = pos.saturating_add((elapsed * s.rate) as u64);
+    }
+    if s.duration_ms > 0 { pos.min(s.duration_ms) } else { pos }
+}
+
+/// How far back a late position report may pull the shown time before it
+/// counts as a real seek.
+pub const BACK_JITTER_MS: u64 = 1_500;
+
+/// The position to show: while playing, a small step back (a player's
+/// report arriving late) is held until the estimate catches up, so the
+/// time never ticks back and forth over a second; a real seek moves at once.
+pub fn steady_position(last_shown: Option<u64>, estimate: u64, playing: bool) -> u64 {
+    match last_shown {
+        Some(p) if playing && estimate < p && p - estimate <= BACK_JITTER_MS => p,
+        _ => estimate,
+    }
+}
+
+/// Which session to show: a playing one (the most recently started), else
+/// the one Windows calls current, else the most recently active.
+pub fn pick_session(list: &[SessionState], current: Option<&str>) -> Option<usize> {
+    let is_current = |s: &SessionState| current.is_some_and(|id| id.eq_ignore_ascii_case(&s.id));
+    // Windows decides between paused players. During playback it only breaks ties.
+    list.iter().enumerate().max_by_key(|(_, s)| {
+        let active = is_current(s);
+        (s.playing, !s.playing && active, s.last_active_ms, active)
+    }).map(|(i, _)| i)
+}
+
+/// The session of the player the user chose (#27), when it has one: among
+/// several of its own (browser tabs), the playing one, else the latest.
+pub fn prefer(list: &[SessionState], player: &str) -> Option<usize> {
+    if player.is_empty() {
+        return None;
+    }
+    list.iter()
+        .enumerate()
+        .filter(|(_, s)| s.id.eq_ignore_ascii_case(player))
+        .max_by_key(|(_, s)| (s.playing, s.last_active_ms))
+        .map(|(i, _)| i)
+}
+
+/// How many times to look again for art that a player sends late.
+pub const ART_RETRIES: u8 = 4;
+
+/// Whether to read the track again for album art: browsers often send the
+/// title first and the thumbnail a moment later, without another event (and
+/// until then still the last track's).
+pub fn art_retry_due(tries: u8) -> bool {
+    tries < ART_RETRIES
+}
+
+/// The picture to show once the thumbnail was `read` again: not the last
+/// track's (`before`) until the last look (`settled`), and what is shown
+/// (`current`) stays when nothing was read.
+pub fn choose_art<T: PartialEq>(read: Option<T>, current: Option<T>, before: Option<&T>, settled: bool) -> Option<T> {
+    match read {
+        None => current,
+        Some(a) if !settled && before == Some(&a) => current,
+        Some(a) => Some(a),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn session(id: &str, playing: bool, last_active_ms: u64) -> SessionState {
+        SessionState { id: id.into(), playing, last_active_ms }
+    }
+
+    #[test]
+    fn the_chosen_player_is_shown_even_while_another_plays() {
+        let list = [session("Chrome", true, 50), session("ytm.exe", false, 10), session("ytm.exe", false, 20)];
+        assert_eq!(prefer(&list, "YTM.exe"), Some(2));
+        assert_eq!(prefer(&list, ""), None);
+        assert_eq!(prefer(&list, "Spotify.exe"), None, "not open: the usual rule picks");
+        let both = [session("ytm.exe", false, 90), session("ytm.exe", true, 10)];
+        assert_eq!(prefer(&both, "ytm.exe"), Some(1), "its playing session first");
+    }
+
+    #[test]
+    fn art_is_looked_at_a_few_times_after_each_new_track() {
+        assert!(art_retry_due(0));
+        assert!(art_retry_due(ART_RETRIES - 1));
+        assert!(!art_retry_due(ART_RETRIES));
+    }
+
+    #[test]
+    fn the_last_tracks_picture_is_not_taken_for_the_new_ones() {
+        let (old, new) = ("old", "new");
+        // The browser still gives the old picture: none for now.
+        assert_eq!(choose_art(Some(old), None, Some(&old), false), None);
+        // Then the new one.
+        assert_eq!(choose_art(Some(new), None, Some(&old), false), Some(new));
+        // Still the same at the last look: the new track has the same picture.
+        assert_eq!(choose_art(Some(old), None, Some(&old), true), Some(old));
+        // Nothing read this time: what is shown stays.
+        assert_eq!(choose_art(None, Some(new), Some(&old), false), Some(new));
+        assert_eq!(choose_art(Some(new), None, None, false), Some(new));
+    }
+
+    fn snap(playing: bool, pos: u64, dur: u64, at: u64, rate: f64) -> MediaSnapshot {
+        MediaSnapshot { playing, position_ms: pos, duration_ms: dur, updated_at_ms: at, rate, ..Default::default() }
+    }
+
+    #[test]
+    fn small_late_corrections_never_tick_the_time_backwards() {
+        // A report arriving late pulls the estimate back 300 ms: hold.
+        assert_eq!(steady_position(Some(69_100), 68_800, true), 69_100);
+        // Caught up again: follow the estimate.
+        assert_eq!(steady_position(Some(69_100), 69_400, true), 69_400);
+        // A real seek back moves at once.
+        assert_eq!(steady_position(Some(69_100), 30_000, true), 30_000);
+        // Paused, or nothing shown yet: the estimate as is.
+        assert_eq!(steady_position(Some(69_100), 68_800, false), 68_800);
+        assert_eq!(steady_position(None, 68_800, true), 68_800);
+    }
+
+    #[test]
+    fn paused_position_does_not_advance() {
+        assert_eq!(estimate_position(&snap(false, 30_000, 200_000, 1_000, 1.0), 61_000), 30_000);
+    }
+
+    #[test]
+    fn playing_advances_by_elapsed_times_rate() {
+        assert_eq!(estimate_position(&snap(true, 30_000, 200_000, 1_000, 1.0), 11_000), 40_000);
+        assert_eq!(estimate_position(&snap(true, 30_000, 200_000, 1_000, 2.0), 11_000), 50_000);
+    }
+
+    #[test]
+    fn position_clamps_to_duration() {
+        assert_eq!(estimate_position(&snap(true, 190_000, 200_000, 0, 1.0), 60_000), 200_000);
+    }
+
+    #[test]
+    fn clock_before_update_does_not_go_backwards() {
+        assert_eq!(estimate_position(&snap(true, 5_000, 200_000, 10_000, 1.0), 9_000), 5_000);
+    }
+
+    fn s(id: &str, playing: bool, at: u64) -> SessionState {
+        SessionState { id: id.into(), playing, last_active_ms: at }
+    }
+
+    #[test]
+    fn picker_prefers_playing_session_over_windows_current() {
+        let list = [s("spotify", false, 50), s("chrome", true, 10)];
+        assert_eq!(pick_session(&list, Some("spotify")), Some(1));
+    }
+
+    #[test]
+    fn picker_takes_most_recently_started_of_several_playing() {
+        let list = [s("a", true, 10), s("b", true, 90), s("c", true, 40)];
+        assert_eq!(pick_session(&list, None), Some(1));
+    }
+
+    #[test]
+    fn picker_falls_back_to_current_then_most_recent() {
+        let list = [s("a", false, 10), s("b", false, 90)];
+        assert_eq!(pick_session(&list, Some("a")), Some(0));
+        assert_eq!(pick_session(&list, None), Some(1));
+        assert_eq!(pick_session(&[], None), None);
+    }
+
+    #[test]
+    fn non_finite_rates_cannot_jump_to_the_end_or_reset_the_time() {
+        for rate in [f64::INFINITY, f64::NEG_INFINITY, f64::NAN, -1.0, 0.0] {
+            let track = snap(true, 4200, 8000, 50, rate);
+            assert_eq!(estimate_position(&track, 50), 4200);
+            assert_eq!(estimate_position(&track, 1050), 4200);
+        }
+    }
+
+    #[test]
+    fn large_stream_positions_keep_their_low_bits_and_saturate() {
+        let pos = (1u64 << 53) + 1;
+        assert_eq!(estimate_position(&snap(false, pos, 0, 0, 1.0), 5), pos);
+        assert_eq!(estimate_position(&snap(true, pos, 0, 0, 0.5), 3), pos + 1);
+        assert_eq!(estimate_position(&snap(true, u64::MAX - 1, 0, 0, 2.0), 3), u64::MAX);
+    }
+
+    #[test]
+    fn the_current_player_wins_a_tie_regardless_of_enumeration_order() {
+        let mut players = [s("music", true, 80), s("browser", true, 80)];
+        assert_eq!(pick_session(&players, Some("music")), Some(0));
+        players.reverse();
+        assert_eq!(pick_session(&players, Some("music")), Some(1));
+        players[0].last_active_ms += 1;
+        assert_eq!(pick_session(&players, Some("music")), Some(0));
+    }
+
+    #[test]
+    fn a_case_change_does_not_lose_the_current_application() {
+        let list = [s("Tunes.EXE", false, 1), s("other", false, 2)];
+        assert_eq!(pick_session(&list, Some("tunes.exe")), Some(0));
+        assert_eq!(pick_session(&list, Some("closed")), Some(1));
+    }
+
+    #[test]
+    fn a_paused_current_session_does_not_win_against_active_playback() {
+        let list = [s("browser", false, 100), s("music", true, 2), s("other", true, 1)];
+        assert_eq!(pick_session(&list, Some("browser")), Some(1));
+        assert_eq!(pick_session(&list, None), Some(1));
+        assert_eq!(pick_session(&[], Some("browser")), None);
+    }
+
+    #[test]
+    fn a_seek_just_beyond_the_jitter_window_moves_immediately() {
+        let last = 10_000;
+        let edge = last - BACK_JITTER_MS;
+        assert_eq!(steady_position(Some(last), edge, true), last);
+        assert_eq!(steady_position(Some(last), edge - 1, true), edge - 1);
+        assert_eq!(steady_position(Some(last), edge, false), edge);
+        assert_eq!(steady_position(Some(last), last + 1, true), last + 1);
+    }
+
+    #[test]
+    fn a_stale_thumbnail_cannot_replace_new_art_during_retries() {
+        let old = "previous";
+        let mut shown = Some("current");
+        for attempt in 0..ART_RETRIES {
+            assert!(art_retry_due(attempt));
+            shown = choose_art(Some(old), shown, Some(&old), false);
+            assert_eq!(shown, Some("current"));
+        }
+        assert_eq!(choose_art(None, shown, Some(&old), true), Some("current"));
+        assert_eq!(choose_art(Some("better"), shown, Some(&old), true), Some("better"));
+    }
+}

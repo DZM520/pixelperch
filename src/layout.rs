@@ -1,1 +1,416 @@
-Ly8hIFB1cmUgaXNsYW5kIGdlb21ldHJ5OiB3aGVyZSB0aGUgaXNsYW5kIHNpdHMgb24gYSBtb25pdG9yIGFuZCBpdHMgc2l6ZSBwZXIgc3RhdGUuDQoNCnVzZSBjcmF0ZTo6Y29uZmlnOjp7SXNsYW5kQ2ZnLCBTaGFwZX07DQoNCi8vLyBJbnRlZ2VyIHJlY3RhbmdsZSBpbiBwaHlzaWNhbCBwaXhlbHMgKHNjcmVlbiBjb29yZGluYXRlcykuIFJpZ2h0L2JvdHRvbSBleGNsdXNpdmUuDQojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcsIERlZmF1bHQpXQ0KcHViIHN0cnVjdCBSZWN0SSB7DQogICAgcHViIGxlZnQ6IGkzMiwNCiAgICBwdWIgdG9wOiBpMzIsDQogICAgcHViIHJpZ2h0OiBpMzIsDQogICAgcHViIGJvdHRvbTogaTMyLA0KfQ0KDQppbXBsIFJlY3RJIHsNCiAgICBwdWIgZm4gd2lkdGgoJnNlbGYpIC0+IGkzMiB7DQogICAgICAgIHNlbGYucmlnaHQgLSBzZWxmLmxlZnQNCiAgICB9DQogICAgcHViIGZuIGhlaWdodCgmc2VsZikgLT4gaTMyIHsNCiAgICAgICAgc2VsZi5ib3R0b20gLSBzZWxmLnRvcA0KICAgIH0NCiAgICBwdWIgZm4gY29udGFpbnMoJnNlbGYsIHg6IGkzMiwgeTogaTMyKSAtPiBib29sIHsNCiAgICAgICAgeCA+PSBzZWxmLmxlZnQgJiYgeCA8IHNlbGYucmlnaHQgJiYgeSA+PSBzZWxmLnRvcCAmJiB5IDwgc2VsZi5ib3R0b20NCiAgICB9DQogICAgcHViIGZuIHVuaW9uKCZzZWxmLCBvOiAmUmVjdEkpIC0+IFJlY3RJIHsNCiAgICAgICAgUmVjdEkgew0KICAgICAgICAgICAgbGVmdDogc2VsZi5sZWZ0Lm1pbihvLmxlZnQpLA0KICAgICAgICAgICAgdG9wOiBzZWxmLnRvcC5taW4oby50b3ApLA0KICAgICAgICAgICAgcmlnaHQ6IHNlbGYucmlnaHQubWF4KG8ucmlnaHQpLA0KICAgICAgICAgICAgYm90dG9tOiBzZWxmLmJvdHRvbS5tYXgoby5ib3R0b20pLA0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovLy8gRmxvYXQgcmVjdGFuZ2xlIGluIERJUHMsIHJlbGF0aXZlIHRvIHRoZSBpc2xhbmQgY29udGVudC4gVXNlZCBieSBVSSBhbmQgcGFuZWxzLg0KI1tkZXJpdmUoQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRGVidWcsIERlZmF1bHQpXQ0KcHViIHN0cnVjdCBSZWN0RiB7DQogICAgcHViIHg6IGYzMiwNCiAgICBwdWIgeTogZjMyLA0KICAgIHB1YiB3OiBmMzIsDQogICAgcHViIGg6IGYzMiwNCn0NCg0KaW1wbCBSZWN0RiB7DQogICAgcHViIGZuIGNvbnRhaW5zKCZzZWxmLCB4OiBmMzIsIHk6IGYzMikgLT4gYm9vbCB7DQogICAgICAgIHggPj0gc2VsZi54ICYmIHggPCBzZWxmLnggKyBzZWxmLncgJiYgeSA+PSBzZWxmLnkgJiYgeSA8IHNlbGYueSArIHNlbGYuaA0KICAgIH0NCiAgICBwdWIgZm4gaW5zZXQoJnNlbGYsIGQ6IGYzMikgLT4gUmVjdEYgew0KICAgICAgICBSZWN0RiB7IHg6IHNlbGYueCArIGQsIHk6IHNlbGYueSArIGQsIHc6IChzZWxmLncgLSAyLjAgKiBkKS5tYXgoMC4wKSwgaDogKHNlbGYuaCAtIDIuMCAqIGQpLm1heCgwLjApIH0NCiAgICB9DQogICAgLy8vIEEgYHB4X3dgw5dgcHhfaGAgYml0bWFwIGF0IGl0cyBvd24gcGl4ZWwgc2l6ZSAoYXQgYHNjYWxlYCksIGNlbnRyZWQNCiAgICAvLy8gaW4gdGhpcyByZWN0IGFuZCBtb3ZlZCBvbnRvIHdob2xlIGRldmljZSBwaXhlbHM6IGRyYXduIHRoZXJlLCBpdA0KICAgIC8vLyBtYXBzIDE6MSwgaXRzIHBpeGVscyB1bnRvdWNoZWQuDQogICAgcHViIGZuIGNlbnRyZWRfcGl4ZWxzKCZzZWxmLCBweF93OiB1MzIsIHB4X2g6IHUzMiwgc2NhbGU6IGYzMikgLT4gUmVjdEYgew0KICAgICAgICBsZXQgKHcsIGgpID0gKHB4X3cgYXMgZjMyIC8gc2NhbGUsIHB4X2ggYXMgZjMyIC8gc2NhbGUpOw0KICAgICAgICBsZXQgc25hcCA9IHx2OiBmMzJ8ICh2ICogc2NhbGUpLnJvdW5kKCkgLyBzY2FsZTsNCiAgICAgICAgUmVjdEYgeyB4OiBzbmFwKHNlbGYueCArIChzZWxmLncgLSB3KSAvIDIuMCksIHk6IHNuYXAoc2VsZi55ICsgKHNlbGYuaCAtIGgpIC8gMi4wKSwgdywgaCB9DQogICAgfQ0KfQ0KDQovLy8gV2hpY2ggc2l6ZSB0aGUgaXNsYW5kIGlzIHNob3dpbmcuDQojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcpXQ0KcHViIGVudW0gU2l6ZUNsYXNzIHsNCiAgICAvLy8gQSB0aGluIGxpbmUgYXQgdGhlIHZlcnkgdG9wIGVkZ2UgKGEgbWF4aW1pemVkIHdpbmRvdyBpcyB1bmRlcm5lYXRoKS4NCiAgICBTbGltLA0KICAgIC8vLyBDbG9zZWQgd2l0aCBub3RoaW5nIGdvaW5nIG9uOiBqdXN0IHRoZSB0aW1lIGFuZCB0aGUgZGF5Lg0KICAgIElkbGUsDQogICAgQ29sbGFwc2VkLA0KICAgIC8vLyBDbG9zZWQgd2hpbGUgbXVzaWMgcGxheXMsIHdpZGVyIGZvciB0aGUgc29uZydzIHRpdGxlIGFuZCBhcnRpc3QuDQogICAgTXVzaWMsDQogICAgLy8vIEEgYnJpZWYgc21hbGwgcG9wdXA6IGFuIGljb24gd2l0aCBhIGxldmVsIG9yIG9uZSB3b3JkLg0KICAgIExldmVsLA0KICAgIC8vLyBBIGJyaWVmIHBvcHVwIHdpdGggdHdvIGxpbmVzIG9mIHRleHQgKGEgbm90aWZpY2F0aW9uKS4NCiAgICBQb3B1cCwNCiAgICBFeHBhbmRlZCwNCn0NCg0KaW1wbCBTaXplQ2xhc3Mgew0KICAgIHB1YiBjb25zdCBBTEw6IFtTaXplQ2xhc3M7IDddID0gW1NpemVDbGFzczo6U2xpbSwgU2l6ZUNsYXNzOjpJZGxlLCBTaXplQ2xhc3M6OkNvbGxhcHNlZCwgU2l6ZUNsYXNzOjpNdXNpYywgU2l6ZUNsYXNzOjpMZXZlbCwgU2l6ZUNsYXNzOjpQb3B1cCwgU2l6ZUNsYXNzOjpFeHBhbmRlZF07DQoNCiAgICBwdWIgZm4gaXNfcG9wdXAoc2VsZikgLT4gYm9vbCB7DQogICAgICAgIG1hdGNoZXMhKHNlbGYsIFNpemVDbGFzczo6TGV2ZWwgfCBTaXplQ2xhc3M6OlBvcHVwKQ0KICAgIH0NCn0NCg0KLy8vIFBvcHVwIHNpemVzLCBuZXZlciB3aWRlciB0aGFuIHRoZSBvcGVuIGlzbGFuZC4NCmNvbnN0IExFVkVMX1NJWkU6IChmMzIsIGYzMikgPSAoMjMwLjAsIDM4LjApOw0KY29uc3QgUE9QVVBfU0laRTogKGYzMiwgZjMyKSA9ICgzODAuMCwgNjAuMCk7DQovLy8gVGhlIGlkbGUgaXNsYW5kJ3MgYm9keSwgd2l0aG91dCBzaG91bGRlcnMuDQpjb25zdCBJRExFX1dJRFRIOiBmMzIgPSAxNDguMDsNCmNvbnN0IElETEVfSEVJR0hUOiBmMzIgPSAzMC4wOw0KLy8vIFdoYXQgdGhlIHNvbmcncyB0aXRsZSBhbmQgYXJ0aXN0IGFkZCB0byB0aGUgY2xvc2VkIGlzbGFuZC4NCnB1YiBjb25zdCBNVVNJQ19USVRMRV9XOiBmMzIgPSAxNTAuMDsNCi8vLyBPcGVuIGFuZCBuYXJyb3dlciB0aGFuIHRoaXMsIHRoZSB0YWJzJyBjb250ZW50cyB3b3VsZCBvdmVybGFwLg0KcHViIGNvbnN0IE9QRU5fV0lEVEhfTUlOOiBmMzIgPSA1MjAuMDsNCi8vLyBIb3cgdGhpbiBhbmQgdGhpY2sgdGhlIHRoaW4gbGluZSBtYXkgYmUgKERJUCkuDQpwdWIgY29uc3QgU0xJTV9IX01JTjogZjMyID0gMi4wOw0KcHViIGNvbnN0IFNMSU1fSF9NQVg6IGYzMiA9IDEyLjA7DQoNCi8vLyBJc2xhbmQgc2l6ZSBpbiBESVBzIGZvciBhIHN0YXRlLg0KcHViIGZuIGlzbGFuZF9zaXplX2RpcChjZmc6ICZJc2xhbmRDZmcsIHNpemU6IFNpemVDbGFzcykgLT4gKGYzMiwgZjMyKSB7DQogICAgbWF0Y2ggc2l6ZSB7DQogICAgICAgIFNpemVDbGFzczo6U2xpbSA9PiAoY2ZnLnNsaW1fdywgY2ZnLnNsaW1faC5jbGFtcChTTElNX0hfTUlOLCBTTElNX0hfTUFYKSksDQogICAgICAgIFNpemVDbGFzczo6SWRsZSA9PiAoKElETEVfV0lEVEggKyAyLjAgKiBzaG91bGRlcl9kaXAoY2ZnLCBzaXplKSkubWluKGNmZy5jb2xsYXBzZWRfdyksIElETEVfSEVJR0hULm1pbihjZmcuY29sbGFwc2VkX2gpKSwNCiAgICAgICAgU2l6ZUNsYXNzOjpDb2xsYXBzZWQgPT4gKGNmZy5jb2xsYXBzZWRfdywgY2ZnLmNvbGxhcHNlZF9oKSwNCiAgICAgICAgU2l6ZUNsYXNzOjpNdXNpYyA9PiAoKGNmZy5jb2xsYXBzZWRfdyArIE1VU0lDX1RJVExFX1cpLm1pbihjZmcuZXhwYW5kZWRfdy5tYXgoT1BFTl9XSURUSF9NSU4pKSwgY2ZnLmNvbGxhcHNlZF9oKSwNCiAgICAgICAgU2l6ZUNsYXNzOjpMZXZlbCB8IFNpemVDbGFzczo6UG9wdXAgPT4gew0KICAgICAgICAgICAgbGV0ICh3LCBoKSA9IGlmIHNpemUgPT0gU2l6ZUNsYXNzOjpMZXZlbCB7IExFVkVMX1NJWkUgfSBlbHNlIHsgUE9QVVBfU0laRSB9Ow0KICAgICAgICAgICAgKCh3ICsgMi4wICogc2hvdWxkZXJfZGlwKGNmZywgc2l6ZSkpLm1pbihjZmcuZXhwYW5kZWRfdyksIGgpDQogICAgICAgIH0NCiAgICAgICAgU2l6ZUNsYXNzOjpFeHBhbmRlZCA9PiAoY2ZnLmV4cGFuZGVkX3cubWF4KE9QRU5fV0lEVEhfTUlOKSwgY2ZnLmV4cGFuZGVkX2gpLA0KICAgIH0NCn0NCg0KLy8vIFRoZSBpc2xhbmQncyBzY3JlZW4gcmVjdGFuZ2xlOiBob3Jpem9udGFsbHkgY2VudHJlZCBvbiB0aGUgbW9uaXRvciwgYXQgdGhlIHRvcC4NCnB1YiBmbiBpc2xhbmRfcmVjdChtb25pdG9yOiBSZWN0SSwgc2NhbGU6IGYzMiwgY2ZnOiAmSXNsYW5kQ2ZnLCBzaXplOiBTaXplQ2xhc3MpIC0+IFJlY3RJIHsNCiAgICBsZXQgYmFzZSA9IGJhc2VfaXNsYW5kX3JlY3QobW9uaXRvciwgc2NhbGUsIGNmZywgc2l6ZSk7DQogICAgbGV0IChveCwgb3kpID0gY2xhbXBfb2Zmc2V0KG1vbml0b3IsIHNjYWxlLCBjZmcsIHNpemUsIGNmZy5vZmZzZXRfeCwgY2ZnLm9mZnNldF95KTsNCiAgICBsZXQgKGR4LCBkeSkgPSAoKG94ICogc2NhbGUpLnJvdW5kKCkgYXMgaTMyLCAob3kgKiBzY2FsZSkucm91bmQoKSBhcyBpMzIpOw0KICAgIFJlY3RJIHsgbGVmdDogYmFzZS5sZWZ0ICsgZHgsIHRvcDogYmFzZS50b3AgKyBkeSwgcmlnaHQ6IGJhc2UucmlnaHQgKyBkeCwgYm90dG9tOiBiYXNlLmJvdHRvbSArIGR5IH0NCn0NCg0KLy8vIFdoZXJlIHRoZSBpc2xhbmQgc2l0cyBiZWZvcmUgaXQgaXMgbW92ZWQ6IGNlbnRyZWQsIGF0IHRoZSB0b3AuDQpmbiBiYXNlX2lzbGFuZF9yZWN0KG1vbml0b3I6IFJlY3RJLCBzY2FsZTogZjMyLCBjZmc6ICZJc2xhbmRDZmcsIHNpemU6IFNpemVDbGFzcykgLT4gUmVjdEkgew0KICAgIGxldCAod19kaXAsIGhfZGlwKSA9IGlzbGFuZF9zaXplX2RpcChjZmcsIHNpemUpOw0KICAgIGxldCB3ID0gKHdfZGlwICogc2NhbGUpLnJvdW5kKCkgYXMgaTMyOw0KICAgIGxldCBoID0gKGhfZGlwICogc2NhbGUpLnJvdW5kKCkgYXMgaTMyOw0KICAgIGxldCB0b3AgPSBtYXRjaCAoY2ZnLnNoYXBlLCBzaXplKSB7DQogICAgICAgIChfLCBTaXplQ2xhc3M6OlNsaW0pIHwgKFNoYXBlOjpIYW5naW5nLCBfKSA9PiBtb25pdG9yLnRvcCwNCiAgICAgICAgKFNoYXBlOjpGbG9hdGluZywgXykgPT4gbW9uaXRvci50b3AgKyAoY2ZnLnRvcF9vZmZzZXQgKiBzY2FsZSkucm91bmQoKSBhcyBpMzIsDQogICAgfTsNCiAgICBsZXQgbGVmdCA9IG1vbml0b3IubGVmdCArIChtb25pdG9yLndpZHRoKCkgLSB3KSAvIDI7DQogICAgUmVjdEkgeyBsZWZ0LCB0b3AsIHJpZ2h0OiBsZWZ0ICsgdywgYm90dG9tOiB0b3AgKyBoIH0NCn0NCg0KLy8vIFJvb20ga2VwdCBiZXR3ZWVuIGEgbW92ZWQgaXNsYW5kIGFuZCB0aGUgc2NyZWVuJ3MgZWRnZXMgKERJUCkuDQpjb25zdCBNT1ZFX0VER0VfRElQOiBmMzIgPSA0LjA7DQoNCi8vLyBgb2Zmc2V0X3hgL2BvZmZzZXRfeWAgKERJUCkga2VwdCBzbyBhbiBpc2xhbmQgb2YgYHNpemVgIHN0YXlzIGluc2lkZQ0KLy8vIGBtb25pdG9yYCB3aXRoIGEgc21hbGwgZ2FwIGF0IGVhY2ggZWRnZS4NCnB1YiBmbiBjbGFtcF9vZmZzZXQobW9uaXRvcjogUmVjdEksIHNjYWxlOiBmMzIsIGNmZzogJklzbGFuZENmZywgc2l6ZTogU2l6ZUNsYXNzLCBvZmZzZXRfeDogZjMyLCBvZmZzZXRfeTogZjMyKSAtPiAoZjMyLCBmMzIpIHsNCiAgICBsZXQgKHdfZGlwLCBoX2RpcCkgPSBpc2xhbmRfc2l6ZV9kaXAoY2ZnLCBzaXplKTsNCiAgICBsZXQgKHcsIGgpID0gKCh3X2RpcCAqIHNjYWxlKS5yb3VuZCgpIGFzIGkzMiwgKGhfZGlwICogc2NhbGUpLnJvdW5kKCkgYXMgaTMyKTsNCiAgICBsZXQgYmFzZSA9IGJhc2VfaXNsYW5kX3JlY3QobW9uaXRvciwgc2NhbGUsIGNmZywgc2l6ZSk7DQogICAgbGV0IGVkZ2UgPSAoTU9WRV9FREdFX0RJUCAqIHNjYWxlKS5yb3VuZCgpIGFzIGkzMjsNCiAgICBsZXQga2VlcCA9IHxvZmZzZXQ6IGYzMiwgc3RhcnQ6IGkzMiwgbGVuOiBpMzIsIGxvOiBpMzIsIGhpOiBpMzJ8IHsNCiAgICAgICAgbGV0IHB4ID0gKG9mZnNldCAqIHNjYWxlKS5yb3VuZCgpIGFzIGkzMjsNCiAgICAgICAgLy8gVGhlIGluaXRpYWwgcGxhY2UgYWx3YXlzIGNvdW50cyBhcyBpbnNpZGUsIGV2ZW4gcmlnaHQgYXQgdGhlIGVkZ2UuDQogICAgICAgIGxldCAobWluLCBtYXgpID0gKChsbyArIGVkZ2UgLSBzdGFydCkubWluKDApLCAoaGkgLSBlZGdlIC0gbGVuIC0gc3RhcnQpLm1heCgwKSk7DQogICAgICAgIGxldCBrZXB0ID0gaWYgbWF4ID49IG1pbiB7IHB4LmNsYW1wKG1pbiwgbWF4KSB9IGVsc2UgeyAwIH07DQogICAgICAgIGtlcHQgYXMgZjMyIC8gc2NhbGUNCiAgICB9Ow0KICAgIChrZWVwKG9mZnNldF94LCBiYXNlLmxlZnQsIHcsIG1vbml0b3IubGVmdCwgbW9uaXRvci5yaWdodCksIGtlZXAob2Zmc2V0X3ksIGJhc2UudG9wLCBoLCBtb25pdG9yLnRvcCwgbW9uaXRvci5ib3R0b20pKQ0KfQ0KDQovLy8gV2hlcmUgdGhlIGlzbGFuZCBtYXkgc2l0IG9uIGBzY3JlZW5gOiBiZWxvdyBhIGJhciBhbG9uZyB0aGUgdG9wIChXaW5kb3dzJw0KLy8vIHRhc2tiYXIgbW92ZWQgdGhlcmUsIG9yIG91ciBkb2NrKSwgd2hpY2ggYHdvcmtgICh0aGUgc2NyZWVuJ3Mgd29yayBhcmVhKQ0KLy8vIGxlYXZlcyBvdXQsIGFuZCBgY2xlYXJgIHB4IG1vcmUsIHNvIGEgZG9jayBncm93aW5nIHVuZGVyIHRoZSBwb2ludGVyDQovLy8gY2FuJ3QgY292ZXIgaXQuIE9ubHkgdGhlIHRvcCBjaGFuZ2VzLCBzbyB0aGUgaXNsYW5kIHN0YXlzIGNlbnRyZWQgKCMxOCkuDQpwdWIgZm4gYmVsb3dfdG9wX2JhcihzY3JlZW46IFJlY3RJLCB3b3JrOiBSZWN0SSwgY2xlYXI6IGkzMikgLT4gUmVjdEkgew0KICAgIGxldCBoZWxkID0gd29yay50b3AgLSBzY3JlZW4udG9wOw0KICAgIC8vIEEgYmFyIGlzIGEgc3RyaXA7IG1vcmUgdGhhbiBhIHF1YXJ0ZXIgb2YgdGhlIHNjcmVlbiBpcyBzb21ldGhpbmcgZWxzZS4NCiAgICBpZiBoZWxkID4gMCAmJiBoZWxkIDw9IHNjcmVlbi5oZWlnaHQoKSAvIDQgeyBSZWN0SSB7IHRvcDogd29yay50b3AgKyBjbGVhciwgLi5zY3JlZW4gfSB9IGVsc2UgeyBzY3JlZW4gfQ0KfQ0KDQovLy8gR2FwIGtlcHQgYmVsb3cgdGhlIGNsb3NlZCBpc2xhbmQgd2hlbiBpdCBrZWVwcyByb29tIChESVApLg0KY29uc3QgUkVTRVJWRV9HQVBfRElQOiBmMzIgPSA0LjA7DQoNCi8vLyBUaGUgc3RyaXAga2VwdCBmcmVlIGF0IHRoZSB0b3AgZm9yIHRoZSBpc2xhbmQgKCMyOCk6IHRoZSBzY3JlZW4ncyB3aWR0aCwNCi8vLyBkb3duIHRvIHRoZSBjbG9zZWQgaXNsYW5kJ3MgYm90dG9tIGFuZCBhIHNtYWxsIGdhcC4NCnB1YiBmbiByZXNlcnZlZF9zdHJpcChtb25pdG9yOiBSZWN0SSwgc2NhbGU6IGYzMiwgY2ZnOiAmSXNsYW5kQ2ZnKSAtPiBSZWN0SSB7DQogICAgbGV0IGNsb3NlZCA9IGlzbGFuZF9yZWN0KG1vbml0b3IsIHNjYWxlLCBjZmcsIFNpemVDbGFzczo6Q29sbGFwc2VkKTsNCiAgICBSZWN0SSB7IGJvdHRvbTogY2xvc2VkLmJvdHRvbSArIChSRVNFUlZFX0dBUF9ESVAgKiBzY2FsZSkucm91bmQoKSBhcyBpMzIsIC4ubW9uaXRvciB9DQp9DQoNCi8vLyBXaGVyZSB0aGUgaXNsYW5kIG1heSBzaXQuIFdoaWxlIGl0IGtlZXBzIHJvb20sIHRoZSB0b3Agb2YgdGhlIHdvcmsgYXJlYQ0KLy8vIGlzIGl0cyBvd24gc3RyaXAsIHNvIHRoZSBpc2xhbmQgc3RheXMgYXQgdGhlIHRvcCBvZiB0aGUgc2NyZWVuLg0KcHViIGZuIGlzbGFuZF9zcGFjZShzY3JlZW46IFJlY3RJLCB3b3JrOiBPcHRpb248UmVjdEk+LCBjbGVhcjogaTMyLCBrZWVwaW5nX3Jvb206IGJvb2wpIC0+IFJlY3RJIHsNCiAgICBtYXRjaCB3b3JrIHsNCiAgICAgICAgU29tZSh3KSBpZiAha2VlcGluZ19yb29tID0+IGJlbG93X3RvcF9iYXIoc2NyZWVuLCB3LCBjbGVhciksDQogICAgICAgIF8gPT4gc2NyZWVuLA0KICAgIH0NCn0NCg0KLy8vIFRoZSBpc2xhbmQncyB3aW5kb3c6IHJvb20gZm9yIGl0IGF0IGV2ZXJ5IHNpemUsIHNvIHRoZSB3aW5kb3cgbmV2ZXINCi8vLyBtb3ZlcyB3aGlsZSB0aGUgaXNsYW5kIGdyb3dzIG9yIHNocmlua3MuIChBIG1vdmVkIHdpbmRvdyBhbmQgdGhlIGlzbGFuZCdzDQovLy8gbmV3IHBsYWNlIGluc2lkZSBpdCByZWFjaCB0aGUgc2NyZWVuIGEgZnJhbWUgYXBhcnQ6IHRoZSBpc2xhbmQganVtcGVkLikNCi8vLyBDbG9zZWQsIHRoZSB3aW5kb3cgbGV0cyBjbGlja3MgdGhyb3VnaDsgb3BlbiwgaXQgaXMgYWJvdXQgdGhlIG9wZW4gaXNsYW5kLg0KcHViIGZuIGZyYW1lX3JlY3QobW9uaXRvcjogUmVjdEksIHNjYWxlOiBmMzIsIGNmZzogJklzbGFuZENmZykgLT4gUmVjdEkgew0KICAgIFNpemVDbGFzczo6QUxMLml0ZXIoKS5tYXAofHN8IGlzbGFuZF9yZWN0KG1vbml0b3IsIHNjYWxlLCBjZmcsICpzKSkucmVkdWNlKHxhLCBifCBhLnVuaW9uKCZiKSkudW53cmFwX29yX2RlZmF1bHQoKQ0KfQ0KDQovLy8gV2lkdGggb2YgdGhlIGN1cnZlZCAic2hvdWxkZXJzIiB3aGVyZSBhIGhhbmdpbmcgbm90Y2ggbWVldHMgdGhlIHRvcCBlZGdlLg0KcHViIGNvbnN0IFNIT1VMREVSX0RJUDogZjMyID0gMTIuMDsNCg0KLy8vIFNob3VsZGVyIHdpZHRoIChESVBzKSBmb3IgYSBzdGF0ZTogb25seSBhIGhhbmdpbmcgbm90Y2ggaGFzIHRoZW0sIGFuZCBub3QNCi8vLyBhcyB0aGUgc2xpbSBsaW5lICh0b28gdGhpbiB0byBjYXJyeSBhIGN1cnZlKS4NCnB1YiBmbiBzaG91bGRlcl9kaXAoY2ZnOiAmSXNsYW5kQ2ZnLCBzaXplOiBTaXplQ2xhc3MpIC0+IGYzMiB7DQogICAgbWF0Y2ggKGNmZy5zaGFwZSwgc2l6ZSkgew0KICAgICAgICAoU2hhcGU6OkhhbmdpbmcsIFNpemVDbGFzczo6U2xpbSkgfCAoU2hhcGU6OkZsb2F0aW5nLCBfKSA9PiAwLjAsDQogICAgICAgIChTaGFwZTo6SGFuZ2luZywgXykgPT4gU0hPVUxERVJfRElQLA0KICAgIH0NCn0NCg0KLy8vIENvcm5lciByYWRpdXMgaW4gcGh5c2ljYWwgcGl4ZWxzLCBuZXZlciBtb3JlIHRoYW4gaGFsZiB0aGUgaXNsYW5kIGhlaWdodC4NCnB1YiBmbiBjb3JuZXJfcmFkaXVzKGNmZzogJklzbGFuZENmZywgc2l6ZTogU2l6ZUNsYXNzLCBzY2FsZTogZjMyKSAtPiBmMzIgew0KICAgIGxldCAoXywgaCkgPSBpc2xhbmRfc2l6ZV9kaXAoY2ZnLCBzaXplKTsNCiAgICBsZXQgciA9IG1hdGNoIHNpemUgew0KICAgICAgICBTaXplQ2xhc3M6OlNsaW0gfCBTaXplQ2xhc3M6OklkbGUgfCBTaXplQ2xhc3M6OkNvbGxhcHNlZCB8IFNpemVDbGFzczo6TXVzaWMgPT4gY2ZnLnJhZGl1c19jb2xsYXBzZWQsDQogICAgICAgIFNpemVDbGFzczo6TGV2ZWwgfCBTaXplQ2xhc3M6OlBvcHVwIHwgU2l6ZUNsYXNzOjpFeHBhbmRlZCA9PiBjZmcucmFkaXVzX2V4cGFuZGVkLA0KICAgIH07DQogICAgci5taW4oaCAvIDIuMCkgKiBzY2FsZQ0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHRoZV9pc2xhbmRfc3RhcnRzX2JlbG93X2FfYmFyX2F0X3RoZV90b3AoKSB7DQogICAgICAgIGxldCBzY3JlZW4gPSBSZWN0SSB7IGxlZnQ6IDAsIHRvcDogMCwgcmlnaHQ6IDE5MjAsIGJvdHRvbTogMTA4MCB9Ow0KICAgICAgICAvLyBXaW5kb3dzJyB0YXNrYmFyIChvciBvdXIgZG9jaykgYWxvbmcgdGhlIHRvcCBob2xkcyA0OCBweC4NCiAgICAgICAgbGV0IHdvcmsgPSBSZWN0SSB7IHRvcDogNDgsIC4uc2NyZWVuIH07DQogICAgICAgIC8vIEl0IHN0YXlzIGBjbGVhcmAgcHggYmVsb3csIHdoZXJlIGEgZG9jayBncm93aW5nIHVuZGVyIHRoZSBwb2ludGVyIGNhbid0IGNvdmVyIGl0Lg0KICAgICAgICBhc3NlcnRfZXEhKGJlbG93X3RvcF9iYXIoc2NyZWVuLCB3b3JrLCA1KSwgUmVjdEkgeyB0b3A6IDUzLCAuLnNjcmVlbiB9KTsNCiAgICAgICAgLy8gQSBiYXIgYXQgdGhlIGJvdHRvbSBsZWF2ZXMgdGhlIHRvcCBhbG9uZS4NCiAgICAgICAgYXNzZXJ0X2VxIShiZWxvd190b3BfYmFyKHNjcmVlbiwgUmVjdEkgeyBib3R0b206IDEwMzIsIC4uc2NyZWVuIH0sIDUpLCBzY3JlZW4pOw0KICAgICAgICAvLyBBIHdvcmsgYXJlYSB0aGF0IGlzbid0IGEgYmFyJ3MgKG1vc3Qgb2YgdGhlIHNjcmVlbikgaXMgaWdub3JlZC4NCiAgICAgICAgYXNzZXJ0X2VxIShiZWxvd190b3BfYmFyKHNjcmVlbiwgUmVjdEkgeyB0b3A6IDYwMCwgLi5zY3JlZW4gfSwgNSksIHNjcmVlbik7DQogICAgICAgIC8vIFRoZSBpc2xhbmQga2VlcHMgdGhlIHdob2xlIHdpZHRoOiBpdCBzdGF5cyBjZW50cmVkIG9uIHRoZSBzY3JlZW4uDQogICAgICAgIGxldCBsZWZ0X2JhciA9IFJlY3RJIHsgbGVmdDogNjAsIHRvcDogNDgsIC4uc2NyZWVuIH07DQogICAgICAgIGFzc2VydF9lcSEoYmVsb3dfdG9wX2JhcihzY3JlZW4sIGxlZnRfYmFyLCA1KSwgUmVjdEkgeyB0b3A6IDUzLCAuLnNjcmVlbiB9KTsNCiAgICB9DQogICAgdXNlIGNyYXRlOjpjb25maWc6OntJc2xhbmRDZmcsIFNoYXBlfTsNCg0KICAgICNbdGVzdF0NCiAgICBmbiB0aGVfdGhpbl9saW5lX2lzX25ldmVyX3RoaW5uZXJfdGhhbl90d29fb3JfdGhpY2tlcl90aGFuX3R3ZWx2ZSgpIHsNCiAgICAgICAgbGV0IHdpdGggPSB8c2xpbV9ofCBJc2xhbmRDZmcgeyBzbGltX2gsIC4uSXNsYW5kQ2ZnOjpkZWZhdWx0KCkgfTsNCiAgICAgICAgYXNzZXJ0X2VxIShpc2xhbmRfc2l6ZV9kaXAoJndpdGgoMC41KSwgU2l6ZUNsYXNzOjpTbGltKS4xLCAyLjApOw0KICAgICAgICBhc3NlcnRfZXEhKGlzbGFuZF9zaXplX2RpcCgmd2l0aCgzLjApLCBTaXplQ2xhc3M6OlNsaW0pLjEsIDMuMCk7DQogICAgICAgIGFzc2VydF9lcSEoaXNsYW5kX3NpemVfZGlwKCZ3aXRoKDQwLjApLCBTaXplQ2xhc3M6OlNsaW0pLjEsIDEyLjApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB0aGVfd2luZG93X2hhc19yb29tX2Zvcl90aGVfaXNsYW5kX2F0X2V2ZXJ5X3NpemUoKSB7DQogICAgICAgIGxldCBtb25pdG9yID0gUmVjdEkgeyBsZWZ0OiAtMTkyMCwgdG9wOiAwLCByaWdodDogMCwgYm90dG9tOiAxMDgwIH07DQogICAgICAgIGZvciBzaGFwZSBpbiBbU2hhcGU6OkhhbmdpbmcsIFNoYXBlOjpGbG9hdGluZ10gew0KICAgICAgICAgICAgbGV0IGNmZyA9IElzbGFuZENmZyB7IHNoYXBlLCAuLklzbGFuZENmZzo6ZGVmYXVsdCgpIH07DQogICAgICAgICAgICBmb3Igc2NhbGUgaW4gWzEuMCwgMS4yNSwgMS41XSB7DQogICAgICAgICAgICAgICAgbGV0IGZyYW1lID0gZnJhbWVfcmVjdChtb25pdG9yLCBzY2FsZSwgJmNmZyk7DQogICAgICAgICAgICAgICAgZm9yIHNpemUgaW4gU2l6ZUNsYXNzOjpBTEwgew0KICAgICAgICAgICAgICAgICAgICBsZXQgciA9IGlzbGFuZF9yZWN0KG1vbml0b3IsIHNjYWxlLCAmY2ZnLCBzaXplKTsNCiAgICAgICAgICAgICAgICAgICAgYXNzZXJ0X2VxIShmcmFtZS51bmlvbigmciksIGZyYW1lLCAie3NoYXBlOj99IHtzY2FsZX0ge3NpemU6P30iKTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgbGV0IG9wZW4gPSBpc2xhbmRfcmVjdChtb25pdG9yLCBzY2FsZSwgJmNmZywgU2l6ZUNsYXNzOjpFeHBhbmRlZCk7DQogICAgICAgICAgICAgICAgLy8gTm8gbW9yZSB0aGFuIHRoYXQ6IG9wZW4sIGl0IGNhdGNoZXMgdGhlIGNsaWNrcyBvbiBhbGwgb2YgaXQuDQogICAgICAgICAgICAgICAgYXNzZXJ0X2VxISgoZnJhbWUubGVmdCwgZnJhbWUucmlnaHQsIGZyYW1lLmJvdHRvbSksIChvcGVuLmxlZnQsIG9wZW4ucmlnaHQsIG9wZW4uYm90dG9tKSwgIntzaGFwZTo/fSB7c2NhbGV9Iik7DQogICAgICAgICAgICAgICAgYXNzZXJ0X2VxIShmcmFtZS50b3AsIG1vbml0b3IudG9wLCAidGhlIHNsaW0gbGluZSBpcyBhdCB0aGUgdmVyeSB0b3AiKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX2JpdG1hcF9zaXRzX2NlbnRyZWRfYXRfaXRzX293bl9waXhlbF9zaXplX29uX3dob2xlX3BpeGVscygpIHsNCiAgICAgICAgLy8gQSAyNCBweCBpY29uIGluIGEgMjAgRElQIHNsb3QgYXQgMTI1JTogMTkuMiBESVAsIGNlbnRyZWQsIHNuYXBwZWQuDQogICAgICAgIGxldCByID0gUmVjdEYgeyB4OiAxMDguMCwgeTogMTIuMCwgdzogMjAuMCwgaDogMjAuMCB9LmNlbnRyZWRfcGl4ZWxzKDI0LCAyNCwgMS4yNSk7DQogICAgICAgIGFzc2VydF9lcSEoKChyLncgKiAxLjI1KS5yb3VuZCgpLCAoci5oICogMS4yNSkucm91bmQoKSksICgyNC4wLCAyNC4wKSk7DQogICAgICAgIGZvciB2IGluIFtyLngsIHIueV0gew0KICAgICAgICAgICAgbGV0IHB4ID0gdiAqIDEuMjU7DQogICAgICAgICAgICBhc3NlcnQhKChweCAtIHB4LnJvdW5kKCkpLmFicygpIDwgMWUtMywgInt2fSBpcyB7cHh9IHB4Iik7DQogICAgICAgIH0NCiAgICAgICAgLy8gSXRzIGNlbnRyZSBzdGF5cyB3aXRoaW4gaGFsZiBhIHBpeGVsIG9mIHRoZSBzbG90J3MuDQogICAgICAgIGFzc2VydCEoKChyLnggKyByLncgLyAyLjApIC0gMTE4LjApLmFicygpIDw9IDAuNSAvIDEuMjUgKyAxZS00KTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdGhlX2lkbGVfaXNsYW5kX2lzX25ldmVyX2xhcmdlcl90aGFuX3RoZV9jbG9zZWRfb25lKCkgew0KICAgICAgICBsZXQgZmxvYXRpbmcgPSBJc2xhbmRDZmcgeyBzaGFwZTogU2hhcGU6OkZsb2F0aW5nLCAuLklzbGFuZENmZzo6ZGVmYXVsdCgpIH07DQogICAgICAgIGFzc2VydF9lcSEoaXNsYW5kX3NpemVfZGlwKCZmbG9hdGluZywgU2l6ZUNsYXNzOjpJZGxlKSwgKDE0OC4wLCAzMC4wKSk7DQogICAgICAgIGFzc2VydF9lcSEoaXNsYW5kX3NpemVfZGlwKCZJc2xhbmRDZmc6OmRlZmF1bHQoKSwgU2l6ZUNsYXNzOjpJZGxlKSwgKDE3Mi4wLCAzMC4wKSk7DQogICAgICAgIGxldCBzbWFsbCA9IElzbGFuZENmZyB7IGNvbGxhcHNlZF93OiAxNDAuMCwgY29sbGFwc2VkX2g6IDI2LjAsIC4uZmxvYXRpbmcgfTsNCiAgICAgICAgYXNzZXJ0X2VxIShpc2xhbmRfc2l6ZV9kaXAoJnNtYWxsLCBTaXplQ2xhc3M6OklkbGUpLCAoMTQwLjAsIDI2LjApKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gc2xpbV9odWdzX3RvcF9lZGdlX2V2ZW5fd2hlbl9mbG9hdGluZygpIHsNCiAgICAgICAgbGV0IG0gPSBSZWN0SSB7IGxlZnQ6IDAsIHRvcDogMCwgcmlnaHQ6IDE5MjAsIGJvdHRvbTogMTA4MCB9Ow0KICAgICAgICBsZXQgY2ZnID0gSXNsYW5kQ2ZnOjpkZWZhdWx0KCk7DQogICAgICAgIGxldCByID0gaXNsYW5kX3JlY3QobSwgMS4yNSwgJmNmZywgU2l6ZUNsYXNzOjpTbGltKTsNCiAgICAgICAgYXNzZXJ0X2VxISgoci53aWR0aCgpLCByLmhlaWdodCgpLCByLnRvcCksICgxNTAsIDgsIDApKTsNCiAgICAgICAgYXNzZXJ0X2VxIShjb3JuZXJfcmFkaXVzKCZjZmcsIFNpemVDbGFzczo6U2xpbSwgMS4yNSksIDMuNzUpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB0aGVfa2VwdF9yb29tX2lzX3RoZV9zY3JlZW5fd2lkZV9zdHJpcF9kb3duX3RvX3RoZV9jbG9zZWRfaXNsYW5kX2FuZF9hX2dhcCgpIHsNCiAgICAgICAgbGV0IG0gPSBSZWN0SSB7IGxlZnQ6IC0xOTIwLCB0b3A6IDAsIHJpZ2h0OiAwLCBib3R0b206IDEwODAgfTsNCiAgICAgICAgbGV0IGNmZyA9IElzbGFuZENmZyB7IHNoYXBlOiBTaGFwZTo6RmxvYXRpbmcsIC4uRGVmYXVsdDo6ZGVmYXVsdCgpIH07DQogICAgICAgIGxldCBjbG9zZWQgPSBpc2xhbmRfcmVjdChtLCAxLjUsICZjZmcsIFNpemVDbGFzczo6Q29sbGFwc2VkKTsNCiAgICAgICAgbGV0IHN0cmlwID0gcmVzZXJ2ZWRfc3RyaXAobSwgMS41LCAmY2ZnKTsNCiAgICAgICAgYXNzZXJ0X2VxISgoc3RyaXAubGVmdCwgc3RyaXAudG9wLCBzdHJpcC5yaWdodCksICgtMTkyMCwgMCwgMCkpOw0KICAgICAgICBhc3NlcnRfZXEhKHN0cmlwLmJvdHRvbSwgY2xvc2VkLmJvdHRvbSArIDYsICI0IERJUCBnYXAgYXQgMTUwJSIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhbl9pc2xhbmRfa2VlcGluZ19yb29tX3N0YXlzX2F0X3RoZV90b3Bfb2ZfaXRzX293bl9zdHJpcCgpIHsNCiAgICAgICAgbGV0IHNjcmVlbiA9IFJlY3RJIHsgbGVmdDogMCwgdG9wOiAwLCByaWdodDogMTkyMCwgYm90dG9tOiAxMDgwIH07DQogICAgICAgIC8vIFRoZSB3b3JrIGFyZWEgc3RhcnRzIGJlbG93IHRoZSBpc2xhbmQncyBvd24gc3RyaXAuDQogICAgICAgIGxldCB3b3JrID0gUmVjdEkgeyB0b3A6IDUwLCAuLnNjcmVlbiB9Ow0KICAgICAgICBhc3NlcnRfZXEhKGlzbGFuZF9zcGFjZShzY3JlZW4sIFNvbWUod29yayksIDYsIHRydWUpLCBzY3JlZW4pOw0KICAgICAgICBhc3NlcnRfZXEhKGlzbGFuZF9zcGFjZShzY3JlZW4sIFNvbWUod29yayksIDYsIGZhbHNlKSwgUmVjdEkgeyB0b3A6IDU2LCAuLnNjcmVlbiB9LCAiYW5vdGhlciBiYXI6IGJlbG93IGl0Iik7DQogICAgICAgIGFzc2VydF9lcSEoaXNsYW5kX3NwYWNlKHNjcmVlbiwgTm9uZSwgNiwgZmFsc2UpLCBzY3JlZW4pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB0aGVfY2xvc2VkX2lzbGFuZF93aXRoX2Ffc29uZ190aXRsZV9pc193aWRlcl9idXRfbmV2ZXJfd2lkZXJfdGhhbl9vcGVuKCkgew0KICAgICAgICBsZXQgY2ZnID0gSXNsYW5kQ2ZnOjpkZWZhdWx0KCk7DQogICAgICAgIGFzc2VydF9lcSEoaXNsYW5kX3NpemVfZGlwKCZjZmcsIFNpemVDbGFzczo6TXVzaWMpLCAoY2ZnLmNvbGxhcHNlZF93ICsgTVVTSUNfVElUTEVfVywgY2ZnLmNvbGxhcHNlZF9oKSk7DQogICAgICAgIGxldCBuYXJyb3cgPSBJc2xhbmRDZmcgeyBleHBhbmRlZF93OiBPUEVOX1dJRFRIX01JTiwgY29sbGFwc2VkX3c6IDUwMC4wLCAuLmNmZy5jbG9uZSgpIH07DQogICAgICAgIGFzc2VydF9lcSEoaXNsYW5kX3NpemVfZGlwKCZuYXJyb3csIFNpemVDbGFzczo6TXVzaWMpLjAsIE9QRU5fV0lEVEhfTUlOKTsNCiAgICAgICAgYXNzZXJ0X2VxIShjb3JuZXJfcmFkaXVzKCZjZmcsIFNpemVDbGFzczo6TXVzaWMsIDEuMCksIGNvcm5lcl9yYWRpdXMoJmNmZywgU2l6ZUNsYXNzOjpDb2xsYXBzZWQsIDEuMCkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBjb2xsYXBzZWRfZmxvYXRpbmdfaXNfY2VudHJlZF93aXRoX29mZnNldF9hdF8xNTBwY3QoKSB7DQogICAgICAgIGxldCBtID0gUmVjdEkgeyBsZWZ0OiAwLCB0b3A6IDAsIHJpZ2h0OiAyNTYwLCBib3R0b206IDE2MDAgfTsNCiAgICAgICAgbGV0IGNmZyA9IElzbGFuZENmZyB7IHNoYXBlOiBTaGFwZTo6RmxvYXRpbmcsIC4uRGVmYXVsdDo6ZGVmYXVsdCgpIH07DQogICAgICAgIGxldCByID0gaXNsYW5kX3JlY3QobSwgMS41LCAmY2ZnLCBTaXplQ2xhc3M6OkNvbGxhcHNlZCk7DQogICAgICAgIGFzc2VydF9lcSEoKHIud2lkdGgoKSwgci5oZWlnaHQoKSwgci50b3ApLCAoMzAwLCA1MSwgMTIpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyLmxlZnQsICgyNTYwIC0gMzAwKSAvIDIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBoYW5naW5nX3RvdWNoZXNfdG9wX29uX3NlY29uZGFyeV9tb25pdG9yKCkgew0KICAgICAgICBsZXQgbSA9IFJlY3RJIHsgbGVmdDogLTE5MjAsIHRvcDogLTIwMCwgcmlnaHQ6IDAsIGJvdHRvbTogODgwIH07DQogICAgICAgIGxldCBjZmcgPSBJc2xhbmRDZmcgeyBzaGFwZTogU2hhcGU6OkhhbmdpbmcsIC4uRGVmYXVsdDo6ZGVmYXVsdCgpIH07DQogICAgICAgIGxldCByID0gaXNsYW5kX3JlY3QobSwgMS4wLCAmY2ZnLCBTaXplQ2xhc3M6OkV4cGFuZGVkKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyLnRvcCwgLTIwMCk7DQogICAgICAgIGFzc2VydF9lcSEoci5sZWZ0LCAtMTkyMCArICgxOTIwIC0gNTYwKSAvIDIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwb3B1cHNfYXJlX3NtYWxsZXJfdGhhbl90aGVfb3Blbl9pc2xhbmRfYW5kX2FfbGV2ZWxfc21hbGxlc3QoKSB7DQogICAgICAgIGxldCBjZmcgPSBJc2xhbmRDZmcgeyBzaGFwZTogU2hhcGU6OkZsb2F0aW5nLCAuLklzbGFuZENmZzo6ZGVmYXVsdCgpIH07DQogICAgICAgIGFzc2VydF9lcSEoaXNsYW5kX3NpemVfZGlwKCZjZmcsIFNpemVDbGFzczo6TGV2ZWwpLCAoMjMwLjAsIDM4LjApKTsNCiAgICAgICAgYXNzZXJ0X2VxIShpc2xhbmRfc2l6ZV9kaXAoJmNmZywgU2l6ZUNsYXNzOjpQb3B1cCksICgzODAuMCwgNjAuMCkpOw0KICAgICAgICAvLyBBIGhhbmdpbmcgbm90Y2gncyBzaG91bGRlcnMgY29tZSBvbiB0b3AuDQogICAgICAgIGFzc2VydF9lcSEoaXNsYW5kX3NpemVfZGlwKCZJc2xhbmRDZmc6OmRlZmF1bHQoKSwgU2l6ZUNsYXNzOjpMZXZlbCkuMCwgMjU0LjApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiByYWRpdXNfc2NhbGVzX2FuZF9uZXZlcl9leGNlZWRzX2hhbGZfaGVpZ2h0KCkgew0KICAgICAgICBsZXQgY2ZnID0gSXNsYW5kQ2ZnOjpkZWZhdWx0KCk7DQogICAgICAgIGFzc2VydF9lcSEoY29ybmVyX3JhZGl1cygmY2ZnLCBTaXplQ2xhc3M6OkNvbGxhcHNlZCwgMi4wKSwgMzQuMCk7DQogICAgICAgIGFzc2VydF9lcSEoY29ybmVyX3JhZGl1cygmY2ZnLCBTaXplQ2xhc3M6OlBvcHVwLCAxLjApLCAyOC4wKTsNCiAgICAgICAgbGV0IHRhbGwgPSBJc2xhbmRDZmcgeyByYWRpdXNfY29sbGFwc2VkOiA5OS4wLCAuLkRlZmF1bHQ6OmRlZmF1bHQoKSB9Ow0KICAgICAgICBhc3NlcnRfZXEhKGNvcm5lcl9yYWRpdXMoJnRhbGwsIFNpemVDbGFzczo6Q29sbGFwc2VkLCAxLjApLCAxNy4wKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gcmVjdF91bmlvbl9hbmRfY29udGFpbnMoKSB7DQogICAgICAgIGxldCBhID0gUmVjdEkgeyBsZWZ0OiAwLCB0b3A6IDAsIHJpZ2h0OiAxMCwgYm90dG9tOiAxMCB9Ow0KICAgICAgICBsZXQgYiA9IFJlY3RJIHsgbGVmdDogNSwgdG9wOiAtNSwgcmlnaHQ6IDIwLCBib3R0b206IDggfTsNCiAgICAgICAgYXNzZXJ0X2VxIShhLnVuaW9uKCZiKSwgUmVjdEkgeyBsZWZ0OiAwLCB0b3A6IC01LCByaWdodDogMjAsIGJvdHRvbTogMTAgfSk7DQogICAgICAgIGFzc2VydCEoYS5jb250YWlucygwLCAwKSAmJiAhYS5jb250YWlucygxMCwgMTApKTsNCiAgICAgICAgbGV0IGYgPSBSZWN0RiB7IHg6IDEuMCwgeTogMS4wLCB3OiA0LjAsIGg6IDQuMCB9Ow0KICAgICAgICBhc3NlcnQhKGYuY29udGFpbnMoMS4wLCA0LjkpICYmICFmLmNvbnRhaW5zKDUuMCwgMi4wKSk7DQogICAgICAgIGFzc2VydF9lcSEoZi5pbnNldCgxLjApLCBSZWN0RiB7IHg6IDIuMCwgeTogMi4wLCB3OiAyLjAsIGg6IDIuMCB9KTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gc2hvdWxkZXJzX29ubHlfb25fYV9oYW5naW5nX25vdGNoX3RoYXRfaXNfbm90X3NsaW0oKSB7DQogICAgICAgIGxldCBoYW5nID0gSXNsYW5kQ2ZnIHsgc2hhcGU6IFNoYXBlOjpIYW5naW5nLCAuLkRlZmF1bHQ6OmRlZmF1bHQoKSB9Ow0KICAgICAgICBsZXQgZmxvYXQgPSBJc2xhbmRDZmcgeyBzaGFwZTogU2hhcGU6OkZsb2F0aW5nLCAuLkRlZmF1bHQ6OmRlZmF1bHQoKSB9Ow0KICAgICAgICBhc3NlcnRfZXEhKHNob3VsZGVyX2RpcCgmaGFuZywgU2l6ZUNsYXNzOjpDb2xsYXBzZWQpLCBTSE9VTERFUl9ESVApOw0KICAgICAgICBhc3NlcnRfZXEhKHNob3VsZGVyX2RpcCgmaGFuZywgU2l6ZUNsYXNzOjpFeHBhbmRlZCksIFNIT1VMREVSX0RJUCk7DQogICAgICAgIGFzc2VydF9lcSEoc2hvdWxkZXJfZGlwKCZoYW5nLCBTaXplQ2xhc3M6OlNsaW0pLCAwLjApOw0KICAgICAgICBhc3NlcnRfZXEhKHNob3VsZGVyX2RpcCgmZmxvYXQsIFNpemVDbGFzczo6RXhwYW5kZWQpLCAwLjApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBkZWZhdWx0X3NoYXBlX2lzX3RoZV9oYW5naW5nX25vdGNoKCkgew0KICAgICAgICBhc3NlcnRfZXEhKElzbGFuZENmZzo6ZGVmYXVsdCgpLnNoYXBlLCBTaGFwZTo6SGFuZ2luZyk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfbW92ZWRfaXNsYW5kX2tlZXBzX2l0c19vZmZzZXRfYW5kX3N0YXlzX29uX3NjcmVlbigpIHsNCiAgICAgICAgbGV0IG0gPSBSZWN0SSB7IGxlZnQ6IDAsIHRvcDogMCwgcmlnaHQ6IDE5MjAsIGJvdHRvbTogMTA4MCB9Ow0KICAgICAgICBsZXQgZmxvYXRpbmcgPSBJc2xhbmRDZmcgeyBzaGFwZTogU2hhcGU6OkZsb2F0aW5nLCAuLklzbGFuZENmZzo6ZGVmYXVsdCgpIH07DQogICAgICAgIGxldCBob21lID0gaXNsYW5kX3JlY3QobSwgMS4yNSwgJmZsb2F0aW5nLCBTaXplQ2xhc3M6OkNvbGxhcHNlZCk7DQogICAgICAgIGxldCBtb3ZlZCA9IElzbGFuZENmZyB7IG9mZnNldF94OiAzMDAuMCwgb2Zmc2V0X3k6IDQyMC4wLCAuLmZsb2F0aW5nLmNsb25lKCkgfTsNCiAgICAgICAgbGV0IHIgPSBpc2xhbmRfcmVjdChtLCAxLjI1LCAmbW92ZWQsIFNpemVDbGFzczo6Q29sbGFwc2VkKTsNCiAgICAgICAgYXNzZXJ0X2VxISgoci5sZWZ0IC0gaG9tZS5sZWZ0LCByLnRvcCAtIGhvbWUudG9wKSwgKDM3NSwgNTI1KSk7DQogICAgICAgIC8vIEZhciBwYXN0IHRoZSByaWdodC9ib3R0b20gZWRnZSBpdCBzdG9wcyBqdXN0IGluc2lkZSBpdC4NCiAgICAgICAgbGV0IGZhciA9IElzbGFuZENmZyB7IG9mZnNldF94OiA1MDAwLjAsIG9mZnNldF95OiA1MDAwLjAsIC4uZmxvYXRpbmcuY2xvbmUoKSB9Ow0KICAgICAgICBmb3Igc2l6ZSBpbiBTaXplQ2xhc3M6OkFMTCB7DQogICAgICAgICAgICBsZXQgciA9IGlzbGFuZF9yZWN0KG0sIDEuMjUsICZmYXIsIHNpemUpOw0KICAgICAgICAgICAgYXNzZXJ0IShyLmxlZnQgPj0gMCAmJiByLnRvcCA+PSAwICYmIHIucmlnaHQgPD0gbS5yaWdodCAmJiByLmJvdHRvbSA8PSBtLmJvdHRvbSwgIntzaXplOj99OiB7cjo/fSIpOw0KICAgICAgICB9DQogICAgICAgIC8vIEFuZCBwYXN0IHRoZSBsZWZ0L3RvcC4NCiAgICAgICAgbGV0IGZhciA9IElzbGFuZENmZyB7IG9mZnNldF94OiAtNTAwMC4wLCBvZmZzZXRfeTogLTUwMDAuMCwgLi5mbG9hdGluZyB9Ow0KICAgICAgICBmb3Igc2l6ZSBpbiBTaXplQ2xhc3M6OkFMTCB7DQogICAgICAgICAgICBsZXQgciA9IGlzbGFuZF9yZWN0KG0sIDEuMjUsICZmYXIsIHNpemUpOw0KICAgICAgICAgICAgYXNzZXJ0IShyLmxlZnQgPj0gMCAmJiByLnRvcCA+PSAwICYmIHIucmlnaHQgPD0gbS5yaWdodCAmJiByLmJvdHRvbSA8PSBtLmJvdHRvbSwgIntzaXplOj99OiB7cjo/fSIpOw0KICAgICAgICB9DQogICAgICAgIC8vIE5vIG9mZnNldCBtZWFucyBleGFjdGx5IHRoZSBpbml0aWFsIHBsYWNlLCBlZGdlLWZsdXNoIGhhbmdpbmcgaW5jbHVkZWQuDQogICAgICAgIGxldCBoYW5naW5nID0gSXNsYW5kQ2ZnOjpkZWZhdWx0KCk7DQogICAgICAgIGxldCBob21lID0gaXNsYW5kX3JlY3QobSwgMS4wLCAmaGFuZ2luZywgU2l6ZUNsYXNzOjpDb2xsYXBzZWQpOw0KICAgICAgICBhc3NlcnRfZXEhKChob21lLnRvcCwgaG9tZS5sZWZ0KSwgKDAsICgxOTIwIC0gMjAwKSAvIDIpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShjbGFtcF9vZmZzZXQobSwgMS4wLCAmaGFuZ2luZywgU2l6ZUNsYXNzOjpDb2xsYXBzZWQsIDAuMCwgMC4wKSwgKDAuMCwgMC4wKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHRoZV9vcGVuX2lzbGFuZF9pc19uZXZlcl90b29fbmFycm93X2Zvcl9pdHNfdGFicygpIHsNCiAgICAgICAgbGV0IHdpZHRoID0gfHd8IGlzbGFuZF9zaXplX2RpcCgmSXNsYW5kQ2ZnIHsgZXhwYW5kZWRfdzogdywgLi5Jc2xhbmRDZmc6OmRlZmF1bHQoKSB9LCBTaXplQ2xhc3M6OkV4cGFuZGVkKS4wOw0KICAgICAgICBhc3NlcnRfZXEhKCh3aWR0aCg0NDAuMCksIHdpZHRoKDU2MC4wKSwgd2lkdGgoODAwLjApKSwgKE9QRU5fV0lEVEhfTUlOLCA1NjAuMCwgODAwLjApKTsNCiAgICB9DQp9DQo=
+//! Pure island geometry: where the island sits on a monitor and its size per state.
+
+use crate::config::{IslandCfg, Shape};
+
+/// Integer rectangle in physical pixels (screen coordinates). Right/bottom exclusive.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Default)]
+pub struct RectI {
+    pub left: i32,
+    pub top: i32,
+    pub right: i32,
+    pub bottom: i32,
+}
+
+impl RectI {
+    pub fn width(&self) -> i32 {
+        self.right - self.left
+    }
+    pub fn height(&self) -> i32 {
+        self.bottom - self.top
+    }
+    pub fn contains(&self, x: i32, y: i32) -> bool {
+        x >= self.left && x < self.right && y >= self.top && y < self.bottom
+    }
+    pub fn union(&self, o: &RectI) -> RectI {
+        RectI {
+            left: self.left.min(o.left),
+            top: self.top.min(o.top),
+            right: self.right.max(o.right),
+            bottom: self.bottom.max(o.bottom),
+        }
+    }
+}
+
+/// Float rectangle in DIPs, relative to the island content. Used by UI and panels.
+#[derive(Clone, Copy, PartialEq, Debug, Default)]
+pub struct RectF {
+    pub x: f32,
+    pub y: f32,
+    pub w: f32,
+    pub h: f32,
+}
+
+impl RectF {
+    pub fn contains(&self, x: f32, y: f32) -> bool {
+        x >= self.x && x < self.x + self.w && y >= self.y && y < self.y + self.h
+    }
+    pub fn inset(&self, d: f32) -> RectF {
+        RectF { x: self.x + d, y: self.y + d, w: (self.w - 2.0 * d).max(0.0), h: (self.h - 2.0 * d).max(0.0) }
+    }
+    /// A `px_w`×`px_h` bitmap at its own pixel size (at `scale`), centred
+    /// in this rect and moved onto whole device pixels: drawn there, it
+    /// maps 1:1, its pixels untouched.
+    pub fn centred_pixels(&self, px_w: u32, px_h: u32, scale: f32) -> RectF {
+        let (w, h) = (px_w as f32 / scale, px_h as f32 / scale);
+        let snap = |v: f32| (v * scale).round() / scale;
+        RectF { x: snap(self.x + (self.w - w) / 2.0), y: snap(self.y + (self.h - h) / 2.0), w, h }
+    }
+}
+
+/// Which size the island is showing.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum SizeClass {
+    /// A thin line at the very top edge (a maximized window is underneath).
+    Slim,
+    /// Closed with nothing going on: just the time and the day.
+    Idle,
+    Collapsed,
+    /// Closed while music plays, wider for the song's title and artist.
+    Music,
+    /// A brief small popup: an icon with a level or one word.
+    Level,
+    /// A brief popup with two lines of text (a notification).
+    Popup,
+    Expanded,
+}
+
+impl SizeClass {
+    pub const ALL: [SizeClass; 7] = [SizeClass::Slim, SizeClass::Idle, SizeClass::Collapsed, SizeClass::Music, SizeClass::Level, SizeClass::Popup, SizeClass::Expanded];
+
+    pub fn is_popup(self) -> bool {
+        matches!(self, SizeClass::Level | SizeClass::Popup)
+    }
+}
+
+/// Popup sizes, never wider than the open island.
+const LEVEL_SIZE: (f32, f32) = (230.0, 38.0);
+const POPUP_SIZE: (f32, f32) = (380.0, 60.0);
+/// The idle island's body, without shoulders.
+const IDLE_WIDTH: f32 = 148.0;
+const IDLE_HEIGHT: f32 = 30.0;
+/// What the song's title and artist add to the closed island.
+pub const MUSIC_TITLE_W: f32 = 150.0;
+/// Open and narrower than this, the tabs' contents would overlap.
+pub const OPEN_WIDTH_MIN: f32 = 520.0;
+/// How thin and thick the thin line may be (DIP).
+pub const SLIM_H_MIN: f32 = 2.0;
+pub const SLIM_H_MAX: f32 = 12.0;
+
+/// Island size in DIPs for a state.
+pub fn island_size_dip(cfg: &IslandCfg, size: SizeClass) -> (f32, f32) {
+    match size {
+        SizeClass::Slim => (cfg.slim_w, cfg.slim_h.clamp(SLIM_H_MIN, SLIM_H_MAX)),
+        SizeClass::Idle => ((IDLE_WIDTH + 2.0 * shoulder_dip(cfg, size)).min(cfg.collapsed_w), IDLE_HEIGHT.min(cfg.collapsed_h)),
+        SizeClass::Collapsed => (cfg.collapsed_w, cfg.collapsed_h),
+        SizeClass::Music => ((cfg.collapsed_w + MUSIC_TITLE_W).min(cfg.expanded_w.max(OPEN_WIDTH_MIN)), cfg.collapsed_h),
+        SizeClass::Level | SizeClass::Popup => {
+            let (w, h) = if size == SizeClass::Level { LEVEL_SIZE } else { POPUP_SIZE };
+            ((w + 2.0 * shoulder_dip(cfg, size)).min(cfg.expanded_w), h)
+        }
+        SizeClass::Expanded => (cfg.expanded_w.max(OPEN_WIDTH_MIN), cfg.expanded_h),
+    }
+}
+
+/// The island's screen rectangle: horizontally centred on the monitor, at the top.
+pub fn island_rect(monitor: RectI, scale: f32, cfg: &IslandCfg, size: SizeClass) -> RectI {
+    let base = base_island_rect(monitor, scale, cfg, size);
+    let (ox, oy) = clamp_offset(monitor, scale, cfg, size, cfg.offset_x, cfg.offset_y);
+    let (dx, dy) = ((ox * scale).round() as i32, (oy * scale).round() as i32);
+    RectI { left: base.left + dx, top: base.top + dy, right: base.right + dx, bottom: base.bottom + dy }
+}
+
+/// Where the island sits before it is moved: centred, at the top.
+fn base_island_rect(monitor: RectI, scale: f32, cfg: &IslandCfg, size: SizeClass) -> RectI {
+    let (w_dip, h_dip) = island_size_dip(cfg, size);
+    let w = (w_dip * scale).round() as i32;
+    let h = (h_dip * scale).round() as i32;
+    let top = match (cfg.shape, size) {
+        (_, SizeClass::Slim) | (Shape::Hanging, _) => monitor.top,
+        (Shape::Floating, _) => monitor.top + (cfg.top_offset * scale).round() as i32,
+    };
+    let left = monitor.left + (monitor.width() - w) / 2;
+    RectI { left, top, right: left + w, bottom: top + h }
+}
+
+/// Room kept between a moved island and the screen's edges (DIP).
+const MOVE_EDGE_DIP: f32 = 4.0;
+
+/// `offset_x`/`offset_y` (DIP) kept so an island of `size` stays inside
+/// `monitor` with a small gap at each edge.
+pub fn clamp_offset(monitor: RectI, scale: f32, cfg: &IslandCfg, size: SizeClass, offset_x: f32, offset_y: f32) -> (f32, f32) {
+    let (w_dip, h_dip) = island_size_dip(cfg, size);
+    let (w, h) = ((w_dip * scale).round() as i32, (h_dip * scale).round() as i32);
+    let base = base_island_rect(monitor, scale, cfg, size);
+    let edge = (MOVE_EDGE_DIP * scale).round() as i32;
+    let keep = |offset: f32, start: i32, len: i32, lo: i32, hi: i32| {
+        let px = (offset * scale).round() as i32;
+        // The initial place always counts as inside, even right at the edge.
+        let (min, max) = ((lo + edge - start).min(0), (hi - edge - len - start).max(0));
+        let kept = if max >= min { px.clamp(min, max) } else { 0 };
+        kept as f32 / scale
+    };
+    (keep(offset_x, base.left, w, monitor.left, monitor.right), keep(offset_y, base.top, h, monitor.top, monitor.bottom))
+}
+
+/// Where the island may sit on `screen`: below a bar along the top (Windows'
+/// taskbar moved there, or our dock), which `work` (the screen's work area)
+/// leaves out, and `clear` px more, so a dock growing under the pointer
+/// can't cover it. Only the top changes, so the island stays centred (#18).
+pub fn below_top_bar(screen: RectI, work: RectI, clear: i32) -> RectI {
+    let held = work.top - screen.top;
+    // A bar is a strip; more than a quarter of the screen is something else.
+    if held > 0 && held <= screen.height() / 4 { RectI { top: work.top + clear, ..screen } } else { screen }
+}
+
+/// Gap kept below the closed island when it keeps room (DIP).
+const RESERVE_GAP_DIP: f32 = 4.0;
+
+/// The strip kept free at the top for the island (#28): the screen's width,
+/// down to the closed island's bottom and a small gap.
+pub fn reserved_strip(monitor: RectI, scale: f32, cfg: &IslandCfg) -> RectI {
+    let closed = island_rect(monitor, scale, cfg, SizeClass::Collapsed);
+    RectI { bottom: closed.bottom + (RESERVE_GAP_DIP * scale).round() as i32, ..monitor }
+}
+
+/// Where the island may sit. While it keeps room, the top of the work area
+/// is its own strip, so the island stays at the top of the screen.
+pub fn island_space(screen: RectI, work: Option<RectI>, clear: i32, keeping_room: bool) -> RectI {
+    match work {
+        Some(w) if !keeping_room => below_top_bar(screen, w, clear),
+        _ => screen,
+    }
+}
+
+/// The island's window: room for it at every size, so the window never
+/// moves while the island grows or shrinks. (A moved window and the island's
+/// new place inside it reach the screen a frame apart: the island jumped.)
+/// Closed, the window lets clicks through; open, it is about the open island.
+pub fn frame_rect(monitor: RectI, scale: f32, cfg: &IslandCfg) -> RectI {
+    SizeClass::ALL.iter().map(|s| island_rect(monitor, scale, cfg, *s)).reduce(|a, b| a.union(&b)).unwrap_or_default()
+}
+
+/// Width of the curved "shoulders" where a hanging notch meets the top edge.
+pub const SHOULDER_DIP: f32 = 12.0;
+
+/// Shoulder width (DIPs) for a state: only a hanging notch has them, and not
+/// as the slim line (too thin to carry a curve).
+pub fn shoulder_dip(cfg: &IslandCfg, size: SizeClass) -> f32 {
+    match (cfg.shape, size) {
+        (Shape::Hanging, SizeClass::Slim) | (Shape::Floating, _) => 0.0,
+        (Shape::Hanging, _) => SHOULDER_DIP,
+    }
+}
+
+/// Corner radius in physical pixels, never more than half the island height.
+pub fn corner_radius(cfg: &IslandCfg, size: SizeClass, scale: f32) -> f32 {
+    let (_, h) = island_size_dip(cfg, size);
+    let r = match size {
+        SizeClass::Slim | SizeClass::Idle | SizeClass::Collapsed | SizeClass::Music => cfg.radius_collapsed,
+        SizeClass::Level | SizeClass::Popup | SizeClass::Expanded => cfg.radius_expanded,
+    };
+    r.min(h / 2.0) * scale
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_island_starts_below_a_bar_at_the_top() {
+        let screen = RectI { left: 0, top: 0, right: 1920, bottom: 1080 };
+        // Windows' taskbar (or our dock) along the top holds 48 px.
+        let work = RectI { top: 48, ..screen };
+        // It stays `clear` px below, where a dock growing under the pointer can't cover it.
+        assert_eq!(below_top_bar(screen, work, 5), RectI { top: 53, ..screen });
+        // A bar at the bottom leaves the top alone.
+        assert_eq!(below_top_bar(screen, RectI { bottom: 1032, ..screen }, 5), screen);
+        // A work area that isn't a bar's (most of the screen) is ignored.
+        assert_eq!(below_top_bar(screen, RectI { top: 600, ..screen }, 5), screen);
+        // The island keeps the whole width: it stays centred on the screen.
+        let left_bar = RectI { left: 60, top: 48, ..screen };
+        assert_eq!(below_top_bar(screen, left_bar, 5), RectI { top: 53, ..screen });
+    }
+    use crate::config::{IslandCfg, Shape};
+
+    #[test]
+    fn the_thin_line_is_never_thinner_than_two_or_thicker_than_twelve() {
+        let with = |slim_h| IslandCfg { slim_h, ..IslandCfg::default() };
+        assert_eq!(island_size_dip(&with(0.5), SizeClass::Slim).1, 2.0);
+        assert_eq!(island_size_dip(&with(3.0), SizeClass::Slim).1, 3.0);
+        assert_eq!(island_size_dip(&with(40.0), SizeClass::Slim).1, 12.0);
+    }
+
+    #[test]
+    fn the_window_has_room_for_the_island_at_every_size() {
+        let monitor = RectI { left: -1920, top: 0, right: 0, bottom: 1080 };
+        for shape in [Shape::Hanging, Shape::Floating] {
+            let cfg = IslandCfg { shape, ..IslandCfg::default() };
+            for scale in [1.0, 1.25, 1.5] {
+                let frame = frame_rect(monitor, scale, &cfg);
+                for size in SizeClass::ALL {
+                    let r = island_rect(monitor, scale, &cfg, size);
+                    assert_eq!(frame.union(&r), frame, "{shape:?} {scale} {size:?}");
+                }
+                let open = island_rect(monitor, scale, &cfg, SizeClass::Expanded);
+                // No more than that: open, it catches the clicks on all of it.
+                assert_eq!((frame.left, frame.right, frame.bottom), (open.left, open.right, open.bottom), "{shape:?} {scale}");
+                assert_eq!(frame.top, monitor.top, "the slim line is at the very top");
+            }
+        }
+    }
+
+    #[test]
+    fn a_bitmap_sits_centred_at_its_own_pixel_size_on_whole_pixels() {
+        // A 24 px icon in a 20 DIP slot at 125%: 19.2 DIP, centred, snapped.
+        let r = RectF { x: 108.0, y: 12.0, w: 20.0, h: 20.0 }.centred_pixels(24, 24, 1.25);
+        assert_eq!(((r.w * 1.25).round(), (r.h * 1.25).round()), (24.0, 24.0));
+        for v in [r.x, r.y] {
+            let px = v * 1.25;
+            assert!((px - px.round()).abs() < 1e-3, "{v} is {px} px");
+        }
+        // Its centre stays within half a pixel of the slot's.
+        assert!(((r.x + r.w / 2.0) - 118.0).abs() <= 0.5 / 1.25 + 1e-4);
+    }
+
+    #[test]
+    fn the_idle_island_is_never_larger_than_the_closed_one() {
+        let floating = IslandCfg { shape: Shape::Floating, ..IslandCfg::default() };
+        assert_eq!(island_size_dip(&floating, SizeClass::Idle), (148.0, 30.0));
+        assert_eq!(island_size_dip(&IslandCfg::default(), SizeClass::Idle), (172.0, 30.0));
+        let small = IslandCfg { collapsed_w: 140.0, collapsed_h: 26.0, ..floating };
+        assert_eq!(island_size_dip(&small, SizeClass::Idle), (140.0, 26.0));
+    }
+
+    #[test]
+    fn slim_hugs_top_edge_even_when_floating() {
+        let m = RectI { left: 0, top: 0, right: 1920, bottom: 1080 };
+        let cfg = IslandCfg::default();
+        let r = island_rect(m, 1.25, &cfg, SizeClass::Slim);
+        assert_eq!((r.width(), r.height(), r.top), (150, 8, 0));
+        assert_eq!(corner_radius(&cfg, SizeClass::Slim, 1.25), 3.75);
+    }
+
+    #[test]
+    fn the_kept_room_is_the_screen_wide_strip_down_to_the_closed_island_and_a_gap() {
+        let m = RectI { left: -1920, top: 0, right: 0, bottom: 1080 };
+        let cfg = IslandCfg { shape: Shape::Floating, ..Default::default() };
+        let closed = island_rect(m, 1.5, &cfg, SizeClass::Collapsed);
+        let strip = reserved_strip(m, 1.5, &cfg);
+        assert_eq!((strip.left, strip.top, strip.right), (-1920, 0, 0));
+        assert_eq!(strip.bottom, closed.bottom + 6, "4 DIP gap at 150%");
+    }
+
+    #[test]
+    fn an_island_keeping_room_stays_at_the_top_of_its_own_strip() {
+        let screen = RectI { left: 0, top: 0, right: 1920, bottom: 1080 };
+        // The work area starts below the island's own strip.
+        let work = RectI { top: 50, ..screen };
+        assert_eq!(island_space(screen, Some(work), 6, true), screen);
+        assert_eq!(island_space(screen, Some(work), 6, false), RectI { top: 56, ..screen }, "another bar: below it");
+        assert_eq!(island_space(screen, None, 6, false), screen);
+    }
+
+    #[test]
+    fn the_closed_island_with_a_song_title_is_wider_but_never_wider_than_open() {
+        let cfg = IslandCfg::default();
+        assert_eq!(island_size_dip(&cfg, SizeClass::Music), (cfg.collapsed_w + MUSIC_TITLE_W, cfg.collapsed_h));
+        let narrow = IslandCfg { expanded_w: OPEN_WIDTH_MIN, collapsed_w: 500.0, ..cfg.clone() };
+        assert_eq!(island_size_dip(&narrow, SizeClass::Music).0, OPEN_WIDTH_MIN);
+        assert_eq!(corner_radius(&cfg, SizeClass::Music, 1.0), corner_radius(&cfg, SizeClass::Collapsed, 1.0));
+    }
+
+    #[test]
+    fn collapsed_floating_is_centred_with_offset_at_150pct() {
+        let m = RectI { left: 0, top: 0, right: 2560, bottom: 1600 };
+        let cfg = IslandCfg { shape: Shape::Floating, ..Default::default() };
+        let r = island_rect(m, 1.5, &cfg, SizeClass::Collapsed);
+        assert_eq!((r.width(), r.height(), r.top), (300, 51, 12));
+        assert_eq!(r.left, (2560 - 300) / 2);
+    }
+
+    #[test]
+    fn hanging_touches_top_on_secondary_monitor() {
+        let m = RectI { left: -1920, top: -200, right: 0, bottom: 880 };
+        let cfg = IslandCfg { shape: Shape::Hanging, ..Default::default() };
+        let r = island_rect(m, 1.0, &cfg, SizeClass::Expanded);
+        assert_eq!(r.top, -200);
+        assert_eq!(r.left, -1920 + (1920 - 560) / 2);
+    }
+
+    #[test]
+    fn popups_are_smaller_than_the_open_island_and_a_level_smallest() {
+        let cfg = IslandCfg { shape: Shape::Floating, ..IslandCfg::default() };
+        assert_eq!(island_size_dip(&cfg, SizeClass::Level), (230.0, 38.0));
+        assert_eq!(island_size_dip(&cfg, SizeClass::Popup), (380.0, 60.0));
+        // A hanging notch's shoulders come on top.
+        assert_eq!(island_size_dip(&IslandCfg::default(), SizeClass::Level).0, 254.0);
+    }
+
+    #[test]
+    fn radius_scales_and_never_exceeds_half_height() {
+        let cfg = IslandCfg::default();
+        assert_eq!(corner_radius(&cfg, SizeClass::Collapsed, 2.0), 34.0);
+        assert_eq!(corner_radius(&cfg, SizeClass::Popup, 1.0), 28.0);
+        let tall = IslandCfg { radius_collapsed: 99.0, ..Default::default() };
+        assert_eq!(corner_radius(&tall, SizeClass::Collapsed, 1.0), 17.0);
+    }
+
+    #[test]
+    fn rect_union_and_contains() {
+        let a = RectI { left: 0, top: 0, right: 10, bottom: 10 };
+        let b = RectI { left: 5, top: -5, right: 20, bottom: 8 };
+        assert_eq!(a.union(&b), RectI { left: 0, top: -5, right: 20, bottom: 10 });
+        assert!(a.contains(0, 0) && !a.contains(10, 10));
+        let f = RectF { x: 1.0, y: 1.0, w: 4.0, h: 4.0 };
+        assert!(f.contains(1.0, 4.9) && !f.contains(5.0, 2.0));
+        assert_eq!(f.inset(1.0), RectF { x: 2.0, y: 2.0, w: 2.0, h: 2.0 });
+    }
+
+    #[test]
+    fn shoulders_only_on_a_hanging_notch_that_is_not_slim() {
+        let hang = IslandCfg { shape: Shape::Hanging, ..Default::default() };
+        let float = IslandCfg { shape: Shape::Floating, ..Default::default() };
+        assert_eq!(shoulder_dip(&hang, SizeClass::Collapsed), SHOULDER_DIP);
+        assert_eq!(shoulder_dip(&hang, SizeClass::Expanded), SHOULDER_DIP);
+        assert_eq!(shoulder_dip(&hang, SizeClass::Slim), 0.0);
+        assert_eq!(shoulder_dip(&float, SizeClass::Expanded), 0.0);
+    }
+
+    #[test]
+    fn default_shape_is_the_hanging_notch() {
+        assert_eq!(IslandCfg::default().shape, Shape::Hanging);
+    }
+
+    #[test]
+    fn a_moved_island_keeps_its_offset_and_stays_on_screen() {
+        let m = RectI { left: 0, top: 0, right: 1920, bottom: 1080 };
+        let floating = IslandCfg { shape: Shape::Floating, ..IslandCfg::default() };
+        let home = island_rect(m, 1.25, &floating, SizeClass::Collapsed);
+        let moved = IslandCfg { offset_x: 300.0, offset_y: 420.0, ..floating.clone() };
+        let r = island_rect(m, 1.25, &moved, SizeClass::Collapsed);
+        assert_eq!((r.left - home.left, r.top - home.top), (375, 525));
+        // Far past the right/bottom edge it stops just inside it.
+        let far = IslandCfg { offset_x: 5000.0, offset_y: 5000.0, ..floating.clone() };
+        for size in SizeClass::ALL {
+            let r = island_rect(m, 1.25, &far, size);
+            assert!(r.left >= 0 && r.top >= 0 && r.right <= m.right && r.bottom <= m.bottom, "{size:?}: {r:?}");
+        }
+        // And past the left/top.
+        let far = IslandCfg { offset_x: -5000.0, offset_y: -5000.0, ..floating };
+        for size in SizeClass::ALL {
+            let r = island_rect(m, 1.25, &far, size);
+            assert!(r.left >= 0 && r.top >= 0 && r.right <= m.right && r.bottom <= m.bottom, "{size:?}: {r:?}");
+        }
+        // No offset means exactly the initial place, edge-flush hanging included.
+        let hanging = IslandCfg::default();
+        let home = island_rect(m, 1.0, &hanging, SizeClass::Collapsed);
+        assert_eq!((home.top, home.left), (0, (1920 - 200) / 2));
+        assert_eq!(clamp_offset(m, 1.0, &hanging, SizeClass::Collapsed, 0.0, 0.0), (0.0, 0.0));
+    }
+
+    #[test]
+    fn the_open_island_is_never_too_narrow_for_its_tabs() {
+        let width = |w| island_size_dip(&IslandCfg { expanded_w: w, ..IslandCfg::default() }, SizeClass::Expanded).0;
+        assert_eq!((width(440.0), width(560.0), width(800.0)), (OPEN_WIDTH_MIN, 560.0, 800.0));
+    }
+}

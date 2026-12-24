@@ -1,1 +1,39 @@
-IyBBY2Nlc3NpYmlsaXR5CgpQaXhlbFBlcmNoIHNob3VsZCBiZSB1c2FibGUgYnkgYXMgbWFueSBwZW9wbGUgYXMgcG9zc2libGUuIFRoaXMgcGFnZSBzYXlzCmhvbmVzdGx5IHdoYXQgd29ya3MgdG9kYXksIHdoYXQgZG9lc24ndCB5ZXQsIGFuZCBob3cgdG8gdGVsbCB1cyBhYm91dCBhCnByb2JsZW0uCgojIyBXaGF0IHdvcmtzCgotICoqRGlzcGxheSBzY2FsaW5nLioqIFRoZSBpc2xhbmQsIHRoZSBkb2NrIGFuZCBTZXR0aW5ncyBmb2xsb3cgV2luZG93cycKICBzY2FsaW5nLCBzbyB0aGV5IGdyb3cgd2l0aCB5b3VyIHRleHQgYW5kIGRpc3BsYXkgc2l6ZS4KLSAqKkxhbmd1YWdlcy4qKiBQaXhlbFBlcmNoIHNwZWFrcyBFbmdsaXNoLCBDaGluZXNlIChTaW1wbGlmaWVkKSwgRnJlbmNoLAogIEdlcm1hbiwgSGluZGksIEphcGFuZXNlLCBLb3JlYW4sIFBvcnR1Z3Vlc2UgKEJyYXppbCksIFJ1c3NpYW4sIFNwYW5pc2gsCiAgVHVya2lzaCBhbmQgVmlldG5hbWVzZS4KLSAqKkNvbG91cnMuKiogVGhlcmUgYXJlIGxpZ2h0IGFuZCBkYXJrIHRoZW1lcywgYW5kIHNldmVyYWwgY29sb3VyIHNldHMgdG8KICBjaG9vc2UgZnJvbSBpbiBTZXR0aW5ncy4KLSAqKktleWJvYXJkIHNob3J0Y3V0cy4qKiBTZWFyY2ggb3BlbnMgd2l0aCBBbHQrU3BhY2UgKG9yIEN0cmwrU3BhY2UpLCBhbmQKICBzY3JlZW5zaG90cyB3aXRoIEN0cmwrUHJpbnQgU2NyZWVuIChvciBDdHJsK1NoaWZ0K1MpLiBCb3RoIGNhbiBiZSBjaGFuZ2VkIG9yCiAgdHVybmVkIG9mZi4KLSAqKlRvdWNoLioqIFRoZSBpc2xhbmQgYW5kIFNldHRpbmdzIHdvcmsgd2l0aCB0b3VjaCBhcyB3ZWxsIGFzIGEgbW91c2UuCgojIyBLbm93biBsaW1pdGF0aW9ucwoKLSAqKlNjcmVlbiByZWFkZXJzLioqIFBpeGVsUGVyY2ggZHJhd3MgaXRzIG93biBjb250cm9scywgYW5kIHNjcmVlbiByZWFkZXJzCiAgc3VjaCBhcyBOYXJyYXRvciBhbmQgTlZEQSBjYW4ndCByZWFkIHRoZW0geWV0LgotICoqS2V5Ym9hcmQuKiogTW9zdCBvZiB0aGUgaXNsYW5kLCB0aGUgZG9jayBhbmQgU2V0dGluZ3Mgc3RpbGwgbmVlZCBhIG1vdXNlCiAgb3IgdG91Y2guCi0gKipDb250cmFzdC4qKiBXaW5kb3dzJyBjb250cmFzdCB0aGVtZXMgZG9uJ3QgY2hhbmdlIFBpeGVsUGVyY2gncyBjb2xvdXJzCiAgeWV0LgoKV2hpbGUgdGhlc2UgYXJlIG9wZW4sIFdpbmRvd3MnIG93biB0YXNrYmFyIGNhbiBiZSB0dXJuZWQgYmFjayBvbiBhdCBhbnkgdGltZToKdHVybiBvZmYgKipVc2UgUGl4ZWxQZXJjaCdzIHRhc2tiYXIqKiBpbiBTZXR0aW5ncyDihpIgVGFza2Jhci4KCiMjIFJlcG9ydCBhIHByb2JsZW0KCklmIHNvbWV0aGluZyBpbiBQaXhlbFBlcmNoIGlzIGhhcmQgb3IgaW1wb3NzaWJsZSBmb3IgeW91IHRvIHVzZSwKW29wZW4gYW4gaXNzdWVdKGh0dHBzOi8vZ2l0aHViLmNvbS9Sb3ZlcjEyMTgvUGl4ZWxQZXJjaC9pc3N1ZXMvbmV3L2Nob29zZSkgYW5kCnB1dCAqKkFjY2Vzc2liaWxpdHkqKiBpbiBpdHMgdGl0bGUuIFNheSB3aGF0IHlvdSB3ZXJlIHRyeWluZyB0byBkbywgd2hhdCBnb3QgaW4KdGhlIHdheSwgYW5kIHdoYXQgeW91IHVzZSAoZm9yIGV4YW1wbGUgYSBzY3JlZW4gcmVhZGVyLCBtYWduaWZpZXIsIGtleWJvYXJkCm9ubHksIG9yIGhpZ2ggY29udHJhc3QpLiBUaGVzZSByZXBvcnRzIGFyZSB0YWtlbiBzZXJpb3VzbHkuCg==
+# Accessibility
+
+PixelPerch should be usable by as many people as possible. This page says
+honestly what works today, what doesn't yet, and how to tell us about a
+problem.
+
+## What works
+
+- **Display scaling.** The island, the dock and Settings follow Windows'
+  scaling, so they grow with your text and display size.
+- **Languages.** PixelPerch speaks English, Chinese (Simplified), French,
+  German, Hindi, Japanese, Korean, Portuguese (Brazil), Russian, Spanish,
+  Turkish and Vietnamese.
+- **Colours.** There are light and dark themes, and several colour sets to
+  choose from in Settings.
+- **Keyboard shortcuts.** Search opens with Alt+Space (or Ctrl+Space), and
+  screenshots with Ctrl+Print Screen (or Ctrl+Shift+S). Both can be changed or
+  turned off.
+- **Touch.** The island and Settings work with touch as well as a mouse.
+
+## Known limitations
+
+- **Screen readers.** PixelPerch draws its own controls, and screen readers
+  such as Narrator and NVDA can't read them yet.
+- **Keyboard.** Most of the island, the dock and Settings still need a mouse
+  or touch.
+- **Contrast.** Windows' contrast themes don't change PixelPerch's colours
+  yet.
+
+While these are open, Windows' own taskbar can be turned back on at any time:
+turn off **Use PixelPerch's taskbar** in Settings → Taskbar.
+
+## Report a problem
+
+If something in PixelPerch is hard or impossible for you to use,
+[open an issue](https://github.com/Rover1218/PixelPerch/issues/new/choose) and
+put **Accessibility** in its title. Say what you were trying to do, what got in
+the way, and what you use (for example a screen reader, magnifier, keyboard
+only, or high contrast). These reports are taken seriously.

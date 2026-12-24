@@ -1,1 +1,65 @@
-Ly8hIEEgbG93LWxldmVsIGtleWJvYXJkIGhvb2sgb24gYSB0aHJlYWQgb2YgaXRzIG93biwgc28gYSBidXN5IFVJIGNhbid0Ci8vISBkZWxheSB0eXBpbmcgb3IgZ2V0IHRoZSBob29rIGRyb3BwZWQgYnkgV2luZG93cy4KCnVzZSBzdGQ6OnN5bmM6Om1wc2M6OlNlbmRlcjsKdXNlIHN0ZDo6dGhyZWFkOjpKb2luSGFuZGxlOwoKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7TFBBUkFNLCBMUkVTVUxULCBXUEFSQU19Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6TGlicmFyeUxvYWRlcjo6R2V0TW9kdWxlSGFuZGxlVzsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlRocmVhZGluZzo6R2V0Q3VycmVudFRocmVhZElkOwp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjp7CiAgICBHZXRNZXNzYWdlVywgTVNHLCBQTV9OT1JFTU9WRSwgUGVla01lc3NhZ2VXLCBQb3N0VGhyZWFkTWVzc2FnZVcsIFNldFdpbmRvd3NIb29rRXhXLCBVbmhvb2tXaW5kb3dzSG9va0V4LCBXSF9LRVlCT0FSRF9MTCwgV01fUVVJVCwKfTsKCnB1YiB0eXBlIEhvb2tQcm9jID0gdW5zYWZlIGV4dGVybiAic3lzdGVtIiBmbihpMzIsIFdQQVJBTSwgTFBBUkFNKSAtPiBMUkVTVUxUOwoKLy8vIFRoZSBob29rIGFuZCBpdHMgdGhyZWFkOyBkcm9wcGluZyBpdCBlbmRzIGJvdGguCnB1YiBzdHJ1Y3QgS2V5SG9vayB7CiAgICB0aHJlYWRfaWQ6IHUzMiwKICAgIGhhbmRsZTogT3B0aW9uPEpvaW5IYW5kbGU8KCk+PiwKfQoKaW1wbCBLZXlIb29rIHsKICAgIHB1YiBmbiBzdGFydChuYW1lOiAmc3RyLCBwcm9jOiBIb29rUHJvYykgLT4gUmVzdWx0PEtleUhvb2ssIFN0cmluZz4gewogICAgICAgIGxldCAodHgsIHJ4KSA9IHN0ZDo6c3luYzo6bXBzYzo6Y2hhbm5lbCgpOwogICAgICAgIGxldCBoYW5kbGUgPSBzdGQ6OnRocmVhZDo6QnVpbGRlcjo6bmV3KCkubmFtZShuYW1lLmludG8oKSkuc3Bhd24obW92ZSB8fCBydW4ocHJvYywgJnR4KSkubWFwX2Vycih8ZXwgZm9ybWF0ISgie25hbWV9OiB7ZX0iKSk/OwogICAgICAgIG1hdGNoIHJ4LnJlY3YoKSB7CiAgICAgICAgICAgIE9rKE9rKHRocmVhZF9pZCkpID0+IE9rKEtleUhvb2sgeyB0aHJlYWRfaWQsIGhhbmRsZTogU29tZShoYW5kbGUpIH0pLAogICAgICAgICAgICBPayhFcnIoZSkpID0+IEVycihmb3JtYXQhKCJ7bmFtZX06IHtlfSIpKSwKICAgICAgICAgICAgRXJyKF8pID0+IEVycihmb3JtYXQhKCJ7bmFtZX0gZW5kZWQgZWFybHkiKSksCiAgICAgICAgfQogICAgfQp9CgppbXBsIERyb3AgZm9yIEtleUhvb2sgewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgXyA9IFBvc3RUaHJlYWRNZXNzYWdlVyhzZWxmLnRocmVhZF9pZCwgV01fUVVJVCwgV1BBUkFNKDApLCBMUEFSQU0oMCkpOwogICAgICAgIH0KICAgICAgICBpZiBsZXQgU29tZShoKSA9IHNlbGYuaGFuZGxlLnRha2UoKSB7CiAgICAgICAgICAgIGxldCBfID0gaC5qb2luKCk7CiAgICAgICAgfQogICAgfQp9CgpmbiBydW4ocHJvYzogSG9va1Byb2MsIHJlYWR5OiAmU2VuZGVyPHdpbmRvd3M6OmNvcmU6OlJlc3VsdDx1MzI+PikgewogICAgbGV0IG11dCBtc2cgPSBNU0c6OmRlZmF1bHQoKTsKICAgIGxldCBpZCA9IHVuc2FmZSB7CiAgICAgICAgLy8gR2l2ZSB0aGUgdGhyZWFkIGl0cyBtZXNzYWdlIHF1ZXVlIGJlZm9yZSBhbnlvbmUgcG9zdHMgdG8gaXQuCiAgICAgICAgbGV0IF8gPSBQZWVrTWVzc2FnZVcoJm11dCBtc2csIE5vbmUsIDAsIDAsIFBNX05PUkVNT1ZFKTsKICAgICAgICBHZXRDdXJyZW50VGhyZWFkSWQoKQogICAgfTsKICAgIGxldCBob29rID0gdW5zYWZlIHsgR2V0TW9kdWxlSGFuZGxlVyhOb25lKS5hbmRfdGhlbih8bXwgU2V0V2luZG93c0hvb2tFeFcoV0hfS0VZQk9BUkRfTEwsIFNvbWUocHJvYyksIFNvbWUobS5pbnRvKCkpLCAwKSkgfTsKICAgIGxldCBob29rID0gbWF0Y2ggaG9vayB7CiAgICAgICAgT2soaCkgPT4gaCwKICAgICAgICBFcnIoZSkgPT4gewogICAgICAgICAgICBsZXQgXyA9IHJlYWR5LnNlbmQoRXJyKGUpKTsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgIH07CiAgICBsZXQgXyA9IHJlYWR5LnNlbmQoT2soaWQpKTsKICAgIHdoaWxlIHVuc2FmZSB7IEdldE1lc3NhZ2VXKCZtdXQgbXNnLCBOb25lLCAwLCAwKSB9LjAgPiAwIHt9CiAgICB1bnNhZmUgewogICAgICAgIGxldCBfID0gVW5ob29rV2luZG93c0hvb2tFeChob29rKTsKICAgIH0KfQo=
+//! A low-level keyboard hook on a thread of its own, so a busy UI can't
+//! delay typing or get the hook dropped by Windows.
+
+use std::sync::mpsc::Sender;
+use std::thread::JoinHandle;
+
+use windows::Win32::Foundation::{LPARAM, LRESULT, WPARAM};
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
+use windows::Win32::System::Threading::GetCurrentThreadId;
+use windows::Win32::UI::WindowsAndMessaging::{
+    GetMessageW, MSG, PM_NOREMOVE, PeekMessageW, PostThreadMessageW, SetWindowsHookExW, UnhookWindowsHookEx, WH_KEYBOARD_LL, WM_QUIT,
+};
+
+pub type HookProc = unsafe extern "system" fn(i32, WPARAM, LPARAM) -> LRESULT;
+
+/// The hook and its thread; dropping it ends both.
+pub struct KeyHook {
+    thread_id: u32,
+    handle: Option<JoinHandle<()>>,
+}
+
+impl KeyHook {
+    pub fn start(name: &str, proc: HookProc) -> Result<KeyHook, String> {
+        let (tx, rx) = std::sync::mpsc::channel();
+        let handle = std::thread::Builder::new().name(name.into()).spawn(move || run(proc, &tx)).map_err(|e| format!("{name}: {e}"))?;
+        match rx.recv() {
+            Ok(Ok(thread_id)) => Ok(KeyHook { thread_id, handle: Some(handle) }),
+            Ok(Err(e)) => Err(format!("{name}: {e}")),
+            Err(_) => Err(format!("{name} ended early")),
+        }
+    }
+}
+
+impl Drop for KeyHook {
+    fn drop(&mut self) {
+        unsafe {
+            let _ = PostThreadMessageW(self.thread_id, WM_QUIT, WPARAM(0), LPARAM(0));
+        }
+        if let Some(h) = self.handle.take() {
+            let _ = h.join();
+        }
+    }
+}
+
+fn run(proc: HookProc, ready: &Sender<windows::core::Result<u32>>) {
+    let mut msg = MSG::default();
+    let id = unsafe {
+        // Give the thread its message queue before anyone posts to it.
+        let _ = PeekMessageW(&mut msg, None, 0, 0, PM_NOREMOVE);
+        GetCurrentThreadId()
+    };
+    let hook = unsafe { GetModuleHandleW(None).and_then(|m| SetWindowsHookExW(WH_KEYBOARD_LL, Some(proc), Some(m.into()), 0)) };
+    let hook = match hook {
+        Ok(h) => h,
+        Err(e) => {
+            let _ = ready.send(Err(e));
+            return;
+        }
+    };
+    let _ = ready.send(Ok(id));
+    while unsafe { GetMessageW(&mut msg, None, 0, 0) }.0 > 0 {}
+    unsafe {
+        let _ = UnhookWindowsHookEx(hook);
+    }
+}

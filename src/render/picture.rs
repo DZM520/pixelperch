@@ -1,1 +1,205 @@
-Ly8hIFBpY3R1cmUgZmlsZXMgYXMgdGhleSBhcmUgbWVhbnQgdG8gYmUgc2VlbjogcGhvbmUgcGhvdG9zIHR1cm5lZCB0aGUKLy8hIHJpZ2h0IHdheSB1cC4KCnVzZSBzdGQ6OnBhdGg6OlBhdGg7Cgp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OkdFTkVSSUNfUkVBRDsKdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6SW1hZ2luZzo6ewogICAgQ0xTSURfV0lDSW1hZ2luZ0ZhY3RvcnksIEdVSURfQ29udGFpbmVyRm9ybWF0Qm1wLCBHVUlEX0NvbnRhaW5lckZvcm1hdEpwZWcsIEdVSURfQ29udGFpbmVyRm9ybWF0UG5nLCBHVUlEX0NvbnRhaW5lckZvcm1hdFRpZmYsCiAgICBHVUlEX1dJQ1BpeGVsRm9ybWF0MjRicHBCR1IsIEdVSURfV0lDUGl4ZWxGb3JtYXQzMmJwcEJHUkEsIEdVSURfV0lDUGl4ZWxGb3JtYXQzMmJwcFBCR1JBLCBXSUNCaXRtYXBFbmNvZGVyTm9DYWNoZSwgSVdJQ0JpdG1hcEZyYW1lRGVjb2RlLCBJV0lDQml0bWFwU291cmNlLCBJV0lDSW1hZ2luZ0ZhY3RvcnksIFdJQ0JpdG1hcENhY2hlT25Mb2FkLAogICAgV0lDQml0bWFwRGl0aGVyVHlwZU5vbmUsIFdJQ0JpdG1hcEludGVycG9sYXRpb25Nb2RlRmFudCwgV0lDQml0bWFwUGFsZXR0ZVR5cGVNZWRpYW5DdXQsIFdJQ0JpdG1hcFRyYW5zZm9ybUZsaXBIb3Jpem9udGFsLCBXSUNCaXRtYXBUcmFuc2Zvcm1GbGlwVmVydGljYWwsCiAgICBXSUNCaXRtYXBUcmFuc2Zvcm1PcHRpb25zLCBXSUNCaXRtYXBUcmFuc2Zvcm1Sb3RhdGUwLCBXSUNCaXRtYXBUcmFuc2Zvcm1Sb3RhdGU5MCwgV0lDQml0bWFwVHJhbnNmb3JtUm90YXRlMTgwLCBXSUNCaXRtYXBUcmFuc2Zvcm1Sb3RhdGUyNzAsCiAgICBXSUNEZWNvZGVNZXRhZGF0YUNhY2hlT25EZW1hbmQsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OlN0cnVjdHVyZWRTdG9yYWdlOjp7Q3JlYXRlU3RyZWFtT25IR2xvYmFsLCBQUk9QQkFHMiwgUFJPUFZBUklBTlQsIFByb3BWYXJpYW50VG9VSW50MTZ9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjp7Q0xTQ1RYX0lOUFJPQ19TRVJWRVIsIENvQ3JlYXRlSW5zdGFuY2UsIElTdHJlYW0sIFNUQVRGTEFHX05PTkFNRSwgU1RBVFNURywgU1RSRUFNX1NFRUtfU0VUfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlZhcmlhbnQ6OlZBUklBTlQ7CnVzZSB3aW5kb3dzOjpjb3JlOjp7R1VJRCwgSFNUUklORywgSW50ZXJmYWNlLCBQV1NUUiwgUmVzdWx0LCB3fTsKCi8vLyBFbmRpbmdzIG9mIGZpbGVzIFdpbmRvd3MgY2FuIGRlY29kZSBpdHNlbGYgKHNvbWUgd2l0aCBhbiBleHRlbnNpb24gZnJvbQovLy8gdGhlIFN0b3JlKS4KcHViIGNvbnN0IEVORElOR1M6IFsmc3RyOyAxNF0gPSBbInBuZyIsICJqcGciLCAianBlZyIsICJqZmlmIiwgImJtcCIsICJnaWYiLCAiaWNvIiwgInRpZiIsICJ0aWZmIiwgIndlYnAiLCAiaGVpYyIsICJoZWlmIiwgImF2aWYiLCAianhyIl07CgpwdWIgZm4gZmFjdG9yeSgpIC0+IFJlc3VsdDxJV0lDSW1hZ2luZ0ZhY3Rvcnk+IHsKICAgIHVuc2FmZSB7IENvQ3JlYXRlSW5zdGFuY2UoJkNMU0lEX1dJQ0ltYWdpbmdGYWN0b3J5LCBOb25lLCBDTFNDVFhfSU5QUk9DX1NFUlZFUikgfQp9CgovLy8gSG93IHRvIHR1cm4gYSBwaG90byB3aG9zZSBjYW1lcmEgbm90ZWQgYG9yaWVudGF0aW9uYCAoRVhJRiwgMSB0byA4KS4KZm4gdHVybihvcmllbnRhdGlvbjogdTE2KSAtPiBXSUNCaXRtYXBUcmFuc2Zvcm1PcHRpb25zIHsKICAgIGxldCBib3RoID0gfGE6IFdJQ0JpdG1hcFRyYW5zZm9ybU9wdGlvbnMsIGI6IFdJQ0JpdG1hcFRyYW5zZm9ybU9wdGlvbnN8IFdJQ0JpdG1hcFRyYW5zZm9ybU9wdGlvbnMoYS4wIHwgYi4wKTsKICAgIG1hdGNoIG9yaWVudGF0aW9uIHsKICAgICAgICAyID0+IFdJQ0JpdG1hcFRyYW5zZm9ybUZsaXBIb3Jpem9udGFsLAogICAgICAgIDMgPT4gV0lDQml0bWFwVHJhbnNmb3JtUm90YXRlMTgwLAogICAgICAgIDQgPT4gV0lDQml0bWFwVHJhbnNmb3JtRmxpcFZlcnRpY2FsLAogICAgICAgIDUgPT4gYm90aChXSUNCaXRtYXBUcmFuc2Zvcm1Sb3RhdGUyNzAsIFdJQ0JpdG1hcFRyYW5zZm9ybUZsaXBIb3Jpem9udGFsKSwKICAgICAgICA2ID0+IFdJQ0JpdG1hcFRyYW5zZm9ybVJvdGF0ZTkwLAogICAgICAgIDcgPT4gYm90aChXSUNCaXRtYXBUcmFuc2Zvcm1Sb3RhdGU5MCwgV0lDQml0bWFwVHJhbnNmb3JtRmxpcEhvcml6b250YWwpLAogICAgICAgIDggPT4gV0lDQml0bWFwVHJhbnNmb3JtUm90YXRlMjcwLAogICAgICAgIF8gPT4gV0lDQml0bWFwVHJhbnNmb3JtUm90YXRlMCwKICAgIH0KfQoKZm4gb3JpZW50YXRpb24oZnJhbWU6ICZJV0lDQml0bWFwRnJhbWVEZWNvZGUpIC0+IHUxNiB7CiAgICBsZXQgcmVhZCA9IHx8IC0+IFJlc3VsdDx1MTY+IHsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgbWV0YSA9IGZyYW1lLkdldE1ldGFkYXRhUXVlcnlSZWFkZXIoKT87CiAgICAgICAgICAgIGxldCBtdXQgdiA9IFBST1BWQVJJQU5UOjpkZWZhdWx0KCk7CiAgICAgICAgICAgIG1ldGEuR2V0TWV0YWRhdGFCeU5hbWUodyEoIlN5c3RlbS5QaG90by5PcmllbnRhdGlvbiIpLCAmbXV0IHYpPzsKICAgICAgICAgICAgUHJvcFZhcmlhbnRUb1VJbnQxNigmdikKICAgICAgICB9CiAgICB9OwogICAgLy8gTW9zdCBwaWN0dXJlcyBzYXkgbm90aGluZyBhYm91dCBpdDogdGhleSBhcmUgdXByaWdodC4KICAgIHJlYWQoKS51bndyYXBfb3IoMSkKfQoKcHViIGZuIHNpemUocDogJklXSUNCaXRtYXBTb3VyY2UpIC0+IFJlc3VsdDwodTMyLCB1MzIpPiB7CiAgICBsZXQgKG11dCB3LCBtdXQgaCkgPSAoMCwgMCk7CiAgICB1bnNhZmUgeyBwLkdldFNpemUoJm11dCB3LCAmbXV0IGgpPyB9OwogICAgT2soKHcsIGgpKQp9CgovLy8gVGhlIChmaXJzdCkgcGljdHVyZSBpbiBhIGZpbGUsIHVwcmlnaHQuCnB1YiBmbiBvcGVuKHdpYzogJklXSUNJbWFnaW5nRmFjdG9yeSwgZmlsZTogJlBhdGgpIC0+IFJlc3VsdDxJV0lDQml0bWFwU291cmNlPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBkZWNvZGVyID0gd2ljLkNyZWF0ZURlY29kZXJGcm9tRmlsZW5hbWUoJkhTVFJJTkc6OmZyb20oZmlsZSksIE5vbmUsIEdFTkVSSUNfUkVBRCwgV0lDRGVjb2RlTWV0YWRhdGFDYWNoZU9uRGVtYW5kKT87CiAgICAgICAgbGV0IGZyYW1lID0gZGVjb2Rlci5HZXRGcmFtZSgwKT87CiAgICAgICAgbGV0IHR1cm4gPSB0dXJuKG9yaWVudGF0aW9uKCZmcmFtZSkpOwogICAgICAgIGlmIHR1cm4gPT0gV0lDQml0bWFwVHJhbnNmb3JtUm90YXRlMCB7CiAgICAgICAgICAgIHJldHVybiBmcmFtZS5jYXN0KCk7CiAgICAgICAgfQogICAgICAgIC8vIFR1cm5pbmcgcmVhZHMgdGhlIHBpY3R1cmUgc2lkZXdheXM6IGRlY29kZSBpdCBvbmNlLCBub3QgcGVyIHJvdy4KICAgICAgICBsZXQgYWxsID0gd2ljLkNyZWF0ZUJpdG1hcEZyb21Tb3VyY2UoJmZyYW1lLCBXSUNCaXRtYXBDYWNoZU9uTG9hZCk/OwogICAgICAgIGxldCB0dXJuZWQgPSB3aWMuQ3JlYXRlQml0bWFwRmxpcFJvdGF0b3IoKT87CiAgICAgICAgdHVybmVkLkluaXRpYWxpemUoJmFsbCwgdHVybik/OwogICAgICAgIHR1cm5lZC5jYXN0KCkKICAgIH0KfQoKLy8vIGBwYCBhcyBwcmVtdWx0aXBsaWVkIEJHUkEsIG5vIHNpZGUgbG9uZ2VyIHRoYW4gYG1vc3RgOiAod2lkdGgsIGhlaWdodCwKLy8vIHBpeGVscykuCnB1YiBmbiBwaXhlbHMod2ljOiAmSVdJQ0ltYWdpbmdGYWN0b3J5LCBwOiAmSVdJQ0JpdG1hcFNvdXJjZSwgbW9zdDogdTMyKSAtPiBSZXN1bHQ8KHUzMiwgdTMyLCBWZWM8dTg+KT4gewogICAgdW5zYWZlIHsKICAgICAgICBsZXQgKHcsIGgpID0gc2l6ZShwKT87CiAgICAgICAgbGV0IHNjYWxlID0gKG1vc3QgYXMgZjMyIC8gdy5tYXgoaCkubWF4KDEpIGFzIGYzMikubWluKDEuMCk7CiAgICAgICAgbGV0ICh0dywgdGgpID0gKCgodyBhcyBmMzIgKiBzY2FsZSkgYXMgdTMyKS5tYXgoMSksICgoaCBhcyBmMzIgKiBzY2FsZSkgYXMgdTMyKS5tYXgoMSkpOwogICAgICAgIGxldCBzY2FsZXIgPSB3aWMuQ3JlYXRlQml0bWFwU2NhbGVyKCk/OwogICAgICAgIHNjYWxlci5Jbml0aWFsaXplKHAsIHR3LCB0aCwgV0lDQml0bWFwSW50ZXJwb2xhdGlvbk1vZGVGYW50KT87CiAgICAgICAgbGV0IGNvbnYgPSB3aWMuQ3JlYXRlRm9ybWF0Q29udmVydGVyKCk/OwogICAgICAgIGNvbnYuSW5pdGlhbGl6ZSgmc2NhbGVyLCAmR1VJRF9XSUNQaXhlbEZvcm1hdDMyYnBwUEJHUkEsIFdJQ0JpdG1hcERpdGhlclR5cGVOb25lLCBOb25lLCAwLjAsIFdJQ0JpdG1hcFBhbGV0dGVUeXBlTWVkaWFuQ3V0KT87CiAgICAgICAgbGV0IG11dCBweCA9IHZlYyFbMHU4OyB0dyBhcyB1c2l6ZSAqIHRoIGFzIHVzaXplICogNF07CiAgICAgICAgY29udi5Db3B5UGl4ZWxzKHN0ZDo6cHRyOjpudWxsKCksIHR3ICogNCwgJm11dCBweCk/OwogICAgICAgIE9rKCh0dywgdGgsIHB4KSkKICAgIH0KfQoKI1tkZXJpdmUoQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRXEsIERlYnVnKV0KcHViIGVudW0gRm9ybWF0IHsKICAgIFBuZywKICAgIEpwZWcsCiAgICBCbXAsCiAgICBUaWZmLAp9CgppbXBsIEZvcm1hdCB7CiAgICBmbiBjb250YWluZXIoc2VsZikgLT4gR1VJRCB7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIEZvcm1hdDo6UG5nID0+IEdVSURfQ29udGFpbmVyRm9ybWF0UG5nLAogICAgICAgICAgICBGb3JtYXQ6OkpwZWcgPT4gR1VJRF9Db250YWluZXJGb3JtYXRKcGVnLAogICAgICAgICAgICBGb3JtYXQ6OkJtcCA9PiBHVUlEX0NvbnRhaW5lckZvcm1hdEJtcCwKICAgICAgICAgICAgRm9ybWF0OjpUaWZmID0+IEdVSURfQ29udGFpbmVyRm9ybWF0VGlmZiwKICAgICAgICB9CiAgICB9CgogICAgLy8vIFdoZXRoZXIgc2VlLXRocm91Z2ggcGFydHMgY2FuIGJlIGtlcHQuCiAgICBmbiBzZWVfdGhyb3VnaChzZWxmKSAtPiBib29sIHsKICAgICAgICBtYXRjaGVzIShzZWxmLCBGb3JtYXQ6OlBuZyB8IEZvcm1hdDo6VGlmZikKICAgIH0KfQoKY29uc3QgSlBFR19RVUFMSVRZOiBmMzIgPSAwLjkyOwoKLy8vIFByZW11bHRpcGxpZWQgQkdSQSBvbiB3aGl0ZSBwYXBlciwgYXMgQkdSLgpmbiBvbl93aGl0ZShweDogJlt1OF0pIC0+IFZlYzx1OD4gewogICAgcHguY2h1bmtzX2V4YWN0KDQpLmZsYXRfbWFwKHxwfCBbMCwgMSwgMl0ubWFwKHxpfCBwW2ldLnNhdHVyYXRpbmdfYWRkKDI1NSAtIHBbM10pKSkuY29sbGVjdCgpCn0KCi8vLyBBIHBpY3R1cmUgZmlsZSdzIGJ5dGVzIGZyb20gcHJlbXVsdGlwbGllZCBCR1JBIHBpeGVscy4KcHViIGZuIGVuY29kZSh3aWM6ICZJV0lDSW1hZ2luZ0ZhY3RvcnksIHc6IHUzMiwgaDogdTMyLCBweDogJlt1OF0sIHRvOiBGb3JtYXQpIC0+IFJlc3VsdDxWZWM8dTg+PiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBzb2xpZCA9ICF0by5zZWVfdGhyb3VnaCgpIHx8IHB4LmNodW5rc19leGFjdCg0KS5hbGwofHB8IHBbM10gPT0gMHhGRik7CiAgICAgICAgbGV0IHNvdXJjZTogSVdJQ0JpdG1hcFNvdXJjZSA9IGlmIHNvbGlkIHsKICAgICAgICAgICAgd2ljLkNyZWF0ZUJpdG1hcEZyb21NZW1vcnkodywgaCwgJkdVSURfV0lDUGl4ZWxGb3JtYXQyNGJwcEJHUiwgdyAqIDMsICZvbl93aGl0ZShweCkpPy5jYXN0KCk/CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgbGV0IGFsbCA9IHdpYy5DcmVhdGVCaXRtYXBGcm9tTWVtb3J5KHcsIGgsICZHVUlEX1dJQ1BpeGVsRm9ybWF0MzJicHBQQkdSQSwgdyAqIDQsIHB4KT87CiAgICAgICAgICAgIGxldCBjb252ID0gd2ljLkNyZWF0ZUZvcm1hdENvbnZlcnRlcigpPzsKICAgICAgICAgICAgY29udi5Jbml0aWFsaXplKCZhbGwsICZHVUlEX1dJQ1BpeGVsRm9ybWF0MzJicHBCR1JBLCBXSUNCaXRtYXBEaXRoZXJUeXBlTm9uZSwgTm9uZSwgMC4wLCBXSUNCaXRtYXBQYWxldHRlVHlwZU1lZGlhbkN1dCk/OwogICAgICAgICAgICBjb252LmNhc3QoKT8KICAgICAgICB9OwogICAgICAgIGxldCBzdHJlYW0gPSBDcmVhdGVTdHJlYW1PbkhHbG9iYWwoRGVmYXVsdDo6ZGVmYXVsdCgpLCB0cnVlKT87CiAgICAgICAgbGV0IGVuY29kZXIgPSB3aWMuQ3JlYXRlRW5jb2RlcigmdG8uY29udGFpbmVyKCksIHN0ZDo6cHRyOjpudWxsKCkpPzsKICAgICAgICBlbmNvZGVyLkluaXRpYWxpemUoJnN0cmVhbSwgV0lDQml0bWFwRW5jb2Rlck5vQ2FjaGUpPzsKICAgICAgICBsZXQgKG11dCBwYWdlLCBtdXQgb3B0aW9ucykgPSAoTm9uZSwgTm9uZSk7CiAgICAgICAgZW5jb2Rlci5DcmVhdGVOZXdGcmFtZSgmbXV0IHBhZ2UsICZtdXQgb3B0aW9ucyk/OwogICAgICAgIGxldCBwYWdlID0gcGFnZS5va19vcl9lbHNlKHdpbmRvd3M6OmNvcmU6OkVycm9yOjplbXB0eSk/OwogICAgICAgIGlmIGxldCAoRm9ybWF0OjpKcGVnLCBTb21lKG8pKSA9ICh0bywgJm9wdGlvbnMpIHsKICAgICAgICAgICAgbGV0IG11dCBuYW1lOiBWZWM8dTE2PiA9IHchKCJJbWFnZVF1YWxpdHkiKS5hc193aWRlKCkuaXRlcigpLmNvcGllZCgpLmNoYWluKFswXSkuY29sbGVjdCgpOwogICAgICAgICAgICBsZXQgcXVhbGl0eSA9IFBST1BCQUcyIHsgcHN0ck5hbWU6IFBXU1RSKG5hbWUuYXNfbXV0X3B0cigpKSwgLi5EZWZhdWx0OjpkZWZhdWx0KCkgfTsKICAgICAgICAgICAgby5Xcml0ZSgxLCAmcXVhbGl0eSwgJlZBUklBTlQ6OmZyb20oSlBFR19RVUFMSVRZKSk/OwogICAgICAgIH0KICAgICAgICBwYWdlLkluaXRpYWxpemUob3B0aW9ucy5hc19yZWYoKSk/OwogICAgICAgIHBhZ2UuU2V0U2l6ZSh3LCBoKT87CiAgICAgICAgcGFnZS5Xcml0ZVNvdXJjZSgmc291cmNlLCBzdGQ6OnB0cjo6bnVsbCgpKT87CiAgICAgICAgcGFnZS5Db21taXQoKT87CiAgICAgICAgZW5jb2Rlci5Db21taXQoKT87CiAgICAgICAgcmVhZF9hbGwoJnN0cmVhbSkKICAgIH0KfQoKdW5zYWZlIGZuIHJlYWRfYWxsKHN0cmVhbTogJklTdHJlYW0pIC0+IFJlc3VsdDxWZWM8dTg+PiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBtdXQgYWJvdXQgPSBTVEFUU1RHOjpkZWZhdWx0KCk7CiAgICAgICAgc3RyZWFtLlN0YXQoJm11dCBhYm91dCwgU1RBVEZMQUdfTk9OQU1FKT87CiAgICAgICAgc3RyZWFtLlNlZWsoMCwgU1RSRUFNX1NFRUtfU0VULCBOb25lKT87CiAgICAgICAgbGV0IG11dCBvdXQgPSB2ZWMhWzB1ODsgYWJvdXQuY2JTaXplIGFzIHVzaXplXTsKICAgICAgICBsZXQgbXV0IGdvdCA9IDA7CiAgICAgICAgc3RyZWFtLlJlYWQob3V0LmFzX211dF9wdHIoKS5jYXN0KCksIG91dC5sZW4oKSBhcyB1MzIsIFNvbWUoJm11dCBnb3QpKS5vaygpPzsKICAgICAgICBvdXQudHJ1bmNhdGUoZ290IGFzIHVzaXplKTsKICAgICAgICBPayhvdXQpCiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIGV2ZXJ5X2Zvcm1hdF9jYW5fYmVfcmVhZF9iYWNrX2F0X2l0c19zaXplKCkgewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBfID0gd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjpDb0luaXRpYWxpemVFeChOb25lLCB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OkNPSU5JVF9NVUxUSVRIUkVBREVEKTsKICAgICAgICB9CiAgICAgICAgbGV0IHdpYyA9IGZhY3RvcnkoKS51bndyYXAoKTsKICAgICAgICAvLyBIYWxmIHNlZS10aHJvdWdoIHJlZCAocHJlbXVsdGlwbGllZCksIGJlc2lkZSBzb2xpZCBibHVlLgogICAgICAgIGxldCBweCA9IFswLCAwLCAxMjgsIDEyOCwgMjU1LCAwLCAwLCAyNTVdOwogICAgICAgIGZvciBmIGluIFtGb3JtYXQ6OlBuZywgRm9ybWF0OjpKcGVnLCBGb3JtYXQ6OkJtcCwgRm9ybWF0OjpUaWZmXSB7CiAgICAgICAgICAgIGxldCBieXRlcyA9IGVuY29kZSgmd2ljLCAyLCAxLCAmcHgsIGYpLnVud3JhcCgpOwogICAgICAgICAgICBsZXQgKHcsIGgsIGJhY2spID0gY3JhdGU6OnJlbmRlcjo6aW1hZ2U6OmRlY29kZV9waXhlbHMoJmJ5dGVzLCAxMDApLnVud3JhcCgpOwogICAgICAgICAgICBhc3NlcnRfZXEhKCh3LCBoKSwgKDIsIDEpLCAie2Y6P30iKTsKICAgICAgICAgICAgYXNzZXJ0X2VxIShiYWNrWzNdIDwgMHhGRiwgZi5zZWVfdGhyb3VnaCgpLCAie2Y6P30iKTsKICAgICAgICB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gc2VlX3Rocm91Z2hfcGFydHNfdHVybl93aGl0ZV9vbl9wYXBlcigpIHsKICAgICAgICBhc3NlcnRfZXEhKG9uX3doaXRlKCZbMCwgMCwgMCwgMCwgMTAsIDIwLCAzMCwgMjU1XSksIFsyNTUsIDI1NSwgMjU1LCAxMCwgMjAsIDMwXSk7CiAgICAgICAgYXNzZXJ0X2VxIShvbl93aGl0ZSgmWzAsIDAsIDEyOCwgMTI4XSksIFsxMjcsIDEyNywgMjU1XSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGhvbmVfcGhvdG9zX2FyZV90dXJuZWRfdXByaWdodCgpIHsKICAgICAgICBhc3NlcnRfZXEhKHR1cm4oMSksIFdJQ0JpdG1hcFRyYW5zZm9ybVJvdGF0ZTApOwogICAgICAgIGFzc2VydF9lcSEodHVybig2KSwgV0lDQml0bWFwVHJhbnNmb3JtUm90YXRlOTApOwogICAgICAgIGFzc2VydF9lcSEodHVybig4KSwgV0lDQml0bWFwVHJhbnNmb3JtUm90YXRlMjcwKTsKICAgICAgICBhc3NlcnRfZXEhKHR1cm4oMyksIFdJQ0JpdG1hcFRyYW5zZm9ybVJvdGF0ZTE4MCk7CiAgICAgICAgYXNzZXJ0X2VxISh0dXJuKDk5KSwgV0lDQml0bWFwVHJhbnNmb3JtUm90YXRlMCk7CiAgICB9Cn0K
+//! Picture files as they are meant to be seen: phone photos turned the
+//! right way up.
+
+use std::path::Path;
+
+use windows::Win32::Foundation::GENERIC_READ;
+use windows::Win32::Graphics::Imaging::{
+    CLSID_WICImagingFactory, GUID_ContainerFormatBmp, GUID_ContainerFormatJpeg, GUID_ContainerFormatPng, GUID_ContainerFormatTiff,
+    GUID_WICPixelFormat24bppBGR, GUID_WICPixelFormat32bppBGRA, GUID_WICPixelFormat32bppPBGRA, WICBitmapEncoderNoCache, IWICBitmapFrameDecode, IWICBitmapSource, IWICImagingFactory, WICBitmapCacheOnLoad,
+    WICBitmapDitherTypeNone, WICBitmapInterpolationModeFant, WICBitmapPaletteTypeMedianCut, WICBitmapTransformFlipHorizontal, WICBitmapTransformFlipVertical,
+    WICBitmapTransformOptions, WICBitmapTransformRotate0, WICBitmapTransformRotate90, WICBitmapTransformRotate180, WICBitmapTransformRotate270,
+    WICDecodeMetadataCacheOnDemand,
+};
+use windows::Win32::System::Com::StructuredStorage::{CreateStreamOnHGlobal, PROPBAG2, PROPVARIANT, PropVariantToUInt16};
+use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, CoCreateInstance, IStream, STATFLAG_NONAME, STATSTG, STREAM_SEEK_SET};
+use windows::Win32::System::Variant::VARIANT;
+use windows::core::{GUID, HSTRING, Interface, PWSTR, Result, w};
+
+/// Endings of files Windows can decode itself (some with an extension from
+/// the Store).
+pub const ENDINGS: [&str; 14] = ["png", "jpg", "jpeg", "jfif", "bmp", "gif", "ico", "tif", "tiff", "webp", "heic", "heif", "avif", "jxr"];
+
+pub fn factory() -> Result<IWICImagingFactory> {
+    unsafe { CoCreateInstance(&CLSID_WICImagingFactory, None, CLSCTX_INPROC_SERVER) }
+}
+
+/// How to turn a photo whose camera noted `orientation` (EXIF, 1 to 8).
+fn turn(orientation: u16) -> WICBitmapTransformOptions {
+    let both = |a: WICBitmapTransformOptions, b: WICBitmapTransformOptions| WICBitmapTransformOptions(a.0 | b.0);
+    match orientation {
+        2 => WICBitmapTransformFlipHorizontal,
+        3 => WICBitmapTransformRotate180,
+        4 => WICBitmapTransformFlipVertical,
+        5 => both(WICBitmapTransformRotate270, WICBitmapTransformFlipHorizontal),
+        6 => WICBitmapTransformRotate90,
+        7 => both(WICBitmapTransformRotate90, WICBitmapTransformFlipHorizontal),
+        8 => WICBitmapTransformRotate270,
+        _ => WICBitmapTransformRotate0,
+    }
+}
+
+fn orientation(frame: &IWICBitmapFrameDecode) -> u16 {
+    let read = || -> Result<u16> {
+        unsafe {
+            let meta = frame.GetMetadataQueryReader()?;
+            let mut v = PROPVARIANT::default();
+            meta.GetMetadataByName(w!("System.Photo.Orientation"), &mut v)?;
+            PropVariantToUInt16(&v)
+        }
+    };
+    // Most pictures say nothing about it: they are upright.
+    read().unwrap_or(1)
+}
+
+pub fn size(p: &IWICBitmapSource) -> Result<(u32, u32)> {
+    let (mut w, mut h) = (0, 0);
+    unsafe { p.GetSize(&mut w, &mut h)? };
+    Ok((w, h))
+}
+
+/// The (first) picture in a file, upright.
+pub fn open(wic: &IWICImagingFactory, file: &Path) -> Result<IWICBitmapSource> {
+    unsafe {
+        let decoder = wic.CreateDecoderFromFilename(&HSTRING::from(file), None, GENERIC_READ, WICDecodeMetadataCacheOnDemand)?;
+        let frame = decoder.GetFrame(0)?;
+        let turn = turn(orientation(&frame));
+        if turn == WICBitmapTransformRotate0 {
+            return frame.cast();
+        }
+        // Turning reads the picture sideways: decode it once, not per row.
+        let all = wic.CreateBitmapFromSource(&frame, WICBitmapCacheOnLoad)?;
+        let turned = wic.CreateBitmapFlipRotator()?;
+        turned.Initialize(&all, turn)?;
+        turned.cast()
+    }
+}
+
+/// `p` as premultiplied BGRA, no side longer than `most`: (width, height,
+/// pixels).
+pub fn pixels(wic: &IWICImagingFactory, p: &IWICBitmapSource, most: u32) -> Result<(u32, u32, Vec<u8>)> {
+    unsafe {
+        let (w, h) = size(p)?;
+        let scale = (most as f32 / w.max(h).max(1) as f32).min(1.0);
+        let (tw, th) = (((w as f32 * scale) as u32).max(1), ((h as f32 * scale) as u32).max(1));
+        let scaler = wic.CreateBitmapScaler()?;
+        scaler.Initialize(p, tw, th, WICBitmapInterpolationModeFant)?;
+        let conv = wic.CreateFormatConverter()?;
+        conv.Initialize(&scaler, &GUID_WICPixelFormat32bppPBGRA, WICBitmapDitherTypeNone, None, 0.0, WICBitmapPaletteTypeMedianCut)?;
+        let mut px = vec![0u8; tw as usize * th as usize * 4];
+        conv.CopyPixels(std::ptr::null(), tw * 4, &mut px)?;
+        Ok((tw, th, px))
+    }
+}
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Format {
+    Png,
+    Jpeg,
+    Bmp,
+    Tiff,
+}
+
+impl Format {
+    fn container(self) -> GUID {
+        match self {
+            Format::Png => GUID_ContainerFormatPng,
+            Format::Jpeg => GUID_ContainerFormatJpeg,
+            Format::Bmp => GUID_ContainerFormatBmp,
+            Format::Tiff => GUID_ContainerFormatTiff,
+        }
+    }
+
+    /// Whether see-through parts can be kept.
+    fn see_through(self) -> bool {
+        matches!(self, Format::Png | Format::Tiff)
+    }
+}
+
+const JPEG_QUALITY: f32 = 0.92;
+
+/// Premultiplied BGRA on white paper, as BGR.
+fn on_white(px: &[u8]) -> Vec<u8> {
+    px.chunks_exact(4).flat_map(|p| [0, 1, 2].map(|i| p[i].saturating_add(255 - p[3]))).collect()
+}
+
+/// A picture file's bytes from premultiplied BGRA pixels.
+pub fn encode(wic: &IWICImagingFactory, w: u32, h: u32, px: &[u8], to: Format) -> Result<Vec<u8>> {
+    unsafe {
+        let solid = !to.see_through() || px.chunks_exact(4).all(|p| p[3] == 0xFF);
+        let source: IWICBitmapSource = if solid {
+            wic.CreateBitmapFromMemory(w, h, &GUID_WICPixelFormat24bppBGR, w * 3, &on_white(px))?.cast()?
+        } else {
+            let all = wic.CreateBitmapFromMemory(w, h, &GUID_WICPixelFormat32bppPBGRA, w * 4, px)?;
+            let conv = wic.CreateFormatConverter()?;
+            conv.Initialize(&all, &GUID_WICPixelFormat32bppBGRA, WICBitmapDitherTypeNone, None, 0.0, WICBitmapPaletteTypeMedianCut)?;
+            conv.cast()?
+        };
+        let stream = CreateStreamOnHGlobal(Default::default(), true)?;
+        let encoder = wic.CreateEncoder(&to.container(), std::ptr::null())?;
+        encoder.Initialize(&stream, WICBitmapEncoderNoCache)?;
+        let (mut page, mut options) = (None, None);
+        encoder.CreateNewFrame(&mut page, &mut options)?;
+        let page = page.ok_or_else(windows::core::Error::empty)?;
+        if let (Format::Jpeg, Some(o)) = (to, &options) {
+            let mut name: Vec<u16> = w!("ImageQuality").as_wide().iter().copied().chain([0]).collect();
+            let quality = PROPBAG2 { pstrName: PWSTR(name.as_mut_ptr()), ..Default::default() };
+            o.Write(1, &quality, &VARIANT::from(JPEG_QUALITY))?;
+        }
+        page.Initialize(options.as_ref())?;
+        page.SetSize(w, h)?;
+        page.WriteSource(&source, std::ptr::null())?;
+        page.Commit()?;
+        encoder.Commit()?;
+        read_all(&stream)
+    }
+}
+
+unsafe fn read_all(stream: &IStream) -> Result<Vec<u8>> {
+    unsafe {
+        let mut about = STATSTG::default();
+        stream.Stat(&mut about, STATFLAG_NONAME)?;
+        stream.Seek(0, STREAM_SEEK_SET, None)?;
+        let mut out = vec![0u8; about.cbSize as usize];
+        let mut got = 0;
+        stream.Read(out.as_mut_ptr().cast(), out.len() as u32, Some(&mut got)).ok()?;
+        out.truncate(got as usize);
+        Ok(out)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn every_format_can_be_read_back_at_its_size() {
+        unsafe {
+            let _ = windows::Win32::System::Com::CoInitializeEx(None, windows::Win32::System::Com::COINIT_MULTITHREADED);
+        }
+        let wic = factory().unwrap();
+        // Half see-through red (premultiplied), beside solid blue.
+        let px = [0, 0, 128, 128, 255, 0, 0, 255];
+        for f in [Format::Png, Format::Jpeg, Format::Bmp, Format::Tiff] {
+            let bytes = encode(&wic, 2, 1, &px, f).unwrap();
+            let (w, h, back) = crate::render::image::decode_pixels(&bytes, 100).unwrap();
+            assert_eq!((w, h), (2, 1), "{f:?}");
+            assert_eq!(back[3] < 0xFF, f.see_through(), "{f:?}");
+        }
+    }
+
+    #[test]
+    fn see_through_parts_turn_white_on_paper() {
+        assert_eq!(on_white(&[0, 0, 0, 0, 10, 20, 30, 255]), [255, 255, 255, 10, 20, 30]);
+        assert_eq!(on_white(&[0, 0, 128, 128]), [127, 127, 255]);
+    }
+
+    #[test]
+    fn phone_photos_are_turned_upright() {
+        assert_eq!(turn(1), WICBitmapTransformRotate0);
+        assert_eq!(turn(6), WICBitmapTransformRotate90);
+        assert_eq!(turn(8), WICBitmapTransformRotate270);
+        assert_eq!(turn(3), WICBitmapTransformRotate180);
+        assert_eq!(turn(99), WICBitmapTransformRotate0);
+    }
+}

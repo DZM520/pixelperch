@@ -1,1 +1,406 @@
-Ly8hIExhbmd1YWdlczogdGhlIHdvcmRzIFBpeGVsUGVyY2ggc2hvd3MsIGluIHRoZSBsYW5ndWFnZSBjaG9zZW4gaW4gU2V0dGluZ3MKLy8hIChgZ2VuZXJhbC5sYW5ndWFnZWApLCBvciBXaW5kb3dzJyBvd24gd2hlbiBpdCBpcyAic3lzdGVtIi4KLy8hCi8vISAjIE1hcmtpbmcgYSBzdHJpbmcKLy8hCi8vISBUaGUgRW5nbGlzaCB0ZXh0IGlzIHRoZSBrZXkuIEV2ZXJ5IHdvcmQgdGhlIHVzZXIgc2VlcyBnb2VzIHRocm91Z2ggb25lCi8vISBvZiB0aGVzZSwgYWx3YXlzIHdpdGggYSBzdHJpbmcgbGl0ZXJhbCwgc28gdGhlIHRlc3QgaW4gYGtleXNgIGNhbiBmaW5kCi8vISBpdCBieSByZWFkaW5nIHRoZSBzb3VyY2U6Ci8vIQovLyEgLSBgdHIoIldpLUZpIilgIGdpdmVzIHRoZSB0ZXh0IGluIHRoZSBjdXJyZW50IGxhbmd1YWdlIChgJidzdGF0aWMgc3RyYAovLyEgICBmb3IgYSBsaXRlcmFsKS4gVXNlIGl0IHdoZXJlIHRoZSB0ZXh0IGlzIGRyYXduIG9yIG1hZGUuCi8vISAtIGB0cmYoIlZvbHVtZSB7fSUiLCAmWyZwY3RdKWAgZmlsbHMgZWFjaCBge31gIHdpdGggdGhlIG5leHQgdmFsdWUsIGluCi8vISAgIG9yZGVyLiBBIHRyYW5zbGF0aW9uIG1heSBtb3ZlIHRoZSBge31gIHdpdGhpbiBpdHMgc2VudGVuY2UsIG9yIHdyaXRlCi8vISAgIGB7MH1gLCBgezF9YCB0byBwdXQgdGhlbSBpbiBhbm90aGVyIG9yZGVyLgovLyEgLSBgayEoIlRoaW4gbGluZSIpYCBvbmx5IG1hcmtzIGEga2V5IGFuZCBnaXZlcyB0aGUgbGl0ZXJhbCBiYWNrLiBVc2UgaXQKLy8hICAgaW4gdGFibGVzLCBjb25zdHMgYW5kIHN0YXRpY3MsIHdoZXJlIGEgZnVuY3Rpb24gY2FuJ3QgYmUgY2FsbGVkOyB0aGUKLy8hICAgY29kZSB0aGF0IGRyYXdzIHRoZSB0ZXh0IHRyYW5zbGF0ZXMgaXQgd2l0aCBgdHIodmFsdWUpYC4KLy8hCi8vISBLZXlzIGhhdmUgbm8gdGFiLCBubyBsaW5lIGJyZWFrIGFuZCBubyBzcGFjZSBhdCBlaXRoZXIgZW5kOiBhIGxpbmUgb2YgYQovLyEgbGFuZ3VhZ2UgZmlsZSBob2xkcyBvbmUuIFRleHQgZnJvbSBXaW5kb3dzLCBhcHBzLCBmaWxlcyBhbmQgZGV2aWNlcywgdGhlCi8vISBwcm9kdWN0IG5hbWUsIGNvbmZpZyBrZXlzIGFuZCBsb2cgbWVzc2FnZXMgYXJlIG5vdCB0cmFuc2xhdGVkLgovLyEKLy8hICMgRmlsZXMKLy8hCi8vISBgc3JjL2kxOG4vbGFuZy88Y29kZT4udHh0YCwgVVRGLTgsIG9uZSBlbnRyeSBwZXIgbGluZToKLy8hIGBFbmdsaXNoIHRleHQ8VEFCPlRyYW5zbGF0ZWQgdGV4dGAuIExpbmVzIHN0YXJ0aW5nIHdpdGggYCNgIGFyZSBjb21tZW50cy4KLy8hIGBrZXlzLnR4dGAgbGlzdHMgZXZlcnkga2V5LCBzb3J0ZWQ7IGBOUF9XUklURV9LRVlTPTEgY2FyZ28gdGVzdCBrZXlzYAovLyEgd3JpdGVzIGl0IGFnYWluIGFmdGVyIHN0cmluZ3MgY2hhbmdlIGluIHRoZSBjb2RlLgoKI1tjZmcodGVzdCldCm1vZCBrZXlzOwoKdXNlIHN0ZDo6Y29sbGVjdGlvbnM6Okhhc2hNYXA7CnVzZSBzdGQ6OmZtdDo6RGlzcGxheTsKdXNlIHN0ZDo6c3luYzo6T25jZUxvY2s7CnVzZSBzdGQ6OnN5bmM6OmF0b21pYzo6e0F0b21pY1U4LCBPcmRlcmluZ307CgovLy8gTWFya3MgYCRzYCBhcyBhIGtleSB0byB0cmFuc2xhdGUgbGF0ZXIgd2l0aCBgdHJgOyBnaXZlcyBpdCBiYWNrIGFzIGl0IGlzLgptYWNyb19ydWxlcyEgayB7CiAgICAoJHM6bGl0ZXJhbCkgPT4gewogICAgICAgICRzCiAgICB9Owp9CgovLy8gQSBsYW5ndWFnZSBQaXhlbFBlcmNoIGNhbiBzaG93LgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcsIEhhc2gpXQojW3JlcHIodTgpXQpwdWIgZW51bSBMYW5nIHsKICAgIEVuLAogICAgUHRCciwKICAgIFpoQ24sCiAgICBFcywKICAgIEZyLAogICAgRGUsCiAgICBIaSwKICAgIEphLAogICAgS28sCiAgICBSdSwKICAgIFZpLAogICAgVHIsCn0KCmltcGwgTGFuZyB7CiAgICBwdWIgY29uc3QgQUxMOiBbTGFuZzsgMTJdID0gW0xhbmc6OkVuLCBMYW5nOjpQdEJyLCBMYW5nOjpaaENuLCBMYW5nOjpFcywgTGFuZzo6RnIsIExhbmc6OkRlLCBMYW5nOjpIaSwgTGFuZzo6SmEsIExhbmc6OktvLCBMYW5nOjpSdSwgTGFuZzo6VmksIExhbmc6OlRyXTsKCiAgICAvLy8gSXRzIHZhbHVlIGZvciBgZ2VuZXJhbC5sYW5ndWFnZWAuCiAgICBwdWIgZm4gY29kZShzZWxmKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgICAgIG1hdGNoIHNlbGYgewogICAgICAgICAgICBMYW5nOjpFbiA9PiAiZW4iLAogICAgICAgICAgICBMYW5nOjpQdEJyID0+ICJwdC1CUiIsCiAgICAgICAgICAgIExhbmc6OlpoQ24gPT4gInpoLUNOIiwKICAgICAgICAgICAgTGFuZzo6RXMgPT4gImVzIiwKICAgICAgICAgICAgTGFuZzo6RnIgPT4gImZyIiwKICAgICAgICAgICAgTGFuZzo6RGUgPT4gImRlIiwKICAgICAgICAgICAgTGFuZzo6SGkgPT4gImhpIiwKICAgICAgICAgICAgTGFuZzo6SmEgPT4gImphIiwKICAgICAgICAgICAgTGFuZzo6S28gPT4gImtvIiwKICAgICAgICAgICAgTGFuZzo6UnUgPT4gInJ1IiwKICAgICAgICAgICAgTGFuZzo6VmkgPT4gInZpIiwKICAgICAgICAgICAgTGFuZzo6VHIgPT4gInRyIiwKICAgICAgICB9CiAgICB9CgogICAgLy8vIEl0cyBuYW1lIGluIGl0cyBvd24gbGFuZ3VhZ2UgKG5ldmVyIHRyYW5zbGF0ZWQpLgogICAgcHViIGZuIG5hdGl2ZV9uYW1lKHNlbGYpIC0+ICYnc3RhdGljIHN0ciB7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIExhbmc6OkVuID0+ICJFbmdsaXNoIiwKICAgICAgICAgICAgTGFuZzo6UHRCciA9PiAiUG9ydHVndcOqcyAoQnJhc2lsKSIsCiAgICAgICAgICAgIExhbmc6OlpoQ24gPT4gIueugOS9k+S4reaWhyIsCiAgICAgICAgICAgIExhbmc6OkVzID0+ICJFc3Bhw7FvbCIsCiAgICAgICAgICAgIExhbmc6OkZyID0+ICJGcmFuw6dhaXMiLAogICAgICAgICAgICBMYW5nOjpEZSA9PiAiRGV1dHNjaCIsCiAgICAgICAgICAgIExhbmc6OkhpID0+ICLgpLngpL/gpKjgpY3gpKbgpYAiLAogICAgICAgICAgICBMYW5nOjpKYSA9PiAi5pel5pys6KqeIiwKICAgICAgICAgICAgTGFuZzo6S28gPT4gIu2VnOq1reyWtCIsCiAgICAgICAgICAgIExhbmc6OlJ1ID0+ICLQoNGD0YHRgdC60LjQuSIsCiAgICAgICAgICAgIExhbmc6OlZpID0+ICJUaeG6v25nIFZp4buHdCIsCiAgICAgICAgICAgIExhbmc6OlRyID0+ICJUw7xya8OnZSIsCiAgICAgICAgfQogICAgfQoKICAgIC8vLyBUaGUgbG9jYWxlIERpcmVjdFdyaXRlIGlzIHRvbGQsIHNvIGl0IHBpY2tzIHRoZSByaWdodCBnbHlwaCBmb3JtcwogICAgLy8vIChDaGluZXNlLCBKYXBhbmVzZSBhbmQgS29yZWFuIHNoYXJlIGNoYXJhY3RlcnMpIGFuZCBzaGFwZXMgRGV2YW5hZ2FyaS4KICAgIHB1YiBmbiBsb2NhbGUoc2VsZikgLT4gJidzdGF0aWMgc3RyIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgTGFuZzo6RW4gPT4gImVuLXVzIiwKICAgICAgICAgICAgTGFuZzo6UHRCciA9PiAicHQtQlIiLAogICAgICAgICAgICBMYW5nOjpaaENuID0+ICJ6aC1DTiIsCiAgICAgICAgICAgIExhbmc6OkVzID0+ICJlcy1FUyIsCiAgICAgICAgICAgIExhbmc6OkZyID0+ICJmci1GUiIsCiAgICAgICAgICAgIExhbmc6OkRlID0+ICJkZS1ERSIsCiAgICAgICAgICAgIExhbmc6OkhpID0+ICJoaS1JTiIsCiAgICAgICAgICAgIExhbmc6OkphID0+ICJqYS1KUCIsCiAgICAgICAgICAgIExhbmc6OktvID0+ICJrby1LUiIsCiAgICAgICAgICAgIExhbmc6OlJ1ID0+ICJydS1SVSIsCiAgICAgICAgICAgIExhbmc6OlZpID0+ICJ2aS1WTiIsCiAgICAgICAgICAgIExhbmc6OlRyID0+ICJ0ci1UUiIsCiAgICAgICAgfQogICAgfQoKICAgIHB1YiBmbiBmcm9tX2NvZGUoY29kZTogJnN0cikgLT4gT3B0aW9uPExhbmc+IHsKICAgICAgICBMYW5nOjpBTEwuaW50b19pdGVyKCkuZmluZCh8bHwgbC5jb2RlKCkuZXFfaWdub3JlX2FzY2lpX2Nhc2UoY29kZSkpCiAgICB9CgogICAgLy8vIFRoZSB0cmFuc2xhdGlvbnMgZmlsZSwgYXMgYnVpbHQgaW50byB0aGUgcHJvZ3JhbS4KICAgIGZuIGZpbGUoc2VsZikgLT4gJidzdGF0aWMgc3RyIHsKICAgICAgICBtYXRjaCBzZWxmIHsKICAgICAgICAgICAgTGFuZzo6RW4gPT4gIiIsCiAgICAgICAgICAgIExhbmc6OlB0QnIgPT4gaW5jbHVkZV9zdHIhKCJsYW5nL3B0LUJSLnR4dCIpLAogICAgICAgICAgICBMYW5nOjpaaENuID0+IGluY2x1ZGVfc3RyISgibGFuZy96aC1DTi50eHQiKSwKICAgICAgICAgICAgTGFuZzo6RXMgPT4gaW5jbHVkZV9zdHIhKCJsYW5nL2VzLnR4dCIpLAogICAgICAgICAgICBMYW5nOjpGciA9PiBpbmNsdWRlX3N0ciEoImxhbmcvZnIudHh0IiksCiAgICAgICAgICAgIExhbmc6OkRlID0+IGluY2x1ZGVfc3RyISgibGFuZy9kZS50eHQiKSwKICAgICAgICAgICAgTGFuZzo6SGkgPT4gaW5jbHVkZV9zdHIhKCJsYW5nL2hpLnR4dCIpLAogICAgICAgICAgICBMYW5nOjpKYSA9PiBpbmNsdWRlX3N0ciEoImxhbmcvamEudHh0IiksCiAgICAgICAgICAgIExhbmc6OktvID0+IGluY2x1ZGVfc3RyISgibGFuZy9rby50eHQiKSwKICAgICAgICAgICAgTGFuZzo6UnUgPT4gaW5jbHVkZV9zdHIhKCJsYW5nL3J1LnR4dCIpLAogICAgICAgICAgICBMYW5nOjpWaSA9PiBpbmNsdWRlX3N0ciEoImxhbmcvdmkudHh0IiksCiAgICAgICAgICAgIExhbmc6OlRyID0+IGluY2x1ZGVfc3RyISgibGFuZy90ci50eHQiKSwKICAgICAgICB9CiAgICB9CgogICAgZm4gZnJvbV91OCh2OiB1OCkgLT4gTGFuZyB7CiAgICAgICAgTGFuZzo6QUxMLmdldCh2IGFzIHVzaXplKS5jb3BpZWQoKS51bndyYXBfb3IoTGFuZzo6RW4pCiAgICB9Cn0KCi8vLyBUaGUgdmFsdWUgb2YgYGdlbmVyYWwubGFuZ3VhZ2VgIHRoYXQgZm9sbG93cyBXaW5kb3dzLgpwdWIgY29uc3QgU1lTVEVNOiAmc3RyID0gInN5c3RlbSI7CgovLy8gVGhlIGxhbmd1YWdlIHNob3duIG5vdy4gUmVhZCBmcm9tIGFueSB0aHJlYWQ6IGVycm9ycyBhbmQgdGlwcyBhcmUgbWFkZQovLy8gb24gd29ya2VyIHRocmVhZHMgdG9vLgpzdGF0aWMgQ1VSUkVOVDogQXRvbWljVTggPSBBdG9taWNVODo6bmV3KExhbmc6OkVuIGFzIHU4KTsKCnB1YiBmbiBjdXJyZW50KCkgLT4gTGFuZyB7CiAgICBMYW5nOjpmcm9tX3U4KENVUlJFTlQubG9hZChPcmRlcmluZzo6UmVsYXhlZCkpCn0KCi8vLyBTaG93cyBgbGFuZ2AgZnJvbSBub3cgb247IHdoZXRoZXIgaXQgaXMgYW5vdGhlciBvbmUgdGhhbiBiZWZvcmUuCnB1YiBmbiBzZXQobGFuZzogTGFuZykgLT4gYm9vbCB7CiAgICBDVVJSRU5ULnN3YXAobGFuZyBhcyB1OCwgT3JkZXJpbmc6OlJlbGF4ZWQpICE9IGxhbmcgYXMgdTgKfQoKLy8vIEZvbGxvd3MgYGdlbmVyYWwubGFuZ3VhZ2VgIChgc3lzdGVtYCwgYSBjb2RlLCBvciBhbnl0aGluZyBlbHNlLCB3aGljaAovLy8gbWVhbnMgYHN5c3RlbWApOyB3aGV0aGVyIHRoZSBsYW5ndWFnZSBjaGFuZ2VkLgpwdWIgZm4gYXBwbHkoc2V0dGluZzogJnN0cikgLT4gYm9vbCB7CiAgICBzZXQocmVzb2x2ZShzZXR0aW5nLCAmd2luZG93c19sYW5ndWFnZSgpKSkKfQoKLy8vIFRoZSBsYW5ndWFnZSAiU2FtZSBhcyBXaW5kb3dzIiBtZWFucyBvbiB0aGlzIFBDLgpwdWIgZm4gd2luZG93c19sYW5nKCkgLT4gTGFuZyB7CiAgICBmcm9tX2xvY2FsZSgmd2luZG93c19sYW5ndWFnZSgpKS51bndyYXBfb3IoTGFuZzo6RW4pCn0KCi8vLyBUaGUgbGFuZ3VhZ2UgZm9yIGBzZXR0aW5nYCwgd2l0aCBXaW5kb3dzIHNob3dpbmcgYHdpbmRvd3NgLgpwdWIgZm4gcmVzb2x2ZShzZXR0aW5nOiAmc3RyLCB3aW5kb3dzOiAmc3RyKSAtPiBMYW5nIHsKICAgIExhbmc6OmZyb21fY29kZShzZXR0aW5nKS51bndyYXBfb3JfZWxzZSh8fCBmcm9tX2xvY2FsZSh3aW5kb3dzKS51bndyYXBfb3IoTGFuZzo6RW4pKQp9CgovLy8gVGhlIGNsb3Nlc3QgbGFuZ3VhZ2Ugd2UgaGF2ZSBmb3IgYSBXaW5kb3dzIGxvY2FsZSBuYW1lICgicHQtUFQiLAovLy8gInpoLUhhbnMtQ04iLCAiZGUtQVQi4oCmKTsgbm9uZSB3aGVuIHdlIGRvbid0IGhhdmUgaXQuCnB1YiBmbiBmcm9tX2xvY2FsZShuYW1lOiAmc3RyKSAtPiBPcHRpb248TGFuZz4gewogICAgbGV0IGxvd2VyID0gbmFtZS50cmltKCkudG9fYXNjaWlfbG93ZXJjYXNlKCkucmVwbGFjZSgnXycsICItIik7CiAgICBsZXQgbXV0IHBhcnRzID0gbG93ZXIuc3BsaXQoJy0nKTsKICAgIGxldCBsYW5nID0gcGFydHMubmV4dCgpPzsKICAgIGxldCByZXN0OiBWZWM8JnN0cj4gPSBwYXJ0cy5jb2xsZWN0KCk7CiAgICBTb21lKG1hdGNoIGxhbmcgewogICAgICAgICJlbiIgPT4gTGFuZzo6RW4sCiAgICAgICAgInB0IiA9PiBMYW5nOjpQdEJyLAogICAgICAgIC8vIFRyYWRpdGlvbmFsIENoaW5lc2UgaXMgYW5vdGhlciBzY3JpcHQ6IEVuZ2xpc2ggcmF0aGVyIHRoYW4gdGhlIHdyb25nIG9uZS4KICAgICAgICAiemgiIGlmICFyZXN0LmNvbnRhaW5zKCYiaGFucyIpICYmIHJlc3QuaXRlcigpLmFueSh8cHwgbWF0Y2hlcyEoKnAsICJoYW50IiB8ICJ0dyIgfCAiaGsiIHwgIm1vIikpID0+IHJldHVybiBOb25lLAogICAgICAgICJ6aCIgPT4gTGFuZzo6WmhDbiwKICAgICAgICAiZXMiID0+IExhbmc6OkVzLAogICAgICAgICJmciIgPT4gTGFuZzo6RnIsCiAgICAgICAgImRlIiA9PiBMYW5nOjpEZSwKICAgICAgICAiaGkiID0+IExhbmc6OkhpLAogICAgICAgICJqYSIgPT4gTGFuZzo6SmEsCiAgICAgICAgImtvIiA9PiBMYW5nOjpLbywKICAgICAgICAicnUiID0+IExhbmc6OlJ1LAogICAgICAgICJ2aSIgPT4gTGFuZzo6VmksCiAgICAgICAgInRyIiA9PiBMYW5nOjpUciwKICAgICAgICBfID0+IHJldHVybiBOb25lLAogICAgfSkKfQoKLy8vIFRoZSBuYW1lIG9mIHRoZSBsYW5ndWFnZSBXaW5kb3dzIHNob3dzICgiZW4tVVMiKSwgb3Igb2YgdGhlIHVzZXIncwovLy8gcmVnaW9uYWwgZm9ybWF0IHdoZW4gdGhhdCBjYW4ndCBiZSBoYWQuCmZuIHdpbmRvd3NfbGFuZ3VhZ2UoKSAtPiBTdHJpbmcgewogICAgdXNlIHdpbmRvd3M6OldpbjMyOjpHbG9iYWxpemF0aW9uOjp7R2V0VXNlckRlZmF1bHRMb2NhbGVOYW1lLCBHZXRVc2VyRGVmYXVsdFVJTGFuZ3VhZ2UsIExDSURUb0xvY2FsZU5hbWV9OwogICAgbGV0IG11dCBidWYgPSBbMHUxNjsgODVdOwogICAgdW5zYWZlIHsKICAgICAgICBsZXQgbiA9IExDSURUb0xvY2FsZU5hbWUoR2V0VXNlckRlZmF1bHRVSUxhbmd1YWdlKCkgYXMgdTMyLCBTb21lKCZtdXQgYnVmKSwgMCk7CiAgICAgICAgaWYgbiA+IDEgewogICAgICAgICAgICByZXR1cm4gU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZidWZbLi5uIGFzIHVzaXplIC0gMV0pOwogICAgICAgIH0KICAgICAgICBsZXQgbiA9IEdldFVzZXJEZWZhdWx0TG9jYWxlTmFtZSgmbXV0IGJ1Zik7CiAgICAgICAgaWYgbiA+IDEgewogICAgICAgICAgICByZXR1cm4gU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZidWZbLi5uIGFzIHVzaXplIC0gMV0pOwogICAgICAgIH0KICAgIH0KICAgIFN0cmluZzo6bmV3KCkKfQoKLy8vIFRoZSBlbnRyaWVzIG9mIGEgbGFuZ3VhZ2UgZmlsZTogRW5nbGlzaCBrZXkgdG8gdHJhbnNsYXRpb24uIExpbmVzIHRoYXQKLy8vIGFyZW4ndCBga2V5PFRBQj50cmFuc2xhdGlvbmAgYXJlIGxlZnQgb3V0ICh0aGUgdGVzdHMgcG9pbnQgdGhlbSBvdXQpLgpwdWIgZm4gcGFyc2UodGV4dDogJnN0cikgLT4gSGFzaE1hcDwmc3RyLCAmc3RyPiB7CiAgICB0ZXh0LnN0cmlwX3ByZWZpeCgnXHV7RkVGRn0nKQogICAgICAgIC51bndyYXBfb3IodGV4dCkKICAgICAgICAubGluZXMoKQogICAgICAgIC5maWx0ZXJfbWFwKGVudHJ5KQogICAgICAgIC5jb2xsZWN0KCkKfQoKLy8vIE9uZSBsaW5lIG9mIGEgbGFuZ3VhZ2UgZmlsZSBhcyAoa2V5LCB0cmFuc2xhdGlvbikuCmZuIGVudHJ5KGxpbmU6ICZzdHIpIC0+IE9wdGlvbjwoJnN0ciwgJnN0cik+IHsKICAgIGxldCBsaW5lID0gbGluZS50cmltX2VuZF9tYXRjaGVzKCdccicpOwogICAgaWYgbGluZS5zdGFydHNfd2l0aCgnIycpIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIGxldCAoa2V5LCB0ZXh0KSA9IGxpbmUuc3BsaXRfb25jZSgnXHQnKT87CiAgICAoIWtleS5pc19lbXB0eSgpICYmICF0ZXh0LnRyaW0oKS5pc19lbXB0eSgpICYmICF0ZXh0LmNvbnRhaW5zKCdcdCcpKS50aGVuX3NvbWUoKGtleSwgdGV4dCkpCn0KCmZuIHRhYmxlKGxhbmc6IExhbmcpIC0+ICYnc3RhdGljIEhhc2hNYXA8JidzdGF0aWMgc3RyLCAmJ3N0YXRpYyBzdHI+IHsKICAgIHN0YXRpYyBUQUJMRVM6IFtPbmNlTG9jazxIYXNoTWFwPCYnc3RhdGljIHN0ciwgJidzdGF0aWMgc3RyPj47IDEyXSA9IFtjb25zdCB7IE9uY2VMb2NrOjpuZXcoKSB9OyAxMl07CiAgICBUQUJMRVNbbGFuZyBhcyB1c2l6ZV0uZ2V0X29yX2luaXQofHwgcGFyc2UobGFuZy5maWxlKCkpKQp9CgovLy8gYGtleWAgaW4gdGhlIGN1cnJlbnQgbGFuZ3VhZ2U7IGBrZXlgIGl0c2VsZiB3aGVuIHRoZXJlIGlzIG5vIHRyYW5zbGF0aW9uLgpwdWIgZm4gdHIoa2V5OiAmc3RyKSAtPiAmc3RyIHsKICAgIG1hdGNoIGN1cnJlbnQoKSB7CiAgICAgICAgTGFuZzo6RW4gPT4ga2V5LAogICAgICAgIGxhbmcgPT4gdGFibGUobGFuZykuZ2V0KGtleSkuY29waWVkKCkudW53cmFwX29yKGtleSksCiAgICB9Cn0KCi8vLyBga2V5YCBpbiB0aGUgY3VycmVudCBsYW5ndWFnZSB3aXRoIGl0cyBge31gIGZpbGxlZCBieSBgYXJnc2AsIGluIG9yZGVyLgpwdWIgZm4gdHJmKGtleTogJnN0ciwgYXJnczogJlsmZHluIERpc3BsYXldKSAtPiBTdHJpbmcgewogICAgbGV0IHdvcmRzOiBWZWM8U3RyaW5nPiA9IGFyZ3MuaXRlcigpLm1hcCh8YXwgYS50b19zdHJpbmcoKSkuY29sbGVjdCgpOwogICAgZmlsbCh0cihrZXkpLCAmd29yZHMpCn0KCi8vLyBgdGVtcGxhdGVgIHdpdGggZWFjaCBge31gIHJlcGxhY2VkIGJ5IHRoZSBuZXh0IG9mIGBhcmdzYCwgYW5kIGVhY2gKLy8vIGB7MH1gLCBgezF9YOKApiBieSB0aGF0IG9uZS4gT3RoZXIgYnJhY2VzIHN0YXkgYXMgdGhleSBhcmUuCnB1YiBmbiBmaWxsKHRlbXBsYXRlOiAmc3RyLCBhcmdzOiAmW1N0cmluZ10pIC0+IFN0cmluZyB7CiAgICBsZXQgbXV0IG91dCA9IFN0cmluZzo6d2l0aF9jYXBhY2l0eSh0ZW1wbGF0ZS5sZW4oKSArIGFyZ3MuaXRlcigpLm1hcChTdHJpbmc6Omxlbikuc3VtOjo8dXNpemU+KCkpOwogICAgbGV0IG11dCBuZXh0ID0gMDsKICAgIGxldCBtdXQgcmVzdCA9IHRlbXBsYXRlOwogICAgd2hpbGUgbGV0IFNvbWUob3BlbikgPSByZXN0LmZpbmQoJ3snKSB7CiAgICAgICAgb3V0LnB1c2hfc3RyKCZyZXN0Wy4ub3Blbl0pOwogICAgICAgIGxldCBhZnRlciA9ICZyZXN0W29wZW4gKyAxLi5dOwogICAgICAgIGxldCBjbG9zZSA9IGFmdGVyLmZpbmQoJ30nKS5maWx0ZXIofCZjfCBhZnRlclsuLmNdLmJ5dGVzKCkuYWxsKHxifCBiLmlzX2FzY2lpX2RpZ2l0KCkpKTsKICAgICAgICBtYXRjaCBjbG9zZSB7CiAgICAgICAgICAgIFNvbWUoYykgPT4gewogICAgICAgICAgICAgICAgbGV0IGluZGV4ID0gaWYgYyA9PSAwIHsKICAgICAgICAgICAgICAgICAgICBuZXh0ICs9IDE7CiAgICAgICAgICAgICAgICAgICAgbmV4dCAtIDEKICAgICAgICAgICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgICAgICAgICAgYWZ0ZXJbLi5jXS5wYXJzZSgpLnVud3JhcF9vcih1c2l6ZTo6TUFYKQogICAgICAgICAgICAgICAgfTsKICAgICAgICAgICAgICAgIG1hdGNoIGFyZ3MuZ2V0KGluZGV4KSB7CiAgICAgICAgICAgICAgICAgICAgU29tZShhKSA9PiBvdXQucHVzaF9zdHIoYSksCiAgICAgICAgICAgICAgICAgICAgTm9uZSA9PiBvdXQucHVzaF9zdHIoJnJlc3Rbb3Blbi4ub3BlbiArIGMgKyAyXSksCiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICByZXN0ID0gJmFmdGVyW2MgKyAxLi5dOwogICAgICAgICAgICB9CiAgICAgICAgICAgIE5vbmUgPT4gewogICAgICAgICAgICAgICAgb3V0LnB1c2goJ3snKTsKICAgICAgICAgICAgICAgIHJlc3QgPSBhZnRlcjsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KICAgIG91dC5wdXNoX3N0cihyZXN0KTsKICAgIG91dAp9CgovLy8gSG93IG1hbnkgdmFsdWVzIGB0ZXh0YCB0YWtlczogaXRzIGB7fWAsIGB7MH1gLCBgezF9YOKApgpwdWIgZm4gcGxhY2Vob2xkZXJzKHRleHQ6ICZzdHIpIC0+IHVzaXplIHsKICAgIGxldCBtdXQgbiA9IDA7CiAgICBsZXQgbXV0IHJlc3QgPSB0ZXh0OwogICAgd2hpbGUgbGV0IFNvbWUob3BlbikgPSByZXN0LmZpbmQoJ3snKSB7CiAgICAgICAgbGV0IGFmdGVyID0gJnJlc3Rbb3BlbiArIDEuLl07CiAgICAgICAgbWF0Y2ggYWZ0ZXIuZmluZCgnfScpIHsKICAgICAgICAgICAgU29tZShjKSBpZiBhZnRlclsuLmNdLmJ5dGVzKCkuYWxsKHxifCBiLmlzX2FzY2lpX2RpZ2l0KCkpID0+IHsKICAgICAgICAgICAgICAgIG4gKz0gMTsKICAgICAgICAgICAgICAgIHJlc3QgPSAmYWZ0ZXJbYyArIDEuLl07CiAgICAgICAgICAgIH0KICAgICAgICAgICAgXyA9PiByZXN0ID0gYWZ0ZXIsCiAgICAgICAgfQogICAgfQogICAgbgp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiB3aW5kb3dzX2xhbmd1YWdlc19tYXBfdG9fdGhlX2Nsb3Nlc3Rfd2VfaGF2ZSgpIHsKICAgICAgICBhc3NlcnRfZXEhKGZyb21fbG9jYWxlKCJlbi1VUyIpLCBTb21lKExhbmc6OkVuKSk7CiAgICAgICAgYXNzZXJ0X2VxIShmcm9tX2xvY2FsZSgiZW4tR0IiKSwgU29tZShMYW5nOjpFbikpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9sb2NhbGUoInB0LVBUIiksIFNvbWUoTGFuZzo6UHRCcikpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9sb2NhbGUoInB0LUJSIiksIFNvbWUoTGFuZzo6UHRCcikpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9sb2NhbGUoInpoLUNOIiksIFNvbWUoTGFuZzo6WmhDbikpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9sb2NhbGUoInpoLVNHIiksIFNvbWUoTGFuZzo6WmhDbikpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9sb2NhbGUoInpoLUhhbnMtSEsiKSwgU29tZShMYW5nOjpaaENuKSk7CiAgICAgICAgYXNzZXJ0X2VxIShmcm9tX2xvY2FsZSgiemgtVFciKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShmcm9tX2xvY2FsZSgiemgtSGFudC1UVyIpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGZyb21fbG9jYWxlKCJ6aC1ISyIpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGZyb21fbG9jYWxlKCJlcy1NWCIpLCBTb21lKExhbmc6OkVzKSk7CiAgICAgICAgYXNzZXJ0X2VxIShmcm9tX2xvY2FsZSgiZnItQ0EiKSwgU29tZShMYW5nOjpGcikpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9sb2NhbGUoImRlLUFUIiksIFNvbWUoTGFuZzo6RGUpKTsKICAgICAgICBhc3NlcnRfZXEhKGZyb21fbG9jYWxlKCJoaS1JTiIpLCBTb21lKExhbmc6OkhpKSk7CiAgICAgICAgYXNzZXJ0X2VxIShmcm9tX2xvY2FsZSgiamEtSlAiKSwgU29tZShMYW5nOjpKYSkpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9sb2NhbGUoImtvLUtSIiksIFNvbWUoTGFuZzo6S28pKTsKICAgICAgICBhc3NlcnRfZXEhKGZyb21fbG9jYWxlKCJydS1SVSIpLCBTb21lKExhbmc6OlJ1KSk7CiAgICAgICAgYXNzZXJ0X2VxIShmcm9tX2xvY2FsZSgicnVfVUEiKSwgU29tZShMYW5nOjpSdSkpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9sb2NhbGUoInZpLVZOIiksIFNvbWUoTGFuZzo6VmkpKTsKICAgICAgICBhc3NlcnRfZXEhKGZyb21fbG9jYWxlKCJ2aSIpLCBTb21lKExhbmc6OlZpKSk7CiAgICAgICAgYXNzZXJ0X2VxIShmcm9tX2xvY2FsZSgidHItVFIiKSwgU29tZShMYW5nOjpUcikpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9sb2NhbGUoIm5sLU5MIiksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9sb2NhbGUoIiIpLCBOb25lKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfc2V0dGluZ19waWNrc19hX2xhbmd1YWdlX29yX2ZvbGxvd3Nfd2luZG93cygpIHsKICAgICAgICBhc3NlcnRfZXEhKHJlc29sdmUoInN5c3RlbSIsICJqYS1KUCIpLCBMYW5nOjpKYSk7CiAgICAgICAgYXNzZXJ0X2VxIShyZXNvbHZlKCJzeXN0ZW0iLCAibmwtTkwiKSwgTGFuZzo6RW4pOwogICAgICAgIGFzc2VydF9lcSEocmVzb2x2ZSgic3lzdGVtIiwgInpoLVRXIiksIExhbmc6OkVuKTsKICAgICAgICBhc3NlcnRfZXEhKHJlc29sdmUoImRlIiwgImphLUpQIiksIExhbmc6OkRlKTsKICAgICAgICBhc3NlcnRfZXEhKHJlc29sdmUoInB0LUJSIiwgImVuLVVTIiksIExhbmc6OlB0QnIpOwogICAgICAgIGFzc2VydF9lcSEocmVzb2x2ZSgicHQtYnIiLCAiZW4tVVMiKSwgTGFuZzo6UHRCcik7CiAgICAgICAgYXNzZXJ0X2VxIShyZXNvbHZlKCJrbGluZ29uIiwgImtvLUtSIiksIExhbmc6OktvKTsKICAgICAgICBhc3NlcnRfZXEhKHJlc29sdmUoInN5c3RlbSIsICJ2aS1WTiIpLCBMYW5nOjpWaSk7CiAgICAgICAgYXNzZXJ0X2VxIShyZXNvbHZlKCJ2aSIsICJlbi1VUyIpLCBMYW5nOjpWaSk7CiAgICAgICAgYXNzZXJ0X2VxIShyZXNvbHZlKCJzeXN0ZW0iLCAidHItVFIiKSwgTGFuZzo6VHIpOwogICAgICAgIGFzc2VydF9lcSEocmVzb2x2ZSgiIiwgImZyLUZSIiksIExhbmc6OkZyKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjb2Rlc19yb3VuZF90cmlwX2FuZF9lYWNoX2xhbmd1YWdlX2hhc19pdHNfZmlsZSgpIHsKICAgICAgICBmb3IgbCBpbiBMYW5nOjpBTEwgewogICAgICAgICAgICBhc3NlcnRfZXEhKExhbmc6OmZyb21fY29kZShsLmNvZGUoKSksIFNvbWUobCkpOwogICAgICAgICAgICBhc3NlcnRfZXEhKExhbmc6OmZyb21fdTgobCBhcyB1OCksIGwpOwogICAgICAgICAgICBhc3NlcnQhKCFsLm5hdGl2ZV9uYW1lKCkuaXNfZW1wdHkoKSAmJiAhbC5sb2NhbGUoKS5pc19lbXB0eSgpKTsKICAgICAgICB9CiAgICAgICAgYXNzZXJ0X2VxIShMYW5nOjpmcm9tX2NvZGUoInN5c3RlbSIpLCBOb25lKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX2ZpbGVfaXNfbGluZXNfb2Zfa2V5X3RhYl90cmFuc2xhdGlvbigpIHsKICAgICAgICBsZXQgdCA9IHBhcnNlKCJcdXtGRUZGfSMgY29tbWVudFxyXG5XaS1GaVx0V0xBTlxyXG5cbk5vIHRhYiBoZXJlXG5Wb2x1bWUge30lXHRMYXV0c3TDpHJrZSB7fSAlXG4jT2ZmXHRBdXNcbkVtcHR5XHQgXG5Ud29cdHRhYnNcdGhlcmVcblx0Tm8ga2V5XG4iKTsKICAgICAgICBhc3NlcnRfZXEhKHQubGVuKCksIDIsICJ7dDo/fSIpOwogICAgICAgIGFzc2VydF9lcSEodC5nZXQoIldpLUZpIiksIFNvbWUoJiJXTEFOIikpOwogICAgICAgIGFzc2VydF9lcSEodC5nZXQoIlZvbHVtZSB7fSUiKSwgU29tZSgmIkxhdXRzdMOkcmtlIHt9ICUiKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdmFsdWVzX2ZpbGxfdGhlX3BsYWNlaG9sZGVyc19pbl9vcmRlcl9vcl9ieV9udW1iZXIoKSB7CiAgICAgICAgbGV0IGFyZ3MgPSBbIjMiLnRvX3N0cmluZygpLCAiTXVzaWMiLnRvX3N0cmluZygpXTsKICAgICAgICBhc3NlcnRfZXEhKGZpbGwoInt9IG9mIHt9IiwgJmFyZ3MpLCAiMyBvZiBNdXNpYyIpOwogICAgICAgIGFzc2VydF9lcSEoZmlsbCgiezF9OiB7MH0iLCAmYXJncyksICJNdXNpYzogMyIpOwogICAgICAgIGFzc2VydF9lcSEoZmlsbCgiVm9sdW1lIHt9JSIsICZhcmdzWy4uMV0pLCAiVm9sdW1lIDMlIik7CiAgICAgICAgYXNzZXJ0X2VxIShmaWxsKCJubyB2YWx1ZXMiLCAmYXJncyksICJubyB2YWx1ZXMiKTsKICAgICAgICAvLyBNaXNzaW5nIHZhbHVlcyBhbmQgb3RoZXIgYnJhY2VzIHN0YXkgYXMgd3JpdHRlbi4KICAgICAgICBhc3NlcnRfZXEhKGZpbGwoInt9IHt9IHt9IiwgJmFyZ3MpLCAiMyBNdXNpYyB7fSIpOwogICAgICAgIGFzc2VydF9lcSEoZmlsbCgie3h9IHsiLCAmYXJncyksICJ7eH0geyIpOwogICAgICAgIGFzc2VydF9lcSEoZmlsbCgiezV9IiwgJmFyZ3MpLCAiezV9Iik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gcGxhY2Vob2xkZXJzX2FyZV9jb3VudGVkKCkgewogICAgICAgIGFzc2VydF9lcSEocGxhY2Vob2xkZXJzKCJWb2x1bWUge30lIiksIDEpOwogICAgICAgIGFzc2VydF9lcSEocGxhY2Vob2xkZXJzKCJ7MX0gezB9IiksIDIpOwogICAgICAgIGFzc2VydF9lcSEocGxhY2Vob2xkZXJzKCJ7eH0geyIpLCAwKTsKICAgICAgICBhc3NlcnRfZXEhKHBsYWNlaG9sZGVycygibm9uZSIpLCAwKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBlbmdsaXNoX2lzX3RoZV9rZXlfaXRzZWxmKCkgewogICAgICAgIC8vIFRoZSB0ZXN0cyBydW4gaW4gRW5nbGlzaDsgdGhlIGdsb2JhbCBpcyBuZXZlciBzZXQgdG8gYW5vdGhlciBoZXJlLgogICAgICAgIGFzc2VydF9lcSEoY3VycmVudCgpLCBMYW5nOjpFbik7CiAgICAgICAgYXNzZXJ0X2VxISh0cigiV2ktRmkiKSwgIldpLUZpIik7CiAgICAgICAgYXNzZXJ0X2VxISh0cmYoIlZvbHVtZSB7fSUiLCAmWyY0MF0pLCAiVm9sdW1lIDQwJSIpOwogICAgfQp9Cg==
+//! Languages: the words PixelPerch shows, in the language chosen in Settings
+//! (`general.language`), or Windows' own when it is "system".
+//!
+//! # Marking a string
+//!
+//! The English text is the key. Every word the user sees goes through one
+//! of these, always with a string literal, so the test in `keys` can find
+//! it by reading the source:
+//!
+//! - `tr("Wi-Fi")` gives the text in the current language (`&'static str`
+//!   for a literal). Use it where the text is drawn or made.
+//! - `trf("Volume {}%", &[&pct])` fills each `{}` with the next value, in
+//!   order. A translation may move the `{}` within its sentence, or write
+//!   `{0}`, `{1}` to put them in another order.
+//! - `k!("Thin line")` only marks a key and gives the literal back. Use it
+//!   in tables, consts and statics, where a function can't be called; the
+//!   code that draws the text translates it with `tr(value)`.
+//!
+//! Keys have no tab, no line break and no space at either end: a line of a
+//! language file holds one. Text from Windows, apps, files and devices, the
+//! product name, config keys and log messages are not translated.
+//!
+//! # Files
+//!
+//! `src/i18n/lang/<code>.txt`, UTF-8, one entry per line:
+//! `English text<TAB>Translated text`. Lines starting with `#` are comments.
+//! `keys.txt` lists every key, sorted; `NP_WRITE_KEYS=1 cargo test keys`
+//! writes it again after strings change in the code.
+
+#[cfg(test)]
+mod keys;
+
+use std::collections::HashMap;
+use std::fmt::Display;
+use std::sync::OnceLock;
+use std::sync::atomic::{AtomicU8, Ordering};
+
+/// Marks `$s` as a key to translate later with `tr`; gives it back as it is.
+macro_rules! k {
+    ($s:literal) => {
+        $s
+    };
+}
+
+/// A language PixelPerch can show.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Hash)]
+#[repr(u8)]
+pub enum Lang {
+    En,
+    PtBr,
+    ZhCn,
+    Es,
+    Fr,
+    De,
+    Hi,
+    Ja,
+    Ko,
+    Ru,
+    Vi,
+    Tr,
+}
+
+impl Lang {
+    pub const ALL: [Lang; 12] = [Lang::En, Lang::PtBr, Lang::ZhCn, Lang::Es, Lang::Fr, Lang::De, Lang::Hi, Lang::Ja, Lang::Ko, Lang::Ru, Lang::Vi, Lang::Tr];
+
+    /// Its value for `general.language`.
+    pub fn code(self) -> &'static str {
+        match self {
+            Lang::En => "en",
+            Lang::PtBr => "pt-BR",
+            Lang::ZhCn => "zh-CN",
+            Lang::Es => "es",
+            Lang::Fr => "fr",
+            Lang::De => "de",
+            Lang::Hi => "hi",
+            Lang::Ja => "ja",
+            Lang::Ko => "ko",
+            Lang::Ru => "ru",
+            Lang::Vi => "vi",
+            Lang::Tr => "tr",
+        }
+    }
+
+    /// Its name in its own language (never translated).
+    pub fn native_name(self) -> &'static str {
+        match self {
+            Lang::En => "English",
+            Lang::PtBr => "Português (Brasil)",
+            Lang::ZhCn => "简体中文",
+            Lang::Es => "Español",
+            Lang::Fr => "Français",
+            Lang::De => "Deutsch",
+            Lang::Hi => "हिन्दी",
+            Lang::Ja => "日本語",
+            Lang::Ko => "한국어",
+            Lang::Ru => "Русский",
+            Lang::Vi => "Tiếng Việt",
+            Lang::Tr => "Türkçe",
+        }
+    }
+
+    /// The locale DirectWrite is told, so it picks the right glyph forms
+    /// (Chinese, Japanese and Korean share characters) and shapes Devanagari.
+    pub fn locale(self) -> &'static str {
+        match self {
+            Lang::En => "en-us",
+            Lang::PtBr => "pt-BR",
+            Lang::ZhCn => "zh-CN",
+            Lang::Es => "es-ES",
+            Lang::Fr => "fr-FR",
+            Lang::De => "de-DE",
+            Lang::Hi => "hi-IN",
+            Lang::Ja => "ja-JP",
+            Lang::Ko => "ko-KR",
+            Lang::Ru => "ru-RU",
+            Lang::Vi => "vi-VN",
+            Lang::Tr => "tr-TR",
+        }
+    }
+
+    pub fn from_code(code: &str) -> Option<Lang> {
+        Lang::ALL.into_iter().find(|l| l.code().eq_ignore_ascii_case(code))
+    }
+
+    /// The translations file, as built into the program.
+    fn file(self) -> &'static str {
+        match self {
+            Lang::En => "",
+            Lang::PtBr => include_str!("lang/pt-BR.txt"),
+            Lang::ZhCn => include_str!("lang/zh-CN.txt"),
+            Lang::Es => include_str!("lang/es.txt"),
+            Lang::Fr => include_str!("lang/fr.txt"),
+            Lang::De => include_str!("lang/de.txt"),
+            Lang::Hi => include_str!("lang/hi.txt"),
+            Lang::Ja => include_str!("lang/ja.txt"),
+            Lang::Ko => include_str!("lang/ko.txt"),
+            Lang::Ru => include_str!("lang/ru.txt"),
+            Lang::Vi => include_str!("lang/vi.txt"),
+            Lang::Tr => include_str!("lang/tr.txt"),
+        }
+    }
+
+    fn from_u8(v: u8) -> Lang {
+        Lang::ALL.get(v as usize).copied().unwrap_or(Lang::En)
+    }
+}
+
+/// The value of `general.language` that follows Windows.
+pub const SYSTEM: &str = "system";
+
+/// The language shown now. Read from any thread: errors and tips are made
+/// on worker threads too.
+static CURRENT: AtomicU8 = AtomicU8::new(Lang::En as u8);
+
+pub fn current() -> Lang {
+    Lang::from_u8(CURRENT.load(Ordering::Relaxed))
+}
+
+/// Shows `lang` from now on; whether it is another one than before.
+pub fn set(lang: Lang) -> bool {
+    CURRENT.swap(lang as u8, Ordering::Relaxed) != lang as u8
+}
+
+/// Follows `general.language` (`system`, a code, or anything else, which
+/// means `system`); whether the language changed.
+pub fn apply(setting: &str) -> bool {
+    set(resolve(setting, &windows_language()))
+}
+
+/// The language "Same as Windows" means on this PC.
+pub fn windows_lang() -> Lang {
+    from_locale(&windows_language()).unwrap_or(Lang::En)
+}
+
+/// The language for `setting`, with Windows showing `windows`.
+pub fn resolve(setting: &str, windows: &str) -> Lang {
+    Lang::from_code(setting).unwrap_or_else(|| from_locale(windows).unwrap_or(Lang::En))
+}
+
+/// The closest language we have for a Windows locale name ("pt-PT",
+/// "zh-Hans-CN", "de-AT"…); none when we don't have it.
+pub fn from_locale(name: &str) -> Option<Lang> {
+    let lower = name.trim().to_ascii_lowercase().replace('_', "-");
+    let mut parts = lower.split('-');
+    let lang = parts.next()?;
+    let rest: Vec<&str> = parts.collect();
+    Some(match lang {
+        "en" => Lang::En,
+        "pt" => Lang::PtBr,
+        // Traditional Chinese is another script: English rather than the wrong one.
+        "zh" if !rest.contains(&"hans") && rest.iter().any(|p| matches!(*p, "hant" | "tw" | "hk" | "mo")) => return None,
+        "zh" => Lang::ZhCn,
+        "es" => Lang::Es,
+        "fr" => Lang::Fr,
+        "de" => Lang::De,
+        "hi" => Lang::Hi,
+        "ja" => Lang::Ja,
+        "ko" => Lang::Ko,
+        "ru" => Lang::Ru,
+        "vi" => Lang::Vi,
+        "tr" => Lang::Tr,
+        _ => return None,
+    })
+}
+
+/// The name of the language Windows shows ("en-US"), or of the user's
+/// regional format when that can't be had.
+fn windows_language() -> String {
+    use windows::Win32::Globalization::{GetUserDefaultLocaleName, GetUserDefaultUILanguage, LCIDToLocaleName};
+    let mut buf = [0u16; 85];
+    unsafe {
+        let n = LCIDToLocaleName(GetUserDefaultUILanguage() as u32, Some(&mut buf), 0);
+        if n > 1 {
+            return String::from_utf16_lossy(&buf[..n as usize - 1]);
+        }
+        let n = GetUserDefaultLocaleName(&mut buf);
+        if n > 1 {
+            return String::from_utf16_lossy(&buf[..n as usize - 1]);
+        }
+    }
+    String::new()
+}
+
+/// The entries of a language file: English key to translation. Lines that
+/// aren't `key<TAB>translation` are left out (the tests point them out).
+pub fn parse(text: &str) -> HashMap<&str, &str> {
+    text.strip_prefix('\u{FEFF}')
+        .unwrap_or(text)
+        .lines()
+        .filter_map(entry)
+        .collect()
+}
+
+/// One line of a language file as (key, translation).
+fn entry(line: &str) -> Option<(&str, &str)> {
+    let line = line.trim_end_matches('\r');
+    if line.starts_with('#') {
+        return None;
+    }
+    let (key, text) = line.split_once('\t')?;
+    (!key.is_empty() && !text.trim().is_empty() && !text.contains('\t')).then_some((key, text))
+}
+
+fn table(lang: Lang) -> &'static HashMap<&'static str, &'static str> {
+    static TABLES: [OnceLock<HashMap<&'static str, &'static str>>; 12] = [const { OnceLock::new() }; 12];
+    TABLES[lang as usize].get_or_init(|| parse(lang.file()))
+}
+
+/// `key` in the current language; `key` itself when there is no translation.
+pub fn tr(key: &str) -> &str {
+    match current() {
+        Lang::En => key,
+        lang => table(lang).get(key).copied().unwrap_or(key),
+    }
+}
+
+/// `key` in the current language with its `{}` filled by `args`, in order.
+pub fn trf(key: &str, args: &[&dyn Display]) -> String {
+    let words: Vec<String> = args.iter().map(|a| a.to_string()).collect();
+    fill(tr(key), &words)
+}
+
+/// `template` with each `{}` replaced by the next of `args`, and each
+/// `{0}`, `{1}`… by that one. Other braces stay as they are.
+pub fn fill(template: &str, args: &[String]) -> String {
+    let mut out = String::with_capacity(template.len() + args.iter().map(String::len).sum::<usize>());
+    let mut next = 0;
+    let mut rest = template;
+    while let Some(open) = rest.find('{') {
+        out.push_str(&rest[..open]);
+        let after = &rest[open + 1..];
+        let close = after.find('}').filter(|&c| after[..c].bytes().all(|b| b.is_ascii_digit()));
+        match close {
+            Some(c) => {
+                let index = if c == 0 {
+                    next += 1;
+                    next - 1
+                } else {
+                    after[..c].parse().unwrap_or(usize::MAX)
+                };
+                match args.get(index) {
+                    Some(a) => out.push_str(a),
+                    None => out.push_str(&rest[open..open + c + 2]),
+                }
+                rest = &after[c + 1..];
+            }
+            None => {
+                out.push('{');
+                rest = after;
+            }
+        }
+    }
+    out.push_str(rest);
+    out
+}
+
+/// How many values `text` takes: its `{}`, `{0}`, `{1}`…
+pub fn placeholders(text: &str) -> usize {
+    let mut n = 0;
+    let mut rest = text;
+    while let Some(open) = rest.find('{') {
+        let after = &rest[open + 1..];
+        match after.find('}') {
+            Some(c) if after[..c].bytes().all(|b| b.is_ascii_digit()) => {
+                n += 1;
+                rest = &after[c + 1..];
+            }
+            _ => rest = after,
+        }
+    }
+    n
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn windows_languages_map_to_the_closest_we_have() {
+        assert_eq!(from_locale("en-US"), Some(Lang::En));
+        assert_eq!(from_locale("en-GB"), Some(Lang::En));
+        assert_eq!(from_locale("pt-PT"), Some(Lang::PtBr));
+        assert_eq!(from_locale("pt-BR"), Some(Lang::PtBr));
+        assert_eq!(from_locale("zh-CN"), Some(Lang::ZhCn));
+        assert_eq!(from_locale("zh-SG"), Some(Lang::ZhCn));
+        assert_eq!(from_locale("zh-Hans-HK"), Some(Lang::ZhCn));
+        assert_eq!(from_locale("zh-TW"), None);
+        assert_eq!(from_locale("zh-Hant-TW"), None);
+        assert_eq!(from_locale("zh-HK"), None);
+        assert_eq!(from_locale("es-MX"), Some(Lang::Es));
+        assert_eq!(from_locale("fr-CA"), Some(Lang::Fr));
+        assert_eq!(from_locale("de-AT"), Some(Lang::De));
+        assert_eq!(from_locale("hi-IN"), Some(Lang::Hi));
+        assert_eq!(from_locale("ja-JP"), Some(Lang::Ja));
+        assert_eq!(from_locale("ko-KR"), Some(Lang::Ko));
+        assert_eq!(from_locale("ru-RU"), Some(Lang::Ru));
+        assert_eq!(from_locale("ru_UA"), Some(Lang::Ru));
+        assert_eq!(from_locale("vi-VN"), Some(Lang::Vi));
+        assert_eq!(from_locale("vi"), Some(Lang::Vi));
+        assert_eq!(from_locale("tr-TR"), Some(Lang::Tr));
+        assert_eq!(from_locale("nl-NL"), None);
+        assert_eq!(from_locale(""), None);
+    }
+
+    #[test]
+    fn the_setting_picks_a_language_or_follows_windows() {
+        assert_eq!(resolve("system", "ja-JP"), Lang::Ja);
+        assert_eq!(resolve("system", "nl-NL"), Lang::En);
+        assert_eq!(resolve("system", "zh-TW"), Lang::En);
+        assert_eq!(resolve("de", "ja-JP"), Lang::De);
+        assert_eq!(resolve("pt-BR", "en-US"), Lang::PtBr);
+        assert_eq!(resolve("pt-br", "en-US"), Lang::PtBr);
+        assert_eq!(resolve("klingon", "ko-KR"), Lang::Ko);
+        assert_eq!(resolve("system", "vi-VN"), Lang::Vi);
+        assert_eq!(resolve("vi", "en-US"), Lang::Vi);
+        assert_eq!(resolve("system", "tr-TR"), Lang::Tr);
+        assert_eq!(resolve("", "fr-FR"), Lang::Fr);
+    }
+
+    #[test]
+    fn codes_round_trip_and_each_language_has_its_file() {
+        for l in Lang::ALL {
+            assert_eq!(Lang::from_code(l.code()), Some(l));
+            assert_eq!(Lang::from_u8(l as u8), l);
+            assert!(!l.native_name().is_empty() && !l.locale().is_empty());
+        }
+        assert_eq!(Lang::from_code("system"), None);
+    }
+
+    #[test]
+    fn a_file_is_lines_of_key_tab_translation() {
+        let t = parse("\u{FEFF}# comment\r\nWi-Fi\tWLAN\r\n\nNo tab here\nVolume {}%\tLautstärke {} %\n#Off\tAus\nEmpty\t \nTwo\ttabs\there\n\tNo key\n");
+        assert_eq!(t.len(), 2, "{t:?}");
+        assert_eq!(t.get("Wi-Fi"), Some(&"WLAN"));
+        assert_eq!(t.get("Volume {}%"), Some(&"Lautstärke {} %"));
+    }
+
+    #[test]
+    fn values_fill_the_placeholders_in_order_or_by_number() {
+        let args = ["3".to_string(), "Music".to_string()];
+        assert_eq!(fill("{} of {}", &args), "3 of Music");
+        assert_eq!(fill("{1}: {0}", &args), "Music: 3");
+        assert_eq!(fill("Volume {}%", &args[..1]), "Volume 3%");
+        assert_eq!(fill("no values", &args), "no values");
+        // Missing values and other braces stay as written.
+        assert_eq!(fill("{} {} {}", &args), "3 Music {}");
+        assert_eq!(fill("{x} {", &args), "{x} {");
+        assert_eq!(fill("{5}", &args), "{5}");
+    }
+
+    #[test]
+    fn placeholders_are_counted() {
+        assert_eq!(placeholders("Volume {}%"), 1);
+        assert_eq!(placeholders("{1} {0}"), 2);
+        assert_eq!(placeholders("{x} {"), 0);
+        assert_eq!(placeholders("none"), 0);
+    }
+
+    #[test]
+    fn english_is_the_key_itself() {
+        // The tests run in English; the global is never set to another here.
+        assert_eq!(current(), Lang::En);
+        assert_eq!(tr("Wi-Fi"), "Wi-Fi");
+        assert_eq!(trf("Volume {}%", &[&40]), "Volume 40%");
+    }
+}

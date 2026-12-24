@@ -1,1 +1,495 @@
-Ly8hIFJlYWRzIGEgY2FsZW5kYXIgZmlsZSAoaUNhbGVuZGFyLCBSRkMgNTU0NSkgYXMgc2VydmVkIGJ5IEdvb2dsZSBDYWxlbmRhciwNCi8vISBPdXRsb29rIG9yIFRvZG9pc3Q6IGl0cyBldmVudHMgYmV0d2VlbiB0d28gdGltZXMsIHJlcGVhdGluZyBvbmVzIGxhaWQgb3V0DQovLyEgYnkgYHJlcGVhdGAuIFRpbWVzIGNvbWUgb3V0IGluIGxvY2FsIG1pbnV0ZXMgc2luY2UgMTk3MCwgYXMNCi8vISByZW1pbmRlcnMgY291bnQgdGhlbSAoc2VlIGByZW1pbmQ6Om5vd2ApLg0KDQp1c2Ugc3RkOjpjb2xsZWN0aW9uczo6SGFzaFNldDsNCg0KdXNlIGNocm9ubzo6e0RhdGVUaW1lLCBEYXRlbGlrZSwgTmFpdmVEYXRlLCBOYWl2ZURhdGVUaW1lLCBUaW1lWm9uZSwgVXRjfTsNCg0KdXNlIHN1cGVyOjpyZXBlYXQ6OlJ1bGU7DQp1c2Ugc3VwZXI6OnpvbmU6Ok5hbWVkOw0KDQovLy8gVGhlIG1vc3QgdGltZXMgb25lIHJlcGVhdGluZyBldmVudCBpcyBsYWlkIG91dC4NCmNvbnN0IE1PU1RfVElNRVM6IHVzaXplID0gMTAwMDsNCi8vLyBUaGUgbW9zdCBldmVudHMgcmVhZCBmcm9tIG9uZSBmaWxlLCBhbmQga2VwdCBmcm9tIGl0Lg0KY29uc3QgTU9TVF9FVkVOVFM6IHVzaXplID0gMjBfMDAwOw0KLy8vIFRoZSBsb25nZXN0IGEgdGl0bGUgaXMga2VwdC4NCmNvbnN0IFRJVExFX01PU1Q6IHVzaXplID0gMjAwOw0KLy8vIFllYXJzIG91dHNpZGUgdGhlc2UgYXJlIHRha2VuIGZvciAibmV2ZXIiIG9yIGEgbWlzdGFrZSwgYW5kIGxlZnQgb3V0Lg0KY29uc3QgWUVBUlM6IHN0ZDo6b3BzOjpSYW5nZUluY2x1c2l2ZTxpMzI+ID0gMTkwMC4uPTIyMDA7DQovLy8gVGhlIGxvbmdlc3QgYW4gZXZlbnQgaXMgdGFrZW4gdG8gbGFzdCAobWludXRlcyk6IGEgeWVhci4NCmNvbnN0IExPTkdFU1Q6IGk2NCA9IDM2NiAqIERBWV9NSU47DQpjb25zdCBEQVlfTUlOOiBpNjQgPSAyNCAqIDYwOw0KLy8vIFRoZSB0aXRsZSBvZiBhbiBldmVudCB0aGF0IGhhcyBub25lIChhICJidXN5IiBibG9jaykuDQpjb25zdCBOQU1FTEVTUzogJnN0ciA9IGshKCJCdXN5Iik7DQoNCi8vLyBPbmUgZXZlbnQsIG9yIG9uZSB0aW1lIG9mIGEgcmVwZWF0aW5nIG9uZS4NCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0NCnB1YiBzdHJ1Y3QgRXZlbnQgew0KICAgIHB1YiB0aXRsZTogU3RyaW5nLA0KICAgIC8vLyBMb2NhbCBtaW51dGVzIHNpbmNlIDE5NzAuDQogICAgcHViIHN0YXJ0OiBpNjQsDQogICAgcHViIGVuZDogaTY0LA0KICAgIC8vLyBBbGwgZGF5IGxvbmc6IGBzdGFydGAgaXMgdGhlIGRheSdzIG1pZG5pZ2h0Lg0KICAgIHB1YiBhbGxfZGF5OiBib29sLA0KfQ0KDQovLy8gVGhlIGV2ZW50cyBvZiBgdGV4dGAgdGhhdCB0b3VjaCBgZnJvbS4udG9gIChsb2NhbCBtaW51dGVzKSwgZmlyc3Qgb25lcw0KLy8vIGZpcnN0OyBgTm9uZWAgd2hlbiBpdCBpcyBubyBjYWxlbmRhciBhdCBhbGwgKGEgd2ViIHBhZ2UsIHNheSkuDQovLy8gYGxvY2FsYCB0dXJucyBhbiBpbnN0YW50IGludG8gbG9jYWwgdGltZS4NCnB1YiBmbiByZWFkKHRleHQ6ICZzdHIsIGZyb206IGk2NCwgdG86IGk2NCwgbG9jYWw6ICZkeW4gRm4oRGF0ZVRpbWU8VXRjPikgLT4gTmFpdmVEYXRlVGltZSkgLT4gT3B0aW9uPFZlYzxFdmVudD4+IHsNCiAgICBsZXQgbGluZXMgPSB1bmZvbGQodGV4dCk7DQogICAgaWYgIWxpbmVzLml0ZXIoKS5hbnkofGx8IGwudHJpbV9zdGFydF9tYXRjaGVzKCdcdXtmZWZmfScpLmVxX2lnbm9yZV9hc2NpaV9jYXNlKCJCRUdJTjpWQ0FMRU5EQVIiKSkgew0KICAgICAgICByZXR1cm4gTm9uZTsNCiAgICB9DQogICAgbGV0IHJhd3MgPSByYXdfZXZlbnRzKCZsaW5lcyk7DQogICAgLy8gVGltZXMgb2YgcmVwZWF0aW5nIGV2ZW50cyBtb3ZlZCBlbHNld2hlcmUsIGJ5IGV2ZW50Lg0KICAgIGxldCBtb3ZlZDogSGFzaFNldDwoU3RyaW5nLCBpNjQpPiA9DQogICAgICAgIHJhd3MuaXRlcigpLmZpbHRlcih8cnwgIXIudWlkLmlzX2VtcHR5KCkpLmZpbHRlcl9tYXAofHJ8IFNvbWUoKHIudWlkLmNsb25lKCksIHIucmVjdXJyZW5jZV9pZD8ubG9jYWwobG9jYWwpPykpKS5jb2xsZWN0KCk7DQogICAgbGV0IG11dCBvdXQ6IFZlYzxFdmVudD4gPSByYXdzDQogICAgICAgIC5pdGVyKCkNCiAgICAgICAgLmZpbHRlcih8cnwgIXIuY2FuY2VsbGVkKQ0KICAgICAgICAuZmxhdF9tYXAofHJ8IHIudGltZXMoZnJvbSwgdG8sIGxvY2FsKS5pbnRvX2l0ZXIoKS5maWx0ZXIofGV8IHIucmVjdXJyZW5jZV9pZC5pc19zb21lKCkgfHwgIW1vdmVkLmNvbnRhaW5zKCYoci51aWQuY2xvbmUoKSwgZS5zdGFydCkpKSkNCiAgICAgICAgLmZpbHRlcih8ZXwgZS5zdGFydCA8IHRvICYmIGUuZW5kLm1heChlLnN0YXJ0ICsgMSkgPiBmcm9tKQ0KICAgICAgICAudGFrZShNT1NUX0VWRU5UUykNCiAgICAgICAgLmNvbGxlY3QoKTsNCiAgICBvdXQuc29ydF9ieSh8YSwgYnwgKGEuc3RhcnQsICZhLnRpdGxlKS5jbXAoJihiLnN0YXJ0LCAmYi50aXRsZSkpKTsNCiAgICBTb21lKG91dCkNCn0NCg0KLy8vIFRoZSBjYWxlbmRhcidzIG93biBuYW1lLCB3aGVuIGl0IGdpdmVzIG9uZS4NCnB1YiBmbiBuYW1lKHRleHQ6ICZzdHIpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICBsZXQgbGluZXMgPSB1bmZvbGQodGV4dCk7DQogICAgbGV0IHAgPSBsaW5lcy5pdGVyKCkuZmlsdGVyX21hcCh8bHwgUHJvcDo6b2YobCkpLmZpbmQofHB8IHAubmFtZSA9PSAiWC1XUi1DQUxOQU1FIik/Ow0KICAgIFNvbWUodW5lc2NhcGUoJnAudmFsdWUpKS5tYXAofG58IG4udHJpbSgpLmNoYXJzKCkudGFrZShOQU1FX01PU1QpLmNvbGxlY3Q6OjxTdHJpbmc+KCkpLmZpbHRlcih8bnwgIW4uaXNfZW1wdHkoKSkNCn0NCg0KLy8vIFRoZSBsb25nZXN0IGEgY2FsZW5kYXIncyBuYW1lIGlzIGtlcHQuDQpjb25zdCBOQU1FX01PU1Q6IHVzaXplID0gNDA7DQoNCi8vLyBUaGUgbGluZXMsIGxvbmcgb25lcyBqb2luZWQgYWdhaW4gKGEgbGluZSBnb2luZyBvbiBzdGFydHMgd2l0aCBhIHNwYWNlKS4NCmZuIHVuZm9sZCh0ZXh0OiAmc3RyKSAtPiBWZWM8U3RyaW5nPiB7DQogICAgbGV0IG11dCBvdXQ6IFZlYzxTdHJpbmc+ID0gVmVjOjpuZXcoKTsNCiAgICBmb3IgbGluZSBpbiB0ZXh0LnNwbGl0KCdcbicpIHsNCiAgICAgICAgbGV0IGxpbmUgPSBsaW5lLnN0cmlwX3N1ZmZpeCgnXHInKS51bndyYXBfb3IobGluZSk7DQogICAgICAgIG1hdGNoIChsaW5lLnN0cmlwX3ByZWZpeChbJyAnLCAnXHQnXSksIG91dC5sYXN0X211dCgpKSB7DQogICAgICAgICAgICAoU29tZShyZXN0KSwgU29tZShsYXN0KSkgPT4gbGFzdC5wdXNoX3N0cihyZXN0KSwNCiAgICAgICAgICAgIF8gPT4gb3V0LnB1c2gobGluZS50b19zdHJpbmcoKSksDQogICAgICAgIH0NCiAgICB9DQogICAgb3V0DQp9DQoNCi8vLyBPbmUgbGluZTogYE5BTUU7UEFSQU09eDp2YWx1ZWAuDQpzdHJ1Y3QgUHJvcCB7DQogICAgbmFtZTogU3RyaW5nLA0KICAgIHBhcmFtczogVmVjPChTdHJpbmcsIFN0cmluZyk+LA0KICAgIHZhbHVlOiBTdHJpbmcsDQp9DQoNCmltcGwgUHJvcCB7DQogICAgZm4gb2YobGluZTogJnN0cikgLT4gT3B0aW9uPFByb3A+IHsNCiAgICAgICAgLy8gVGhlIHZhbHVlIHN0YXJ0cyBhdCB0aGUgZmlyc3QgY29sb24gb3V0c2lkZSBxdW90ZXMuDQogICAgICAgIGxldCBtdXQgcXVvdGVkID0gZmFsc2U7DQogICAgICAgIGxldCAoY29sb24sIF8pID0gbGluZS5jaGFyX2luZGljZXMoKS5maW5kKHwmKF8sIGMpfCB7DQogICAgICAgICAgICBxdW90ZWQgXj0gYyA9PSAnIic7DQogICAgICAgICAgICBjID09ICc6JyAmJiAhcXVvdGVkDQogICAgICAgIH0pPzsNCiAgICAgICAgbGV0IG11dCBoZWFkID0gbGluZVsuLmNvbG9uXS5zcGxpdCgnOycpOw0KICAgICAgICBsZXQgbmFtZSA9IGhlYWQubmV4dCgpPy50b19hc2NpaV91cHBlcmNhc2UoKTsNCiAgICAgICAgbGV0IHBhcmFtcyA9IGhlYWQuZmlsdGVyX21hcCh8cHwgcC5zcGxpdF9vbmNlKCc9JykpLm1hcCh8KGssIHYpfCAoay50b19hc2NpaV91cHBlcmNhc2UoKSwgdi50cmltX21hdGNoZXMoJyInKS50b19zdHJpbmcoKSkpLmNvbGxlY3QoKTsNCiAgICAgICAgU29tZShQcm9wIHsgbmFtZSwgcGFyYW1zLCB2YWx1ZTogbGluZVtjb2xvbiArIDEuLl0udG9fc3RyaW5nKCkgfSkNCiAgICB9DQoNCiAgICBmbiBwYXJhbSgmc2VsZiwga2V5OiAmc3RyKSAtPiBPcHRpb248JnN0cj4gew0KICAgICAgICBzZWxmLnBhcmFtcy5pdGVyKCkuZmluZCh8KGssIF8pfCBrID09IGtleSkubWFwKHwoXywgdil8IHYuYXNfc3RyKCkpDQogICAgfQ0KDQogICAgLy8vIEl0cyB2YWx1ZSBhcyB0aW1lcyAoRVhEQVRFIG1heSBob2xkIHNldmVyYWwpLg0KICAgIGZuIHRpbWVzKCZzZWxmKSAtPiBWZWM8V2hlbj4gew0KICAgICAgICBzZWxmLnZhbHVlLnNwbGl0KCcsJykuZmlsdGVyX21hcCh8dnwgV2hlbjo6b2Yodiwgc2VsZikpLmNvbGxlY3QoKQ0KICAgIH0NCn0NCg0KLy8vIFdoZXJlIGEgdGltZSBpcyB0b2xkOiBpbiBVVEMsIGluIGEgbmFtZWQgem9uZSwgb3IgYXMgd3JpdHRlbiAobG9jYWwpLg0KI1tkZXJpdmUoQ2xvbmUsIENvcHksIERlYnVnLCBQYXJ0aWFsRXEpXQ0KZW51bSBab25lIHsNCiAgICBVdGMsDQogICAgTmFtZWQoTmFtZWQpLA0KICAgIExvY2FsLA0KfQ0KDQovLy8gQSB0aW1lIGFzIHRoZSBmaWxlIGdpdmVzIGl0Lg0KI1tkZXJpdmUoQ2xvbmUsIENvcHksIERlYnVnKV0NCnN0cnVjdCBXaGVuIHsNCiAgICBhdDogTmFpdmVEYXRlVGltZSwNCiAgICB6b25lOiBab25lLA0KICAgIC8vLyBBIHdob2xlIGRheSByYXRoZXIgdGhhbiBhIHRpbWUuDQogICAgZGF0ZTogYm9vbCwNCn0NCg0KaW1wbCBXaGVuIHsNCiAgICBmbiBvZih2YWx1ZTogJnN0ciwgcDogJlByb3ApIC0+IE9wdGlvbjxXaGVuPiB7DQogICAgICAgIGxldCB2ID0gdmFsdWUudHJpbSgpOw0KICAgICAgICBpZiBwLnBhcmFtKCJWQUxVRSIpLmlzX3NvbWVfYW5kKHx0fCB0LmVxX2lnbm9yZV9hc2NpaV9jYXNlKCJEQVRFIikpIHx8IHYubGVuKCkgPT0gOCB7DQogICAgICAgICAgICBsZXQgZGF5ID0gTmFpdmVEYXRlOjpwYXJzZV9mcm9tX3N0cih2LCAiJVklbSVkIikub2soKS5maWx0ZXIofGR8IFlFQVJTLmNvbnRhaW5zKCZkLnllYXIoKSkpPzsNCiAgICAgICAgICAgIHJldHVybiBTb21lKFdoZW4geyBhdDogZGF5LmFuZF9obXNfb3B0KDAsIDAsIDApPywgem9uZTogWm9uZTo6TG9jYWwsIGRhdGU6IHRydWUgfSk7DQogICAgICAgIH0NCiAgICAgICAgbGV0ICh2LCB1dGMpID0gdi5zdHJpcF9zdWZmaXgoWydaJywgJ3onXSkubWFwX29yKCh2LCBmYWxzZSksIHx2fCAodiwgdHJ1ZSkpOw0KICAgICAgICBsZXQgYXQgPSBOYWl2ZURhdGVUaW1lOjpwYXJzZV9mcm9tX3N0cih2LCAiJVklbSVkVCVIJU0lUyIpLm9rKCkuZmlsdGVyKHx0fCBZRUFSUy5jb250YWlucygmdC55ZWFyKCkpKT87DQogICAgICAgIGxldCB6b25lID0gaWYgdXRjIHsgWm9uZTo6VXRjIH0gZWxzZSB7IHAucGFyYW0oIlRaSUQiKS5tYXBfb3IoWm9uZTo6TG9jYWwsIHpvbmVfbmFtZWQpIH07DQogICAgICAgIFNvbWUoV2hlbiB7IGF0LCB6b25lLCBkYXRlOiBmYWxzZSB9KQ0KICAgIH0NCg0KICAgIC8vLyBMb2NhbCBtaW51dGVzIHNpbmNlIDE5NzAuDQogICAgZm4gbG9jYWwoc2VsZiwgbG9jYWw6ICZkeW4gRm4oRGF0ZVRpbWU8VXRjPikgLT4gTmFpdmVEYXRlVGltZSkgLT4gT3B0aW9uPGk2ND4gew0KICAgICAgICBsZXQgdCA9IG1hdGNoIHNlbGYuem9uZSB7DQogICAgICAgICAgICBab25lOjpMb2NhbCA9PiBzZWxmLmF0LA0KICAgICAgICAgICAgWm9uZTo6VXRjID0+IGxvY2FsKFV0Yy5mcm9tX3V0Y19kYXRldGltZSgmc2VsZi5hdCkpLA0KICAgICAgICAgICAgWm9uZTo6TmFtZWQoeikgPT4gbG9jYWwoei51dGMoc2VsZi5hdCk/KSwNCiAgICAgICAgfTsNCiAgICAgICAgU29tZSh0LmFuZF91dGMoKS50aW1lc3RhbXAoKS5kaXZfZXVjbGlkKDYwKSkNCiAgICB9DQoNCiAgICAvLy8gV2hhdCB0aGUgY2xvY2tzIG9mIGB6b25lYCBzaG93IHRoZW4uIEEgdGltZSBhcyB3cml0dGVuIHN0YXlzIGFzIGl0IGlzLAogICAgLy8vIGFuZCBvbmUgaW4gVVRDIGRvZXMgZm9yIGFuIGV2ZW50IHRoYXQgaXMgdG9sZCBhcyB3cml0dGVuLgogICAgZm4gb25fY2xvY2tzX29mKHNlbGYsIHpvbmU6IFpvbmUpIC0+IE9wdGlvbjxOYWl2ZURhdGVUaW1lPiB7CiAgICAgICAgbGV0IHV0YyA9IG1hdGNoIHNlbGYuem9uZSB7CiAgICAgICAgICAgIFpvbmU6OkxvY2FsID0+IHJldHVybiBTb21lKHNlbGYuYXQpLAogICAgICAgICAgICB6IGlmIHogPT0gem9uZSA9PiByZXR1cm4gU29tZShzZWxmLmF0KSwKICAgICAgICAgICAgWm9uZTo6VXRjID0+IHNlbGYuYXQsCiAgICAgICAgICAgIFpvbmU6Ok5hbWVkKHopID0+IHoudXRjKHNlbGYuYXQpPy5uYWl2ZV91dGMoKSwKICAgICAgICB9OwogICAgICAgIG1hdGNoIHpvbmUgewogICAgICAgICAgICBab25lOjpOYW1lZCh6KSA9PiB6LmNsb2NrKHV0YyksCiAgICAgICAgICAgIFpvbmU6OlV0YyB8IFpvbmU6OkxvY2FsID0+IFNvbWUodXRjKSwKICAgICAgICB9CiAgICB9Cn0KCi8vLyBBIHpvbmUgYnkgaXRzIElBTkEgbmFtZSwgb3IgYnkgV2luZG93cycgKE91dGxvb2sgd3JpdGVzIHRob3NlKTsgYW4NCi8vLyB1bmtub3duIG9uZSBpcyB0YWtlbiBhcyBsb2NhbC4NCmZuIHpvbmVfbmFtZWQobmFtZTogJnN0cikgLT4gWm9uZSB7DQogICAgLy8gU29tZSB3cml0ZSBhIHBhdGggYmVmb3JlIHRoZSBuYW1lOiAiL21vemlsbGEub3JnLzIwMDUwMTI2XzEvRXVyb3BlL0JlcmxpbiIuDQogICAgbGV0IHRhaWxzID0gc3RkOjppdGVyOjpvbmNlKG5hbWUpLmNoYWluKG5hbWUubWF0Y2hfaW5kaWNlcygnLycpLm1hcCh8KGksIF8pfCAmbmFtZVtpICsgMS4uXSkpOw0KICAgIHRhaWxzLmZpbHRlcih8dHwgIXQuaXNfZW1wdHkoKSkuZmluZF9tYXAoTmFtZWQ6OmlhbmEpLm9yX2Vsc2UofHwgTmFtZWQ6OndpbmRvd3MobmFtZSkpLm1hcF9vcihab25lOjpMb2NhbCwgWm9uZTo6TmFtZWQpCn0KCi8vLyBBbiBldmVudCBhcyB3cml0dGVuIGluIHRoZSBmaWxlLg0Kc3RydWN0IFJhdyB7DQogICAgdWlkOiBTdHJpbmcsDQogICAgdGl0bGU6IFN0cmluZywNCiAgICBzdGFydDogV2hlbiwNCiAgICBlbmQ6IE9wdGlvbjxXaGVuPiwNCiAgICAvLy8gTWludXRlcywgZnJvbSBEVVJBVElPTi4NCiAgICBkdXJhdGlvbjogT3B0aW9uPGk2ND4sDQogICAgcnVsZTogT3B0aW9uPFN0cmluZz4sDQogICAgc2tpcHBlZDogVmVjPFdoZW4+LA0KICAgIC8vLyBXaGljaCBwbGFubmVkIHRpbWUgb2YgYSByZXBlYXRpbmcgZXZlbnQgdGhpcyBvbmUgcmVwbGFjZXMuDQogICAgcmVjdXJyZW5jZV9pZDogT3B0aW9uPFdoZW4+LA0KICAgIGNhbmNlbGxlZDogYm9vbCwNCn0NCg0KLy8vIFRoZSBldmVudHMgb2YgdGhlIGZpbGUsIGFsYXJtcyBhbmQgdGltZSB6b25lcyBsZWZ0IG91dC4NCmZuIHJhd19ldmVudHMobGluZXM6ICZbU3RyaW5nXSkgLT4gVmVjPFJhdz4gew0KICAgIGxldCBtdXQgb3V0ID0gVmVjOjpuZXcoKTsNCiAgICBsZXQgbXV0IHByb3BzOiBPcHRpb248VmVjPFByb3A+PiA9IE5vbmU7DQogICAgbGV0IG11dCBpbm5lciA9IDA7DQogICAgZm9yIGxpbmUgaW4gbGluZXMgew0KICAgICAgICBsZXQgdXBwZXIgPSBsaW5lLnRvX2FzY2lpX3VwcGVyY2FzZSgpOw0KICAgICAgICBtYXRjaCAodXBwZXIuYXNfc3RyKCksICZtdXQgcHJvcHMpIHsNCiAgICAgICAgICAgICgiQkVHSU46VkVWRU5UIiwgXykgPT4gKHByb3BzLCBpbm5lcikgPSAoU29tZShWZWM6Om5ldygpKSwgMCksDQogICAgICAgICAgICAoIkVORDpWRVZFTlQiLCBTb21lKF8pKSA9PiB7DQogICAgICAgICAgICAgICAgb3V0LmV4dGVuZChwcm9wcy50YWtlKCkuYW5kX3RoZW4oUmF3OjpvZikpOw0KICAgICAgICAgICAgICAgIGlmIG91dC5sZW4oKSA+PSBNT1NUX0VWRU5UUyB7DQogICAgICAgICAgICAgICAgICAgIGJyZWFrOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIChsLCBTb21lKF8pKSBpZiBsLnN0YXJ0c193aXRoKCJCRUdJTjoiKSA9PiBpbm5lciArPSAxLA0KICAgICAgICAgICAgKGwsIFNvbWUoXykpIGlmIGwuc3RhcnRzX3dpdGgoIkVORDoiKSA9PiBpbm5lciAtPSAxLA0KICAgICAgICAgICAgKF8sIFNvbWUobGlzdCkpIGlmIGlubmVyID09IDAgPT4gbGlzdC5leHRlbmQoUHJvcDo6b2YobGluZSkpLA0KICAgICAgICAgICAgXyA9PiB7fQ0KICAgICAgICB9DQogICAgfQ0KICAgIG91dA0KfQ0KDQppbXBsIFJhdyB7DQogICAgZm4gb2YocHJvcHM6IFZlYzxQcm9wPikgLT4gT3B0aW9uPFJhdz4gew0KICAgICAgICBsZXQgZmluZCA9IHxuYW1lOiAmc3RyfCBwcm9wcy5pdGVyKCkuZmluZCh8cHwgcC5uYW1lID09IG5hbWUpOw0KICAgICAgICBsZXQgZmlyc3QgPSB8bmFtZTogJnN0cnwgZmluZChuYW1lKS5hbmRfdGhlbih8cHwgcC50aW1lcygpLmludG9faXRlcigpLm5leHQoKSk7DQogICAgICAgIFNvbWUoUmF3IHsNCiAgICAgICAgICAgIHVpZDogZmluZCgiVUlEIikubWFwKHxwfCBwLnZhbHVlLmNsb25lKCkpLnVud3JhcF9vcl9kZWZhdWx0KCksDQogICAgICAgICAgICB0aXRsZTogZmluZCgiU1VNTUFSWSIpLm1hcCh8cHwgdW5lc2NhcGUoJnAudmFsdWUpLmNoYXJzKCkudGFrZShUSVRMRV9NT1NUKS5jb2xsZWN0Ojo8U3RyaW5nPigpKS5maWx0ZXIofHR8ICF0LnRyaW0oKS5pc19lbXB0eSgpKS51bndyYXBfb3JfZWxzZSh8fCBjcmF0ZTo6aTE4bjo6dHIoTkFNRUxFU1MpLmludG8oKSksDQogICAgICAgICAgICBzdGFydDogZmlyc3QoIkRUU1RBUlQiKT8sDQogICAgICAgICAgICBlbmQ6IGZpcnN0KCJEVEVORCIpLA0KICAgICAgICAgICAgZHVyYXRpb246IGZpbmQoIkRVUkFUSU9OIikuYW5kX3RoZW4ofHB8IGR1cmF0aW9uKCZwLnZhbHVlKSksDQogICAgICAgICAgICBydWxlOiBmaW5kKCJSUlVMRSIpLm1hcCh8cHwgcC52YWx1ZS5jbG9uZSgpKSwNCiAgICAgICAgICAgIHNraXBwZWQ6IHByb3BzLml0ZXIoKS5maWx0ZXIofHB8IHAubmFtZSA9PSAiRVhEQVRFIikuZmxhdF9tYXAoUHJvcDo6dGltZXMpLmNvbGxlY3QoKSwNCiAgICAgICAgICAgIHJlY3VycmVuY2VfaWQ6IGZpcnN0KCJSRUNVUlJFTkNFLUlEIiksDQogICAgICAgICAgICBjYW5jZWxsZWQ6IGZpbmQoIlNUQVRVUyIpLmlzX3NvbWVfYW5kKHxwfCBwLnZhbHVlLnRyaW0oKS5lcV9pZ25vcmVfYXNjaWlfY2FzZSgiQ0FOQ0VMTEVEIikpLA0KICAgICAgICB9KQ0KICAgIH0NCg0KICAgIC8vLyBIb3cgbG9uZyBlYWNoIHRpbWUgbGFzdHMgKG1pbnV0ZXMpLg0KICAgIGZuIGxlbmd0aCgmc2VsZiwgbG9jYWw6ICZkeW4gRm4oRGF0ZVRpbWU8VXRjPikgLT4gTmFpdmVEYXRlVGltZSkgLT4gaTY0IHsNCiAgICAgICAgbGV0IG1lYXN1cmVkID0gc2VsZi5lbmQuYW5kX3RoZW4ofGV8IFNvbWUoZS5sb2NhbChsb2NhbCk/IC0gc2VsZi5zdGFydC5sb2NhbChsb2NhbCk/KSkuZmlsdGVyKHxtfCAqbSA+IDApOw0KICAgICAgICBtZWFzdXJlZC5vcihzZWxmLmR1cmF0aW9uKS51bndyYXBfb3IoaWYgc2VsZi5zdGFydC5kYXRlIHsgREFZX01JTiB9IGVsc2UgeyAwIH0pLm1pbihMT05HRVNUKQ0KICAgIH0NCg0KICAgIC8vLyBJdHMgdGltZXMgdGhhdCBtYXkgdG91Y2ggYGZyb20uLnRvYC4NCiAgICBmbiB0aW1lcygmc2VsZiwgZnJvbTogaTY0LCB0bzogaTY0LCBsb2NhbDogJmR5biBGbihEYXRlVGltZTxVdGM+KSAtPiBOYWl2ZURhdGVUaW1lKSAtPiBWZWM8RXZlbnQ+IHsNCiAgICAgICAgbGV0IGxlbmd0aCA9IHNlbGYubGVuZ3RoKGxvY2FsKTsNCiAgICAgICAgbGV0IGV2ZW50ID0gfHc6IFdoZW58IHsNCiAgICAgICAgICAgIGxldCBzdGFydCA9IHcubG9jYWwobG9jYWwpPzsNCiAgICAgICAgICAgIFNvbWUoRXZlbnQgeyB0aXRsZTogc2VsZi50aXRsZS5jbG9uZSgpLCBzdGFydCwgZW5kOiBzdGFydC5zYXR1cmF0aW5nX2FkZChsZW5ndGgpLCBhbGxfZGF5OiB3LmRhdGUgfSkNCiAgICAgICAgfTsNCiAgICAgICAgbGV0IHN0YXJ0cyA9IHNlbGYucnVsZS5hc19kZXJlZigpLmZpbHRlcih8X3wgc2VsZi5yZWN1cnJlbmNlX2lkLmlzX25vbmUoKSkuYW5kX3RoZW4ofHJ8IHNlbGYucmVwZWF0cyhyLCBmcm9tIC0gbGVuZ3RoLCB0bykpOw0KICAgICAgICBtYXRjaCBzdGFydHMgew0KICAgICAgICAgICAgU29tZShsaXN0KSA9PiBsaXN0LmludG9faXRlcigpLmZpbHRlcl9tYXAoZXZlbnQpLmNvbGxlY3QoKSwNCiAgICAgICAgICAgIC8vIE9uY2UgKG9yIGEgcnVsZSBgcmVwZWF0YCBjYW4ndCBmb2xsb3cpLg0KICAgICAgICAgICAgTm9uZSA9PiBldmVudChzZWxmLnN0YXJ0KS5pbnRvX2l0ZXIoKS5jb2xsZWN0KCksDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gVGhlIHRpbWVzIGEgcmVwZWF0aW5nIGV2ZW50IHN0YXJ0cyBiZXR3ZWVuIGBmcm9tYCBhbmQgYHRvYC4NCiAgICBmbiByZXBlYXRzKCZzZWxmLCBydWxlOiAmc3RyLCBmcm9tOiBpNjQsIHRvOiBpNjQpIC0+IE9wdGlvbjxWZWM8V2hlbj4+IHsNCiAgICAgICAgbGV0IHJ1bGUgPSBSdWxlOjpvZihydWxlKT87CiAgICAgICAgbGV0IHpvbmUgPSBzZWxmLnN0YXJ0LnpvbmU7CiAgICAgICAgbGV0IHNraXBwZWQ6IEhhc2hTZXQ8TmFpdmVEYXRlVGltZT4gPSBzZWxmLnNraXBwZWQuaXRlcigpLmZpbHRlcl9tYXAofHN8IHMub25fY2xvY2tzX29mKHpvbmUpKS5jb2xsZWN0KCk7CiAgICAgICAgbGV0IGluX3V0YyA9IHxhdDogTmFpdmVEYXRlVGltZXwgbWF0Y2ggem9uZSB7CiAgICAgICAgICAgIFpvbmU6Ok5hbWVkKHopID0+IHoudXRjKGF0KS5tYXAofHR8IHQubmFpdmVfdXRjKCkpLAogICAgICAgICAgICBab25lOjpVdGMgfCBab25lOjpMb2NhbCA9PiBTb21lKGF0KSwKICAgICAgICB9OwogICAgICAgIC8vIFdpZGUgb2YgdGhlIHdpbmRvdzogbG9jYWwgdGltZSBpcyBhdCBtb3N0IGEgZGF5IGZyb20gVVRDLgogICAgICAgIGxldCBlZGdlID0gfG06IGk2NHwgU29tZShVdGMudGltZXN0YW1wX29wdChtICogNjAsIDApLnNpbmdsZSgpPy5uYWl2ZV91dGMoKSk7CiAgICAgICAgbGV0IHRpbWVzID0gcnVsZS50aW1lcyhzZWxmLnN0YXJ0LmF0LCBlZGdlKGZyb20gLSBEQVlfTUlOKT8sIGVkZ2UodG8gKyBEQVlfTUlOKT8sIE1PU1RfVElNRVMsICZpbl91dGMpOwogICAgICAgIFNvbWUodGltZXMuaW50b19pdGVyKCkuZmlsdGVyKHxhdHwgIXNraXBwZWQuY29udGFpbnMoYXQpKS5tYXAofGF0fCBXaGVuIHsgYXQsIHpvbmUsIGRhdGU6IHNlbGYuc3RhcnQuZGF0ZSB9KS5jb2xsZWN0KCkpCiAgICB9Cn0KCi8vLyBNaW51dGVzIGluIGEgRFVSQVRJT04gc3VjaCBhcyBgUFQxSDMwTWAgb3IgYFAxRGA7IGBOb25lYCBmb3Igb25lIHRoYXQNCi8vLyBpc24ndCwgb3IgaXMgdG9vIGxvbmcgdG8gY291bnQuDQpmbiBkdXJhdGlvbih2OiAmc3RyKSAtPiBPcHRpb248aTY0PiB7DQogICAgbGV0IHYgPSB2LnRyaW0oKS5zdHJpcF9wcmVmaXgoJysnKS51bndyYXBfb3Iodi50cmltKCkpLnN0cmlwX3ByZWZpeCgnUCcpPzsNCiAgICBsZXQgKG11dCB0b3RhbCwgbXV0IG4sIG11dCB0aW1lKSA9ICgwaTY0LCAwaTY0LCBmYWxzZSk7DQogICAgZm9yIGMgaW4gdi5jaGFycygpIHsNCiAgICAgICAgbGV0IHVuaXQgPSBtYXRjaCBjIHsNCiAgICAgICAgICAgICcwJy4uPSc5JyA9PiB7DQogICAgICAgICAgICAgICAgbiA9IG4uY2hlY2tlZF9tdWwoMTApPy5jaGVja2VkX2FkZChpNjQ6OmZyb20oYyBhcyB1OCAtIGInMCcpKT87DQogICAgICAgICAgICAgICAgY29udGludWU7DQogICAgICAgICAgICB9DQogICAgICAgICAgICAnVCcgPT4gew0KICAgICAgICAgICAgICAgIHRpbWUgPSB0cnVlOw0KICAgICAgICAgICAgICAgIGNvbnRpbnVlOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgJ1cnID0+IDcgKiBEQVlfTUlOLA0KICAgICAgICAgICAgJ0QnID0+IERBWV9NSU4sDQogICAgICAgICAgICAnSCcgPT4gNjAsDQogICAgICAgICAgICAnTScgaWYgdGltZSA9PiAxLA0KICAgICAgICAgICAgJ1MnID0+IDAsDQogICAgICAgICAgICBfID0+IHJldHVybiBOb25lLA0KICAgICAgICB9Ow0KICAgICAgICB0b3RhbCA9IHRvdGFsLmNoZWNrZWRfYWRkKG4uY2hlY2tlZF9tdWwodW5pdCk/KT87DQogICAgICAgIG4gPSAwOw0KICAgIH0NCiAgICBTb21lKHRvdGFsKQ0KfQ0KDQovLy8gVGV4dCB3aXRoIGl0cyBgXCxgLCBgXDtgLCBgXFxgIGFuZCBsaW5lIGJyZWFrcyB1bmRvbmUgKG9uIG9uZSBsaW5lKS4NCmZuIHVuZXNjYXBlKHY6ICZzdHIpIC0+IFN0cmluZyB7DQogICAgbGV0IG11dCBvdXQgPSBTdHJpbmc6OndpdGhfY2FwYWNpdHkodi5sZW4oKSk7DQogICAgbGV0IG11dCBjaGFycyA9IHYuY2hhcnMoKTsNCiAgICB3aGlsZSBsZXQgU29tZShjKSA9IGNoYXJzLm5leHQoKSB7DQogICAgICAgIG1hdGNoIChjLCBjID09ICdcXCcpIHsNCiAgICAgICAgICAgIChfLCB0cnVlKSA9PiBtYXRjaCBjaGFycy5uZXh0KCkgew0KICAgICAgICAgICAgICAgIFNvbWUoJ24nIHwgJ04nKSA9PiBvdXQucHVzaCgnICcpLA0KICAgICAgICAgICAgICAgIFNvbWUob3RoZXIpID0+IG91dC5wdXNoKG90aGVyKSwNCiAgICAgICAgICAgICAgICBOb25lID0+IHt9DQogICAgICAgICAgICB9LA0KICAgICAgICAgICAgKGMsIGZhbHNlKSA9PiBvdXQucHVzaChjKSwNCiAgICAgICAgfQ0KICAgIH0NCiAgICBvdXQNCn0NCg0KI1tjZmcodGVzdCldDQptb2QgdGVzdHMgew0KICAgIHVzZSBzdXBlcjo6KjsNCiAgICB1c2UgY3JhdGU6OmNhbGVuZGFyOjpkYXRlczo6RGF5Ow0KDQogICAgY29uc3QgREFZOiBpNjQgPSAyNCAqIDYwOw0KDQogICAgZm4gdXRjX2lzX2xvY2FsKHQ6IERhdGVUaW1lPFV0Yz4pIC0+IE5haXZlRGF0ZVRpbWUgew0KICAgICAgICB0Lm5haXZlX3V0YygpDQogICAgfQ0KDQogICAgZm4gZGF5KHk6IGkzMiwgbTogdTgsIGQ6IHU4KSAtPiBpNjQgew0KICAgICAgICBEYXkgeyB5ZWFyOiB5LCBtb250aDogbSwgZGF5OiBkIH0ubnVtYmVyKCkgKiBEQVkNCiAgICB9DQoNCiAgICBmbiBjYWwoZXZlbnRzOiAmc3RyKSAtPiBTdHJpbmcgew0KICAgICAgICBmb3JtYXQhKCJCRUdJTjpWQ0FMRU5EQVJcclxuVkVSU0lPTjoyLjBcclxuUFJPRElEOi0vL1Rlc3QvL0VOXHJcbntldmVudHN9RU5EOlZDQUxFTkRBUlxyXG4iKQ0KICAgIH0NCg0KICAgIGZuIGFsbCh0ZXh0OiAmc3RyKSAtPiBWZWM8RXZlbnQ+IHsNCiAgICAgICAgcmVhZCh0ZXh0LCBkYXkoMjAyNiwgMSwgMSksIGRheSgyMDI3LCAxMiwgMzEpLCAmdXRjX2lzX2xvY2FsKS5leHBlY3QoImEgY2FsZW5kYXIiKQ0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX3dlYl9wYWdlX2lzX25vX2NhbGVuZGFyKCkgew0KICAgICAgICBhc3NlcnRfZXEhKHJlYWQoIjwhRE9DVFlQRSBodG1sPjxodG1sPlNpZ24gaW48L2h0bWw+IiwgMCwgREFZLCAmdXRjX2lzX2xvY2FsKSwgTm9uZSk7DQogICAgICAgIGFzc2VydF9lcSEocmVhZCgiIiwgMCwgREFZLCAmdXRjX2lzX2xvY2FsKSwgTm9uZSk7DQogICAgICAgIGFzc2VydF9lcSEocmVhZCgmY2FsKCIiKSwgMCwgREFZLCAmdXRjX2lzX2xvY2FsKSwgU29tZSh2ZWMhW10pKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdGhlX2NhbGVuZGFyX3NheXNfaXRzX25hbWUoKSB7DQogICAgICAgIGFzc2VydF9lcSEobmFtZSgmY2FsKCJYLVdSLUNBTE5BTUU6V29ya1xyXG4iKSkuYXNfZGVyZWYoKSwgU29tZSgiV29yayIpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShuYW1lKCZjYWwoIlgtV1ItQ0FMTkFNRTogXHJcbiIpKSwgTm9uZSk7DQogICAgICAgIGFzc2VydF9lcSEobmFtZSgmY2FsKCIiKSksIE5vbmUpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX21lZXRpbmdfY29tZXNfb3V0X2luX2xvY2FsX3RpbWUoKSB7DQogICAgICAgIGxldCBlID0gYWxsKCZjYWwoIkJFR0lOOlZFVkVOVFxyXG5VSUQ6YVxyXG5TVU1NQVJZOlN0YW5kLXVwXHJcbkRUU1RBUlQ6MjAyNjEyMTBUMDkzMDAwWlxyXG5EVEVORDoyMDI2MTIxMFQxMDAwMDBaXHJcbkVORDpWRVZFTlRcclxuIikpOw0KICAgICAgICBhc3NlcnRfZXEhKGUsIHZlYyFbRXZlbnQgeyB0aXRsZTogIlN0YW5kLXVwIi5pbnRvKCksIHN0YXJ0OiBkYXkoMjAyNiwgMTIsIDEwKSArIDkgKiA2MCArIDMwLCBlbmQ6IGRheSgyMDI2LCAxMiwgMTApICsgMTAgKiA2MCwgYWxsX2RheTogZmFsc2UgfV0pOw0KICAgICAgICAvLyBJbiBJbmRpYSBpdCBpcyBmaXZlIGFuZCBhIGhhbGYgaG91cnMgbGF0ZXIuDQogICAgICAgIGxldCBpc3QgPSB8dDogRGF0ZVRpbWU8VXRjPnwgdC5uYWl2ZV91dGMoKSArIGNocm9ubzo6RHVyYXRpb246Om1pbnV0ZXMoMzMwKTsNCiAgICAgICAgbGV0IGUgPSByZWFkKCZjYWwoIkJFR0lOOlZFVkVOVFxyXG5VSUQ6YVxyXG5TVU1NQVJZOnhcclxuRFRTVEFSVDoyMDI2MTIxMFQwOTMwMDBaXHJcbkVORDpWRVZFTlRcclxuIiksIDAsIGRheSgyMDMwLCAxLCAxKSwgJmlzdCkudW53cmFwKCk7DQogICAgICAgIGFzc2VydF9lcSEoZVswXS5zdGFydCwgZGF5KDIwMjYsIDEyLCAxMCkgKyAxNSAqIDYwKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYV96b25lZF90aW1lX2lzX3R1cm5lZF9pbnRvX2xvY2FsX3RpbWUoKSB7DQogICAgICAgIC8vIDk6MDAgaW4gTmV3IFlvcmsgaW4gd2ludGVyIGlzIDE0OjAwIFVUQy4NCiAgICAgICAgbGV0IGUgPSBhbGwoJmNhbCgiQkVHSU46VkVWRU5UXHJcblVJRDphXHJcblNVTU1BUlk6eFxyXG5EVFNUQVJUO1RaSUQ9QW1lcmljYS9OZXdfWW9yazoyMDI2MTIxMFQwOTAwMDBcclxuRFRFTkQ7VFpJRD1BbWVyaWNhL05ld19Zb3JrOjIwMjYxMjEwVDA5MzAwMFxyXG5FTkQ6VkVWRU5UXHJcbiIpKTsNCiAgICAgICAgYXNzZXJ0X2VxISgoZVswXS5zdGFydCwgZVswXS5lbmQpLCAoZGF5KDIwMjYsIDEyLCAxMCkgKyAxNCAqIDYwLCBkYXkoMjAyNiwgMTIsIDEwKSArIDE0ICogNjAgKyAzMCkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBvdXRsb29rc193aW5kb3dzX3pvbmVfbmFtZXNfYXJlX3VuZGVyc3Rvb2QoKSB7DQogICAgICAgIC8vIDk6MDAgaW4gSW5kaWEgaXMgMzozMCBVVEMuDQogICAgICAgIGxldCBlID0gYWxsKCZjYWwoIkJFR0lOOlZFVkVOVFxyXG5VSUQ6YVxyXG5TVU1NQVJZOnhcclxuRFRTVEFSVDtUWklEPUluZGlhIFN0YW5kYXJkIFRpbWU6MjAyNjEyMTBUMDkwMDAwXHJcbkVORDpWRVZFTlRcclxuIikpOw0KICAgICAgICBhc3NlcnRfZXEhKGVbMF0uc3RhcnQsIGRheSgyMDI2LCAxMiwgMTApICsgMyAqIDYwICsgMzApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX3RpbWVfd2l0aG91dF9hX3pvbmVfYW5kX2FuX3Vua25vd25fem9uZV9zdGF5X2FzX3dyaXR0ZW4oKSB7DQogICAgICAgIGxldCBlID0gYWxsKCZjYWwoIkJFR0lOOlZFVkVOVFxyXG5VSUQ6YVxyXG5TVU1NQVJZOnhcclxuRFRTVEFSVDoyMDI2MTIxMFQwOTAwMDBcclxuRU5EOlZFVkVOVFxyXG5CRUdJTjpWRVZFTlRcclxuVUlEOmJcclxuU1VNTUFSWTp5XHJcbkRUU1RBUlQ7VFpJRD1Ob3doZXJlIFN0YW5kYXJkIFRpbWU6MjAyNjEyMTFUMDkwMDAwXHJcbkVORDpWRVZFTlRcclxuIikpOw0KICAgICAgICBhc3NlcnRfZXEhKChlWzBdLnN0YXJ0LCBlWzFdLnN0YXJ0KSwgKGRheSgyMDI2LCAxMiwgMTApICsgOSAqIDYwLCBkYXkoMjAyNiwgMTIsIDExKSArIDkgKiA2MCkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhbl9hbGxfZGF5X2V2ZW50X3Rha2VzX2l0c19kYXkoKSB7DQogICAgICAgIGxldCBlID0gYWxsKCZjYWwoIkJFR0lOOlZFVkVOVFxyXG5VSUQ6YVxyXG5TVU1NQVJZOkhvbGlkYXlcclxuRFRTVEFSVDtWQUxVRT1EQVRFOjIwMjYxMjI1XHJcbkVORDpWRVZFTlRcclxuIikpOw0KICAgICAgICBhc3NlcnRfZXEhKGUsIHZlYyFbRXZlbnQgeyB0aXRsZTogIkhvbGlkYXkiLmludG8oKSwgc3RhcnQ6IGRheSgyMDI2LCAxMiwgMjUpLCBlbmQ6IGRheSgyMDI2LCAxMiwgMjYpLCBhbGxfZGF5OiB0cnVlIH1dKTsNCiAgICAgICAgbGV0IHR3byA9IGFsbCgmY2FsKCJCRUdJTjpWRVZFTlRcclxuVUlEOmFcclxuU1VNTUFSWTpUcmlwXHJcbkRUU1RBUlQ7VkFMVUU9REFURToyMDI2MTIyNFxyXG5EVEVORDtWQUxVRT1EQVRFOjIwMjYxMjI2XHJcbkVORDpWRVZFTlRcclxuIikpOw0KICAgICAgICBhc3NlcnRfZXEhKCh0d29bMF0uc3RhcnQsIHR3b1swXS5lbmQpLCAoZGF5KDIwMjYsIDEyLCAyNCksIGRheSgyMDI2LCAxMiwgMjYpKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfd2Vla2x5X2V2ZW50X3JlcGVhdHNfd2l0aG91dF9pdHNfc2tpcHBlZF93ZWVrKCkgew0KICAgICAgICBsZXQgZSA9IGFsbCgmY2FsKA0KICAgICAgICAgICAgIkJFR0lOOlZFVkVOVFxyXG5VSUQ6d1xyXG5TVU1NQVJZOkd5bVxyXG5EVFNUQVJUOjIwMjYxMjAxVDE4MDAwMFpcclxuRFRFTkQ6MjAyNjEyMDFUMTkwMDAwWlxyXG5SUlVMRTpGUkVRPVdFRUtMWTtDT1VOVD00XHJcbkVYREFURToyMDI2MTIwOFQxODAwMDBaXHJcbkVORDpWRVZFTlRcclxuIiwNCiAgICAgICAgKSk7DQogICAgICAgIGxldCBzdGFydHM6IFZlYzxpNjQ+ID0gZS5pdGVyKCkubWFwKHxlfCBlLnN0YXJ0KS5jb2xsZWN0KCk7DQogICAgICAgIGFzc2VydF9lcSEoc3RhcnRzLCBbMSwgMTUsIDIyXS5tYXAofGR8IGRheSgyMDI2LCAxMiwgZCkgKyAxOCAqIDYwKSk7DQogICAgICAgIGFzc2VydCEoZS5pdGVyKCkuYWxsKHxlfCBlLmVuZCAtIGUuc3RhcnQgPT0gNjAgJiYgZS50aXRsZSA9PSAiR3ltIikpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX3JlcGVhdGluZ19hbGxfZGF5X2V2ZW50X2FuZF9vbmVfd2l0aG91dF9lbmRfc3RheV9pbl90aGVfd2luZG93KCkgew0KICAgICAgICBsZXQgYmlydGhkYXkgPSBhbGwoJmNhbCgiQkVHSU46VkVWRU5UXHJcblVJRDpiXHJcblNVTU1BUlk6QmlydGhkYXlcclxuRFRTVEFSVDtWQUxVRT1EQVRFOjIwMjAwMzEwXHJcblJSVUxFOkZSRVE9WUVBUkxZXHJcbkVORDpWRVZFTlRcclxuIikpOw0KICAgICAgICBhc3NlcnRfZXEhKGJpcnRoZGF5Lml0ZXIoKS5tYXAofGV8IGUuc3RhcnQpLmNvbGxlY3Q6OjxWZWM8Xz4+KCksIFtkYXkoMjAyNiwgMywgMTApLCBkYXkoMjAyNywgMywgMTApXSk7DQogICAgICAgIGFzc2VydCEoYmlydGhkYXkuaXRlcigpLmFsbCh8ZXwgZS5hbGxfZGF5KSk7DQogICAgICAgIGxldCBkYWlseSA9IGFsbCgmY2FsKCJCRUdJTjpWRVZFTlRcclxuVUlEOmRcclxuU1VNTUFSWTp4XHJcbkRUU1RBUlQ6MjAyNjEyMzBUMDgwMDAwWlxyXG5SUlVMRTpGUkVRPURBSUxZO1VOVElMPTIwMjcwMTAyVDA4MDAwMFpcclxuRU5EOlZFVkVOVFxyXG4iKSk7DQogICAgICAgIGFzc2VydF9lcSEoZGFpbHkubGVuKCksIDQpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX21vdmVkX3RpbWVfb2ZfYV9yZXBlYXRpbmdfZXZlbnRfcmVwbGFjZXNfdGhlX3BsYW5uZWRfb25lKCkgew0KICAgICAgICBsZXQgZSA9IGFsbCgmY2FsKA0KICAgICAgICAgICAgIkJFR0lOOlZFVkVOVFxyXG5VSUQ6bVxyXG5TVU1NQVJZOlN5bmNcclxuRFRTVEFSVDoyMDI2MTIwMVQxMDAwMDBaXHJcblJSVUxFOkZSRVE9REFJTFk7Q09VTlQ9M1xyXG5FTkQ6VkVWRU5UXHJcblwNCiAgICAgICAgICAgICBCRUdJTjpWRVZFTlRcclxuVUlEOm1cclxuUkVDVVJSRU5DRS1JRDoyMDI2MTIwMlQxMDAwMDBaXHJcblNVTU1BUlk6U3luYyAobW92ZWQpXHJcbkRUU1RBUlQ6MjAyNjEyMDJUMTUwMDAwWlxyXG5FTkQ6VkVWRU5UXHJcbiIsDQogICAgICAgICkpOw0KICAgICAgICBsZXQgZ290OiBWZWM8KGk2NCwgJnN0cik+ID0gZS5pdGVyKCkubWFwKHxlfCAoZS5zdGFydCwgZS50aXRsZS5hc19zdHIoKSkpLmNvbGxlY3QoKTsNCiAgICAgICAgYXNzZXJ0X2VxIShnb3QsIFsoZGF5KDIwMjYsIDEyLCAxKSArIDYwMCwgIlN5bmMiKSwgKGRheSgyMDI2LCAxMiwgMikgKyA5MDAsICJTeW5jIChtb3ZlZCkiKSwgKGRheSgyMDI2LCAxMiwgMykgKyA2MDAsICJTeW5jIildKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gY2FuY2VsbGVkX2V2ZW50c19hcmVfbGVmdF9vdXRfYW5kX3RleHRfaXNfdW5lc2NhcGVkX2FuZF91bmZvbGRlZCgpIHsNCiAgICAgICAgbGV0IGUgPSBhbGwoJmNhbCgNCiAgICAgICAgICAgICJCRUdJTjpWRVZFTlRcclxuVUlEOmNcclxuU1RBVFVTOkNBTkNFTExFRFxyXG5TVU1NQVJZOkdvbmVcclxuRFRTVEFSVDoyMDI2MTIxMFQwOTAwMDBaXHJcbkVORDpWRVZFTlRcclxuXA0KICAgICAgICAgICAgIEJFR0lOOlZFVkVOVFxyXG5VSUQ6dFxyXG5TVU1NQVJZOkx1bmNoXFwsIHdpdGggU2FtXFw7IHRoZW4gYSB2ZVxyXG4gcnkgbG9uZyB3YWxrXHJcbkRUU1RBUlQ6MjAyNjEyMTBUMTIwMDAwWlxyXG5FTkQ6VkVWRU5UXHJcbiIsDQogICAgICAgICkpOw0KICAgICAgICBhc3NlcnRfZXEhKGUubGVuKCksIDEpOw0KICAgICAgICBhc3NlcnRfZXEhKGVbMF0udGl0bGUsICJMdW5jaCwgd2l0aCBTYW07IHRoZW4gYSB2ZXJ5IGxvbmcgd2FsayIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX2R1cmF0aW9uX2dpdmVzX3RoZV9lbmRfYW5kX2FfbmFtZWxlc3NfZXZlbnRfaGFzX2FfdGl0bGUoKSB7DQogICAgICAgIGxldCBlID0gYWxsKCZjYWwoIkJFR0lOOlZFVkVOVFxyXG5VSUQ6YVxyXG5EVFNUQVJUOjIwMjYxMjEwVDA5MDAwMFpcclxuRFVSQVRJT046UFQxSDMwTVxyXG5FTkQ6VkVWRU5UXHJcbiIpKTsNCiAgICAgICAgYXNzZXJ0X2VxISgoZVswXS5lbmQgLSBlWzBdLnN0YXJ0LCBlWzBdLnRpdGxlLmFzX3N0cigpKSwgKDkwLCAiQnVzeSIpKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gZmFyX29mZl9kYXRlc19hbmRfaHVnZV9udW1iZXJzX2FyZV9sZWZ0X291dF93aXRob3V0X2hhcm0oKSB7DQogICAgICAgIGxldCBpc3QgPSB8dDogRGF0ZVRpbWU8VXRjPnwgdC5uYWl2ZV91dGMoKSArIGNocm9ubzo6RHVyYXRpb246Om1pbnV0ZXMoMzMwKTsNCiAgICAgICAgbGV0IG9kZCA9IGNhbCgNCiAgICAgICAgICAgICJCRUdJTjpWRVZFTlRcclxuVUlEOmFcclxuU1VNTUFSWTpuZXZlciBlbmRzXHJcbkRUU1RBUlQ6OTk5OTEyMzFUMjM1OTU5WlxyXG5FTkQ6VkVWRU5UXHJcblwNCiAgICAgICAgICAgICBCRUdJTjpWRVZFTlRcclxuVUlEOmJcclxuU1VNTUFSWTphbmNpZW50XHJcbkRUU1RBUlQ6MDAwMTAxMDFUMDAwMDAwWlxyXG5FTkQ6VkVWRU5UXHJcblwNCiAgICAgICAgICAgICBCRUdJTjpWRVZFTlRcclxuVUlEOmNcclxuU1VNTUFSWTpsb25nXHJcbkRUU1RBUlQ6MjAyNjEyMTBUMDkwMDAwWlxyXG5EVVJBVElPTjpQOTk5OTk5OTk5OTk5OTk5OTlXXHJcbkVORDpWRVZFTlRcclxuXA0KICAgICAgICAgICAgIEJFR0lOOlZFVkVOVFxyXG5VSUQ6ZFxyXG5SRUNVUlJFTkNFLUlEOjk5OTkxMjMxVDIzNTk1OVpcclxuU1VNTUFSWTp4XHJcbkRUU1RBUlQ6MjAyNjEyMTFUMDkwMDAwWlxyXG5FTkQ6VkVWRU5UXHJcbiIsDQogICAgICAgICk7DQogICAgICAgIGxldCBlID0gcmVhZCgmb2RkLCAwLCBkYXkoMjAzMCwgMSwgMSksICZpc3QpLnVud3JhcCgpOw0KICAgICAgICBsZXQgdGl0bGVzOiBWZWM8JnN0cj4gPSBlLml0ZXIoKS5tYXAofGV8IGUudGl0bGUuYXNfc3RyKCkpLmNvbGxlY3QoKTsNCiAgICAgICAgYXNzZXJ0X2VxISh0aXRsZXMsIFsibG9uZyIsICJ4Il0pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBydWxlc19tb3JlX29mdGVuX3RoYW5fZGFpbHlfc2hvd190aGVfZXZlbnRfb25jZSgpIHsNCiAgICAgICAgbGV0IGUgPSBhbGwoJmNhbCgiQkVHSU46VkVWRU5UXHJcblVJRDphXHJcblNVTU1BUlk6eFxyXG5EVFNUQVJUOjIwMjAwMTAxVDA5MDAwMFpcclxuUlJVTEU6RlJFUT1NSU5VVEVMWVxyXG5FTkQ6VkVWRU5UXHJcbiIpKTsNCiAgICAgICAgYXNzZXJ0IShlLmlzX2VtcHR5KCksICJpdHMgb25lIHRpbWUgd2FzIGluIDIwMjAiKTsNCiAgICAgICAgbGV0IGUgPSBhbGwoJmNhbCgiQkVHSU46VkVWRU5UXHJcblVJRDphXHJcblNVTU1BUlk6eFxyXG5EVFNUQVJUOjIwMjYxMjEwVDA5MDAwMFpcclxuUlJVTEU6RlJFUT1IT1VSTFk7Q09VTlQ9NVxyXG5FTkQ6VkVWRU5UXHJcbiIpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShlLmxlbigpLCAxKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gZXZlbnRzX3dpdGhvdXRfYW5faWRfYXJlX25vdF90YWtlbl9mb3JfbW92ZWRfb25lcygpIHsNCiAgICAgICAgbGV0IGUgPSBhbGwoJmNhbCgNCiAgICAgICAgICAgICJCRUdJTjpWRVZFTlRcclxuU1VNTUFSWTptaW5lXHJcbkRUU1RBUlQ6MjAyNjEyMTBUMDkwMDAwWlxyXG5FTkQ6VkVWRU5UXHJcblwNCiAgICAgICAgICAgICBCRUdJTjpWRVZFTlRcclxuUkVDVVJSRU5DRS1JRDoyMDI2MTIxMFQwOTAwMDBaXHJcblNVTU1BUlk6bW92ZWRcclxuRFRTVEFSVDoyMDI2MTIxMFQxNTAwMDBaXHJcbkVORDpWRVZFTlRcclxuIiwNCiAgICAgICAgKSk7DQogICAgICAgIGFzc2VydF9lcSEoZS5sZW4oKSwgMik7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfdGltZV90aGVfY2xvY2tfc2tpcHNfYW5kX2FfbW96aWxsYV96b25lX3N0aWxsX3Nob3coKSB7DQogICAgICAgIC8vIE5ldyBZb3JrIHNraXBwZWQgMjozMCBvbiA4IE1hcmNoIDIwMjY6IGl0IGlzIDM6MzAgdGhlbiwgNzozMCBVVEMuDQogICAgICAgIGxldCBlID0gYWxsKCZjYWwoIkJFR0lOOlZFVkVOVFxyXG5VSUQ6YVxyXG5TVU1NQVJZOnhcclxuRFRTVEFSVDtUWklEPUFtZXJpY2EvTmV3X1lvcms6MjAyNjAzMDhUMDIzMDAwXHJcbkVORDpWRVZFTlRcclxuIikpOw0KICAgICAgICBhc3NlcnRfZXEhKGVbMF0uc3RhcnQsIGRheSgyMDI2LCAzLCA4KSArIDcgKiA2MCArIDMwKTsNCiAgICAgICAgbGV0IGUgPSBhbGwoJmNhbCgiQkVHSU46VkVWRU5UXHJcblVJRDphXHJcblNVTU1BUlk6eFxyXG5EVFNUQVJUO1RaSUQ9L21vemlsbGEub3JnLzIwMDUwMTI2XzEvQW1lcmljYS9OZXdfWW9yazoyMDI2MTIxMFQwOTAwMDBcclxuRU5EOlZFVkVOVFxyXG4iKSk7DQogICAgICAgIGFzc2VydF9lcSEoZVswXS5zdGFydCwgZGF5KDIwMjYsIDEyLCAxMCkgKyAxNCAqIDYwKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYV9odWdlX2NhbGVuZGFyX2lzX2N1dF9zaG9ydF9hbmRfbG9uZ190aXRsZXNfdG9vKCkgew0KICAgICAgICBsZXQgbWFueTogU3RyaW5nID0gKDAuLk1PU1RfRVZFTlRTICsgNTApDQogICAgICAgICAgICAubWFwKHxpfCBmb3JtYXQhKCJCRUdJTjpWRVZFTlRcclxuVUlEOntpfVxyXG5TVU1NQVJZOnhcclxuRFRTVEFSVDoyMDI2MTIxMFR7OjAyfXs6MDJ9MDBaXHJcbkVORDpWRVZFTlRcclxuIiwgKGkgLyA2MCkgJSAyNCwgaSAlIDYwKSkNCiAgICAgICAgICAgIC5jb2xsZWN0KCk7DQogICAgICAgIGFzc2VydF9lcSEoYWxsKCZjYWwoJm1hbnkpKS5sZW4oKSwgTU9TVF9FVkVOVFMpOw0KICAgICAgICAvLyBUaG91c2FuZHMgb2YgZGFpbHkgcmVwZWF0cyBhcmUgY3V0IHNob3J0IHRvby4NCiAgICAgICAgbGV0IGRhaWx5OiBTdHJpbmcgPSAoMC4uMzApLm1hcCh8aXwgZm9ybWF0ISgiQkVHSU46VkVWRU5UXHJcblVJRDp7aX1cclxuU1VNTUFSWTp4XHJcbkRUU1RBUlQ6MjAyNjAxMDFUMDkwMHs6MDJ9WlxyXG5SUlVMRTpGUkVRPU1JTlVURUxZXHJcbkVORDpWRVZFTlRcclxuIiwgaSkpLmNvbGxlY3QoKTsNCiAgICAgICAgYXNzZXJ0IShhbGwoJmNhbCgmZGFpbHkpKS5sZW4oKSA8PSBNT1NUX0VWRU5UUyk7DQogICAgICAgIGxldCBsb25nID0gYWxsKCZjYWwoJmZvcm1hdCEoIkJFR0lOOlZFVkVOVFxyXG5VSUQ6YVxyXG5TVU1NQVJZOnt9XHJcbkRUU1RBUlQ6MjAyNjEyMTBUMDkwMDAwWlxyXG5FTkQ6VkVWRU5UXHJcbiIsICJ5Ii5yZXBlYXQoNTAwMCkpKSk7DQogICAgICAgIGFzc2VydF9lcSEobG9uZ1swXS50aXRsZS5jaGFycygpLmNvdW50KCksIFRJVExFX01PU1QpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX2Jyb2tlbl9ydWxlX3N0aWxsX3Nob3dzX3RoZV9ldmVudF9vbmNlKCkgew0KICAgICAgICBsZXQgZSA9IGFsbCgmY2FsKCJCRUdJTjpWRVZFTlRcclxuVUlEOmFcclxuU1VNTUFSWTp4XHJcbkRUU1RBUlQ6MjAyNjEyMTBUMDkwMDAwWlxyXG5SUlVMRTpGUkVRPVNPTUVUSU1FU1xyXG5FTkQ6VkVWRU5UXHJcbiIpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShlLmxlbigpLCAxKTsNCiAgICB9DQp9DQo=
+//! Reads a calendar file (iCalendar, RFC 5545) as served by Google Calendar,
+//! Outlook or Todoist: its events between two times, repeating ones laid out
+//! by `repeat`. Times come out in local minutes since 1970, as
+//! reminders count them (see `remind::now`).
+
+use std::collections::HashSet;
+
+use chrono::{DateTime, Datelike, NaiveDate, NaiveDateTime, TimeZone, Utc};
+
+use super::repeat::Rule;
+use super::zone::Named;
+
+/// The most times one repeating event is laid out.
+const MOST_TIMES: usize = 1000;
+/// The most events read from one file, and kept from it.
+const MOST_EVENTS: usize = 20_000;
+/// The longest a title is kept.
+const TITLE_MOST: usize = 200;
+/// Years outside these are taken for "never" or a mistake, and left out.
+const YEARS: std::ops::RangeInclusive<i32> = 1900..=2200;
+/// The longest an event is taken to last (minutes): a year.
+const LONGEST: i64 = 366 * DAY_MIN;
+const DAY_MIN: i64 = 24 * 60;
+/// The title of an event that has none (a "busy" block).
+const NAMELESS: &str = k!("Busy");
+
+/// One event, or one time of a repeating one.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Event {
+    pub title: String,
+    /// Local minutes since 1970.
+    pub start: i64,
+    pub end: i64,
+    /// All day long: `start` is the day's midnight.
+    pub all_day: bool,
+}
+
+/// The events of `text` that touch `from..to` (local minutes), first ones
+/// first; `None` when it is no calendar at all (a web page, say).
+/// `local` turns an instant into local time.
+pub fn read(text: &str, from: i64, to: i64, local: &dyn Fn(DateTime<Utc>) -> NaiveDateTime) -> Option<Vec<Event>> {
+    let lines = unfold(text);
+    if !lines.iter().any(|l| l.trim_start_matches('\u{feff}').eq_ignore_ascii_case("BEGIN:VCALENDAR")) {
+        return None;
+    }
+    let raws = raw_events(&lines);
+    // Times of repeating events moved elsewhere, by event.
+    let moved: HashSet<(String, i64)> =
+        raws.iter().filter(|r| !r.uid.is_empty()).filter_map(|r| Some((r.uid.clone(), r.recurrence_id?.local(local)?))).collect();
+    let mut out: Vec<Event> = raws
+        .iter()
+        .filter(|r| !r.cancelled)
+        .flat_map(|r| r.times(from, to, local).into_iter().filter(|e| r.recurrence_id.is_some() || !moved.contains(&(r.uid.clone(), e.start))))
+        .filter(|e| e.start < to && e.end.max(e.start + 1) > from)
+        .take(MOST_EVENTS)
+        .collect();
+    out.sort_by(|a, b| (a.start, &a.title).cmp(&(b.start, &b.title)));
+    Some(out)
+}
+
+/// The calendar's own name, when it gives one.
+pub fn name(text: &str) -> Option<String> {
+    let lines = unfold(text);
+    let p = lines.iter().filter_map(|l| Prop::of(l)).find(|p| p.name == "X-WR-CALNAME")?;
+    Some(unescape(&p.value)).map(|n| n.trim().chars().take(NAME_MOST).collect::<String>()).filter(|n| !n.is_empty())
+}
+
+/// The longest a calendar's name is kept.
+const NAME_MOST: usize = 40;
+
+/// The lines, long ones joined again (a line going on starts with a space).
+fn unfold(text: &str) -> Vec<String> {
+    let mut out: Vec<String> = Vec::new();
+    for line in text.split('\n') {
+        let line = line.strip_suffix('\r').unwrap_or(line);
+        match (line.strip_prefix([' ', '\t']), out.last_mut()) {
+            (Some(rest), Some(last)) => last.push_str(rest),
+            _ => out.push(line.to_string()),
+        }
+    }
+    out
+}
+
+/// One line: `NAME;PARAM=x:value`.
+struct Prop {
+    name: String,
+    params: Vec<(String, String)>,
+    value: String,
+}
+
+impl Prop {
+    fn of(line: &str) -> Option<Prop> {
+        // The value starts at the first colon outside quotes.
+        let mut quoted = false;
+        let (colon, _) = line.char_indices().find(|&(_, c)| {
+            quoted ^= c == '"';
+            c == ':' && !quoted
+        })?;
+        let mut head = line[..colon].split(';');
+        let name = head.next()?.to_ascii_uppercase();
+        let params = head.filter_map(|p| p.split_once('=')).map(|(k, v)| (k.to_ascii_uppercase(), v.trim_matches('"').to_string())).collect();
+        Some(Prop { name, params, value: line[colon + 1..].to_string() })
+    }
+
+    fn param(&self, key: &str) -> Option<&str> {
+        self.params.iter().find(|(k, _)| k == key).map(|(_, v)| v.as_str())
+    }
+
+    /// Its value as times (EXDATE may hold several).
+    fn times(&self) -> Vec<When> {
+        self.value.split(',').filter_map(|v| When::of(v, self)).collect()
+    }
+}
+
+/// Where a time is told: in UTC, in a named zone, or as written (local).
+#[derive(Clone, Copy, Debug, PartialEq)]
+enum Zone {
+    Utc,
+    Named(Named),
+    Local,
+}
+
+/// A time as the file gives it.
+#[derive(Clone, Copy, Debug)]
+struct When {
+    at: NaiveDateTime,
+    zone: Zone,
+    /// A whole day rather than a time.
+    date: bool,
+}
+
+impl When {
+    fn of(value: &str, p: &Prop) -> Option<When> {
+        let v = value.trim();
+        if p.param("VALUE").is_some_and(|t| t.eq_ignore_ascii_case("DATE")) || v.len() == 8 {
+            let day = NaiveDate::parse_from_str(v, "%Y%m%d").ok().filter(|d| YEARS.contains(&d.year()))?;
+            return Some(When { at: day.and_hms_opt(0, 0, 0)?, zone: Zone::Local, date: true });
+        }
+        let (v, utc) = v.strip_suffix(['Z', 'z']).map_or((v, false), |v| (v, true));
+        let at = NaiveDateTime::parse_from_str(v, "%Y%m%dT%H%M%S").ok().filter(|t| YEARS.contains(&t.year()))?;
+        let zone = if utc { Zone::Utc } else { p.param("TZID").map_or(Zone::Local, zone_named) };
+        Some(When { at, zone, date: false })
+    }
+
+    /// Local minutes since 1970.
+    fn local(self, local: &dyn Fn(DateTime<Utc>) -> NaiveDateTime) -> Option<i64> {
+        let t = match self.zone {
+            Zone::Local => self.at,
+            Zone::Utc => local(Utc.from_utc_datetime(&self.at)),
+            Zone::Named(z) => local(z.utc(self.at)?),
+        };
+        Some(t.and_utc().timestamp().div_euclid(60))
+    }
+
+    /// What the clocks of `zone` show then. A time as written stays as it is,
+    /// and one in UTC does for an event that is told as written.
+    fn on_clocks_of(self, zone: Zone) -> Option<NaiveDateTime> {
+        let utc = match self.zone {
+            Zone::Local => return Some(self.at),
+            z if z == zone => return Some(self.at),
+            Zone::Utc => self.at,
+            Zone::Named(z) => z.utc(self.at)?.naive_utc(),
+        };
+        match zone {
+            Zone::Named(z) => z.clock(utc),
+            Zone::Utc | Zone::Local => Some(utc),
+        }
+    }
+}
+
+/// A zone by its IANA name, or by Windows' (Outlook writes those); an
+/// unknown one is taken as local.
+fn zone_named(name: &str) -> Zone {
+    // Some write a path before the name: "/mozilla.org/20050126_1/Europe/Berlin".
+    let tails = std::iter::once(name).chain(name.match_indices('/').map(|(i, _)| &name[i + 1..]));
+    tails.filter(|t| !t.is_empty()).find_map(Named::iana).or_else(|| Named::windows(name)).map_or(Zone::Local, Zone::Named)
+}
+
+/// An event as written in the file.
+struct Raw {
+    uid: String,
+    title: String,
+    start: When,
+    end: Option<When>,
+    /// Minutes, from DURATION.
+    duration: Option<i64>,
+    rule: Option<String>,
+    skipped: Vec<When>,
+    /// Which planned time of a repeating event this one replaces.
+    recurrence_id: Option<When>,
+    cancelled: bool,
+}
+
+/// The events of the file, alarms and time zones left out.
+fn raw_events(lines: &[String]) -> Vec<Raw> {
+    let mut out = Vec::new();
+    let mut props: Option<Vec<Prop>> = None;
+    let mut inner = 0;
+    for line in lines {
+        let upper = line.to_ascii_uppercase();
+        match (upper.as_str(), &mut props) {
+            ("BEGIN:VEVENT", _) => (props, inner) = (Some(Vec::new()), 0),
+            ("END:VEVENT", Some(_)) => {
+                out.extend(props.take().and_then(Raw::of));
+                if out.len() >= MOST_EVENTS {
+                    break;
+                }
+            }
+            (l, Some(_)) if l.starts_with("BEGIN:") => inner += 1,
+            (l, Some(_)) if l.starts_with("END:") => inner -= 1,
+            (_, Some(list)) if inner == 0 => list.extend(Prop::of(line)),
+            _ => {}
+        }
+    }
+    out
+}
+
+impl Raw {
+    fn of(props: Vec<Prop>) -> Option<Raw> {
+        let find = |name: &str| props.iter().find(|p| p.name == name);
+        let first = |name: &str| find(name).and_then(|p| p.times().into_iter().next());
+        Some(Raw {
+            uid: find("UID").map(|p| p.value.clone()).unwrap_or_default(),
+            title: find("SUMMARY").map(|p| unescape(&p.value).chars().take(TITLE_MOST).collect::<String>()).filter(|t| !t.trim().is_empty()).unwrap_or_else(|| crate::i18n::tr(NAMELESS).into()),
+            start: first("DTSTART")?,
+            end: first("DTEND"),
+            duration: find("DURATION").and_then(|p| duration(&p.value)),
+            rule: find("RRULE").map(|p| p.value.clone()),
+            skipped: props.iter().filter(|p| p.name == "EXDATE").flat_map(Prop::times).collect(),
+            recurrence_id: first("RECURRENCE-ID"),
+            cancelled: find("STATUS").is_some_and(|p| p.value.trim().eq_ignore_ascii_case("CANCELLED")),
+        })
+    }
+
+    /// How long each time lasts (minutes).
+    fn length(&self, local: &dyn Fn(DateTime<Utc>) -> NaiveDateTime) -> i64 {
+        let measured = self.end.and_then(|e| Some(e.local(local)? - self.start.local(local)?)).filter(|m| *m > 0);
+        measured.or(self.duration).unwrap_or(if self.start.date { DAY_MIN } else { 0 }).min(LONGEST)
+    }
+
+    /// Its times that may touch `from..to`.
+    fn times(&self, from: i64, to: i64, local: &dyn Fn(DateTime<Utc>) -> NaiveDateTime) -> Vec<Event> {
+        let length = self.length(local);
+        let event = |w: When| {
+            let start = w.local(local)?;
+            Some(Event { title: self.title.clone(), start, end: start.saturating_add(length), all_day: w.date })
+        };
+        let starts = self.rule.as_deref().filter(|_| self.recurrence_id.is_none()).and_then(|r| self.repeats(r, from - length, to));
+        match starts {
+            Some(list) => list.into_iter().filter_map(event).collect(),
+            // Once (or a rule `repeat` can't follow).
+            None => event(self.start).into_iter().collect(),
+        }
+    }
+
+    /// The times a repeating event starts between `from` and `to`.
+    fn repeats(&self, rule: &str, from: i64, to: i64) -> Option<Vec<When>> {
+        let rule = Rule::of(rule)?;
+        let zone = self.start.zone;
+        let skipped: HashSet<NaiveDateTime> = self.skipped.iter().filter_map(|s| s.on_clocks_of(zone)).collect();
+        let in_utc = |at: NaiveDateTime| match zone {
+            Zone::Named(z) => z.utc(at).map(|t| t.naive_utc()),
+            Zone::Utc | Zone::Local => Some(at),
+        };
+        // Wide of the window: local time is at most a day from UTC.
+        let edge = |m: i64| Some(Utc.timestamp_opt(m * 60, 0).single()?.naive_utc());
+        let times = rule.times(self.start.at, edge(from - DAY_MIN)?, edge(to + DAY_MIN)?, MOST_TIMES, &in_utc);
+        Some(times.into_iter().filter(|at| !skipped.contains(at)).map(|at| When { at, zone, date: self.start.date }).collect())
+    }
+}
+
+/// Minutes in a DURATION such as `PT1H30M` or `P1D`; `None` for one that
+/// isn't, or is too long to count.
+fn duration(v: &str) -> Option<i64> {
+    let v = v.trim().strip_prefix('+').unwrap_or(v.trim()).strip_prefix('P')?;
+    let (mut total, mut n, mut time) = (0i64, 0i64, false);
+    for c in v.chars() {
+        let unit = match c {
+            '0'..='9' => {
+                n = n.checked_mul(10)?.checked_add(i64::from(c as u8 - b'0'))?;
+                continue;
+            }
+            'T' => {
+                time = true;
+                continue;
+            }
+            'W' => 7 * DAY_MIN,
+            'D' => DAY_MIN,
+            'H' => 60,
+            'M' if time => 1,
+            'S' => 0,
+            _ => return None,
+        };
+        total = total.checked_add(n.checked_mul(unit)?)?;
+        n = 0;
+    }
+    Some(total)
+}
+
+/// Text with its `\,`, `\;`, `\\` and line breaks undone (on one line).
+fn unescape(v: &str) -> String {
+    let mut out = String::with_capacity(v.len());
+    let mut chars = v.chars();
+    while let Some(c) = chars.next() {
+        match (c, c == '\\') {
+            (_, true) => match chars.next() {
+                Some('n' | 'N') => out.push(' '),
+                Some(other) => out.push(other),
+                None => {}
+            },
+            (c, false) => out.push(c),
+        }
+    }
+    out
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::calendar::dates::Day;
+
+    const DAY: i64 = 24 * 60;
+
+    fn utc_is_local(t: DateTime<Utc>) -> NaiveDateTime {
+        t.naive_utc()
+    }
+
+    fn day(y: i32, m: u8, d: u8) -> i64 {
+        Day { year: y, month: m, day: d }.number() * DAY
+    }
+
+    fn cal(events: &str) -> String {
+        format!("BEGIN:VCALENDAR\r\nVERSION:2.0\r\nPRODID:-//Test//EN\r\n{events}END:VCALENDAR\r\n")
+    }
+
+    fn all(text: &str) -> Vec<Event> {
+        read(text, day(2026, 1, 1), day(2027, 12, 31), &utc_is_local).expect("a calendar")
+    }
+
+    #[test]
+    fn a_web_page_is_no_calendar() {
+        assert_eq!(read("<!DOCTYPE html><html>Sign in</html>", 0, DAY, &utc_is_local), None);
+        assert_eq!(read("", 0, DAY, &utc_is_local), None);
+        assert_eq!(read(&cal(""), 0, DAY, &utc_is_local), Some(vec![]));
+    }
+
+    #[test]
+    fn the_calendar_says_its_name() {
+        assert_eq!(name(&cal("X-WR-CALNAME:Work\r\n")).as_deref(), Some("Work"));
+        assert_eq!(name(&cal("X-WR-CALNAME: \r\n")), None);
+        assert_eq!(name(&cal("")), None);
+    }
+
+    #[test]
+    fn a_meeting_comes_out_in_local_time() {
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:Stand-up\r\nDTSTART:20261210T093000Z\r\nDTEND:20261210T100000Z\r\nEND:VEVENT\r\n"));
+        assert_eq!(e, vec![Event { title: "Stand-up".into(), start: day(2026, 12, 10) + 9 * 60 + 30, end: day(2026, 12, 10) + 10 * 60, all_day: false }]);
+        // In India it is five and a half hours later.
+        let ist = |t: DateTime<Utc>| t.naive_utc() + chrono::Duration::minutes(330);
+        let e = read(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:x\r\nDTSTART:20261210T093000Z\r\nEND:VEVENT\r\n"), 0, day(2030, 1, 1), &ist).unwrap();
+        assert_eq!(e[0].start, day(2026, 12, 10) + 15 * 60);
+    }
+
+    #[test]
+    fn a_zoned_time_is_turned_into_local_time() {
+        // 9:00 in New York in winter is 14:00 UTC.
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:x\r\nDTSTART;TZID=America/New_York:20261210T090000\r\nDTEND;TZID=America/New_York:20261210T093000\r\nEND:VEVENT\r\n"));
+        assert_eq!((e[0].start, e[0].end), (day(2026, 12, 10) + 14 * 60, day(2026, 12, 10) + 14 * 60 + 30));
+    }
+
+    #[test]
+    fn outlooks_windows_zone_names_are_understood() {
+        // 9:00 in India is 3:30 UTC.
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:x\r\nDTSTART;TZID=India Standard Time:20261210T090000\r\nEND:VEVENT\r\n"));
+        assert_eq!(e[0].start, day(2026, 12, 10) + 3 * 60 + 30);
+    }
+
+    #[test]
+    fn a_time_without_a_zone_and_an_unknown_zone_stay_as_written() {
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:x\r\nDTSTART:20261210T090000\r\nEND:VEVENT\r\nBEGIN:VEVENT\r\nUID:b\r\nSUMMARY:y\r\nDTSTART;TZID=Nowhere Standard Time:20261211T090000\r\nEND:VEVENT\r\n"));
+        assert_eq!((e[0].start, e[1].start), (day(2026, 12, 10) + 9 * 60, day(2026, 12, 11) + 9 * 60));
+    }
+
+    #[test]
+    fn an_all_day_event_takes_its_day() {
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:Holiday\r\nDTSTART;VALUE=DATE:20261225\r\nEND:VEVENT\r\n"));
+        assert_eq!(e, vec![Event { title: "Holiday".into(), start: day(2026, 12, 25), end: day(2026, 12, 26), all_day: true }]);
+        let two = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:Trip\r\nDTSTART;VALUE=DATE:20261224\r\nDTEND;VALUE=DATE:20261226\r\nEND:VEVENT\r\n"));
+        assert_eq!((two[0].start, two[0].end), (day(2026, 12, 24), day(2026, 12, 26)));
+    }
+
+    #[test]
+    fn a_weekly_event_repeats_without_its_skipped_week() {
+        let e = all(&cal(
+            "BEGIN:VEVENT\r\nUID:w\r\nSUMMARY:Gym\r\nDTSTART:20261201T180000Z\r\nDTEND:20261201T190000Z\r\nRRULE:FREQ=WEEKLY;COUNT=4\r\nEXDATE:20261208T180000Z\r\nEND:VEVENT\r\n",
+        ));
+        let starts: Vec<i64> = e.iter().map(|e| e.start).collect();
+        assert_eq!(starts, [1, 15, 22].map(|d| day(2026, 12, d) + 18 * 60));
+        assert!(e.iter().all(|e| e.end - e.start == 60 && e.title == "Gym"));
+    }
+
+    #[test]
+    fn a_repeating_all_day_event_and_one_without_end_stay_in_the_window() {
+        let birthday = all(&cal("BEGIN:VEVENT\r\nUID:b\r\nSUMMARY:Birthday\r\nDTSTART;VALUE=DATE:20200310\r\nRRULE:FREQ=YEARLY\r\nEND:VEVENT\r\n"));
+        assert_eq!(birthday.iter().map(|e| e.start).collect::<Vec<_>>(), [day(2026, 3, 10), day(2027, 3, 10)]);
+        assert!(birthday.iter().all(|e| e.all_day));
+        let daily = all(&cal("BEGIN:VEVENT\r\nUID:d\r\nSUMMARY:x\r\nDTSTART:20261230T080000Z\r\nRRULE:FREQ=DAILY;UNTIL=20270102T080000Z\r\nEND:VEVENT\r\n"));
+        assert_eq!(daily.len(), 4);
+    }
+
+    #[test]
+    fn a_moved_time_of_a_repeating_event_replaces_the_planned_one() {
+        let e = all(&cal(
+            "BEGIN:VEVENT\r\nUID:m\r\nSUMMARY:Sync\r\nDTSTART:20261201T100000Z\r\nRRULE:FREQ=DAILY;COUNT=3\r\nEND:VEVENT\r\n\
+             BEGIN:VEVENT\r\nUID:m\r\nRECURRENCE-ID:20261202T100000Z\r\nSUMMARY:Sync (moved)\r\nDTSTART:20261202T150000Z\r\nEND:VEVENT\r\n",
+        ));
+        let got: Vec<(i64, &str)> = e.iter().map(|e| (e.start, e.title.as_str())).collect();
+        assert_eq!(got, [(day(2026, 12, 1) + 600, "Sync"), (day(2026, 12, 2) + 900, "Sync (moved)"), (day(2026, 12, 3) + 600, "Sync")]);
+    }
+
+    #[test]
+    fn cancelled_events_are_left_out_and_text_is_unescaped_and_unfolded() {
+        let e = all(&cal(
+            "BEGIN:VEVENT\r\nUID:c\r\nSTATUS:CANCELLED\r\nSUMMARY:Gone\r\nDTSTART:20261210T090000Z\r\nEND:VEVENT\r\n\
+             BEGIN:VEVENT\r\nUID:t\r\nSUMMARY:Lunch\\, with Sam\\; then a ve\r\n ry long walk\r\nDTSTART:20261210T120000Z\r\nEND:VEVENT\r\n",
+        ));
+        assert_eq!(e.len(), 1);
+        assert_eq!(e[0].title, "Lunch, with Sam; then a very long walk");
+    }
+
+    #[test]
+    fn a_duration_gives_the_end_and_a_nameless_event_has_a_title() {
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nDTSTART:20261210T090000Z\r\nDURATION:PT1H30M\r\nEND:VEVENT\r\n"));
+        assert_eq!((e[0].end - e[0].start, e[0].title.as_str()), (90, "Busy"));
+    }
+
+    #[test]
+    fn far_off_dates_and_huge_numbers_are_left_out_without_harm() {
+        let ist = |t: DateTime<Utc>| t.naive_utc() + chrono::Duration::minutes(330);
+        let odd = cal(
+            "BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:never ends\r\nDTSTART:99991231T235959Z\r\nEND:VEVENT\r\n\
+             BEGIN:VEVENT\r\nUID:b\r\nSUMMARY:ancient\r\nDTSTART:00010101T000000Z\r\nEND:VEVENT\r\n\
+             BEGIN:VEVENT\r\nUID:c\r\nSUMMARY:long\r\nDTSTART:20261210T090000Z\r\nDURATION:P99999999999999999W\r\nEND:VEVENT\r\n\
+             BEGIN:VEVENT\r\nUID:d\r\nRECURRENCE-ID:99991231T235959Z\r\nSUMMARY:x\r\nDTSTART:20261211T090000Z\r\nEND:VEVENT\r\n",
+        );
+        let e = read(&odd, 0, day(2030, 1, 1), &ist).unwrap();
+        let titles: Vec<&str> = e.iter().map(|e| e.title.as_str()).collect();
+        assert_eq!(titles, ["long", "x"]);
+    }
+
+    #[test]
+    fn rules_more_often_than_daily_show_the_event_once() {
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:x\r\nDTSTART:20200101T090000Z\r\nRRULE:FREQ=MINUTELY\r\nEND:VEVENT\r\n"));
+        assert!(e.is_empty(), "its one time was in 2020");
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:x\r\nDTSTART:20261210T090000Z\r\nRRULE:FREQ=HOURLY;COUNT=5\r\nEND:VEVENT\r\n"));
+        assert_eq!(e.len(), 1);
+    }
+
+    #[test]
+    fn events_without_an_id_are_not_taken_for_moved_ones() {
+        let e = all(&cal(
+            "BEGIN:VEVENT\r\nSUMMARY:mine\r\nDTSTART:20261210T090000Z\r\nEND:VEVENT\r\n\
+             BEGIN:VEVENT\r\nRECURRENCE-ID:20261210T090000Z\r\nSUMMARY:moved\r\nDTSTART:20261210T150000Z\r\nEND:VEVENT\r\n",
+        ));
+        assert_eq!(e.len(), 2);
+    }
+
+    #[test]
+    fn a_time_the_clock_skips_and_a_mozilla_zone_still_show() {
+        // New York skipped 2:30 on 8 March 2026: it is 3:30 then, 7:30 UTC.
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:x\r\nDTSTART;TZID=America/New_York:20260308T023000\r\nEND:VEVENT\r\n"));
+        assert_eq!(e[0].start, day(2026, 3, 8) + 7 * 60 + 30);
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:x\r\nDTSTART;TZID=/mozilla.org/20050126_1/America/New_York:20261210T090000\r\nEND:VEVENT\r\n"));
+        assert_eq!(e[0].start, day(2026, 12, 10) + 14 * 60);
+    }
+
+    #[test]
+    fn a_huge_calendar_is_cut_short_and_long_titles_too() {
+        let many: String = (0..MOST_EVENTS + 50)
+            .map(|i| format!("BEGIN:VEVENT\r\nUID:{i}\r\nSUMMARY:x\r\nDTSTART:20261210T{:02}{:02}00Z\r\nEND:VEVENT\r\n", (i / 60) % 24, i % 60))
+            .collect();
+        assert_eq!(all(&cal(&many)).len(), MOST_EVENTS);
+        // Thousands of daily repeats are cut short too.
+        let daily: String = (0..30).map(|i| format!("BEGIN:VEVENT\r\nUID:{i}\r\nSUMMARY:x\r\nDTSTART:20260101T0900{:02}Z\r\nRRULE:FREQ=MINUTELY\r\nEND:VEVENT\r\n", i)).collect();
+        assert!(all(&cal(&daily)).len() <= MOST_EVENTS);
+        let long = all(&cal(&format!("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:{}\r\nDTSTART:20261210T090000Z\r\nEND:VEVENT\r\n", "y".repeat(5000))));
+        assert_eq!(long[0].title.chars().count(), TITLE_MOST);
+    }
+
+    #[test]
+    fn a_broken_rule_still_shows_the_event_once() {
+        let e = all(&cal("BEGIN:VEVENT\r\nUID:a\r\nSUMMARY:x\r\nDTSTART:20261210T090000Z\r\nRRULE:FREQ=SOMETIMES\r\nEND:VEVENT\r\n"));
+        assert_eq!(e.len(), 1);
+    }
+}

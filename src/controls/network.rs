@@ -1,1 +1,58 @@
-Ly8hIFRoZSBXaS1GaSBuZXR3b3JrJ3MgbmFtZSBhbmQgdGhlIG1vYmlsZSBob3RzcG90LgoKdXNlIHdpbmRvd3M6Ok5ldHdvcmtpbmc6OkNvbm5lY3Rpdml0eTo6e0Nvbm5lY3Rpb25Qcm9maWxlLCBOZXR3b3JrSW5mb3JtYXRpb259Owp1c2Ugd2luZG93czo6TmV0d29ya2luZzo6TmV0d29ya09wZXJhdG9yczo6ewogICAgTmV0d29ya09wZXJhdG9yVGV0aGVyaW5nTWFuYWdlciwgVGV0aGVyaW5nQ2FwYWJpbGl0eSwgVGV0aGVyaW5nT3BlcmF0aW9uU3RhdHVzLCBUZXRoZXJpbmdPcGVyYXRpb25hbFN0YXRlLAp9OwoKZm4gaW50ZXJuZXQoKSAtPiBPcHRpb248Q29ubmVjdGlvblByb2ZpbGU+IHsKICAgIE5ldHdvcmtJbmZvcm1hdGlvbjo6R2V0SW50ZXJuZXRDb25uZWN0aW9uUHJvZmlsZSgpLm9rKCkKfQoKLy8vIFRoZSBjb25uZWN0ZWQgV2ktRmkgbmV0d29yaywgc2hvd24gdW5kZXIgdGhlIFdpLUZpIHRpbGUgbGlrZSBXaW5kb3dzIGRvZXMuCnB1YiBmbiB3aWZpX25hbWUoKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICBsZXQgcCA9IGludGVybmV0KCk/OwogICAgaWYgIXAuSXNXbGFuQ29ubmVjdGlvblByb2ZpbGUoKS5vaygpPyB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBwLlByb2ZpbGVOYW1lKCkub2soKS5tYXAofHN8IHMudG9fc3RyaW5nX2xvc3N5KCkpLmZpbHRlcih8c3wgIXMuaXNfZW1wdHkoKSkKfQoKZm4gdGV0aGVyaW5nKCkgLT4gT3B0aW9uPE5ldHdvcmtPcGVyYXRvclRldGhlcmluZ01hbmFnZXI+IHsKICAgIGxldCBwID0gaW50ZXJuZXQoKT87CiAgICBsZXQgY2FwID0gTmV0d29ya09wZXJhdG9yVGV0aGVyaW5nTWFuYWdlcjo6R2V0VGV0aGVyaW5nQ2FwYWJpbGl0eUZyb21Db25uZWN0aW9uUHJvZmlsZSgmcCkub2soKT87CiAgICBpZiBjYXAgIT0gVGV0aGVyaW5nQ2FwYWJpbGl0eTo6RW5hYmxlZCB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBOZXR3b3JrT3BlcmF0b3JUZXRoZXJpbmdNYW5hZ2VyOjpDcmVhdGVGcm9tQ29ubmVjdGlvblByb2ZpbGUoJnApLm9rKCkKfQoKLy8vIE5vbmUgd2hlbiB0aGlzIFBDIChvciBpdHMgY3VycmVudCBjb25uZWN0aW9uKSBjYW4ndCBzaGFyZSBhIGhvdHNwb3QuCnB1YiBmbiBob3RzcG90KCkgLT4gT3B0aW9uPGJvb2w+IHsKICAgIFNvbWUodGV0aGVyaW5nKCk/LlRldGhlcmluZ09wZXJhdGlvbmFsU3RhdGUoKS5vaygpPyA9PSBUZXRoZXJpbmdPcGVyYXRpb25hbFN0YXRlOjpPbikKfQoKcHViIGZuIHNldF9ob3RzcG90KG9uOiBib29sKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4gewogICAgbGV0IG0gPSB0ZXRoZXJpbmcoKS5va19vcl9lbHNlKHx8IGshKCJNb2JpbGUgaG90c3BvdCBpc24ndCBhdmFpbGFibGUgb24gdGhpcyBjb25uZWN0aW9uIikudG9fc3RyaW5nKCkpPzsKICAgIGxldCBvcCA9IGlmIG9uIHsgbS5TdGFydFRldGhlcmluZ0FzeW5jKCkgfSBlbHNlIHsgbS5TdG9wVGV0aGVyaW5nQXN5bmMoKSB9OwogICAgbGV0IHIgPSBvcC5hbmRfdGhlbih8b3B8IG9wLmpvaW4oKSkubWFwX2Vycih8ZXwgZS5tZXNzYWdlKCkudG9fc3RyaW5nKCkpPzsKICAgIG1hdGNoIHIuU3RhdHVzKCkgewogICAgICAgIE9rKFRldGhlcmluZ09wZXJhdGlvblN0YXR1czo6U3VjY2VzcykgPT4gT2soKCkpLAogICAgICAgIF8gPT4gRXJyKGshKCJXaW5kb3dzIGRpZG4ndCBjaGFuZ2UgdGhlIG1vYmlsZSBob3RzcG90IikuaW50bygpKSwKICAgIH0KfQoKY29uc3QgTUlSQUNBU1RfUFJPVE9DT0w6ICZzdHIgPSAiezA0MDdkMjRlLTUzZGUtNGM5YS05YmExLTljZWQ1NDY0MTE4OH0iOwoKLy8vIFdpcmVsZXNzIGRpc3BsYXlzIFdpbmRvd3MgaGFzIGZvdW5kIGZvciBjYXN0aW5nLgpwdWIgZm4gY2FzdF90YXJnZXRzKCkgLT4gVmVjPFN0cmluZz4gewogICAgbGV0IGFxcyA9IGZvcm1hdCEoIlN5c3RlbS5EZXZpY2VzLkFlcC5Qcm90b2NvbElkOj1cIntNSVJBQ0FTVF9QUk9UT0NPTH1cIiIpOwogICAgbGV0IG11dCBuYW1lczogVmVjPFN0cmluZz4gPSBzdXBlcjo6Ymx1ZXRvb3RoOjphZXBfZmluZCgmYXFzLCAmW10pCiAgICAgICAgLml0ZXIoKQogICAgICAgIC5maWx0ZXJfbWFwKHxkfCBkLk5hbWUoKS5vaygpLm1hcCh8bnwgbi50b19zdHJpbmdfbG9zc3koKSkpCiAgICAgICAgLmZpbHRlcih8bnwgIW4uaXNfZW1wdHkoKSkKICAgICAgICAuY29sbGVjdCgpOwogICAgbmFtZXMuc29ydCgpOwogICAgbmFtZXMuZGVkdXAoKTsKICAgIG5hbWVzCn0K
+//! The Wi-Fi network's name and the mobile hotspot.
+
+use windows::Networking::Connectivity::{ConnectionProfile, NetworkInformation};
+use windows::Networking::NetworkOperators::{
+    NetworkOperatorTetheringManager, TetheringCapability, TetheringOperationStatus, TetheringOperationalState,
+};
+
+fn internet() -> Option<ConnectionProfile> {
+    NetworkInformation::GetInternetConnectionProfile().ok()
+}
+
+/// The connected Wi-Fi network, shown under the Wi-Fi tile like Windows does.
+pub fn wifi_name() -> Option<String> {
+    let p = internet()?;
+    if !p.IsWlanConnectionProfile().ok()? {
+        return None;
+    }
+    p.ProfileName().ok().map(|s| s.to_string_lossy()).filter(|s| !s.is_empty())
+}
+
+fn tethering() -> Option<NetworkOperatorTetheringManager> {
+    let p = internet()?;
+    let cap = NetworkOperatorTetheringManager::GetTetheringCapabilityFromConnectionProfile(&p).ok()?;
+    if cap != TetheringCapability::Enabled {
+        return None;
+    }
+    NetworkOperatorTetheringManager::CreateFromConnectionProfile(&p).ok()
+}
+
+/// None when this PC (or its current connection) can't share a hotspot.
+pub fn hotspot() -> Option<bool> {
+    Some(tethering()?.TetheringOperationalState().ok()? == TetheringOperationalState::On)
+}
+
+pub fn set_hotspot(on: bool) -> Result<(), String> {
+    let m = tethering().ok_or_else(|| k!("Mobile hotspot isn't available on this connection").to_string())?;
+    let op = if on { m.StartTetheringAsync() } else { m.StopTetheringAsync() };
+    let r = op.and_then(|op| op.join()).map_err(|e| e.message().to_string())?;
+    match r.Status() {
+        Ok(TetheringOperationStatus::Success) => Ok(()),
+        _ => Err(k!("Windows didn't change the mobile hotspot").into()),
+    }
+}
+
+const MIRACAST_PROTOCOL: &str = "{0407d24e-53de-4c9a-9ba1-9ced54641188}";
+
+/// Wireless displays Windows has found for casting.
+pub fn cast_targets() -> Vec<String> {
+    let aqs = format!("System.Devices.Aep.ProtocolId:=\"{MIRACAST_PROTOCOL}\"");
+    let mut names: Vec<String> = super::bluetooth::aep_find(&aqs, &[])
+        .iter()
+        .filter_map(|d| d.Name().ok().map(|n| n.to_string_lossy()))
+        .filter(|n| !n.is_empty())
+        .collect();
+    names.sort();
+    names.dedup();
+    names
+}

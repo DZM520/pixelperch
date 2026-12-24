@@ -1,1 +1,270 @@
-Ly8hIFRoZSBpY29ucyBhcHBzIGhhdmUgYWRkZWQsIGtlcHQgYnkgV2luZG93cycgb3duIHJ1bGVzLg0KDQp1c2Ugc3VwZXI6OnBhcnNlOjp7TklGX0lDT04sIE5JRl9NRVNTQUdFLCBOSUZfU1RBVEUsIE5JRl9USVAsIE5JTV9BREQsIE5JTV9ERUxFVEUsIE5JTV9NT0RJRlksIE5JTV9TRVRGT0NVUywgTklNX1NFVFZFUlNJT04sIE5JU19ISURERU4sIFRyYXlNc2d9Ow0KcHViIHVzZSBzdXBlcjo6cGFyc2U6OlRyYXlJZDsNCg0KLy8vIE9uZSBpY29uIGluIHRoZSBub3RpZmljYXRpb24gYXJlYS4gYElgIGlzIGl0cyBwaWN0dXJlLg0KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEpXQ0KcHViIHN0cnVjdCBUcmF5SWNvbjxJPiB7DQogICAgcHViIGlkOiBUcmF5SWQsDQogICAgcHViIGh3bmQ6IHUzMiwNCiAgICBwdWIgdWlkOiB1MzIsDQogICAgLy8vIFRoZSBtZXNzYWdlIHRoZSBhcHAgd2FudHMgaXRzIGNsaWNrcyBhcy4NCiAgICBwdWIgY2FsbGJhY2s6IHUzMiwNCiAgICBwdWIgaWNvbjogT3B0aW9uPEk+LA0KICAgIHB1YiB0aXA6IFN0cmluZywNCiAgICBwdWIgaGlkZGVuOiBib29sLA0KICAgIHB1YiB2ZXJzaW9uOiB1MzIsDQogICAgLy8vIFRoZSBhcHAncyBwcm9ncmFtIChpdHMgd2luZG93J3MgcHJvY2VzcykuDQogICAgcHViIGV4ZTogU3RyaW5nLA0KfQ0KDQovLy8gRXZlcnkgaWNvbiwgaW4gdGhlIG9yZGVyIHRoZXkgd2VyZSBhZGRlZC4NCiNbZGVyaXZlKERlYnVnKV0NCnB1YiBzdHJ1Y3QgVHJheVN0b3JlPEk+IHsNCiAgICBpY29uczogVmVjPFRyYXlJY29uPEk+PiwNCiAgICAvLy8gVGhvc2UgdGFrZW4gZnJvbSBXaW5kb3dzJyB0YXNrYmFyIHRoYXQgdGhlaXIgYXBwcyBoYXZlbid0IGFkZGVkIHlldC4NCiAgICBhZG9wdGVkOiBWZWM8VHJheUlkPiwNCn0NCg0KaW1wbDxJPiBEZWZhdWx0IGZvciBUcmF5U3RvcmU8ST4gew0KICAgIGZuIGRlZmF1bHQoKSAtPiBTZWxmIHsNCiAgICAgICAgVHJheVN0b3JlIHsgaWNvbnM6IFZlYzo6bmV3KCksIGFkb3B0ZWQ6IFZlYzo6bmV3KCkgfQ0KICAgIH0NCn0NCg0KaW1wbDxJOiBDbG9uZT4gVHJheVN0b3JlPEk+IHsNCiAgICAvLy8gQXBwbGllcyBvbmUgbWVzc2FnZTogKHdoZXRoZXIgV2luZG93cyB3b3VsZCBhY2NlcHQgaXQsIHdoZXRoZXIgd2hhdA0KICAgIC8vLyB0aGUgYmFyIHNob3dzIGNoYW5nZWQpLg0KICAgIHB1YiBmbiBhcHBseSgmbXV0IHNlbGYsIG06ICZUcmF5TXNnLCBpY29uOiBPcHRpb248ST4sIGV4ZTogJnN0cikgLT4gKGJvb2wsIGJvb2wpIHsNCiAgICAgICAgbGV0IGlkID0gbS5pZCgpOw0KICAgICAgICBsZXQgYXQgPSBzZWxmLmljb25zLml0ZXIoKS5wb3NpdGlvbih8dHwgdC5pZCA9PSBpZCk7DQogICAgICAgIG1hdGNoIChtLm9wLCBhdCkgew0KICAgICAgICAgICAgKE5JTV9BREQsIE5vbmUpID0+IHsNCiAgICAgICAgICAgICAgICBsZXQgYmxhbmsgPSBUcmF5SWNvbiB7DQogICAgICAgICAgICAgICAgICAgIGlkLA0KICAgICAgICAgICAgICAgICAgICBod25kOiBtLmh3bmQsDQogICAgICAgICAgICAgICAgICAgIHVpZDogbS51aWQsDQogICAgICAgICAgICAgICAgICAgIGNhbGxiYWNrOiAwLA0KICAgICAgICAgICAgICAgICAgICBpY29uOiBOb25lLA0KICAgICAgICAgICAgICAgICAgICB0aXA6IFN0cmluZzo6bmV3KCksDQogICAgICAgICAgICAgICAgICAgIGhpZGRlbjogZmFsc2UsDQogICAgICAgICAgICAgICAgICAgIHZlcnNpb246IDAsDQogICAgICAgICAgICAgICAgICAgIGV4ZTogZXhlLnRvX3N0cmluZygpLA0KICAgICAgICAgICAgICAgIH07DQogICAgICAgICAgICAgICAgc2VsZi5pY29ucy5wdXNoKHVwZGF0ZWQoYmxhbmssIG0sIGljb24pKTsNCiAgICAgICAgICAgICAgICAodHJ1ZSwgdHJ1ZSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIChOSU1fQURELCBTb21lKGkpKSBpZiBzZWxmLmFkb3B0ZWQuY29udGFpbnMoJmlkKSA9PiB7DQogICAgICAgICAgICAgICAgc2VsZi5hZG9wdGVkLnJldGFpbih8YXwgKmEgIT0gaWQpOw0KICAgICAgICAgICAgICAgIC8vIEl0cyB2ZXJzaW9uIHdhcyBhIGd1ZXNzOyB0aGUgYXBwIHNheXMgaXQgbmV4dCwgaWYgaXQgaGFzIG9uZS4NCiAgICAgICAgICAgICAgICBzZWxmLmljb25zW2ldID0gVHJheUljb24geyB2ZXJzaW9uOiAwLCAuLnVwZGF0ZWQoc2VsZi5pY29uc1tpXS5jbG9uZSgpLCBtLCBpY29uKSB9Ow0KICAgICAgICAgICAgICAgICh0cnVlLCB0cnVlKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgKE5JTV9NT0RJRlksIFNvbWUoaSkpID0+IHsNCiAgICAgICAgICAgICAgICBzZWxmLmljb25zW2ldID0gdXBkYXRlZChzZWxmLmljb25zW2ldLmNsb25lKCksIG0sIGljb24pOw0KICAgICAgICAgICAgICAgICh0cnVlLCB0cnVlKQ0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgKE5JTV9ERUxFVEUsIFNvbWUoaSkpID0+IHsNCiAgICAgICAgICAgICAgICBzZWxmLmljb25zLnJlbW92ZShpKTsNCiAgICAgICAgICAgICAgICBzZWxmLmFkb3B0ZWQucmV0YWluKHxhfCAqYSAhPSBpZCk7DQogICAgICAgICAgICAgICAgKHRydWUsIHRydWUpDQogICAgICAgICAgICB9DQogICAgICAgICAgICAoTklNX1NFVEZPQ1VTLCBfKSA9PiAodHJ1ZSwgZmFsc2UpLA0KICAgICAgICAgICAgKE5JTV9TRVRWRVJTSU9OLCBTb21lKGkpKSA9PiB7DQogICAgICAgICAgICAgICAgc2VsZi5pY29uc1tpXSA9IFRyYXlJY29uIHsgdmVyc2lvbjogbS52ZXJzaW9uLCAuLnNlbGYuaWNvbnNbaV0uY2xvbmUoKSB9Ow0KICAgICAgICAgICAgICAgICh0cnVlLCBmYWxzZSkNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIF8gPT4gKGZhbHNlLCBmYWxzZSksDQogICAgICAgIH0NCiAgICB9DQoNCiAgICBwdWIgZm4gaWNvbnMoJnNlbGYpIC0+ICZbVHJheUljb248ST5dIHsNCiAgICAgICAgJnNlbGYuaWNvbnMNCiAgICB9DQoNCiAgICAvLy8gQWRkcyBhbiBpY29uIFdpbmRvd3MnIHRhc2tiYXIgYWxyZWFkeSBoZWxkLCB1bmxlc3MgaXRzIGFwcCBoYXMgc2VudA0KICAgIC8vLyBpdCBtZWFud2hpbGU7IHdoZXRoZXIgaXQgd2FzIGFkZGVkLg0KICAgIHB1YiBmbiBhZG9wdCgmbXV0IHNlbGYsIGljb246IFRyYXlJY29uPEk+KSAtPiBib29sIHsNCiAgICAgICAgaWYgc2VsZi5pY29ucy5pdGVyKCkuYW55KHx0fCB0LmlkID09IGljb24uaWQpIHsNCiAgICAgICAgICAgIHJldHVybiBmYWxzZTsNCiAgICAgICAgfQ0KICAgICAgICBzZWxmLmFkb3B0ZWQucHVzaChpY29uLmlkKTsNCiAgICAgICAgc2VsZi5pY29ucy5wdXNoKGljb24pOw0KICAgICAgICB0cnVlDQogICAgfQ0KDQogICAgLy8vIEFkb3B0ZWQgaWNvbnMgd2hvc2UgYXBwIGhhc24ndCBzYWlkIHdoZXJlIHRoZWlyIGNsaWNrcyBnby4NCiAgICBwdWIgZm4gc2lsZW50KCZzZWxmKSAtPiBWZWM8VHJheUlkPiB7DQogICAgICAgIHNlbGYuaWNvbnMuaXRlcigpLmZpbHRlcih8dHwgdC5jYWxsYmFjayA9PSAwICYmIHNlbGYuYWRvcHRlZC5jb250YWlucygmdC5pZCkpLm1hcCh8dHwgdC5pZCkuY29sbGVjdCgpDQogICAgfQ0KDQogICAgLy8vIFRoZSBpY29ucyB0YWtlbiBmcm9tIFdpbmRvd3MnIHRhc2tiYXIgdGhhdCB0aGVpciBhcHBzIGhhdmVuJ3QgYWRkZWQNCiAgICAvLy8gc2luY2U6IChpZCwgd2luZG93LCB1aWQpLg0KICAgIHB1YiBmbiBhZG9wdGVkKCZzZWxmKSAtPiBWZWM8KFRyYXlJZCwgdTMyLCB1MzIpPiB7DQogICAgICAgIHNlbGYuaWNvbnMuaXRlcigpLmZpbHRlcih8dHwgc2VsZi5hZG9wdGVkLmNvbnRhaW5zKCZ0LmlkKSkubWFwKHx0fCAodC5pZCwgdC5od25kLCB0LnVpZCkpLmNvbGxlY3QoKQ0KICAgIH0NCg0KICAgIC8vLyBEcm9wcyB0aG9zZSBvZiBgaWRzYCB0aGF0IGFyZSBzdGlsbCBvbmx5IHRha2VuIGZyb20gV2luZG93cycgdGFza2JhciwNCiAgICAvLy8gb25jZSBpdCBsZXQgZ28gb2YgdGhlbSAoRXhwbG9yZXIgcmVtb3ZlcyBpdHMgb3duIGljb25zLCBCbHVldG9vdGgncw0KICAgIC8vLyBzYXksIHdpdGhvdXQgdGVsbGluZyB1cyk7IHdoZXRoZXIgdGhlcmUgd2VyZSBhbnkuDQogICAgcHViIGZuIGRyb3BfYWRvcHRlZCgmbXV0IHNlbGYsIGlkczogJltUcmF5SWRdKSAtPiBib29sIHsNCiAgICAgICAgbGV0IGdvbmUgPSB8dDogJlRyYXlJY29uPEk+fCBpZHMuY29udGFpbnMoJnQuaWQpICYmIHNlbGYuYWRvcHRlZC5jb250YWlucygmdC5pZCk7DQogICAgICAgIGxldCBiZWZvcmUgPSBzZWxmLmljb25zLmxlbigpOw0KICAgICAgICBsZXQga2VwdDogVmVjPFRyYXlJY29uPEk+PiA9IHNlbGYuaWNvbnMuaXRlcigpLmZpbHRlcih8dHwgIWdvbmUodCkpLmNsb25lZCgpLmNvbGxlY3QoKTsNCiAgICAgICAgc2VsZi5pY29ucyA9IGtlcHQ7DQogICAgICAgIHNlbGYuYWRvcHRlZC5yZXRhaW4ofGF8ICFpZHMuY29udGFpbnMoYSkpOw0KICAgICAgICBzZWxmLmljb25zLmxlbigpICE9IGJlZm9yZQ0KICAgIH0NCg0KICAgIC8vLyBEcm9wcyB0aGUgaWNvbnMgd2hvc2Ugd2luZG93IGlzbid0IGBhbGl2ZWA7IHdoZXRoZXIgdGhlcmUgd2VyZSBhbnkuDQogICAgcHViIGZuIHJlbW92ZV9kZWFkKCZtdXQgc2VsZiwgYWxpdmU6IGltcGwgRm4odTMyKSAtPiBib29sKSAtPiBib29sIHsNCiAgICAgICAgbGV0IGRlYWQ6IFZlYzx1MzI+ID0gc2VsZi5pY29ucy5pdGVyKCkubWFwKHx0fCB0Lmh3bmQpLmZpbHRlcih8aHwgIWFsaXZlKCpoKSkuY29sbGVjdCgpOw0KICAgICAgICBkZWFkLmludG9faXRlcigpLmZvbGQoZmFsc2UsIHxhbnksIGh8IHNlbGYucmVtb3ZlX3dpbmRvdyhoKSB8fCBhbnkpDQogICAgfQ0KDQogICAgLy8vIERyb3BzIHRoZSBpY29ucyBvZiBhIHdpbmRvdyB0aGF0IGlzIGdvbmU7IHdoZXRoZXIgdGhlcmUgd2VyZSBhbnkuDQogICAgcHViIGZuIHJlbW92ZV93aW5kb3coJm11dCBzZWxmLCBod25kOiB1MzIpIC0+IGJvb2wgew0KICAgICAgICBsZXQgYmVmb3JlID0gc2VsZi5pY29ucy5sZW4oKTsNCiAgICAgICAgc2VsZi5pY29ucy5yZXRhaW4ofHR8IHQuaHduZCAhPSBod25kKTsNCiAgICAgICAgc2VsZi5hZG9wdGVkLnJldGFpbih8YXwgc2VsZi5pY29ucy5pdGVyKCkuYW55KHx0fCB0LmlkID09ICphKSk7DQogICAgICAgIHNlbGYuaWNvbnMubGVuKCkgIT0gYmVmb3JlDQogICAgfQ0KfQ0KDQovLy8gYHRgIHdpdGggdGhlIGZpZWxkcyBgbWAgY2FycmllcyAoZWFjaCBvbmx5IHVuZGVyIGl0cyBmbGFnKS4NCmZuIHVwZGF0ZWQ8ST4odDogVHJheUljb248ST4sIG06ICZUcmF5TXNnLCBpY29uOiBPcHRpb248ST4pIC0+IFRyYXlJY29uPEk+IHsNCiAgICBsZXQgaGFzID0gfGY6IHUzMnwgbS5mbGFncyAmIGYgIT0gMDsNCiAgICBUcmF5SWNvbiB7DQogICAgICAgIC8vIEEgR1VJRCBpY29uIG1heSBtb3ZlIHRvIGFub3RoZXIgd2luZG93Lg0KICAgICAgICBod25kOiBpZiBtLmd1aWQuaXNfc29tZSgpICYmIG0uaHduZCAhPSAwIHsgbS5od25kIH0gZWxzZSB7IHQuaHduZCB9LA0KICAgICAgICBjYWxsYmFjazogaWYgaGFzKE5JRl9NRVNTQUdFKSB7IG0uY2FsbGJhY2sgfSBlbHNlIHsgdC5jYWxsYmFjayB9LA0KICAgICAgICBpY29uOiBpZiBoYXMoTklGX0lDT04pIHsgaWNvbiB9IGVsc2UgeyB0Lmljb24gfSwNCiAgICAgICAgdGlwOiBpZiBoYXMoTklGX1RJUCkgeyBtLnRpcC5jbG9uZSgpIH0gZWxzZSB7IHQudGlwIH0sDQogICAgICAgIGhpZGRlbjogaWYgaGFzKE5JRl9TVEFURSkgJiYgbS5zdGF0ZV9tYXNrICYgTklTX0hJRERFTiAhPSAwIHsgbS5zdGF0ZSAmIE5JU19ISURERU4gIT0gMCB9IGVsc2UgeyB0LmhpZGRlbiB9LA0KICAgICAgICAuLnQNCiAgICB9DQp9DQoNCiNbY2ZnKHRlc3QpXQ0KbW9kIHRlc3RzIHsNCiAgICB1c2Ugc3VwZXI6OnN1cGVyOjpwYXJzZTo6e3BhcnNlX3RyYXksIHRlc3RzOjpuaWR9Ow0KICAgIHVzZSBzdXBlcjo6KjsNCg0KICAgICNbdGVzdF0NCiAgICBmbiBzdG9yZV9hZGRfbW9kaWZ5X2RlbGV0ZV9mb2xsb3dfd2luZG93c19ydWxlcygpIHsNCiAgICAgICAgbGV0IG11dCBzOiBUcmF5U3RvcmU8dTg+ID0gVHJheVN0b3JlOjpkZWZhdWx0KCk7DQogICAgICAgIGxldCBhZGQgPSBwYXJzZV90cmF5KCZuaWQoMCwgOTU2LCAyIHwgNCwgMSwgMSwgMCwgMywgImEiLCAwLCAwLCAwLCBOb25lKSkudW53cmFwKCk7DQogICAgICAgIGFzc2VydF9lcSEocy5hcHBseSgmYWRkLCBTb21lKDMpLCAieC5leGUiKSwgKHRydWUsIHRydWUpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLmFwcGx5KCZhZGQsIFNvbWUoMyksICJ4LmV4ZSIpLjAsIGZhbHNlKTsNCiAgICAgICAgbGV0IG1vZGlmeV9taXNzaW5nID0gcGFyc2VfdHJheSgmbmlkKDEsIDk1NiwgNCwgOSwgOSwgMCwgMCwgImIiLCAwLCAwLCAwLCBOb25lKSkudW53cmFwKCk7DQogICAgICAgIGFzc2VydF9lcSEocy5hcHBseSgmbW9kaWZ5X21pc3NpbmcsIE5vbmUsICJ4LmV4ZSIpLjAsIGZhbHNlKTsNCiAgICAgICAgbGV0IGRlbCA9IHBhcnNlX3RyYXkoJm5pZCgyLCA5NTYsIDAsIDEsIDEsIDAsIDAsICIiLCAwLCAwLCAwLCBOb25lKSkudW53cmFwKCk7DQogICAgICAgIGFzc2VydF9lcSEocy5hcHBseSgmZGVsLCBOb25lLCAieC5leGUiKSwgKHRydWUsIHRydWUpKTsNCiAgICAgICAgYXNzZXJ0IShzLmljb25zKCkuaXNfZW1wdHkoKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGZpZWxkc19jaGFuZ2Vfb25seV91bmRlcl90aGVpcl9mbGFncygpIHsNCiAgICAgICAgbGV0IG11dCBzOiBUcmF5U3RvcmU8dTg+ID0gVHJheVN0b3JlOjpkZWZhdWx0KCk7DQogICAgICAgIGxldCBhZGQgPSBwYXJzZV90cmF5KCZuaWQoMCwgOTU2LCAxIHwgMiB8IDQsIDEsIDEsIDB4NDAxLCAzLCAiZmlyc3QiLCAwLCAwLCAwLCBOb25lKSkudW53cmFwKCk7DQogICAgICAgIHMuYXBwbHkoJmFkZCwgU29tZSgzKSwgInguZXhlIik7DQogICAgICAgIGxldCB0aXBfb25seSA9IHBhcnNlX3RyYXkoJm5pZCgxLCA5NTYsIDQsIDEsIDEsIDB4OTk5LCA4LCAic2Vjb25kIiwgMCwgMCwgMCwgTm9uZSkpLnVud3JhcCgpOw0KICAgICAgICBhc3NlcnRfZXEhKHMuYXBwbHkoJnRpcF9vbmx5LCBTb21lKDgpLCAieS5leGUiKSwgKHRydWUsIHRydWUpKTsNCiAgICAgICAgbGV0IHQgPSAmcy5pY29ucygpWzBdOw0KICAgICAgICBhc3NlcnRfZXEhKCh0LnRpcC5hc19zdHIoKSwgdC5jYWxsYmFjaywgdC5pY29uLCB0LmV4ZS5hc19zdHIoKSksICgic2Vjb25kIiwgMHg0MDEsIFNvbWUoMyksICJ4LmV4ZSIpKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gZ3VpZF9pY29uc19hcmVfbWF0Y2hlZF9ieV9ndWlkX25vdF93aW5kb3coKSB7DQogICAgICAgIGxldCBtdXQgczogVHJheVN0b3JlPHU4PiA9IFRyYXlTdG9yZTo6ZGVmYXVsdCgpOw0KICAgICAgICBsZXQgYWRkID0gcGFyc2VfdHJheSgmbmlkKDAsIDk1NiwgNCwgMSwgMSwgMCwgMCwgImEiLCAwLCAwLCAwLCBTb21lKDcpKSkudW53cmFwKCk7DQogICAgICAgIGFzc2VydCEocy5hcHBseSgmYWRkLCBOb25lLCAieC5leGUiKS4wKTsNCiAgICAgICAgbGV0IG1vZGlmeSA9IHBhcnNlX3RyYXkoJm5pZCgxLCA5NTYsIDQsIDIsIDUsIDAsIDAsICJiIiwgMCwgMCwgMCwgU29tZSg3KSkpLnVud3JhcCgpOw0KICAgICAgICBhc3NlcnQhKHMuYXBwbHkoJm1vZGlmeSwgTm9uZSwgInguZXhlIikuMCk7DQogICAgICAgIGFzc2VydF9lcSEocy5pY29ucygpLmxlbigpLCAxKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLmljb25zKClbMF0udGlwLCAiYiIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBoaWRkZW5fc3RhdGVfYW5kX3ZlcnNpb25fYXJlX2tlcHQoKSB7DQogICAgICAgIGxldCBtdXQgczogVHJheVN0b3JlPHU4PiA9IFRyYXlTdG9yZTo6ZGVmYXVsdCgpOw0KICAgICAgICBzLmFwcGx5KCZwYXJzZV90cmF5KCZuaWQoMCwgOTU2LCAwLCAxLCAxLCAwLCAwLCAiIiwgMCwgMCwgMCwgTm9uZSkpLnVud3JhcCgpLCBOb25lLCAieC5leGUiKTsNCiAgICAgICAgbGV0IGhpZGUgPSBwYXJzZV90cmF5KCZuaWQoMSwgOTU2LCA4LCAxLCAxLCAwLCAwLCAiIiwgMSwgMSwgMCwgTm9uZSkpLnVud3JhcCgpOw0KICAgICAgICBzLmFwcGx5KCZoaWRlLCBOb25lLCAieC5leGUiKTsNCiAgICAgICAgYXNzZXJ0IShzLmljb25zKClbMF0uaGlkZGVuKTsNCiAgICAgICAgbGV0IHY0ID0gcGFyc2VfdHJheSgmbmlkKDQsIDk1NiwgMCwgMSwgMSwgMCwgMCwgIiIsIDAsIDAsIDQsIE5vbmUpKS51bndyYXAoKTsNCiAgICAgICAgYXNzZXJ0IShzLmFwcGx5KCZ2NCwgTm9uZSwgInguZXhlIikuMCk7DQogICAgICAgIGFzc2VydF9lcSEocy5pY29ucygpWzBdLnZlcnNpb24sIDQpOw0KICAgICAgICBsZXQgdW5tYXNrZWQgPSBwYXJzZV90cmF5KCZuaWQoMSwgOTU2LCA4LCAxLCAxLCAwLCAwLCAiIiwgMCwgMCwgMCwgTm9uZSkpLnVud3JhcCgpOw0KICAgICAgICBzLmFwcGx5KCZ1bm1hc2tlZCwgTm9uZSwgInguZXhlIik7DQogICAgICAgIGFzc2VydCEocy5pY29ucygpWzBdLmhpZGRlbiwgImEgc3RhdGUgY2hhbmdlIG91dHNpZGUgdGhlIG1hc2sgbGVhdmVzIGl0IGhpZGRlbiIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhbl9hZG9wdGVkX2ljb25fZm9sbG93c19pdHNfYXBwX2Zyb21fdGhlbl9vbigpIHsNCiAgICAgICAgbGV0IGhlbGQgPSBUcmF5SWNvbiB7IGlkOiBUcmF5SWQ6OldpbmRvdygxLCAxKSwgaHduZDogMSwgdWlkOiAxLCBjYWxsYmFjazogMHhCMDAsIGljb246IFNvbWUoMSksIHRpcDogIm9sZCIuaW50bygpLCBoaWRkZW46IGZhbHNlLCB2ZXJzaW9uOiAzLCBleGU6ICJ4LmV4ZSIuaW50bygpIH07DQogICAgICAgIGxldCBtdXQgczogVHJheVN0b3JlPHU4PiA9IFRyYXlTdG9yZTo6ZGVmYXVsdCgpOw0KICAgICAgICBhc3NlcnQhKHMuYWRvcHQoaGVsZC5jbG9uZSgpKSk7DQogICAgICAgIGFzc2VydCEoIXMuYWRvcHQoaGVsZC5jbG9uZSgpKSwgIm9ubHkgb25jZSIpOw0KICAgICAgICAvLyBJdHMgYXBwIG1heSBzdGlsbCBhZGQgaXQ6IGFjY2VwdGVkLCBhbmQgYnJvdWdodCB1cCB0byBkYXRlLg0KICAgICAgICBsZXQgYWRkID0gcGFyc2VfdHJheSgmbmlkKDAsIDk1NiwgMSB8IDIgfCA0LCAxLCAxLCAweDQwMSwgMywgIm5ldyIsIDAsIDAsIDAsIE5vbmUpKS51bndyYXAoKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLmFwcGx5KCZhZGQsIFNvbWUoMyksICJ4LmV4ZSIpLCAodHJ1ZSwgdHJ1ZSkpOw0KICAgICAgICBhc3NlcnRfZXEhKChzLmljb25zKCkubGVuKCksIHMuaWNvbnMoKVswXS5jYWxsYmFjaywgcy5pY29ucygpWzBdLnRpcC5hc19zdHIoKSksICgxLCAweDQwMSwgIm5ldyIpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLmljb25zKClbMF0udmVyc2lvbiwgMCwgImFuIGFkZGVkIGljb24gc3RhcnRzIHdpdGggdGhlIHBsYWluIG1lc3NhZ2VzIik7DQogICAgICAgIC8vIE5vdyBpdCBpcyBhbiBvcmRpbmFyeSBpY29uOiBhIHNlY29uZCBhZGQgaXMgcmVmdXNlZC4NCiAgICAgICAgYXNzZXJ0X2VxIShzLmFwcGx5KCZhZGQsIFNvbWUoMyksICJ4LmV4ZSIpLCAoZmFsc2UsIGZhbHNlKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFuX2Fkb3B0ZWRfaWNvbl9pc19zaWxlbnRfdW50aWxfaXRzX2FwcF9zYXlzX3doZXJlX2NsaWNrc19nbygpIHsNCiAgICAgICAgbGV0IGhlbGQgPSB8dWlkLCBjYWxsYmFja3wgVHJheUljb24geyBpZDogVHJheUlkOjpXaW5kb3codWlkLCAxKSwgaHduZDogdWlkLCB1aWQ6IDEsIGNhbGxiYWNrLCBpY29uOiBTb21lKDEpLCB0aXA6IFN0cmluZzo6bmV3KCksIGhpZGRlbjogZmFsc2UsIHZlcnNpb246IDAsIGV4ZTogInguZXhlIi5pbnRvKCkgfTsNCiAgICAgICAgbGV0IG11dCBzOiBUcmF5U3RvcmU8dTg+ID0gVHJheVN0b3JlOjpkZWZhdWx0KCk7DQogICAgICAgIHMuYWRvcHQoaGVsZCgxLCAwKSk7DQogICAgICAgIHMuYWRvcHQoaGVsZCgyLCAweEIwMCkpOw0KICAgICAgICAvLyBBbiBhcHAgbWF5IHdhbnQgbm8gY2xpY2tzIGF0IGFsbDogdGhhdCBvbmUgaXNuJ3Qgc2lsZW50Lg0KICAgICAgICBzLmFwcGx5KCZwYXJzZV90cmF5KCZuaWQoMCwgOTU2LCA0LCAzLCAxLCAwLCAwLCAiYyIsIDAsIDAsIDAsIE5vbmUpKS51bndyYXAoKSwgTm9uZSwgInkuZXhlIik7DQogICAgICAgIGFzc2VydF9lcSEocy5zaWxlbnQoKSwgdmVjIVtUcmF5SWQ6OldpbmRvdygxLCAxKV0pOw0KICAgICAgICBzLmFwcGx5KCZwYXJzZV90cmF5KCZuaWQoMSwgOTU2LCA0LCAxLCAxLCAwLCAwLCAidGlwIiwgMCwgMCwgMCwgTm9uZSkpLnVud3JhcCgpLCBOb25lLCAieC5leGUiKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLnNpbGVudCgpLmxlbigpLCAxLCAiYSBuZXcgdGlwIGFsb25lIGRvZXNuJ3QgaGVscCIpOw0KICAgICAgICBzLmFwcGx5KCZwYXJzZV90cmF5KCZuaWQoMCwgOTU2LCAxLCAxLCAxLCAweDQwMSwgMCwgIiIsIDAsIDAsIDAsIE5vbmUpKS51bndyYXAoKSwgTm9uZSwgInguZXhlIik7DQogICAgICAgIGFzc2VydCEocy5zaWxlbnQoKS5pc19lbXB0eSgpKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYW5fYWRvcHRlZF9pY29uX3dpbmRvd3NfbGV0X2dvX29mX2lzX2Ryb3BwZWRfdW5sZXNzX2l0c19hcHBfYWRkZWRfaXQoKSB7DQogICAgICAgIGxldCBoZWxkID0gfGh3bmR8IFRyYXlJY29uIHsgaWQ6IFRyYXlJZDo6V2luZG93KGh3bmQsIDEpLCBod25kLCB1aWQ6IDEsIGNhbGxiYWNrOiAwLCBpY29uOiBTb21lKDEpLCB0aXA6IFN0cmluZzo6bmV3KCksIGhpZGRlbjogZmFsc2UsIHZlcnNpb246IDAsIGV4ZTogInguZXhlIi5pbnRvKCkgfTsNCiAgICAgICAgbGV0IG11dCBzOiBUcmF5U3RvcmU8dTg+ID0gVHJheVN0b3JlOjpkZWZhdWx0KCk7DQogICAgICAgIHMuYWRvcHQoaGVsZCgxKSk7DQogICAgICAgIHMuYWRvcHQoaGVsZCgyKSk7DQogICAgICAgIC8vIFRoZSBhcHAgb2YgdGhlIHNlY29uZCBhZGRzIGl0IGl0c2VsZiBtZWFud2hpbGU6IGl0J3MgaXRzIG93biBub3cuDQogICAgICAgIHMuYXBwbHkoJnBhcnNlX3RyYXkoJm5pZCgwLCA5NTYsIDEsIDIsIDEsIDB4NDAxLCAwLCAiIiwgMCwgMCwgMCwgTm9uZSkpLnVud3JhcCgpLCBOb25lLCAieC5leGUiKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLmFkb3B0ZWQoKSwgdmVjIVsoVHJheUlkOjpXaW5kb3coMSwgMSksIDEsIDEpXSk7DQogICAgICAgIC8vIFdpbmRvd3MgbGV0IGdvIG9mIGJvdGg6IG9ubHkgdGhlIGFkb3B0ZWQgb25lIGdvZXMuDQogICAgICAgIGFzc2VydCEocy5kcm9wX2Fkb3B0ZWQoJltUcmF5SWQ6OldpbmRvdygxLCAxKSwgVHJheUlkOjpXaW5kb3coMiwgMSldKSk7DQogICAgICAgIGFzc2VydF9lcSEocy5pY29ucygpLml0ZXIoKS5tYXAofHR8IHQuaHduZCkuY29sbGVjdDo6PFZlYzxfPj4oKSwgWzJdKTsNCiAgICAgICAgYXNzZXJ0IShzLmFkb3B0ZWQoKS5pc19lbXB0eSgpKTsNCiAgICAgICAgYXNzZXJ0ISghcy5kcm9wX2Fkb3B0ZWQoJltUcmF5SWQ6OldpbmRvdygxLCAxKV0pLCAibm90aGluZyBtb3JlIHRvIGRyb3AiKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gc2V0Zm9jdXNfaXNfYWNjZXB0ZWRfd2l0aG91dF9jaGFuZ2VfYW5kX3dpbmRvd3NfY2FuX2JlX2Ryb3BwZWQoKSB7DQogICAgICAgIGxldCBtdXQgczogVHJheVN0b3JlPHU4PiA9IFRyYXlTdG9yZTo6ZGVmYXVsdCgpOw0KICAgICAgICBzLmFwcGx5KCZwYXJzZV90cmF5KCZuaWQoMCwgOTU2LCAwLCAxLCAxLCAwLCAwLCAiIiwgMCwgMCwgMCwgTm9uZSkpLnVud3JhcCgpLCBOb25lLCAieC5leGUiKTsNCiAgICAgICAgcy5hcHBseSgmcGFyc2VfdHJheSgmbmlkKDAsIDk1NiwgMCwgMiwgMSwgMCwgMCwgIiIsIDAsIDAsIDAsIE5vbmUpKS51bndyYXAoKSwgTm9uZSwgInkuZXhlIik7DQogICAgICAgIGFzc2VydF9lcSEocy5hcHBseSgmcGFyc2VfdHJheSgmbmlkKDMsIDk1NiwgMCwgMSwgMSwgMCwgMCwgIiIsIDAsIDAsIDAsIE5vbmUpKS51bndyYXAoKSwgTm9uZSwgInguZXhlIiksICh0cnVlLCBmYWxzZSkpOw0KICAgICAgICBhc3NlcnQhKHMucmVtb3ZlX3dpbmRvdygxKSk7DQogICAgICAgIGFzc2VydCEoIXMucmVtb3ZlX3dpbmRvdygxKSk7DQogICAgICAgIGFzc2VydF9lcSEocy5pY29ucygpLmxlbigpLCAxKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gaWNvbnNfb2Zfd2luZG93c190aGF0X2FyZV9nb25lX2FyZV9kcm9wcGVkKCkgew0KICAgICAgICBsZXQgbXV0IHM6IFRyYXlTdG9yZTx1OD4gPSBUcmF5U3RvcmU6OmRlZmF1bHQoKTsNCiAgICAgICAgcy5hcHBseSgmcGFyc2VfdHJheSgmbmlkKDAsIDk1NiwgMCwgMSwgMSwgMCwgMCwgIiIsIDAsIDAsIDAsIE5vbmUpKS51bndyYXAoKSwgTm9uZSwgInguZXhlIik7DQogICAgICAgIHMuYXBwbHkoJnBhcnNlX3RyYXkoJm5pZCgwLCA5NTYsIDAsIDIsIDEsIDAsIDAsICIiLCAwLCAwLCAwLCBOb25lKSkudW53cmFwKCksIE5vbmUsICJ5LmV4ZSIpOw0KICAgICAgICBhc3NlcnQhKHMucmVtb3ZlX2RlYWQofGh8IGggIT0gMikpOw0KICAgICAgICBhc3NlcnRfZXEhKHMuaWNvbnMoKS5pdGVyKCkubWFwKHx0fCB0Lmh3bmQpLmNvbGxlY3Q6OjxWZWM8Xz4+KCksIFsxXSk7DQogICAgICAgIGFzc2VydCEoIXMucmVtb3ZlX2RlYWQofGh8IGggIT0gMiksICJub3RoaW5nIG1vcmUgdG8gZHJvcCIpOw0KICAgIH0NCn0NCg==
+//! The icons apps have added, kept by Windows' own rules.
+
+use super::parse::{NIF_ICON, NIF_MESSAGE, NIF_STATE, NIF_TIP, NIM_ADD, NIM_DELETE, NIM_MODIFY, NIM_SETFOCUS, NIM_SETVERSION, NIS_HIDDEN, TrayMsg};
+pub use super::parse::TrayId;
+
+/// One icon in the notification area. `I` is its picture.
+#[derive(Clone, Debug, PartialEq)]
+pub struct TrayIcon<I> {
+    pub id: TrayId,
+    pub hwnd: u32,
+    pub uid: u32,
+    /// The message the app wants its clicks as.
+    pub callback: u32,
+    pub icon: Option<I>,
+    pub tip: String,
+    pub hidden: bool,
+    pub version: u32,
+    /// The app's program (its window's process).
+    pub exe: String,
+}
+
+/// Every icon, in the order they were added.
+#[derive(Debug)]
+pub struct TrayStore<I> {
+    icons: Vec<TrayIcon<I>>,
+    /// Those taken from Windows' taskbar that their apps haven't added yet.
+    adopted: Vec<TrayId>,
+}
+
+impl<I> Default for TrayStore<I> {
+    fn default() -> Self {
+        TrayStore { icons: Vec::new(), adopted: Vec::new() }
+    }
+}
+
+impl<I: Clone> TrayStore<I> {
+    /// Applies one message: (whether Windows would accept it, whether what
+    /// the bar shows changed).
+    pub fn apply(&mut self, m: &TrayMsg, icon: Option<I>, exe: &str) -> (bool, bool) {
+        let id = m.id();
+        let at = self.icons.iter().position(|t| t.id == id);
+        match (m.op, at) {
+            (NIM_ADD, None) => {
+                let blank = TrayIcon {
+                    id,
+                    hwnd: m.hwnd,
+                    uid: m.uid,
+                    callback: 0,
+                    icon: None,
+                    tip: String::new(),
+                    hidden: false,
+                    version: 0,
+                    exe: exe.to_string(),
+                };
+                self.icons.push(updated(blank, m, icon));
+                (true, true)
+            }
+            (NIM_ADD, Some(i)) if self.adopted.contains(&id) => {
+                self.adopted.retain(|a| *a != id);
+                // Its version was a guess; the app says it next, if it has one.
+                self.icons[i] = TrayIcon { version: 0, ..updated(self.icons[i].clone(), m, icon) };
+                (true, true)
+            }
+            (NIM_MODIFY, Some(i)) => {
+                self.icons[i] = updated(self.icons[i].clone(), m, icon);
+                (true, true)
+            }
+            (NIM_DELETE, Some(i)) => {
+                self.icons.remove(i);
+                self.adopted.retain(|a| *a != id);
+                (true, true)
+            }
+            (NIM_SETFOCUS, _) => (true, false),
+            (NIM_SETVERSION, Some(i)) => {
+                self.icons[i] = TrayIcon { version: m.version, ..self.icons[i].clone() };
+                (true, false)
+            }
+            _ => (false, false),
+        }
+    }
+
+    pub fn icons(&self) -> &[TrayIcon<I>] {
+        &self.icons
+    }
+
+    /// Adds an icon Windows' taskbar already held, unless its app has sent
+    /// it meanwhile; whether it was added.
+    pub fn adopt(&mut self, icon: TrayIcon<I>) -> bool {
+        if self.icons.iter().any(|t| t.id == icon.id) {
+            return false;
+        }
+        self.adopted.push(icon.id);
+        self.icons.push(icon);
+        true
+    }
+
+    /// Adopted icons whose app hasn't said where their clicks go.
+    pub fn silent(&self) -> Vec<TrayId> {
+        self.icons.iter().filter(|t| t.callback == 0 && self.adopted.contains(&t.id)).map(|t| t.id).collect()
+    }
+
+    /// The icons taken from Windows' taskbar that their apps haven't added
+    /// since: (id, window, uid).
+    pub fn adopted(&self) -> Vec<(TrayId, u32, u32)> {
+        self.icons.iter().filter(|t| self.adopted.contains(&t.id)).map(|t| (t.id, t.hwnd, t.uid)).collect()
+    }
+
+    /// Drops those of `ids` that are still only taken from Windows' taskbar,
+    /// once it let go of them (Explorer removes its own icons, Bluetooth's
+    /// say, without telling us); whether there were any.
+    pub fn drop_adopted(&mut self, ids: &[TrayId]) -> bool {
+        let gone = |t: &TrayIcon<I>| ids.contains(&t.id) && self.adopted.contains(&t.id);
+        let before = self.icons.len();
+        let kept: Vec<TrayIcon<I>> = self.icons.iter().filter(|t| !gone(t)).cloned().collect();
+        self.icons = kept;
+        self.adopted.retain(|a| !ids.contains(a));
+        self.icons.len() != before
+    }
+
+    /// Drops the icons whose window isn't `alive`; whether there were any.
+    pub fn remove_dead(&mut self, alive: impl Fn(u32) -> bool) -> bool {
+        let dead: Vec<u32> = self.icons.iter().map(|t| t.hwnd).filter(|h| !alive(*h)).collect();
+        dead.into_iter().fold(false, |any, h| self.remove_window(h) || any)
+    }
+
+    /// Drops the icons of a window that is gone; whether there were any.
+    pub fn remove_window(&mut self, hwnd: u32) -> bool {
+        let before = self.icons.len();
+        self.icons.retain(|t| t.hwnd != hwnd);
+        self.adopted.retain(|a| self.icons.iter().any(|t| t.id == *a));
+        self.icons.len() != before
+    }
+}
+
+/// `t` with the fields `m` carries (each only under its flag).
+fn updated<I>(t: TrayIcon<I>, m: &TrayMsg, icon: Option<I>) -> TrayIcon<I> {
+    let has = |f: u32| m.flags & f != 0;
+    TrayIcon {
+        // A GUID icon may move to another window.
+        hwnd: if m.guid.is_some() && m.hwnd != 0 { m.hwnd } else { t.hwnd },
+        callback: if has(NIF_MESSAGE) { m.callback } else { t.callback },
+        icon: if has(NIF_ICON) { icon } else { t.icon },
+        tip: if has(NIF_TIP) { m.tip.clone() } else { t.tip },
+        hidden: if has(NIF_STATE) && m.state_mask & NIS_HIDDEN != 0 { m.state & NIS_HIDDEN != 0 } else { t.hidden },
+        ..t
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::super::parse::{parse_tray, tests::nid};
+    use super::*;
+
+    #[test]
+    fn store_add_modify_delete_follow_windows_rules() {
+        let mut s: TrayStore<u8> = TrayStore::default();
+        let add = parse_tray(&nid(0, 956, 2 | 4, 1, 1, 0, 3, "a", 0, 0, 0, None)).unwrap();
+        assert_eq!(s.apply(&add, Some(3), "x.exe"), (true, true));
+        assert_eq!(s.apply(&add, Some(3), "x.exe").0, false);
+        let modify_missing = parse_tray(&nid(1, 956, 4, 9, 9, 0, 0, "b", 0, 0, 0, None)).unwrap();
+        assert_eq!(s.apply(&modify_missing, None, "x.exe").0, false);
+        let del = parse_tray(&nid(2, 956, 0, 1, 1, 0, 0, "", 0, 0, 0, None)).unwrap();
+        assert_eq!(s.apply(&del, None, "x.exe"), (true, true));
+        assert!(s.icons().is_empty());
+    }
+
+    #[test]
+    fn fields_change_only_under_their_flags() {
+        let mut s: TrayStore<u8> = TrayStore::default();
+        let add = parse_tray(&nid(0, 956, 1 | 2 | 4, 1, 1, 0x401, 3, "first", 0, 0, 0, None)).unwrap();
+        s.apply(&add, Some(3), "x.exe");
+        let tip_only = parse_tray(&nid(1, 956, 4, 1, 1, 0x999, 8, "second", 0, 0, 0, None)).unwrap();
+        assert_eq!(s.apply(&tip_only, Some(8), "y.exe"), (true, true));
+        let t = &s.icons()[0];
+        assert_eq!((t.tip.as_str(), t.callback, t.icon, t.exe.as_str()), ("second", 0x401, Some(3), "x.exe"));
+    }
+
+    #[test]
+    fn guid_icons_are_matched_by_guid_not_window() {
+        let mut s: TrayStore<u8> = TrayStore::default();
+        let add = parse_tray(&nid(0, 956, 4, 1, 1, 0, 0, "a", 0, 0, 0, Some(7))).unwrap();
+        assert!(s.apply(&add, None, "x.exe").0);
+        let modify = parse_tray(&nid(1, 956, 4, 2, 5, 0, 0, "b", 0, 0, 0, Some(7))).unwrap();
+        assert!(s.apply(&modify, None, "x.exe").0);
+        assert_eq!(s.icons().len(), 1);
+        assert_eq!(s.icons()[0].tip, "b");
+    }
+
+    #[test]
+    fn hidden_state_and_version_are_kept() {
+        let mut s: TrayStore<u8> = TrayStore::default();
+        s.apply(&parse_tray(&nid(0, 956, 0, 1, 1, 0, 0, "", 0, 0, 0, None)).unwrap(), None, "x.exe");
+        let hide = parse_tray(&nid(1, 956, 8, 1, 1, 0, 0, "", 1, 1, 0, None)).unwrap();
+        s.apply(&hide, None, "x.exe");
+        assert!(s.icons()[0].hidden);
+        let v4 = parse_tray(&nid(4, 956, 0, 1, 1, 0, 0, "", 0, 0, 4, None)).unwrap();
+        assert!(s.apply(&v4, None, "x.exe").0);
+        assert_eq!(s.icons()[0].version, 4);
+        let unmasked = parse_tray(&nid(1, 956, 8, 1, 1, 0, 0, "", 0, 0, 0, None)).unwrap();
+        s.apply(&unmasked, None, "x.exe");
+        assert!(s.icons()[0].hidden, "a state change outside the mask leaves it hidden");
+    }
+
+    #[test]
+    fn an_adopted_icon_follows_its_app_from_then_on() {
+        let held = TrayIcon { id: TrayId::Window(1, 1), hwnd: 1, uid: 1, callback: 0xB00, icon: Some(1), tip: "old".into(), hidden: false, version: 3, exe: "x.exe".into() };
+        let mut s: TrayStore<u8> = TrayStore::default();
+        assert!(s.adopt(held.clone()));
+        assert!(!s.adopt(held.clone()), "only once");
+        // Its app may still add it: accepted, and brought up to date.
+        let add = parse_tray(&nid(0, 956, 1 | 2 | 4, 1, 1, 0x401, 3, "new", 0, 0, 0, None)).unwrap();
+        assert_eq!(s.apply(&add, Some(3), "x.exe"), (true, true));
+        assert_eq!((s.icons().len(), s.icons()[0].callback, s.icons()[0].tip.as_str()), (1, 0x401, "new"));
+        assert_eq!(s.icons()[0].version, 0, "an added icon starts with the plain messages");
+        // Now it is an ordinary icon: a second add is refused.
+        assert_eq!(s.apply(&add, Some(3), "x.exe"), (false, false));
+    }
+
+    #[test]
+    fn an_adopted_icon_is_silent_until_its_app_says_where_clicks_go() {
+        let held = |uid, callback| TrayIcon { id: TrayId::Window(uid, 1), hwnd: uid, uid: 1, callback, icon: Some(1), tip: String::new(), hidden: false, version: 0, exe: "x.exe".into() };
+        let mut s: TrayStore<u8> = TrayStore::default();
+        s.adopt(held(1, 0));
+        s.adopt(held(2, 0xB00));
+        // An app may want no clicks at all: that one isn't silent.
+        s.apply(&parse_tray(&nid(0, 956, 4, 3, 1, 0, 0, "c", 0, 0, 0, None)).unwrap(), None, "y.exe");
+        assert_eq!(s.silent(), vec![TrayId::Window(1, 1)]);
+        s.apply(&parse_tray(&nid(1, 956, 4, 1, 1, 0, 0, "tip", 0, 0, 0, None)).unwrap(), None, "x.exe");
+        assert_eq!(s.silent().len(), 1, "a new tip alone doesn't help");
+        s.apply(&parse_tray(&nid(0, 956, 1, 1, 1, 0x401, 0, "", 0, 0, 0, None)).unwrap(), None, "x.exe");
+        assert!(s.silent().is_empty());
+    }
+
+    #[test]
+    fn an_adopted_icon_windows_let_go_of_is_dropped_unless_its_app_added_it() {
+        let held = |hwnd| TrayIcon { id: TrayId::Window(hwnd, 1), hwnd, uid: 1, callback: 0, icon: Some(1), tip: String::new(), hidden: false, version: 0, exe: "x.exe".into() };
+        let mut s: TrayStore<u8> = TrayStore::default();
+        s.adopt(held(1));
+        s.adopt(held(2));
+        // The app of the second adds it itself meanwhile: it's its own now.
+        s.apply(&parse_tray(&nid(0, 956, 1, 2, 1, 0x401, 0, "", 0, 0, 0, None)).unwrap(), None, "x.exe");
+        assert_eq!(s.adopted(), vec![(TrayId::Window(1, 1), 1, 1)]);
+        // Windows let go of both: only the adopted one goes.
+        assert!(s.drop_adopted(&[TrayId::Window(1, 1), TrayId::Window(2, 1)]));
+        assert_eq!(s.icons().iter().map(|t| t.hwnd).collect::<Vec<_>>(), [2]);
+        assert!(s.adopted().is_empty());
+        assert!(!s.drop_adopted(&[TrayId::Window(1, 1)]), "nothing more to drop");
+    }
+
+    #[test]
+    fn setfocus_is_accepted_without_change_and_windows_can_be_dropped() {
+        let mut s: TrayStore<u8> = TrayStore::default();
+        s.apply(&parse_tray(&nid(0, 956, 0, 1, 1, 0, 0, "", 0, 0, 0, None)).unwrap(), None, "x.exe");
+        s.apply(&parse_tray(&nid(0, 956, 0, 2, 1, 0, 0, "", 0, 0, 0, None)).unwrap(), None, "y.exe");
+        assert_eq!(s.apply(&parse_tray(&nid(3, 956, 0, 1, 1, 0, 0, "", 0, 0, 0, None)).unwrap(), None, "x.exe"), (true, false));
+        assert!(s.remove_window(1));
+        assert!(!s.remove_window(1));
+        assert_eq!(s.icons().len(), 1);
+    }
+
+    #[test]
+    fn icons_of_windows_that_are_gone_are_dropped() {
+        let mut s: TrayStore<u8> = TrayStore::default();
+        s.apply(&parse_tray(&nid(0, 956, 0, 1, 1, 0, 0, "", 0, 0, 0, None)).unwrap(), None, "x.exe");
+        s.apply(&parse_tray(&nid(0, 956, 0, 2, 1, 0, 0, "", 0, 0, 0, None)).unwrap(), None, "y.exe");
+        assert!(s.remove_dead(|h| h != 2));
+        assert_eq!(s.icons().iter().map(|t| t.hwnd).collect::<Vec<_>>(), [1]);
+        assert!(!s.remove_dead(|h| h != 2), "nothing more to drop");
+    }
+}

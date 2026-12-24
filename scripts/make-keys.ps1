@@ -1,1 +1,25 @@
-IyBPbmNlIHBlciBwcm9qZWN0OiB0aGUga2V5IHVwZGF0ZXMgYXJlIHNpZ25lZCB3aXRoLCBrZXB0IE9VVFNJREUgdGhlCiMgcmVwb3NpdG9yeSAoZGVmYXVsdDogYSBQaXhlbFBlcmNoLUtleXMgZm9sZGVyIG5leHQgdG8gaXQpLiBOZXZlciBwdWJsaXNoIGl0LAojIGFuZCBrZWVwIGEgY29weTogd2l0aG91dCBpdCwgaW5zdGFsbGVkIGNvcGllcyBjYW4ndCBiZSB1cGRhdGVkIGFueSBtb3JlLgojCiMgICBwb3dlcnNoZWxsIC1FeGVjdXRpb25Qb2xpY3kgQnlwYXNzIC1GaWxlIHNjcmlwdHNcbWFrZS1rZXlzLnBzMQojCiMgV3JpdGVzIHRoZSBwdWJsaWMgaGFsZiwgd2hpY2ggY2hlY2tzIHVwZGF0ZXMsIHRvIHJlc1x1cGRhdGUta2V5LnR4dC4KcGFyYW0oW3N0cmluZ10kS2V5cyA9IChKb2luLVBhdGggKFNwbGl0LVBhdGggKFNwbGl0LVBhdGggJFBTU2NyaXB0Um9vdCkpICdQaXhlbFBlcmNoLUtleXMnKSkKJEVycm9yQWN0aW9uUHJlZmVyZW5jZSA9ICdTdG9wJwokcm9vdCA9IFNwbGl0LVBhdGggJFBTU2NyaXB0Um9vdApOZXctSXRlbSAtSXRlbVR5cGUgRGlyZWN0b3J5IC1Gb3JjZSAkS2V5cyB8IE91dC1OdWxsCgojIEVDRFNBIFAtMjU2LgokZmlsZSA9IEpvaW4tUGF0aCAkS2V5cyAndXBkYXRlLWtleS50eHQnCmlmICgtbm90IChUZXN0LVBhdGggJGZpbGUpKSB7CiAgICAkcCA9IE5ldy1PYmplY3QgU2VjdXJpdHkuQ3J5cHRvZ3JhcGh5LkNuZ0tleUNyZWF0aW9uUGFyYW1ldGVycwogICAgJHAuRXhwb3J0UG9saWN5ID0gW1NlY3VyaXR5LkNyeXB0b2dyYXBoeS5DbmdFeHBvcnRQb2xpY2llc106OkFsbG93UGxhaW50ZXh0RXhwb3J0CiAgICAkbmV3ID0gW1NlY3VyaXR5LkNyeXB0b2dyYXBoeS5DbmdLZXldOjpDcmVhdGUoW1NlY3VyaXR5LkNyeXB0b2dyYXBoeS5DbmdBbGdvcml0aG1dOjpFQ0RzYVAyNTYsICRudWxsLCAkcCkKICAgIFtJTy5GaWxlXTo6V3JpdGVBbGxUZXh0KCRmaWxlLCBbQ29udmVydF06OlRvQmFzZTY0U3RyaW5nKCRuZXcuRXhwb3J0KFtTZWN1cml0eS5DcnlwdG9ncmFwaHkuQ25nS2V5QmxvYkZvcm1hdF06OkVjY1ByaXZhdGVCbG9iKSkpCn0KJGtleSA9IFtTZWN1cml0eS5DcnlwdG9ncmFwaHkuQ25nS2V5XTo6SW1wb3J0KFtDb252ZXJ0XTo6RnJvbUJhc2U2NFN0cmluZyhbSU8uRmlsZV06OlJlYWRBbGxUZXh0KCRmaWxlKSksIFtTZWN1cml0eS5DcnlwdG9ncmFwaHkuQ25nS2V5QmxvYkZvcm1hdF06OkVjY1ByaXZhdGVCbG9iKQojIFdpdGhvdXQgdGhlIGJsb2IncyA4LWJ5dGUgaGVhZGVyOiBYIGFuZCBZLgokcHVibGljID0gJGtleS5FeHBvcnQoW1NlY3VyaXR5LkNyeXB0b2dyYXBoeS5DbmdLZXlCbG9iRm9ybWF0XTo6RWNjUHVibGljQmxvYilbOC4uNzFdCltJTy5GaWxlXTo6V3JpdGVBbGxUZXh0KChKb2luLVBhdGggJHJvb3QgJ3Jlc1x1cGRhdGUta2V5LnR4dCcpLCAoKCRwdWJsaWMgfCBGb3JFYWNoLU9iamVjdCB7ICRfLlRvU3RyaW5nKCd4MicpIH0pIC1qb2luICcnKSkKIlRoZSBrZXkgaXMgaW4gJEtleXMsIGl0cyBwdWJsaWMgaGFsZiBpbiByZXNcdXBkYXRlLWtleS50eHQuIgo=
+# Once per project: the key updates are signed with, kept OUTSIDE the
+# repository (default: a PixelPerch-Keys folder next to it). Never publish it,
+# and keep a copy: without it, installed copies can't be updated any more.
+#
+#   powershell -ExecutionPolicy Bypass -File scripts\make-keys.ps1
+#
+# Writes the public half, which checks updates, to res\update-key.txt.
+param([string]$Keys = (Join-Path (Split-Path (Split-Path $PSScriptRoot)) 'PixelPerch-Keys'))
+$ErrorActionPreference = 'Stop'
+$root = Split-Path $PSScriptRoot
+New-Item -ItemType Directory -Force $Keys | Out-Null
+
+# ECDSA P-256.
+$file = Join-Path $Keys 'update-key.txt'
+if (-not (Test-Path $file)) {
+    $p = New-Object Security.Cryptography.CngKeyCreationParameters
+    $p.ExportPolicy = [Security.Cryptography.CngExportPolicies]::AllowPlaintextExport
+    $new = [Security.Cryptography.CngKey]::Create([Security.Cryptography.CngAlgorithm]::ECDsaP256, $null, $p)
+    [IO.File]::WriteAllText($file, [Convert]::ToBase64String($new.Export([Security.Cryptography.CngKeyBlobFormat]::EccPrivateBlob)))
+}
+$key = [Security.Cryptography.CngKey]::Import([Convert]::FromBase64String([IO.File]::ReadAllText($file)), [Security.Cryptography.CngKeyBlobFormat]::EccPrivateBlob)
+# Without the blob's 8-byte header: X and Y.
+$public = $key.Export([Security.Cryptography.CngKeyBlobFormat]::EccPublicBlob)[8..71]
+[IO.File]::WriteAllText((Join-Path $root 'res\update-key.txt'), (($public | ForEach-Object { $_.ToString('x2') }) -join ''))
+"The key is in $Keys, its public half in res\update-key.txt."

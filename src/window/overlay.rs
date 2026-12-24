@@ -1,1 +1,174 @@
-Ly8hIFRoZSBvdmVybGF5IHdpbmRvdzogY2xhc3MgcmVnaXN0cmF0aW9uLCBzdHlsZXMgYW5kIHRoZSB3aW5kb3cgcHJvY2VkdXJlLg0KLy8hDQovLyEgVGhlIHdpbmRvdyBpcyBhIGJvcmRlcmxlc3MsIHRvcG1vc3QgdG9vbCB3aW5kb3cgdGhhdCBuZXZlciBhY3RpdmF0ZXMgb24NCi8vISBjbGljay4gSXRzIHJlY3RhbmdsZSBhbHdheXMgbWF0Y2hlcyB0aGUgaXNsYW5kIChzZWUgYEFwcDo6cGxhY2VgKSwgc28NCi8vISBjbGlja3MgYW55d2hlcmUgZWxzZSBnbyBzdHJhaWdodCB0byB0aGUgd2luZG93cyB1bmRlcm5lYXRoLg0KDQp1c2Ugc3RkOjpjZWxsOjpDZWxsOw0KDQp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OntDT0xPUlJFRiwgSFdORCwgTFBBUkFNLCBMUkVTVUxULCBXUEFSQU19Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkxpYnJhcnlMb2FkZXI6OkdldE1vZHVsZUhhbmRsZVc7DQp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjp7DQogICAgQ1NfSFJFRFJBVywgQ1NfVlJFRFJBVywgQ3JlYXRlV2luZG93RXhXLCBEZWZXaW5kb3dQcm9jVywgR1dMUF9VU0VSREFUQSwgR2V0V2luZG93TG9uZ1B0clcsIElEQ19BUlJPVywgTG9hZEN1cnNvclcsDQogICAgRGVzdHJveVdpbmRvdywgRU5EU0VTU0lPTl9DTE9TRUFQUCwgTUFfTk9BQ1RJVkFURSwgUG9zdFF1aXRNZXNzYWdlLCBSZWdpc3RlckNsYXNzRXhXLCBTZXRXaW5kb3dMb25nUHRyVywgV01fQ0xPU0UsIFdNX0RFU1RST1ksIFdNX0VORFNFU1NJT04sIFdNX01PVVNFQUNUSVZBVEUsIFdORENMQVNTRVhXLA0KICAgIFdTX0VYX05PQUNUSVZBVEUsIFdTX0VYX05PUkVESVJFQ1RJT05CSVRNQVAsIFdTX0VYX1RPT0xXSU5ET1csIFdTX0VYX1RPUE1PU1QsIFdTX1BPUFVQLCBXU19FWF9MQVlFUkVELCBXU19FWF9UUkFOU1BBUkVOVCwNCiAgICBHV0xfRVhTVFlMRSwgTFdBX0FMUEhBLCBTZXRMYXllcmVkV2luZG93QXR0cmlidXRlcywNCn07DQp1c2Ugd2luZG93czo6Y29yZTo6e1BDV1NUUiwgUmVzdWx0LCB3fTsNCg0KdXNlIGNyYXRlOjphcHA6OkFwcDsNCnVzZSBjcmF0ZTo6ZXZlbnRzOjp7V01fQVBQX0VWRU5ULCBXTV9BUFBfUVVJVH07DQoNCnB1YiBjb25zdCBDTEFTU19OQU1FOiBQQ1dTVFIgPSB3ISgiUGl4ZWxQZXJjaE92ZXJsYXkiKTsNCg0KdGhyZWFkX2xvY2FsISB7DQogICAgLy8vIFRydWUgd2hpbGUgYEFwcDo6aGFuZGxlX21lc3NhZ2VgIHJ1bnMuIE1vZGFsIGxvb3BzICh0cmF5IG1lbnUpIGNhbg0KICAgIC8vLyByZS1lbnRlciB0aGUgd2luZG93IHByb2NlZHVyZTsgd2UgbXVzdCBub3QgaGFuZCBvdXQgYSBzZWNvbmQgYCZtdXQgQXBwYC4NCiAgICBzdGF0aWMgQlVTWTogQ2VsbDxib29sPiA9IGNvbnN0IHsgQ2VsbDo6bmV3KGZhbHNlKSB9Ow0KICAgIC8vLyBFdmVudHMgYXJyaXZlZCB3aGlsZSBidXN5OyBkcmFpbiB0aGVtIG9uY2UgdGhlIG91dGVyIGNhbGwgcmV0dXJucy4NCiAgICBzdGF0aWMgUEVORElOR19EUkFJTjogQ2VsbDxib29sPiA9IGNvbnN0IHsgQ2VsbDo6bmV3KGZhbHNlKSB9Ow0KICAgIC8vLyBBc2tlZCB0byBxdWl0IHdoaWxlIGJ1c3k6IGRlc3Ryb3lpbmcgdGhlIHdpbmRvdyBmcmVlcyB0aGUgYEFwcGAuDQogICAgc3RhdGljIFBFTkRJTkdfUVVJVDogQ2VsbDxib29sPiA9IGNvbnN0IHsgQ2VsbDo6bmV3KGZhbHNlKSB9Ow0KfQ0KDQpwdWIgZm4gY3JlYXRlKCkgLT4gUmVzdWx0PEhXTkQ+IHsNCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgaW5zdGFuY2UgPSBHZXRNb2R1bGVIYW5kbGVXKE5vbmUpPzsNCiAgICAgICAgbGV0IHdjID0gV05EQ0xBU1NFWFcgew0KICAgICAgICAgICAgY2JTaXplOiBzaXplX29mOjo8V05EQ0xBU1NFWFc+KCkgYXMgdTMyLA0KICAgICAgICAgICAgc3R5bGU6IENTX0hSRURSQVcgfCBDU19WUkVEUkFXLA0KICAgICAgICAgICAgbHBmblduZFByb2M6IFNvbWUod25kcHJvYyksDQogICAgICAgICAgICBoSW5zdGFuY2U6IGluc3RhbmNlLmludG8oKSwNCiAgICAgICAgICAgIGhDdXJzb3I6IExvYWRDdXJzb3JXKE5vbmUsIElEQ19BUlJPVyk/LA0KICAgICAgICAgICAgbHBzekNsYXNzTmFtZTogQ0xBU1NfTkFNRSwNCiAgICAgICAgICAgIC4uRGVmYXVsdDo6ZGVmYXVsdCgpDQogICAgICAgIH07DQogICAgICAgIFJlZ2lzdGVyQ2xhc3NFeFcoJndjKTsNCiAgICAgICAgLy8gTGF5ZXJlZCAoZnVsbHkgb3BhcXVlKSBzbyBXU19FWF9UUkFOU1BBUkVOVCBjYW4gbWFrZSB0aGUgY2xvc2VkDQogICAgICAgIC8vIGlzbGFuZCBjbGljay10aHJvdWdoOyBzZWUgYHNldF9jbGlja190aHJvdWdoYC4NCiAgICAgICAgbGV0IGh3bmQgPSBDcmVhdGVXaW5kb3dFeFcoDQogICAgICAgICAgICBXU19FWF9UT09MV0lORE9XIHwgV1NfRVhfVE9QTU9TVCB8IFdTX0VYX05PQUNUSVZBVEUgfCBXU19FWF9OT1JFRElSRUNUSU9OQklUTUFQIHwgV1NfRVhfTEFZRVJFRCwNCiAgICAgICAgICAgIENMQVNTX05BTUUsDQogICAgICAgICAgICB3ISgiUGl4ZWxQZXJjaCIpLA0KICAgICAgICAgICAgV1NfUE9QVVAsDQogICAgICAgICAgICAwLA0KICAgICAgICAgICAgMCwNCiAgICAgICAgICAgIDEsDQogICAgICAgICAgICAxLA0KICAgICAgICAgICAgTm9uZSwNCiAgICAgICAgICAgIE5vbmUsDQogICAgICAgICAgICBTb21lKGluc3RhbmNlLmludG8oKSksDQogICAgICAgICAgICBOb25lLA0KICAgICAgICApPzsNCiAgICAgICAgU2V0TGF5ZXJlZFdpbmRvd0F0dHJpYnV0ZXMoaHduZCwgQ09MT1JSRUYoMCksIDI1NSwgTFdBX0FMUEhBKT87DQogICAgICAgIC8vIERlc2t0b3Agd2luZG93cyBtdXN0IG9wdCBpbiBiZWZvcmUgdGhlIGNvbXBvc2l0b3IncyBob3N0LWJhY2tkcm9wDQogICAgICAgIC8vIChibHVycmVkIGdsYXNzKSBicnVzaCBzaG93cyBhbnl0aGluZyBidXQgaXRzIGZsYXQgZmFsbGJhY2sgY29sb3VyLg0KICAgICAgICBsZXQgb24gPSB3aW5kb3dzOjpjb3JlOjpCT09MKDEpOw0KICAgICAgICBsZXQgXyA9IHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6RHdtOjpEd21TZXRXaW5kb3dBdHRyaWJ1dGUoDQogICAgICAgICAgICBod25kLA0KICAgICAgICAgICAgd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpEd206OkRXTVdBX1VTRV9IT1NUQkFDS0RST1BCUlVTSCwNCiAgICAgICAgICAgICgmb24gYXMgKmNvbnN0IHdpbmRvd3M6OmNvcmU6OkJPT0wpLmNhc3QoKSwNCiAgICAgICAgICAgIHNpemVfb2Y6Ojx3aW5kb3dzOjpjb3JlOjpCT09MPigpIGFzIHUzMiwNCiAgICAgICAgKTsNCiAgICAgICAgT2soaHduZCkNCiAgICB9DQp9DQoNCi8vLyBIYW5kcyB0aGUgYXBwIHRvIHRoZSB3aW5kb3cgcHJvY2VkdXJlLiBUaGUgYm94IGlzIGxlYWtlZCBmb3IgdGhlIGxpZmUgb2YNCi8vLyB0aGUgcHJvY2VzczsgaXQgaXMgcmVjbGFpbWVkIGluIGBXTV9ERVNUUk9ZYC4NCnB1YiBmbiBhdHRhY2goaHduZDogSFdORCwgYXBwOiBCb3g8QXBwPikgew0KICAgIHVuc2FmZSB7DQogICAgICAgIFNldFdpbmRvd0xvbmdQdHJXKGh3bmQsIEdXTFBfVVNFUkRBVEEsIEJveDo6aW50b19yYXcoYXBwKSBhcyBpc2l6ZSk7DQogICAgfQ0KfQ0KDQovLy8gV2luZG93cyBpcyBhYm91dCB0byByZXBsYWNlIG9yIHJlbW92ZSB0aGUgYXBwIGFuZCB3aWxsIGVuZCBpdCBuZXh0LiBUaGlzDQovLy8gaXMgdGhlIG1vbWVudCB0byBnaXZlIFdpbmRvd3MnIHRhc2tiYXIgYmFjay4gU2lnbmluZyBvdXQgaXMgbGVmdCBhbG9uZS4NCmZuIGlzX2JlaW5nX2Nsb3NlZChtc2c6IHUzMiwgd3BhcmFtOiBXUEFSQU0sIGxwYXJhbTogTFBBUkFNKSAtPiBib29sIHsNCiAgICBtc2cgPT0gV01fRU5EU0VTU0lPTiAmJiB3cGFyYW0uMCAhPSAwICYmIGxwYXJhbS4wIGFzIHUzMiAmIEVORFNFU1NJT05fQ0xPU0VBUFAgIT0gMA0KfQ0KDQp1bnNhZmUgZXh0ZXJuICJzeXN0ZW0iIGZuIHduZHByb2MoaHduZDogSFdORCwgbXNnOiB1MzIsIHdwYXJhbTogV1BBUkFNLCBscGFyYW06IExQQVJBTSkgLT4gTFJFU1VMVCB7DQogICAgdW5zYWZlIHsNCiAgICAgICAgbGV0IGFwcCA9IEdldFdpbmRvd0xvbmdQdHJXKGh3bmQsIEdXTFBfVVNFUkRBVEEpIGFzICptdXQgQXBwOw0KDQogICAgICAgIGlmIG1zZyA9PSBXTV9ERVNUUk9ZIHsNCiAgICAgICAgICAgIC8vIEdpdmVzIGJhY2sgYW55IHJvb20gV2luZG93cyBrZXB0IGZvciB0aGUgaXNsYW5kICgjMjgpLg0KICAgICAgICAgICAgY3JhdGU6OnRhc2tiYXI6OmFwcGJhcjo6cmVtb3ZlKGh3bmQpOw0KICAgICAgICAgICAgaWYgIWFwcC5pc19udWxsKCkgew0KICAgICAgICAgICAgICAgIFNldFdpbmRvd0xvbmdQdHJXKGh3bmQsIEdXTFBfVVNFUkRBVEEsIDApOw0KICAgICAgICAgICAgICAgIGRyb3AoQm94Ojpmcm9tX3JhdyhhcHApKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIFBvc3RRdWl0TWVzc2FnZSgwKTsNCiAgICAgICAgICAgIHJldHVybiBMUkVTVUxUKDApOw0KICAgICAgICB9DQogICAgICAgIGlmIG1zZyA9PSBXTV9NT1VTRUFDVElWQVRFIHsNCiAgICAgICAgICAgIHJldHVybiBMUkVTVUxUKE1BX05PQUNUSVZBVEUgYXMgaXNpemUpOw0KICAgICAgICB9DQoNCiAgICAgICAgaWYgbXNnID09IFdNX0FQUF9RVUlUIHx8IGlzX2JlaW5nX2Nsb3NlZChtc2csIHdwYXJhbSwgbHBhcmFtKSB7DQogICAgICAgICAgICBpZiBCVVNZLmdldCgpIHsNCiAgICAgICAgICAgICAgICBQRU5ESU5HX1FVSVQuc2V0KHRydWUpOw0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICBsZXQgXyA9IERlc3Ryb3lXaW5kb3coaHduZCk7DQogICAgICAgICAgICB9DQogICAgICAgICAgICByZXR1cm4gTFJFU1VMVCgwKTsNCiAgICAgICAgfQ0KDQogICAgICAgIGlmICFhcHAuaXNfbnVsbCgpIHsNCiAgICAgICAgICAgIGlmIEJVU1kuZ2V0KCkgew0KICAgICAgICAgICAgICAgIGlmIG1zZyA9PSBXTV9BUFBfRVZFTlQgew0KICAgICAgICAgICAgICAgICAgICBQRU5ESU5HX0RSQUlOLnNldCh0cnVlKTsNCiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIExSRVNVTFQoMCk7DQogICAgICAgICAgICAgICAgfQ0KICAgICAgICAgICAgfSBlbHNlIHsNCiAgICAgICAgICAgICAgICBCVVNZLnNldCh0cnVlKTsNCiAgICAgICAgICAgICAgICBsZXQgaGFuZGxlZCA9ICgqYXBwKS5oYW5kbGVfbWVzc2FnZShtc2csIHdwYXJhbSwgbHBhcmFtKTsNCiAgICAgICAgICAgICAgICB3aGlsZSBQRU5ESU5HX0RSQUlOLnJlcGxhY2UoZmFsc2UpIHsNCiAgICAgICAgICAgICAgICAgICAgKCphcHApLmhhbmRsZV9tZXNzYWdlKFdNX0FQUF9FVkVOVCwgV1BBUkFNKDApLCBMUEFSQU0oMCkpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBCVVNZLnNldChmYWxzZSk7DQogICAgICAgICAgICAgICAgaWYgUEVORElOR19RVUlULnJlcGxhY2UoZmFsc2UpIHsNCiAgICAgICAgICAgICAgICAgICAgbGV0IF8gPSBEZXN0cm95V2luZG93KGh3bmQpOw0KICAgICAgICAgICAgICAgICAgICByZXR1cm4gaGFuZGxlZC51bndyYXBfb3JfZGVmYXVsdCgpOw0KICAgICAgICAgICAgICAgIH0NCiAgICAgICAgICAgICAgICBpZiBsZXQgU29tZShyKSA9IGhhbmRsZWQgew0KICAgICAgICAgICAgICAgICAgICByZXR1cm4gcjsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICAgICAgLy8gQWx0K0Y0IGluIHRoZSBzZWFyY2ggZmllbGQgY2xvc2VzIHRoZSBpc2xhbmQsIG5ldmVyIHRoZSBhcHAuDQogICAgICAgIGlmIG1zZyA9PSBXTV9DTE9TRSB7DQogICAgICAgICAgICByZXR1cm4gTFJFU1VMVCgwKTsNCiAgICAgICAgfQ0KICAgICAgICBEZWZXaW5kb3dQcm9jVyhod25kLCBtc2csIHdwYXJhbSwgbHBhcmFtKQ0KICAgIH0NCn0NCg0KLy8vIExldHMgbW91c2UgaW5wdXQgcGFzcyB0aHJvdWdoIHRoZSB3aW5kb3cgdG8gd2hhdGV2ZXIgaXMgdW5kZXJuZWF0aA0KLy8vIChjbG9zZWQgaXNsYW5kKSBvciBjYXRjaGVzIGl0IGFnYWluIChvcGVuIGlzbGFuZCkuDQpwdWIgZm4gc2V0X2NsaWNrX3Rocm91Z2goaHduZDogSFdORCwgb246IGJvb2wpIHsNCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgZXggPSBHZXRXaW5kb3dMb25nUHRyVyhod25kLCBHV0xfRVhTVFlMRSk7DQogICAgICAgIGxldCB0ID0gV1NfRVhfVFJBTlNQQVJFTlQuMCBhcyBpc2l6ZTsNCiAgICAgICAgbGV0IG5ldyA9IGlmIG9uIHsgZXggfCB0IH0gZWxzZSB7IGV4ICYgIXQgfTsNCiAgICAgICAgaWYgbmV3ICE9IGV4IHsNCiAgICAgICAgICAgIFNldFdpbmRvd0xvbmdQdHJXKGh3bmQsIEdXTF9FWFNUWUxFLCBuZXcpOw0KICAgICAgICB9DQogICAgfQ0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFuX3VuaW5zdGFsbF9jbG9zZXNfdGhlX2FwcF9idXRfc2lnbmluZ19vdXRfZG9lc19ub3QoKSB7DQogICAgICAgIGxldCBjbG9zZWQgPSB8bXNnLCB3LCBsfCBpc19iZWluZ19jbG9zZWQobXNnLCBXUEFSQU0odyksIExQQVJBTShsKSk7DQogICAgICAgIGFzc2VydCEoY2xvc2VkKFdNX0VORFNFU1NJT04sIDEsIDEpKTsNCiAgICAgICAgLy8gU2lnbmluZyBvdXQsIGFuZCBhbiB1bmluc3RhbGwgdGhhdCB3YXMgY2FsbGVkIG9mZi4NCiAgICAgICAgYXNzZXJ0ISghY2xvc2VkKFdNX0VORFNFU1NJT04sIDEsIDB4ODAwMF8wMDAwKSk7DQogICAgICAgIGFzc2VydCEoIWNsb3NlZChXTV9FTkRTRVNTSU9OLCAwLCAxKSk7DQogICAgICAgIGFzc2VydCEoIWNsb3NlZChXTV9DTE9TRSwgMSwgMSkpOw0KICAgIH0NCn0NCg==
+//! The overlay window: class registration, styles and the window procedure.
+//!
+//! The window is a borderless, topmost tool window that never activates on
+//! click. Its rectangle always matches the island (see `App::place`), so
+//! clicks anywhere else go straight to the windows underneath.
+
+use std::cell::Cell;
+
+use windows::Win32::Foundation::{COLORREF, HWND, LPARAM, LRESULT, WPARAM};
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
+use windows::Win32::UI::WindowsAndMessaging::{
+    CS_HREDRAW, CS_VREDRAW, CreateWindowExW, DefWindowProcW, GWLP_USERDATA, GetWindowLongPtrW, IDC_ARROW, LoadCursorW,
+    DestroyWindow, ENDSESSION_CLOSEAPP, MA_NOACTIVATE, PostQuitMessage, RegisterClassExW, SetWindowLongPtrW, WM_CLOSE, WM_DESTROY, WM_ENDSESSION, WM_MOUSEACTIVATE, WNDCLASSEXW,
+    WS_EX_NOACTIVATE, WS_EX_NOREDIRECTIONBITMAP, WS_EX_TOOLWINDOW, WS_EX_TOPMOST, WS_POPUP, WS_EX_LAYERED, WS_EX_TRANSPARENT,
+    GWL_EXSTYLE, LWA_ALPHA, SetLayeredWindowAttributes,
+};
+use windows::core::{PCWSTR, Result, w};
+
+use crate::app::App;
+use crate::events::{WM_APP_EVENT, WM_APP_QUIT};
+
+pub const CLASS_NAME: PCWSTR = w!("PixelPerchOverlay");
+
+thread_local! {
+    /// True while `App::handle_message` runs. Modal loops (tray menu) can
+    /// re-enter the window procedure; we must not hand out a second `&mut App`.
+    static BUSY: Cell<bool> = const { Cell::new(false) };
+    /// Events arrived while busy; drain them once the outer call returns.
+    static PENDING_DRAIN: Cell<bool> = const { Cell::new(false) };
+    /// Asked to quit while busy: destroying the window frees the `App`.
+    static PENDING_QUIT: Cell<bool> = const { Cell::new(false) };
+}
+
+pub fn create() -> Result<HWND> {
+    unsafe {
+        let instance = GetModuleHandleW(None)?;
+        let wc = WNDCLASSEXW {
+            cbSize: size_of::<WNDCLASSEXW>() as u32,
+            style: CS_HREDRAW | CS_VREDRAW,
+            lpfnWndProc: Some(wndproc),
+            hInstance: instance.into(),
+            hCursor: LoadCursorW(None, IDC_ARROW)?,
+            lpszClassName: CLASS_NAME,
+            ..Default::default()
+        };
+        RegisterClassExW(&wc);
+        // Layered (fully opaque) so WS_EX_TRANSPARENT can make the closed
+        // island click-through; see `set_click_through`.
+        let hwnd = CreateWindowExW(
+            WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOACTIVATE | WS_EX_NOREDIRECTIONBITMAP | WS_EX_LAYERED,
+            CLASS_NAME,
+            w!("PixelPerch"),
+            WS_POPUP,
+            0,
+            0,
+            1,
+            1,
+            None,
+            None,
+            Some(instance.into()),
+            None,
+        )?;
+        SetLayeredWindowAttributes(hwnd, COLORREF(0), 255, LWA_ALPHA)?;
+        // Desktop windows must opt in before the compositor's host-backdrop
+        // (blurred glass) brush shows anything but its flat fallback colour.
+        let on = windows::core::BOOL(1);
+        let _ = windows::Win32::Graphics::Dwm::DwmSetWindowAttribute(
+            hwnd,
+            windows::Win32::Graphics::Dwm::DWMWA_USE_HOSTBACKDROPBRUSH,
+            (&on as *const windows::core::BOOL).cast(),
+            size_of::<windows::core::BOOL>() as u32,
+        );
+        Ok(hwnd)
+    }
+}
+
+/// Hands the app to the window procedure. The box is leaked for the life of
+/// the process; it is reclaimed in `WM_DESTROY`.
+pub fn attach(hwnd: HWND, app: Box<App>) {
+    unsafe {
+        SetWindowLongPtrW(hwnd, GWLP_USERDATA, Box::into_raw(app) as isize);
+    }
+}
+
+/// Windows is about to replace or remove the app and will end it next. This
+/// is the moment to give Windows' taskbar back. Signing out is left alone.
+fn is_being_closed(msg: u32, wparam: WPARAM, lparam: LPARAM) -> bool {
+    msg == WM_ENDSESSION && wparam.0 != 0 && lparam.0 as u32 & ENDSESSION_CLOSEAPP != 0
+}
+
+unsafe extern "system" fn wndproc(hwnd: HWND, msg: u32, wparam: WPARAM, lparam: LPARAM) -> LRESULT {
+    unsafe {
+        let app = GetWindowLongPtrW(hwnd, GWLP_USERDATA) as *mut App;
+
+        if msg == WM_DESTROY {
+            // Gives back any room Windows kept for the island (#28).
+            crate::taskbar::appbar::remove(hwnd);
+            if !app.is_null() {
+                SetWindowLongPtrW(hwnd, GWLP_USERDATA, 0);
+                drop(Box::from_raw(app));
+            }
+            PostQuitMessage(0);
+            return LRESULT(0);
+        }
+        if msg == WM_MOUSEACTIVATE {
+            return LRESULT(MA_NOACTIVATE as isize);
+        }
+
+        if msg == WM_APP_QUIT || is_being_closed(msg, wparam, lparam) {
+            if BUSY.get() {
+                PENDING_QUIT.set(true);
+            } else {
+                let _ = DestroyWindow(hwnd);
+            }
+            return LRESULT(0);
+        }
+
+        if !app.is_null() {
+            if BUSY.get() {
+                if msg == WM_APP_EVENT {
+                    PENDING_DRAIN.set(true);
+                    return LRESULT(0);
+                }
+            } else {
+                BUSY.set(true);
+                let handled = (*app).handle_message(msg, wparam, lparam);
+                while PENDING_DRAIN.replace(false) {
+                    (*app).handle_message(WM_APP_EVENT, WPARAM(0), LPARAM(0));
+                }
+                BUSY.set(false);
+                if PENDING_QUIT.replace(false) {
+                    let _ = DestroyWindow(hwnd);
+                    return handled.unwrap_or_default();
+                }
+                if let Some(r) = handled {
+                    return r;
+                }
+            }
+        }
+        // Alt+F4 in the search field closes the island, never the app.
+        if msg == WM_CLOSE {
+            return LRESULT(0);
+        }
+        DefWindowProcW(hwnd, msg, wparam, lparam)
+    }
+}
+
+/// Lets mouse input pass through the window to whatever is underneath
+/// (closed island) or catches it again (open island).
+pub fn set_click_through(hwnd: HWND, on: bool) {
+    unsafe {
+        let ex = GetWindowLongPtrW(hwnd, GWL_EXSTYLE);
+        let t = WS_EX_TRANSPARENT.0 as isize;
+        let new = if on { ex | t } else { ex & !t };
+        if new != ex {
+            SetWindowLongPtrW(hwnd, GWL_EXSTYLE, new);
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn an_uninstall_closes_the_app_but_signing_out_does_not() {
+        let closed = |msg, w, l| is_being_closed(msg, WPARAM(w), LPARAM(l));
+        assert!(closed(WM_ENDSESSION, 1, 1));
+        // Signing out, and an uninstall that was called off.
+        assert!(!closed(WM_ENDSESSION, 1, 0x8000_0000));
+        assert!(!closed(WM_ENDSESSION, 0, 1));
+        assert!(!closed(WM_CLOSE, 1, 1));
+    }
+}

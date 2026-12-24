@@ -1,1 +1,129 @@
-IyFbd2luZG93c19zdWJzeXN0ZW0gPSAid2luZG93cyJdCi8vIE1vZHVsZXMgYXJlIHdpcmVkIHVwIHRhc2sgYnkgdGFzazsgcmVtb3ZlIHRoaXMgYWxsb3cgaW4gVGFzayAxNy4KIyFbYWxsb3coZGVhZF9jb2RlKV0KCiNbbWFjcm9fdXNlXQptb2QgaTE4bjsKbW9kIGFpOwptb2QgYXBwOwptb2QgYXV0b3N0YXJ0Owptb2QgY2FsZW5kYXI7Cm1vZCBjbGlwYm9hcmQ7Cm1vZCBjb250cm9sczsKbW9kIG5vdGVzOwptb2Qgbm90aWZpY2F0aW9uczsKbW9kIGNvbmZpZzsKbW9kIGV2ZW50czsKbW9kIGtlcHQ7Cm1vZCBsYXlvdXQ7Cm1vZCBsb2c7Cm1vZCBtb25pdG9yczsKbW9kIG11c2ljOwptb2QgbmV0Owptb2QgcGFuZWxzOwptb2Qgc2V0dGluZ3M7Cm1vZCBzaGVsZjsKbW9kIHNldHVwOwptb2Qgc3RvcmU7Cm1vZCBzdXBwb3J0Owptb2QgdGFza2JhcjsKbW9kIHBvcHVwczsKbW9kIHByZXNlbmNlOwptb2QgcHJldmlldzsKbW9kIHJlbmRlcjsKbW9kIHNjcmVlbnRpbWU7Cm1vZCBzZWFyY2g7Cm1vZCB0YXNrbWdyOwptb2QgdGltZXJfcmVzOwptb2QgdG9kbzsKbW9kIHRvb2xzOwptb2QgdWk7Cm1vZCB1cGRhdGU7Cm1vZCB3YWxscGFwZXI7Cm1vZCB3aWRnZXRzOwptb2Qgd2luZG93OwoKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7RVJST1JfQUxSRUFEWV9FWElTVFMsIEdldExhc3RFcnJvciwgTFBBUkFNLCBXUEFSQU19Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjp7Q09JTklUX0FQQVJUTUVOVFRIUkVBREVELCBDb0luaXRpYWxpemVFeH07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpUaHJlYWRpbmc6OkNyZWF0ZU11dGV4VzsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OldpblJUOjp7Q3JlYXRlRGlzcGF0Y2hlclF1ZXVlQ29udHJvbGxlciwgRFFUQVRfQ09NX1NUQSwgRFFUWVBFX1RIUkVBRF9DVVJSRU5ULCBEaXNwYXRjaGVyUXVldWVPcHRpb25zfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6e0Rpc3BhdGNoTWVzc2FnZVcsIEZpbmRXaW5kb3dXLCBHZXRNZXNzYWdlVywgTVNHLCBQb3N0TWVzc2FnZVcsIFRyYW5zbGF0ZU1lc3NhZ2V9Owp1c2Ugd2luZG93czo6U3lzdGVtOjpEaXNwYXRjaGVyUXVldWVDb250cm9sbGVyOwp1c2Ugd2luZG93czo6Y29yZTo6e1Jlc3VsdCwgd307CgpmbiBtYWluKCkgewogICAgaWYgbGV0IEVycihlKSA9IHJ1bigpIHsKICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJmYXRhbDoge2V9IikpOwogICAgICAgIHN0ZDo6cHJvY2Vzczo6ZXhpdCgxKTsKICAgIH0KfQoKLy8vIFdoYXQgd2luZG93cyB3aXRoIGdsYXNzIG5lZWQgb24gdGhlaXIgdGhyZWFkLiBLZWVwIGl0IHdoaWxlIHRoZXkgYXJlIHRoZXJlLgpwdWIgZm4gdWlfdGhyZWFkKCkgLT4gUmVzdWx0PERpc3BhdGNoZXJRdWV1ZUNvbnRyb2xsZXI+IHsKICAgIHVuc2FmZSB7CiAgICAgICAgQ29Jbml0aWFsaXplRXgoTm9uZSwgQ09JTklUX0FQQVJUTUVOVFRIUkVBREVEKS5vaygpPzsKICAgICAgICAvLyBEcmFnLW91dCBvZiBjbGlwYm9hcmQgaXRlbXMgbmVlZHMgT0xFIG9uIHRoZSBVSSB0aHJlYWQuCiAgICAgICAgd2luZG93czo6V2luMzI6OlN5c3RlbTo6T2xlOjpPbGVJbml0aWFsaXplKE5vbmUpPzsKICAgICAgICAvLyBUaGUgY29tcG9zaXRvciBuZWVkcyBhIERpc3BhdGNoZXJRdWV1ZSBvbiB0aGlzIChVSSkgdGhyZWFkLgogICAgICAgIENyZWF0ZURpc3BhdGNoZXJRdWV1ZUNvbnRyb2xsZXIoRGlzcGF0Y2hlclF1ZXVlT3B0aW9ucyB7CiAgICAgICAgICAgIGR3U2l6ZTogc2l6ZV9vZjo6PERpc3BhdGNoZXJRdWV1ZU9wdGlvbnM+KCkgYXMgdTMyLAogICAgICAgICAgICB0aHJlYWRUeXBlOiBEUVRZUEVfVEhSRUFEX0NVUlJFTlQsCiAgICAgICAgICAgIGFwYXJ0bWVudFR5cGU6IERRVEFUX0NPTV9TVEEsCiAgICAgICAgfSkKICAgIH0KfQoKZm4gcnVuKCkgLT4gUmVzdWx0PCgpPiB7CiAgICAvLyBgcGl4ZWxwZXJjaC5leGUgLS1zZXR0aW5nc2Agb3BlbnMgdGhlIFNldHRpbmdzIHdpbmRvdy4KICAgIGxldCBhcmdzOiBWZWM8U3RyaW5nPiA9IHN0ZDo6ZW52OjphcmdzKCkuY29sbGVjdCgpOwogICAgLy8gYHBpeGVscGVyY2guZXhlIC0td2F0Y2hkb2cgPHBpZD5gIHJlc3RvcmVzIFdpbmRvd3MnIHRhc2tiYXIgaWYgdGhhdAogICAgLy8gcHJvY2VzcyBkaWVzIHdoaWxlIGl0IGlzIGhpZGRlbi4gTm90IGEgc2Vjb25kIGluc3RhbmNlIG9mIHRoZSBhcHAuCiAgICBpZiBsZXQgU29tZShwaWQpID0gdGFza2Jhcjo6d2F0Y2hkb2c6OndhdGNoZG9nX3BpZCgmYXJncykgewogICAgICAgIHRhc2tiYXI6OndhdGNoZG9nOjpydW4ocGlkKTsKICAgICAgICByZXR1cm4gT2soKCkpOwogICAgfQogICAgLy8gVGhlIHdvcmRzJyBsYW5ndWFnZSwgZm9yIHRoZSBzZXR1cCB3aW5kb3cgdG9vLgogICAgaTE4bjo6YXBwbHkoJmFwcDo6bG9hZF9zdGFydHVwX2NvbmZpZygpLjAuZ2VuZXJhbC5sYW5ndWFnZSk7CiAgICAvLyBJbnN0YWxsaW5nLCB1cGRhdGluZywgcmVtb3ZpbmcuCiAgICBsZXQgZXhlID0gc3RkOjplbnY6OmN1cnJlbnRfZXhlKCkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgIGlmIGxldCBTb21lKGpvYikgPSBzZXR1cDo6am9iKCZleGUsICZhcmdzWzEubWluKGFyZ3MubGVuKCkpLi5dKSB7CiAgICAgICAgc3RkOjpwcm9jZXNzOjpleGl0KHNldHVwOjpydW4oam9iKSk7CiAgICB9CiAgICBsZXQgc2V0dGluZ3MgPSBhcmdzLml0ZXIoKS5hbnkofGF8IGEgPT0gIi0tc2V0dGluZ3MiKTsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IG11dGV4ID0gQ3JlYXRlTXV0ZXhXKE5vbmUsIHRydWUsIHchKCJMb2NhbFxcUGl4ZWxQZXJjaC5QZXJzb25hbC5TaW5nbGVJbnN0YW5jZSIpKT87CiAgICAgICAgaWYgR2V0TGFzdEVycm9yKCkgPT0gRVJST1JfQUxSRUFEWV9FWElTVFMgewogICAgICAgICAgICBpZiBsZXQgT2soZXhpc3RpbmcpID0gRmluZFdpbmRvd1cod2luZG93OjpvdmVybGF5OjpDTEFTU19OQU1FLCBOb25lKSB7CiAgICAgICAgICAgICAgICBsZXQgXyA9IFBvc3RNZXNzYWdlVyhTb21lKGV4aXN0aW5nKSwgZXZlbnRzOjpXTV9BUFBfU0hPVywgV1BBUkFNKHNldHRpbmdzIGFzIHVzaXplKSwgTFBBUkFNKDApKTsKICAgICAgICAgICAgfQogICAgICAgICAgICByZXR1cm4gT2soKCkpOwogICAgICAgIH0KCiAgICAgICAgLy8gQSBydW4gdGhhdCBlbmRlZCB3aXRob3V0IHJlc3RvcmluZyBXaW5kb3dzJyB0YXNrYmFyIGxlZnQgYSBtYXJrZXIuCiAgICAgICAgLy8gV2l0aCB0aGUgZG9jayBvbiwgaXQgdGFrZXMgb3ZlciB0aGUgdGFza2JhciBhcyBpdCBpcywgc3RpbGwgaGlkZGVuLgogICAgICAgIGxldCAoY2ZnLCBjZmdfZXJyKSA9IGFwcDo6bG9hZF9zdGFydHVwX2NvbmZpZygpOwogICAgICAgIGlmICF0YXNrYmFyOjp0YWtlc19vdmVyKCZjZmcudGFza2JhcikgewogICAgICAgICAgICB0YXNrYmFyOjpleHBsb3Jlcjo6cmVjb3Zlcl9hdF9zdGFydHVwKCk7CiAgICAgICAgfQogICAgICAgIHN0b3JlOjpjb21lX2JhY2tfYWZ0ZXJfdXBkYXRlcygpOwogICAgICAgIGxldCBfcXVldWUgPSB1aV90aHJlYWQoKT87CgogICAgICAgIGxldCBod25kID0gd2luZG93OjpvdmVybGF5OjpjcmVhdGUoKT87CiAgICAgICAgbGV0ICh0eCwgcngpID0gZXZlbnRzOjpFdmVudFNlbmRlcjo6bmV3KGh3bmQpOwogICAgICAgIGlmIGxldCBTb21lKGUpID0gY2ZnX2VyciB7CiAgICAgICAgICAgIGxvZzo6ZGVidWcoJmUudG9fc3RyaW5nKCkpOwogICAgICAgIH0KICAgICAgICBsZXQgYXBwID0gYXBwOjpBcHA6Om5ldyhjZmcsIHR4LCByeCwgbXV0ZXgpPzsKICAgICAgICB3aW5kb3c6Om92ZXJsYXk6OmF0dGFjaChod25kLCBCb3g6Om5ldyhhcHApKTsKICAgICAgICBpZiBzZXR0aW5ncyB7CiAgICAgICAgICAgIGxldCBfID0gUG9zdE1lc3NhZ2VXKFNvbWUoaHduZCksIGV2ZW50czo6V01fQVBQX1NIT1csIFdQQVJBTSgxKSwgTFBBUkFNKDApKTsKICAgICAgICB9CgogICAgICAgIGxldCBtdXQgbXNnID0gTVNHOjpkZWZhdWx0KCk7CiAgICAgICAgd2hpbGUgR2V0TWVzc2FnZVcoJm11dCBtc2csIE5vbmUsIDAsIDApLmFzX2Jvb2woKSB7CiAgICAgICAgICAgIGxldCBfID0gVHJhbnNsYXRlTWVzc2FnZSgmbXNnKTsKICAgICAgICAgICAgRGlzcGF0Y2hNZXNzYWdlVygmbXNnKTsKICAgICAgICB9CiAgICAgICAgT2soKCkpCiAgICB9Cn0K
+#![windows_subsystem = "windows"]
+// Modules are wired up task by task; remove this allow in Task 17.
+#![allow(dead_code)]
+
+#[macro_use]
+mod i18n;
+mod ai;
+mod app;
+mod autostart;
+mod calendar;
+mod clipboard;
+mod controls;
+mod notes;
+mod notifications;
+mod config;
+mod events;
+mod kept;
+mod layout;
+mod log;
+mod monitors;
+mod music;
+mod net;
+mod panels;
+mod settings;
+mod shelf;
+mod setup;
+mod store;
+mod support;
+mod taskbar;
+mod popups;
+mod presence;
+mod preview;
+mod render;
+mod screentime;
+mod search;
+mod taskmgr;
+mod timer_res;
+mod todo;
+mod tools;
+mod ui;
+mod update;
+mod wallpaper;
+mod widgets;
+mod window;
+
+use windows::Win32::Foundation::{ERROR_ALREADY_EXISTS, GetLastError, LPARAM, WPARAM};
+use windows::Win32::System::Com::{COINIT_APARTMENTTHREADED, CoInitializeEx};
+use windows::Win32::System::Threading::CreateMutexW;
+use windows::Win32::System::WinRT::{CreateDispatcherQueueController, DQTAT_COM_STA, DQTYPE_THREAD_CURRENT, DispatcherQueueOptions};
+use windows::Win32::UI::WindowsAndMessaging::{DispatchMessageW, FindWindowW, GetMessageW, MSG, PostMessageW, TranslateMessage};
+use windows::System::DispatcherQueueController;
+use windows::core::{Result, w};
+
+fn main() {
+    if let Err(e) = run() {
+        log::debug(&format!("fatal: {e}"));
+        std::process::exit(1);
+    }
+}
+
+/// What windows with glass need on their thread. Keep it while they are there.
+pub fn ui_thread() -> Result<DispatcherQueueController> {
+    unsafe {
+        CoInitializeEx(None, COINIT_APARTMENTTHREADED).ok()?;
+        // Drag-out of clipboard items needs OLE on the UI thread.
+        windows::Win32::System::Ole::OleInitialize(None)?;
+        // The compositor needs a DispatcherQueue on this (UI) thread.
+        CreateDispatcherQueueController(DispatcherQueueOptions {
+            dwSize: size_of::<DispatcherQueueOptions>() as u32,
+            threadType: DQTYPE_THREAD_CURRENT,
+            apartmentType: DQTAT_COM_STA,
+        })
+    }
+}
+
+fn run() -> Result<()> {
+    // `pixelperch.exe --settings` opens the Settings window.
+    let args: Vec<String> = std::env::args().collect();
+    // `pixelperch.exe --watchdog <pid>` restores Windows' taskbar if that
+    // process dies while it is hidden. Not a second instance of the app.
+    if let Some(pid) = taskbar::watchdog::watchdog_pid(&args) {
+        taskbar::watchdog::run(pid);
+        return Ok(());
+    }
+    // The words' language, for the setup window too.
+    i18n::apply(&app::load_startup_config().0.general.language);
+    // Installing, updating, removing.
+    let exe = std::env::current_exe().unwrap_or_default();
+    if let Some(job) = setup::job(&exe, &args[1.min(args.len())..]) {
+        std::process::exit(setup::run(job));
+    }
+    let settings = args.iter().any(|a| a == "--settings");
+    unsafe {
+        let mutex = CreateMutexW(None, true, w!("Local\\PixelPerch.Personal.SingleInstance"))?;
+        if GetLastError() == ERROR_ALREADY_EXISTS {
+            if let Ok(existing) = FindWindowW(window::overlay::CLASS_NAME, None) {
+                let _ = PostMessageW(Some(existing), events::WM_APP_SHOW, WPARAM(settings as usize), LPARAM(0));
+            }
+            return Ok(());
+        }
+
+        // A run that ended without restoring Windows' taskbar left a marker.
+        // With the dock on, it takes over the taskbar as it is, still hidden.
+        let (cfg, cfg_err) = app::load_startup_config();
+        if !taskbar::takes_over(&cfg.taskbar) {
+            taskbar::explorer::recover_at_startup();
+        }
+        store::come_back_after_updates();
+        let _queue = ui_thread()?;
+
+        let hwnd = window::overlay::create()?;
+        let (tx, rx) = events::EventSender::new(hwnd);
+        if let Some(e) = cfg_err {
+            log::debug(&e.to_string());
+        }
+        let app = app::App::new(cfg, tx, rx, mutex)?;
+        window::overlay::attach(hwnd, Box::new(app));
+        if settings {
+            let _ = PostMessageW(Some(hwnd), events::WM_APP_SHOW, WPARAM(1), LPARAM(0));
+        }
+
+        let mut msg = MSG::default();
+        while GetMessageW(&mut msg, None, 0, 0).as_bool() {
+            let _ = TranslateMessage(&msg);
+            DispatchMessageW(&msg);
+        }
+        Ok(())
+    }
+}

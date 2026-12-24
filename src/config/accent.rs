@@ -1,1 +1,214 @@
-Ly8hIFdpbmRvd3MnIGFjY2VudCBjb2xvdXIgYXMgdGhlIGlzbGFuZCdzIGFjY2VudCAoYGdlbmVyYWwud2luZG93c19hY2NlbnRgKS4KLy8hCi8vISBPZmYgYnkgZGVmYXVsdC4gV2hlbiBpdCBpcyBvbiwgYSB0aGVtZSB0aGF0IGRvZXNuJ3Qgc2F5IHdoaWNoIGFjY2VudCBpdAovLyEgd2FudHMgKHRoZSBidWlsdC1pbiBnbGFzcyBhbmQgbGlnaHQsIGFuZCB5b3VyIG93biB0aGVtZXMgd2l0aG91dCBhbgovLyEgYGFjY2VudGAgbGluZSkgZ2V0cyBXaW5kb3dzJyBjb2xvdXIuIEEgdGhlbWUgdGhhdCBkb2VzIHNheSB3aW5zLgovLyEKLy8hIFdpbmRvd3MnIGNvbG91ciBpcyByZWFkIGZyb20gYFVJU2V0dGluZ3NgIGFuZCBrZXB0IGhlcmUsIGxpa2UgdGhlCi8vISB3YWxscGFwZXIncyBjb2xvdXJzOiBgcGFyc2VgIG9ubHkgbG9va3MgYXQgd2hhdCBpcyBrZXB0LiBUaGUgYXBwIHVwZGF0ZXMKLy8hIGl0IHdoZW4gV2luZG93cyBzYXlzIHRoZSBjb2xvdXJzIGNoYW5nZWQuCgp1c2Ugc3RkOjpjb2xsZWN0aW9uczo6QlRyZWVTZXQ7CnVzZSBzdGQ6OnN5bmM6Ok11dGV4OwoKdXNlIHN1cGVyOjp7QUNDRU5ULCBDb25maWcsIFJnYmEsIFdBTExQQVBFUl9USEVNRX07CgovLy8gV2hhdCBXaW5kb3dzJyBhY2NlbnQgd2FzIHdoZW4gd2UgbGFzdCBsb29rZWQuCnN0YXRpYyBXSU5ET1dTOiBNdXRleDxPcHRpb248UmdiYT4+ID0gTXV0ZXg6Om5ldyhOb25lKTsKCi8vLyBLZWVwcyBgbm93YCBmb3IgZXZlcnkgY29uZmlnIHJlYWQgZnJvbSBub3cgb247IHdoZXRoZXIgaXQgaXMgbmV3LgpwdWIgZm4gc2V0KG5vdzogT3B0aW9uPFJnYmE+KSAtPiBib29sIHsKICAgIGxldCBtdXQga2VwdCA9IFdJTkRPV1MubG9jaygpLnVud3JhcF9vcl9lbHNlKHxlfCBlLmludG9faW5uZXIoKSk7CiAgICBsZXQgbmV3ID0gKmtlcHQgIT0gbm93OwogICAgKmtlcHQgPSBub3c7CiAgICBuZXcKfQoKLy8vIFdpbmRvd3MnIGFjY2VudCBjb2xvdXIgYXMgaXQgaXMgbm93IChgTm9uZWAgd2hlcmUgdGhpcyBQQyBjYW4ndCBzYXkpLgpwdWIgZm4gcmVhZCgpIC0+IE9wdGlvbjxSZ2JhPiB7CiAgICB1c2Ugd2luZG93czo6VUk6OlZpZXdNYW5hZ2VtZW50Ojp7VUlDb2xvclR5cGUsIFVJU2V0dGluZ3N9OwogICAgbGV0IGMgPSBVSVNldHRpbmdzOjpuZXcoKS5vaygpPy5HZXRDb2xvclZhbHVlKFVJQ29sb3JUeXBlOjpBY2NlbnQpLm9rKCk/OwogICAgU29tZShSZ2JhKGMuUiwgYy5HLCBjLkIsIDB4RkYpKQp9CgovLy8gV2hhdCBpcyBrZXB0LCBsb29raW5nIG9uY2UgaWYgbm90aGluZyBpcyB5ZXQuCmZuIGtlcHQoKSAtPiBPcHRpb248UmdiYT4gewogICAgbGV0IG11dCBrZXB0ID0gV0lORE9XUy5sb2NrKCkudW53cmFwX29yX2Vsc2UofGV8IGUuaW50b19pbm5lcigpKTsKICAgIGlmIGtlcHQuaXNfbm9uZSgpIHsKICAgICAgICAqa2VwdCA9IHJlYWQoKTsKICAgIH0KICAgICprZXB0Cn0KCi8vLyBXaGljaCB0aGVtZXMgdGhlIGNvbmZpZyBmaWxlIG5hbWVzLCBhbmQgd2hpY2ggb2YgdGhvc2UgZ2l2ZSBhbiBgYWNjZW50YC4KcHViIGZuIG5hbWVkX2luKHRleHQ6ICZzdHIpIC0+IChCVHJlZVNldDxTdHJpbmc+LCBCVHJlZVNldDxTdHJpbmc+KSB7CiAgICBsZXQgdGFibGU6IHRvbWw6OlRhYmxlID0gdG9tbDo6ZnJvbV9zdHIodGV4dCkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgIGxldCBTb21lKHRoZW1lcykgPSB0YWJsZS5nZXQoInRoZW1lcyIpLmFuZF90aGVuKHx0fCB0LmFzX3RhYmxlKCkpIGVsc2UgeyByZXR1cm4gRGVmYXVsdDo6ZGVmYXVsdCgpIH07CiAgICBsZXQgYWxsID0gdGhlbWVzLmtleXMoKS5jbG9uZWQoKS5jb2xsZWN0KCk7CiAgICBsZXQgd2l0aF9hY2NlbnQgPSB0aGVtZXMuaXRlcigpLmZpbHRlcih8KF8sIHQpfCB0LmdldCgiYWNjZW50IikuaXNfc29tZSgpKS5tYXAofChuLCBfKXwgbi5jbG9uZSgpKS5jb2xsZWN0KCk7CiAgICAoYWxsLCB3aXRoX2FjY2VudCkKfQoKLy8vIEdpdmVzIHRoZSB0aGVtZXMgdGhhdCBkb24ndCBjaG9vc2UgYW4gYWNjZW50IFdpbmRvd3MnIGNvbG91ciwgYWRqdXN0ZWQgc28KLy8vIGl0IHJlYWRzIG9uIHRoZWlyIGJhY2tncm91bmQuCnB1YiBmbiBhcHBseShjZmc6ICZtdXQgQ29uZmlnLCB0ZXh0OiAmc3RyKSB7CiAgICBpZiAhY2ZnLmdlbmVyYWwud2luZG93c19hY2NlbnQgewogICAgICAgIHJldHVybjsKICAgIH0KICAgIGxldCBTb21lKHdpbmRvd3MpID0ga2VwdCgpIGVsc2UgeyByZXR1cm4gfTsKICAgIGxldCAob3duLCBvd25fYWNjZW50KSA9IG5hbWVkX2luKHRleHQpOwogICAgZm9yIChuYW1lLCB0aGVtZSkgaW4gY2ZnLnRoZW1lcy5pdGVyX211dCgpIHsKICAgICAgICAvLyBUaGUgd2FsbHBhcGVyJ3MgYWNjZW50IGNvbWVzIGZyb20gdGhlIHBpY3R1cmUuIEEgYnVpbHQtaW4gdGhlbWUgdGhhdAogICAgICAgIC8vIGhhcyBpdHMgb3duIGFjY2VudCBpc24ndCB0aGUgZGVmYXVsdCBjeWFuLCBzbyBpdCBpcyBsZWZ0IGFsb25lIHRvby4KICAgICAgICBsZXQgY2hvb3NlcyA9IG93bl9hY2NlbnQuY29udGFpbnMobmFtZSkgfHwgbmFtZSA9PSBXQUxMUEFQRVJfVEhFTUUgfHwgKCFvd24uY29udGFpbnMobmFtZSkgJiYgdGhlbWUuYWNjZW50ICE9IEFDQ0VOVCk7CiAgICAgICAgaWYgIWNob29zZXMgewogICAgICAgICAgICB0aGVtZS5hY2NlbnQgPSByZWFkYWJsZV9vbih3aW5kb3dzLCB0aGVtZS50aW50KTsKICAgICAgICB9CiAgICB9Cn0KCi8vLyBIb3cgYnJpZ2h0IGEgY29sb3VyIGxvb2tzIHRvIHRoZSBleWUsIDAgKGJsYWNrKSB0byAxICh3aGl0ZSkuCmZuIGx1bWluYW5jZShjOiBSZ2JhKSAtPiBmMzIgewogICAgbGV0IGxpbiA9IHx2OiB1OHwgewogICAgICAgIGxldCB2ID0gZjMyOjpmcm9tKHYpIC8gMjU1LjA7CiAgICAgICAgaWYgdiA8PSAwLjA0MDQ1IHsgdiAvIDEyLjkyIH0gZWxzZSB7ICgodiArIDAuMDU1KSAvIDEuMDU1KS5wb3dmKDIuNCkgfQogICAgfTsKICAgIDAuMjEyNiAqIGxpbihjLjApICsgMC43MTUyICogbGluKGMuMSkgKyAwLjA3MjIgKiBsaW4oYy4yKQp9CgovLy8gYGFgIG1vdmVkIGB0YCAoMCB0byAxKSBvZiB0aGUgd2F5IHRvIGBiYC4KZm4gbWl4KGE6IFJnYmEsIGI6IFJnYmEsIHQ6IGYzMikgLT4gUmdiYSB7CiAgICBsZXQgbSA9IHx4OiB1OCwgeTogdTh8IChmMzI6OmZyb20oeCkgKyAoZjMyOjpmcm9tKHkpIC0gZjMyOjpmcm9tKHgpKSAqIHQpLnJvdW5kKCkgYXMgdTg7CiAgICBSZ2JhKG0oYS4wLCBiLjApLCBtKGEuMSwgYi4xKSwgbShhLjIsIGIuMiksIDB4RkYpCn0KCi8vLyBUaGUgbGVhc3QgYnJpZ2h0bmVzcyBhbiBhY2NlbnQgbmVlZHMgZm9yIHRoZSBkYXJrIGluayBkcmF3biBvbiBpdCAoYmFkZ2VzLAovLy8gdGhlIHVwZGF0ZSBwaWxsLCBhIHN3aXRjaCdzIGtub2IpIHRvIHJlYWQ6IGEgY29udHJhc3Qgb2YgYWJvdXQgMyB0byAxLgpjb25zdCBNSU5fRk9SX0lOSzogZjMyID0gMC4xMzY7Ci8vLyBUaGUgY29udHJhc3Qgd29yZHMgaW4gdGhlIGFjY2VudCBuZWVkIGFnYWluc3QgdGhlIGlzbGFuZC4KY29uc3QgVEVYVF9DT05UUkFTVDogZjMyID0gNC41OwoKLy8vIGBhY2NlbnRgLCBtYWRlIGxpZ2h0ZXIgb3IgZGFya2VyIHVudGlsIGl0IHJlYWRzIG9uIGBiZ2AgKHRoZSB0aGVtZSdzCi8vLyB0aW50KSBhbmQgc3RpbGwgY2FycmllcyBkYXJrIGluazogYSB2ZXJ5IGRhcmsgYWNjZW50IG9uIGRhcmsgZ2xhc3MsIG9yIGEKLy8vIHZlcnkgbGlnaHQgb25lIG9uIHRoZSBsaWdodCB0aGVtZSwgd291bGQgdmFuaXNoLiBUaGUgaHVlIHN0YXlzLgpwdWIgZm4gcmVhZGFibGVfb24oYWNjZW50OiBSZ2JhLCBiZzogUmdiYSkgLT4gUmdiYSB7CiAgICBsZXQgYmdfbCA9IGx1bWluYW5jZShiZyk7CiAgICBsZXQgKGxvLCBoaSkgPSBpZiBiZ19sIDwgMC40IHsKICAgICAgICAoKFRFWFRfQ09OVFJBU1QgKiAoYmdfbCArIDAuMDUpIC0gMC4wNSkubWF4KE1JTl9GT1JfSU5LKSwgMS4wKQogICAgfSBlbHNlIHsKICAgICAgICAoTUlOX0ZPUl9JTkssICgoYmdfbCArIDAuMDUpIC8gVEVYVF9DT05UUkFTVCAtIDAuMDUpLm1heChNSU5fRk9SX0lOSykpCiAgICB9OwogICAgbGV0IHdoaXRlID0gUmdiYSgweEZGLCAweEZGLCAweEZGLCAweEZGKTsKICAgIGxldCBibGFjayA9IFJnYmEoMCwgMCwgMCwgMHhGRik7CiAgICBsZXQgbCA9IGx1bWluYW5jZShhY2NlbnQpOwogICAgbGV0ICh0b3dhcmQsIG9rKTogKFJnYmEsIGZuKGYzMiwgZjMyLCBmMzIpIC0+IGJvb2wpID0gaWYgbCA8IGxvIHsKICAgICAgICAod2hpdGUsIHxub3csIGxvLCBffCBub3cgPj0gbG8pCiAgICB9IGVsc2UgaWYgbCA+IGhpIHsKICAgICAgICAoYmxhY2ssIHxub3csIF8sIGhpfCBub3cgPD0gaGkpCiAgICB9IGVsc2UgewogICAgICAgIHJldHVybiBSZ2JhKGFjY2VudC4wLCBhY2NlbnQuMSwgYWNjZW50LjIsIDB4RkYpOwogICAgfTsKICAgICgxLi49NTApLm1hcCh8aXwgbWl4KGFjY2VudCwgdG93YXJkLCBpIGFzIGYzMiAvIDUwLjApKS5maW5kKHxjfCBvayhsdW1pbmFuY2UoKmMpLCBsbywgaGkpKS51bndyYXBfb3IodG93YXJkKQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6c3VwZXI6OklOSzsKICAgIHVzZSBzdXBlcjo6KjsKICAgIHVzZSBjcmF0ZTo6Y29uZmlnOjpwYXJzZTsKCiAgICBmbiBjb250cmFzdChhOiBSZ2JhLCBiOiBSZ2JhKSAtPiBmMzIgewogICAgICAgIGxldCAoeCwgeSkgPSAobHVtaW5hbmNlKGEpICsgMC4wNSwgbHVtaW5hbmNlKGIpICsgMC4wNSk7CiAgICAgICAgeC5tYXgoeSkgLyB4Lm1pbih5KQogICAgfQoKICAgIC8vLyBUaGUga2VwdCBjb2xvdXIgaXMgc2hhcmVkIGJ5IHRoZSB3aG9sZSB0ZXN0IHJ1bi4KICAgIHN0YXRpYyBMT0NLOiBNdXRleDwoKT4gPSBNdXRleDo6bmV3KCgpKTsKCiAgICBjb25zdCBEQVJLOiBSZ2JhID0gUmdiYSgweDFDLCAweDFDLCAweDFFLCAweEI4KTsKICAgIGNvbnN0IExJR0hUOiBSZ2JhID0gUmdiYSgweEYyLCAweEYyLCAweEY3LCAweEIzKTsKCiAgICAjW3Rlc3RdCiAgICBmbiBhX2NvbG91cl90aGF0X2FscmVhZHlfcmVhZHNfaXNfbGVmdF9hbG9uZSgpIHsKICAgICAgICBhc3NlcnRfZXEhKHJlYWRhYmxlX29uKFJnYmEoMHg0QywgMHhDMiwgMHhGRiwgMHhGRiksIERBUkspLCBSZ2JhKDB4NEMsIDB4QzIsIDB4RkYsIDB4RkYpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3ZlcnlfZGFya19hY2NlbnRfaXNfbGlnaHRlbmVkX29uX2RhcmtfZ2xhc3MoKSB7CiAgICAgICAgbGV0IG5hdnkgPSBSZ2JhKDB4MDAsIDB4MTgsIDB4NDAsIDB4RkYpOwogICAgICAgIGxldCBvdXQgPSByZWFkYWJsZV9vbihuYXZ5LCBEQVJLKTsKICAgICAgICBhc3NlcnQhKGNvbnRyYXN0KG91dCwgREFSSykgPj0gVEVYVF9DT05UUkFTVCAtIDAuMDUsICJ7b3V0Oj99Iik7CiAgICAgICAgLy8gU3RpbGwgYmx1aXNoLgogICAgICAgIGFzc2VydCEob3V0LjIgPiBvdXQuMCk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV92ZXJ5X2xpZ2h0X2FjY2VudF9pc19kYXJrZW5lZF9vbl90aGVfbGlnaHRfdGhlbWUoKSB7CiAgICAgICAgbGV0IHllbGxvdyA9IFJnYmEoMHhGRiwgMHhGMiwgMHg3QSwgMHhGRik7CiAgICAgICAgbGV0IG91dCA9IHJlYWRhYmxlX29uKHllbGxvdywgTElHSFQpOwogICAgICAgIGFzc2VydCEoY29udHJhc3Qob3V0LCBMSUdIVCkgPj0gVEVYVF9DT05UUkFTVCAtIDAuMDUsICJ7b3V0Oj99Iik7CiAgICAgICAgLy8gVGhlIGRhcmsgaW5rIGRyYXduIG9uIHRoZSBhY2NlbnQgc3RpbGwgcmVhZHMuCiAgICAgICAgYXNzZXJ0IShjb250cmFzdChvdXQsIElOSykgPj0gMi45LCAie291dDo/fSIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfYmxhY2tfYWNjZW50X2dldHNfbGlnaHRfZW5vdWdoX2Zvcl9pbmtfb25fdGhlX2xpZ2h0X3RoZW1lKCkgewogICAgICAgIGxldCBvdXQgPSByZWFkYWJsZV9vbihSZ2JhKDAsIDAsIDAsIDB4RkYpLCBMSUdIVCk7CiAgICAgICAgYXNzZXJ0IShjb250cmFzdChvdXQsIElOSykgPj0gMi45ICYmIGNvbnRyYXN0KG91dCwgTElHSFQpID49IDQuMCwgIntvdXQ6P30iKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBldmVyeV9leHRyZW1lX3JlYWRzX29uX2V2ZXJ5X2J1aWx0X2luX2JhY2tncm91bmQoKSB7CiAgICAgICAgbGV0IGJhY2tncm91bmRzID0gW0RBUkssIExJR0hULCBSZ2JhKDAsIDAsIDAsIDB4RkYpLCBSZ2JhKDB4MkIsIDB4MkIsIDB4MkUsIDB4RkYpLCBSZ2JhKDB4MEIsIDB4MjUsIDB4M0IsIDB4QjgpXTsKICAgICAgICBmb3IgYmcgaW4gYmFja2dyb3VuZHMgewogICAgICAgICAgICBmb3IgYyBpbiBbUmdiYSgwLCAwLCAwLCAweEZGKSwgUmdiYSgweEZGLCAweEZGLCAweEZGLCAweEZGKSwgUmdiYSgweEZGLCAweEZGLCAwLCAweEZGKSwgUmdiYSgwLCAwLCAweEEwLCAweEZGKSwgUmdiYSgweDgwLCAweDgwLCAweDgwLCAweEZGKV0gewogICAgICAgICAgICAgICAgbGV0IG91dCA9IHJlYWRhYmxlX29uKGMsIGJnKTsKICAgICAgICAgICAgICAgIGFzc2VydCEoY29udHJhc3Qob3V0LCBiZykgPj0gMy45LCAie2M6P30gb24ge2JnOj99IGdhdmUge291dDo/fSIpOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHdpbmRvd3NfY29sb3VyX2dvZXNfdG9fdGhlbWVzX3RoYXRfZG9fbm90X2Nob29zZV9vbmUoKSB7CiAgICAgICAgbGV0IF9oZWxkID0gTE9DSy5sb2NrKCkudW53cmFwX29yX2Vsc2UofGV8IGUuaW50b19pbm5lcigpKTsKICAgICAgICBsZXQgd2luID0gUmdiYSgweEQ4LCAweDNCLCAweDAxLCAweEZGKTsKICAgICAgICBzZXQoU29tZSh3aW4pKTsKICAgICAgICBsZXQgdGV4dCA9ICJbZ2VuZXJhbF1cbndpbmRvd3NfYWNjZW50ID0gdHJ1ZVxuW3RoZW1lcy5taW5lXVxudGludCA9IFwiIzEwMTAxMFwiXG5bdGhlbWVzLnBpY2tlZF1cbmFjY2VudCA9IFwiIzExMjIzM1wiXG4iOwogICAgICAgIGxldCBjZmcgPSBwYXJzZSh0ZXh0KS51bndyYXAoKTsKICAgICAgICBsZXQgYWNjZW50ID0gfG46ICZzdHJ8IGNmZy50aGVtZXNbbl0uYWNjZW50OwogICAgICAgIC8vIFRoZSBvbmVzIHRoYXQgZG9uJ3QgY2hvb3NlIGZvbGxvdyBXaW5kb3dzIChtYWRlIHJlYWRhYmxlIG9uIHRoZWlyIHRpbnQpLgogICAgICAgIGZvciBuIGluIFsiZ2xhc3MiLCAibGlnaHQiLCAibWluZSJdIHsKICAgICAgICAgICAgYXNzZXJ0X2VxIShhY2NlbnQobiksIHJlYWRhYmxlX29uKHdpbiwgY2ZnLnRoZW1lc1tuXS50aW50KSwgIntufSIpOwogICAgICAgIH0KICAgICAgICAvLyBBIHRoZW1lJ3Mgb3duIGNvbG91ciB3aW5zLCBpbiB0aGUgZmlsZSBvciBidWlsdCBpbi4KICAgICAgICBhc3NlcnRfZXEhKGFjY2VudCgicGlja2VkIiksIFJnYmEoMHgxMSwgMHgyMiwgMHgzMywgMHhGRikpOwogICAgICAgIGZvciBuIGluIFsib2NlYW4iLCAiZm9yZXN0IiwgInN1bnNldCIsICJyb3NlIiwgInZpb2xldCIsICJtb25vIl0gewogICAgICAgICAgICBhc3NlcnRfbmUhKGFjY2VudChuKSwgcmVhZGFibGVfb24od2luLCBjZmcudGhlbWVzW25dLnRpbnQpLCAie259Iik7CiAgICAgICAgfQogICAgICAgIC8vIE9mZiwgbm90aGluZyBjaGFuZ2VzLgogICAgICAgIGxldCBvZmYgPSBwYXJzZSgiW3RoZW1lcy5taW5lXVxudGludCA9IFwiIzEwMTAxMFwiXG4iKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKG9mZi50aGVtZXNbIm1pbmUiXS5hY2NlbnQsIEFDQ0VOVCk7CiAgICAgICAgYXNzZXJ0X2VxIShvZmYudGhlbWVzWyJnbGFzcyJdLmFjY2VudCwgQUNDRU5UKTsKICAgICAgICAvLyBJdCBmb2xsb3dzIGEgY2hhbmdlIG1hZGUgaW4gV2luZG93cy4KICAgICAgICBhc3NlcnQhKHNldChTb21lKFJnYmEoMCwgMHg3OCwgMHhENCwgMHhGRikpKSk7CiAgICAgICAgYXNzZXJ0ISghc2V0KFNvbWUoUmdiYSgwLCAweDc4LCAweEQ0LCAweEZGKSkpKTsKICAgICAgICBsZXQgY2ZnID0gcGFyc2UodGV4dCkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxIShjZmcudGhlbWVzWyJnbGFzcyJdLmFjY2VudCwgcmVhZGFibGVfb24oUmdiYSgwLCAweDc4LCAweEQ0LCAweEZGKSwgY2ZnLnRoZW1lc1siZ2xhc3MiXS50aW50KSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX3dhbGxwYXBlcl90aGVtZV9rZWVwc190aGVfcGljdHVyZXNfY29sb3VyKCkgewogICAgICAgIGxldCBfaGVsZCA9IExPQ0subG9jaygpLnVud3JhcF9vcl9lbHNlKHxlfCBlLmludG9faW5uZXIoKSk7CiAgICAgICAgc2V0KFNvbWUoUmdiYSgweEQ4LCAweDNCLCAweDAxLCAweEZGKSkpOwogICAgICAgIGxldCBjZmcgPSBwYXJzZSgiW2dlbmVyYWxdXG53aW5kb3dzX2FjY2VudCA9IHRydWVcbiIpLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9uZSEoY2ZnLnRoZW1lc1tXQUxMUEFQRVJfVEhFTUVdLmFjY2VudCwgcmVhZGFibGVfb24oUmdiYSgweEQ4LCAweDNCLCAweDAxLCAweEZGKSwgY2ZnLnRoZW1lc1tXQUxMUEFQRVJfVEhFTUVdLnRpbnQpKTsKICAgIH0KCiAgICAvLy8gUmVhZHMgdGhpcyBQQydzIGFjY2VudDogaXQgbXVzdCBiZSBhbiBvcGFxdWUgY29sb3VyLgogICAgI1t0ZXN0XQogICAgI1tpZ25vcmUgPSAiYXNrcyBXaW5kb3dzIGZvciBpdHMgYWNjZW50IGNvbG91ciJdCiAgICBmbiB0aGlzX3BjX2hhc19hbl9hY2NlbnQoKSB7CiAgICAgICAgbGV0IGMgPSByZWFkKCkuZXhwZWN0KCJXaW5kb3dzIHNheXMgaXRzIGFjY2VudCIpOwogICAgICAgIGFzc2VydF9lcSEoYy4zLCAweEZGKTsKICAgIH0KfQo=
+//! Windows' accent colour as the island's accent (`general.windows_accent`).
+//!
+//! Off by default. When it is on, a theme that doesn't say which accent it
+//! wants (the built-in glass and light, and your own themes without an
+//! `accent` line) gets Windows' colour. A theme that does say wins.
+//!
+//! Windows' colour is read from `UISettings` and kept here, like the
+//! wallpaper's colours: `parse` only looks at what is kept. The app updates
+//! it when Windows says the colours changed.
+
+use std::collections::BTreeSet;
+use std::sync::Mutex;
+
+use super::{ACCENT, Config, Rgba, WALLPAPER_THEME};
+
+/// What Windows' accent was when we last looked.
+static WINDOWS: Mutex<Option<Rgba>> = Mutex::new(None);
+
+/// Keeps `now` for every config read from now on; whether it is new.
+pub fn set(now: Option<Rgba>) -> bool {
+    let mut kept = WINDOWS.lock().unwrap_or_else(|e| e.into_inner());
+    let new = *kept != now;
+    *kept = now;
+    new
+}
+
+/// Windows' accent colour as it is now (`None` where this PC can't say).
+pub fn read() -> Option<Rgba> {
+    use windows::UI::ViewManagement::{UIColorType, UISettings};
+    let c = UISettings::new().ok()?.GetColorValue(UIColorType::Accent).ok()?;
+    Some(Rgba(c.R, c.G, c.B, 0xFF))
+}
+
+/// What is kept, looking once if nothing is yet.
+fn kept() -> Option<Rgba> {
+    let mut kept = WINDOWS.lock().unwrap_or_else(|e| e.into_inner());
+    if kept.is_none() {
+        *kept = read();
+    }
+    *kept
+}
+
+/// Which themes the config file names, and which of those give an `accent`.
+pub fn named_in(text: &str) -> (BTreeSet<String>, BTreeSet<String>) {
+    let table: toml::Table = toml::from_str(text).unwrap_or_default();
+    let Some(themes) = table.get("themes").and_then(|t| t.as_table()) else { return Default::default() };
+    let all = themes.keys().cloned().collect();
+    let with_accent = themes.iter().filter(|(_, t)| t.get("accent").is_some()).map(|(n, _)| n.clone()).collect();
+    (all, with_accent)
+}
+
+/// Gives the themes that don't choose an accent Windows' colour, adjusted so
+/// it reads on their background.
+pub fn apply(cfg: &mut Config, text: &str) {
+    if !cfg.general.windows_accent {
+        return;
+    }
+    let Some(windows) = kept() else { return };
+    let (own, own_accent) = named_in(text);
+    for (name, theme) in cfg.themes.iter_mut() {
+        // The wallpaper's accent comes from the picture. A built-in theme that
+        // has its own accent isn't the default cyan, so it is left alone too.
+        let chooses = own_accent.contains(name) || name == WALLPAPER_THEME || (!own.contains(name) && theme.accent != ACCENT);
+        if !chooses {
+            theme.accent = readable_on(windows, theme.tint);
+        }
+    }
+}
+
+/// How bright a colour looks to the eye, 0 (black) to 1 (white).
+fn luminance(c: Rgba) -> f32 {
+    let lin = |v: u8| {
+        let v = f32::from(v) / 255.0;
+        if v <= 0.04045 { v / 12.92 } else { ((v + 0.055) / 1.055).powf(2.4) }
+    };
+    0.2126 * lin(c.0) + 0.7152 * lin(c.1) + 0.0722 * lin(c.2)
+}
+
+/// `a` moved `t` (0 to 1) of the way to `b`.
+fn mix(a: Rgba, b: Rgba, t: f32) -> Rgba {
+    let m = |x: u8, y: u8| (f32::from(x) + (f32::from(y) - f32::from(x)) * t).round() as u8;
+    Rgba(m(a.0, b.0), m(a.1, b.1), m(a.2, b.2), 0xFF)
+}
+
+/// The least brightness an accent needs for the dark ink drawn on it (badges,
+/// the update pill, a switch's knob) to read: a contrast of about 3 to 1.
+const MIN_FOR_INK: f32 = 0.136;
+/// The contrast words in the accent need against the island.
+const TEXT_CONTRAST: f32 = 4.5;
+
+/// `accent`, made lighter or darker until it reads on `bg` (the theme's
+/// tint) and still carries dark ink: a very dark accent on dark glass, or a
+/// very light one on the light theme, would vanish. The hue stays.
+pub fn readable_on(accent: Rgba, bg: Rgba) -> Rgba {
+    let bg_l = luminance(bg);
+    let (lo, hi) = if bg_l < 0.4 {
+        ((TEXT_CONTRAST * (bg_l + 0.05) - 0.05).max(MIN_FOR_INK), 1.0)
+    } else {
+        (MIN_FOR_INK, ((bg_l + 0.05) / TEXT_CONTRAST - 0.05).max(MIN_FOR_INK))
+    };
+    let white = Rgba(0xFF, 0xFF, 0xFF, 0xFF);
+    let black = Rgba(0, 0, 0, 0xFF);
+    let l = luminance(accent);
+    let (toward, ok): (Rgba, fn(f32, f32, f32) -> bool) = if l < lo {
+        (white, |now, lo, _| now >= lo)
+    } else if l > hi {
+        (black, |now, _, hi| now <= hi)
+    } else {
+        return Rgba(accent.0, accent.1, accent.2, 0xFF);
+    };
+    (1..=50).map(|i| mix(accent, toward, i as f32 / 50.0)).find(|c| ok(luminance(*c), lo, hi)).unwrap_or(toward)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::super::INK;
+    use super::*;
+    use crate::config::parse;
+
+    fn contrast(a: Rgba, b: Rgba) -> f32 {
+        let (x, y) = (luminance(a) + 0.05, luminance(b) + 0.05);
+        x.max(y) / x.min(y)
+    }
+
+    /// The kept colour is shared by the whole test run.
+    static LOCK: Mutex<()> = Mutex::new(());
+
+    const DARK: Rgba = Rgba(0x1C, 0x1C, 0x1E, 0xB8);
+    const LIGHT: Rgba = Rgba(0xF2, 0xF2, 0xF7, 0xB3);
+
+    #[test]
+    fn a_colour_that_already_reads_is_left_alone() {
+        assert_eq!(readable_on(Rgba(0x4C, 0xC2, 0xFF, 0xFF), DARK), Rgba(0x4C, 0xC2, 0xFF, 0xFF));
+    }
+
+    #[test]
+    fn a_very_dark_accent_is_lightened_on_dark_glass() {
+        let navy = Rgba(0x00, 0x18, 0x40, 0xFF);
+        let out = readable_on(navy, DARK);
+        assert!(contrast(out, DARK) >= TEXT_CONTRAST - 0.05, "{out:?}");
+        // Still bluish.
+        assert!(out.2 > out.0);
+    }
+
+    #[test]
+    fn a_very_light_accent_is_darkened_on_the_light_theme() {
+        let yellow = Rgba(0xFF, 0xF2, 0x7A, 0xFF);
+        let out = readable_on(yellow, LIGHT);
+        assert!(contrast(out, LIGHT) >= TEXT_CONTRAST - 0.05, "{out:?}");
+        // The dark ink drawn on the accent still reads.
+        assert!(contrast(out, INK) >= 2.9, "{out:?}");
+    }
+
+    #[test]
+    fn a_black_accent_gets_light_enough_for_ink_on_the_light_theme() {
+        let out = readable_on(Rgba(0, 0, 0, 0xFF), LIGHT);
+        assert!(contrast(out, INK) >= 2.9 && contrast(out, LIGHT) >= 4.0, "{out:?}");
+    }
+
+    #[test]
+    fn every_extreme_reads_on_every_built_in_background() {
+        let backgrounds = [DARK, LIGHT, Rgba(0, 0, 0, 0xFF), Rgba(0x2B, 0x2B, 0x2E, 0xFF), Rgba(0x0B, 0x25, 0x3B, 0xB8)];
+        for bg in backgrounds {
+            for c in [Rgba(0, 0, 0, 0xFF), Rgba(0xFF, 0xFF, 0xFF, 0xFF), Rgba(0xFF, 0xFF, 0, 0xFF), Rgba(0, 0, 0xA0, 0xFF), Rgba(0x80, 0x80, 0x80, 0xFF)] {
+                let out = readable_on(c, bg);
+                assert!(contrast(out, bg) >= 3.9, "{c:?} on {bg:?} gave {out:?}");
+            }
+        }
+    }
+
+    #[test]
+    fn windows_colour_goes_to_themes_that_do_not_choose_one() {
+        let _held = LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        let win = Rgba(0xD8, 0x3B, 0x01, 0xFF);
+        set(Some(win));
+        let text = "[general]\nwindows_accent = true\n[themes.mine]\ntint = \"#101010\"\n[themes.picked]\naccent = \"#112233\"\n";
+        let cfg = parse(text).unwrap();
+        let accent = |n: &str| cfg.themes[n].accent;
+        // The ones that don't choose follow Windows (made readable on their tint).
+        for n in ["glass", "light", "mine"] {
+            assert_eq!(accent(n), readable_on(win, cfg.themes[n].tint), "{n}");
+        }
+        // A theme's own colour wins, in the file or built in.
+        assert_eq!(accent("picked"), Rgba(0x11, 0x22, 0x33, 0xFF));
+        for n in ["ocean", "forest", "sunset", "rose", "violet", "mono"] {
+            assert_ne!(accent(n), readable_on(win, cfg.themes[n].tint), "{n}");
+        }
+        // Off, nothing changes.
+        let off = parse("[themes.mine]\ntint = \"#101010\"\n").unwrap();
+        assert_eq!(off.themes["mine"].accent, ACCENT);
+        assert_eq!(off.themes["glass"].accent, ACCENT);
+        // It follows a change made in Windows.
+        assert!(set(Some(Rgba(0, 0x78, 0xD4, 0xFF))));
+        assert!(!set(Some(Rgba(0, 0x78, 0xD4, 0xFF))));
+        let cfg = parse(text).unwrap();
+        assert_eq!(cfg.themes["glass"].accent, readable_on(Rgba(0, 0x78, 0xD4, 0xFF), cfg.themes["glass"].tint));
+    }
+
+    #[test]
+    fn the_wallpaper_theme_keeps_the_pictures_colour() {
+        let _held = LOCK.lock().unwrap_or_else(|e| e.into_inner());
+        set(Some(Rgba(0xD8, 0x3B, 0x01, 0xFF)));
+        let cfg = parse("[general]\nwindows_accent = true\n").unwrap();
+        assert_ne!(cfg.themes[WALLPAPER_THEME].accent, readable_on(Rgba(0xD8, 0x3B, 0x01, 0xFF), cfg.themes[WALLPAPER_THEME].tint));
+    }
+
+    /// Reads this PC's accent: it must be an opaque colour.
+    #[test]
+    #[ignore = "asks Windows for its accent colour"]
+    fn this_pc_has_an_accent() {
+        let c = read().expect("Windows says its accent");
+        assert_eq!(c.3, 0xFF);
+    }
+}

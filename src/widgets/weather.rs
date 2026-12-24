@@ -1,1 +1,325 @@
-Ly8hIFdlYXRoZXIgZnJvbSBPcGVuLU1ldGVvIChmcmVlLCBubyBhY2NvdW50KS4gQXNrZWQgb25seSBvbmNlIHRoZSB1c2VyIGhhcwovLyEgdHlwZWQgYSBwbGFjZTsgdGhlIHBsYWNlJ3MgbmFtZSBhbmQgcG9zaXRpb24gYXJlIGFsbCB0aGF0IGlzIHNlbnQuCgp1c2Ugc2VyZGVfanNvbjo6VmFsdWU7Cgp1c2Ugc3VwZXI6OnNreTo6U2t5Owp1c2UgY3JhdGU6OmNhbGVuZGFyOjpkYXRlczo6RGF5Owp1c2UgY3JhdGU6OmNvbmZpZzo6VGVtcFVuaXQ7CnVzZSBjcmF0ZTo6ZXZlbnRzOjp7QXBwRXZlbnQsIEV2ZW50U2VuZGVyfTsKdXNlIGNyYXRlOjpsb2c7CnVzZSBjcmF0ZTo6bmV0Ojp7TmV0LCB1cmxfZW5jb2RlfTsKCi8vLyBEYXlzIHNob3duIGFmdGVyIHRvZGF5LgpwdWIgY29uc3QgREFZUzogdXNpemUgPSAzOwoKI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEpXQpwdWIgc3RydWN0IERheUFoZWFkIHsKICAgIHB1YiBkYXk6IERheSwKICAgIHB1YiBza3k6IFNreSwKICAgIHB1YiBoaWdoOiBmMzIsCiAgICBwdWIgbG93OiBmMzIsCn0KCi8vLyBUZW1wZXJhdHVyZXMgYXJlIGluIMKwQy4KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEpXQpwdWIgc3RydWN0IFJlcG9ydCB7CiAgICAvLy8gVGhlIHBsYWNlJ3Mgb3duIG5hbWUsIGFzIHRoZSBzZXJ2aWNlIHNwZWxscyBpdC4KICAgIHB1YiBwbGFjZTogU3RyaW5nLAogICAgLy8vIEl0cyBjb3VudHJ5J3MgdHdvIGxldHRlcnMuCiAgICBwdWIgY291bnRyeTogU3RyaW5nLAogICAgcHViIG5vdzogZjMyLAogICAgcHViIGZlZWxzOiBmMzIsCiAgICBwdWIgc2t5OiBTa3ksCiAgICBwdWIgd29yZHM6ICYnc3RhdGljIHN0ciwKICAgIHB1YiBpc19kYXk6IGJvb2wsCiAgICAvLy8gVG9kYXksIHRoZW4gdGhlIG5leHQgYERBWVNgLgogICAgcHViIGRheXM6IFZlYzxEYXlBaGVhZD4sCn0KCiNbZGVyaXZlKENsb25lLCBDb3B5LCBEZWJ1ZywgUGFydGlhbEVxLCBFcSldCnB1YiBlbnVtIFRyb3VibGUgewogICAgTm9TdWNoUGxhY2UsCiAgICBPZmZsaW5lLAp9CgovLy8gQSBXTU8gd2VhdGhlciBjb2RlJ3MgcGljdHVyZSBhbmQgd29yZHMgKGluIEVuZ2xpc2g6IGB0cmAgd2hlcmUgc2hvd24pLgpwdWIgZm4gZGVzY3JpYmUoY29kZTogaTY0KSAtPiAoU2t5LCAmJ3N0YXRpYyBzdHIpIHsKICAgIG1hdGNoIGNvZGUgewogICAgICAgIDAgPT4gKFNreTo6Q2xlYXIsIGshKCJDbGVhciBza3kiKSksCiAgICAgICAgMSA9PiAoU2t5OjpDbGVhciwgayEoIk1vc3RseSBjbGVhciIpKSwKICAgICAgICAyID0+IChTa3k6OlBhcnRseSwgayEoIlBhcnRseSBjbG91ZHkiKSksCiAgICAgICAgMyA9PiAoU2t5OjpDbG91ZHksIGshKCJDbG91ZHkiKSksCiAgICAgICAgNDUgfCA0OCA9PiAoU2t5OjpGb2csIGshKCJGb2ciKSksCiAgICAgICAgNTEuLj01NyA9PiAoU2t5OjpSYWluLCBrISgiRHJpenpsZSIpKSwKICAgICAgICA2MSB8IDYzIHwgNjYgPT4gKFNreTo6UmFpbiwgayEoIlJhaW4iKSksCiAgICAgICAgNjUgfCA2NyA9PiAoU2t5OjpSYWluLCBrISgiSGVhdnkgcmFpbiIpKSwKICAgICAgICA4MC4uPTgyID0+IChTa3k6OlJhaW4sIGshKCJTaG93ZXJzIikpLAogICAgICAgIDcxLi49NzcgfCA4NSB8IDg2ID0+IChTa3k6OlNub3csIGshKCJTbm93IikpLAogICAgICAgIDk1Li49OTkgPT4gKFNreTo6U3Rvcm0sIGshKCJUaHVuZGVyc3Rvcm0iKSksCiAgICAgICAgXyA9PiAoU2t5OjpDbG91ZHksIGshKCJDbG91ZHkiKSksCiAgICB9Cn0KCi8vLyAiMTLCsCIsIGluIHRoZSB1c2VyJ3MgdW5pdC4KcHViIGZuIGRlZ3JlZXMoY2Vsc2l1czogZjMyLCBmYWhyZW5oZWl0OiBib29sKSAtPiBTdHJpbmcgewogICAgbGV0IHQgPSBpZiBmYWhyZW5oZWl0IHsgY2Vsc2l1cyAqIDkuMCAvIDUuMCArIDMyLjAgfSBlbHNlIHsgY2Vsc2l1cyB9OwogICAgLy8gTmV2ZXIgIi0wwrAiLgogICAgZm9ybWF0ISgie33CsCIsIHQucm91bmQoKSBhcyBpMzIpCn0KCi8vLyAiMTLCsEMiOiBmb3IgdGhlIG9uZSB0aGF0IHN0YW5kcyBhbG9uZS4KcHViIGZuIGRlZ3JlZXNfdW5pdChjZWxzaXVzOiBmMzIsIGZhaHJlbmhlaXQ6IGJvb2wpIC0+IFN0cmluZyB7CiAgICBmb3JtYXQhKCJ7fXt9IiwgZGVncmVlcyhjZWxzaXVzLCBmYWhyZW5oZWl0KSwgaWYgZmFocmVuaGVpdCB7ICdGJyB9IGVsc2UgeyAnQycgfSkKfQoKLy8vIFdoZXJlIHBlb3BsZSByZWFkIHRlbXBlcmF0dXJlcyBpbiDCsEYuCmNvbnN0IEZBSFJFTkhFSVQ6IFsmc3RyOyAxMl0gPSBbIlVTIiwgIlBSIiwgIkdVIiwgIlZJIiwgIkFTIiwgIk1QIiwgIkJTIiwgIktZIiwgIkxSIiwgIlBXIiwgIkZNIiwgIk1IIl07CgovLy8gV2hldGhlciB0byBzaG93IMKwRjogYXMgY2hvc2VuLCBvciBhcyB0aGV5IGRvIGluIHRoZSBwbGFjZSdzIGNvdW50cnkuCi8vLyAoV2luZG93cycgcmVnaW9uIHNheXMgbGl0dGxlOiBtYW55IGtlZXAgaXQgQW1lcmljYW4gZWxzZXdoZXJlLikKcHViIGZuIGZhaHJlbmhlaXQodW5pdDogVGVtcFVuaXQsIGNvdW50cnk6ICZzdHIpIC0+IGJvb2wgewogICAgbWF0Y2ggdW5pdCB7CiAgICAgICAgVGVtcFVuaXQ6OkNlbHNpdXMgPT4gZmFsc2UsCiAgICAgICAgVGVtcFVuaXQ6OkZhaHJlbmhlaXQgPT4gdHJ1ZSwKICAgICAgICBUZW1wVW5pdDo6QXV0byA9PiBGQUhSRU5IRUlULmNvbnRhaW5zKCZjb3VudHJ5KSwKICAgIH0KfQoKI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEpXQpzdHJ1Y3QgUGxhY2UgewogICAgbmFtZTogU3RyaW5nLAogICAgY291bnRyeTogU3RyaW5nLAogICAgYXQ6IChmNjQsIGY2NCksCn0KCi8vLyBUaGUgYmVzdCBPcGVuLU1ldGVvIGdlb2NvZGluZyBtYXRjaC4KZm4gcGFyc2VfcGxhY2UodjogJlZhbHVlKSAtPiBPcHRpb248UGxhY2U+IHsKICAgIGxldCBoaXQgPSB2LmdldCgicmVzdWx0cyIpPy5nZXQoMCk/OwogICAgbGV0IHRleHQgPSB8a2V5fCBoaXQuZ2V0KGtleSkuYW5kX3RoZW4oVmFsdWU6OmFzX3N0cikudW53cmFwX29yX2RlZmF1bHQoKS50b19zdHJpbmcoKTsKICAgIFNvbWUoUGxhY2UgeyBuYW1lOiBoaXQuZ2V0KCJuYW1lIik/LmFzX3N0cigpPy50b19zdHJpbmcoKSwgY291bnRyeTogdGV4dCgiY291bnRyeV9jb2RlIiksIGF0OiAoaGl0LmdldCgibGF0aXR1ZGUiKT8uYXNfZjY0KCk/LCBoaXQuZ2V0KCJsb25naXR1ZGUiKT8uYXNfZjY0KCk/KSB9KQp9CgovLy8gV2hldGhlciB0aGUgcGxhY2Ugd2FzIHR5cGVkIGluIENoaW5lc2UgKG9yIGFub3RoZXIgQ0pLIHNjcmlwdCkuCmZuIGhhc19jamsoczogJnN0cikgLT4gYm9vbCB7CiAgICBzLmNoYXJzKCkuYW55KHxjfCBtYXRjaGVzIShjIGFzIHUzMiwgMHgzNDAwLi49MHg5RkZGIHwgMHhGOTAwLi49MHhGQUZGIHwgMHgyMDAwMC4uPTB4MkZBMUYpKQp9CgovLy8gQWRtaW5pc3RyYXRpdmUgcGxhY2VzIHdpbiBvdmVyIHNob3BzLCBzdGF0aW9ucyBhbmQgb3RoZXIgdGhpbmdzIHRoYXQgc2hhcmUKLy8vIGEgY2l0eSdzIG5hbWU7IGFtb25nIHRoZW0gYSBjaXR5IG9yIGRpc3RyaWN0IGlzIHRoZSB1c3VhbCBpbnRlbnQuCmZuIHBob3Rvbl9raW5kX3Jhbmsoa2luZDogJnN0cikgLT4gdTggewogICAgbWF0Y2gga2luZCB7CiAgICAgICAgImNpdHkiID0+IDAsCiAgICAgICAgInN0YXRlIiB8ICJwcm92aW5jZSIgfCAicmVnaW9uIiA9PiAxLAogICAgICAgICJkaXN0cmljdCIgfCAiY291bnR5IiB8ICJtdW5pY2lwYWxpdHkiID0+IDIsCiAgICAgICAgInRvd24iIHwgInN1YnVyYiIgPT4gMywKICAgICAgICBfID0+IDQsCiAgICB9Cn0KCmZuIG5hbWVfbWF0Y2hlcyhuYW1lOiAmc3RyLCBhc2tlZDogJnN0cikgLT4gYm9vbCB7CiAgICBsZXQgdHJpbSA9IHxzOiAmc3RyfCBzLnRyaW0oKS50cmltX2VuZF9tYXRjaGVzKFsn5biCJywgJ+WMuicsICfljr8nLCAn55yBJywgJ+mVhycsICfkuaEnXSkudG9fc3RyaW5nKCk7CiAgICBpZiBuYW1lID09IGFza2VkIHx8IG5hbWUuc3RhcnRzX3dpdGgoYXNrZWQpIHx8IGFza2VkLnN0YXJ0c193aXRoKG5hbWUpIHsKICAgICAgICByZXR1cm4gdHJ1ZTsKICAgIH0KICAgIGxldCAoYSwgYikgPSAodHJpbShuYW1lKSwgdHJpbShhc2tlZCkpOwogICAgIWEuaXNfZW1wdHkoKSAmJiAoYSA9PSBiIHx8IGEuc3RhcnRzX3dpdGgoJmIpIHx8IGIuc3RhcnRzX3dpdGgoJmEpKQp9CgovLy8gT3BlblN0cmVldE1hcCdzIFBob3RvbiBoYW5kbGVzIENoaW5lc2UgZGlzdHJpY3RzIGFuZCBjaXR5IG5hbWVzIHRoYXQKLy8vIE9wZW4tTWV0ZW8ncyBHZW9OYW1lcyBpbmRleCBlaXRoZXIgbWlzc2VzICgi5byA56aP5Yy6Iikgb3IgbWlzY29kZXMgKCLplb/mspkiKS4KZm4gcGFyc2VfcGhvdG9uKHY6ICZWYWx1ZSwgYXNrZWQ6ICZzdHIpIC0+IE9wdGlvbjxQbGFjZT4gewogICAgbGV0IGFza2VkID0gYXNrZWQudHJpbSgpOwogICAgbGV0IGZlYXR1cmVzID0gdi5nZXQoImZlYXR1cmVzIik/LmFzX2FycmF5KCk/OwogICAgbGV0IG11dCBiZXN0OiBPcHRpb248KHU4LCB1OCwgdXNpemUsIFBsYWNlKT4gPSBOb25lOwogICAgZm9yIChpLCBmKSBpbiBmZWF0dXJlcy5pdGVyKCkuZW51bWVyYXRlKCkgewogICAgICAgIGxldCBTb21lKHApID0gZi5nZXQoInByb3BlcnRpZXMiKSBlbHNlIHsgY29udGludWUgfTsKICAgICAgICBsZXQgU29tZShuYW1lKSA9IHAuZ2V0KCJuYW1lIikuYW5kX3RoZW4oVmFsdWU6OmFzX3N0cikgZWxzZSB7IGNvbnRpbnVlIH07CiAgICAgICAgbGV0IGNvb3JkcyA9IGYucG9pbnRlcigiL2dlb21ldHJ5L2Nvb3JkaW5hdGVzIikuYW5kX3RoZW4oVmFsdWU6OmFzX2FycmF5KTsKICAgICAgICBsZXQgKFNvbWUobG9uKSwgU29tZShsYXQpKSA9ICgKICAgICAgICAgICAgY29vcmRzLmFuZF90aGVuKHxjfCBjLmZpcnN0KCkpLmFuZF90aGVuKFZhbHVlOjphc19mNjQpLAogICAgICAgICAgICBjb29yZHMuYW5kX3RoZW4ofGN8IGMuZ2V0KDEpKS5hbmRfdGhlbihWYWx1ZTo6YXNfZjY0KSwKICAgICAgICApIGVsc2UgewogICAgICAgICAgICBjb250aW51ZTsKICAgICAgICB9OwogICAgICAgIGxldCBjb3VudHJ5ID0gcC5nZXQoImNvdW50cnljb2RlIikuYW5kX3RoZW4oVmFsdWU6OmFzX3N0cikudW53cmFwX29yX2RlZmF1bHQoKS50b19hc2NpaV91cHBlcmNhc2UoKTsKICAgICAgICBsZXQga2luZCA9IHAuZ2V0KCJvc21fdmFsdWUiKS5hbmRfdGhlbihWYWx1ZTo6YXNfc3RyKS51bndyYXBfb3IoIiIpOwogICAgICAgIGxldCByYW5rID0gKHU4Ojpmcm9tKCFuYW1lX21hdGNoZXMobmFtZSwgYXNrZWQpKSwgcGhvdG9uX2tpbmRfcmFuayhraW5kKSwgaSk7CiAgICAgICAgaWYgYmVzdC5hc19yZWYoKS5pc19ub25lX29yKHxifCByYW5rIDwgKGIuMCwgYi4xLCBiLjIpKSB7CiAgICAgICAgICAgIGJlc3QgPSBTb21lKChyYW5rLjAsIHJhbmsuMSwgcmFuay4yLCBQbGFjZSB7IG5hbWU6IG5hbWUudG9fc3RyaW5nKCksIGNvdW50cnksIGF0OiAobGF0LCBsb24pIH0pKTsKICAgICAgICB9CiAgICB9CiAgICBiZXN0Lm1hcCh8KF8sIF8sIF8sIHBsYWNlKXwgcGxhY2UpCn0KCmZuIG9wZW5fbWV0ZW9fcGxhY2UobmV0OiAmTmV0LCBhc2tlZDogJnN0ciwgbGFuZ3VhZ2U6ICZzdHIpIC0+IHdpbmRvd3M6OmNvcmU6OlJlc3VsdDxPcHRpb248UGxhY2U+PiB7CiAgICBsZXQgZmluZCA9IGZvcm1hdCEoCiAgICAgICAgImh0dHBzOi8vZ2VvY29kaW5nLWFwaS5vcGVuLW1ldGVvLmNvbS92MS9zZWFyY2g/bmFtZT17fSZjb3VudD0xJmxhbmd1YWdlPXtsYW5ndWFnZX0mZm9ybWF0PWpzb24iLAogICAgICAgIHVybF9lbmNvZGUoYXNrZWQpCiAgICApOwogICAgT2sobmV0Lmpzb24oJmZpbmQpPy5hbmRfdGhlbih8Zm91bmR8IHBhcnNlX3BsYWNlKCZmb3VuZCkpKQp9CgpmbiBwaG90b25fcGxhY2UobmV0OiAmTmV0LCBhc2tlZDogJnN0cikgLT4gd2luZG93czo6Y29yZTo6UmVzdWx0PE9wdGlvbjxQbGFjZT4+IHsKICAgIGxldCBmaW5kID0gZm9ybWF0ISgiaHR0cHM6Ly9waG90b24ua29tb290LmlvL2FwaS8/cT17fSZsaW1pdD01IiwgdXJsX2VuY29kZShhc2tlZCkpOwogICAgT2sobmV0Lmpzb24oJmZpbmQpPy5hbmRfdGhlbih8Zm91bmR8IHBhcnNlX3Bob3RvbigmZm91bmQsIGFza2VkKSkpCn0KCmZuIGZpbmRfcGxhY2UobmV0OiAmTmV0LCBhc2tlZDogJnN0cikgLT4gd2luZG93czo6Y29yZTo6UmVzdWx0PE9wdGlvbjxQbGFjZT4+IHsKICAgIGlmIGhhc19jamsoYXNrZWQpIHsKICAgICAgICAvLyBQaG90b24gaXMgdGhlIG9uZSB0aGF0IGtub3dzIENoaW5lc2UgZGlzdHJpY3RzOyBhIGZhaWxlZCBvciBlbXB0eQogICAgICAgIC8vIGFuc3dlciBmYWxscyBiYWNrIHRvIE9wZW4tTWV0ZW8ncyBDaGluZXNlIGluZGV4LgogICAgICAgIGlmIGxldCBPayhTb21lKHBsYWNlKSkgPSBwaG90b25fcGxhY2UobmV0LCBhc2tlZCkgewogICAgICAgICAgICByZXR1cm4gT2soU29tZShwbGFjZSkpOwogICAgICAgIH0KICAgICAgICBvcGVuX21ldGVvX3BsYWNlKG5ldCwgYXNrZWQsICJ6aCIpCiAgICB9IGVsc2UgewogICAgICAgIGlmIGxldCBTb21lKHBsYWNlKSA9IG9wZW5fbWV0ZW9fcGxhY2UobmV0LCBhc2tlZCwgImVuIik/IHsKICAgICAgICAgICAgcmV0dXJuIE9rKFNvbWUocGxhY2UpKTsKICAgICAgICB9CiAgICAgICAgT2socGhvdG9uX3BsYWNlKG5ldCwgYXNrZWQpLnVud3JhcF9vcihOb25lKSkKICAgIH0KfQoKLy8vICIyMDI2LTEyLTA3IgpmbiBwYXJzZV9kYXkoczogJnN0cikgLT4gT3B0aW9uPERheT4gewogICAgbGV0IG11dCBpdCA9IHMuc3BsaXQoJy0nKTsKICAgIGxldCBkYXkgPSBEYXkgeyB5ZWFyOiBpdC5uZXh0KCk/LnBhcnNlKCkub2soKT8sIG1vbnRoOiBpdC5uZXh0KCk/LnBhcnNlKCkub2soKT8sIGRheTogaXQubmV4dCgpPy5wYXJzZSgpLm9rKCk/IH07CiAgICAoKDEuLj0xMikuY29udGFpbnMoJmRheS5tb250aCkgJiYgKDEuLj0zMSkuY29udGFpbnMoJmRheS5kYXkpKS50aGVuX3NvbWUoZGF5KQp9CgpmbiBwYXJzZV9yZXBvcnQocGxhY2U6IFBsYWNlLCB2OiAmVmFsdWUpIC0+IE9wdGlvbjxSZXBvcnQ+IHsKICAgIGxldCBub3cgPSB2LmdldCgiY3VycmVudCIpPzsKICAgIGxldCBudW0gPSB8djogJlZhbHVlLCBrZXk6ICZzdHJ8IHYuZ2V0KGtleSk/LmFzX2Y2NCgpLm1hcCh8bnwgbiBhcyBmMzIpOwogICAgbGV0IChza3ksIHdvcmRzKSA9IGRlc2NyaWJlKG5vdy5nZXQoIndlYXRoZXJfY29kZSIpPy5hc19pNjQoKT8pOwogICAgbGV0IGRhaWx5ID0gdi5nZXQoImRhaWx5Iik/OwogICAgbGV0IGNvbCA9IHxrZXk6ICZzdHJ8IGRhaWx5LmdldChrZXkpLmFuZF90aGVuKFZhbHVlOjphc19hcnJheSk7CiAgICBsZXQgKGRhdGVzLCBjb2RlcykgPSAoY29sKCJ0aW1lIik/LCBjb2woIndlYXRoZXJfY29kZSIpPyk7CiAgICBsZXQgKGhpZ2hzLCBsb3dzKSA9IChjb2woInRlbXBlcmF0dXJlXzJtX21heCIpPywgY29sKCJ0ZW1wZXJhdHVyZV8ybV9taW4iKT8pOwogICAgbGV0IGRheXMgPSAoMC4uZGF0ZXMubGVuKCkpCiAgICAgICAgLmZpbHRlcl9tYXAofGl8IHsKICAgICAgICAgICAgU29tZShEYXlBaGVhZCB7CiAgICAgICAgICAgICAgICBkYXk6IHBhcnNlX2RheShkYXRlc1tpXS5hc19zdHIoKT8pPywKICAgICAgICAgICAgICAgIHNreTogZGVzY3JpYmUoY29kZXMuZ2V0KGkpPy5hc19pNjQoKT8pLjAsCiAgICAgICAgICAgICAgICBoaWdoOiBoaWdocy5nZXQoaSk/LmFzX2Y2NCgpPyBhcyBmMzIsCiAgICAgICAgICAgICAgICBsb3c6IGxvd3MuZ2V0KGkpPy5hc19mNjQoKT8gYXMgZjMyLAogICAgICAgICAgICB9KQogICAgICAgIH0pCiAgICAgICAgLmNvbGxlY3QoKTsKICAgIGxldCBpc19kYXkgPSBub3cuZ2V0KCJpc19kYXkiKS5hbmRfdGhlbihWYWx1ZTo6YXNfaTY0KSAhPSBTb21lKDApOwogICAgU29tZShSZXBvcnQgeyBwbGFjZTogcGxhY2UubmFtZSwgY291bnRyeTogcGxhY2UuY291bnRyeSwgbm93OiBudW0obm93LCAidGVtcGVyYXR1cmVfMm0iKT8sIGZlZWxzOiBudW0obm93LCAiYXBwYXJlbnRfdGVtcGVyYXR1cmUiKT8sIHNreSwgd29yZHMsIGlzX2RheSwgZGF5cyB9KQp9CgpmbiBsb29rX3VwKGFza2VkOiAmc3RyKSAtPiB3aW5kb3dzOjpjb3JlOjpSZXN1bHQ8UmVzdWx0PFJlcG9ydCwgVHJvdWJsZT4+IHsKICAgIGxldCBhc2tlZCA9IGFza2VkLnRyaW0oKTsKICAgIGlmIGFza2VkLmlzX2VtcHR5KCkgewogICAgICAgIHJldHVybiBPayhFcnIoVHJvdWJsZTo6Tm9TdWNoUGxhY2UpKTsKICAgIH0KICAgIGxldCBuZXQgPSBOZXQ6Om5ldygpPzsKICAgIGxldCBTb21lKHBsYWNlKSA9IGZpbmRfcGxhY2UoJm5ldCwgYXNrZWQpPyBlbHNlIHsgcmV0dXJuIE9rKEVycihUcm91YmxlOjpOb1N1Y2hQbGFjZSkpIH07CiAgICBsZXQgKGxhdCwgbG9uKSA9IHBsYWNlLmF0OwogICAgbGV0IHVybCA9IGZvcm1hdCEoCiAgICAgICAgImh0dHBzOi8vYXBpLm9wZW4tbWV0ZW8uY29tL3YxL2ZvcmVjYXN0P2xhdGl0dWRlPXtsYXQ6LjJ9JmxvbmdpdHVkZT17bG9uOi4yfVwKICAgICAgICAgJmN1cnJlbnQ9dGVtcGVyYXR1cmVfMm0sYXBwYXJlbnRfdGVtcGVyYXR1cmUsd2VhdGhlcl9jb2RlLGlzX2RheVwKICAgICAgICAgJmRhaWx5PXdlYXRoZXJfY29kZSx0ZW1wZXJhdHVyZV8ybV9tYXgsdGVtcGVyYXR1cmVfMm1fbWluJnRpbWV6b25lPWF1dG8mZm9yZWNhc3RfZGF5cz17fSIsCiAgICAgICAgREFZUyArIDEKICAgICk7CiAgICBPayhuZXQuanNvbigmdXJsKT8uYW5kX3RoZW4ofHZ8IHBhcnNlX3JlcG9ydChwbGFjZSwgJnYpKS5va19vcihUcm91YmxlOjpPZmZsaW5lKSkKfQoKLy8vIEFza3MgaW4gdGhlIGJhY2tncm91bmQ7IGBBcHBFdmVudDo6V2VhdGhlcmAgYnJpbmdzIHRoZSBhbnN3ZXIuCnB1YiBmbiBmZXRjaChwbGFjZTogU3RyaW5nLCB0eDogRXZlbnRTZW5kZXIpIHsKICAgIGNyYXRlOjpuZXQ6OnNwYXduKCJ3ZWF0aGVyIiwgbW92ZSB8fCB7CiAgICAgICAgbGV0IGFuc3dlciA9IGxvb2tfdXAoJnBsYWNlKS51bndyYXBfb3JfZWxzZSh8ZXwgewogICAgICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJ3ZWF0aGVyIGZhaWxlZDogezojMDEweH0iLCBlLmNvZGUoKS4wKSk7CiAgICAgICAgICAgIEVycihUcm91YmxlOjpPZmZsaW5lKQogICAgICAgIH0pOwogICAgICAgIHR4LnNlbmQoQXBwRXZlbnQ6OldlYXRoZXIgeyBwbGFjZSwgYW5zd2VyIH0pOwogICAgfSk7Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGNvbnN0IEFOU1dFUjogJnN0ciA9IHIjInsiY3VycmVudCI6eyJ0aW1lIjoiMjAyNi0xMi0wNlQyMTowMCIsInRlbXBlcmF0dXJlXzJtIjo5LjAsImFwcGFyZW50X3RlbXBlcmF0dXJlIjo3LjEsIndlYXRoZXJfY29kZSI6MywiaXNfZGF5IjowfSwKICAgICAgICAiZGFpbHkiOnsidGltZSI6WyIyMDI2LTEyLTA2IiwiMjAyNi0xMi0wNyJdLCJ3ZWF0aGVyX2NvZGUiOlszLDYxXSwidGVtcGVyYXR1cmVfMm1fbWF4IjpbOS40LDguOV0sInRlbXBlcmF0dXJlXzJtX21pbiI6WzguNywtNy40XX19IiM7CgogICAgZm4gbG9uZG9uKCkgLT4gUGxhY2UgewogICAgICAgIFBsYWNlIHsgbmFtZTogIkxvbmRvbiIuaW50bygpLCBjb3VudHJ5OiAiR0IiLmludG8oKSwgYXQ6ICg1MS41LCAtMC4xMikgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV91bml0X2lzX3RoZV9wbGFjZXNfb3duX3VubGVzc19jaG9zZW4oKSB7CiAgICAgICAgYXNzZXJ0ISghZmFocmVuaGVpdChUZW1wVW5pdDo6QXV0bywgIklOIikgJiYgZmFocmVuaGVpdChUZW1wVW5pdDo6QXV0bywgIlVTIikgJiYgIWZhaHJlbmhlaXQoVGVtcFVuaXQ6OkF1dG8sICIiKSk7CiAgICAgICAgYXNzZXJ0IShmYWhyZW5oZWl0KFRlbXBVbml0OjpGYWhyZW5oZWl0LCAiSU4iKSAmJiAhZmFocmVuaGVpdChUZW1wVW5pdDo6Q2Vsc2l1cywgIlVTIikpOwogICAgICAgIGFzc2VydF9lcSEoKGRlZ3JlZXNfdW5pdCgxOS40LCBmYWxzZSksIGRlZ3JlZXNfdW5pdCgxOS40LCB0cnVlKSksICgiMTnCsEMiLmludG8oKSwgIjY3wrBGIi5pbnRvKCkpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZWFkc190aGVfc2VydmljZXNfYW5zd2VyKCkgewogICAgICAgIGxldCByID0gcGFyc2VfcmVwb3J0KGxvbmRvbigpLCAmc2VyZGVfanNvbjo6ZnJvbV9zdHIoQU5TV0VSKS51bndyYXAoKSkudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0X2VxISgoci5wbGFjZS5hc19zdHIoKSwgci5jb3VudHJ5LmFzX3N0cigpKSwgKCJMb25kb24iLCAiR0IiKSk7CiAgICAgICAgYXNzZXJ0X2VxISgoci5ub3csIHIuZmVlbHMsIHIud29yZHMsIHIuaXNfZGF5KSwgKDkuMCwgNy4xLCAiQ2xvdWR5IiwgZmFsc2UpKTsKICAgICAgICBhc3NlcnRfZXEhKHIuZGF5c1sxXSwgRGF5QWhlYWQgeyBkYXk6IERheSB7IHllYXI6IDIwMjYsIG1vbnRoOiAxMiwgZGF5OiA3IH0sIHNreTogU2t5OjpSYWluLCBoaWdoOiA4LjksIGxvdzogLTcuNCB9KTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhbl9hbnN3ZXJfd2l0aG91dF9hX3BsYWNlX29yX3dlYXRoZXJfaXNfbm9fYW5zd2VyKCkgewogICAgICAgIGFzc2VydF9lcSEocGFyc2VfcGxhY2UoJnNlcmRlX2pzb246Ompzb24hKHsgImdlbmVyYXRpb250aW1lX21zIjogMC4xIH0pKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYXJzZV9yZXBvcnQobG9uZG9uKCksICZzZXJkZV9qc29uOjpqc29uISh7ICJlcnJvciI6IHRydWUgfSkpLCBOb25lKTsKICAgICAgICBsZXQgaGl0ID0gc2VyZGVfanNvbjo6anNvbiEoeyAicmVzdWx0cyI6IFt7ICJuYW1lIjogIkxvbmRvbiIsICJjb3VudHJ5X2NvZGUiOiAiR0IiLCAibGF0aXR1ZGUiOiA1MS41LCAibG9uZ2l0dWRlIjogLTAuMTIgfV0gfSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYXJzZV9wbGFjZSgmaGl0KSwgU29tZShsb25kb24oKSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRlZ3JlZXNfcm91bmRfaW5fZWl0aGVyX3VuaXQoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShkZWdyZWVzKDkuNCwgZmFsc2UpLCAiOcKwIik7CiAgICAgICAgYXNzZXJ0X2VxIShkZWdyZWVzKC0wLjQsIGZhbHNlKSwgIjDCsCIpOwogICAgICAgIGFzc2VydF9lcSEoZGVncmVlcygwLjAsIHRydWUpLCAiMzLCsCIpOwogICAgICAgIGFzc2VydF9lcSEoZGVncmVlcygzNy4wLCB0cnVlKSwgIjk5wrAiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjaGluZXNlX2NpdHlfbmFtZXNfcHJlZmVyX3RoZV9jaXR5X292ZXJfYV9jb3VudHlfb3Jfc3RhdGlvbigpIHsKICAgICAgICBsZXQgYm9keSA9IHNlcmRlX2pzb246Ompzb24hKHsgImZlYXR1cmVzIjogWwogICAgICAgICAgICB7ICJwcm9wZXJ0aWVzIjogeyAibmFtZSI6ICLplb/mspnljr8iLCAib3NtX3ZhbHVlIjogImNvdW50eSIsICJjb3VudHJ5Y29kZSI6ICJDTiIgfSwgImdlb21ldHJ5IjogeyAiY29vcmRpbmF0ZXMiOiBbMTEzLjE5LCAyOC4zM10gfSB9LAogICAgICAgICAgICB7ICJwcm9wZXJ0aWVzIjogeyAibmFtZSI6ICLplb/mspkiLCAib3NtX3ZhbHVlIjogInN0YXRpb24iLCAiY291bnRyeWNvZGUiOiAiQ04iIH0sICJnZW9tZXRyeSI6IHsgImNvb3JkaW5hdGVzIjogWzExMi45LCAyOC4xOV0gfSB9LAogICAgICAgICAgICB7ICJwcm9wZXJ0aWVzIjogeyAibmFtZSI6ICLplb/mspnluIIiLCAib3NtX3ZhbHVlIjogImNpdHkiLCAiY291bnRyeWNvZGUiOiAiQ04iIH0sICJnZW9tZXRyeSI6IHsgImNvb3JkaW5hdGVzIjogWzExMi45NywgMjguMjBdIH0gfSwKICAgICAgICBdfSk7CiAgICAgICAgYXNzZXJ0X2VxISgKICAgICAgICAgICAgcGFyc2VfcGhvdG9uKCZib2R5LCAi6ZW/5rKZIiksCiAgICAgICAgICAgIFNvbWUoUGxhY2UgeyBuYW1lOiAi6ZW/5rKZ5biCIi5pbnRvKCksIGNvdW50cnk6ICJDTiIuaW50bygpLCBhdDogKDI4LjIwLCAxMTIuOTcpIH0pCiAgICAgICAgKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjaGluZXNlX2Rpc3RyaWN0c19vcGVuX21ldGVvX21pc3Nlc19hcmVfZm91bmRfYnlfcGhvdG9uKCkgewogICAgICAgIGxldCBib2R5ID0gc2VyZGVfanNvbjo6anNvbiEoeyAiZmVhdHVyZXMiOiBbCiAgICAgICAgICAgIHsgInByb3BlcnRpZXMiOiB7ICJuYW1lIjogIuW8gOemj+WMuuaUv+W6nCIsICJvc21fdmFsdWUiOiAic3RhdGlvbiIsICJjb3VudHJ5Y29kZSI6ICJDTiIgfSwgImdlb21ldHJ5IjogeyAiY29vcmRpbmF0ZXMiOiBbMTEyLjk3OSwgMjguMjY1XSB9IH0sCiAgICAgICAgICAgIHsgInByb3BlcnRpZXMiOiB7ICJuYW1lIjogIuW8gOemj+WMuiIsICJvc21fdmFsdWUiOiAiY2l0eSIsICJjb3VudHJ5Y29kZSI6ICJDTiIgfSwgImdlb21ldHJ5IjogeyAiY29vcmRpbmF0ZXMiOiBbMTEyLjk4LCAyOC4yNl0gfSB9LAogICAgICAgIF19KTsKICAgICAgICBsZXQgcGxhY2UgPSBwYXJzZV9waG90b24oJmJvZHksICLlvIDnpo/ljLoiKS5leHBlY3QoImEgcGxhY2UiKTsKICAgICAgICBhc3NlcnRfZXEhKChwbGFjZS5uYW1lLmFzX3N0cigpLCBwbGFjZS5jb3VudHJ5LmFzX3N0cigpKSwgKCLlvIDnpo/ljLoiLCAiQ04iKSk7CiAgICAgICAgYXNzZXJ0IShoYXNfY2prKCLlvIDnpo/ljLoiKSAmJiAhaGFzX2NqaygiQ2hhbmdzaGEiKSk7CiAgICAgICAgYXNzZXJ0IShwYXJzZV9waG90b24oJnNlcmRlX2pzb246Ompzb24hKHsgImZlYXR1cmVzIjogW10gfSksICLlvIDnpo/ljLoiKS5pc19ub25lKCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHVua25vd25fY29kZXNfc3RpbGxfaGF2ZV9hX3BpY3R1cmUoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShkZXNjcmliZSg5NSkuMCwgU2t5OjpTdG9ybSk7CiAgICAgICAgYXNzZXJ0X2VxIShkZXNjcmliZSgxMjM0KS4wLCBTa3k6OkNsb3VkeSk7CiAgICB9CgogICAgLy8vIE5ldHdvcmsgY2hlY2ssIHJ1biBieSBoYW5kOiBgY2FyZ28gdGVzdCB3ZWF0aGVyX2Zvcl9hX2JpZ19jaXR5IC0tIC0taWdub3JlZGAuCiAgICAjW3Rlc3RdCiAgICAjW2lnbm9yZV0KICAgIGZuIHdlYXRoZXJfZm9yX2FfYmlnX2NpdHkoKSB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OkNvSW5pdGlhbGl6ZUV4KE5vbmUsIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6Q09JTklUX01VTFRJVEhSRUFERUQpOwogICAgICAgIH0KICAgICAgICBsZXQgciA9IGxvb2tfdXAoIkxvbmRvbiIpLnVud3JhcCgpLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9lcSEoKHIucGxhY2UuYXNfc3RyKCksIHIuY291bnRyeS5hc19zdHIoKSwgci5kYXlzLmxlbigpKSwgKCJMb25kb24iLCAiR0IiLCBEQVlTICsgMSkpOwogICAgICAgIGFzc2VydF9lcSEobG9va191cCgiUXF6enh4eXl2diIpLnVud3JhcCgpLCBFcnIoVHJvdWJsZTo6Tm9TdWNoUGxhY2UpKTsKICAgIH0KfQo=
+//! Weather from Open-Meteo (free, no account). Asked only once the user has
+//! typed a place; the place's name and position are all that is sent.
+
+use serde_json::Value;
+
+use super::sky::Sky;
+use crate::calendar::dates::Day;
+use crate::config::TempUnit;
+use crate::events::{AppEvent, EventSender};
+use crate::log;
+use crate::net::{Net, url_encode};
+
+/// Days shown after today.
+pub const DAYS: usize = 3;
+
+#[derive(Clone, Debug, PartialEq)]
+pub struct DayAhead {
+    pub day: Day,
+    pub sky: Sky,
+    pub high: f32,
+    pub low: f32,
+}
+
+/// Temperatures are in °C.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Report {
+    /// The place's own name, as the service spells it.
+    pub place: String,
+    /// Its country's two letters.
+    pub country: String,
+    pub now: f32,
+    pub feels: f32,
+    pub sky: Sky,
+    pub words: &'static str,
+    pub is_day: bool,
+    /// Today, then the next `DAYS`.
+    pub days: Vec<DayAhead>,
+}
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Trouble {
+    NoSuchPlace,
+    Offline,
+}
+
+/// A WMO weather code's picture and words (in English: `tr` where shown).
+pub fn describe(code: i64) -> (Sky, &'static str) {
+    match code {
+        0 => (Sky::Clear, k!("Clear sky")),
+        1 => (Sky::Clear, k!("Mostly clear")),
+        2 => (Sky::Partly, k!("Partly cloudy")),
+        3 => (Sky::Cloudy, k!("Cloudy")),
+        45 | 48 => (Sky::Fog, k!("Fog")),
+        51..=57 => (Sky::Rain, k!("Drizzle")),
+        61 | 63 | 66 => (Sky::Rain, k!("Rain")),
+        65 | 67 => (Sky::Rain, k!("Heavy rain")),
+        80..=82 => (Sky::Rain, k!("Showers")),
+        71..=77 | 85 | 86 => (Sky::Snow, k!("Snow")),
+        95..=99 => (Sky::Storm, k!("Thunderstorm")),
+        _ => (Sky::Cloudy, k!("Cloudy")),
+    }
+}
+
+/// "12°", in the user's unit.
+pub fn degrees(celsius: f32, fahrenheit: bool) -> String {
+    let t = if fahrenheit { celsius * 9.0 / 5.0 + 32.0 } else { celsius };
+    // Never "-0°".
+    format!("{}°", t.round() as i32)
+}
+
+/// "12°C": for the one that stands alone.
+pub fn degrees_unit(celsius: f32, fahrenheit: bool) -> String {
+    format!("{}{}", degrees(celsius, fahrenheit), if fahrenheit { 'F' } else { 'C' })
+}
+
+/// Where people read temperatures in °F.
+const FAHRENHEIT: [&str; 12] = ["US", "PR", "GU", "VI", "AS", "MP", "BS", "KY", "LR", "PW", "FM", "MH"];
+
+/// Whether to show °F: as chosen, or as they do in the place's country.
+/// (Windows' region says little: many keep it American elsewhere.)
+pub fn fahrenheit(unit: TempUnit, country: &str) -> bool {
+    match unit {
+        TempUnit::Celsius => false,
+        TempUnit::Fahrenheit => true,
+        TempUnit::Auto => FAHRENHEIT.contains(&country),
+    }
+}
+
+#[derive(Clone, Debug, PartialEq)]
+struct Place {
+    name: String,
+    country: String,
+    at: (f64, f64),
+}
+
+/// The best Open-Meteo geocoding match.
+fn parse_place(v: &Value) -> Option<Place> {
+    let hit = v.get("results")?.get(0)?;
+    let text = |key| hit.get(key).and_then(Value::as_str).unwrap_or_default().to_string();
+    Some(Place { name: hit.get("name")?.as_str()?.to_string(), country: text("country_code"), at: (hit.get("latitude")?.as_f64()?, hit.get("longitude")?.as_f64()?) })
+}
+
+/// Whether the place was typed in Chinese (or another CJK script).
+fn has_cjk(s: &str) -> bool {
+    s.chars().any(|c| matches!(c as u32, 0x3400..=0x9FFF | 0xF900..=0xFAFF | 0x20000..=0x2FA1F))
+}
+
+/// Administrative places win over shops, stations and other things that share
+/// a city's name; among them a city or district is the usual intent.
+fn photon_kind_rank(kind: &str) -> u8 {
+    match kind {
+        "city" => 0,
+        "state" | "province" | "region" => 1,
+        "district" | "county" | "municipality" => 2,
+        "town" | "suburb" => 3,
+        _ => 4,
+    }
+}
+
+fn name_matches(name: &str, asked: &str) -> bool {
+    let trim = |s: &str| s.trim().trim_end_matches(['市', '区', '县', '省', '镇', '乡']).to_string();
+    if name == asked || name.starts_with(asked) || asked.starts_with(name) {
+        return true;
+    }
+    let (a, b) = (trim(name), trim(asked));
+    !a.is_empty() && (a == b || a.starts_with(&b) || b.starts_with(&a))
+}
+
+/// OpenStreetMap's Photon handles Chinese districts and city names that
+/// Open-Meteo's GeoNames index either misses ("开福区") or miscodes ("长沙").
+fn parse_photon(v: &Value, asked: &str) -> Option<Place> {
+    let asked = asked.trim();
+    let features = v.get("features")?.as_array()?;
+    let mut best: Option<(u8, u8, usize, Place)> = None;
+    for (i, f) in features.iter().enumerate() {
+        let Some(p) = f.get("properties") else { continue };
+        let Some(name) = p.get("name").and_then(Value::as_str) else { continue };
+        let coords = f.pointer("/geometry/coordinates").and_then(Value::as_array);
+        let (Some(lon), Some(lat)) = (
+            coords.and_then(|c| c.first()).and_then(Value::as_f64),
+            coords.and_then(|c| c.get(1)).and_then(Value::as_f64),
+        ) else {
+            continue;
+        };
+        let country = p.get("countrycode").and_then(Value::as_str).unwrap_or_default().to_ascii_uppercase();
+        let kind = p.get("osm_value").and_then(Value::as_str).unwrap_or("");
+        let rank = (u8::from(!name_matches(name, asked)), photon_kind_rank(kind), i);
+        if best.as_ref().is_none_or(|b| rank < (b.0, b.1, b.2)) {
+            best = Some((rank.0, rank.1, rank.2, Place { name: name.to_string(), country, at: (lat, lon) }));
+        }
+    }
+    best.map(|(_, _, _, place)| place)
+}
+
+fn open_meteo_place(net: &Net, asked: &str, language: &str) -> windows::core::Result<Option<Place>> {
+    let find = format!(
+        "https://geocoding-api.open-meteo.com/v1/search?name={}&count=1&language={language}&format=json",
+        url_encode(asked)
+    );
+    Ok(net.json(&find)?.and_then(|found| parse_place(&found)))
+}
+
+fn photon_place(net: &Net, asked: &str) -> windows::core::Result<Option<Place>> {
+    let find = format!("https://photon.komoot.io/api/?q={}&limit=5", url_encode(asked));
+    Ok(net.json(&find)?.and_then(|found| parse_photon(&found, asked)))
+}
+
+fn find_place(net: &Net, asked: &str) -> windows::core::Result<Option<Place>> {
+    if has_cjk(asked) {
+        // Photon is the one that knows Chinese districts; a failed or empty
+        // answer falls back to Open-Meteo's Chinese index.
+        if let Ok(Some(place)) = photon_place(net, asked) {
+            return Ok(Some(place));
+        }
+        open_meteo_place(net, asked, "zh")
+    } else {
+        if let Some(place) = open_meteo_place(net, asked, "en")? {
+            return Ok(Some(place));
+        }
+        Ok(photon_place(net, asked).unwrap_or(None))
+    }
+}
+
+/// "2026-12-07"
+fn parse_day(s: &str) -> Option<Day> {
+    let mut it = s.split('-');
+    let day = Day { year: it.next()?.parse().ok()?, month: it.next()?.parse().ok()?, day: it.next()?.parse().ok()? };
+    ((1..=12).contains(&day.month) && (1..=31).contains(&day.day)).then_some(day)
+}
+
+fn parse_report(place: Place, v: &Value) -> Option<Report> {
+    let now = v.get("current")?;
+    let num = |v: &Value, key: &str| v.get(key)?.as_f64().map(|n| n as f32);
+    let (sky, words) = describe(now.get("weather_code")?.as_i64()?);
+    let daily = v.get("daily")?;
+    let col = |key: &str| daily.get(key).and_then(Value::as_array);
+    let (dates, codes) = (col("time")?, col("weather_code")?);
+    let (highs, lows) = (col("temperature_2m_max")?, col("temperature_2m_min")?);
+    let days = (0..dates.len())
+        .filter_map(|i| {
+            Some(DayAhead {
+                day: parse_day(dates[i].as_str()?)?,
+                sky: describe(codes.get(i)?.as_i64()?).0,
+                high: highs.get(i)?.as_f64()? as f32,
+                low: lows.get(i)?.as_f64()? as f32,
+            })
+        })
+        .collect();
+    let is_day = now.get("is_day").and_then(Value::as_i64) != Some(0);
+    Some(Report { place: place.name, country: place.country, now: num(now, "temperature_2m")?, feels: num(now, "apparent_temperature")?, sky, words, is_day, days })
+}
+
+fn look_up(asked: &str) -> windows::core::Result<Result<Report, Trouble>> {
+    let asked = asked.trim();
+    if asked.is_empty() {
+        return Ok(Err(Trouble::NoSuchPlace));
+    }
+    let net = Net::new()?;
+    let Some(place) = find_place(&net, asked)? else { return Ok(Err(Trouble::NoSuchPlace)) };
+    let (lat, lon) = place.at;
+    let url = format!(
+        "https://api.open-meteo.com/v1/forecast?latitude={lat:.2}&longitude={lon:.2}\
+         &current=temperature_2m,apparent_temperature,weather_code,is_day\
+         &daily=weather_code,temperature_2m_max,temperature_2m_min&timezone=auto&forecast_days={}",
+        DAYS + 1
+    );
+    Ok(net.json(&url)?.and_then(|v| parse_report(place, &v)).ok_or(Trouble::Offline))
+}
+
+/// Asks in the background; `AppEvent::Weather` brings the answer.
+pub fn fetch(place: String, tx: EventSender) {
+    crate::net::spawn("weather", move || {
+        let answer = look_up(&place).unwrap_or_else(|e| {
+            log::debug(&format!("weather failed: {:#010x}", e.code().0));
+            Err(Trouble::Offline)
+        });
+        tx.send(AppEvent::Weather { place, answer });
+    });
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const ANSWER: &str = r#"{"current":{"time":"2026-12-06T21:00","temperature_2m":9.0,"apparent_temperature":7.1,"weather_code":3,"is_day":0},
+        "daily":{"time":["2026-12-06","2026-12-07"],"weather_code":[3,61],"temperature_2m_max":[9.4,8.9],"temperature_2m_min":[8.7,-7.4]}}"#;
+
+    fn london() -> Place {
+        Place { name: "London".into(), country: "GB".into(), at: (51.5, -0.12) }
+    }
+
+    #[test]
+    fn the_unit_is_the_places_own_unless_chosen() {
+        assert!(!fahrenheit(TempUnit::Auto, "IN") && fahrenheit(TempUnit::Auto, "US") && !fahrenheit(TempUnit::Auto, ""));
+        assert!(fahrenheit(TempUnit::Fahrenheit, "IN") && !fahrenheit(TempUnit::Celsius, "US"));
+        assert_eq!((degrees_unit(19.4, false), degrees_unit(19.4, true)), ("19°C".into(), "67°F".into()));
+    }
+
+    #[test]
+    fn reads_the_services_answer() {
+        let r = parse_report(london(), &serde_json::from_str(ANSWER).unwrap()).unwrap();
+        assert_eq!((r.place.as_str(), r.country.as_str()), ("London", "GB"));
+        assert_eq!((r.now, r.feels, r.words, r.is_day), (9.0, 7.1, "Cloudy", false));
+        assert_eq!(r.days[1], DayAhead { day: Day { year: 2026, month: 12, day: 7 }, sky: Sky::Rain, high: 8.9, low: -7.4 });
+    }
+
+    #[test]
+    fn an_answer_without_a_place_or_weather_is_no_answer() {
+        assert_eq!(parse_place(&serde_json::json!({ "generationtime_ms": 0.1 })), None);
+        assert_eq!(parse_report(london(), &serde_json::json!({ "error": true })), None);
+        let hit = serde_json::json!({ "results": [{ "name": "London", "country_code": "GB", "latitude": 51.5, "longitude": -0.12 }] });
+        assert_eq!(parse_place(&hit), Some(london()));
+    }
+
+    #[test]
+    fn degrees_round_in_either_unit() {
+        assert_eq!(degrees(9.4, false), "9°");
+        assert_eq!(degrees(-0.4, false), "0°");
+        assert_eq!(degrees(0.0, true), "32°");
+        assert_eq!(degrees(37.0, true), "99°");
+    }
+
+    #[test]
+    fn chinese_city_names_prefer_the_city_over_a_county_or_station() {
+        let body = serde_json::json!({ "features": [
+            { "properties": { "name": "长沙县", "osm_value": "county", "countrycode": "CN" }, "geometry": { "coordinates": [113.19, 28.33] } },
+            { "properties": { "name": "长沙", "osm_value": "station", "countrycode": "CN" }, "geometry": { "coordinates": [112.9, 28.19] } },
+            { "properties": { "name": "长沙市", "osm_value": "city", "countrycode": "CN" }, "geometry": { "coordinates": [112.97, 28.20] } },
+        ]});
+        assert_eq!(
+            parse_photon(&body, "长沙"),
+            Some(Place { name: "长沙市".into(), country: "CN".into(), at: (28.20, 112.97) })
+        );
+    }
+
+    #[test]
+    fn chinese_districts_open_meteo_misses_are_found_by_photon() {
+        let body = serde_json::json!({ "features": [
+            { "properties": { "name": "开福区政府", "osm_value": "station", "countrycode": "CN" }, "geometry": { "coordinates": [112.979, 28.265] } },
+            { "properties": { "name": "开福区", "osm_value": "city", "countrycode": "CN" }, "geometry": { "coordinates": [112.98, 28.26] } },
+        ]});
+        let place = parse_photon(&body, "开福区").expect("a place");
+        assert_eq!((place.name.as_str(), place.country.as_str()), ("开福区", "CN"));
+        assert!(has_cjk("开福区") && !has_cjk("Changsha"));
+        assert!(parse_photon(&serde_json::json!({ "features": [] }), "开福区").is_none());
+    }
+
+    #[test]
+    fn unknown_codes_still_have_a_picture() {
+        assert_eq!(describe(95).0, Sky::Storm);
+        assert_eq!(describe(1234).0, Sky::Cloudy);
+    }
+
+    /// Network check, run by hand: `cargo test weather_for_a_big_city -- --ignored`.
+    #[test]
+    #[ignore]
+    fn weather_for_a_big_city() {
+        unsafe {
+            let _ = windows::Win32::System::Com::CoInitializeEx(None, windows::Win32::System::Com::COINIT_MULTITHREADED);
+        }
+        let r = look_up("London").unwrap().unwrap();
+        assert_eq!((r.place.as_str(), r.country.as_str(), r.days.len()), ("London", "GB", DAYS + 1));
+        assert_eq!(look_up("Qqzzxxyyvv").unwrap(), Err(Trouble::NoSuchPlace));
+    }
+}

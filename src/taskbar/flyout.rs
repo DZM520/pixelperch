@@ -1,1 +1,491 @@
-Ly8hIEEgZ2xhc3MgcG9wdXAgYmVzaWRlIHRoZSBkb2NrOiB0aGUgd2luZG93cyBvZiBhbiBhcHAgd2l0aCBzZXZlcmFsLCB0aGUNCi8vISBkb2NrJ3MgbWVudXMsIGFuZCBsYXRlciB0aGUgaGlkZGVuIHRyYXkgaWNvbnMuIEl0IHNwcmluZ3Mgb3V0IG9mIHRoZQ0KLy8hIGJ1dHRvbiB0aGF0IG9wZW5lZCBpdCwgdGFrZXMgZm9jdXMsIGFuZCBjbG9zZXMgKGZhZGluZykgYXMgc29vbiBhcyBpdA0KLy8hIGxvc2VzIGZvY3VzLCBvciBvbiBFc2MuIFRoZSBob3N0IG93bnMgaXQgYW5kIGRyYXdzIGl0cyBjb250ZW50Lg0KDQp1c2Ugc3RkOjpzeW5jOjpPbmNlOw0KDQp1c2Ugd2luZG93czo6Rm91bmRhdGlvbjo6TnVtZXJpY3M6OlZlY3RvcjI7DQp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OntIV05ELCBMUEFSQU0sIExSRVNVTFQsIFdQQVJBTX07DQp1c2Ugd2luZG93czo6V2luMzI6OkdyYXBoaWNzOjpEd206OntEV01XQV9VU0VfSE9TVEJBQ0tEUk9QQlJVU0gsIER3bVNldFdpbmRvd0F0dHJpYnV0ZX07DQp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6TGlicmFyeUxvYWRlcjo6R2V0TW9kdWxlSGFuZGxlVzsNCnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OklucHV0OjpLZXlib2FyZEFuZE1vdXNlOjpWS19FU0NBUEU7DQp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjp7DQogICAgQ1NfREJMQ0xLUywgQ3JlYXRlV2luZG93RXhXLCBEZWZXaW5kb3dQcm9jVywgRGVzdHJveVdpbmRvdywgSFdORF9UT1BNT1NULCBJRENfQVJST1csIExvYWRDdXJzb3JXLCBQb3N0TWVzc2FnZVcsIFJlZ2lzdGVyQ2xhc3NFeFcsDQogICAgU1dQX05PTU9WRSwgU1dQX05PU0laRSwgU1dQX1NIT1dXSU5ET1csIFNldEZvcmVncm91bmRXaW5kb3csIFNldFdpbmRvd1BvcywgV0FfSU5BQ1RJVkUsIFdNX0FDVElWQVRFLCBXTV9DTE9TRSwgV01fS0VZRE9XTiwgV05EQ0xBU1NFWFcsDQogICAgV1NfRVhfTk9SRURJUkVDVElPTkJJVE1BUCwgV1NfRVhfVE9PTFdJTkRPVywgV1NfRVhfVE9QTU9TVCwgV1NfUE9QVVAsDQp9Ow0KdXNlIHdpbmRvd3M6OmNvcmU6OntCT09MLCBQQ1dTVFIsIFJlc3VsdCwgd307DQoNCnVzZSBzdXBlcjo6Z2VvbWV0cnk6OntzZWxmLCBTaWRlfTsNCnVzZSBzdXBlcjo6dHJheTo6cGFyc2U6OlRyYXlJZDsNCnVzZSBjcmF0ZTo6Y29uZmlnOjp7UmdiYSwgVGhlbWV9Ow0KdXNlIGNyYXRlOjpsYXlvdXQ6OntSZWN0RiwgUmVjdEl9Ow0KdXNlIGNyYXRlOjptb25pdG9yczo6TW9uaXRvckluZm87DQp1c2UgY3JhdGU6OnJlbmRlcjo6ZGV2aWNlOjpSZW5kZXJEZXZpY2U7DQp1c2UgY3JhdGU6OnJlbmRlcjo6aXNsYW5kOjpJc2xhbmRWaXN1YWw7DQp1c2UgY3JhdGU6OnVpOjpwYWludGVyOjp7UGFpbnRlciwgVGV4dENhY2hlLCBkcmF3X29ufTsNCg0KcHViIGNvbnN0IENMQVNTOiBQQ1dTVFIgPSB3ISgiUGl4ZWxQZXJjaEZseW91dCIpOw0KDQovLy8gQ29ybmVyIHJhZGl1cyBhbmQgdGhlIGdhcCBmcm9tIHRoZSBkb2NrIChESVApLg0KY29uc3QgUkFESVVTOiBmMzIgPSAxMi4wOw0KY29uc3QgR0FQOiBmMzIgPSA4LjA7DQovLy8gQSBzZWNvbmQgY2xpY2sgb24gdGhlIGJ1dHRvbiB0aGF0IG9wZW5lZCBpdCwgdGhpcyBzb29uIGFmdGVyIGl0DQovLy8gY2xvc2VkLCBtZWFucyAiY2xvc2UiLCBub3QgIm9wZW4gYWdhaW4iIChtcykuDQpjb25zdCBSRU9QRU5fTVM6IHU2NCA9IDMwMDsNCi8vLyBUaGUgd2luZG93cyBsaXN0IChESVApOiBwYWRkaW5nLCByb3cgaGVpZ2h0IGFuZCB0aGUgY2xvc2UgYnV0dG9uLg0KcHViIGNvbnN0IFBBRDogZjMyID0gNi4wOw0KcHViIGNvbnN0IFJPV19IOiBmMzIgPSAzNi4wOw0KcHViIGNvbnN0IENMT1NFX1c6IGYzMiA9IDMyLjA7DQpwdWIgY29uc3QgTElTVF9XOiBmMzIgPSAyODAuMDsNCi8vLyBIb3cgbG9uZyBhIGNsb3NlZCBmbHlvdXQgdGFrZXMgdG8gZmFkZSBiZWZvcmUgaXQgaXMgZHJvcHBlZCAobXMpOyBhDQovLy8gbGl0dGxlIGxvbmdlciB0aGFuIHRoZSBmYWRlIGl0c2VsZi4NCnB1YiBjb25zdCBGQURFX01TOiB1MzIgPSAxNjA7DQovLy8gQSBnbGFzcyBtZW51IChESVApOiBpdHMgd2lkdGggYW5kIHJvdyBoZWlnaHRzLg0KcHViIGNvbnN0IE1FTlVfVzogZjMyID0gMjIwLjA7DQpwdWIgY29uc3QgTUVOVV9UQVNLX1c6IGYzMiA9IDI2MC4wOw0KcHViIGNvbnN0IE1FTlVfUk9XX0g6IGYzMiA9IDMyLjA7DQpwdWIgY29uc3QgTUVOVV9IRUFERVJfSDogZjMyID0gMjYuMDsNCnB1YiBjb25zdCBNRU5VX1NFUF9IOiBmMzIgPSA5LjA7DQovLy8gVGhlIGhvdmVyIGhpZ2hsaWdodCwgYXMgb24gdGhlIGRvY2suDQpjb25zdCBIT1ZFUl9SQURJVVM6IGYzMiA9IDguMDsNCmNvbnN0IEhPVkVSX0FMUEhBOiB1OCA9IDB4MjQ7DQoNCi8vLyBXaGF0IGEgZmx5b3V0IHNob3dzLg0KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEsIEVxKV0NCnB1YiBlbnVtIEZseW91dEtpbmQgew0KICAgIC8vLyBUaGUgd2luZG93cyBvZiB0aGUgYXBwIHdpdGggdGhpcyBncm91cCBrZXkuDQogICAgV2luZG93cyhTdHJpbmcpLA0KICAgIE1lbnUoTWVudU9mKSwNCiAgICBUcmF5T3ZlcmZsb3csDQp9DQoNCi8vLyBXaGljaCBtZW51IGEgZmx5b3V0IGlzLg0KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEsIEVxKV0NCnB1YiBlbnVtIE1lbnVPZiB7DQogICAgLy8vIFJpZ2h0IGNsaWNrIG9uIHRoZSBhcHAgd2l0aCB0aGlzIGdyb3VwIGtleS4NCiAgICBUYXNrKFN0cmluZyksDQogICAgLy8vIFRoZSBhcHBzIHRoYXQgZGlkbid0IGZpdC4NCiAgICBNb3JlLA0KICAgIC8vLyBSaWdodCBjbGljayBvbiB0aGUgZG9jayBpdHNlbGYuDQogICAgRG9jaywNCiAgICAvLy8gUmlnaHQgY2xpY2sgb24gYSB0cmF5IGljb24gd2hvc2UgYXBwIGNhbid0IGJlIHJlYWNoZWQuDQogICAgVHJheShUcmF5SWQpLA0KICAgIC8vLyBUaGUga2V5Ym9hcmQgbGFuZ3VhZ2VzLg0KICAgIExhbmcsDQp9DQoNCi8vLyBXaGV0aGVyIGEgY2xpY2sgc2hvdWxkIG9wZW4gYGtpbmRgLCBnaXZlbiB3aGVuIGEgZmx5b3V0IGxhc3QgY2xvc2VkLg0KcHViIGZuIHNob3VsZF9yZW9wZW4obGFzdF9jbG9zZTogT3B0aW9uPCgmRmx5b3V0S2luZCwgdTY0KT4sIGtpbmQ6ICZGbHlvdXRLaW5kLCBub3dfbXM6IHU2NCkgLT4gYm9vbCB7DQogICAgIW1hdGNoZXMhKGxhc3RfY2xvc2UsIFNvbWUoKGssIHQpKSBpZiBrID09IGtpbmQgJiYgbm93X21zLnNhdHVyYXRpbmdfc3ViKHQpIDwgUkVPUEVOX01TKQ0KfQ0KDQovLy8gVGhlIHJvd3Mgb2YgYSB3aW5kb3dzIGxpc3QgYHdgIERJUCB3aWRlLg0KcHViIGZuIHJvd19yZWN0cyhuOiB1c2l6ZSwgdzogZjMyKSAtPiBWZWM8UmVjdEY+IHsNCiAgICAoMC4ubikubWFwKHxpfCBSZWN0RiB7IHg6IFBBRCwgeTogUEFEICsgaSBhcyBmMzIgKiBST1dfSCwgdzogdyAtIDIuMCAqIFBBRCwgaDogUk9XX0ggfSkuY29sbGVjdCgpDQp9DQoNCnB1YiBmbiBsaXN0X2hlaWdodChuOiB1c2l6ZSkgLT4gZjMyIHsNCiAgICAyLjAgKiBQQUQgKyBuIGFzIGYzMiAqIFJPV19IDQp9DQoNCi8vLyBLaW5kIG9mIHJvdyBpbnNpZGUgYSBnbGFzcyBtZW51Lg0KI1tkZXJpdmUoQ2xvbmUsIENvcHksIERlYnVnLCBQYXJ0aWFsRXEsIEVxKV0NCnB1YiBlbnVtIE1lbnVSb3dLaW5kIHsNCiAgICBJdGVtLA0KICAgIEhlYWRlciwNCiAgICBTZXBhcmF0b3IsDQp9DQoNCmltcGwgTWVudVJvd0tpbmQgew0KICAgIHB1YiBmbiBoZWlnaHQoc2VsZikgLT4gZjMyIHsNCiAgICAgICAgbWF0Y2ggc2VsZiB7DQogICAgICAgICAgICBNZW51Um93S2luZDo6SXRlbSA9PiBNRU5VX1JPV19ILA0KICAgICAgICAgICAgTWVudVJvd0tpbmQ6OkhlYWRlciA9PiBNRU5VX0hFQURFUl9ILA0KICAgICAgICAgICAgTWVudVJvd0tpbmQ6OlNlcGFyYXRvciA9PiBNRU5VX1NFUF9ILA0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovLy8gVGhlIHJvd3Mgb2YgYSBtZW51IG9mIGBuYCBpdGVtcy4NCnB1YiBmbiBtZW51X3Jvd3MobjogdXNpemUpIC0+IFZlYzxSZWN0Rj4gew0KICAgICgwLi5uKS5tYXAofGl8IFJlY3RGIHsgeDogUEFELCB5OiBQQUQgKyBpIGFzIGYzMiAqIE1FTlVfUk9XX0gsIHc6IE1FTlVfVyAtIDIuMCAqIFBBRCwgaDogTUVOVV9ST1dfSCB9KS5jb2xsZWN0KCkNCn0NCg0KLy8vIEEgbWVudSdzIHNpemUgKERJUCkuDQpwdWIgZm4gbWVudV9zaXplKG46IHVzaXplKSAtPiAoZjMyLCBmMzIpIHsNCiAgICAoTUVOVV9XLCAyLjAgKiBQQUQgKyBuIGFzIGYzMiAqIE1FTlVfUk9XX0gpDQp9DQoNCi8vLyBDb21wdXRlcyByb3cgcmVjdGFuZ2xlcyBhbmQgdG90YWwgYCh3aWR0aCwgaGVpZ2h0KWAgaW4gRElQIGZvciBtaXhlZCBtZW51IHJvd3MuDQpwdWIgZm4gbWVudV9sYXlvdXQoa2luZHM6ICZbTWVudVJvd0tpbmRdLCB3aWR0aDogZjMyKSAtPiAoVmVjPFJlY3RGPiwgKGYzMiwgZjMyKSkgew0KICAgIGxldCBtdXQgcmVjdHMgPSBWZWM6OndpdGhfY2FwYWNpdHkoa2luZHMubGVuKCkpOw0KICAgIGxldCBtdXQgeSA9IFBBRDsNCiAgICBsZXQgdyA9IHdpZHRoIC0gMi4wICogUEFEOw0KICAgIGZvciBraW5kIGluIGtpbmRzIHsNCiAgICAgICAgbGV0IGggPSBraW5kLmhlaWdodCgpOw0KICAgICAgICByZWN0cy5wdXNoKFJlY3RGIHsgeDogUEFELCB5LCB3LCBoIH0pOw0KICAgICAgICB5ICs9IGg7DQogICAgfQ0KICAgIChyZWN0cywgKHdpZHRoLCB5ICsgUEFEKSkNCn0NCg0KLy8vIEhpdC10ZXN0cyBtZW51IHJvd3MsIGlnbm9yaW5nIG5vbi1pbnRlcmFjdGl2ZSBoZWFkZXJzIGFuZCBzZXBhcmF0b3JzLg0KcHViIGZuIG1lbnVfaGl0X2tpbmRzKHJvd3M6ICZbUmVjdEZdLCBraW5kczogJltNZW51Um93S2luZF0sIHg6IGYzMiwgeTogZjMyKSAtPiBPcHRpb248dXNpemU+IHsNCiAgICByb3dzLml0ZXIoKQ0KICAgICAgICAuemlwKGtpbmRzKQ0KICAgICAgICAucG9zaXRpb24ofChyLCBrKXwgKmsgPT0gTWVudVJvd0tpbmQ6Okl0ZW0gJiYgci5jb250YWlucyh4LCB5KSkNCn0NCg0KLy8vIE1heGltdW0gbWVudSBoZWlnaHQgaW4gRElQIGJldHdlZW4gYGFuY2hvcmAgYW5kIHRoZSBzY3JlZW4ncyBgbW9uaXRvcmAgZWRnZQ0KLy8vIGFsb25nIGBzaWRlYCwga2VlcGluZyBhIGBHQVBgIG9uIGJvdGggZW5kcy4NCnB1YiBmbiBtZW51X21heF9oZWlnaHQoYW5jaG9yOiBSZWN0SSwgbW9uaXRvcjogUmVjdEksIHNjYWxlOiBmMzIsIHNpZGU6IFNpZGUpIC0+IGYzMiB7DQogICAgbGV0IHB4ID0gbWF0Y2ggc2lkZSB7DQogICAgICAgIFNpZGU6OkJvdHRvbSA9PiBhbmNob3IudG9wIC0gbW9uaXRvci50b3AsDQogICAgICAgIFNpZGU6OlRvcCA9PiBtb25pdG9yLmJvdHRvbSAtIGFuY2hvci5ib3R0b20sDQogICAgICAgIFNpZGU6OkxlZnQgfCBTaWRlOjpSaWdodCA9PiBtb25pdG9yLmJvdHRvbSAtIG1vbml0b3IudG9wLA0KICAgIH07DQogICAgKHB4IGFzIGYzMiAvIHNjYWxlIC0gMi4wICogR0FQKS5tYXgoMC4wKQ0KfQ0KDQovLy8gVHJpbXMgSnVtcCBMaXN0IGBzZWN0aW9uc2AgKGAoaXRlbV9jb3VudCwgaXNfdGFza3MsIGhhc19oZWFkZXIpYCkgc28gdGhlIG1lbnUgZml0cw0KLy8vIHdpdGhpbiBgbWF4X2hgIERJUCBhbG9uZ3NpZGUgYGZpeGVkX2l0ZW1zYC4gRHJvcHMgbGluZXMgZnJvbSB0aGUgbG9uZ2VzdA0KLy8vIG5vbi1UYXNrcyBzZWN0aW9uIGZpcnN0LCBkcm9wcGluZyBUYXNrcyBvbmx5IHdoZW4gbm90aGluZyBlbHNlIHJlbWFpbnMuDQpwdWIgZm4gZml0X2p1bXBfc2VjdGlvbnMoc2VjdGlvbnM6ICZbKHVzaXplLCBib29sLCBib29sKV0sIGZpeGVkX2l0ZW1zOiB1c2l6ZSwgbWF4X2g6IGYzMikgLT4gVmVjPHVzaXplPiB7DQogICAgbGV0IG11dCBrZWVwOiBWZWM8dXNpemU+ID0gc2VjdGlvbnMuaXRlcigpLm1hcCh8c3wgcy4wKS5jb2xsZWN0KCk7DQogICAgbGV0IHRvdGFsX2ggPSB8azogJlt1c2l6ZV18IC0+IGYzMiB7DQogICAgICAgIGxldCBtdXQganVtcF9oID0gMC4wOw0KICAgICAgICBmb3IgKGksICZuKSBpbiBrLml0ZXIoKS5lbnVtZXJhdGUoKSB7DQogICAgICAgICAgICBpZiBuID4gMCB7DQogICAgICAgICAgICAgICAganVtcF9oICs9IE1FTlVfU0VQX0ggKyBpZiBzZWN0aW9uc1tpXS4yIHsgTUVOVV9IRUFERVJfSCB9IGVsc2UgeyAwLjAgfSArIG4gYXMgZjMyICogTUVOVV9ST1dfSDsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICAyLjAgKiBQQUQgKyBmaXhlZF9pdGVtcyBhcyBmMzIgKiBNRU5VX1JPV19IICsganVtcF9oDQogICAgfTsNCiAgICB3aGlsZSB0b3RhbF9oKCZrZWVwKSA+IG1heF9oIHsNCiAgICAgICAgbGV0IGxvbmdlc3QgPSB8dGFza3M6IGJvb2x8IHsNCiAgICAgICAgICAgICgwLi5rZWVwLmxlbigpKQ0KICAgICAgICAgICAgICAgIC5maWx0ZXIofCZpfCBzZWN0aW9uc1tpXS4xID09IHRhc2tzICYmIGtlZXBbaV0gPiAwKQ0KICAgICAgICAgICAgICAgIC5tYXhfYnlfa2V5KHwmaXwgKGtlZXBbaV0sIGkpKQ0KICAgICAgICB9Ow0KICAgICAgICBsZXQgU29tZShpKSA9IGxvbmdlc3QoZmFsc2UpLm9yX2Vsc2UofHwgbG9uZ2VzdCh0cnVlKSkgZWxzZSB7IGJyZWFrIH07DQogICAgICAgIGtlZXBbaV0gLT0gMTsNCiAgICB9DQogICAga2VlcA0KfQ0KDQovLy8gVGhlIHRyYXkgaWNvbnMga2VwdCBvZmYgdGhlIGRvY2s6IGEgZ3JpZCBvZiBzcXVhcmUgY2VsbHMuDQpwdWIgY29uc3QgT1ZFUkZMT1dfQ09MUzogdXNpemUgPSA1Ow0KcHViIGNvbnN0IE9WRVJGTE9XX0NFTEw6IGYzMiA9IDM2LjA7DQoNCi8vLyBUaGUgY2VsbHMgb2YgYG5gIGljb25zIHVuZGVyICJeIiwgcm93IGJ5IHJvdy4NCnB1YiBmbiBvdmVyZmxvd19jZWxscyhuOiB1c2l6ZSkgLT4gVmVjPFJlY3RGPiB7DQogICAgKDAuLm4pDQogICAgICAgIC5tYXAofGl8IHsNCiAgICAgICAgICAgIGxldCAoY29sLCByb3cpID0gKChpICUgT1ZFUkZMT1dfQ09MUykgYXMgZjMyLCAoaSAvIE9WRVJGTE9XX0NPTFMpIGFzIGYzMik7DQogICAgICAgICAgICBSZWN0RiB7IHg6IFBBRCArIGNvbCAqIE9WRVJGTE9XX0NFTEwsIHk6IFBBRCArIHJvdyAqIE9WRVJGTE9XX0NFTEwsIHc6IE9WRVJGTE9XX0NFTEwsIGg6IE9WRVJGTE9XX0NFTEwgfQ0KICAgICAgICB9KQ0KICAgICAgICAuY29sbGVjdCgpDQp9DQoNCi8vLyBUaGUgIl4iIGZseW91dCdzIHNpemUgKERJUCkgZm9yIGBuYCBpY29ucy4NCnB1YiBmbiBvdmVyZmxvd19zaXplKG46IHVzaXplKSAtPiAoZjMyLCBmMzIpIHsNCiAgICBsZXQgY29scyA9IG4uY2xhbXAoMSwgT1ZFUkZMT1dfQ09MUykgYXMgZjMyOw0KICAgIGxldCByb3dzID0gbi5kaXZfY2VpbChPVkVSRkxPV19DT0xTKS5tYXgoMSkgYXMgZjMyOw0KICAgICgyLjAgKiBQQUQgKyBjb2xzICogT1ZFUkZMT1dfQ0VMTCwgMi4wICogUEFEICsgcm93cyAqIE9WRVJGTE9XX0NFTEwpDQp9DQoNCnB1YiBmbiBtZW51X2hpdChyb3dzOiAmW1JlY3RGXSwgeDogZjMyLCB5OiBmMzIpIC0+IE9wdGlvbjx1c2l6ZT4gew0KICAgIHJvd3MuaXRlcigpLnBvc2l0aW9uKHxyfCByLmNvbnRhaW5zKHgsIHkpKQ0KfQ0KDQovLy8gV2hlcmUgYSBmbHlvdXQgZ3Jvd3MgZnJvbSAocHgsIGZyb20gaXRzIGNvcm5lcik6IHRoZSBtaWRkbGUgb2YgdGhlDQovLy8gYnV0dG9uIHRoYXQgb3BlbmVkIGl0LCBicm91Z2h0IG9udG8gdGhlIGZseW91dCdzIG5lYXJlc3QgZWRnZS4NCnB1YiBmbiBwb3Bfb3JpZ2luKGZseW91dDogUmVjdEksIGFuY2hvcjogUmVjdEkpIC0+IChmMzIsIGYzMikgew0KICAgIGxldCBjeCA9IChhbmNob3IubGVmdCArIGFuY2hvci5yaWdodCkgYXMgZjMyIC8gMi4wIC0gZmx5b3V0LmxlZnQgYXMgZjMyOw0KICAgIGxldCBjeSA9IChhbmNob3IudG9wICsgYW5jaG9yLmJvdHRvbSkgYXMgZjMyIC8gMi4wIC0gZmx5b3V0LnRvcCBhcyBmMzI7DQogICAgKGN4LmNsYW1wKDAuMCwgZmx5b3V0LndpZHRoKCkgYXMgZjMyKSwgY3kuY2xhbXAoMC4wLCBmbHlvdXQuaGVpZ2h0KCkgYXMgZjMyKSkNCn0NCg0KLy8vIEEgcGFydCBvZiBhIHdpbmRvd3MtbGlzdCByb3cuDQojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSwgRXEpXQ0KcHViIGVudW0gUm93SGl0IHsNCiAgICBPcGVuKHVzaXplKSwNCiAgICBDbG9zZSh1c2l6ZSksDQp9DQoNCnB1YiBmbiByb3dfaGl0KHJvd3M6ICZbUmVjdEZdLCB4OiBmMzIsIHk6IGYzMikgLT4gT3B0aW9uPFJvd0hpdD4gew0KICAgIGxldCBpID0gcm93cy5pdGVyKCkucG9zaXRpb24ofHJ8IHIuY29udGFpbnMoeCwgeSkpPzsNCiAgICBsZXQgciA9IHJvd3NbaV07DQogICAgU29tZShpZiB4ID49IHIueCArIHIudyAtIENMT1NFX1cgeyBSb3dIaXQ6OkNsb3NlKGkpIH0gZWxzZSB7IFJvd0hpdDo6T3BlbihpKSB9KQ0KfQ0KDQovLy8gVGhlIHBhcnQgb2YgYSByb3cgYSBob3ZlciBsaWdodHMgdXAuDQpwdWIgZm4gaGl0X3JlY3Qocm93czogJltSZWN0Rl0sIGg6IFJvd0hpdCkgLT4gT3B0aW9uPFJlY3RGPiB7DQogICAgbWF0Y2ggaCB7DQogICAgICAgIFJvd0hpdDo6T3BlbihpKSA9PiByb3dzLmdldChpKS5tYXAofHJ8IFJlY3RGIHsgdzogci53IC0gQ0xPU0VfVywgLi4qciB9KSwNCiAgICAgICAgUm93SGl0OjpDbG9zZShpKSA9PiByb3dzLmdldChpKS5tYXAofHJ8IFJlY3RGIHsgeDogci54ICsgci53IC0gQ0xPU0VfVywgdzogQ0xPU0VfVywgLi4qciB9KSwNCiAgICB9DQp9DQoNCmZuIHJlZ2lzdGVyX2NsYXNzKCkgew0KICAgIHN0YXRpYyBPTkNFOiBPbmNlID0gT25jZTo6bmV3KCk7DQogICAgT05DRS5jYWxsX29uY2UofHwgdW5zYWZlIHsNCiAgICAgICAgbGV0IE9rKGluc3RhbmNlKSA9IEdldE1vZHVsZUhhbmRsZVcoTm9uZSkgZWxzZSB7IHJldHVybiB9Ow0KICAgICAgICBsZXQgd2MgPSBXTkRDTEFTU0VYVyB7DQogICAgICAgICAgICBjYlNpemU6IHNpemVfb2Y6OjxXTkRDTEFTU0VYVz4oKSBhcyB1MzIsDQogICAgICAgICAgICAvLyBEb3VibGUgY2xpY2tzIG9uIHRyYXkgaWNvbnMgaW4gdGhlICJeIiBmbHlvdXQuDQogICAgICAgICAgICBzdHlsZTogQ1NfREJMQ0xLUywNCiAgICAgICAgICAgIGxwZm5XbmRQcm9jOiBTb21lKHduZHByb2MpLA0KICAgICAgICAgICAgaEluc3RhbmNlOiBpbnN0YW5jZS5pbnRvKCksDQogICAgICAgICAgICBoQ3Vyc29yOiBMb2FkQ3Vyc29yVyhOb25lLCBJRENfQVJST1cpLnVud3JhcF9vcl9kZWZhdWx0KCksDQogICAgICAgICAgICBscHN6Q2xhc3NOYW1lOiBDTEFTUywNCiAgICAgICAgICAgIC4uRGVmYXVsdDo6ZGVmYXVsdCgpDQogICAgICAgIH07DQogICAgICAgIFJlZ2lzdGVyQ2xhc3NFeFcoJndjKTsNCiAgICB9KTsNCn0NCg0KdW5zYWZlIGV4dGVybiAic3lzdGVtIiBmbiB3bmRwcm9jKGh3bmQ6IEhXTkQsIG1zZzogdTMyLCB3cDogV1BBUkFNLCBscDogTFBBUkFNKSAtPiBMUkVTVUxUIHsNCiAgICBsZXQgY2xvc2UgPSBtYXRjaCBtc2cgew0KICAgICAgICBXTV9BQ1RJVkFURSA9PiAod3AuMCAmIDB4RkZGRikgYXMgdTMyID09IFdBX0lOQUNUSVZFLA0KICAgICAgICBXTV9LRVlET1dOID0+IHdwLjAgYXMgdTE2ID09IFZLX0VTQ0FQRS4wLA0KICAgICAgICBfID0+IGZhbHNlLA0KICAgIH07DQogICAgaWYgY2xvc2Ugew0KICAgICAgICB1bnNhZmUgew0KICAgICAgICAgICAgbGV0IF8gPSBQb3N0TWVzc2FnZVcoU29tZShod25kKSwgV01fQ0xPU0UsIFdQQVJBTSgwKSwgTFBBUkFNKDApKTsNCiAgICAgICAgfQ0KICAgICAgICByZXR1cm4gTFJFU1VMVCgwKTsNCiAgICB9DQogICAgaWYgbGV0IFNvbWUocikgPSBzdXBlcjo6cm91dGUoaHduZCwgbXNnLCB3cCwgbHApIHsNCiAgICAgICAgcmV0dXJuIHI7DQogICAgfQ0KICAgIC8vIFRoZSBob3N0IG93bnMgdGhlIHdpbmRvdzogbmV2ZXIgbGV0IFdpbmRvd3MgZGVzdHJveSBpdCBvbiBpdHMgb3duLg0KICAgIGlmIG1zZyA9PSBXTV9DTE9TRSB7DQogICAgICAgIHJldHVybiBMUkVTVUxUKDApOw0KICAgIH0NCiAgICB1bnNhZmUgeyBEZWZXaW5kb3dQcm9jVyhod25kLCBtc2csIHdwLCBscCkgfQ0KfQ0KDQpwdWIgc3RydWN0IEZseW91dCB7DQogICAgcHViIGh3bmQ6IEhXTkQsDQogICAgcHViIGtpbmQ6IEZseW91dEtpbmQsDQogICAgdmlzdWFsOiBJc2xhbmRWaXN1YWwsDQogICAgc2NhbGU6IGYzMiwNCiAgICAvLy8gSXRzIHNpemUgKERJUCkuDQogICAgcHViIHNpemU6IChmMzIsIGYzMiksDQogICAgLy8vIFdoZXJlIGl0IGdyb3dzIGZyb20gYW5kIHNocmlua3MgYmFjayB0byAocHgsIGZyb20gaXRzIGNvcm5lcikuDQogICAgb3JpZ2luOiBWZWN0b3IyLA0KfQ0KDQppbXBsIEZseW91dCB7DQogICAgLy8vIEEgaGlkZGVuIGZseW91dCBiZXNpZGUgYGFuY2hvcmAgKHNjcmVlbiBweCkuIGBzaG93YCBwdXRzIGl0IHVwLg0KICAgIHB1YiBmbiBvcGVuKGRldjogJlJlbmRlckRldmljZSwgdGhlbWU6ICZUaGVtZSwga2luZDogRmx5b3V0S2luZCwgYW5jaG9yOiBSZWN0SSwgbW9uOiAmTW9uaXRvckluZm8sIHNpZGU6IFNpZGUsIHNpemVfZGlwOiAoZjMyLCBmMzIpKSAtPiBSZXN1bHQ8Rmx5b3V0PiB7DQogICAgICAgIHJlZ2lzdGVyX2NsYXNzKCk7DQogICAgICAgIGxldCBzID0gbW9uLnNjYWxlOw0KICAgICAgICBsZXQgKHcsIGgpID0gKChzaXplX2RpcC4wICogcykucm91bmQoKSBhcyBpMzIsIChzaXplX2RpcC4xICogcykucm91bmQoKSBhcyBpMzIpOw0KICAgICAgICBsZXQgZ2FwID0gKEdBUCAqIHMpLnJvdW5kKCkgYXMgaTMyOw0KICAgICAgICBsZXQgciA9IGlmIG1hdGNoZXMhKGtpbmQsIEZseW91dEtpbmQ6Ok1lbnUoTWVudU9mOjpUYXNrKF8pKSkgew0KICAgICAgICAgICAgZ2VvbWV0cnk6OmJlc2lkZShhbmNob3IsIHcsIGgsIG1vbi5yZWN0LCBnYXAsIHNpZGUpDQogICAgICAgIH0gZWxzZSB7DQogICAgICAgICAgICBnZW9tZXRyeTo6Zmx5b3V0X3JlY3QoYW5jaG9yLCB3LCBoLCBtb24ucmVjdCwgZ2FwLCBzaWRlKQ0KICAgICAgICB9Ow0KICAgICAgICBsZXQgKG94LCBveSkgPSBwb3Bfb3JpZ2luKHIsIGFuY2hvcik7DQogICAgICAgIGxldCBod25kID0gdW5zYWZlIHsNCiAgICAgICAgICAgIENyZWF0ZVdpbmRvd0V4VygNCiAgICAgICAgICAgICAgICBXU19FWF9UT09MV0lORE9XIHwgV1NfRVhfVE9QTU9TVCB8IFdTX0VYX05PUkVESVJFQ1RJT05CSVRNQVAsDQogICAgICAgICAgICAgICAgQ0xBU1MsDQogICAgICAgICAgICAgICAgdyEoIlBpeGVsUGVyY2ggZmx5b3V0IiksDQogICAgICAgICAgICAgICAgV1NfUE9QVVAsDQogICAgICAgICAgICAgICAgci5sZWZ0LA0KICAgICAgICAgICAgICAgIHIudG9wLA0KICAgICAgICAgICAgICAgIHcsDQogICAgICAgICAgICAgICAgaCwNCiAgICAgICAgICAgICAgICBOb25lLA0KICAgICAgICAgICAgICAgIE5vbmUsDQogICAgICAgICAgICAgICAgU29tZShHZXRNb2R1bGVIYW5kbGVXKE5vbmUpPy5pbnRvKCkpLA0KICAgICAgICAgICAgICAgIE5vbmUsDQogICAgICAgICAgICApPw0KICAgICAgICB9Ow0KICAgICAgICAvLyBGcm9tIGhlcmUsIGEgZmFpbHVyZSBkZXN0cm95cyB0aGUgd2luZG93Lg0KICAgICAgICBsZXQgYnVpbHQgPSAofHwgew0KICAgICAgICAgICAgbGV0IG9uID0gQk9PTCgxKTsNCiAgICAgICAgICAgIHVuc2FmZSB7DQogICAgICAgICAgICAgICAgbGV0IF8gPSBEd21TZXRXaW5kb3dBdHRyaWJ1dGUoaHduZCwgRFdNV0FfVVNFX0hPU1RCQUNLRFJPUEJSVVNILCAoJm9uIGFzICpjb25zdCBCT09MKS5jYXN0KCksIHNpemVfb2Y6OjxCT09MPigpIGFzIHUzMik7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBsZXQgbXV0IHZpc3VhbCA9IElzbGFuZFZpc3VhbDo6bmV3KGRldiwgaHduZCk/Ow0KICAgICAgICAgICAgdmlzdWFsLnNldF9wYWNlKHN1cGVyOjpwYWNlKCkpOw0KICAgICAgICAgICAgdmlzdWFsLnNldF90aGVtZSh0aGVtZSk/Ow0KICAgICAgICAgICAgdmlzdWFsLnJlc2l6ZV9jb250ZW50KGRldiwgdyBhcyBmMzIsIGggYXMgZjMyKT87DQogICAgICAgICAgICBsZXQgc2l6ZSA9IFZlY3RvcjIgeyB4OiB3IGFzIGYzMiwgeTogaCBhcyBmMzIgfTsNCiAgICAgICAgICAgIHZpc3VhbC5zZXRfc2hhcGUoc2l6ZSwgVmVjdG9yMiB7IHg6IDAuMCwgeTogMC4wIH0sIFJBRElVUyAqIHMsIE5vbmUsIDAuMCwgZmFsc2UpPzsNCiAgICAgICAgICAgIE9rKHZpc3VhbCkNCiAgICAgICAgfSkoKTsNCiAgICAgICAgbWF0Y2ggYnVpbHQgew0KICAgICAgICAgICAgT2sodmlzdWFsKSA9PiBPayhGbHlvdXQgeyBod25kLCBraW5kLCB2aXN1YWwsIHNjYWxlOiBzLCBzaXplOiBzaXplX2RpcCwgb3JpZ2luOiBWZWN0b3IyIHsgeDogb3gsIHk6IG95IH0gfSksDQogICAgICAgICAgICBFcnIoZSkgPT4gew0KICAgICAgICAgICAgICAgIHVuc2FmZSB7DQogICAgICAgICAgICAgICAgICAgIGxldCBfID0gRGVzdHJveVdpbmRvdyhod25kKTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgRXJyKGUpDQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gUGFpbnRzIHRoZSBjb250ZW50IChESVAgY29vcmRpbmF0ZXMgZnJvbSB0aGUgZmx5b3V0J3MgY29ybmVyKS4NCiAgICBwdWIgZm4gZHJhdygmc2VsZiwgZGV2OiAmUmVuZGVyRGV2aWNlLCB0ZXh0OiAmVGV4dENhY2hlLCB0aGVtZTogJlRoZW1lLCBmOiBpbXBsIEZuT25jZSgmbXV0IFBhaW50ZXIpKSAtPiBSZXN1bHQ8KCk+IHsNCiAgICAgICAgZHJhd19vbihzZWxmLnZpc3VhbC5jb250ZW50X3N1cmZhY2UoKSwgJmRldi5kd3JpdGUsIHRleHQsIHRoZW1lLCBzZWxmLnNjYWxlLCBmKQ0KICAgIH0NCg0KICAgIC8vLyBTaG93cyBpdCwgc3ByaW5naW5nIG91dCBvZiBpdHMgYnV0dG9uLCBhbmQgdGFrZXMgZm9jdXMgc28gYSBjbGljaw0KICAgIC8vLyBlbHNld2hlcmUgY2xvc2VzIGl0Lg0KICAgIHB1YiBmbiBzaG93KCZzZWxmKSB7DQogICAgICAgIGlmIGxldCBFcnIoZSkgPSBzZWxmLnZpc3VhbC5wb3Aoc2VsZi5vcmlnaW4sIHRydWUpIHsNCiAgICAgICAgICAgIGNyYXRlOjpsb2c6OmRlYnVnKCZmb3JtYXQhKCJ0YXNrYmFyIGZseW91dCBhbmltYXRpb24gZmFpbGVkOiB7ZX0iKSk7DQogICAgICAgIH0NCiAgICAgICAgdW5zYWZlIHsNCiAgICAgICAgICAgIGxldCBfID0gU2V0V2luZG93UG9zKHNlbGYuaHduZCwgU29tZShIV05EX1RPUE1PU1QpLCAwLCAwLCAwLCAwLCBTV1BfU0hPV1dJTkRPVyB8IFNXUF9OT01PVkUgfCBTV1BfTk9TSVpFKTsNCiAgICAgICAgICAgIGxldCBfID0gU2V0Rm9yZWdyb3VuZFdpbmRvdyhzZWxmLmh3bmQpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8vIFNocmlua3MgaXQgYmFjayB0b3dhcmQgaXRzIGJ1dHRvbiBhbmQgZmFkZXMgaXQgb3V0OyB0aGUgb3duZXIgZHJvcHMNCiAgICAvLy8gaXQgb25jZSB0aGF0IGlzIG92ZXIgKGBGQURFX01TYCkuDQogICAgcHViIGZuIGZhZGVfb3V0KCZzZWxmKSB7DQogICAgICAgIGlmIGxldCBFcnIoZSkgPSBzZWxmLnZpc3VhbC5wb3Aoc2VsZi5vcmlnaW4sIGZhbHNlKSB7DQogICAgICAgICAgICBjcmF0ZTo6bG9nOjpkZWJ1ZygmZm9ybWF0ISgidGFza2JhciBmbHlvdXQgYW5pbWF0aW9uIGZhaWxlZDoge2V9IikpOw0KICAgICAgICB9DQogICAgfQ0KDQogICAgLy8vIExpZ2h0cyB1cCBgcmAgKERJUCksIG9yIGZhZGVzIHRoZSBsaWdodCBvdXQuDQogICAgcHViIGZuIHNob3dfaG92ZXIoJm11dCBzZWxmLCByOiBPcHRpb248UmVjdEY+LCB0aGVtZTogJlRoZW1lKSB7DQogICAgICAgIGxldCBzID0gc2VsZi5zY2FsZTsNCiAgICAgICAgbGV0IHB4ID0gci5tYXAofHJ8IFJlY3RGIHsgeDogci54ICogcywgeTogci55ICogcywgdzogci53ICogcywgaDogci5oICogcyB9KTsNCiAgICAgICAgbGV0IGMgPSBSZ2JhKHRoZW1lLnRleHQuMCwgdGhlbWUudGV4dC4xLCB0aGVtZS50ZXh0LjIsIEhPVkVSX0FMUEhBKTsNCiAgICAgICAgLy8gTGlrZSBXaW5kb3dzJyBtZW51cywgdGhlIHJvdyBsaWdodHMgdXAgdW5kZXIgdGhlIHBvaW50ZXIgYXQgb25jZS4NCiAgICAgICAgaWYgbGV0IEVycihlKSA9IHNlbGYudmlzdWFsLnNldF9oaWdobGlnaHRfbm93KHB4LCBIT1ZFUl9SQURJVVMgKiBzLCBjKSB7DQogICAgICAgICAgICBjcmF0ZTo6bG9nOjpkZWJ1ZygmZm9ybWF0ISgidGFza2JhciBmbHlvdXQgaG92ZXIgZmFpbGVkOiB7ZX0iKSk7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gSXRzIG1vbml0b3IncyBzY2FsZS4NCiAgICBwdWIgZm4gc2NhbGUoJnNlbGYpIC0+IGYzMiB7DQogICAgICAgIHNlbGYuc2NhbGUNCiAgICB9DQoNCiAgICAvLy8gQSBjbGllbnQgcG9pbnQgKHBoeXNpY2FsIHB4KSBpbiBESVAuDQogICAgcHViIGZuIHRvX2RpcCgmc2VsZiwgeDogaTMyLCB5OiBpMzIpIC0+IChmMzIsIGYzMikgew0KICAgICAgICAoeCBhcyBmMzIgLyBzZWxmLnNjYWxlLCB5IGFzIGYzMiAvIHNlbGYuc2NhbGUpDQogICAgfQ0KfQ0KDQppbXBsIERyb3AgZm9yIEZseW91dCB7DQogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsNCiAgICAgICAgdW5zYWZlIHsNCiAgICAgICAgICAgIGxldCBfID0gRGVzdHJveVdpbmRvdyhzZWxmLmh3bmQpOw0KICAgICAgICB9DQogICAgfQ0KfQ0KDQojW2NmZyh0ZXN0KV0NCm1vZCB0ZXN0cyB7DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGZseW91dF9yZW9wZW5zX29ubHlfYWZ0ZXJfYV9yZWFsX2Nsb3NlKCkgew0KICAgICAgICBsZXQgayA9IEZseW91dEtpbmQ6OlRyYXlPdmVyZmxvdzsNCiAgICAgICAgYXNzZXJ0IShzaG91bGRfcmVvcGVuKE5vbmUsICZrLCAxXzAwMCkpOw0KICAgICAgICBhc3NlcnQhKCFzaG91bGRfcmVvcGVuKFNvbWUoKCZrLCA5MDApKSwgJmssIDFfMDAwKSk7DQogICAgICAgIGFzc2VydCEoc2hvdWxkX3Jlb3BlbihTb21lKCgmaywgNTAwKSksICZrLCAxXzAwMCkpOw0KICAgICAgICBhc3NlcnQhKHNob3VsZF9yZW9wZW4oU29tZSgoJkZseW91dEtpbmQ6OldpbmRvd3MoImEiLmludG8oKSksIDkwMCkpLCAmaywgMV8wMDApKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gbWVudV9yb3dzX3N0YWNrX2luc2lkZV90aGVfcGFkZGluZygpIHsNCiAgICAgICAgbGV0IHJvd3MgPSBtZW51X3Jvd3MoMik7DQogICAgICAgIGFzc2VydF9lcSEocm93c1sxXSwgUmVjdEYgeyB4OiA2LjAsIHk6IDM4LjAsIHc6IDIwOC4wLCBoOiAzMi4wIH0pOw0KICAgICAgICBhc3NlcnRfZXEhKG1lbnVfc2l6ZSgyKSwgKDIyMC4wLCA3Ni4wKSk7DQogICAgICAgIGFzc2VydF9lcSEobWVudV9oaXQoJnJvd3MsIDIwLjAsIDQwLjApLCBTb21lKDEpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShtZW51X2hpdCgmcm93cywgMi4wLCA0MC4wKSwgTm9uZSk7DQogICAgICAgIGFzc2VydF9lcSEobWVudV9oaXQoJnJvd3MsIDIwLjAsIDcxLjApLCBOb25lKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gbWl4ZWRfbWVudV9sYXlvdXRfc2l6ZXNfYW5kX3NraXBzX2hlYWRlcnNfYW5kX3NlcGFyYXRvcnNfb25faGl0KCkgew0KICAgICAgICBsZXQga2luZHMgPSBbTWVudVJvd0tpbmQ6OkhlYWRlciwgTWVudVJvd0tpbmQ6Okl0ZW0sIE1lbnVSb3dLaW5kOjpTZXBhcmF0b3IsIE1lbnVSb3dLaW5kOjpJdGVtXTsNCiAgICAgICAgbGV0IChyb3dzLCBzaXplKSA9IG1lbnVfbGF5b3V0KCZraW5kcywgTUVOVV9UQVNLX1cpOw0KICAgICAgICBhc3NlcnRfZXEhKHNpemUsIChNRU5VX1RBU0tfVywgNi4wICsgMjYuMCArIDMyLjAgKyA5LjAgKyAzMi4wICsgNi4wKSk7DQogICAgICAgIGFzc2VydF9lcSEocm93c1swXSwgUmVjdEYgeyB4OiA2LjAsIHk6IDYuMCwgdzogMjQ4LjAsIGg6IDI2LjAgfSk7DQogICAgICAgIGFzc2VydF9lcSEocm93c1sxXSwgUmVjdEYgeyB4OiA2LjAsIHk6IDMyLjAsIHc6IDI0OC4wLCBoOiAzMi4wIH0pOw0KICAgICAgICBhc3NlcnRfZXEhKHJvd3NbMl0sIFJlY3RGIHsgeDogNi4wLCB5OiA2NC4wLCB3OiAyNDguMCwgaDogOS4wIH0pOw0KICAgICAgICBhc3NlcnRfZXEhKHJvd3NbM10sIFJlY3RGIHsgeDogNi4wLCB5OiA3My4wLCB3OiAyNDguMCwgaDogMzIuMCB9KTsNCiAgICAgICAgYXNzZXJ0X2VxIShtZW51X2hpdF9raW5kcygmcm93cywgJmtpbmRzLCAyMC4wLCAxNS4wKSwgTm9uZSwgImhlYWRlciBpZ25vcmVkIik7DQogICAgICAgIGFzc2VydF9lcSEobWVudV9oaXRfa2luZHMoJnJvd3MsICZraW5kcywgMjAuMCwgNDIuMCksIFNvbWUoMSkpOw0KICAgICAgICBhc3NlcnRfZXEhKG1lbnVfaGl0X2tpbmRzKCZyb3dzLCAma2luZHMsIDIwLjAsIDY4LjApLCBOb25lLCAic2VwYXJhdG9yIGlnbm9yZWQiKTsNCiAgICAgICAgYXNzZXJ0X2VxIShtZW51X2hpdF9raW5kcygmcm93cywgJmtpbmRzLCAyMC4wLCA4Mi4wKSwgU29tZSgzKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIG1lbnVfbWF4X2hlaWdodF9yZXNwZWN0c19hbmNob3JfZWRnZV9hbmRfc2NhbGUoKSB7DQogICAgICAgIGxldCBzY3JlZW4gPSBSZWN0SSB7IGxlZnQ6IDAsIHRvcDogMCwgcmlnaHQ6IDE5MjAsIGJvdHRvbTogMTA4MCB9Ow0KICAgICAgICBsZXQgYm90dG9tID0gUmVjdEkgeyBsZWZ0OiA5MDAsIHRvcDogMTAzMiwgcmlnaHQ6IDk0OCwgYm90dG9tOiAxMDgwIH07DQogICAgICAgIGFzc2VydF9lcSEobWVudV9tYXhfaGVpZ2h0KGJvdHRvbSwgc2NyZWVuLCAxLjAsIFNpZGU6OkJvdHRvbSksIDEwMTYuMCk7DQogICAgICAgIGFzc2VydF9lcSEobWVudV9tYXhfaGVpZ2h0KGJvdHRvbSwgc2NyZWVuLCAxLjUsIFNpZGU6OkJvdHRvbSksIDY3Mi4wKTsNCiAgICAgICAgbGV0IHRvcCA9IFJlY3RJIHsgbGVmdDogOTAwLCB0b3A6IDAsIHJpZ2h0OiA5NDgsIGJvdHRvbTogNDggfTsNCiAgICAgICAgYXNzZXJ0X2VxIShtZW51X21heF9oZWlnaHQodG9wLCBzY3JlZW4sIDEuMCwgU2lkZTo6VG9wKSwgMTAxNi4wKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gZml0X2p1bXBfc2VjdGlvbnNfZHJvcHNfbG9uZ2VzdF9ub25fdGFza3NfZmlyc3RfYW5kX3Rhc2tzX2xhc3QoKSB7DQogICAgICAgIGxldCBzZWN0aW9ucyA9IFsoNSwgZmFsc2UsIHRydWUpLCAoNSwgZmFsc2UsIHRydWUpLCAoMiwgdHJ1ZSwgdHJ1ZSldOw0KICAgICAgICAvLyBGdWxsIGhlaWdodDogMTIgKyAzKjMyICsgMyooMjYrOSkgKyAxMiozMiA9IDEyICsgOTYgKyAxMDUgKyAzODQgPSA1OTcNCiAgICAgICAgYXNzZXJ0X2VxIShmaXRfanVtcF9zZWN0aW9ucygmc2VjdGlvbnMsIDMsIDYwMC4wKSwgdmVjIVs1LCA1LCAyXSwgImZpdHMiKTsNCiAgICAgICAgYXNzZXJ0X2VxIShmaXRfanVtcF9zZWN0aW9ucygmc2VjdGlvbnMsIDMsIDUwNS4wKSwgdmVjIVs0LCAzLCAyXSwgImxvd2VyIGxvbmdlc3Qgbm9uLXRhc2tzIHRyaW1tZWQgZmlyc3QiKTsNCiAgICAgICAgLy8gV2l0aCAxIHNlY3Rpb24gKFRhc2tzPTIpICsgMyBmaXhlZDogMTIgKyA5NiArIDM1ICsgNjQgPSAyMDcNCiAgICAgICAgYXNzZXJ0X2VxIShmaXRfanVtcF9zZWN0aW9ucygmc2VjdGlvbnMsIDMsIDIxMC4wKSwgdmVjIVswLCAwLCAyXSwgInRhc2tzIGtlcHQgdW50aWwgbGFzdCIpOw0KICAgICAgICBhc3NlcnRfZXEhKGZpdF9qdW1wX3NlY3Rpb25zKCZzZWN0aW9ucywgMywgMTgwLjApLCB2ZWMhWzAsIDAsIDFdLCAidGFza3MgdHJpbW1lZCBpZiBzdGlsbCB0b28gdGFsbCIpOw0KICAgICAgICBhc3NlcnRfZXEhKGZpdF9qdW1wX3NlY3Rpb25zKCZzZWN0aW9ucywgMywgMTAwLjApLCB2ZWMhWzAsIDAsIDBdLCAiYWxsIHRyaW1tZWQgb24gdGlueSBzcGFjZSIpOw0KDQogICAgICAgIC8vIEhlYWRlcmxlc3Mgc2VjdGlvbiBvbWl0cyBNRU5VX0hFQURFUl9IICgyNik6IDEyICsgMyozMiArICg5ICsgMiozMikgPSAxODENCiAgICAgICAgbGV0IGhlYWRlcmxlc3MgPSBbKDIsIGZhbHNlLCBmYWxzZSldOw0KICAgICAgICBhc3NlcnRfZXEhKGZpdF9qdW1wX3NlY3Rpb25zKCZoZWFkZXJsZXNzLCAzLCAxODEuMCksIHZlYyFbMl0sICJoZWFkZXJsZXNzIGhlaWdodCBza2lwcyBoZWFkZXIgcm93Iik7DQogICAgICAgIGFzc2VydF9lcSEoZml0X2p1bXBfc2VjdGlvbnMoJmhlYWRlcmxlc3MsIDMsIDE4MC4wKSwgdmVjIVsxXSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHRoZV9vdmVyZmxvd19pc19hX2dyaWRfb2ZfZml2ZV9jb2x1bW5zKCkgew0KICAgICAgICBsZXQgYyA9IG92ZXJmbG93X2NlbGxzKDcpOw0KICAgICAgICBhc3NlcnRfZXEhKGMubGVuKCksIDcpOw0KICAgICAgICBhc3NlcnRfZXEhKGNbMF0sIFJlY3RGIHsgeDogNi4wLCB5OiA2LjAsIHc6IDM2LjAsIGg6IDM2LjAgfSk7DQogICAgICAgIGFzc2VydF9lcSEoY1s1XSwgUmVjdEYgeyB4OiA2LjAsIHk6IDQyLjAsIHc6IDM2LjAsIGg6IDM2LjAgfSk7DQogICAgICAgIGFzc2VydF9lcSEoY1s2XSwgUmVjdEYgeyB4OiA0Mi4wLCB5OiA0Mi4wLCB3OiAzNi4wLCBoOiAzNi4wIH0pOw0KICAgICAgICBhc3NlcnRfZXEhKG92ZXJmbG93X3NpemUoNyksICgxOTIuMCwgODQuMCkpOw0KICAgICAgICBhc3NlcnRfZXEhKG92ZXJmbG93X3NpemUoMyksICgxMjAuMCwgNDguMCkpOw0KICAgICAgICBhc3NlcnRfZXEhKG1lbnVfaGl0KCZjLCA1MC4wLCA1MC4wKSwgU29tZSg2KSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfZmx5b3V0X3NwcmluZ3Nfb3V0X29mX3RoZV9idXR0b25fdGhhdF9vcGVuZWRfaXQoKSB7DQogICAgICAgIGxldCByID0gfGxlZnQsIHRvcCwgcmlnaHQsIGJvdHRvbXwgUmVjdEkgeyBsZWZ0LCB0b3AsIHJpZ2h0LCBib3R0b20gfTsNCiAgICAgICAgLy8gTGVmdCBkb2NrOiB0aGUgcG9wdXAgaXMgdG8gdGhlIHJpZ2h0IG9mIHRoZSBidXR0b24sIHNvIGl0IGdyb3dzDQogICAgICAgIC8vIGZyb20gaXRzIGxlZnQgc2lkZSwgbGV2ZWwgd2l0aCB0aGUgYnV0dG9uLg0KICAgICAgICBhc3NlcnRfZXEhKHBvcF9vcmlnaW4ocigxMDAsIDMwMCwgMzIwLCA0MjApLCByKDAsIDM4MCwgNjAsIDQyNSkpLCAoMC4wLCAxMDIuNSkpOw0KICAgICAgICAvLyBCb3R0b20gZG9jazogdGhlIHBvcHVwIGlzIGFib3ZlLCBzbyBpdCBncm93cyBmcm9tIGl0cyBib3R0b20gZWRnZS4NCiAgICAgICAgYXNzZXJ0X2VxIShwb3Bfb3JpZ2luKHIoNDAwLCA4ODAsIDYyMCwgMTAwMCksIHIoNTAwLCAxMDIwLCA1NDUsIDEwODApKSwgKDEyMi41LCAxMjAuMCkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB3aW5kb3dfcm93c19zdGFja19hbmRfdGVsbF9vcGVuX2Zyb21fY2xvc2UoKSB7DQogICAgICAgIGxldCByb3dzID0gcm93X3JlY3RzKDMsIDI4MC4wKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyb3dzLmxlbigpLCAzKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyb3dzWzFdLCBSZWN0RiB7IHg6IDYuMCwgeTogNDIuMCwgdzogMjY4LjAsIGg6IDM2LjAgfSk7DQogICAgICAgIGFzc2VydF9lcSEobGlzdF9oZWlnaHQoMyksIDEyMC4wKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyb3dfaGl0KCZyb3dzLCAyMC4wLCA1MC4wKSwgU29tZShSb3dIaXQ6Ok9wZW4oMSkpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyb3dfaGl0KCZyb3dzLCAyNjAuMCwgMTAuMCksIFNvbWUoUm93SGl0OjpDbG9zZSgwKSkpOw0KICAgICAgICBhc3NlcnRfZXEhKHJvd19oaXQoJnJvd3MsIDIuMCwgMi4wKSwgTm9uZSk7DQogICAgICAgIGFzc2VydF9lcSEocm93X2hpdCgmcm93cywgMjAuMCwgMTE5LjApLCBOb25lKTsNCiAgICAgICAgYXNzZXJ0X2VxIShoaXRfcmVjdCgmcm93cywgUm93SGl0OjpDbG9zZSgwKSksIFNvbWUoUmVjdEYgeyB4OiAyNDIuMCwgeTogNi4wLCB3OiAzMi4wLCBoOiAzNi4wIH0pKTsNCiAgICB9DQp9DQo=
+//! A glass popup beside the dock: the windows of an app with several, the
+//! dock's menus, and later the hidden tray icons. It springs out of the
+//! button that opened it, takes focus, and closes (fading) as soon as it
+//! loses focus, or on Esc. The host owns it and draws its content.
+
+use std::sync::Once;
+
+use windows::Foundation::Numerics::Vector2;
+use windows::Win32::Foundation::{HWND, LPARAM, LRESULT, WPARAM};
+use windows::Win32::Graphics::Dwm::{DWMWA_USE_HOSTBACKDROPBRUSH, DwmSetWindowAttribute};
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
+use windows::Win32::UI::Input::KeyboardAndMouse::VK_ESCAPE;
+use windows::Win32::UI::WindowsAndMessaging::{
+    CS_DBLCLKS, CreateWindowExW, DefWindowProcW, DestroyWindow, HWND_TOPMOST, IDC_ARROW, LoadCursorW, PostMessageW, RegisterClassExW,
+    SWP_NOMOVE, SWP_NOSIZE, SWP_SHOWWINDOW, SetForegroundWindow, SetWindowPos, WA_INACTIVE, WM_ACTIVATE, WM_CLOSE, WM_KEYDOWN, WNDCLASSEXW,
+    WS_EX_NOREDIRECTIONBITMAP, WS_EX_TOOLWINDOW, WS_EX_TOPMOST, WS_POPUP,
+};
+use windows::core::{BOOL, PCWSTR, Result, w};
+
+use super::geometry::{self, Side};
+use super::tray::parse::TrayId;
+use crate::config::{Rgba, Theme};
+use crate::layout::{RectF, RectI};
+use crate::monitors::MonitorInfo;
+use crate::render::device::RenderDevice;
+use crate::render::island::IslandVisual;
+use crate::ui::painter::{Painter, TextCache, draw_on};
+
+pub const CLASS: PCWSTR = w!("PixelPerchFlyout");
+
+/// Corner radius and the gap from the dock (DIP).
+const RADIUS: f32 = 12.0;
+const GAP: f32 = 8.0;
+/// A second click on the button that opened it, this soon after it
+/// closed, means "close", not "open again" (ms).
+const REOPEN_MS: u64 = 300;
+/// The windows list (DIP): padding, row height and the close button.
+pub const PAD: f32 = 6.0;
+pub const ROW_H: f32 = 36.0;
+pub const CLOSE_W: f32 = 32.0;
+pub const LIST_W: f32 = 280.0;
+/// How long a closed flyout takes to fade before it is dropped (ms); a
+/// little longer than the fade itself.
+pub const FADE_MS: u32 = 160;
+/// A glass menu (DIP): its width and row heights.
+pub const MENU_W: f32 = 220.0;
+pub const MENU_TASK_W: f32 = 260.0;
+pub const MENU_ROW_H: f32 = 32.0;
+pub const MENU_HEADER_H: f32 = 26.0;
+pub const MENU_SEP_H: f32 = 9.0;
+/// The hover highlight, as on the dock.
+const HOVER_RADIUS: f32 = 8.0;
+const HOVER_ALPHA: u8 = 0x24;
+
+/// What a flyout shows.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum FlyoutKind {
+    /// The windows of the app with this group key.
+    Windows(String),
+    Menu(MenuOf),
+    TrayOverflow,
+}
+
+/// Which menu a flyout is.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub enum MenuOf {
+    /// Right click on the app with this group key.
+    Task(String),
+    /// The apps that didn't fit.
+    More,
+    /// Right click on the dock itself.
+    Dock,
+    /// Right click on a tray icon whose app can't be reached.
+    Tray(TrayId),
+    /// The keyboard languages.
+    Lang,
+}
+
+/// Whether a click should open `kind`, given when a flyout last closed.
+pub fn should_reopen(last_close: Option<(&FlyoutKind, u64)>, kind: &FlyoutKind, now_ms: u64) -> bool {
+    !matches!(last_close, Some((k, t)) if k == kind && now_ms.saturating_sub(t) < REOPEN_MS)
+}
+
+/// The rows of a windows list `w` DIP wide.
+pub fn row_rects(n: usize, w: f32) -> Vec<RectF> {
+    (0..n).map(|i| RectF { x: PAD, y: PAD + i as f32 * ROW_H, w: w - 2.0 * PAD, h: ROW_H }).collect()
+}
+
+pub fn list_height(n: usize) -> f32 {
+    2.0 * PAD + n as f32 * ROW_H
+}
+
+/// Kind of row inside a glass menu.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum MenuRowKind {
+    Item,
+    Header,
+    Separator,
+}
+
+impl MenuRowKind {
+    pub fn height(self) -> f32 {
+        match self {
+            MenuRowKind::Item => MENU_ROW_H,
+            MenuRowKind::Header => MENU_HEADER_H,
+            MenuRowKind::Separator => MENU_SEP_H,
+        }
+    }
+}
+
+/// The rows of a menu of `n` items.
+pub fn menu_rows(n: usize) -> Vec<RectF> {
+    (0..n).map(|i| RectF { x: PAD, y: PAD + i as f32 * MENU_ROW_H, w: MENU_W - 2.0 * PAD, h: MENU_ROW_H }).collect()
+}
+
+/// A menu's size (DIP).
+pub fn menu_size(n: usize) -> (f32, f32) {
+    (MENU_W, 2.0 * PAD + n as f32 * MENU_ROW_H)
+}
+
+/// Computes row rectangles and total `(width, height)` in DIP for mixed menu rows.
+pub fn menu_layout(kinds: &[MenuRowKind], width: f32) -> (Vec<RectF>, (f32, f32)) {
+    let mut rects = Vec::with_capacity(kinds.len());
+    let mut y = PAD;
+    let w = width - 2.0 * PAD;
+    for kind in kinds {
+        let h = kind.height();
+        rects.push(RectF { x: PAD, y, w, h });
+        y += h;
+    }
+    (rects, (width, y + PAD))
+}
+
+/// Hit-tests menu rows, ignoring non-interactive headers and separators.
+pub fn menu_hit_kinds(rows: &[RectF], kinds: &[MenuRowKind], x: f32, y: f32) -> Option<usize> {
+    rows.iter()
+        .zip(kinds)
+        .position(|(r, k)| *k == MenuRowKind::Item && r.contains(x, y))
+}
+
+/// Maximum menu height in DIP between `anchor` and the screen's `monitor` edge
+/// along `side`, keeping a `GAP` on both ends.
+pub fn menu_max_height(anchor: RectI, monitor: RectI, scale: f32, side: Side) -> f32 {
+    let px = match side {
+        Side::Bottom => anchor.top - monitor.top,
+        Side::Top => monitor.bottom - anchor.bottom,
+        Side::Left | Side::Right => monitor.bottom - monitor.top,
+    };
+    (px as f32 / scale - 2.0 * GAP).max(0.0)
+}
+
+/// Trims Jump List `sections` (`(item_count, is_tasks, has_header)`) so the menu fits
+/// within `max_h` DIP alongside `fixed_items`. Drops lines from the longest
+/// non-Tasks section first, dropping Tasks only when nothing else remains.
+pub fn fit_jump_sections(sections: &[(usize, bool, bool)], fixed_items: usize, max_h: f32) -> Vec<usize> {
+    let mut keep: Vec<usize> = sections.iter().map(|s| s.0).collect();
+    let total_h = |k: &[usize]| -> f32 {
+        let mut jump_h = 0.0;
+        for (i, &n) in k.iter().enumerate() {
+            if n > 0 {
+                jump_h += MENU_SEP_H + if sections[i].2 { MENU_HEADER_H } else { 0.0 } + n as f32 * MENU_ROW_H;
+            }
+        }
+        2.0 * PAD + fixed_items as f32 * MENU_ROW_H + jump_h
+    };
+    while total_h(&keep) > max_h {
+        let longest = |tasks: bool| {
+            (0..keep.len())
+                .filter(|&i| sections[i].1 == tasks && keep[i] > 0)
+                .max_by_key(|&i| (keep[i], i))
+        };
+        let Some(i) = longest(false).or_else(|| longest(true)) else { break };
+        keep[i] -= 1;
+    }
+    keep
+}
+
+/// The tray icons kept off the dock: a grid of square cells.
+pub const OVERFLOW_COLS: usize = 5;
+pub const OVERFLOW_CELL: f32 = 36.0;
+
+/// The cells of `n` icons under "^", row by row.
+pub fn overflow_cells(n: usize) -> Vec<RectF> {
+    (0..n)
+        .map(|i| {
+            let (col, row) = ((i % OVERFLOW_COLS) as f32, (i / OVERFLOW_COLS) as f32);
+            RectF { x: PAD + col * OVERFLOW_CELL, y: PAD + row * OVERFLOW_CELL, w: OVERFLOW_CELL, h: OVERFLOW_CELL }
+        })
+        .collect()
+}
+
+/// The "^" flyout's size (DIP) for `n` icons.
+pub fn overflow_size(n: usize) -> (f32, f32) {
+    let cols = n.clamp(1, OVERFLOW_COLS) as f32;
+    let rows = n.div_ceil(OVERFLOW_COLS).max(1) as f32;
+    (2.0 * PAD + cols * OVERFLOW_CELL, 2.0 * PAD + rows * OVERFLOW_CELL)
+}
+
+pub fn menu_hit(rows: &[RectF], x: f32, y: f32) -> Option<usize> {
+    rows.iter().position(|r| r.contains(x, y))
+}
+
+/// Where a flyout grows from (px, from its corner): the middle of the
+/// button that opened it, brought onto the flyout's nearest edge.
+pub fn pop_origin(flyout: RectI, anchor: RectI) -> (f32, f32) {
+    let cx = (anchor.left + anchor.right) as f32 / 2.0 - flyout.left as f32;
+    let cy = (anchor.top + anchor.bottom) as f32 / 2.0 - flyout.top as f32;
+    (cx.clamp(0.0, flyout.width() as f32), cy.clamp(0.0, flyout.height() as f32))
+}
+
+/// A part of a windows-list row.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum RowHit {
+    Open(usize),
+    Close(usize),
+}
+
+pub fn row_hit(rows: &[RectF], x: f32, y: f32) -> Option<RowHit> {
+    let i = rows.iter().position(|r| r.contains(x, y))?;
+    let r = rows[i];
+    Some(if x >= r.x + r.w - CLOSE_W { RowHit::Close(i) } else { RowHit::Open(i) })
+}
+
+/// The part of a row a hover lights up.
+pub fn hit_rect(rows: &[RectF], h: RowHit) -> Option<RectF> {
+    match h {
+        RowHit::Open(i) => rows.get(i).map(|r| RectF { w: r.w - CLOSE_W, ..*r }),
+        RowHit::Close(i) => rows.get(i).map(|r| RectF { x: r.x + r.w - CLOSE_W, w: CLOSE_W, ..*r }),
+    }
+}
+
+fn register_class() {
+    static ONCE: Once = Once::new();
+    ONCE.call_once(|| unsafe {
+        let Ok(instance) = GetModuleHandleW(None) else { return };
+        let wc = WNDCLASSEXW {
+            cbSize: size_of::<WNDCLASSEXW>() as u32,
+            // Double clicks on tray icons in the "^" flyout.
+            style: CS_DBLCLKS,
+            lpfnWndProc: Some(wndproc),
+            hInstance: instance.into(),
+            hCursor: LoadCursorW(None, IDC_ARROW).unwrap_or_default(),
+            lpszClassName: CLASS,
+            ..Default::default()
+        };
+        RegisterClassExW(&wc);
+    });
+}
+
+unsafe extern "system" fn wndproc(hwnd: HWND, msg: u32, wp: WPARAM, lp: LPARAM) -> LRESULT {
+    let close = match msg {
+        WM_ACTIVATE => (wp.0 & 0xFFFF) as u32 == WA_INACTIVE,
+        WM_KEYDOWN => wp.0 as u16 == VK_ESCAPE.0,
+        _ => false,
+    };
+    if close {
+        unsafe {
+            let _ = PostMessageW(Some(hwnd), WM_CLOSE, WPARAM(0), LPARAM(0));
+        }
+        return LRESULT(0);
+    }
+    if let Some(r) = super::route(hwnd, msg, wp, lp) {
+        return r;
+    }
+    // The host owns the window: never let Windows destroy it on its own.
+    if msg == WM_CLOSE {
+        return LRESULT(0);
+    }
+    unsafe { DefWindowProcW(hwnd, msg, wp, lp) }
+}
+
+pub struct Flyout {
+    pub hwnd: HWND,
+    pub kind: FlyoutKind,
+    visual: IslandVisual,
+    scale: f32,
+    /// Its size (DIP).
+    pub size: (f32, f32),
+    /// Where it grows from and shrinks back to (px, from its corner).
+    origin: Vector2,
+}
+
+impl Flyout {
+    /// A hidden flyout beside `anchor` (screen px). `show` puts it up.
+    pub fn open(dev: &RenderDevice, theme: &Theme, kind: FlyoutKind, anchor: RectI, mon: &MonitorInfo, side: Side, size_dip: (f32, f32)) -> Result<Flyout> {
+        register_class();
+        let s = mon.scale;
+        let (w, h) = ((size_dip.0 * s).round() as i32, (size_dip.1 * s).round() as i32);
+        let gap = (GAP * s).round() as i32;
+        let r = if matches!(kind, FlyoutKind::Menu(MenuOf::Task(_))) {
+            geometry::beside(anchor, w, h, mon.rect, gap, side)
+        } else {
+            geometry::flyout_rect(anchor, w, h, mon.rect, gap, side)
+        };
+        let (ox, oy) = pop_origin(r, anchor);
+        let hwnd = unsafe {
+            CreateWindowExW(
+                WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOREDIRECTIONBITMAP,
+                CLASS,
+                w!("PixelPerch flyout"),
+                WS_POPUP,
+                r.left,
+                r.top,
+                w,
+                h,
+                None,
+                None,
+                Some(GetModuleHandleW(None)?.into()),
+                None,
+            )?
+        };
+        // From here, a failure destroys the window.
+        let built = (|| {
+            let on = BOOL(1);
+            unsafe {
+                let _ = DwmSetWindowAttribute(hwnd, DWMWA_USE_HOSTBACKDROPBRUSH, (&on as *const BOOL).cast(), size_of::<BOOL>() as u32);
+            }
+            let mut visual = IslandVisual::new(dev, hwnd)?;
+            visual.set_pace(super::pace());
+            visual.set_theme(theme)?;
+            visual.resize_content(dev, w as f32, h as f32)?;
+            let size = Vector2 { x: w as f32, y: h as f32 };
+            visual.set_shape(size, Vector2 { x: 0.0, y: 0.0 }, RADIUS * s, None, 0.0, false)?;
+            Ok(visual)
+        })();
+        match built {
+            Ok(visual) => Ok(Flyout { hwnd, kind, visual, scale: s, size: size_dip, origin: Vector2 { x: ox, y: oy } }),
+            Err(e) => {
+                unsafe {
+                    let _ = DestroyWindow(hwnd);
+                }
+                Err(e)
+            }
+        }
+    }
+
+    /// Paints the content (DIP coordinates from the flyout's corner).
+    pub fn draw(&self, dev: &RenderDevice, text: &TextCache, theme: &Theme, f: impl FnOnce(&mut Painter)) -> Result<()> {
+        draw_on(self.visual.content_surface(), &dev.dwrite, text, theme, self.scale, f)
+    }
+
+    /// Shows it, springing out of its button, and takes focus so a click
+    /// elsewhere closes it.
+    pub fn show(&self) {
+        if let Err(e) = self.visual.pop(self.origin, true) {
+            crate::log::debug(&format!("taskbar flyout animation failed: {e}"));
+        }
+        unsafe {
+            let _ = SetWindowPos(self.hwnd, Some(HWND_TOPMOST), 0, 0, 0, 0, SWP_SHOWWINDOW | SWP_NOMOVE | SWP_NOSIZE);
+            let _ = SetForegroundWindow(self.hwnd);
+        }
+    }
+
+    /// Shrinks it back toward its button and fades it out; the owner drops
+    /// it once that is over (`FADE_MS`).
+    pub fn fade_out(&self) {
+        if let Err(e) = self.visual.pop(self.origin, false) {
+            crate::log::debug(&format!("taskbar flyout animation failed: {e}"));
+        }
+    }
+
+    /// Lights up `r` (DIP), or fades the light out.
+    pub fn show_hover(&mut self, r: Option<RectF>, theme: &Theme) {
+        let s = self.scale;
+        let px = r.map(|r| RectF { x: r.x * s, y: r.y * s, w: r.w * s, h: r.h * s });
+        let c = Rgba(theme.text.0, theme.text.1, theme.text.2, HOVER_ALPHA);
+        // Like Windows' menus, the row lights up under the pointer at once.
+        if let Err(e) = self.visual.set_highlight_now(px, HOVER_RADIUS * s, c) {
+            crate::log::debug(&format!("taskbar flyout hover failed: {e}"));
+        }
+    }
+
+    /// Its monitor's scale.
+    pub fn scale(&self) -> f32 {
+        self.scale
+    }
+
+    /// A client point (physical px) in DIP.
+    pub fn to_dip(&self, x: i32, y: i32) -> (f32, f32) {
+        (x as f32 / self.scale, y as f32 / self.scale)
+    }
+}
+
+impl Drop for Flyout {
+    fn drop(&mut self) {
+        unsafe {
+            let _ = DestroyWindow(self.hwnd);
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn flyout_reopens_only_after_a_real_close() {
+        let k = FlyoutKind::TrayOverflow;
+        assert!(should_reopen(None, &k, 1_000));
+        assert!(!should_reopen(Some((&k, 900)), &k, 1_000));
+        assert!(should_reopen(Some((&k, 500)), &k, 1_000));
+        assert!(should_reopen(Some((&FlyoutKind::Windows("a".into()), 900)), &k, 1_000));
+    }
+
+    #[test]
+    fn menu_rows_stack_inside_the_padding() {
+        let rows = menu_rows(2);
+        assert_eq!(rows[1], RectF { x: 6.0, y: 38.0, w: 208.0, h: 32.0 });
+        assert_eq!(menu_size(2), (220.0, 76.0));
+        assert_eq!(menu_hit(&rows, 20.0, 40.0), Some(1));
+        assert_eq!(menu_hit(&rows, 2.0, 40.0), None);
+        assert_eq!(menu_hit(&rows, 20.0, 71.0), None);
+    }
+
+    #[test]
+    fn mixed_menu_layout_sizes_and_skips_headers_and_separators_on_hit() {
+        let kinds = [MenuRowKind::Header, MenuRowKind::Item, MenuRowKind::Separator, MenuRowKind::Item];
+        let (rows, size) = menu_layout(&kinds, MENU_TASK_W);
+        assert_eq!(size, (MENU_TASK_W, 6.0 + 26.0 + 32.0 + 9.0 + 32.0 + 6.0));
+        assert_eq!(rows[0], RectF { x: 6.0, y: 6.0, w: 248.0, h: 26.0 });
+        assert_eq!(rows[1], RectF { x: 6.0, y: 32.0, w: 248.0, h: 32.0 });
+        assert_eq!(rows[2], RectF { x: 6.0, y: 64.0, w: 248.0, h: 9.0 });
+        assert_eq!(rows[3], RectF { x: 6.0, y: 73.0, w: 248.0, h: 32.0 });
+        assert_eq!(menu_hit_kinds(&rows, &kinds, 20.0, 15.0), None, "header ignored");
+        assert_eq!(menu_hit_kinds(&rows, &kinds, 20.0, 42.0), Some(1));
+        assert_eq!(menu_hit_kinds(&rows, &kinds, 20.0, 68.0), None, "separator ignored");
+        assert_eq!(menu_hit_kinds(&rows, &kinds, 20.0, 82.0), Some(3));
+    }
+
+    #[test]
+    fn menu_max_height_respects_anchor_edge_and_scale() {
+        let screen = RectI { left: 0, top: 0, right: 1920, bottom: 1080 };
+        let bottom = RectI { left: 900, top: 1032, right: 948, bottom: 1080 };
+        assert_eq!(menu_max_height(bottom, screen, 1.0, Side::Bottom), 1016.0);
+        assert_eq!(menu_max_height(bottom, screen, 1.5, Side::Bottom), 672.0);
+        let top = RectI { left: 900, top: 0, right: 948, bottom: 48 };
+        assert_eq!(menu_max_height(top, screen, 1.0, Side::Top), 1016.0);
+    }
+
+    #[test]
+    fn fit_jump_sections_drops_longest_non_tasks_first_and_tasks_last() {
+        let sections = [(5, false, true), (5, false, true), (2, true, true)];
+        // Full height: 12 + 3*32 + 3*(26+9) + 12*32 = 12 + 96 + 105 + 384 = 597
+        assert_eq!(fit_jump_sections(&sections, 3, 600.0), vec![5, 5, 2], "fits");
+        assert_eq!(fit_jump_sections(&sections, 3, 505.0), vec![4, 3, 2], "lower longest non-tasks trimmed first");
+        // With 1 section (Tasks=2) + 3 fixed: 12 + 96 + 35 + 64 = 207
+        assert_eq!(fit_jump_sections(&sections, 3, 210.0), vec![0, 0, 2], "tasks kept until last");
+        assert_eq!(fit_jump_sections(&sections, 3, 180.0), vec![0, 0, 1], "tasks trimmed if still too tall");
+        assert_eq!(fit_jump_sections(&sections, 3, 100.0), vec![0, 0, 0], "all trimmed on tiny space");
+
+        // Headerless section omits MENU_HEADER_H (26): 12 + 3*32 + (9 + 2*32) = 181
+        let headerless = [(2, false, false)];
+        assert_eq!(fit_jump_sections(&headerless, 3, 181.0), vec![2], "headerless height skips header row");
+        assert_eq!(fit_jump_sections(&headerless, 3, 180.0), vec![1]);
+    }
+
+    #[test]
+    fn the_overflow_is_a_grid_of_five_columns() {
+        let c = overflow_cells(7);
+        assert_eq!(c.len(), 7);
+        assert_eq!(c[0], RectF { x: 6.0, y: 6.0, w: 36.0, h: 36.0 });
+        assert_eq!(c[5], RectF { x: 6.0, y: 42.0, w: 36.0, h: 36.0 });
+        assert_eq!(c[6], RectF { x: 42.0, y: 42.0, w: 36.0, h: 36.0 });
+        assert_eq!(overflow_size(7), (192.0, 84.0));
+        assert_eq!(overflow_size(3), (120.0, 48.0));
+        assert_eq!(menu_hit(&c, 50.0, 50.0), Some(6));
+    }
+
+    #[test]
+    fn a_flyout_springs_out_of_the_button_that_opened_it() {
+        let r = |left, top, right, bottom| RectI { left, top, right, bottom };
+        // Left dock: the popup is to the right of the button, so it grows
+        // from its left side, level with the button.
+        assert_eq!(pop_origin(r(100, 300, 320, 420), r(0, 380, 60, 425)), (0.0, 102.5));
+        // Bottom dock: the popup is above, so it grows from its bottom edge.
+        assert_eq!(pop_origin(r(400, 880, 620, 1000), r(500, 1020, 545, 1080)), (122.5, 120.0));
+    }
+
+    #[test]
+    fn window_rows_stack_and_tell_open_from_close() {
+        let rows = row_rects(3, 280.0);
+        assert_eq!(rows.len(), 3);
+        assert_eq!(rows[1], RectF { x: 6.0, y: 42.0, w: 268.0, h: 36.0 });
+        assert_eq!(list_height(3), 120.0);
+        assert_eq!(row_hit(&rows, 20.0, 50.0), Some(RowHit::Open(1)));
+        assert_eq!(row_hit(&rows, 260.0, 10.0), Some(RowHit::Close(0)));
+        assert_eq!(row_hit(&rows, 2.0, 2.0), None);
+        assert_eq!(row_hit(&rows, 20.0, 119.0), None);
+        assert_eq!(hit_rect(&rows, RowHit::Close(0)), Some(RectF { x: 242.0, y: 6.0, w: 32.0, h: 36.0 }));
+    }
+}

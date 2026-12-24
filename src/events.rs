@@ -1,1 +1,144 @@
-Ly8hIENyb3NzLXRocmVhZCBldmVudHMgZGVsaXZlcmVkIHRvIHRoZSBVSSB0aHJlYWQuDQovLyENCi8vISBCYWNrZ3JvdW5kIHRocmVhZHMgYW5kIFdpblJUIGNhbGxiYWNrcyBjYWxsIGBFdmVudFNlbmRlcjo6c2VuZGAuIFRoZSBldmVudA0KLy8hIGdvZXMgaW50byBhIGNoYW5uZWwgYW5kIHRoZSBvdmVybGF5IHdpbmRvdyBnZXRzIGBXTV9BUFBfRVZFTlRgLCBzbyB0aGUgVUkNCi8vISB0aHJlYWQgZHJhaW5zIHRoZSBjaGFubmVsIGluc2lkZSBpdHMgbm9ybWFsIG1lc3NhZ2UgbG9vcCAobm8gcG9sbGluZykuDQoNCnVzZSBzdGQ6OnN5bmM6Om1wc2M6OntSZWNlaXZlciwgU2VuZGVyLCBjaGFubmVsfTsNCg0KdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7SFdORCwgTFBBUkFNLCBXUEFSQU19Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6e1Bvc3RNZXNzYWdlVywgV01fQVBQfTsNCg0KLy8vIFBvc3RlZCB0byB0aGUgb3ZlcmxheSB3aW5kb3cgd2hlbiBldmVudHMgYXJlIHdhaXRpbmcgaW4gdGhlIGNoYW5uZWwuDQpwdWIgY29uc3QgV01fQVBQX0VWRU5UOiB1MzIgPSBXTV9BUFAgKyAxOw0KLy8vIFBvc3RlZCBieSBhIHNlY29uZCBpbnN0YW5jZSB0byBhc2sgdGhlIHJ1bm5pbmcgb25lIHRvIHNob3cgaXRzZWxmLg0KcHViIGNvbnN0IFdNX0FQUF9TSE9XOiB1MzIgPSBXTV9BUFAgKyAyOw0KLy8vIFRyYXkgaWNvbiBjYWxsYmFjayBtZXNzYWdlLg0KcHViIGNvbnN0IFdNX0FQUF9UUkFZOiB1MzIgPSBXTV9BUFAgKyAzOw0KLy8vIFBvc3RlZCB3aGVuIGEgY29tcG9zaXRvciBzaHJpbmsgYW5pbWF0aW9uIGZpbmlzaGVzLg0KcHViIGNvbnN0IFdNX0FQUF9BTklNX0RPTkU6IHUzMiA9IFdNX0FQUCArIDQ7DQovLy8gUG9zdGVkIGJ5IHRoZSBXaW5FdmVudCBob29rIHdoZW4gdGhlIGZvcmVncm91bmQgd2luZG93IGNoYW5nZXMgb3IgbW92ZXMuDQpwdWIgY29uc3QgV01fQVBQX0ZPUkVHUk9VTkQ6IHUzMiA9IFdNX0FQUCArIDU7DQovLy8gQSB3aW5kb3cgd2FzIGNsb2FrZWQgb3IgdW5jbG9ha2VkIChpdHMgaGFuZGxlIGluIHdQYXJhbSksIGZvciB0aGUgdGFza2Jhci4NCnB1YiBjb25zdCBXTV9BUFBfVEFTS1M6IHUzMiA9IFdNX0FQUCArIDc7DQoNCi8vLyBXaW4gYW5kIGEgZGlnaXQgKGFwcCBudW1iZXIgZnJvbSAwIGluIHdQYXJhbTsgMSBpbiBsUGFyYW06IGEgbmV3IHdpbmRvdykuDQpwdWIgY29uc3QgV01fQVBQX05VTUJFUjogdTMyID0gV01fQVBQICsgODsNCg0KLy8vIEZvciB0aGUgZmlsZSBwcmV2aWV3OiBhIGBwcmV2aWV3OjpTaWduYWxgIGluIHdQYXJhbS4NCnB1YiBjb25zdCBXTV9BUFBfUFJFVklFVzogdTMyID0gV01fQVBQICsgOTsNCg0KLy8vIEZyb20gdGhlIHNjcmVlbnNob3QgcGlja2VyOiBhIGB0b29sczo6cGlja2VyOjpTaWduYWxgIGluIHdQYXJhbS4NCnB1YiBjb25zdCBXTV9BUFBfUElDS0VSOiB1MzIgPSBXTV9BUFAgKyAxMDsNCg0KLy8vIEVuZCB0aGUgYXBwIChvbmNlIG5vdGhpbmcgb2YgaXQgaXMgcnVubmluZyBhbnkgbW9yZSkuDQpwdWIgY29uc3QgV01fQVBQX1FVSVQ6IHUzMiA9IFdNX0FQUCArIDExOw0KLy8vIFdpbmRvd3MnIG5ld3MgZm9yIGEgZG9jayByZWdpc3RlcmVkIGFzIGFuIGFwcCBiYXIuDQpwdWIgY29uc3QgV01fQVBQX0FQUEJBUjogdTMyID0gV01fQVBQICsgMTI7DQovLy8gV2luZG93cycgb3duIHRhc2tiYXIgcGlucyBjaGFuZ2VkICgjMzApLg0KcHViIGNvbnN0IFdNX0FQUF9QSU5TOiB1MzIgPSBXTV9BUFAgKyAxMzsNCi8vLyBUaGUgbmV0d29yayBjb25uZWN0aW9uIGNoYW5nZWQsIGZvciB0aGUgZG9jaydzIG5ldHdvcmsgYnV0dG9uLg0KcHViIGNvbnN0IFdNX0FQUF9ORVQ6IHUzMiA9IFdNX0FQUCArIDE0Ow0KDQojW2Rlcml2ZShEZWJ1ZyldDQpwdWIgZW51bSBBcHBFdmVudCB7DQogICAgQ29uZmlnQ2hhbmdlZCwNCiAgICAvLy8gQSBiYXIgYWxvbmcgYSBzY3JlZW4gZWRnZSB0b29rLCBtb3ZlZCBvciBnYXZlIGJhY2sgaXRzIHNwYWNlLg0KICAgIFdvcmtBcmVhLA0KICAgIFNob3dSZXF1ZXN0ZWQsDQogICAgLy8vIGNvbmZpZy50b21sIGZhaWxlZCB0byBwYXJzZTsgdGhlIGxhc3QgZ29vZCBjb25maWcgc3RheXMgYWN0aXZlLg0KICAgIENvbmZpZ0Vycm9yKGNyYXRlOjpjb25maWc6OkNvbmZpZ0Vycm9yKSwNCiAgICAvLy8gTWFzdGVyIHZvbHVtZSBjaGFuZ2VkICgwLi49MSkuDQogICAgVm9sdW1lIHsgbGV2ZWw6IGYzMiwgbXV0ZWQ6IGJvb2wgfSwNCiAgICBNaWNNdXRlZChib29sKSwNCiAgICBDYXBzTG9jayhib29sKSwNCiAgICBCcmlnaHRuZXNzKHU4KSwNCiAgICBCbHVldG9vdGhDb25uZWN0ZWQgeyBuYW1lOiBTdHJpbmcsIGJhdHRlcnk6IE9wdGlvbjx1OD4gfSwNCiAgICAvLy8gQSBCbHVldG9vdGggZGV2aWNlIHRoYXQgd2FzIGNvbm5lY3RlZCB3ZW50IGF3YXkgKCM3NCkuDQogICAgQmx1ZXRvb3RoRGlzY29ubmVjdGVkIHsgbmFtZTogU3RyaW5nIH0sDQogICAgLy8vIFRoZSBXaS1GaSBuZXR3b3JrIGBuYW1lYCB3YXMgam9pbmVkLCBvciBsZWZ0ICgjNzQpLg0KICAgIFdpZmlDaGFuZ2VkIHsgbmFtZTogU3RyaW5nLCBjb25uZWN0ZWQ6IGJvb2wgfSwNCiAgICAvLy8gVGhlIGRlZmF1bHQgYXVkaW8gZGV2aWNlIGNoYW5nZWQ7IHJlLWJpbmQgdm9sdW1lIHdhdGNoZXJzLg0KICAgIEF1ZGlvRGV2aWNlQ2hhbmdlZCwNCiAgICAvLy8gVGhlIG1lZGlhIHNlc3Npb24gdG8gc2hvdyBjaGFuZ2VkIChOb25lOiBub3RoaW5nIGlzIHBsYXlpbmcgYW55d2hlcmUpLg0KICAgIE1lZGlhKE9wdGlvbjxjcmF0ZTo6bXVzaWM6Ok1lZGlhU25hcHNob3Q+KSwNCiAgICAvLy8gTHlyaWNzIGZvciAodGl0bGUsIGFydGlzdCk7IGVtcHR5IHdoZW4gbm9uZSB3ZXJlIGZvdW5kLg0KICAgIEx5cmljcyB7IGtleTogKFN0cmluZywgU3RyaW5nKSwgbGluZXM6IFZlYzxjcmF0ZTo6bXVzaWM6Omx5cmljczo6THlyaWNMaW5lPiB9LA0KICAgIC8vLyBUaGUgd2VhdGhlciBhdCBgcGxhY2VgIChhcyB0aGUgdXNlciB0eXBlZCBpdCksIG9yIHdoeSB0aGVyZSBpcyBub25lLg0KICAgIFdlYXRoZXIgeyBwbGFjZTogU3RyaW5nLCBhbnN3ZXI6IFJlc3VsdDxjcmF0ZTo6d2lkZ2V0czo6d2VhdGhlcjo6UmVwb3J0LCBjcmF0ZTo6d2lkZ2V0czo6d2VhdGhlcjo6VHJvdWJsZT4gfSwNCiAgICAvLy8gVGhlIHdhaXQgZm9yIHRoaXMgcnVuIG9mIHRoZSB0aW1lciBpcyBvdmVyLg0KICAgIFRpbWVyRW5kZWQodTY0KSwNCiAgICAvLy8gQSByZW1pbmRlcidzIHRpbWUgaGFzIGNvbWUuDQogICAgUmVtaW5kZXJEdWUsDQogICAgLy8vIFRoZSBmb2xsb3dlZCBjYWxlbmRhcnMgd2VyZSBmZXRjaGVkIGFnYWluLg0KICAgIENhbGVuZGFyc0NoYW5nZWQsDQogICAgLy8vIEEgY2FsZW5kYXIgZXZlbnQgc3RhcnRzIHNvb24gKGxvY2FsIG1pbnV0ZXMpLg0KICAgIEV2ZW50U29vbiB7IHdoYXQ6IFN0cmluZywgYXQ6IGk2NCB9LA0KICAgIFdhbGxwYXBlcihjcmF0ZTo6d2FsbHBhcGVyOjpOZXdzKSwNCiAgICAvLy8gVGhlIGNvbG91cnMgdGFrZW4gZnJvbSB0aGUgZGVza3RvcCdzIHBpY3R1cmUgYXJlIG90aGVycyBub3cuDQogICAgV2FsbHBhcGVyQ29sb3VycywNCiAgICAvLy8gVGltZSB0byBzZWUgd2hldGhlciB0aGVyZSBpcyBhIG5ldyBwaWN0dXJlIG9mIHRoZSBkYXkuDQogICAgRGFpbHlXYWxscGFwZXIsDQogICAgLy8vIEEgdGFzayBtYW5hZ2VyIHNhbXBsZSAob25seSB3aGlsZSB0aGUgdGFzayBtYW5hZ2VyIHBhbmVsIGlzIG9wZW4pLg0KICAgIFRhc2tTYW1wbGUoY3JhdGU6OnRhc2ttZ3I6OnNhbXBsZXI6OlN5c3RlbVNhbXBsZSksDQogICAgLy8vIFRoZSBXaW5kb3dzIGNsaXBib2FyZCBjaGFuZ2VkIChyZWFkIGl0IG9uIHRoZSBVSSB0aHJlYWQpLg0KICAgIENsaXBib2FyZENoYW5nZWQsDQogICAgLy8vIEV2ZXJ5IG5vdGlmaWNhdGlvbiBXaW5kb3dzIGN1cnJlbnRseSBob2xkcy4NCiAgICBOb3RpZmljYXRpb25zKFZlYzxjcmF0ZTo6bm90aWZpY2F0aW9uczo6c3RvcmU6Ok5vdGlmSXRlbT4pLA0KICAgIC8vLyBXaGV0aGVyIFdpbmRvd3MgYWxsb3dlZCByZWFkaW5nIG5vdGlmaWNhdGlvbnMuDQogICAgTm90aWZpY2F0aW9uQWNjZXNzKGJvb2wpLA0KICAgIC8vLyBBbiBhcHAncyBwaWN0dXJlLCByZWFkIGZvciBpdHMgbm90aWZpY2F0aW9ucy4NCiAgICBBcHBJY29uIHsgYXVtaWQ6IFN0cmluZywgc2l6ZTogKHUzMiwgdTMyKSwgcGl4ZWxzOiBWZWM8dTg+IH0sDQogICAgLy8vIFF1aWNrIENvbnRyb2xzIHN0YXRlIChvbmx5IHdoaWxlIHRoYXQgdGFiIGlzIG9wZW4pLg0KICAgIENvbnRyb2xzKGNyYXRlOjpjb250cm9sczo6c2VydmljZTo6Q29udHJvbHNTdGF0ZSksDQogICAgLy8vIEEgY29tbWFuZCBwaWNrZWQgZnJvbSB0aGUgZG9jaydzIG93biBtZW51IChhcyBmcm9tIHRoZSB0cmF5IGljb24ncykuDQogICAgUnVuKGNyYXRlOjp3aW5kb3c6OnRyYXk6OlRyYXlDb21tYW5kKSwNCiAgICAvLy8gVGhlIGRvY2sncyBiYXR0ZXJ5IHdhcyBjbGlja2VkOiBvcGVuIHRoZSBub3RjaCdzIFF1aWNrIENvbnRyb2xzLg0KICAgIE9wZW5Db250cm9scywNCiAgICAvLy8gRm91bmQgYnkgdGhlIFNlYXJjaCB0YWIncyBiYWNrZ3JvdW5kIHRocmVhZHMuDQogICAgU2VhcmNoKGNyYXRlOjpzZWFyY2g6Ok5ld3MpLA0KICAgIC8vLyBBIGZpbGUgd2FzIGxvYWRlZCBmb3IgdGhlIHByZXZpZXcuDQogICAgUHJldmlldyhjcmF0ZTo6cHJldmlldzo6TmV3cyksDQogICAgLy8vIEZvciB0aGUgVG9vbHMgdGFiLg0KICAgIFRvb2woY3JhdGU6OnRvb2xzOjpOZXdzKSwNCiAgICBTaGVsZihjcmF0ZTo6c2hlbGY6Ok5ld3MpLA0KICAgIC8vLyBUYWtlIGEgc2NyZWVuc2hvdCBvbmNlIHRoZSBpc2xhbmQgaXMgb3V0IG9mIHRoZSB3YXk6IG9mIHRoZSB3aG9sZQ0KICAgIC8vLyBzY3JlZW4sIG9yIG9mIHdoYXQgaXMgcGlja2VkLg0KICAgIFNjcmVlbnNob3QgeyB3aG9sZTogYm9vbCB9LA0KICAgIC8vLyBUaGUgb3BlbiB0YWIgaXMgZG9uZSAoc29tZXRoaW5nIHdhcyBvcGVuZWQgZnJvbSBpdCkuDQogICAgQ2xvc2VJc2xhbmQsDQogICAgLy8vIFdoYXQgbG9va2luZyBmb3IgYW4gdXBkYXRlIGhhcyBmb3VuZC4NCiAgICBVcGRhdGUoY3JhdGU6OnVwZGF0ZTo6U3RhdHVzKSwNCiAgICAvLy8gTm90aWZpY2F0aW9ucyB3ZXJlIHNldCB1cCBmcm9tIHRoZWlyIHRhYiwgb3Igbm90Lg0KICAgIElkZW50aXR5KGNyYXRlOjpzZXR1cDo6aWRlbnRpdHk6Ok91dGNvbWUpLA0KICAgIC8vLyBBbiBhcHAgYWRkZWQsIGNoYW5nZWQgb3IgcmVtb3ZlZCBhIHRyYXkgaWNvbi4NCiAgICBUcmF5Q2hhbmdlZCwNCn0NCg0KLy8vIENsb25lYWJsZSwgdGhyZWFkLXNhZmUgaGFuZGxlIGZvciBzZW5kaW5nIGV2ZW50cyB0byB0aGUgVUkgdGhyZWFkLg0KI1tkZXJpdmUoQ2xvbmUpXQ0KcHViIHN0cnVjdCBFdmVudFNlbmRlciB7DQogICAgdHg6IFNlbmRlcjxBcHBFdmVudD4sDQogICAgLy8vIFJhdyBIV05EIHZhbHVlOyBIV05EIGl0c2VsZiBpc24ndCBgU2VuZGAuDQogICAgaHduZDogaXNpemUsDQp9DQoNCmltcGwgRXZlbnRTZW5kZXIgew0KICAgIHB1YiBmbiBuZXcoaHduZDogSFdORCkgLT4gKEV2ZW50U2VuZGVyLCBSZWNlaXZlcjxBcHBFdmVudD4pIHsNCiAgICAgICAgbGV0ICh0eCwgcngpID0gY2hhbm5lbCgpOw0KICAgICAgICAoRXZlbnRTZW5kZXIgeyB0eCwgaHduZDogaHduZC4wIGFzIGlzaXplIH0sIHJ4KQ0KICAgIH0NCg0KICAgIHB1YiBmbiBod25kKCZzZWxmKSAtPiBIV05EIHsNCiAgICAgICAgSFdORChzZWxmLmh3bmQgYXMgKm11dCBfKQ0KICAgIH0NCg0KICAgIHB1YiBmbiBzZW5kKCZzZWxmLCBlOiBBcHBFdmVudCkgew0KICAgICAgICBpZiBzZWxmLnR4LnNlbmQoZSkuaXNfb2soKSB7DQogICAgICAgICAgICAvLyBJZiBwb3N0aW5nIGZhaWxzIHRoZSB3aW5kb3cgaXMgZ29uZSBhbmQgdGhlIGFwcCBpcyBzaHV0dGluZyBkb3duLg0KICAgICAgICAgICAgdW5zYWZlIHsNCiAgICAgICAgICAgICAgICBsZXQgXyA9IFBvc3RNZXNzYWdlVyhTb21lKHNlbGYuaHduZCgpKSwgV01fQVBQX0VWRU5ULCBXUEFSQU0oMCksIExQQVJBTSgwKSk7DQogICAgICAgICAgICB9DQogICAgICAgIH0NCiAgICB9DQp9DQo=
+//! Cross-thread events delivered to the UI thread.
+//!
+//! Background threads and WinRT callbacks call `EventSender::send`. The event
+//! goes into a channel and the overlay window gets `WM_APP_EVENT`, so the UI
+//! thread drains the channel inside its normal message loop (no polling).
+
+use std::sync::mpsc::{Receiver, Sender, channel};
+
+use windows::Win32::Foundation::{HWND, LPARAM, WPARAM};
+use windows::Win32::UI::WindowsAndMessaging::{PostMessageW, WM_APP};
+
+/// Posted to the overlay window when events are waiting in the channel.
+pub const WM_APP_EVENT: u32 = WM_APP + 1;
+/// Posted by a second instance to ask the running one to show itself.
+pub const WM_APP_SHOW: u32 = WM_APP + 2;
+/// Tray icon callback message.
+pub const WM_APP_TRAY: u32 = WM_APP + 3;
+/// Posted when a compositor shrink animation finishes.
+pub const WM_APP_ANIM_DONE: u32 = WM_APP + 4;
+/// Posted by the WinEvent hook when the foreground window changes or moves.
+pub const WM_APP_FOREGROUND: u32 = WM_APP + 5;
+/// A window was cloaked or uncloaked (its handle in wParam), for the taskbar.
+pub const WM_APP_TASKS: u32 = WM_APP + 7;
+
+/// Win and a digit (app number from 0 in wParam; 1 in lParam: a new window).
+pub const WM_APP_NUMBER: u32 = WM_APP + 8;
+
+/// For the file preview: a `preview::Signal` in wParam.
+pub const WM_APP_PREVIEW: u32 = WM_APP + 9;
+
+/// From the screenshot picker: a `tools::picker::Signal` in wParam.
+pub const WM_APP_PICKER: u32 = WM_APP + 10;
+
+/// End the app (once nothing of it is running any more).
+pub const WM_APP_QUIT: u32 = WM_APP + 11;
+/// Windows' news for a dock registered as an app bar.
+pub const WM_APP_APPBAR: u32 = WM_APP + 12;
+/// Windows' own taskbar pins changed (#30).
+pub const WM_APP_PINS: u32 = WM_APP + 13;
+/// The network connection changed, for the dock's network button.
+pub const WM_APP_NET: u32 = WM_APP + 14;
+
+#[derive(Debug)]
+pub enum AppEvent {
+    ConfigChanged,
+    /// A bar along a screen edge took, moved or gave back its space.
+    WorkArea,
+    ShowRequested,
+    /// config.toml failed to parse; the last good config stays active.
+    ConfigError(crate::config::ConfigError),
+    /// Master volume changed (0..=1).
+    Volume { level: f32, muted: bool },
+    MicMuted(bool),
+    CapsLock(bool),
+    Brightness(u8),
+    BluetoothConnected { name: String, battery: Option<u8> },
+    /// A Bluetooth device that was connected went away (#74).
+    BluetoothDisconnected { name: String },
+    /// The Wi-Fi network `name` was joined, or left (#74).
+    WifiChanged { name: String, connected: bool },
+    /// The default audio device changed; re-bind volume watchers.
+    AudioDeviceChanged,
+    /// The media session to show changed (None: nothing is playing anywhere).
+    Media(Option<crate::music::MediaSnapshot>),
+    /// Lyrics for (title, artist); empty when none were found.
+    Lyrics { key: (String, String), lines: Vec<crate::music::lyrics::LyricLine> },
+    /// The weather at `place` (as the user typed it), or why there is none.
+    Weather { place: String, answer: Result<crate::widgets::weather::Report, crate::widgets::weather::Trouble> },
+    /// The wait for this run of the timer is over.
+    TimerEnded(u64),
+    /// A reminder's time has come.
+    ReminderDue,
+    /// The followed calendars were fetched again.
+    CalendarsChanged,
+    /// A calendar event starts soon (local minutes).
+    EventSoon { what: String, at: i64 },
+    Wallpaper(crate::wallpaper::News),
+    /// The colours taken from the desktop's picture are others now.
+    WallpaperColours,
+    /// Time to see whether there is a new picture of the day.
+    DailyWallpaper,
+    /// A task manager sample (only while the task manager panel is open).
+    TaskSample(crate::taskmgr::sampler::SystemSample),
+    /// The Windows clipboard changed (read it on the UI thread).
+    ClipboardChanged,
+    /// Every notification Windows currently holds.
+    Notifications(Vec<crate::notifications::store::NotifItem>),
+    /// Whether Windows allowed reading notifications.
+    NotificationAccess(bool),
+    /// An app's picture, read for its notifications.
+    AppIcon { aumid: String, size: (u32, u32), pixels: Vec<u8> },
+    /// Quick Controls state (only while that tab is open).
+    Controls(crate::controls::service::ControlsState),
+    /// A command picked from the dock's own menu (as from the tray icon's).
+    Run(crate::window::tray::TrayCommand),
+    /// The dock's battery was clicked: open the notch's Quick Controls.
+    OpenControls,
+    /// Found by the Search tab's background threads.
+    Search(crate::search::News),
+    /// A file was loaded for the preview.
+    Preview(crate::preview::News),
+    /// For the Tools tab.
+    Tool(crate::tools::News),
+    Shelf(crate::shelf::News),
+    /// Take a screenshot once the island is out of the way: of the whole
+    /// screen, or of what is picked.
+    Screenshot { whole: bool },
+    /// The open tab is done (something was opened from it).
+    CloseIsland,
+    /// What looking for an update has found.
+    Update(crate::update::Status),
+    /// Notifications were set up from their tab, or not.
+    Identity(crate::setup::identity::Outcome),
+    /// An app added, changed or removed a tray icon.
+    TrayChanged,
+}
+
+/// Cloneable, thread-safe handle for sending events to the UI thread.
+#[derive(Clone)]
+pub struct EventSender {
+    tx: Sender<AppEvent>,
+    /// Raw HWND value; HWND itself isn't `Send`.
+    hwnd: isize,
+}
+
+impl EventSender {
+    pub fn new(hwnd: HWND) -> (EventSender, Receiver<AppEvent>) {
+        let (tx, rx) = channel();
+        (EventSender { tx, hwnd: hwnd.0 as isize }, rx)
+    }
+
+    pub fn hwnd(&self) -> HWND {
+        HWND(self.hwnd as *mut _)
+    }
+
+    pub fn send(&self, e: AppEvent) {
+        if self.tx.send(e).is_ok() {
+            // If posting fails the window is gone and the app is shutting down.
+            unsafe {
+                let _ = PostMessageW(Some(self.hwnd()), WM_APP_EVENT, WPARAM(0), LPARAM(0));
+            }
+        }
+    }
+}

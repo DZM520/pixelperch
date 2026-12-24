@@ -1,1 +1,204 @@
-Ly8hIE5vdGlmaWNhdGlvbi1hcmVhICh0cmF5KSBpY29uIGFuZCBpdHMgcmlnaHQtY2xpY2sgbWVudS4KCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0hXTkQsIFBPSU5UfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkxpYnJhcnlMb2FkZXI6OntHZXRNb2R1bGVIYW5kbGVXLCBHZXRQcm9jQWRkcmVzcywgTE9BRF9MSUJSQVJZX1NFQVJDSF9TWVNURU0zMiwgTG9hZExpYnJhcnlFeFd9Owp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpTaGVsbDo6e05JRl9JQ09OLCBOSUZfTUVTU0FHRSwgTklGX1RJUCwgTklNX0FERCwgTklNX0RFTEVURSwgTk9USUZZSUNPTkRBVEFXLCBTaGVsbF9Ob3RpZnlJY29uV307CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OnsKICAgIEFwcGVuZE1lbnVXLCBDcmVhdGVQb3B1cE1lbnUsIERlc3Ryb3lNZW51LCBHZXRDdXJzb3JQb3MsIExvYWRJY29uVywgTUZfU0VQQVJBVE9SLCBNRl9TVFJJTkcsIFNldEZvcmVncm91bmRXaW5kb3csCiAgICBUUE1fQk9UVE9NQUxJR04sIFRQTV9OT05PVElGWSwgVFBNX1JFVFVSTkNNRCwgVFBNX1JJR0hUQlVUVE9OLCBUcmFja1BvcHVwTWVudSwKfTsKdXNlIHdpbmRvd3M6OmNvcmU6OntIU1RSSU5HLCBQQ1NUUiwgUENXU1RSLCB3fTsKCnVzZSBjcmF0ZTo6aTE4bjo6dHI7CnVzZSBjcmF0ZTo6ZXZlbnRzOjpXTV9BUFBfVFJBWTsKCiNbZGVyaXZlKENsb25lLCBDb3B5LCBQYXJ0aWFsRXEsIEVxLCBEZWJ1ZyldCnB1YiBlbnVtIFRyYXlDb21tYW5kIHsKICAgIE9wZW5TZXR0aW5ncywKICAgIFRvZ2dsZVBhdXNlLAogICAgUmVzdGFydCwKICAgIFF1aXQsCiAgICAvLy8gVHVybiBvdXIgdGFza2JhciBvZmYgYW5kIGdpdmUgV2luZG93cycgYmFjay4KICAgIFNob3dXaW5kb3dzVGFza2JhciwKICAgIC8vLyBQdXQgdGhlIGZldGNoZWQgdXBkYXRlIGluIHBsYWNlLgogICAgVXBkYXRlLAp9Cgpjb25zdCBJRF9TRVRUSU5HUzogdTMyID0gMTsKY29uc3QgSURfUEFVU0U6IHUzMiA9IDI7CmNvbnN0IElEX1JFU1RBUlQ6IHUzMiA9IDM7CmNvbnN0IElEX1FVSVQ6IHUzMiA9IDQ7CmNvbnN0IElEX1NIT1dfVEFTS0JBUjogdTMyID0gNTsKY29uc3QgSURfVVBEQVRFOiB1MzIgPSA2OwovLy8gQSBzZXBhcmF0b3IgbGluZSBpbiBgbWVudV9pdGVtc2AuCmNvbnN0IFNFUEFSQVRPUjogdTMyID0gMDsKCi8vLyBUaGUgbWVudSdzIGVudHJpZXMsIHRvcCB0byBib3R0b206IChjb21tYW5kIGlkLCBsYWJlbCk7IGlkIDAgaXMgYQovLy8gc2VwYXJhdG9yLiAiU2hvdyBXaW5kb3dzIHRhc2tiYXIiIGFwcGVhcnMgb25seSB3aGlsZSBvdXIgYmFyIHJlcGxhY2VzIGl0LAovLy8gIkluc3RhbGwgdXBkYXRlIiBvbmx5IHdoZW4gdGhlcmUgaXMgb25lLgpwdWIgZm4gbWVudV9pdGVtcyhwYXVzZWQ6IGJvb2wsIHRhc2tiYXI6IGJvb2wsIHVwZGF0ZTogYm9vbCkgLT4gVmVjPCh1MzIsICYnc3RhdGljIHN0cik+IHsKICAgIGxldCBtdXQgaXRlbXMgPSBpZiB1cGRhdGUgeyB2ZWMhWyhJRF9VUERBVEUsIHRyKCJJbnN0YWxsIHVwZGF0ZSIpKSwgKFNFUEFSQVRPUiwgIiIpXSB9IGVsc2UgeyBWZWM6Om5ldygpIH07CiAgICBpdGVtcy5leHRlbmQoWyhJRF9TRVRUSU5HUywgdHIoIlNldHRpbmdzIikpLCAoSURfUEFVU0UsIGlmIHBhdXNlZCB7IHRyKCJTaG93IG5vdGNoIikgfSBlbHNlIHsgdHIoIlBhdXNlIG5vdGNoIikgfSldKTsKICAgIGlmIHRhc2tiYXIgewogICAgICAgIGl0ZW1zLnB1c2goKElEX1NIT1dfVEFTS0JBUiwgdHIoIlNob3cgV2luZG93cyB0YXNrYmFyIikpKTsKICAgIH0KICAgIGl0ZW1zLmV4dGVuZChbKFNFUEFSQVRPUiwgIiIpLCAoSURfUkVTVEFSVCwgdHIoIlJlc3RhcnQiKSksIChJRF9RVUlULCB0cigiUXVpdCIpKV0pOwogICAgaXRlbXMKfQoKcHViIHN0cnVjdCBUcmF5IHsKICAgIGh3bmQ6IEhXTkQsCiAgICAvLy8gV2hldGhlciB0aGUgaWNvbiBpcyBhZGRlZCByaWdodCBub3cgKG9mZiBpbiBTZXR0aW5nczogaGlkZGVuKS4KICAgIHNob3duOiBib29sLAp9CgppbXBsIFRyYXkgewogICAgLy8vIEFkZHMgdGhlIGljb24gd2hlbiBgc2hvd2AuIENhbGwgYWdhaW4gYWZ0ZXIgRXhwbG9yZXIgcmVzdGFydHMKICAgIC8vLyAoYFRhc2tiYXJDcmVhdGVkYCkgdG8gcmUtYWRkIGl0LgogICAgcHViIGZuIGFkZChod25kOiBIV05ELCBzaG93OiBib29sKSAtPiBUcmF5IHsKICAgICAgICBsZXQgbXV0IHRyYXkgPSBUcmF5IHsgaHduZCwgc2hvd246IGZhbHNlIH07CiAgICAgICAgdHJheS5zZXRfdmlzaWJsZShzaG93KTsKICAgICAgICB0cmF5CiAgICB9CgogICAgLy8vIFNob3dzIG9yIGhpZGVzIHRoZSBpY29uICh0aGUgYGdlbmVyYWwuc2hvd190cmF5X2ljb25gIHNldHRpbmcpLgogICAgcHViIGZuIHNldF92aXNpYmxlKCZtdXQgc2VsZiwgc2hvdzogYm9vbCkgewogICAgICAgIGlmIHNob3cgPT0gc2VsZi5zaG93biB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgc2VsZi5zaG93biA9IHNob3c7CiAgICAgICAgaWYgc2hvdyB7CiAgICAgICAgICAgIHNlbGYuYWRkX2ljb24oKTsKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBzZWxmLnJlbW92ZV9pY29uKCk7CiAgICAgICAgfQogICAgfQoKICAgIC8vLyBSZS1hZGRzIHRoZSBpY29uIGFmdGVyIEV4cGxvcmVyIHJlc3RhcnRlZCAoaXQgZHJvcHMgdGhlbSBhbGwpOyBkb2VzCiAgICAvLy8gbm90aGluZyB3aGlsZSBpdCBpcyBoaWRkZW4uCiAgICBwdWIgZm4gcmVhZGQoJnNlbGYpIHsKICAgICAgICBpZiBzZWxmLnNob3duIHsKICAgICAgICAgICAgc2VsZi5hZGRfaWNvbigpOwogICAgICAgIH0KICAgIH0KCiAgICBmbiBhZGRfaWNvbigmc2VsZikgewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBtdXQgbmlkID0gc2VsZi5kYXRhKCk7CiAgICAgICAgICAgIG5pZC51RmxhZ3MgPSBOSUZfSUNPTiB8IE5JRl9NRVNTQUdFIHwgTklGX1RJUDsKICAgICAgICAgICAgbmlkLnVDYWxsYmFja01lc3NhZ2UgPSBXTV9BUFBfVFJBWTsKICAgICAgICAgICAgLy8gSWNvbiByZXNvdXJjZSAxIGZyb20gcmVzL2FwcC5yYy4KICAgICAgICAgICAgaWYgbGV0IE9rKGluc3QpID0gR2V0TW9kdWxlSGFuZGxlVyhOb25lKSB7CiAgICAgICAgICAgICAgICBuaWQuaEljb24gPSBMb2FkSWNvblcoU29tZShpbnN0LmludG8oKSksIFBDV1NUUigxIGFzIF8pKS51bndyYXBfb3JfZGVmYXVsdCgpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCB0aXA6IFZlYzx1MTY+ID0gIlBpeGVsUGVyY2giLmVuY29kZV91dGYxNigpLmNvbGxlY3QoKTsKICAgICAgICAgICAgbmlkLnN6VGlwWy4udGlwLmxlbigpXS5jb3B5X2Zyb21fc2xpY2UoJnRpcCk7CiAgICAgICAgICAgIGxldCBfID0gU2hlbGxfTm90aWZ5SWNvblcoTklNX0FERCwgJm5pZCk7CiAgICAgICAgfQogICAgfQoKICAgIGZuIHJlbW92ZV9pY29uKCZzZWxmKSB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBTaGVsbF9Ob3RpZnlJY29uVyhOSU1fREVMRVRFLCAmc2VsZi5kYXRhKCkpOwogICAgICAgIH0KICAgIH0KCiAgICBmbiBkYXRhKCZzZWxmKSAtPiBOT1RJRllJQ09OREFUQVcgewogICAgICAgIE5PVElGWUlDT05EQVRBVyB7IGNiU2l6ZTogc2l6ZV9vZjo6PE5PVElGWUlDT05EQVRBVz4oKSBhcyB1MzIsIGhXbmQ6IHNlbGYuaHduZCwgdUlEOiAxLCAuLkRlZmF1bHQ6OmRlZmF1bHQoKSB9CiAgICB9CgogICAgLy8vIFNob3dzIHRoZSBtZW51IGF0IHRoZSBjdXJzb3IgYW5kIHJldHVybnMgdGhlIGNob3NlbiBjb21tYW5kLgogICAgLy8vIGB0YXNrYmFyYDogb3VyIGJhciBpcyByZXBsYWNpbmcgV2luZG93cycgKG9mZmVycyB0byB1bmRvIHRoYXQpOwogICAgLy8vIGB1cGRhdGVgOiBvbmUgY2FuIGJlIGluc3RhbGxlZC4KICAgIHB1YiBmbiBzaG93X21lbnUoJnNlbGYsIHBhdXNlZDogYm9vbCwgdGFza2JhcjogYm9vbCwgdXBkYXRlOiBib29sLCBkYXJrOiBib29sKSAtPiBPcHRpb248VHJheUNvbW1hbmQ+IHsKICAgICAgICB0aGVtZV9tZW51cyhkYXJrKTsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgbWVudSA9IENyZWF0ZVBvcHVwTWVudSgpLm9rKCk/OwogICAgICAgICAgICBmb3IgKGlkLCBsYWJlbCkgaW4gbWVudV9pdGVtcyhwYXVzZWQsIHRhc2tiYXIsIHVwZGF0ZSkgewogICAgICAgICAgICAgICAgaWYgaWQgPT0gU0VQQVJBVE9SIHsKICAgICAgICAgICAgICAgICAgICBsZXQgXyA9IEFwcGVuZE1lbnVXKG1lbnUsIE1GX1NFUEFSQVRPUiwgMCwgTm9uZSk7CiAgICAgICAgICAgICAgICB9IGVsc2UgewogICAgICAgICAgICAgICAgICAgIGxldCBfID0gQXBwZW5kTWVudVcobWVudSwgTUZfU1RSSU5HLCBpZCBhcyB1c2l6ZSwgJkhTVFJJTkc6OmZyb20obGFiZWwpKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQoKICAgICAgICAgICAgbGV0IG11dCBwdCA9IFBPSU5UOjpkZWZhdWx0KCk7CiAgICAgICAgICAgIGxldCBfID0gR2V0Q3Vyc29yUG9zKCZtdXQgcHQpOwogICAgICAgICAgICAvLyBSZXF1aXJlZCBzbyB0aGUgbWVudSBjbG9zZXMgd2hlbiBjbGlja2luZyBlbHNld2hlcmUgKGRvY3VtZW50ZWQgcXVpcmspLgogICAgICAgICAgICBsZXQgXyA9IFNldEZvcmVncm91bmRXaW5kb3coc2VsZi5od25kKTsKICAgICAgICAgICAgbGV0IGNtZCA9IFRyYWNrUG9wdXBNZW51KAogICAgICAgICAgICAgICAgbWVudSwKICAgICAgICAgICAgICAgIFRQTV9SRVRVUk5DTUQgfCBUUE1fTk9OT1RJRlkgfCBUUE1fUklHSFRCVVRUT04gfCBUUE1fQk9UVE9NQUxJR04sCiAgICAgICAgICAgICAgICBwdC54LAogICAgICAgICAgICAgICAgcHQueSwKICAgICAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgICAgICBzZWxmLmh3bmQsCiAgICAgICAgICAgICAgICBOb25lLAogICAgICAgICAgICApOwogICAgICAgICAgICBsZXQgXyA9IERlc3Ryb3lNZW51KG1lbnUpOwogICAgICAgICAgICBtYXRjaCBjbWQuMCBhcyB1MzIgewogICAgICAgICAgICAgICAgSURfU0VUVElOR1MgPT4gU29tZShUcmF5Q29tbWFuZDo6T3BlblNldHRpbmdzKSwKICAgICAgICAgICAgICAgIElEX1BBVVNFID0+IFNvbWUoVHJheUNvbW1hbmQ6OlRvZ2dsZVBhdXNlKSwKICAgICAgICAgICAgICAgIElEX1JFU1RBUlQgPT4gU29tZShUcmF5Q29tbWFuZDo6UmVzdGFydCksCiAgICAgICAgICAgICAgICBJRF9RVUlUID0+IFNvbWUoVHJheUNvbW1hbmQ6OlF1aXQpLAogICAgICAgICAgICAgICAgSURfU0hPV19UQVNLQkFSID0+IFNvbWUoVHJheUNvbW1hbmQ6OlNob3dXaW5kb3dzVGFza2JhciksCiAgICAgICAgICAgICAgICBJRF9VUERBVEUgPT4gU29tZShUcmF5Q29tbWFuZDo6VXBkYXRlKSwKICAgICAgICAgICAgICAgIF8gPT4gTm9uZSwKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKaW1wbCBEcm9wIGZvciBUcmF5IHsKICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7CiAgICAgICAgc2VsZi5yZW1vdmVfaWNvbigpOwogICAgfQp9CgovLy8gV2hldGhlciBtZW51cyBzaG91bGQgYmUgZGFyayB0byBtYXRjaCBgdGhlbWVgICgjMjIpOiBpdHMgd29yZHMgYXJlIGxpZ2h0LgpwdWIgZm4gd2FudHNfZGFya19tZW51KHRoZW1lOiAmY3JhdGU6OmNvbmZpZzo6VGhlbWUpIC0+IGJvb2wgewogICAgbGV0IGNyYXRlOjpjb25maWc6OlJnYmEociwgZywgYiwgXykgPSB0aGVtZS50ZXh0OwogICAgLy8gUmVjLiA3MDkgbHVtYSwgMC4uPTI1NS4KICAgIDAuMjEyNiAqIHIgYXMgZjMyICsgMC43MTUyICogZyBhcyBmMzIgKyAwLjA3MjIgKiBiIGFzIGYzMiA+IDEyOC4wCn0KCi8vLyBNYWtlcyB0aGlzIHByb2dyYW0ncyBtZW51cyBkYXJrIG9yIGxpZ2h0LCBhcyBXaW5kb3dzJyBvd24gKEV4cGxvcmVyJ3MsCi8vLyBOb3RlcGFkJ3MpIGZvbGxvdyBpdHMgY29sb3VyIG1vZGUuIFdpbmRvd3Mgb2ZmZXJzIHRoaXMgb25seSBieSBudW1iZXIgaW4KLy8vIHV4dGhlbWUuZGxsIChzaW5jZSAyMDE4J3MgMTgwOSk7IHdoZXJlIHRob3NlIGFyZW4ndCB0aGVyZSwgbWVudXMgc3RheSBhcwovLy8gV2luZG93cyBkcmF3cyB0aGVtLgpmbiB0aGVtZV9tZW51cyhkYXJrOiBib29sKSB7CiAgICB0eXBlIFNldFByZWZlcnJlZEFwcE1vZGUgPSB1bnNhZmUgZXh0ZXJuICJzeXN0ZW0iIGZuKGkzMikgLT4gaTMyOwogICAgdHlwZSBGbHVzaE1lbnVUaGVtZXMgPSB1bnNhZmUgZXh0ZXJuICJzeXN0ZW0iIGZuKCk7CiAgICBjb25zdCBGT1JDRV9EQVJLOiBpMzIgPSAyOwogICAgY29uc3QgRk9SQ0VfTElHSFQ6IGkzMiA9IDM7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBPayh1eCkgPSBMb2FkTGlicmFyeUV4Vyh3ISgidXh0aGVtZS5kbGwiKSwgTm9uZSwgTE9BRF9MSUJSQVJZX1NFQVJDSF9TWVNURU0zMikgZWxzZSB7IHJldHVybiB9OwogICAgICAgIGxldCAoU29tZShzZXQpLCBTb21lKGZsdXNoKSkgPSAoR2V0UHJvY0FkZHJlc3ModXgsIFBDU1RSKDEzNSBhcyAqY29uc3QgdTgpKSwgR2V0UHJvY0FkZHJlc3ModXgsIFBDU1RSKDEzNiBhcyAqY29uc3QgdTgpKSkgZWxzZSB7IHJldHVybiB9OwogICAgICAgIGxldCBzZXQ6IFNldFByZWZlcnJlZEFwcE1vZGUgPSBzdGQ6Om1lbTo6dHJhbnNtdXRlKHNldCk7CiAgICAgICAgbGV0IGZsdXNoOiBGbHVzaE1lbnVUaGVtZXMgPSBzdGQ6Om1lbTo6dHJhbnNtdXRlKGZsdXNoKTsKICAgICAgICBzZXQoaWYgZGFyayB7IEZPUkNFX0RBUksgfSBlbHNlIHsgRk9SQ0VfTElHSFQgfSk7CiAgICAgICAgZmx1c2goKTsKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX21lbnVfaXNfZGFya193aGVuX3RoZV90aGVtZV9oYXNfbGlnaHRfd29yZHMoKSB7CiAgICAgICAgdXNlIGNyYXRlOjpjb25maWc6OntSZ2JhLCBUaGVtZX07CiAgICAgICAgYXNzZXJ0ISh3YW50c19kYXJrX21lbnUoJlRoZW1lOjpkZWZhdWx0KCkpKTsKICAgICAgICBsZXQgbGlnaHQgPSBUaGVtZSB7IHRleHQ6IFJnYmEoMHgxMCwgMHgxMCwgMHgxMiwgMHhGRiksIC4uVGhlbWU6OmRlZmF1bHQoKSB9OwogICAgICAgIGFzc2VydCEoIXdhbnRzX2RhcmtfbWVudSgmbGlnaHQpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhcHBfbWVudV9vZmZlcnNfc2hvd193aW5kb3dzX3Rhc2tiYXJfb25seV93aXRoX3RoZV9iYXJfb24oKSB7CiAgICAgICAgYXNzZXJ0IShtZW51X2l0ZW1zKGZhbHNlLCB0cnVlLCBmYWxzZSkuaXRlcigpLmFueSh8KF8sIHMpfCAqcyA9PSAiU2hvdyBXaW5kb3dzIHRhc2tiYXIiKSk7CiAgICAgICAgYXNzZXJ0ISghbWVudV9pdGVtcyhmYWxzZSwgZmFsc2UsIGZhbHNlKS5pdGVyKCkuYW55KHwoXywgcyl8ICpzID09ICJTaG93IFdpbmRvd3MgdGFza2JhciIpKTsKICAgICAgICBhc3NlcnQhKG1lbnVfaXRlbXModHJ1ZSwgZmFsc2UsIGZhbHNlKS5pdGVyKCkuYW55KHwoXywgcyl8ICpzID09ICJTaG93IG5vdGNoIikpOwogICAgICAgIGxldCBoYXMgPSB8dXBkYXRlfCBtZW51X2l0ZW1zKGZhbHNlLCBmYWxzZSwgdXBkYXRlKS5pdGVyKCkuYW55KHwoXywgcyl8ICpzID09ICJJbnN0YWxsIHVwZGF0ZSIpOwogICAgICAgIGFzc2VydCEoaGFzKHRydWUpICYmICFoYXMoZmFsc2UpKTsKICAgIH0KfQo=
+//! Notification-area (tray) icon and its right-click menu.
+
+use windows::Win32::Foundation::{HWND, POINT};
+use windows::Win32::System::LibraryLoader::{GetModuleHandleW, GetProcAddress, LOAD_LIBRARY_SEARCH_SYSTEM32, LoadLibraryExW};
+use windows::Win32::UI::Shell::{NIF_ICON, NIF_MESSAGE, NIF_TIP, NIM_ADD, NIM_DELETE, NOTIFYICONDATAW, Shell_NotifyIconW};
+use windows::Win32::UI::WindowsAndMessaging::{
+    AppendMenuW, CreatePopupMenu, DestroyMenu, GetCursorPos, LoadIconW, MF_SEPARATOR, MF_STRING, SetForegroundWindow,
+    TPM_BOTTOMALIGN, TPM_NONOTIFY, TPM_RETURNCMD, TPM_RIGHTBUTTON, TrackPopupMenu,
+};
+use windows::core::{HSTRING, PCSTR, PCWSTR, w};
+
+use crate::i18n::tr;
+use crate::events::WM_APP_TRAY;
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum TrayCommand {
+    OpenSettings,
+    TogglePause,
+    Restart,
+    Quit,
+    /// Turn our taskbar off and give Windows' back.
+    ShowWindowsTaskbar,
+    /// Put the fetched update in place.
+    Update,
+}
+
+const ID_SETTINGS: u32 = 1;
+const ID_PAUSE: u32 = 2;
+const ID_RESTART: u32 = 3;
+const ID_QUIT: u32 = 4;
+const ID_SHOW_TASKBAR: u32 = 5;
+const ID_UPDATE: u32 = 6;
+/// A separator line in `menu_items`.
+const SEPARATOR: u32 = 0;
+
+/// The menu's entries, top to bottom: (command id, label); id 0 is a
+/// separator. "Show Windows taskbar" appears only while our bar replaces it,
+/// "Install update" only when there is one.
+pub fn menu_items(paused: bool, taskbar: bool, update: bool) -> Vec<(u32, &'static str)> {
+    let mut items = if update { vec![(ID_UPDATE, tr("Install update")), (SEPARATOR, "")] } else { Vec::new() };
+    items.extend([(ID_SETTINGS, tr("Settings")), (ID_PAUSE, if paused { tr("Show notch") } else { tr("Pause notch") })]);
+    if taskbar {
+        items.push((ID_SHOW_TASKBAR, tr("Show Windows taskbar")));
+    }
+    items.extend([(SEPARATOR, ""), (ID_RESTART, tr("Restart")), (ID_QUIT, tr("Quit"))]);
+    items
+}
+
+pub struct Tray {
+    hwnd: HWND,
+    /// Whether the icon is added right now (off in Settings: hidden).
+    shown: bool,
+}
+
+impl Tray {
+    /// Adds the icon when `show`. Call again after Explorer restarts
+    /// (`TaskbarCreated`) to re-add it.
+    pub fn add(hwnd: HWND, show: bool) -> Tray {
+        let mut tray = Tray { hwnd, shown: false };
+        tray.set_visible(show);
+        tray
+    }
+
+    /// Shows or hides the icon (the `general.show_tray_icon` setting).
+    pub fn set_visible(&mut self, show: bool) {
+        if show == self.shown {
+            return;
+        }
+        self.shown = show;
+        if show {
+            self.add_icon();
+        } else {
+            self.remove_icon();
+        }
+    }
+
+    /// Re-adds the icon after Explorer restarted (it drops them all); does
+    /// nothing while it is hidden.
+    pub fn readd(&self) {
+        if self.shown {
+            self.add_icon();
+        }
+    }
+
+    fn add_icon(&self) {
+        unsafe {
+            let mut nid = self.data();
+            nid.uFlags = NIF_ICON | NIF_MESSAGE | NIF_TIP;
+            nid.uCallbackMessage = WM_APP_TRAY;
+            // Icon resource 1 from res/app.rc.
+            if let Ok(inst) = GetModuleHandleW(None) {
+                nid.hIcon = LoadIconW(Some(inst.into()), PCWSTR(1 as _)).unwrap_or_default();
+            }
+            let tip: Vec<u16> = "PixelPerch".encode_utf16().collect();
+            nid.szTip[..tip.len()].copy_from_slice(&tip);
+            let _ = Shell_NotifyIconW(NIM_ADD, &nid);
+        }
+    }
+
+    fn remove_icon(&self) {
+        unsafe {
+            let _ = Shell_NotifyIconW(NIM_DELETE, &self.data());
+        }
+    }
+
+    fn data(&self) -> NOTIFYICONDATAW {
+        NOTIFYICONDATAW { cbSize: size_of::<NOTIFYICONDATAW>() as u32, hWnd: self.hwnd, uID: 1, ..Default::default() }
+    }
+
+    /// Shows the menu at the cursor and returns the chosen command.
+    /// `taskbar`: our bar is replacing Windows' (offers to undo that);
+    /// `update`: one can be installed.
+    pub fn show_menu(&self, paused: bool, taskbar: bool, update: bool, dark: bool) -> Option<TrayCommand> {
+        theme_menus(dark);
+        unsafe {
+            let menu = CreatePopupMenu().ok()?;
+            for (id, label) in menu_items(paused, taskbar, update) {
+                if id == SEPARATOR {
+                    let _ = AppendMenuW(menu, MF_SEPARATOR, 0, None);
+                } else {
+                    let _ = AppendMenuW(menu, MF_STRING, id as usize, &HSTRING::from(label));
+                }
+            }
+
+            let mut pt = POINT::default();
+            let _ = GetCursorPos(&mut pt);
+            // Required so the menu closes when clicking elsewhere (documented quirk).
+            let _ = SetForegroundWindow(self.hwnd);
+            let cmd = TrackPopupMenu(
+                menu,
+                TPM_RETURNCMD | TPM_NONOTIFY | TPM_RIGHTBUTTON | TPM_BOTTOMALIGN,
+                pt.x,
+                pt.y,
+                None,
+                self.hwnd,
+                None,
+            );
+            let _ = DestroyMenu(menu);
+            match cmd.0 as u32 {
+                ID_SETTINGS => Some(TrayCommand::OpenSettings),
+                ID_PAUSE => Some(TrayCommand::TogglePause),
+                ID_RESTART => Some(TrayCommand::Restart),
+                ID_QUIT => Some(TrayCommand::Quit),
+                ID_SHOW_TASKBAR => Some(TrayCommand::ShowWindowsTaskbar),
+                ID_UPDATE => Some(TrayCommand::Update),
+                _ => None,
+            }
+        }
+    }
+}
+
+impl Drop for Tray {
+    fn drop(&mut self) {
+        self.remove_icon();
+    }
+}
+
+/// Whether menus should be dark to match `theme` (#22): its words are light.
+pub fn wants_dark_menu(theme: &crate::config::Theme) -> bool {
+    let crate::config::Rgba(r, g, b, _) = theme.text;
+    // Rec. 709 luma, 0..=255.
+    0.2126 * r as f32 + 0.7152 * g as f32 + 0.0722 * b as f32 > 128.0
+}
+
+/// Makes this program's menus dark or light, as Windows' own (Explorer's,
+/// Notepad's) follow its colour mode. Windows offers this only by number in
+/// uxtheme.dll (since 2018's 1809); where those aren't there, menus stay as
+/// Windows draws them.
+fn theme_menus(dark: bool) {
+    type SetPreferredAppMode = unsafe extern "system" fn(i32) -> i32;
+    type FlushMenuThemes = unsafe extern "system" fn();
+    const FORCE_DARK: i32 = 2;
+    const FORCE_LIGHT: i32 = 3;
+    unsafe {
+        let Ok(ux) = LoadLibraryExW(w!("uxtheme.dll"), None, LOAD_LIBRARY_SEARCH_SYSTEM32) else { return };
+        let (Some(set), Some(flush)) = (GetProcAddress(ux, PCSTR(135 as *const u8)), GetProcAddress(ux, PCSTR(136 as *const u8))) else { return };
+        let set: SetPreferredAppMode = std::mem::transmute(set);
+        let flush: FlushMenuThemes = std::mem::transmute(flush);
+        set(if dark { FORCE_DARK } else { FORCE_LIGHT });
+        flush();
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_menu_is_dark_when_the_theme_has_light_words() {
+        use crate::config::{Rgba, Theme};
+        assert!(wants_dark_menu(&Theme::default()));
+        let light = Theme { text: Rgba(0x10, 0x10, 0x12, 0xFF), ..Theme::default() };
+        assert!(!wants_dark_menu(&light));
+    }
+
+    #[test]
+    fn app_menu_offers_show_windows_taskbar_only_with_the_bar_on() {
+        assert!(menu_items(false, true, false).iter().any(|(_, s)| *s == "Show Windows taskbar"));
+        assert!(!menu_items(false, false, false).iter().any(|(_, s)| *s == "Show Windows taskbar"));
+        assert!(menu_items(true, false, false).iter().any(|(_, s)| *s == "Show notch"));
+        let has = |update| menu_items(false, false, update).iter().any(|(_, s)| *s == "Install update");
+        assert!(has(true) && !has(false));
+    }
+}

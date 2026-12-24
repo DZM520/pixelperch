@@ -1,1 +1,475 @@
-Ly8hIFRoZSBGaWxlIHNoZWxmIHRhYjogd2hhdCBpcyBvbiBpdCwgYW5kIHdoZXJlIHRvIGRyb3Agd2hpbGUgZmlsZXMgYXJlCi8vISBkcmFnZ2VkIG92ZXIgdGhlIGlzbGFuZC4KCnVzZSBzdGQ6OmNvbGxlY3Rpb25zOjp7SGFzaE1hcCwgSGFzaFNldH07CnVzZSBzdGQ6OnBhdGg6OlBhdGhCdWY7CnVzZSBzdGQ6OnRpbWU6OkR1cmF0aW9uOwoKdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6RGlyZWN0MkQ6OklEMkQxQml0bWFwMTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06Ok9sZTo6e0RST1BFRkZFQ1RfQ09QWSwgRFJPUEVGRkVDVF9OT05FfTsKCnVzZSBzdXBlcjo6e0l0ZW0sIE5ld3MsIFNoZWxmLCBsb29rLCBzYW1lLCB3aXRoLCB3aXRob3V0X21vdmVkfTsKdXNlIGNyYXRlOjpjbGlwYm9hcmQ6OmRyYWdvdXQ6OntzZWxmLCBEcmFnUGF5bG9hZH07CnVzZSBjcmF0ZTo6Y29uZmlnOjp7UmdiYSwgZGF0YV9kaXJ9Owp1c2UgY3JhdGU6OmV2ZW50czo6e0FwcEV2ZW50LCBFdmVudFNlbmRlcn07CnVzZSBjcmF0ZTo6aTE4bjo6e3RyLCB0cmZ9Owp1c2UgY3JhdGU6OmxheW91dDo6UmVjdEY7CnVzZSBjcmF0ZTo6cGFuZWxzOjp7Q3R4LCBQYW5lbCwgUGFuZWxJZH07CnVzZSBjcmF0ZTo6cmVuZGVyOjppbWFnZTo6dXBsb2FkX3BiZ3JhOwp1c2UgY3JhdGU6OnNlYXJjaDo6c2hlbGw6OnNob3dfaW5fZm9sZGVyOwp1c2UgY3JhdGU6OnRvb2xzOjpwYW5lbDo6Zml0dGVkOwp1c2UgY3JhdGU6OnVpOjpoaXQ6OntBY3Rpb24sIEhpdFJlZ2lvbn07CnVzZSBjcmF0ZTo6dWk6OnBhaW50ZXI6OntBbGlnbiwgUGFpbnRlciwgVGV4dFN0eWxlfTsKdXNlIGNyYXRlOjp7a2VwdCwgbG9nLCB0b29sc307Cgpjb25zdCBIRUFEOiBmMzIgPSAyNi4wOwpjb25zdCBUSUxFX0g6IGYzMiA9IDgxLjA7Ci8vLyBUaWxlcyBhcmUgYXQgbGVhc3QgdGhpcyB3aWRlOyB0aGV5IHNoYXJlIHdoYXQgaXMgbGVmdC4KY29uc3QgVElMRV9NSU46IGYzMiA9IDgwLjA7CmNvbnN0IEdBUDogZjMyID0gNi4wOwpjb25zdCBQSUNUVVJFOiBmMzIgPSA0NC4wOwpjb25zdCBTV0lUQ0hfVzogZjMyID0gMTEyLjA7CmNvbnN0IFJBRElVUzogZjMyID0gMTQuMDsKLy8vIEhvdyBtdWNoIG9mIHRoZSB3aWR0aCB0aGUgc2hlbGYgaGFzIHdoaWxlIGZpbGVzIHRoYXQgY2FuIGJlIGNvbnZlcnRlZCBhcmUKLy8vIG92ZXIgdGhlIGlzbGFuZC4KY29uc3QgS0VFUF9QQVJUOiBmMzIgPSAwLjY7Ci8vLyBFeHBsb3JlciBtb3ZlcyBmaWxlcyBhZnRlciB0aGUgZHJvcC4KY29uc3QgTU9WRURfQUZURVI6IER1cmF0aW9uID0gRHVyYXRpb246OmZyb21fbWlsbGlzKDE1MDApOwoKY29uc3QgR0xZUEhfU0hFTEY6IGNoYXIgPSAnXHV7RTdCOH0nOwpjb25zdCBHTFlQSF9DT05WRVJUOiBjaGFyID0gJ1x1e0U5MEZ9JzsKY29uc3QgR0xZUEhfRklMRTogY2hhciA9ICdcdXtFN0MzfSc7CmNvbnN0IEdMWVBIX1JFTU9WRTogY2hhciA9ICdcdXtFNzExfSc7CmNvbnN0IEdMWVBIX0FMTDogY2hhciA9ICdcdXtFN0MyfSc7CgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBlbnVtIFNoZWxmQWN0aW9uIHsKICAgIC8vLyBTaG93IGl0IGluIGl0cyBmb2xkZXI7IGhlbGQgYW5kIG1vdmVkLCBpdCBpcyBkcmFnZ2VkIG91dC4KICAgIFNob3coU3RyaW5nKSwKICAgIERyYWcoU3RyaW5nKSwKICAgIFJlbW92ZShTdHJpbmcpLAogICAgLy8vIEhlbGQgYW5kIG1vdmVkLCBhbGwgb2YgdGhlbSBhcmUgZHJhZ2dlZCBvdXQuCiAgICBBbGwsCiAgICBEcmFnQWxsLAogICAgLy8vIE1vdmUgd2hhdCBpcyBkcmFnZ2VkIG91dCwgb3IgY29weSBpdC4KICAgIE1vdmVzKGJvb2wpLAogICAgQ2xlYXIsCn0KCiNbZGVyaXZlKERlZmF1bHQpXQpwdWIgc3RydWN0IFNoZWxmUGFuZWwgewogICAgaXRlbXM6IFZlYzxJdGVtPiwKICAgIG1vdmVzOiBib29sLAogICAgLy8vIFdoZXJlIHRoZXkgYXJlIGtlcHQsIG9uY2UgcmVhZC4KICAgIGZpbGU6IE9wdGlvbjxQYXRoQnVmPiwKICAgIHBpY3R1cmVzOiBIYXNoTWFwPFN0cmluZywgSUQyRDFCaXRtYXAxPiwKICAgIGdvbmU6IEhhc2hTZXQ8U3RyaW5nPiwKICAgIC8vLyBGaWxlcyBhcmUgb3ZlciB0aGUgaXNsYW5kIChhbmQgY2FuIGJlIGNvbnZlcnRlZCkuCiAgICBkcmFnZ2VkOiBPcHRpb248Ym9vbD4sCiAgICAvLy8gV2hlcmUgdGhlIHBvaW50ZXIgaXMsIGFuZCB0aGUgdGFiIGFzIGRyYXduIGxhc3QuCiAgICBhdDogKGYzMiwgZjMyKSwKICAgIGFyZWE6IFJlY3RGLAogICAgc2Nyb2xsOiBmMzIsCiAgICB0cm91YmxlOiBPcHRpb248JidzdGF0aWMgc3RyPiwKfQoKZm4gZmFpbnQoYzogUmdiYSwgYTogdTgpIC0+IFJnYmEgewogICAgUmdiYShjLjAsIGMuMSwgYy4yLCBhKQp9CgovLy8gV2hlcmUgdG8gZHJvcCB0byBrZWVwIGZpbGVzLCBhbmQgdG8gY29udmVydCB0aGVtLgpmbiB6b25lcyhhcmVhOiBSZWN0RiwgY29udmVydDogYm9vbCkgLT4gKFJlY3RGLCBPcHRpb248UmVjdEY+KSB7CiAgICBpZiAhY29udmVydCB7CiAgICAgICAgcmV0dXJuIChhcmVhLCBOb25lKTsKICAgIH0KICAgIGxldCB3ID0gKGFyZWEudyAtIEdBUCkgKiBLRUVQX1BBUlQ7CiAgICAoUmVjdEYgeyB3LCAuLmFyZWEgfSwgU29tZShSZWN0RiB7IHg6IGFyZWEueCArIHcgKyBHQVAsIHc6IGFyZWEudyAtIHcgLSBHQVAsIC4uYXJlYSB9KSkKfQoKLy8vIEEgZ2x5cGgsIGEgdGl0bGUgYW5kIGEgbGluZSBiZWxvdyBpdCwgaW4gdGhlIG1pZGRsZSBvZiBgcmAuCi8vLyBIb3cgd2lkZSB0aGUgQ29weSAvIE1vdmUgc3dpdGNoIGlzOiBlYWNoIGhhbGYgZml0cyB0aGUgbG9uZ2VyIHdvcmQuCmZuIHN3aXRjaF93KHA6ICZQYWludGVyKSAtPiBmMzIgewogICAgbGV0IHN0ID0gVGV4dFN0eWxlIHsgc2l6ZTogMTIuMCwgd2VpZ2h0OiA2MDAsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIGxldCB3b3JkcyA9IFt0cigiQ29weSIpLCB0cigiTW92ZSIpXS5tYXAofHd8IHAudGV4dF93aWR0aCh3LCAmc3QpLmNlaWwoKSArIDE2LjApOwogICAgKDIuMCAqIHdvcmRzWzBdLm1heCh3b3Jkc1sxXSkpLm1heChTV0lUQ0hfVykKfQoKZm4gc2lnbihwOiAmbXV0IFBhaW50ZXIsIHI6IFJlY3RGLCBnbHlwaDogY2hhciwgY29sb3I6IFJnYmEsIHRpdGxlOiAmc3RyLCBkZXRhaWw6ICZzdHIpIHsKICAgIGxldCB0aGVtZSA9IHAudGhlbWUuY2xvbmUoKTsKICAgIGxldCBtaWQgPSByLnkgKyByLmggLyAyLjA7CiAgICBwLmljb24oZ2x5cGgsIFJlY3RGIHsgeTogbWlkIC0gNDUuMCwgaDogMzMuMCwgLi5yIH0sIDI3LjAsIGNvbG9yKTsKICAgIGxldCBzdCA9IFRleHRTdHlsZSB7IHNpemU6IDE0LjAsIHdlaWdodDogNjAwLCBjb2xvcjogdGhlbWUudGV4dCwgYWxpZ246IEFsaWduOjpDZW50ZXIsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIHAudGV4dCh0aXRsZSwgUmVjdEYgeyB5OiBtaWQgLSA0LjAsIGg6IDIwLjAsIC4uciB9LCAmc3QpOwogICAgcC50ZXh0KGRldGFpbCwgUmVjdEYgeyB5OiBtaWQgKyAxNy4wLCBoOiAxOC4wLCAuLnIgfSwgJlRleHRTdHlsZSB7IHNpemU6IDEyLjAsIHdlaWdodDogNDAwLCBjb2xvcjogdGhlbWUuc3VidGV4dCwgLi5zdCB9KTsKfQoKaW1wbCBTaGVsZlBhbmVsIHsKICAgIHB1YiBmbiBuZXcoKSAtPiBTZWxmIHsKICAgICAgICBTZWxmOjpkZWZhdWx0KCkKICAgIH0KCiAgICBmbiBsb2FkKCZtdXQgc2VsZiwgZmlsZTogUGF0aEJ1ZikgewogICAgICAgIGlmIHNlbGYuZmlsZS5pc19ub25lKCkgewogICAgICAgICAgICBTaGVsZiB7IGl0ZW1zOiBzZWxmLml0ZW1zLCBtb3Zlczogc2VsZi5tb3ZlcyB9ID0ga2VwdDo6bG9hZCgmZmlsZSk7CiAgICAgICAgICAgIHNlbGYuZmlsZSA9IFNvbWUoZmlsZSk7CiAgICAgICAgfQogICAgfQoKICAgIGZuIHNldCgmbXV0IHNlbGYsIGl0ZW1zOiBWZWM8SXRlbT4pIHsKICAgICAgICBpZiBpdGVtcyA9PSBzZWxmLml0ZW1zIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBzZWxmLml0ZW1zID0gaXRlbXM7CiAgICAgICAgc2VsZi5waWN0dXJlcy5yZXRhaW4ofHAsIF98IHNlbGYuaXRlbXMuaXRlcigpLmFueSh8aXwgaS5wYXRoID09ICpwKSk7CiAgICAgICAgc2VsZi5zYXZlKCk7CiAgICB9CgogICAgZm4gc2F2ZSgmc2VsZikgewogICAgICAgIGxldCBTb21lKGZpbGUpID0gJnNlbGYuZmlsZSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgaWYgbGV0IEVycihlKSA9IGtlcHQ6OnNhdmUoZmlsZSwgJlNoZWxmIHsgaXRlbXM6IHNlbGYuaXRlbXMuY2xvbmUoKSwgbW92ZXM6IHNlbGYubW92ZXMgfSkgewogICAgICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJrZWVwaW5nIHRoZSBzaGVsZiBmYWlsZWQ6IHtlfSIpKTsKICAgICAgICB9CiAgICB9CgogICAgZm4gbG9vaygmc2VsZiwgd2FpdDogRHVyYXRpb24sIHR4OiAmRXZlbnRTZW5kZXIpIHsKICAgICAgICBpZiBzZWxmLml0ZW1zLmlzX2VtcHR5KCkgewogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGxldCBhbGw6IFZlYzxTdHJpbmc+ID0gc2VsZi5pdGVtcy5pdGVyKCkubWFwKHxpfCBpLnBhdGguY2xvbmUoKSkuY29sbGVjdCgpOwogICAgICAgIGxldCBiYXJlID0gYWxsLml0ZXIoKS5maWx0ZXIofHB8ICFzZWxmLnBpY3R1cmVzLmNvbnRhaW5zX2tleSgqcCkpLmNsb25lZCgpLmNvbGxlY3QoKTsKICAgICAgICBsb29rKGFsbCwgYmFyZSwgd2FpdCwgdHguY2xvbmUoKSk7CiAgICB9CgogICAgLy8vIFRoZSBwb2ludGVyIGlzIHdoZXJlIGZpbGVzIGFyZSBjb252ZXJ0ZWQsIG5vdCBrZXB0LgogICAgZm4gZm9yX3Rvb2xzKCZzZWxmLCBjb252ZXJ0OiBib29sKSAtPiBib29sIHsKICAgICAgICB6b25lcyhzZWxmLmFyZWEsIGNvbnZlcnQpLjEuaXNfc29tZV9hbmQofHp8IHouY29udGFpbnMoc2VsZi5hdC4wLCBzZWxmLmF0LjEpKQogICAgfQoKICAgIGZuIHRha2UoJm11dCBzZWxmLCBmaWxlczogJltTdHJpbmddKSB7CiAgICAgICAgbGV0IChpdGVtcywgYWxsKSA9IHdpdGgoJnNlbGYuaXRlbXMsIGZpbGVzKTsKICAgICAgICBzZWxmLnRyb3VibGUgPSAoIWFsbCkudGhlbl9zb21lKGshKCJUaGUgc2hlbGYgaXMgZnVsbCIpKTsKICAgICAgICBzZWxmLmdvbmUucmV0YWluKHxnfCAhZmlsZXMuY29udGFpbnMoZykpOwogICAgICAgIHNlbGYuc2V0KGl0ZW1zKTsKICAgIH0KCiAgICAvLy8gRHJhZ3MgZmlsZXMgb3V0LiBDb3BpZWQgb25lcyBzdGF5IGZvciB0aGUgbmV4dCBwbGFjZTsgbW92ZWQgb25lcyBsZWF2ZQogICAgLy8vIHRoZSBzaGVsZi4KICAgIGZuIGRyYWcoJm11dCBzZWxmLCBmaWxlczogVmVjPFN0cmluZz4sIHR4OiAmRXZlbnRTZW5kZXIpIHsKICAgICAgICBsZXQgZmlsZXM6IFZlYzxTdHJpbmc+ID0gZmlsZXMuaW50b19pdGVyKCkuZmlsdGVyKHxmfCAhc2VsZi5nb25lLmNvbnRhaW5zKGYpKS5jb2xsZWN0KCk7CiAgICAgICAgaWYgZmlsZXMuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgc2VsZi50cm91YmxlID0gTm9uZTsKICAgICAgICBsZXQgb3VycyA9IHxpOiAmSXRlbXwgZmlsZXMuaXRlcigpLmFueSh8Znwgc2FtZShmLCAmaS5wYXRoKSk7CiAgICAgICAgbWF0Y2ggZHJhZ291dDo6ZHJhZyhEcmFnUGF5bG9hZDo6RmlsZXMoJmZpbGVzKSwgaWYgc2VsZi5tb3ZlcyB7IGRyYWdvdXQ6Ok1PVkUgfSBlbHNlIHsgRFJPUEVGRkVDVF9DT1BZIH0pIHsKICAgICAgICAgICAgLy8gQWxzbyB3aGVuIEV4cGxvcmVyIG1vdmVzIHRoZW0gaXRzZWxmOiB0aGVuIHRoZXkgYXJlIGdvbmUgc29vbi4KICAgICAgICAgICAgT2soU29tZShEUk9QRUZGRUNUX05PTkUpKSA9PiB7CiAgICAgICAgICAgICAgICBsZXQgaXRlbXMgPSBzZWxmLml0ZW1zLml0ZXIoKS5tYXAofGl8IEl0ZW0geyBvdXQ6IGkub3V0IHx8IG91cnMoaSksIC4uaS5jbG9uZSgpIH0pLmNvbGxlY3QoKTsKICAgICAgICAgICAgICAgIHNlbGYuc2V0KGl0ZW1zKTsKICAgICAgICAgICAgICAgIHNlbGYubG9vayhNT1ZFRF9BRlRFUiwgdHgpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIE9rKE5vbmUpID0+IHt9CiAgICAgICAgICAgIE9rKF8pIGlmICFzZWxmLm1vdmVzID0+IHt9CiAgICAgICAgICAgIE9rKFNvbWUoXykpID0+IHsKICAgICAgICAgICAgICAgIGxldCBpdGVtcyA9IHNlbGYuaXRlbXMuaXRlcigpLmZpbHRlcih8aXwgIW91cnMoaSkpLmNsb25lZCgpLmNvbGxlY3QoKTsKICAgICAgICAgICAgICAgIHNlbGYuc2V0KGl0ZW1zKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBFcnIoZSkgPT4gbG9nOjpkZWJ1ZygmZm9ybWF0ISgiZHJhZyBvdXQgb2YgdGhlIHNoZWxmIGZhaWxlZDoge2V9IikpLAogICAgICAgIH0KICAgIH0KCiAgICBmbiBkcmF3X3pvbmVzKCZzZWxmLCBwOiAmbXV0IFBhaW50ZXIsIGFyZWE6IFJlY3RGLCBjb252ZXJ0OiBib29sKSB7CiAgICAgICAgbGV0IHRoZW1lID0gcC50aGVtZS5jbG9uZSgpOwogICAgICAgIGxldCAoa2VlcCwgdG9fdG9vbHMpID0gem9uZXMoYXJlYSwgY29udmVydCk7CiAgICAgICAgbGV0IGZvcl90b29scyA9IHNlbGYuZm9yX3Rvb2xzKGNvbnZlcnQpOwogICAgICAgIGxldCBtdXQgem9uZSA9IHxyOiBSZWN0RiwgZ2x5cGgsIHRpdGxlOiAmc3RyLCBkZXRhaWw6ICZzdHIsIG9uOiBib29sfCB7CiAgICAgICAgICAgIHAucm91bmRfcmVjdChyLCBSQURJVVMsIGlmIG9uIHsgZmFpbnQodGhlbWUuYWNjZW50LCAweDNBKSB9IGVsc2UgeyBmYWludCh0aGVtZS50ZXh0LCAweDEyKSB9KTsKICAgICAgICAgICAgc2lnbihwLCByLCBnbHlwaCwgaWYgb24geyB0aGVtZS5hY2NlbnQgfSBlbHNlIHsgdGhlbWUuc3VidGV4dCB9LCB0aXRsZSwgZGV0YWlsKTsKICAgICAgICB9OwogICAgICAgIHpvbmUoa2VlcCwgR0xZUEhfU0hFTEYsIHRyKCJLZWVwIG9uIHRoZSBzaGVsZiIpLCB0cigiVG8gZHJhZyBvdXQgYWdhaW4gYW55d2hlcmUiKSwgIWZvcl90b29scyk7CiAgICAgICAgaWYgbGV0IFNvbWUocikgPSB0b190b29scyB7CiAgICAgICAgICAgIHpvbmUociwgR0xZUEhfQ09OVkVSVCwgdHIoIkNvbnZlcnQiKSwgdHIoIkludG8gYW5vdGhlciBmb3JtYXQiKSwgZm9yX3Rvb2xzKTsKICAgICAgICB9CiAgICB9CgogICAgZm4gZHJhd19oZWFkKCZzZWxmLCBwOiAmbXV0IFBhaW50ZXIsIHI6IFJlY3RGLCBoaXRzOiAmbXV0IFZlYzxIaXRSZWdpb24+KSB7CiAgICAgICAgbGV0IHRoZW1lID0gcC50aGVtZS5jbG9uZSgpOwogICAgICAgIGxldCBzdCA9IFRleHRTdHlsZSB7IHNpemU6IDEyLjUsIHdlaWdodDogNjAwLCBjb2xvcjogdGhlbWUudGV4dCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgICAgIGxldCBtdXQgcmlnaHQgPSByLnggKyByLnc7CiAgICAgICAgbGV0IG11dCBwaWxsID0gfHA6ICZtdXQgUGFpbnRlciwgZ2x5cGg6IE9wdGlvbjxjaGFyPiwgbGFiZWw6ICZzdHIsIGE6IFNoZWxmQWN0aW9ufCB7CiAgICAgICAgICAgIGxldCBtaWQgPSBUZXh0U3R5bGUgeyBzaXplOiAxMi4wLCBhbGlnbjogQWxpZ246OkNlbnRlciwgLi5zdCB9OwogICAgICAgICAgICBsZXQgaWNvbiA9IGlmIGdseXBoLmlzX3NvbWUoKSB7IDIwLjAgfSBlbHNlIHsgMC4wIH07CiAgICAgICAgICAgIGxldCB0dyA9IHAudGV4dF93aWR0aChsYWJlbCwgJm1pZCkuY2VpbCgpICsgMS4wOwogICAgICAgICAgICBsZXQgYiA9IFJlY3RGIHsgeDogcmlnaHQgLSB0dyAtIGljb24gLSAyNC4wLCB3OiB0dyArIGljb24gKyAyNC4wLCAuLnIgfTsKICAgICAgICAgICAgcC5yb3VuZF9yZWN0KGIsIGIuaCAvIDIuMCwgZmFpbnQodGhlbWUudGV4dCwgMHgxQykpOwogICAgICAgICAgICBpZiBsZXQgU29tZShnKSA9IGdseXBoIHsKICAgICAgICAgICAgICAgIHAuaWNvbihnLCBSZWN0RiB7IHg6IGIueCArIDEyLjAsIHc6IDE0LjAsIC4uYiB9LCAxMi4wLCB0aGVtZS5hY2NlbnQpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHAudGV4dChsYWJlbCwgUmVjdEYgeyB4OiBiLnggKyAxMi4wICsgaWNvbiwgdzogdHcsIC4uYiB9LCAmbWlkKTsKICAgICAgICAgICAgaGl0cy5wdXNoKEhpdFJlZ2lvbiB7IHJlY3Q6IGIsIGFjdGlvbjogQWN0aW9uOjpTaGVsZihhKSwgZHJhZzogZmFsc2UgfSk7CiAgICAgICAgICAgIHJpZ2h0ID0gYi54IC0gR0FQOwogICAgICAgIH07CiAgICAgICAgcGlsbChwLCBOb25lLCB0cigiQ2xlYXIiKSwgU2hlbGZBY3Rpb246OkNsZWFyKTsKICAgICAgICBpZiBzZWxmLml0ZW1zLmxlbigpID4gMSB7CiAgICAgICAgICAgIHBpbGwocCwgU29tZShHTFlQSF9BTEwpLCB0cigiRHJhZyBhbGwiKSwgU2hlbGZBY3Rpb246OkFsbCk7CiAgICAgICAgfQogICAgICAgIHNlbGYuZHJhd19zd2l0Y2gocCwgUmVjdEYgeyB3OiByaWdodCAtIHIueCwgLi5yIH0sIGhpdHMpOwogICAgICAgIHJpZ2h0IC09IHN3aXRjaF93KHApICsgR0FQOwogICAgICAgIGxldCB3b3JkcyA9IHRyZigie30gb24gdGhlIHNoZWxmIiwgJlsmc2VsZi5pdGVtcy5sZW4oKV0pOwogICAgICAgIHAudGV4dChzZWxmLnRyb3VibGUubWFwX29yKHdvcmRzLmFzX3N0cigpLCB0ciksIFJlY3RGIHsgeDogci54ICsgMi4wLCB3OiByaWdodCAtIHIueCAtIDQuMCwgLi5yIH0sICZzdCk7CiAgICB9CgogICAgLy8vIENvcHkgb3IgTW92ZSwgYXQgdGhlIHJpZ2h0IGVuZCBvZiBgcmAuCiAgICBmbiBkcmF3X3N3aXRjaCgmc2VsZiwgcDogJm11dCBQYWludGVyLCByOiBSZWN0RiwgaGl0czogJm11dCBWZWM8SGl0UmVnaW9uPikgewogICAgICAgIGxldCB0aGVtZSA9IHAudGhlbWUuY2xvbmUoKTsKICAgICAgICBsZXQgc3cgPSBzd2l0Y2hfdyhwKTsKICAgICAgICBsZXQgd2hvbGUgPSBSZWN0RiB7IHg6IHIueCArIHIudyAtIHN3LCB3OiBzdywgLi5yIH07CiAgICAgICAgcC5yb3VuZF9yZWN0KHdob2xlLCB3aG9sZS5oIC8gMi4wLCBmYWludCh0aGVtZS50ZXh0LCAweDEyKSk7CiAgICAgICAgbGV0IHcgPSBzdyAvIDIuMDsKICAgICAgICBmb3IgKGksIChsYWJlbCwgbW92ZXMpKSBpbiBbKHRyKCJDb3B5IiksIGZhbHNlKSwgKHRyKCJNb3ZlIiksIHRydWUpXS5pbnRvX2l0ZXIoKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgICAgIGxldCBoYWxmID0gUmVjdEYgeyB4OiB3aG9sZS54ICsgaSBhcyBmMzIgKiB3LCB3LCAuLndob2xlIH07CiAgICAgICAgICAgIGxldCBvbiA9IHNlbGYubW92ZXMgPT0gbW92ZXM7CiAgICAgICAgICAgIGlmIG9uIHsKICAgICAgICAgICAgICAgIHAucm91bmRfcmVjdChoYWxmLmluc2V0KDIuMCksIGhhbGYuaCAvIDIuMCAtIDIuMCwgZmFpbnQodGhlbWUuYWNjZW50LCAweDQwKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgbGV0IGNvbG9yID0gaWYgb24geyB0aGVtZS50ZXh0IH0gZWxzZSB7IHRoZW1lLnN1YnRleHQgfTsKICAgICAgICAgICAgcC50ZXh0KGxhYmVsLCBoYWxmLCAmVGV4dFN0eWxlIHsgc2l6ZTogMTIuMCwgd2VpZ2h0OiA2MDAsIGNvbG9yLCBhbGlnbjogQWxpZ246OkNlbnRlciwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9KTsKICAgICAgICAgICAgaGl0cy5wdXNoKEhpdFJlZ2lvbiB7IHJlY3Q6IGhhbGYsIGFjdGlvbjogQWN0aW9uOjpTaGVsZihTaGVsZkFjdGlvbjo6TW92ZXMobW92ZXMpKSwgZHJhZzogZmFsc2UgfSk7CiAgICAgICAgfQogICAgfQoKICAgIGZuIGRyYXdfdGlsZSgmc2VsZiwgcDogJm11dCBQYWludGVyLCByOiBSZWN0RiwgaTogJkl0ZW0sIGhpdHM6ICZtdXQgVmVjPEhpdFJlZ2lvbj4pIHsKICAgICAgICBsZXQgdGhlbWUgPSBwLnRoZW1lLmNsb25lKCk7CiAgICAgICAgbGV0IGdvbmUgPSBzZWxmLmdvbmUuY29udGFpbnMoJmkucGF0aCk7CiAgICAgICAgcC5yb3VuZF9yZWN0KHIsIDEwLjAsIGZhaW50KHRoZW1lLnRleHQsIGlmIGdvbmUgeyAweDA4IH0gZWxzZSB7IDB4MTIgfSkpOwogICAgICAgIGxldCBwbGFjZSA9IFJlY3RGIHsgeDogci54ICsgKHIudyAtIFBJQ1RVUkUpIC8gMi4wLCB5OiByLnkgKyA5LjAsIHc6IFBJQ1RVUkUsIGg6IFBJQ1RVUkUgfTsKICAgICAgICBtYXRjaCBzZWxmLnBpY3R1cmVzLmdldCgmaS5wYXRoKS5maWx0ZXIofF98ICFnb25lKSB7CiAgICAgICAgICAgIFNvbWUoYikgPT4gewogICAgICAgICAgICAgICAgbGV0IHB4ID0gdW5zYWZlIHsgYi5HZXRQaXhlbFNpemUoKSB9OwogICAgICAgICAgICAgICAgcC5pbWFnZShiLCBmaXR0ZWQoKHB4LndpZHRoLCBweC5oZWlnaHQpLCBwbGFjZSksIDQuMCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgTm9uZSA9PiBwLmljb24oR0xZUEhfRklMRSwgcGxhY2UsIDI2LjAsIHRoZW1lLnN1YnRleHQpLAogICAgICAgIH0KICAgICAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiAxMS4wLCBjb2xvcjogaWYgZ29uZSB7IHRoZW1lLnN1YnRleHQgfSBlbHNlIHsgdGhlbWUudGV4dCB9LCBhbGlnbjogQWxpZ246OkNlbnRlciwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgICAgIGxldCB3b3JkcyA9IGlmIGdvbmUgeyB0cigiTm90IHRoZXJlIG5vdyIpLmludG8oKSB9IGVsc2UgeyBpLm5hbWUoKSB9OwogICAgICAgIHAudGV4dCgmd29yZHMsIFJlY3RGIHsgeDogci54ICsgNi4wLCB5OiByLnkgKyByLmggLSAyNC4wLCB3OiByLncgLSAxMi4wLCBoOiAxOC4wIH0sICZzdCk7CiAgICAgICAgaGl0cy5wdXNoKEhpdFJlZ2lvbiB7IHJlY3Q6IHIsIGFjdGlvbjogQWN0aW9uOjpTaGVsZihTaGVsZkFjdGlvbjo6U2hvdyhpLnBhdGguY2xvbmUoKSkpLCBkcmFnOiBmYWxzZSB9KTsKICAgICAgICBsZXQgeCA9IFJlY3RGIHsgeDogci54ICsgci53IC0gMjEuMCwgeTogci55ICsgMS4wLCB3OiAyMC4wLCBoOiAyMC4wIH07CiAgICAgICAgcC5pY29uKEdMWVBIX1JFTU9WRSwgeCwgOC4wLCB0aGVtZS5zdWJ0ZXh0KTsKICAgICAgICBoaXRzLnB1c2goSGl0UmVnaW9uIHsgcmVjdDogeCwgYWN0aW9uOiBBY3Rpb246OlNoZWxmKFNoZWxmQWN0aW9uOjpSZW1vdmUoaS5wYXRoLmNsb25lKCkpKSwgZHJhZzogZmFsc2UgfSk7CiAgICB9CgogICAgZm4gZHJhd190aWxlcygmbXV0IHNlbGYsIHA6ICZtdXQgUGFpbnRlciwgcjogUmVjdEYsIGhpdHM6ICZtdXQgVmVjPEhpdFJlZ2lvbj4pIHsKICAgICAgICBsZXQgYWNyb3NzID0gKCgoci53ICsgR0FQKSAvIChUSUxFX01JTiArIEdBUCkpIGFzIHVzaXplKS5tYXgoMSk7CiAgICAgICAgbGV0IHcgPSAoci53ICsgR0FQKSAvIGFjcm9zcyBhcyBmMzIgLSBHQVA7CiAgICAgICAgbGV0IHJvd3MgPSBzZWxmLml0ZW1zLmxlbigpLmRpdl9jZWlsKGFjcm9zcykgYXMgZjMyOwogICAgICAgIHNlbGYuc2Nyb2xsID0gc2VsZi5zY3JvbGwubWluKHJvd3MgKiAoVElMRV9IICsgR0FQKSAtIEdBUCAtIHIuaCkubWF4KDAuMCk7CiAgICAgICAgY3JhdGU6OnVpOjpzY3JvbGw6OnJlcG9ydChyLCBzZWxmLnNjcm9sbCwgcm93cyAqIChUSUxFX0ggKyBHQVApIC0gR0FQLCBmYWxzZSk7CiAgICAgICAgcC5wdXNoX2NsaXAocik7CiAgICAgICAgbGV0IG11dCBtaW5lID0gVmVjOjpuZXcoKTsKICAgICAgICBmb3IgKG4sIGkpIGluIHNlbGYuaXRlbXMuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICAgICAgbGV0IChjb2wsIHJvdykgPSAoKG4gJSBhY3Jvc3MpIGFzIGYzMiwgKG4gLyBhY3Jvc3MpIGFzIGYzMik7CiAgICAgICAgICAgIGxldCB0ID0gUmVjdEYgeyB4OiByLnggKyBjb2wgKiAodyArIEdBUCksIHk6IHIueSArIHJvdyAqIChUSUxFX0ggKyBHQVApIC0gc2VsZi5zY3JvbGwsIHcsIGg6IFRJTEVfSCB9OwogICAgICAgICAgICBpZiB0LnkgKyB0LmggPiByLnkgJiYgdC55IDwgci55ICsgci5oIHsKICAgICAgICAgICAgICAgIHNlbGYuZHJhd190aWxlKHAsIHQsIGksICZtdXQgbWluZSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgcC5wb3BfY2xpcCgpOwogICAgICAgIC8vIE9ubHkgd2hhdCBjYW4gYmUgc2VlbiBjYW4gYmUgY2xpY2tlZC4KICAgICAgICBoaXRzLmV4dGVuZChtaW5lLmludG9faXRlcigpLmZpbHRlcl9tYXAofGh8IHsKICAgICAgICAgICAgbGV0IHRvcCA9IGgucmVjdC55Lm1heChyLnkpOwogICAgICAgICAgICBsZXQgbG93ID0gKGgucmVjdC55ICsgaC5yZWN0LmgpLm1pbihyLnkgKyByLmgpOwogICAgICAgICAgICAobG93ID4gdG9wKS50aGVuX3NvbWUoSGl0UmVnaW9uIHsgcmVjdDogUmVjdEYgeyB5OiB0b3AsIGg6IGxvdyAtIHRvcCwgLi5oLnJlY3QgfSwgLi5oIH0pCiAgICAgICAgfSkpOwogICAgfQp9CgppbXBsIFBhbmVsIGZvciBTaGVsZlBhbmVsIHsKICAgIGZuIGlkKCZzZWxmKSAtPiBQYW5lbElkIHsKICAgICAgICBQYW5lbElkOjpTaGVsZgogICAgfQoKICAgIGZuIG9uX29wZW4oJm11dCBzZWxmLCBjdHg6ICZtdXQgQ3R4KSB7CiAgICAgICAgc2VsZi5sb2FkKGRhdGFfZGlyKCkuam9pbigic2hlbGYuanNvbiIpKTsKICAgICAgICBzZWxmLmxvb2soRHVyYXRpb246OlpFUk8sIGN0eC50eCk7CiAgICB9CgogICAgZm4gb25fY2xvc2UoJm11dCBzZWxmLCBfY3R4OiAmbXV0IEN0eCkgewogICAgICAgIHNlbGYuZHJhZ2dlZCA9IE5vbmU7CiAgICAgICAgc2VsZi50cm91YmxlID0gTm9uZTsKICAgICAgICBzZWxmLnNjcm9sbCA9IDAuMDsKICAgIH0KCiAgICBmbiBkcmF3KCZtdXQgc2VsZiwgcDogJm11dCBQYWludGVyLCBhcmVhOiBSZWN0RiwgaGl0czogJm11dCBWZWM8SGl0UmVnaW9uPikgewogICAgICAgIHNlbGYuYXJlYSA9IGFyZWE7CiAgICAgICAgaWYgbGV0IFNvbWUoY29udmVydCkgPSBzZWxmLmRyYWdnZWQgewogICAgICAgICAgICBzZWxmLmRyYXdfem9uZXMocCwgYXJlYSwgY29udmVydCk7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgaWYgc2VsZi5pdGVtcy5pc19lbXB0eSgpIHsKICAgICAgICAgICAgbGV0IHRoZW1lID0gcC50aGVtZS5jbG9uZSgpOwogICAgICAgICAgICBwLnJvdW5kX3JlY3QoYXJlYSwgUkFESVVTLCBmYWludCh0aGVtZS50ZXh0LCAweDBDKSk7CiAgICAgICAgICAgIHNpZ24ocCwgYXJlYSwgR0xZUEhfU0hFTEYsIHRoZW1lLnN1YnRleHQsIHRyKCJEcm9wIGZpbGVzIGhlcmUiKSwgdHIoIlRoZW4gZ28gdG8gYW5vdGhlciBmb2xkZXIgb3IgYXBwIGFuZCBkcmFnIHRoZW0gb3V0IGFnYWluIikpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIHNlbGYuZHJhd19oZWFkKHAsIFJlY3RGIHsgaDogSEVBRCwgLi5hcmVhIH0sIGhpdHMpOwogICAgICAgIHNlbGYuZHJhd190aWxlcyhwLCBSZWN0RiB7IHk6IGFyZWEueSArIEhFQUQgKyA4LjAsIGg6IGFyZWEuaCAtIEhFQUQgLSA4LjAsIC4uYXJlYSB9LCBoaXRzKTsKICAgIH0KCiAgICBmbiBvbl9hY3Rpb24oJm11dCBzZWxmLCBhOiAmQWN0aW9uLCBjdHg6ICZtdXQgQ3R4KSAtPiBib29sIHsKICAgICAgICBsZXQgQWN0aW9uOjpTaGVsZihhKSA9IGEgZWxzZSB7IHJldHVybiBmYWxzZSB9OwogICAgICAgIG1hdGNoIGEgewogICAgICAgICAgICBTaGVsZkFjdGlvbjo6U2hvdyhwYXRoKSA9PiB7CiAgICAgICAgICAgICAgICBpZiAhc2VsZi5nb25lLmNvbnRhaW5zKHBhdGgpIHsKICAgICAgICAgICAgICAgICAgICBzaG93X2luX2ZvbGRlcihwYXRoKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBTaGVsZkFjdGlvbjo6RHJhZyhwYXRoKSA9PiBzZWxmLmRyYWcodmVjIVtwYXRoLmNsb25lKCldLCBjdHgudHgpLAogICAgICAgICAgICBTaGVsZkFjdGlvbjo6RHJhZ0FsbCA9PiBzZWxmLmRyYWcoc2VsZi5pdGVtcy5pdGVyKCkubWFwKHxpfCBpLnBhdGguY2xvbmUoKSkuY29sbGVjdCgpLCBjdHgudHgpLAogICAgICAgICAgICBTaGVsZkFjdGlvbjo6UmVtb3ZlKHBhdGgpID0+IHsKICAgICAgICAgICAgICAgIGxldCBpdGVtcyA9IHNlbGYuaXRlbXMuaXRlcigpLmZpbHRlcih8aXwgaS5wYXRoICE9ICpwYXRoKS5jbG9uZWQoKS5jb2xsZWN0KCk7CiAgICAgICAgICAgICAgICBzZWxmLnRyb3VibGUgPSBOb25lOwogICAgICAgICAgICAgICAgc2VsZi5zZXQoaXRlbXMpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIFNoZWxmQWN0aW9uOjpNb3ZlcyhvbikgPT4gewogICAgICAgICAgICAgICAgc2VsZi5tb3ZlcyA9ICpvbjsKICAgICAgICAgICAgICAgIHNlbGYudHJvdWJsZSA9IE5vbmU7CiAgICAgICAgICAgICAgICBzZWxmLnNhdmUoKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBTaGVsZkFjdGlvbjo6QWxsID0+IHNlbGYudHJvdWJsZSA9IFNvbWUoayEoIkhvbGQgaXQgZG93biBhbmQgZHJhZyIpKSwKICAgICAgICAgICAgU2hlbGZBY3Rpb246OkNsZWFyID0+IHsKICAgICAgICAgICAgICAgIHNlbGYudHJvdWJsZSA9IE5vbmU7CiAgICAgICAgICAgICAgICBzZWxmLnNldChWZWM6Om5ldygpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICB0cnVlCiAgICB9CgogICAgZm4gb25fZXZlbnQoJm11dCBzZWxmLCBlOiAmQXBwRXZlbnQsIGN0eDogJm11dCBDdHgpIC0+IGJvb2wgewogICAgICAgIGxldCBBcHBFdmVudDo6U2hlbGYobmV3cykgPSBlIGVsc2UgeyByZXR1cm4gZmFsc2UgfTsKICAgICAgICBtYXRjaCBuZXdzIHsKICAgICAgICAgICAgTmV3czo6T3ZlciB7IGNvbnZlcnQsIC4uIH0gPT4gc2VsZi5kcmFnZ2VkID0gU29tZSgqY29udmVydCksCiAgICAgICAgICAgIE5ld3M6OkxlZnQgPT4gcmV0dXJuIHNlbGYuZHJhZ2dlZC50YWtlKCkuaXNfc29tZSgpLAogICAgICAgICAgICBOZXdzOjpEcm9wcGVkIHsgZmlsZXMsIGNvbnZlcnQsIC4uIH0gPT4gewogICAgICAgICAgICAgICAgc2VsZi5kcmFnZ2VkID0gTm9uZTsKICAgICAgICAgICAgICAgIGlmIHNlbGYuZm9yX3Rvb2xzKCpjb252ZXJ0KSB7CiAgICAgICAgICAgICAgICAgICAgY3R4LnR4LnNlbmQoQXBwRXZlbnQ6OlRvb2wodG9vbHM6Ok5ld3M6OkZpbGVzKGZpbGVzLmNsb25lKCkpKSk7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIHRydWU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBzZWxmLmxvYWQoZGF0YV9kaXIoKS5qb2luKCJzaGVsZi5qc29uIikpOwogICAgICAgICAgICAgICAgc2VsZi50YWtlKGZpbGVzKTsKICAgICAgICAgICAgICAgIHNlbGYubG9vayhEdXJhdGlvbjo6WkVSTywgY3R4LnR4KTsKICAgICAgICAgICAgfQogICAgICAgICAgICBOZXdzOjpMb29rZWQobG9va2VkKSA9PiB7CiAgICAgICAgICAgICAgICBzZWxmLmdvbmUgPSBsb29rZWQuaXRlcigpLmZpbHRlcih8KF8sIHRoZXJlKXwgIXRoZXJlKS5tYXAofChwLCBfKXwgcC5jbG9uZSgpKS5jb2xsZWN0KCk7CiAgICAgICAgICAgICAgICBsZXQgaXRlbXMgPSB3aXRob3V0X21vdmVkKCZzZWxmLml0ZW1zLCBsb29rZWQpOwogICAgICAgICAgICAgICAgc2VsZi5zZXQoaXRlbXMpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIE5ld3M6OlBpY3R1cmUgeyBvZiwgc2l6ZSwgcGl4ZWxzIH0gPT4gbWF0Y2ggdXBsb2FkX3BiZ3JhKGN0eC5kZXYsIHNpemUuMCwgc2l6ZS4xLCBwaXhlbHMpIHsKICAgICAgICAgICAgICAgIE9rKGIpID0+IHsKICAgICAgICAgICAgICAgICAgICBzZWxmLnBpY3R1cmVzLmluc2VydChvZi5jbG9uZSgpLCBiKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIEVycihlKSA9PiBsb2c6OmRlYnVnKCZmb3JtYXQhKCJzaGVsZiBwaWN0dXJlIGZhaWxlZDoge2V9IikpLAogICAgICAgICAgICB9LAogICAgICAgIH0KICAgICAgICB0cnVlCiAgICB9CgogICAgZm4gb25faG92ZXIoJm11dCBzZWxmLCB4OiBmMzIsIHk6IGYzMikgewogICAgICAgIHNlbGYuYXQgPSAoeCwgeSk7CiAgICB9CgogICAgZm4gc21vb3RoX3doZWVsKCZzZWxmKSAtPiBib29sIHsKICAgICAgICB0cnVlCiAgICB9CgogICAgZm4gc2V0X3Njcm9sbCgmbXV0IHNlbGYsIHY6IGYzMikgewogICAgICAgIHNlbGYuc2Nyb2xsID0gdjsKICAgIH0KCiAgICBmbiBvbl93aGVlbCgmbXV0IHNlbGYsIGRlbHRhOiBpMzIpIC0+IGJvb2wgewogICAgICAgIHNlbGYuc2Nyb2xsIC09IGRlbHRhIGFzIGYzMiAvIDEyMC4wICogKFRJTEVfSCArIEdBUCk7CiAgICAgICAgdHJ1ZQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKICAgIHVzZSBjcmF0ZTo6dWk6OnBhaW50ZXI6OnNob3Q7CgogICAgI1t0ZXN0XQogICAgZm4gd2hhdF9pc19kcm9wcGVkX2lzX3RoZXJlX2FnYWluX25leHRfdGltZSgpIHsKICAgICAgICBsZXQgZmlsZSA9IGtlcHQ6OnRlc3RfZmlsZSgic2hlbGYiKTsKICAgICAgICBsZXQgbXV0IHMgPSBTaGVsZlBhbmVsOjpuZXcoKTsKICAgICAgICBzLmxvYWQoZmlsZS5jbG9uZSgpKTsKICAgICAgICBhc3NlcnQhKCFzLm1vdmVzLCAiZmlsZXMgYXJlIG9ubHkgbW92ZWQgb25jZSB0aGF0IHdhcyBjaG9zZW4iKTsKICAgICAgICBzLm1vdmVzID0gdHJ1ZTsKICAgICAgICBzLnRha2UoJlsiRDovYS50eHQiLmludG8oKSwgIkQ6L2IiLmludG8oKV0pOwogICAgICAgIGxldCBtdXQgYWdhaW4gPSBTaGVsZlBhbmVsOjpuZXcoKTsKICAgICAgICBhZ2Fpbi5sb2FkKGZpbGUuY2xvbmUoKSk7CiAgICAgICAgYXNzZXJ0X2VxIShhZ2Fpbi5pdGVtcywgcy5pdGVtcyk7CiAgICAgICAgYXNzZXJ0X2VxISgoYWdhaW4uaXRlbXMubGVuKCksIGFnYWluLm1vdmVzKSwgKDIsIHRydWUpKTsKICAgICAgICBzdGQ6OmZzOjpyZW1vdmVfZmlsZShmaWxlKS51bndyYXAoKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB3aGVyZV9pdF9pc19kcm9wcGVkX3NheXNfd2hhdF9mb3IoKSB7CiAgICAgICAgbGV0IG11dCBzID0gU2hlbGZQYW5lbCB7IGFyZWE6IFJlY3RGIHsgeDogMC4wLCB5OiA0MC4wLCB3OiA1MDAuMCwgaDogMjAwLjAgfSwgLi5TaGVsZlBhbmVsOjpkZWZhdWx0KCkgfTsKICAgICAgICBzLm9uX2hvdmVyKDQ1MC4wLCAxMDAuMCk7CiAgICAgICAgYXNzZXJ0IShzLmZvcl90b29scyh0cnVlKSAmJiAhcy5mb3JfdG9vbHMoZmFsc2UpKTsKICAgICAgICBzLm9uX2hvdmVyKDEwMC4wLCAxMDAuMCk7CiAgICAgICAgYXNzZXJ0ISghcy5mb3JfdG9vbHModHJ1ZSkpOwogICAgfQoKICAgIGZuIGZpbGxlZChwOiAmbXV0IFBhaW50ZXIpIC0+IFNoZWxmUGFuZWwgewogICAgICAgIGxldCBtdXQgcyA9IFNoZWxmUGFuZWw6Om5ldygpOwogICAgICAgIGxldCBuYW1lcyA9IFsiSG9saWRheSBwaG90by5qcGciLCAiUmVwb3J0IDIwMjYuZG9jeCIsICJCdWRnZXQueGxzeCIsICJTb25nLm1wMyIsICJTdW5zZXQucG5nIiwgIlRyaXAgcGxhbi5wZGYiLCAiUHJvamVjdCIsICJBIHZlcnkgbG9uZyBuYW1lIG9mIGEgZmlsZS50eHQiXTsKICAgICAgICBzLml0ZW1zID0gbmFtZXMuaXRlcigpLm1hcCh8bnwgSXRlbSB7IHBhdGg6IGZvcm1hdCEoIkQ6L3tufSIpLCBvdXQ6IGZhbHNlIH0pLmNvbGxlY3QoKTsKICAgICAgICBsZXQgbG9va3MgPSBbCiAgICAgICAgICAgICgxLCAnXHV7RThBNX0nLCBSZ2JhKDB4MkIsIDB4N0MsIDB4RDMsIDB4RkYpKSwKICAgICAgICAgICAgKDIsICdcdXtFODBBfScsIFJnYmEoMHgyMSwgMHg4QywgMHg1QSwgMHhGRikpLAogICAgICAgICAgICAoMywgJ1x1e0U4RDZ9JywgUmdiYSgweEUwLCAweDVBLCAweDhBLCAweEZGKSksCiAgICAgICAgICAgICg1LCAnXHV7RUE5MH0nLCBSZ2JhKDB4RDIsIDB4M0IsIDB4M0IsIDB4RkYpKSwKICAgICAgICAgICAgKDYsICdcdXtFOEI3fScsIFJnYmEoMHhFOCwgMHhBOCwgMHgzOCwgMHhGRikpLAogICAgICAgICAgICAoNywgJ1x1e0U4QTV9JywgUmdiYSgweDZDLCAweDc0LCAweDgwLCAweEZGKSksCiAgICAgICAgXTsKICAgICAgICBmb3IgKGksIGdseXBoLCBjKSBpbiBsb29rcyB7CiAgICAgICAgICAgIGxldCBpY29uID0gc2hvdDo6YXBwX2ljb24ocCwgODgsIGdseXBoLCBjKTsKICAgICAgICAgICAgcy5waWN0dXJlcy5pbnNlcnQocy5pdGVtc1tpXS5wYXRoLmNsb25lKCksIGljb24pOwogICAgICAgIH0KICAgICAgICBmb3IgKGksIGtpbmQpIGluIFsoMCwgMSksICg0LCAzKV0gewogICAgICAgICAgICBsZXQgcGhvdG8gPSBzaG90OjpsYW5kc2NhcGUocCwgMTEyLCA3Niwga2luZCk7CiAgICAgICAgICAgIHMucGljdHVyZXMuaW5zZXJ0KHMuaXRlbXNbaV0ucGF0aC5jbG9uZSgpLCBwaG90byk7CiAgICAgICAgfQogICAgICAgIHMKICAgIH0KCiAgICAjW3Rlc3RdCiAgICAjW2lnbm9yZSA9ICJhIHBpY3R1cmUgZm9yIHRoZSBSRUFETUUiXQogICAgZm4gcGljdHVyZV9zaGVsZigpIHsKICAgICAgICBzaG90Ojp0YWIoUGFuZWxJZDo6U2hlbGYsIHxwLCBhcmVhLCBoaXRzfCBmaWxsZWQocCkuZHJhdyhwLCBhcmVhLCBoaXRzKSk7CiAgICB9CgogICAgLy8vIEEgZmlsZSBvdmVyIHRoZSBpc2xhbmQsIGFuZCB0aGVuIG9uIHRoZSBzaGVsZi4KICAgICNbdGVzdF0KICAgICNbaWdub3JlID0gImZvciBzY3JpcHRzL2ZpbG0ucHkiXQogICAgZm4gZmlsbV9zaGVsZigpIHsKICAgICAgICBsZXQgbXV0IG92ZXIgPSBTaGVsZlBhbmVsIHsgZHJhZ2dlZDogU29tZSh0cnVlKSwgYXQ6ICgxNTAuMCwgMTMwLjApLCAuLlNoZWxmUGFuZWw6OmRlZmF1bHQoKSB9OwogICAgICAgIHNob3Q6OnRhYl9hcygiZmlsbS1zaGVsZi0wMDAiLCBQYW5lbElkOjpTaGVsZiwgfHAsIGFyZWEsIGhpdHN8IG92ZXIuZHJhdyhwLCBhcmVhLCBoaXRzKSk7CiAgICAgICAgc2hvdDo6dGFiX2FzKCJmaWxtLXNoZWxmLTAwMSIsIFBhbmVsSWQ6OlNoZWxmLCB8cCwgYXJlYSwgaGl0c3wgewogICAgICAgICAgICBsZXQgbXV0IHMgPSBmaWxsZWQocCk7CiAgICAgICAgICAgIHMuaXRlbXMudHJ1bmNhdGUoMSk7CiAgICAgICAgICAgIHMuZHJhdyhwLCBhcmVhLCBoaXRzKTsKICAgICAgICB9KTsKICAgIH0KCiAgICAvLy8gSXRzIG90aGVyIGxvb2tzOiBlbXB0eSBhdCB0aGUgc21hbGwgd2lkdGgsIGZpbGVzIG92ZXIgaXQgYXQgdGhlIHVzdWFsLgogICAgI1t0ZXN0XQogICAgI1tpZ25vcmUgPSAicGljdHVyZXMgdG8gbG9vayBhdCJdCiAgICBmbiBsb29rX3NoZWxmKCkgewogICAgICAgIGxldCBzbWFsbCA9IHN0ZDo6ZW52Ojp2YXIoIk5QX1dJRFRIIikuaXNfb2tfYW5kKHx3fCB3ID09ICI1MjAiKTsKICAgICAgICBsZXQgbXV0IHMgPSBTaGVsZlBhbmVsIHsgZHJhZ2dlZDogKCFzbWFsbCkudGhlbl9zb21lKHRydWUpLCBhdDogKDQ1MC4wLCAxMDAuMCksIC4uU2hlbGZQYW5lbDo6ZGVmYXVsdCgpIH07CiAgICAgICAgc2hvdDo6dGFiKFBhbmVsSWQ6OlNoZWxmLCB8cCwgYXJlYSwgaGl0c3wgcy5kcmF3KHAsIGFyZWEsIGhpdHMpKTsKICAgIH0KfQo=
+//! The File shelf tab: what is on it, and where to drop while files are
+//! dragged over the island.
+
+use std::collections::{HashMap, HashSet};
+use std::path::PathBuf;
+use std::time::Duration;
+
+use windows::Win32::Graphics::Direct2D::ID2D1Bitmap1;
+use windows::Win32::System::Ole::{DROPEFFECT_COPY, DROPEFFECT_NONE};
+
+use super::{Item, News, Shelf, look, same, with, without_moved};
+use crate::clipboard::dragout::{self, DragPayload};
+use crate::config::{Rgba, data_dir};
+use crate::events::{AppEvent, EventSender};
+use crate::i18n::{tr, trf};
+use crate::layout::RectF;
+use crate::panels::{Ctx, Panel, PanelId};
+use crate::render::image::upload_pbgra;
+use crate::search::shell::show_in_folder;
+use crate::tools::panel::fitted;
+use crate::ui::hit::{Action, HitRegion};
+use crate::ui::painter::{Align, Painter, TextStyle};
+use crate::{kept, log, tools};
+
+const HEAD: f32 = 26.0;
+const TILE_H: f32 = 81.0;
+/// Tiles are at least this wide; they share what is left.
+const TILE_MIN: f32 = 80.0;
+const GAP: f32 = 6.0;
+const PICTURE: f32 = 44.0;
+const SWITCH_W: f32 = 112.0;
+const RADIUS: f32 = 14.0;
+/// How much of the width the shelf has while files that can be converted are
+/// over the island.
+const KEEP_PART: f32 = 0.6;
+/// Explorer moves files after the drop.
+const MOVED_AFTER: Duration = Duration::from_millis(1500);
+
+const GLYPH_SHELF: char = '\u{E7B8}';
+const GLYPH_CONVERT: char = '\u{E90F}';
+const GLYPH_FILE: char = '\u{E7C3}';
+const GLYPH_REMOVE: char = '\u{E711}';
+const GLYPH_ALL: char = '\u{E7C2}';
+
+#[derive(Clone, Debug, PartialEq)]
+pub enum ShelfAction {
+    /// Show it in its folder; held and moved, it is dragged out.
+    Show(String),
+    Drag(String),
+    Remove(String),
+    /// Held and moved, all of them are dragged out.
+    All,
+    DragAll,
+    /// Move what is dragged out, or copy it.
+    Moves(bool),
+    Clear,
+}
+
+#[derive(Default)]
+pub struct ShelfPanel {
+    items: Vec<Item>,
+    moves: bool,
+    /// Where they are kept, once read.
+    file: Option<PathBuf>,
+    pictures: HashMap<String, ID2D1Bitmap1>,
+    gone: HashSet<String>,
+    /// Files are over the island (and can be converted).
+    dragged: Option<bool>,
+    /// Where the pointer is, and the tab as drawn last.
+    at: (f32, f32),
+    area: RectF,
+    scroll: f32,
+    trouble: Option<&'static str>,
+}
+
+fn faint(c: Rgba, a: u8) -> Rgba {
+    Rgba(c.0, c.1, c.2, a)
+}
+
+/// Where to drop to keep files, and to convert them.
+fn zones(area: RectF, convert: bool) -> (RectF, Option<RectF>) {
+    if !convert {
+        return (area, None);
+    }
+    let w = (area.w - GAP) * KEEP_PART;
+    (RectF { w, ..area }, Some(RectF { x: area.x + w + GAP, w: area.w - w - GAP, ..area }))
+}
+
+/// A glyph, a title and a line below it, in the middle of `r`.
+/// How wide the Copy / Move switch is: each half fits the longer word.
+fn switch_w(p: &Painter) -> f32 {
+    let st = TextStyle { size: 12.0, weight: 600, ..TextStyle::default() };
+    let words = [tr("Copy"), tr("Move")].map(|w| p.text_width(w, &st).ceil() + 16.0);
+    (2.0 * words[0].max(words[1])).max(SWITCH_W)
+}
+
+fn sign(p: &mut Painter, r: RectF, glyph: char, color: Rgba, title: &str, detail: &str) {
+    let theme = p.theme.clone();
+    let mid = r.y + r.h / 2.0;
+    p.icon(glyph, RectF { y: mid - 45.0, h: 33.0, ..r }, 27.0, color);
+    let st = TextStyle { size: 14.0, weight: 600, color: theme.text, align: Align::Center, ..TextStyle::default() };
+    p.text(title, RectF { y: mid - 4.0, h: 20.0, ..r }, &st);
+    p.text(detail, RectF { y: mid + 17.0, h: 18.0, ..r }, &TextStyle { size: 12.0, weight: 400, color: theme.subtext, ..st });
+}
+
+impl ShelfPanel {
+    pub fn new() -> Self {
+        Self::default()
+    }
+
+    fn load(&mut self, file: PathBuf) {
+        if self.file.is_none() {
+            Shelf { items: self.items, moves: self.moves } = kept::load(&file);
+            self.file = Some(file);
+        }
+    }
+
+    fn set(&mut self, items: Vec<Item>) {
+        if items == self.items {
+            return;
+        }
+        self.items = items;
+        self.pictures.retain(|p, _| self.items.iter().any(|i| i.path == *p));
+        self.save();
+    }
+
+    fn save(&self) {
+        let Some(file) = &self.file else { return };
+        if let Err(e) = kept::save(file, &Shelf { items: self.items.clone(), moves: self.moves }) {
+            log::debug(&format!("keeping the shelf failed: {e}"));
+        }
+    }
+
+    fn look(&self, wait: Duration, tx: &EventSender) {
+        if self.items.is_empty() {
+            return;
+        }
+        let all: Vec<String> = self.items.iter().map(|i| i.path.clone()).collect();
+        let bare = all.iter().filter(|p| !self.pictures.contains_key(*p)).cloned().collect();
+        look(all, bare, wait, tx.clone());
+    }
+
+    /// The pointer is where files are converted, not kept.
+    fn for_tools(&self, convert: bool) -> bool {
+        zones(self.area, convert).1.is_some_and(|z| z.contains(self.at.0, self.at.1))
+    }
+
+    fn take(&mut self, files: &[String]) {
+        let (items, all) = with(&self.items, files);
+        self.trouble = (!all).then_some(k!("The shelf is full"));
+        self.gone.retain(|g| !files.contains(g));
+        self.set(items);
+    }
+
+    /// Drags files out. Copied ones stay for the next place; moved ones leave
+    /// the shelf.
+    fn drag(&mut self, files: Vec<String>, tx: &EventSender) {
+        let files: Vec<String> = files.into_iter().filter(|f| !self.gone.contains(f)).collect();
+        if files.is_empty() {
+            return;
+        }
+        self.trouble = None;
+        let ours = |i: &Item| files.iter().any(|f| same(f, &i.path));
+        match dragout::drag(DragPayload::Files(&files), if self.moves { dragout::MOVE } else { DROPEFFECT_COPY }) {
+            // Also when Explorer moves them itself: then they are gone soon.
+            Ok(Some(DROPEFFECT_NONE)) => {
+                let items = self.items.iter().map(|i| Item { out: i.out || ours(i), ..i.clone() }).collect();
+                self.set(items);
+                self.look(MOVED_AFTER, tx);
+            }
+            Ok(None) => {}
+            Ok(_) if !self.moves => {}
+            Ok(Some(_)) => {
+                let items = self.items.iter().filter(|i| !ours(i)).cloned().collect();
+                self.set(items);
+            }
+            Err(e) => log::debug(&format!("drag out of the shelf failed: {e}")),
+        }
+    }
+
+    fn draw_zones(&self, p: &mut Painter, area: RectF, convert: bool) {
+        let theme = p.theme.clone();
+        let (keep, to_tools) = zones(area, convert);
+        let for_tools = self.for_tools(convert);
+        let mut zone = |r: RectF, glyph, title: &str, detail: &str, on: bool| {
+            p.round_rect(r, RADIUS, if on { faint(theme.accent, 0x3A) } else { faint(theme.text, 0x12) });
+            sign(p, r, glyph, if on { theme.accent } else { theme.subtext }, title, detail);
+        };
+        zone(keep, GLYPH_SHELF, tr("Keep on the shelf"), tr("To drag out again anywhere"), !for_tools);
+        if let Some(r) = to_tools {
+            zone(r, GLYPH_CONVERT, tr("Convert"), tr("Into another format"), for_tools);
+        }
+    }
+
+    fn draw_head(&self, p: &mut Painter, r: RectF, hits: &mut Vec<HitRegion>) {
+        let theme = p.theme.clone();
+        let st = TextStyle { size: 12.5, weight: 600, color: theme.text, ..TextStyle::default() };
+        let mut right = r.x + r.w;
+        let mut pill = |p: &mut Painter, glyph: Option<char>, label: &str, a: ShelfAction| {
+            let mid = TextStyle { size: 12.0, align: Align::Center, ..st };
+            let icon = if glyph.is_some() { 20.0 } else { 0.0 };
+            let tw = p.text_width(label, &mid).ceil() + 1.0;
+            let b = RectF { x: right - tw - icon - 24.0, w: tw + icon + 24.0, ..r };
+            p.round_rect(b, b.h / 2.0, faint(theme.text, 0x1C));
+            if let Some(g) = glyph {
+                p.icon(g, RectF { x: b.x + 12.0, w: 14.0, ..b }, 12.0, theme.accent);
+            }
+            p.text(label, RectF { x: b.x + 12.0 + icon, w: tw, ..b }, &mid);
+            hits.push(HitRegion { rect: b, action: Action::Shelf(a), drag: false });
+            right = b.x - GAP;
+        };
+        pill(p, None, tr("Clear"), ShelfAction::Clear);
+        if self.items.len() > 1 {
+            pill(p, Some(GLYPH_ALL), tr("Drag all"), ShelfAction::All);
+        }
+        self.draw_switch(p, RectF { w: right - r.x, ..r }, hits);
+        right -= switch_w(p) + GAP;
+        let words = trf("{} on the shelf", &[&self.items.len()]);
+        p.text(self.trouble.map_or(words.as_str(), tr), RectF { x: r.x + 2.0, w: right - r.x - 4.0, ..r }, &st);
+    }
+
+    /// Copy or Move, at the right end of `r`.
+    fn draw_switch(&self, p: &mut Painter, r: RectF, hits: &mut Vec<HitRegion>) {
+        let theme = p.theme.clone();
+        let sw = switch_w(p);
+        let whole = RectF { x: r.x + r.w - sw, w: sw, ..r };
+        p.round_rect(whole, whole.h / 2.0, faint(theme.text, 0x12));
+        let w = sw / 2.0;
+        for (i, (label, moves)) in [(tr("Copy"), false), (tr("Move"), true)].into_iter().enumerate() {
+            let half = RectF { x: whole.x + i as f32 * w, w, ..whole };
+            let on = self.moves == moves;
+            if on {
+                p.round_rect(half.inset(2.0), half.h / 2.0 - 2.0, faint(theme.accent, 0x40));
+            }
+            let color = if on { theme.text } else { theme.subtext };
+            p.text(label, half, &TextStyle { size: 12.0, weight: 600, color, align: Align::Center, ..TextStyle::default() });
+            hits.push(HitRegion { rect: half, action: Action::Shelf(ShelfAction::Moves(moves)), drag: false });
+        }
+    }
+
+    fn draw_tile(&self, p: &mut Painter, r: RectF, i: &Item, hits: &mut Vec<HitRegion>) {
+        let theme = p.theme.clone();
+        let gone = self.gone.contains(&i.path);
+        p.round_rect(r, 10.0, faint(theme.text, if gone { 0x08 } else { 0x12 }));
+        let place = RectF { x: r.x + (r.w - PICTURE) / 2.0, y: r.y + 9.0, w: PICTURE, h: PICTURE };
+        match self.pictures.get(&i.path).filter(|_| !gone) {
+            Some(b) => {
+                let px = unsafe { b.GetPixelSize() };
+                p.image(b, fitted((px.width, px.height), place), 4.0);
+            }
+            None => p.icon(GLYPH_FILE, place, 26.0, theme.subtext),
+        }
+        let st = TextStyle { size: 11.0, color: if gone { theme.subtext } else { theme.text }, align: Align::Center, ..TextStyle::default() };
+        let words = if gone { tr("Not there now").into() } else { i.name() };
+        p.text(&words, RectF { x: r.x + 6.0, y: r.y + r.h - 24.0, w: r.w - 12.0, h: 18.0 }, &st);
+        hits.push(HitRegion { rect: r, action: Action::Shelf(ShelfAction::Show(i.path.clone())), drag: false });
+        let x = RectF { x: r.x + r.w - 21.0, y: r.y + 1.0, w: 20.0, h: 20.0 };
+        p.icon(GLYPH_REMOVE, x, 8.0, theme.subtext);
+        hits.push(HitRegion { rect: x, action: Action::Shelf(ShelfAction::Remove(i.path.clone())), drag: false });
+    }
+
+    fn draw_tiles(&mut self, p: &mut Painter, r: RectF, hits: &mut Vec<HitRegion>) {
+        let across = (((r.w + GAP) / (TILE_MIN + GAP)) as usize).max(1);
+        let w = (r.w + GAP) / across as f32 - GAP;
+        let rows = self.items.len().div_ceil(across) as f32;
+        self.scroll = self.scroll.min(rows * (TILE_H + GAP) - GAP - r.h).max(0.0);
+        crate::ui::scroll::report(r, self.scroll, rows * (TILE_H + GAP) - GAP, false);
+        p.push_clip(r);
+        let mut mine = Vec::new();
+        for (n, i) in self.items.iter().enumerate() {
+            let (col, row) = ((n % across) as f32, (n / across) as f32);
+            let t = RectF { x: r.x + col * (w + GAP), y: r.y + row * (TILE_H + GAP) - self.scroll, w, h: TILE_H };
+            if t.y + t.h > r.y && t.y < r.y + r.h {
+                self.draw_tile(p, t, i, &mut mine);
+            }
+        }
+        p.pop_clip();
+        // Only what can be seen can be clicked.
+        hits.extend(mine.into_iter().filter_map(|h| {
+            let top = h.rect.y.max(r.y);
+            let low = (h.rect.y + h.rect.h).min(r.y + r.h);
+            (low > top).then_some(HitRegion { rect: RectF { y: top, h: low - top, ..h.rect }, ..h })
+        }));
+    }
+}
+
+impl Panel for ShelfPanel {
+    fn id(&self) -> PanelId {
+        PanelId::Shelf
+    }
+
+    fn on_open(&mut self, ctx: &mut Ctx) {
+        self.load(data_dir().join("shelf.json"));
+        self.look(Duration::ZERO, ctx.tx);
+    }
+
+    fn on_close(&mut self, _ctx: &mut Ctx) {
+        self.dragged = None;
+        self.trouble = None;
+        self.scroll = 0.0;
+    }
+
+    fn draw(&mut self, p: &mut Painter, area: RectF, hits: &mut Vec<HitRegion>) {
+        self.area = area;
+        if let Some(convert) = self.dragged {
+            self.draw_zones(p, area, convert);
+            return;
+        }
+        if self.items.is_empty() {
+            let theme = p.theme.clone();
+            p.round_rect(area, RADIUS, faint(theme.text, 0x0C));
+            sign(p, area, GLYPH_SHELF, theme.subtext, tr("Drop files here"), tr("Then go to another folder or app and drag them out again"));
+            return;
+        }
+        self.draw_head(p, RectF { h: HEAD, ..area }, hits);
+        self.draw_tiles(p, RectF { y: area.y + HEAD + 8.0, h: area.h - HEAD - 8.0, ..area }, hits);
+    }
+
+    fn on_action(&mut self, a: &Action, ctx: &mut Ctx) -> bool {
+        let Action::Shelf(a) = a else { return false };
+        match a {
+            ShelfAction::Show(path) => {
+                if !self.gone.contains(path) {
+                    show_in_folder(path);
+                }
+            }
+            ShelfAction::Drag(path) => self.drag(vec![path.clone()], ctx.tx),
+            ShelfAction::DragAll => self.drag(self.items.iter().map(|i| i.path.clone()).collect(), ctx.tx),
+            ShelfAction::Remove(path) => {
+                let items = self.items.iter().filter(|i| i.path != *path).cloned().collect();
+                self.trouble = None;
+                self.set(items);
+            }
+            ShelfAction::Moves(on) => {
+                self.moves = *on;
+                self.trouble = None;
+                self.save();
+            }
+            ShelfAction::All => self.trouble = Some(k!("Hold it down and drag")),
+            ShelfAction::Clear => {
+                self.trouble = None;
+                self.set(Vec::new());
+            }
+        }
+        true
+    }
+
+    fn on_event(&mut self, e: &AppEvent, ctx: &mut Ctx) -> bool {
+        let AppEvent::Shelf(news) = e else { return false };
+        match news {
+            News::Over { convert, .. } => self.dragged = Some(*convert),
+            News::Left => return self.dragged.take().is_some(),
+            News::Dropped { files, convert, .. } => {
+                self.dragged = None;
+                if self.for_tools(*convert) {
+                    ctx.tx.send(AppEvent::Tool(tools::News::Files(files.clone())));
+                    return true;
+                }
+                self.load(data_dir().join("shelf.json"));
+                self.take(files);
+                self.look(Duration::ZERO, ctx.tx);
+            }
+            News::Looked(looked) => {
+                self.gone = looked.iter().filter(|(_, there)| !there).map(|(p, _)| p.clone()).collect();
+                let items = without_moved(&self.items, looked);
+                self.set(items);
+            }
+            News::Picture { of, size, pixels } => match upload_pbgra(ctx.dev, size.0, size.1, pixels) {
+                Ok(b) => {
+                    self.pictures.insert(of.clone(), b);
+                }
+                Err(e) => log::debug(&format!("shelf picture failed: {e}")),
+            },
+        }
+        true
+    }
+
+    fn on_hover(&mut self, x: f32, y: f32) {
+        self.at = (x, y);
+    }
+
+    fn smooth_wheel(&self) -> bool {
+        true
+    }
+
+    fn set_scroll(&mut self, v: f32) {
+        self.scroll = v;
+    }
+
+    fn on_wheel(&mut self, delta: i32) -> bool {
+        self.scroll -= delta as f32 / 120.0 * (TILE_H + GAP);
+        true
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::ui::painter::shot;
+
+    #[test]
+    fn what_is_dropped_is_there_again_next_time() {
+        let file = kept::test_file("shelf");
+        let mut s = ShelfPanel::new();
+        s.load(file.clone());
+        assert!(!s.moves, "files are only moved once that was chosen");
+        s.moves = true;
+        s.take(&["D:/a.txt".into(), "D:/b".into()]);
+        let mut again = ShelfPanel::new();
+        again.load(file.clone());
+        assert_eq!(again.items, s.items);
+        assert_eq!((again.items.len(), again.moves), (2, true));
+        std::fs::remove_file(file).unwrap();
+    }
+
+    #[test]
+    fn where_it_is_dropped_says_what_for() {
+        let mut s = ShelfPanel { area: RectF { x: 0.0, y: 40.0, w: 500.0, h: 200.0 }, ..ShelfPanel::default() };
+        s.on_hover(450.0, 100.0);
+        assert!(s.for_tools(true) && !s.for_tools(false));
+        s.on_hover(100.0, 100.0);
+        assert!(!s.for_tools(true));
+    }
+
+    fn filled(p: &mut Painter) -> ShelfPanel {
+        let mut s = ShelfPanel::new();
+        let names = ["Holiday photo.jpg", "Report 2026.docx", "Budget.xlsx", "Song.mp3", "Sunset.png", "Trip plan.pdf", "Project", "A very long name of a file.txt"];
+        s.items = names.iter().map(|n| Item { path: format!("D:/{n}"), out: false }).collect();
+        let looks = [
+            (1, '\u{E8A5}', Rgba(0x2B, 0x7C, 0xD3, 0xFF)),
+            (2, '\u{E80A}', Rgba(0x21, 0x8C, 0x5A, 0xFF)),
+            (3, '\u{E8D6}', Rgba(0xE0, 0x5A, 0x8A, 0xFF)),
+            (5, '\u{EA90}', Rgba(0xD2, 0x3B, 0x3B, 0xFF)),
+            (6, '\u{E8B7}', Rgba(0xE8, 0xA8, 0x38, 0xFF)),
+            (7, '\u{E8A5}', Rgba(0x6C, 0x74, 0x80, 0xFF)),
+        ];
+        for (i, glyph, c) in looks {
+            let icon = shot::app_icon(p, 88, glyph, c);
+            s.pictures.insert(s.items[i].path.clone(), icon);
+        }
+        for (i, kind) in [(0, 1), (4, 3)] {
+            let photo = shot::landscape(p, 112, 76, kind);
+            s.pictures.insert(s.items[i].path.clone(), photo);
+        }
+        s
+    }
+
+    #[test]
+    #[ignore = "a picture for the README"]
+    fn picture_shelf() {
+        shot::tab(PanelId::Shelf, |p, area, hits| filled(p).draw(p, area, hits));
+    }
+
+    /// A file over the island, and then on the shelf.
+    #[test]
+    #[ignore = "for scripts/film.py"]
+    fn film_shelf() {
+        let mut over = ShelfPanel { dragged: Some(true), at: (150.0, 130.0), ..ShelfPanel::default() };
+        shot::tab_as("film-shelf-000", PanelId::Shelf, |p, area, hits| over.draw(p, area, hits));
+        shot::tab_as("film-shelf-001", PanelId::Shelf, |p, area, hits| {
+            let mut s = filled(p);
+            s.items.truncate(1);
+            s.draw(p, area, hits);
+        });
+    }
+
+    /// Its other looks: empty at the small width, files over it at the usual.
+    #[test]
+    #[ignore = "pictures to look at"]
+    fn look_shelf() {
+        let small = std::env::var("NP_WIDTH").is_ok_and(|w| w == "520");
+        let mut s = ShelfPanel { dragged: (!small).then_some(true), at: (450.0, 100.0), ..ShelfPanel::default() };
+        shot::tab(PanelId::Shelf, |p, area, hits| s.draw(p, area, hits));
+    }
+}

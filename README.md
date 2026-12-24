@@ -1,1 +1,165 @@
-PGRpdiBhbGlnbj0iY2VudGVyIj4KICA8aW1nIHNyYz0iZG9jcy9kb3dubG9hZC9pY29uLnBuZyIgd2lkdGg9IjExMiIgYWx0PSJQaXhlbFBlcmNoIOWbvuaghyI+CiAgPGgxPlBpeGVsUGVyY2ggwrcgV2luZG93cyAxMSDngbXliqjlsps8L2gxPgogIDxwPumhtumDqOeBteWKqOWymyArIOeOu+eSgyBEb2Nr77yM5Y2V5paH5Lu2IFJ1c3Qg5bqU55So77yb5pys5LuT5bqT5pivIDEuMy4wIOiHquWumuS5ieWinuW8uueJiOOAgjwvcD4KICA8cD4KICAgIDxhIGhyZWY9Imh0dHBzOi8vZ2l0aHViLmNvbS9EWk01MjAvcGl4ZWxwZXJjaC9yZWxlYXNlcy9sYXRlc3QiPjxpbWcgYWx0PSLkuIvovb3lronoo4UiIHNyYz0iaHR0cHM6Ly9pbWcuc2hpZWxkcy5pby9iYWRnZS/kuIvovb3lronoo4UtR2l0SHViJTIwUmVsZWFzZS1lODM4NGY/c3R5bGU9ZmxhdC1zcXVhcmUiPjwvYT4KICAgIDxhIGhyZWY9Imh0dHBzOi8vZ2l0aHViLmNvbS9Sb3ZlcjEyMTgvUGl4ZWxQZXJjaCI+PGltZyBhbHQ9IuS4iua4uOmhueebriIgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL+S4iua4uC1Sb3ZlcjEyMTglMkZQaXhlbFBlcmNoLWU5OTA0Mz9zdHlsZT1mbGF0LXNxdWFyZSI+PC9hPgogICAgPGEgaHJlZj0iaHR0cHM6Ly9naXRodWIuY29tL0RaTTUyMC9waXhlbHBlcmNoL3JlbGVhc2VzL2xhdGVzdCI+PGltZyBhbHQ9IuacgOaWsOeJiOacrCIgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2dpdGh1Yi92L3JlbGVhc2UvRFpNNTIwL3BpeGVscGVyY2g/c3R5bGU9ZmxhdC1zcXVhcmUmbGFiZWw95pyA5paw54mI5pysIj48L2E+CiAgICA8aW1nIGFsdD0iV2luZG93cyIgc3JjPSJodHRwczovL2ltZy5zaGllbGRzLmlvL2JhZGdlL1dpbmRvd3MtMTElMjB4NjQtMDA3OGQ0P3N0eWxlPWZsYXQtc3F1YXJlIj4KICAgIDxpbWcgYWx0PSJSdXN0IiBzcmM9Imh0dHBzOi8vaW1nLnNoaWVsZHMuaW8vYmFkZ2UvUnVzdC0yMDI0JTIwZWRpdGlvbi1kZWE1ODQ/c3R5bGU9ZmxhdC1zcXVhcmUiPgogIDwvcD4KPC9kaXY+CgotLS0KCiMjIOi/meaYr+S7gOS5iAoKKipQaXhlbFBlcmNoKiog5piv6LeR5ZyoIFdpbmRvd3MgMTEg6aG26YOo55qE54G15Yqo5bKb5LiO546755KDIERvY2vvvJrmlLbotbfml7bmmK/kuIDmnprmmL7npLrml6XmnJ/lkozml7bpl7TnmoTlsI/og7blm4rvvIzpvKDmoIfnp7vkuIrljrvljbPlj6/lsZXlvIDpn7PkuZDjgIHmkJzntKLjgIHliarotLTmnb/jgIHml6XljobjgIHlvoXlip7jgIHmlofku7bmnrbjgIHlpKnmsJTjgIHlv6vmjbforr7nva7nrYnpnaLmnb/vvJvlvIDlkK8gRG9jayDlkI7ov5jlj6/ku6Xmm7/ku6Pns7vnu5/ku7vliqHmoI/jgILmlbTkuKrlupTnlKjmmK/kuIDkuKrnuqYgMyBNQiDnmoTljZXmlofku7YgUnVzdCDnqIvluo/vvIzphY3nva7lkozorrDlvZXlhajpg6jkv53lrZjlnKjmnKzmnLogYGRhdGFcYCDnm67lvZXjgIIKCuacrOS7k+W6k+aYr+S4iua4uCBbUm92ZXIxMjE4L1BpeGVsUGVyY2hdKGh0dHBzOi8vZ2l0aHViLmNvbS9Sb3ZlcjEyMTgvUGl4ZWxQZXJjaCkgYHYxLjMuMGAg55qEKirpnZ7lrpjmlrnoh6rlrprkuYnlop7lvLrniYgqKu+8muS/neeVmeWumOaWuSAxLjMuMCDlhajpg6jlip/og73kuI7kv67lpI3vvIzlubbliqDlhaXlpJrmupDmrYzor43vvIjlkKsgUVEg6Z+z5LmQ77yJ44CB5Y+v5ouW5Yqo54G15Yqo5bKb5LiO5aSN5Y6f5YWl5Y+j44CB5Lit5paH5LiJ5q615pel5pyf5biD5bGA44CB5Lit5paH5Zyw5ZCN5aSp5rCU5YWc5bqV44CB5YWo5bqU55So5rWB55WF5bqm5L+u5aSN5ZKM6Ieq5a6a5LmJ5bqU55So5Zu+5qCH44CC6Ieq5Yqo5pu05paw5bey5YWz6Zet77yM6YG/5YWN5a6Y5pa55pu05paw5Zmo6KaG55uW5ZCO5LiN6K+G5Yir6Ieq5a6a5LmJ5YGP56e76YWN572u44CCCgojIyDnlYzpnaLpooTop4gKCiFbUGl4ZWxQZXJjaCDnlYzpnaLmvJTnpLpdKGRvY3MvcGljdHVyZXMvZmlsbS53ZWJwKQoKKuS4iuWbvuS4uuWumOaWuSAxLjMuMCDlip/og73mvJTnpLrvvJvmnKzku5PlupPnmoToh6rlrprkuYnmlLnliqjop4HkuIvmlrnjgIzoh6rlrprkuYnlop7lvLrjgI3kuI7jgIzniYjmnKzorrDlvZXjgI3jgIIqCgojIyDkuIvovb3lronoo4UKCnwg56uvIHwg5a6J6KOF5YyFIHwg6YCC55SoIHwg6K+05piOIHwKfCAtLS0gfCAtLS0gfCAtLS0gfCAtLS0gfAp8IFdpbmRvd3MgfCBbcGl4ZWxwZXJjaC5leGVdKGh0dHBzOi8vZ2l0aHViLmNvbS9EWk01MjAvcGl4ZWxwZXJjaC9yZWxlYXNlcy9sYXRlc3QvZG93bmxvYWQvcGl4ZWxwZXJjaC5leGUpIHwgV2luZG93cyAxMSB4NjQgfCDlhY3lronoo4XljZXmlofku7bvvIzmlL7liLDlm7rlrprnm67lvZXlj4zlh7vov5DooYzvvJvphY3nva7lrZjlkIznm67lvZUgYGRhdGFcYO+8jOimhuebliBleGUg5Y2z5Y+v5Y2H57qnIHwKCi0gKirkuIvovb3pobUgLyDlhajpg6jniYjmnKwqKu+8mjxodHRwczovL2dpdGh1Yi5jb20vRFpNNTIwL3BpeGVscGVyY2gvcmVsZWFzZXM+Ci0gKirlvZPliY3niYjmnKwqKu+8muS7pSA8aHR0cHM6Ly9naXRodWIuY29tL0RaTTUyMC9waXhlbHBlcmNoL3JlbGVhc2VzL2xhdGVzdD4g5Li65YeG77yb5LuOIGBidWlsZC0yMGAg6LW35bey5YaF572u6Ieq5a6a5LmJ5Zu+5qCH44CCCi0gKirmupDnoIEqKu+8muWujOaVtCBSdXN0IOa6kOeggeW3suWcqOacrOS7k+W6k++8iGBzcmNcYOOAgWByZXNcYOOAgWBDYXJnby50b21sYO+8ie+8jOaehOW7uuS4juWPkeW4g+iEmuacrOingSBgLmdpdGh1Ylx3b3JrZmxvd3NcYnVpbGQueW1sYOOAggotIOWuieijheWMheacquetvuWQje+8mldpbmRvd3Mg6Iul5o+Q56S644CM5bey5L+d5oqk5L2g55qE55S16ISR44CN77yM54K544CM5pu05aSa5L+h5oGv44CN4oaS44CM5LuN6KaB6L+Q6KGM44CN44CC5byA5ZCvIFNtYXJ0IEFwcCBDb250cm9sIOeahOezu+e7n+WPr+iDveebtOaOpeaLpuaIquacquetvuWQjeeoi+W6j++8jOWPr+WcqOezu+e7n+iuvue9ruS4reWFs+mXreWQjuWGjeWuieijhe+8jOaIluiHquihjOS7jua6kOeggeaehOW7uuOAggotIOacrOiHquWumuS5ieeJiOW3suWFs+mXreWumOaWueiHquWKqOabtOaWsO+8mumBv+WFjeWumOaWueabtOaWsOWZqOimhuebliBgcGl4ZWxwZXJjaC5leGVgIOWQjuS4jeivhuWIqyBgb2Zmc2V0X3hgIC8gYG9mZnNldF95YO+8jOWvvOiHtOS9jee9ruS4jumFjee9rueci+i1t+adpeS4ouWkseOAggotIOWMheWGheS4uue6r+WHgOWJr+acrO+8jOS4jeWQq+WOhuWPsumFjee9ruS4juS4quS6uuaVsOaNruOAggoKIyMg5b+r6YCf5byA5aeLCgoxLiDkuIvovb0gYHBpeGVscGVyY2guZXhlYO+8jOaUvuWIsOS4gOS4quWbuuWumuebruW9le+8iOS+i+WmgiBgRTpcQXBwU3RvcmVEb3dubG9hZFxQaXhlbFBlcmNoXGDvvInvvIzlj4zlh7vov5DooYzjgILku6XlkI7np7vliqjnqIvluo/ml7bvvIzmiorlkIznm67lvZXnmoQgYGRhdGFcYCDkuIDotbfluKbotbDjgIIKMi4g6byg5qCH56e75Yiw5bGP5bmV6aG26YOo6IO25ZuK5Y2z5bGV5byA77yb5Y+z6ZSu5omY55uY6YeM55qEIFBpeGVsUGVyY2gg5Zu+5qCH5omT5byA44CM6K6+572u44CN44CC5omA5pyJ6Z2i5p2/6YO95Y+v5Lul5Zyo6K6+572u6YeM5Y2V54us5byA5YWz44CCCjMuIOmmluasoeWQr+WKqOS8muWcqOeoi+W6j+ebruW9leeUn+aIkCBgZGF0YVxjb25maWcudG9tbGDvvJvmi5bliqjngbXliqjlspvlkI7vvIxgb2Zmc2V0X3hgIC8gYG9mZnNldF95YCDkvJroh6rliqjkv53lrZjvvIzph43lkK/lkI7ku43lnKjljp/kvY3nva7jgIIKNC4g5aaC5p6c5L2N572u5ouW5Lmx5LqG77ya54K55bGV5byA6aG155qE44CM5aSN5Y6f5Zu+5qCH44CN77yM5oiW5Yiw44CM6K6+572uIOKGkiDluLjop4Qg4oaSIOi/mOWOn+WIneWni+S9jee9ruOAjeOAggo1LiDpnIDopoHpgJrnn6XmoI/mtojmga/ml7bvvIzlnKjjgIzorr7nva4g4oaSIOmAmuefpeOAjeWFgeiuuCBXaW5kb3dzIOmAmuefpeadg+mZkO+8m+S4jeWFgeiuuOS5n+S4jeW9seWTjeWFtuS7luWKn+iDveOAggoKPiDopobnm5bljYfnuqfliY3lhYjpgIDlh7rml6fniYjvvIzmm7/mjaIgYHBpeGVscGVyY2guZXhlYCDljbPlj6/vvIxgZGF0YVxgIOebruW9leWSjOmFjee9ruS/neaMgeS4jeWPmOOAggoKIyMg5Yqf6IO95LiO6aG16Z2iCgp8IOmdouadvyB8IOWFpeWPoyB8IOiDveeci+S7gOS5iCAvIOiDveWBmuS7gOS5iCB8CnwgLS0tIHwgLS0tIHwgLS0tIHwKfCDngbXliqjlspsgfCDlsY/luZXpobbpg6jlsYXkuK3vvIjlj6/mi5bliqjvvIkgfCDmlLbotbfmgIHmmL7npLrjgIzml6XmnJ8g5ZGo5YegIOaXtumXtOOAje+8m+aCrOWBnOaIlueCueWHu+WxleW8gOmfs+S5kOOAgeaQnOe0ouOAgeaXpeWOhuOAgeW+heWKnuOAgeaWh+S7tuaetuOAgeWwj+e7hOS7tuOAgeWJqui0tOadv+etiemdouadvyB8Cnwg6Z+z5LmQIHwg5bGV5byA6aG1IOKGkiDpn7PkuZAgfCDot5/pmo/ns7vnu5/mraPlnKjmkq3mlL7nmoTlqpLkvZPvvIzov5vluqbkuI7pn7Pph4/mjqfliLbjgIHlkIzmraXmrYzor43vvJvmlLbotbfog7blm4rnrKzkuozooYzmmL7npLrlvZPliY3mrYzor43ooYwgfAp8IOWkqeawlCB8IOWxleW8gOmhtSDihpIg5bCP57uE5Lu2IHwgT3Blbi1NZXRlbyDlpKnmsJTkuI7lpJrml6XpooTmiqXvvJvmlK/mjIHkuK3mlofljLrljr8gLyDlnLDlkI3mkJzntKLkuI7luLjnlKjln47luIIgfAp8IOaXpeWOhiAmIOW+heWKniB8IOWxleW8gOmhtSDihpIg5pel5Y6GIC8g5b6F5YqeIHwg5pyI6KeG5Zu+5LiO6Ieq54S26K+t6KiA5o+Q6YaS77yI5aaCIGBjYWxsIG11bSA2cG1g44CBYHRlYSBpbiA1IG1pbmDvvInvvJvlj6/orqLpmIUgR29vZ2xlIC8gT3V0bG9vayAvIFRvZG9pc3Qg5pel5Y6G6ZO+5o6lIHwKfCDmlofku7bmnrYgfCDlsZXlvIDpobUg4oaSIOaWh+S7tuaetiB8IOaKiuaWh+S7tuaLluWIsOWym+S4iuaaguWtmO+8jOWIh+aNouebruW9leWQjuWGjeaLluWHuu+8m+WPr+mAieaLqeWkjeWItuaIluenu+WKqCB8Cnwg5pCc57SiIHwgYEFsdCtTcGFjZWAg5oiW5bGV5byA6aG1IOKGkiDmkJzntKIgfCDmjInlkI3np7Dmn6Xmib7lupTnlKjjgIFXaW5kb3dzIOiuvue9ruWSjOaWh+S7tu+8m+epuuaQnOe0ouaYvuekuuacgOi/kSAxMCDpobkgfAp8IOWJqui0tOadvyB8IOWxleW8gOmhtSDihpIg5Ymq6LS05p2/IHwg5Ymq6LS05p2/5Y6G5Y+y77ya57KY6LS044CB5Zu65a6a44CB5pCc57Si5oiW5ouW5Ye6IHwKfCDlt6XlhbcgfCDlsZXlvIDpobUg4oaSIOW3peWFtyB8IOaIquWbvuOAgeWbvueJhyAvIOmfs+mikSAvIOinhumikSAvIFBERiAvIE9mZmljZSDmlofmoaPmoLzlvI/ovazmjaLvvIjmnKzmnLrlrozmiJDvvIkgfAp8IOS7u+WKoeeuoeeQhuWZqCAmIOWxj+W5leS9v+eUqOaXtumXtCB8IOWxleW8gOmhtSDihpIg5Lu75Yqh566h55CG5ZmoIC8g5bGP5bmV5L2/55So5pe26Ze0IHwg5p+l55yL6L+b56iL6LWE5rqQ5Y2g55So5bm257uT5p2f5bqU55So77yb57uf6K6h5LuK5pel5Y+K6L+RIDcg5aSp5ZCE5bqU55So5L2/55So5pe26ZW/IHwKfCDpgJrnn6UgJiDlv6vpgJ/mjqfliLYgfCDlsZXlvIDpobUg4oaSIOmAmuefpSAvIOW/q+mAn+aOp+WItiB8IFdpbmRvd3Mg6YCa55+l5Lit5b+D5raI5oGv77yb6Z+z6YeP44CB5Lqu5bqm44CBV2ktRmnjgIHok53niZnjgIHlpJzpl7TmqKHlvI/nrYkgfAp8IOWjgee6uCAmIOWwj+e7hOS7tiB8IOWxleW8gOmhtSDihpIg5aOB57q4IC8g5bCP57uE5Lu2IHwg5YiG57G75aOB57q45LiO5q+P5pel5LiA5Zu+77yb5aSp5rCU44CB56OB55uY44CB6K6h5pe25Zmo562JIHwKfCDnjrvnkoMgRG9jayB8IOiuvue9riDihpIg5Lu75Yqh5qCP77yI6buY6K6k5YWz6Zet77yJIHwg5pu/5Luj5Lu75Yqh5qCP77ya5Zu65a6a5bqU55So44CB6L+Q6KGM5bqU55So5LiO56qX5Y+j6aKE6KeI44CB5omY55uY44CB6YCa55+l6KeS5qCH44CB5LiK5LiL5bem5Y+z5YGc6Z2g44CB6Ieq5Yqo6ZqQ6JePIHwKfCDorr7nva4gfCDmiZjnm5jlj7PplK4g4oaSIOiuvue9riB8IOW4uOinhOOAgeWkluinguOAgemdouadv+W8gOWFs+OAgemAmuefpeOAgemfs+S5kOOAgeaXpeWOhuOAgeS7u+WKoeagj+OAgeaVsOaNruS4juWFs+S6juetiSB8Cgrlhbbku5bog73lipvvvJoKCi0gKirlpJrmupDmrYzor40qKu+8mkxSQ0xJQuOAgee9keaYk+S6kemfs+S5kOOAgemFt+eLl+mfs+S5kOW5tuihjOafpeivou+8jOW5tuaOpeWFpSBRUSDpn7PkuZDmrYzor43mupDvvJvnsr7noa7ljLnphY3jgIHku4XmrYzlkI0gKyDml7bplb/lt67jgIHljrvmi6zlj7flkI7nvIDlhZzlupXjgIIKLSAqKuaLluWKqOS4juWkjeWOnyoq77ya5pS26LW35oCBIC8g5bGV5byA5oCB5Z2H5Y+v5ouW5Yqo77yM5L2N572u5YaZ5ZueIGBjb25maWcudG9tbGDvvJvlsZXlvIDpobXlpI3ljp/lm77moIfjgIHorr7nva7pobXjgIzov5jljp/liJ3lp4vkvY3nva7jgI3jgIIKLSAqKuS4reaWh+aXpeacn+W4g+WxgCoq77ya5pS26LW35oCB5oyJ44CMMTLmnIgyMeaXpeOAgOWRqOS4gOOAgOaXtumXtOOAjeS4ieauteaOkuW4g++8jOWbm+autemXtOi3neWdh+WIhuOAggotICoq5aSp5rCU5YWc5bqVKirvvJrkuK3mlofljLrljr8gLyDlnLDlkI3mkJzntKLlpLHotKXml7bpgJDnuqflm57pgIDvvIzpgb/lhY3jgIzmib7kuI3liLDor6XlnLDngrnjgI3jgIIKLSAqKua1geeVheW6pioq77yaMW1zIOWumuaXtuWZqOeyvuW6puOAgeWIh+aNoiB0YWIg5LiN6YeN572u5a6a5pe25Zmo44CBRGlyZWN0V3JpdGUg5paH5pys5biD5bGA57yT5a2Y44CB6K6+572u6aG15rua6L2u57yT5Yqo44CB5q2M6K+N5oyJ6ZyA6YeN57uY44CB6L+b56iL5o+P6L+w57yT5a2Y44CB5YiX6KGo5bmz5ruR5rua5Yqo5LiO5oKs5YGc6auY5Lqu44CCCi0gKirlrpjmlrkgMS4zLjAg5ZCI5bm2KirvvJrpgI/mmI7luqbmu5HmnaHjgIFXaW5kb3dzIOS4u+mimOiJsuOAgeaUtui1t+aAgeWujOWFqOmakOiXj+OAgeW5s+a7kea7muWKqCArIOe7hua7muWKqOadoSArIOWPr+aLluWKqCB0aHVtYuOAgeejgeebmOWNoeeJh+OAgURvY2sg6Lez6L2s5YiX6KGo44CB5pu05aSa5paH5Lu26aKE6KeI44CB5aSa5bGP5omY55uY5Zu+5qCH44CB5Zu65a6a5rWP6KeI5Zmo6YWN572u5paH5Lu277yM5Lul5Y+K5a6Y5pa5IDEuMy4wIOeahCBEb2NrIC8g54G15Yqo5bKbIC8g6K6+572u5L+u5aSN44CCCgojIyDoh6rlrprkuYnlop7lvLoKCnwg6aG5IHwg5a6Y5pa5IDEuMy4wIHwg5pys5LuT5bqT5aKe5by654mIIHwKfCAtLS0gfCAtLS0gfCAtLS0gfAp8IOatjOivjSB8IOWcqOe6v+atjOivjea6kCB8IOWinuWKoCBRUSDpn7PkuZDmrYzor43mupDvvJvnsr7noa7ljLnphY3jgIHmrYzlkI0gKyDml7bplb/kuI7ljrvmi6zlj7flkI7nvIDlhZzlupUgfAp8IOS9jee9riB8IOWbuuWumuWcqOmhtumDqOWxheS4rSB8IOWPr+aLluWKqOW5tuS/neWtmCBgb2Zmc2V0X3hgIC8gYG9mZnNldF95YO+8m+WxleW8gOmhteWkjeWOn+WbvuaghyArIOiuvue9rumhteOAjOi/mOWOn+WIneWni+S9jee9ruOAjSB8Cnwg5Lit5paH5pS26LW35oCBIHwg5pel5pyf5pe26Ze06aG65bqP5Zu65a6aIHwgYDEy5pyIMjHml6XjgIDlkajkuIDjgIDml7bpl7RgIOS4ieauteW4g+WxgO+8jOmXtOi3neWdh+WIhiB8Cnwg5aSp5rCUIHwg5Zyw5ZCN5p+l6K+iIHwg5Lit5paH5Yy65Y6/IC8g5Zyw5ZCN5p+l6K+i5YWc5bqVIHwKfCDmtYHnlYXluqYgfCDmoIflh4bmuLLmn5MgfCDlrprml7blmajjgIFEaXJlY3RXcml0ZSDnvJPlrZjjgIHmu5rova7nvJPliqjjgIHmjInpnIDph43nu5jjgIHlubPmu5Hmu5rliqjkuI7mgqzlgZzpq5jkuq4gfAp8IOiHquWKqOabtOaWsCB8IOWumOaWueabtOaWsOWZqCB8IOWFs+mXreabtOaWsOWZqO+8jOmBv+WFjeimhuebluiHquWumuS5ieeJiCBleGUg5LiO5YGP56e76YWN572uIHwKfCDlupTnlKjlm77moIcgfCDlrpjmlrnlm77moIcgfCDlhoXnva7oh6rlrprkuYnlm77moIfvvIhgcmVzL3BpeGVscGVyY2guaWNvYO+8iSB8CgojIyDlv6vmjbfplK4KCnwg5b+r5o236ZSuIHwg5L2c55SoIHwKfCAtLS0gfCAtLS0gfAp8IGBBbHQrU3BhY2VgIHwg5pCc57Si77ybRW50ZXIg5omT5byA77yMQ3RybCtFbnRlciDmiZPlvIDmiYDlnKjmlofku7blpLnvvIxFc2Mg5YWz6ZetIHwKfCBgQ3RybCtQcmludCBTY3JlZW5gIHwg5oiq5Zu+77yb5ouW6YCJ5Yy65Z+f5oiW54K55Ye756qX5Y+j77yMRW50ZXIg5oiq5YWo5bGP77yMRXNjIOWPlua2iCB8Cnwg6LWE5rqQ566h55CG5Zmo5Lit5oyJIGBTcGFjZWAgfCDpooTop4jpgInkuK3nmoTmlofku7YgfAp8IGBXaW4rMWAgfiBgV2luKzlgIHwg5byA5ZCvIERvY2sg5pe25omT5byAIERvY2sg5LiK5a+55bqU5L2N572u55qE5bqU55SoIHwKCuaQnOe0ouWSjOaIquWbvuW/q+aNt+mUruWPr+WcqOiuvue9rumHjOS/ruaUueaIluWFs+mXre+8m+aKiiBgQWx0K1NwYWNlYCDmlLnmiJDlhbbku5bplK7lkI7vvIxXaW5kb3dzIOWOn+acrOeahOeql+WPo+iPnOWNleW/q+aNt+mUruS8muiHquWKqOaBouWkjeOAggoKIyMg5pWw5o2u44CB5aSH5Lu95LiO572R57ucCgotIOmFjee9ru+8mmBkYXRhXGNvbmZpZy50b21sYO+8iOWQqyBgb2Zmc2V0X3hgIC8gYG9mZnNldF95YCDnrYnlpJbop4LkuI7kvY3nva7orr7nva7vvInjgIIKLSDlhbbku5bmlbDmja7vvJpgZGF0YVxjbGlwYm9hcmRcYO+8iOWJqui0tOadv+WOhuWPsu+8ieOAgWBkYXRhXHdhbGxwYXBlcnNcYO+8iOWjgee6uOe8k+WtmO+8ieOAgWBkYXRhXHNjcmVlbnRpbWUuanNvbmDvvIjlsY/luZXkvb/nlKjml7bpl7TvvInjgIFgZGF0YVxkZGMtc2tpcC50eHRg77yI5pi+56S65ZmoIEREQyDot7Pov4forrDlvZXvvInjgIIKLSDlpIfku73vvJrpgIDlh7rnqIvluo/lkI7mlbTkvZPlpI3liLYgYGRhdGFcYCDnm67lvZXljbPlj6/vvJvmjaLmnLrmiJbopobnm5bljYfnuqfml7bmlL7lm54gZXhlIOWQjOe6p+ebruW9leOAggotIOe9kee7nO+8muatjOivje+8iExSQ0xJQiAvIOe9keaYk+S6kemfs+S5kCAvIOmFt+eLl+mfs+S5kCAvIFFRIOmfs+S5kO+8ieOAgeWkqeawlO+8iE9wZW4tTWV0ZW8g5Zyw55CG57yW56CB5LiO6aKE5oql77yJ44CB5pel5Y6G6K6i6ZiF77yIR29vZ2xlIC8gT3V0bG9vayAvIFRvZG9pc3Qg55qEIGlDYWwg6ZO+5o6l77yJ44CB5aOB57q477yI5b+F5bqUIC8gV2FsbGhhdmVuIOetie+8ieaMieWKn+iDveiuv+mXru+8m+aXoOi0puWPt+S9k+ezu++8jOS4jeaUtumbhuS9v+eUqOaVsOaNruOAggotIOiHquWKqOabtOaWsOW3suWFs+mXre+8m+mcgOimgeWNh+e6p+aXtuS7jiBSZWxlYXNlcyDkuIvovb3mlrDniYggYHBpeGVscGVyY2guZXhlYCDopobnm5bljbPlj6/jgIIKCiMjIOacrOWcsOaehOW7uuS4juWPkeW4gwoKYGBgcG93ZXJzaGVsbAojIDEpIOWuieijhSBzdGFibGUgUnVzdCDlt6Xlhbfpk77vvIhXaW5kb3dzIE1TVkPvvIkKCiMgMikg5p6E5bu6CmNhcmdvIGJ1aWxkIC0tcmVsZWFzZSAtLWxvY2tlZAoKIyAzKSDov5DooYzmtYvor5UKY2FyZ28gdGVzdCAtLXJlbGVhc2UgLS1sb2NrZWQKCiMgNCkg5Lqn54mpCnRhcmdldFxyZWxlYXNlXHBpeGVscGVyY2guZXhlCmBgYAoKLSDmnoTlu7rlkI7pnIDopoHmioogYHBpeGVscGVyY2guZXhlYCDlhoXltYzmuIXljZXph4znmoQgYHBhY2thZ2VOYW1lPSJQaXhlbFBlcmNoLlNldHVwQXBwImAg562J6ZW/5pu/5o2i5Li6IGBwYWNrYWdlTmFtZT0iUGl4ZWxQZXJjaC5QZXJzb25hbCJg77yI55So5LqO6YCa55+l5p2D6ZmQ5YyF6Lqr5Lu977yJ77ybYC5naXRodWJcd29ya2Zsb3dzXGJ1aWxkLnltbGAg5Lya6Ieq5Yqo5a6M5oiQ6L+Z5LiA5q2l44CCCi0gYHJlcy9waXhlbHBlcmNoLmljb2Ag5piv5p6E5bu65pe25bWM5YWl55qE5ZSv5LiA5Zu+5qCH5rqQ77ybYHJlcy9hcHAucmNgIOmAmui/h+i1hOa6kCBJRCAxIOW8leeUqO+8jGBidWlsZC5yc2Ag6LSf6LSj5omT5YyF6LWE5rqQ44CCCi0g5o6o6YCB5YiwIGBtYWluYCDkvJrop6blj5EgR2l0SHViIEFjdGlvbnPvvJrmnoTlu7og4oaSIOabv+aNouWMhei6q+S7vSDihpIg6L+Q6KGM5rWL6K+VIOKGkiDlj5HluIMgYGJ1aWxkLU5gIFJlbGVhc2XvvJvmtYvor5Xml6Xlv5fpmo8gUmVsZWFzZSDkuIDlubbkuIrkvKDkuLogYHRlc3QubG9nYOOAggotIOa6kOeggeS4jeWQq+aehOW7uuS6p+eJqeOAgeaXpeW/l+S4juS4quS6uumFjee9ruOAggoKIyMg55uu5b2V57uT5p6ECgpgYGB0ZXh0CnBpeGVscGVyY2hcCuKUnOKUgCBzcmNcICAgICAgICAgICAgICAgICAgUnVzdCDmupDnoIHvvIjngbXliqjlspvjgIFEb2Nr44CB6K6+572u44CB6Z2i5p2/44CB5q2M6K+N44CB5aSp5rCU562J77yJCuKUnOKUgCByZXNcICAgICAgICAgICAgICAgICAg5Zu+5qCH44CBbWFuaWZlc3TjgIHotYTmupDohJrmnKzkuI7lhoXnva4gU1ZHCuKUnOKUgCBkb2NzXCAgICAgICAgICAgICAgICAg5oiq5Zu+44CB5ryU56S657Sg5p2Q5LiO5LiL6L295Zu+5qCHCuKUnOKUgCBwYWNrYWdlXCAgICAgICAgICAgICAgTVNJWCDljIXmuIXljZXkuI7lm77moIfotYTmupAK4pSc4pSAIHNjcmlwdHNcICAgICAgICAgICAgICDovoXliqnohJrmnKwK4pSc4pSAIENhcmdvLnRvbWwgLyBDYXJnby5sb2NrCuKUlOKUgCAuZ2l0aHViXHdvcmtmbG93c1wgICAg5p6E5bu644CB5rWL6K+V5LiOIFJlbGVhc2Ug5Y+R5biDCmBgYAoKIyMg54mI5pys6K6w5b2VCgp8IOeJiOacrCB8IOS4u+imgeWPmOWMliB8CnwgLS0tIHwgLS0tIHwKfCBidWlsZC0yMCB8IOWGhee9ruiHquWumuS5ieWbvuagh++8iGByZXMvcGl4ZWxwZXJjaC5pY29g77yJIHwKfCBidWlsZC0xOSB8IOWQiOW5tuWumOaWuSAxLjMuMCArIOWNoemhv+S/ruWkjSB8CnwgYnVpbGQtMTggfCDkuK3mlofmlLbotbfmgIHkuInmrrXluIPlsYDvvJrml6XmnJ8gLyDlkajlh6AgLyDml7bpl7QgfAp8IGJ1aWxkLTE3IHwg5pel5pyf56e76Iez5bem5L6n44CB5pe26Ze056e76Iez5Y+z5L6n77yM6Ze06Led5Z2H5YiGIHwKfCBidWlsZC0xNiB8IOS4reaWh+aXpeacn+agvOW8j+aUueS4uuOAjDEy5pyIMjHml6XjgI0gfAp8IGJ1aWxkLTE1IHwg5YWz6Zet5a6Y5pa56Ieq5Yqo5pu05paw5Zmo77yM5L+d5oqk6Ieq5a6a5LmJ6YWN572uIHwKfCBidWlsZC0xMyB8IOWFqOW6lOeUqOWNoemhv+S/ruWkjSB8CnwgYnVpbGQtMTEgfCBRUSDpn7PkuZDmrYzor43mupAgKyDlpKnmsJTlnLDngrnlhZzlupUgfAp8IGJ1aWxkLTEwIHwg5pS26LW35oCB5ouW5Yqo5LiN5YaN5bim5Yqo5LiL5bGC56qX5Y+jIHwKfCBidWlsZC05IHwg5bGV5byA6aG15aKe5Yqg5aSN5Y6f5Zu+5qCHIHwKfCBidWlsZC04IHwg54G15Yqo5bKb5pSv5oyB6Ieq5a6a5LmJ5ouW5Yqo5bm25L+d5a2Y5YGP56e7IHwKCiMjIOWuieWFqOS4juWjsOaYjgoKLSDmnKzpobnnm67kuLrpnZ7lrpjmlrnoh6rlrprkuYnlop7lvLrniYjvvIzln7rkuo4gW1JvdmVyMTIxOC9QaXhlbFBlcmNoXShodHRwczovL2dpdGh1Yi5jb20vUm92ZXIxMjE4L1BpeGVsUGVyY2gpIGB2MS4zLjBg77yM6YG15b6qIE1JVCDorrjlj6/vvJvkuIrmuLjniYjmnYPlvZLljp/kvZzogIXmiYDmnInjgIIKLSDlupTnlKjml6DotKblj7fkvZPns7vjgIHml6DpgaXmtYvvvJvmiYDmnInorr7nva7kuI7ljoblj7LmlbDmja7kv53lrZjlnKjmnKzmnLogYGRhdGFcYCDnm67lvZXjgIIKLSDmrYzor43jgIHlpKnmsJTjgIHml6XljobjgIHlo4HnurjnrYnlnKjnur/lhoXlrrnnlLHnrKzkuInmlrnmjqXlj6Pmj5DkvpvvvIzpnIDopoHogZTnvZHvvJvmjqXlj6PkuI3lj6/nlKjml7blr7nlupTlip/og73kvJrlm57pgIDmiJbmmL7npLrnqbrnirbmgIHjgIIKLSDoh6rlrprkuYnniYjlhbPpl63kuoblrpjmlrnoh6rliqjmm7TmlrDvvJvor7flj6rku47mnKzku5PlupMgUmVsZWFzZXMg5LiL6L2977yM5LiN6KaB5re355So5a6Y5pa55a6J6KOF5YyF6KaG55uW44CCCi0g5a6J6KOF5YyF5pyq562+5ZCN77yMV2luZG93cyBTbWFydFNjcmVlbiDmj5DnpLrlsZ7mraPluLjnjrDosaHvvJvlpoLkuI3mlL7lv4Plj6/oh6rooYzku47mupDnoIHmnoTlu7rjgIIKLSDmnKzpobnnm67ku4XkvpvlrabkuaDkuI7kuKrkurrkvb/nlKjjgII=
+<div align="center">
+  <img src="docs/download/icon.png" width="112" alt="PixelPerch 图标">
+  <h1>PixelPerch · Windows 11 灵动岛</h1>
+  <p>顶部灵动岛 + 玻璃 Dock，单文件 Rust 应用；本仓库是 1.3.0 自定义增强版。</p>
+  <p>
+    <a href="https://github.com/DZM520/pixelperch/releases/latest"><img alt="下载安装" src="https://img.shields.io/badge/下载安装-GitHub%20Release-e8384f?style=flat-square"></a>
+    <a href="https://github.com/Rover1218/PixelPerch"><img alt="上游项目" src="https://img.shields.io/badge/上游-Rover1218%2FPixelPerch-e99043?style=flat-square"></a>
+    <a href="https://github.com/DZM520/pixelperch/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/DZM520/pixelperch?style=flat-square&label=最新版本"></a>
+    <img alt="Windows" src="https://img.shields.io/badge/Windows-11%20x64-0078d4?style=flat-square">
+    <img alt="Rust" src="https://img.shields.io/badge/Rust-2024%20edition-dea584?style=flat-square">
+  </p>
+</div>
+
+---
+
+## 这是什么
+
+**PixelPerch** 是跑在 Windows 11 顶部的灵动岛与玻璃 Dock：收起时是一枚显示日期和时间的小胶囊，鼠标移上去即可展开音乐、搜索、剪贴板、日历、待办、文件架、天气、快捷设置等面板；开启 Dock 后还可以替代系统任务栏。整个应用是一个约 3 MB 的单文件 Rust 程序，配置和记录全部保存在本机 `data\` 目录。
+
+本仓库是上游 [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) `v1.3.0` 的**非官方自定义增强版**：保留官方 1.3.0 全部功能与修复，并加入多源歌词（含 QQ 音乐）、可拖动灵动岛与复原入口、中文三段日期布局、中文地名天气兜底、全应用流畅度修复和自定义应用图标。自动更新已关闭，避免官方更新器覆盖后不识别自定义偏移配置。
+
+## 界面预览
+
+![PixelPerch 界面演示](docs/pictures/film.webp)
+
+*上图为官方 1.3.0 功能演示；本仓库的自定义改动见下方「自定义增强」与「版本记录」。*
+
+## 下载安装
+
+| 端 | 安装包 | 适用 | 说明 |
+| --- | --- | --- | --- |
+| Windows | [pixelperch.exe](https://github.com/DZM520/pixelperch/releases/latest/download/pixelperch.exe) | Windows 11 x64 | 免安装单文件，放到固定目录双击运行；配置存同目录 `data\`，覆盖 exe 即可升级 |
+
+- **下载页 / 全部版本**：<https://github.com/DZM520/pixelperch/releases>
+- **当前版本**：以 <https://github.com/DZM520/pixelperch/releases/latest> 为准；从 `build-20` 起已内置自定义图标。
+- **源码**：完整 Rust 源码已在本仓库（`src\`、`res\`、`Cargo.toml`），构建与发布脚本见 `.github\workflows\build.yml`。
+- 安装包未签名：Windows 若提示「已保护你的电脑」，点「更多信息」→「仍要运行」。开启 Smart App Control 的系统可能直接拦截未签名程序，可在系统设置中关闭后再安装，或自行从源码构建。
+- 本自定义版已关闭官方自动更新：避免官方更新器覆盖 `pixelperch.exe` 后不识别 `offset_x` / `offset_y`，导致位置与配置看起来丢失。
+- 包内为纯净副本，不含历史配置与个人数据。
+
+## 快速开始
+
+1. 下载 `pixelperch.exe`，放到一个固定目录（例如 `E:\AppStoreDownload\PixelPerch\`），双击运行。以后移动程序时，把同目录的 `data\` 一起带走。
+2. 鼠标移到屏幕顶部胶囊即展开；右键托盘里的 PixelPerch 图标打开「设置」。所有面板都可以在设置里单独开关。
+3. 首次启动会在程序目录生成 `data\config.toml`；拖动灵动岛后，`offset_x` / `offset_y` 会自动保存，重启后仍在原位置。
+4. 如果位置拖乱了：点展开页的「复原图标」，或到「设置 → 常规 → 还原初始位置」。
+5. 需要通知栏消息时，在「设置 → 通知」允许 Windows 通知权限；不允许也不影响其他功能。
+
+> 覆盖升级前先退出旧版，替换 `pixelperch.exe` 即可，`data\` 目录和配置保持不变。
+
+## 功能与页面
+
+| 面板 | 入口 | 能看什么 / 能做什么 |
+| --- | --- | --- |
+| 灵动岛 | 屏幕顶部居中（可拖动） | 收起态显示「日期 周几 时间」；悬停或点击展开音乐、搜索、日历、待办、文件架、小组件、剪贴板等面板 |
+| 音乐 | 展开页 → 音乐 | 跟随系统正在播放的媒体，进度与音量控制、同步歌词；收起胶囊第二行显示当前歌词行 |
+| 天气 | 展开页 → 小组件 | Open-Meteo 天气与多日预报；支持中文区县 / 地名搜索与常用城市 |
+| 日历 & 待办 | 展开页 → 日历 / 待办 | 月视图与自然语言提醒（如 `call mum 6pm`、`tea in 5 min`）；可订阅 Google / Outlook / Todoist 日历链接 |
+| 文件架 | 展开页 → 文件架 | 把文件拖到岛上暂存，切换目录后再拖出；可选择复制或移动 |
+| 搜索 | `Alt+Space` 或展开页 → 搜索 | 按名称查找应用、Windows 设置和文件；空搜索显示最近 10 项 |
+| 剪贴板 | 展开页 → 剪贴板 | 剪贴板历史：粘贴、固定、搜索或拖出 |
+| 工具 | 展开页 → 工具 | 截图、图片 / 音频 / 视频 / PDF / Office 文档格式转换（本机完成） |
+| 任务管理器 & 屏幕使用时间 | 展开页 → 任务管理器 / 屏幕使用时间 | 查看进程资源占用并结束应用；统计今日及近 7 天各应用使用时长 |
+| 通知 & 快速控制 | 展开页 → 通知 / 快速控制 | Windows 通知中心消息；音量、亮度、Wi-Fi、蓝牙、夜间模式等 |
+| 壁纸 & 小组件 | 展开页 → 壁纸 / 小组件 | 分类壁纸与每日一图；天气、磁盘、计时器等 |
+| 玻璃 Dock | 设置 → 任务栏（默认关闭） | 替代任务栏：固定应用、运行应用与窗口预览、托盘、通知角标、上下左右停靠、自动隐藏 |
+| 设置 | 托盘右键 → 设置 | 常规、外观、面板开关、通知、音乐、日历、任务栏、数据与关于等 |
+
+其他能力：
+
+- **多源歌词**：LRCLIB、网易云音乐、酷狗音乐并行查询，并接入 QQ 音乐歌词源；精确匹配、仅歌名 + 时长差、去括号后缀兜底。
+- **拖动与复原**：收起态 / 展开态均可拖动，位置写回 `config.toml`；展开页复原图标、设置页「还原初始位置」。
+- **中文日期布局**：收起态按「12月21日　周一　时间」三段排布，四段间距均分。
+- **天气兜底**：中文区县 / 地名搜索失败时逐级回退，避免「找不到该地点」。
+- **流畅度**：1ms 定时器精度、切换 tab 不重置定时器、DirectWrite 文本布局缓存、设置页滚轮缓动、歌词按需重绘、进程描述缓存、列表平滑滚动与悬停高亮。
+- **官方 1.3.0 合并**：透明度滑条、Windows 主题色、收起态完全隐藏、平滑滚动 + 细滚动条 + 可拖动 thumb、磁盘卡片、Dock 跳转列表、更多文件预览、多屏托盘图标、固定浏览器配置文件，以及官方 1.3.0 的 Dock / 灵动岛 / 设置修复。
+
+## 自定义增强
+
+| 项 | 官方 1.3.0 | 本仓库增强版 |
+| --- | --- | --- |
+| 歌词 | 在线歌词源 | 增加 QQ 音乐歌词源；精确匹配、歌名 + 时长与去括号后缀兜底 |
+| 位置 | 固定在顶部居中 | 可拖动并保存 `offset_x` / `offset_y`；展开页复原图标 + 设置页「还原初始位置」 |
+| 中文收起态 | 日期时间顺序固定 | `12月21日　周一　时间` 三段布局，间距均分 |
+| 天气 | 地名查询 | 中文区县 / 地名查询兜底 |
+| 流畅度 | 标准渲染 | 定时器、DirectWrite 缓存、滚轮缓动、按需重绘、平滑滚动与悬停高亮 |
+| 自动更新 | 官方更新器 | 关闭更新器，避免覆盖自定义版 exe 与偏移配置 |
+| 应用图标 | 官方图标 | 内置自定义图标（`res/pixelperch.ico`） |
+
+## 快捷键
+
+| 快捷键 | 作用 |
+| --- | --- |
+| `Alt+Space` | 搜索；Enter 打开，Ctrl+Enter 打开所在文件夹，Esc 关闭 |
+| `Ctrl+Print Screen` | 截图；拖选区域或点击窗口，Enter 截全屏，Esc 取消 |
+| 资源管理器中按 `Space` | 预览选中的文件 |
+| `Win+1` ~ `Win+9` | 开启 Dock 时打开 Dock 上对应位置的应用 |
+
+搜索和截图快捷键可在设置里修改或关闭；把 `Alt+Space` 改成其他键后，Windows 原本的窗口菜单快捷键会自动恢复。
+
+## 数据、备份与网络
+
+- 配置：`data\config.toml`（含 `offset_x` / `offset_y` 等外观与位置设置）。
+- 其他数据：`data\clipboard\`（剪贴板历史）、`data\wallpapers\`（壁纸缓存）、`data\screentime.json`（屏幕使用时间）、`data\ddc-skip.txt`（显示器 DDC 跳过记录）。
+- 备份：退出程序后整体复制 `data\` 目录即可；换机或覆盖升级时放回 exe 同级目录。
+- 网络：歌词（LRCLIB / 网易云音乐 / 酷狗音乐 / QQ 音乐）、天气（Open-Meteo 地理编码与预报）、日历订阅（Google / Outlook / Todoist 的 iCal 链接）、壁纸（必应 / Wallhaven 等）按功能访问；无账号体系，不收集使用数据。
+- 自动更新已关闭；需要升级时从 Releases 下载新版 `pixelperch.exe` 覆盖即可。
+
+## 本地构建与发布
+
+```powershell
+# 1) 安装 stable Rust 工具链（Windows MSVC）
+
+# 2) 构建
+cargo build --release --locked
+
+# 3) 运行测试
+cargo test --release --locked
+
+# 4) 产物
+target\release\pixelperch.exe
+```
+
+- 构建后需要把 `pixelperch.exe` 内嵌清单里的 `packageName="PixelPerch.SetupApp"` 等长替换为 `packageName="PixelPerch.Personal"`（用于通知权限包身份）；`.github\workflows\build.yml` 会自动完成这一步。
+- `res/pixelperch.ico` 是构建时嵌入的唯一图标源；`res/app.rc` 通过资源 ID 1 引用，`build.rs` 负责打包资源。
+- 推送到 `main` 会触发 GitHub Actions：构建 → 替换包身份 → 运行测试 → 发布 `build-N` Release；测试日志随 Release 一并上传为 `test.log`。
+- 源码不含构建产物、日志与个人配置。
+
+## 目录结构
+
+```text
+pixelperch\
+├─ src\                  Rust 源码（灵动岛、Dock、设置、面板、歌词、天气等）
+├─ res\                  图标、manifest、资源脚本与内置 SVG
+├─ docs\                 截图、演示素材与下载图标
+├─ package\              MSIX 包清单与图标资源
+├─ scripts\              辅助脚本
+├─ Cargo.toml / Cargo.lock
+└─ .github\workflows\    构建、测试与 Release 发布
+```
+
+## 版本记录
+
+| 版本 | 主要变化 |
+| --- | --- |
+| build-20 | 内置自定义图标（`res/pixelperch.ico`） |
+| build-19 | 合并官方 1.3.0 + 卡顿修复 |
+| build-18 | 中文收起态三段布局：日期 / 周几 / 时间 |
+| build-17 | 日期移至左侧、时间移至右侧，间距均分 |
+| build-16 | 中文日期格式改为「12月21日」 |
+| build-15 | 关闭官方自动更新器，保护自定义配置 |
+| build-13 | 全应用卡顿修复 |
+| build-11 | QQ 音乐歌词源 + 天气地点兜底 |
+| build-10 | 收起态拖动不再带动下层窗口 |
+| build-9 | 展开页增加复原图标 |
+| build-8 | 灵动岛支持自定义拖动并保存偏移 |
+
+## 安全与声明
+
+- 本项目为非官方自定义增强版，基于 [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) `v1.3.0`，遵循 MIT 许可；上游版权归原作者所有。
+- 应用无账号体系、无遥测；所有设置与历史数据保存在本机 `data\` 目录。
+- 歌词、天气、日历、壁纸等在线内容由第三方接口提供，需要联网；接口不可用时对应功能会回退或显示空状态。
+- 自定义版关闭了官方自动更新；请只从本仓库 Releases 下载，不要混用官方安装包覆盖。
+- 安装包未签名，Windows SmartScreen 提示属正常现象；如不放心可自行从源码构建。
+- 本项目仅供学习与个人使用。

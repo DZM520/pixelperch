@@ -1,1 +1,215 @@
-Ly8hIFRha2VzIHRoZSB2b2x1bWUga2V5cyBmcm9tIFdpbmRvd3Mgd2hpbGUgdGhlIG5vdGNoIHNob3dzIHRoZSB2b2x1bWUKLy8hIHBvcHVwLCBzbyBXaW5kb3dzJyBvd24gdm9sdW1lIHBvcHVwIGRvZXNuJ3Qgc2hvdyBhcyB3ZWxsLgovLyEKLy8hIEEgbG93LWxldmVsIGtleWJvYXJkIGhvb2sgb24gaXRzIG93biB0aHJlYWQgKHNvIGEgYnVzeSBVSSB0aHJlYWQgY2FuJ3QKLy8hIGRlbGF5IHR5cGluZyBvciBnZXQgdGhlIGhvb2sgZHJvcHBlZCBieSBXaW5kb3dzKSBzd2FsbG93cyBWb2x1bWUgVXAsCi8vISBEb3duIGFuZCBNdXRlIGFuZCBtYWtlcyB0aGUgc2FtZSBjaGFuZ2UgdGhyb3VnaCBDb3JlIEF1ZGlvOyB0aGUgbm90Y2gKLy8hIGhlYXJzIGl0IHRocm91Z2ggaXRzIHVzdWFsIHZvbHVtZSBjYWxsYmFjay4gVGhhdCBpbmNsdWRlcyB2b2x1bWUga2V5cyBhCi8vISBwcm9ncmFtIHNlbmRzOiBtYW55IGxhcHRvcHMnIG93biBrZXlzIGFycml2ZSB0aGF0IHdheS4gRXZlcnkgb3RoZXIga2V5Ci8vISBwYXNzZXMgc3RyYWlnaHQgdGhyb3VnaCwgYW5kIG5vdGhpbmcgaXMgdGFrZW4gdW5sZXNzIGBzZXRfdGFraW5nKHRydWUpYC4KCnVzZSBzdGQ6OnN5bmM6OmF0b21pYzo6e0F0b21pY0Jvb2wsIEF0b21pY1UzMiwgT3JkZXJpbmd9Owp1c2Ugc3RkOjpzeW5jOjptcHNjOjpTZW5kZXI7CnVzZSBzdGQ6OnRocmVhZDo6Sm9pbkhhbmRsZTsKCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0xQQVJBTSwgTFJFU1VMVCwgV1BBUkFNfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6e0NPSU5JVF9NVUxUSVRIUkVBREVELCBDb0luaXRpYWxpemVFeH07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpMaWJyYXJ5TG9hZGVyOjpHZXRNb2R1bGVIYW5kbGVXOwp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6VGhyZWFkaW5nOjpHZXRDdXJyZW50VGhyZWFkSWQ7CnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OklucHV0OjpLZXlib2FyZEFuZE1vdXNlOjp7VktfVk9MVU1FX0RPV04sIFZLX1ZPTFVNRV9NVVRFLCBWS19WT0xVTUVfVVB9Owp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjp7CiAgICBDYWxsTmV4dEhvb2tFeCwgR2V0TWVzc2FnZVcsIEhDX0FDVElPTiwgS0JETExIT09LU1RSVUNULCBNU0csIFBNX05PUkVNT1ZFLCBQZWVrTWVzc2FnZVcsCiAgICBQb3N0VGhyZWFkTWVzc2FnZVcsIFNldFdpbmRvd3NIb29rRXhXLCBVbmhvb2tXaW5kb3dzSG9va0V4LCBXSF9LRVlCT0FSRF9MTCwgV01fQVBQLCBXTV9LRVlET1dOLCBXTV9RVUlULAogICAgV01fU1lTS0VZRE9XTiwKfTsKCnVzZSBjcmF0ZTo6Y29udHJvbHM6OmF1ZGlvOjpBdWRpbzsKdXNlIGNyYXRlOjpsb2c7CgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcpXQpwdWIgZW51bSBWb2x1bWVLZXkgewogICAgVXAsCiAgICBEb3duLAogICAgTXV0ZSwKfQoKaW1wbCBWb2x1bWVLZXkgewogICAgZm4gZnJvbV9yYXcodjogdXNpemUpIC0+IE9wdGlvbjxWb2x1bWVLZXk+IHsKICAgICAgICBbVm9sdW1lS2V5OjpVcCwgVm9sdW1lS2V5OjpEb3duLCBWb2x1bWVLZXk6Ok11dGVdLmludG9faXRlcigpLmZpbmQofGt8ICprIGFzIHVzaXplID09IHYpCiAgICB9Cn0KCi8vLyBUaGUgdm9sdW1lIGtleSBgdmtgIGlzLCBpZiBpdCBzaG91bGQgYmUgdGFrZW46IG5vdGhpbmcgdW5sZXNzIGB0YWtpbmdgLgpwdWIgZm4gdGFrZV9rZXkodms6IHUzMiwgdGFraW5nOiBib29sKSAtPiBPcHRpb248Vm9sdW1lS2V5PiB7CiAgICBpZiAhdGFraW5nIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIG1hdGNoIHUxNjo6dHJ5X2Zyb20odmspLm9rKCk/IHsKICAgICAgICBrIGlmIGsgPT0gVktfVk9MVU1FX1VQLjAgPT4gU29tZShWb2x1bWVLZXk6OlVwKSwKICAgICAgICBrIGlmIGsgPT0gVktfVk9MVU1FX0RPV04uMCA9PiBTb21lKFZvbHVtZUtleTo6RG93biksCiAgICAgICAgayBpZiBrID09IFZLX1ZPTFVNRV9NVVRFLjAgPT4gU29tZShWb2x1bWVLZXk6Ok11dGUpLAogICAgICAgIF8gPT4gTm9uZSwKICAgIH0KfQoKLy8vIFRoZSBsZXZlbCBvbmUga2V5IHByZXNzIG1vdmVzIHRvOiB0aGUgbmV4dCBldmVuIHBlcmNlbnQsIGFzIFdpbmRvd3MgZG9lcy4KcHViIGZuIG5leHRfbGV2ZWwobGV2ZWw6IGYzMiwgdXA6IGJvb2wpIC0+IGYzMiB7CiAgICBsZXQgcGN0ID0gKGxldmVsLmNsYW1wKDAuMCwgMS4wKSAqIDEwMC4wKS5yb3VuZCgpIGFzIGkzMjsKICAgIGxldCBuZXh0ID0gaWYgdXAgeyBwY3QgLyAyICogMiArIDIgfSBlbHNlIHsgKHBjdCArIDEpIC8gMiAqIDIgLSAyIH07CiAgICBuZXh0LmNsYW1wKDAsIDEwMCkgYXMgZjMyIC8gMTAwLjAKfQoKc3RhdGljIFRBS0lORzogQXRvbWljQm9vbCA9IEF0b21pY0Jvb2w6Om5ldyhmYWxzZSk7Ci8vLyBUaGUgaG9vayB0aHJlYWQncyBpZCwgZm9yIHBvc3RpbmcgaXQga2V5IHByZXNzZXMuCnN0YXRpYyBUSFJFQUQ6IEF0b21pY1UzMiA9IEF0b21pY1UzMjo6bmV3KDApOwovLy8gVGhyZWFkIG1lc3NhZ2U6IHdQYXJhbSBpcyBhIGBWb2x1bWVLZXlgLgpjb25zdCBXTV9WT0xVTUVfS0VZOiB1MzIgPSBXTV9BUFAgKyAxOwoKLy8vIFdoZXRoZXIgdGhlIHZvbHVtZSBrZXlzIGFyZSB0YWtlbiByaWdodCBub3cgKHRoZSBub3RjaCB3b3VsZCBzaG93IHRoZW0pLgpwdWIgZm4gc2V0X3Rha2luZyhvbjogYm9vbCkgewogICAgVEFLSU5HLnN0b3JlKG9uLCBPcmRlcmluZzo6UmVsYXhlZCk7Cn0KCi8vLyBUaGUgaG9vayBhbmQgaXRzIHRocmVhZDsgZHJvcHBpbmcgaXQgZ2l2ZXMgdGhlIGtleXMgYmFjayB0byBXaW5kb3dzLgpwdWIgc3RydWN0IFZvbHVtZUtleXMgewogICAgdGhyZWFkX2lkOiB1MzIsCiAgICBoYW5kbGU6IE9wdGlvbjxKb2luSGFuZGxlPCgpPj4sCn0KCmltcGwgVm9sdW1lS2V5cyB7CiAgICBwdWIgZm4gc3RhcnQoKSAtPiBSZXN1bHQ8Vm9sdW1lS2V5cywgU3RyaW5nPiB7CiAgICAgICAgbGV0ICh0eCwgcngpID0gc3RkOjpzeW5jOjptcHNjOjpjaGFubmVsKCk7CiAgICAgICAgbGV0IGhhbmRsZSA9IHN0ZDo6dGhyZWFkOjpCdWlsZGVyOjpuZXcoKQogICAgICAgICAgICAubmFtZSgidm9sdW1lLWtleXMiLmludG8oKSkKICAgICAgICAgICAgLnNwYXduKG1vdmUgfHwgcnVuKCZ0eCkpCiAgICAgICAgICAgIC5tYXBfZXJyKHxlfCBmb3JtYXQhKCJ2b2x1bWUga2V5cyB0aHJlYWQ6IHtlfSIpKT87CiAgICAgICAgbWF0Y2ggcngucmVjdigpIHsKICAgICAgICAgICAgT2soT2sodGhyZWFkX2lkKSkgPT4gT2soVm9sdW1lS2V5cyB7IHRocmVhZF9pZCwgaGFuZGxlOiBTb21lKGhhbmRsZSkgfSksCiAgICAgICAgICAgIE9rKEVycihlKSkgPT4gewogICAgICAgICAgICAgICAgbGV0IF8gPSBoYW5kbGUuam9pbigpOwogICAgICAgICAgICAgICAgRXJyKGUpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgRXJyKF8pID0+IEVycigidm9sdW1lIGtleXMgdGhyZWFkIGVuZGVkIGVhcmx5Ii5pbnRvKCkpLAogICAgICAgIH0KICAgIH0KfQoKaW1wbCBEcm9wIGZvciBWb2x1bWVLZXlzIHsKICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBQb3N0VGhyZWFkTWVzc2FnZVcoc2VsZi50aHJlYWRfaWQsIFdNX1FVSVQsIFdQQVJBTSgwKSwgTFBBUkFNKDApKTsKICAgICAgICB9CiAgICAgICAgaWYgbGV0IFNvbWUoaCkgPSBzZWxmLmhhbmRsZS50YWtlKCkgewogICAgICAgICAgICBsZXQgXyA9IGguam9pbigpOwogICAgICAgIH0KICAgIH0KfQoKZm4gcnVuKHJlYWR5OiAmU2VuZGVyPFJlc3VsdDx1MzIsIFN0cmluZz4+KSB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBfID0gQ29Jbml0aWFsaXplRXgoTm9uZSwgQ09JTklUX01VTFRJVEhSRUFERUQpOwogICAgfQogICAgbGV0IGF1ZGlvID0gbWF0Y2ggQXVkaW86Om5ldygpIHsKICAgICAgICBPayhhKSA9PiBhLAogICAgICAgIEVycihlKSA9PiB7CiAgICAgICAgICAgIGxldCBfID0gcmVhZHkuc2VuZChFcnIoZm9ybWF0ISgidm9sdW1lIGtleXMgYXVkaW86IHtlfSIpKSk7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICB9OwogICAgbGV0IG11dCBtc2cgPSBNU0c6OmRlZmF1bHQoKTsKICAgIGxldCBpZCA9IHVuc2FmZSB7CiAgICAgICAgLy8gR2l2ZSB0aGUgdGhyZWFkIGl0cyBtZXNzYWdlIHF1ZXVlIGJlZm9yZSBhbnlvbmUgcG9zdHMgdG8gaXQuCiAgICAgICAgbGV0IF8gPSBQZWVrTWVzc2FnZVcoJm11dCBtc2csIE5vbmUsIDAsIDAsIFBNX05PUkVNT1ZFKTsKICAgICAgICBHZXRDdXJyZW50VGhyZWFkSWQoKQogICAgfTsKICAgIFRIUkVBRC5zdG9yZShpZCwgT3JkZXJpbmc6OlJlbGF4ZWQpOwogICAgbGV0IGhvb2sgPSB1bnNhZmUgewogICAgICAgIEdldE1vZHVsZUhhbmRsZVcoTm9uZSkuYW5kX3RoZW4ofG18IFNldFdpbmRvd3NIb29rRXhXKFdIX0tFWUJPQVJEX0xMLCBTb21lKGhvb2tfcHJvYyksIFNvbWUobS5pbnRvKCkpLCAwKSkKICAgIH07CiAgICBsZXQgaG9vayA9IG1hdGNoIGhvb2sgewogICAgICAgIE9rKGgpID0+IGgsCiAgICAgICAgRXJyKGUpID0+IHsKICAgICAgICAgICAgbGV0IF8gPSByZWFkeS5zZW5kKEVycihmb3JtYXQhKCJ2b2x1bWUga2V5cyBob29rOiB7ZX0iKSkpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgfTsKICAgIGxldCBfID0gcmVhZHkuc2VuZChPayhpZCkpOwogICAgd2hpbGUgdW5zYWZlIHsgR2V0TWVzc2FnZVcoJm11dCBtc2csIE5vbmUsIDAsIDApIH0uMCA+IDAgewogICAgICAgIGlmIG1zZy5tZXNzYWdlID09IFdNX1ZPTFVNRV9LRVkKICAgICAgICAgICAgJiYgbGV0IFNvbWUoa2V5KSA9IFZvbHVtZUtleTo6ZnJvbV9yYXcobXNnLndQYXJhbS4wKQogICAgICAgICAgICAmJiBsZXQgRXJyKGUpID0gYXBwbHkoJmF1ZGlvLCBrZXkpCiAgICAgICAgewogICAgICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJ2b2x1bWUga2V5IGZhaWxlZDoge2V9IikpOwogICAgICAgIH0KICAgIH0KICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IF8gPSBVbmhvb2tXaW5kb3dzSG9va0V4KGhvb2spOwogICAgfQogICAgVEhSRUFELnN0b3JlKDAsIE9yZGVyaW5nOjpSZWxheGVkKTsKfQoKLy8vIE1ha2VzIHRoZSBjaGFuZ2UgdGhlIGtleSBhc2tzIGZvciAobm8gb3V0cHV0IGRldmljZTogbm90aGluZyB0byBkbykuCmZuIGFwcGx5KGF1ZGlvOiAmQXVkaW8sIGtleTogVm9sdW1lS2V5KSAtPiB3aW5kb3dzOjpjb3JlOjpSZXN1bHQ8KCk+IHsKICAgIGxldCBTb21lKChsZXZlbCwgbXV0ZWQpKSA9IGF1ZGlvLnZvbHVtZSgpIGVsc2UgeyByZXR1cm4gT2soKCkpIH07CiAgICBtYXRjaCBrZXkgewogICAgICAgIFZvbHVtZUtleTo6TXV0ZSA9PiBhdWRpby5zZXRfc3BlYWtlcl9tdXRlKCFtdXRlZCksCiAgICAgICAgLy8gTGlrZSBXaW5kb3dzLCBhIHN0ZXAgYWxzbyB1bm11dGVzIChzZXRfdm9sdW1lIGRvZXMgYWJvdmUgMCkuCiAgICAgICAgVm9sdW1lS2V5OjpVcCA9PiBhdWRpby5zZXRfdm9sdW1lKG5leHRfbGV2ZWwobGV2ZWwsIHRydWUpKSwKICAgICAgICBWb2x1bWVLZXk6OkRvd24gPT4gYXVkaW8uc2V0X3ZvbHVtZShuZXh0X2xldmVsKGxldmVsLCBmYWxzZSkpLAogICAgfQp9CgovLy8gUnVucyBmb3IgZXZlcnkga2V5IG9uIHRoZSBzeXN0ZW06IGRlY2lkZXMgZmFzdCBhbmQgaGFuZHMgdGhlIHdvcmsgdG8KLy8vIHRoZSB0aHJlYWQncyBsb29wLgp1bnNhZmUgZXh0ZXJuICJzeXN0ZW0iIGZuIGhvb2tfcHJvYyhjb2RlOiBpMzIsIHdwOiBXUEFSQU0sIGxwOiBMUEFSQU0pIC0+IExSRVNVTFQgewogICAgaWYgY29kZSA9PSBIQ19BQ1RJT04gYXMgaTMyIHsKICAgICAgICAvLyBTQUZFVFk6IGZvciBIQ19BQ1RJT04sIGxQYXJhbSBwb2ludHMgdG8gdGhlIGtleSdzIEtCRExMSE9PS1NUUlVDVC4KICAgICAgICBsZXQgayA9IHVuc2FmZSB7ICYqKGxwLjAgYXMgKmNvbnN0IEtCRExMSE9PS1NUUlVDVCkgfTsKICAgICAgICBpZiBsZXQgU29tZShrZXkpID0gdGFrZV9rZXkoay52a0NvZGUsIFRBS0lORy5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSkgewogICAgICAgICAgICBpZiBtYXRjaGVzISh3cC4wIGFzIHUzMiwgV01fS0VZRE9XTiB8IFdNX1NZU0tFWURPV04pIHsKICAgICAgICAgICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgICAgICAgICAgbGV0IF8gPSBQb3N0VGhyZWFkTWVzc2FnZVcoVEhSRUFELmxvYWQoT3JkZXJpbmc6OlJlbGF4ZWQpLCBXTV9WT0xVTUVfS0VZLCBXUEFSQU0oa2V5IGFzIHVzaXplKSwgTFBBUkFNKDApKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICAvLyBTd2FsbG93ZWQgKGRvd24gYW5kIHVwKTogV2luZG93cyBuZXZlciBzZWVzIGl0LCBzbyBubyBwb3B1cC4KICAgICAgICAgICAgcmV0dXJuIExSRVNVTFQoMSk7CiAgICAgICAgfQogICAgfQogICAgdW5zYWZlIHsgQ2FsbE5leHRIb29rRXgoTm9uZSwgY29kZSwgd3AsIGxwKSB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwogICAgdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6SW5wdXQ6OktleWJvYXJkQW5kTW91c2U6OntWS19BLCBWS19WT0xVTUVfRE9XTiwgVktfVk9MVU1FX01VVEUsIFZLX1ZPTFVNRV9VUH07CgogICAgI1t0ZXN0XQogICAgZm4gdm9sdW1lX2tleXNfYXJlX3Rha2VuX2J1dF90eXBlZF9rZXlzX3Bhc3MoKSB7CiAgICAgICAgbGV0IHZrID0gfGs6IHdpbmRvd3M6OldpbjMyOjpVSTo6SW5wdXQ6OktleWJvYXJkQW5kTW91c2U6OlZJUlRVQUxfS0VZfCB1MzI6OmZyb20oay4wKTsKICAgICAgICBhc3NlcnRfZXEhKHRha2Vfa2V5KHZrKFZLX1ZPTFVNRV9VUCksIHRydWUpLCBTb21lKFZvbHVtZUtleTo6VXApKTsKICAgICAgICBhc3NlcnRfZXEhKHRha2Vfa2V5KHZrKFZLX1ZPTFVNRV9ET1dOKSwgdHJ1ZSksIFNvbWUoVm9sdW1lS2V5OjpEb3duKSk7CiAgICAgICAgYXNzZXJ0X2VxISh0YWtlX2tleSh2ayhWS19WT0xVTUVfTVVURSksIHRydWUpLCBTb21lKFZvbHVtZUtleTo6TXV0ZSkpOwogICAgICAgIGFzc2VydF9lcSEodGFrZV9rZXkodmsoVktfQSksIHRydWUpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKHRha2Vfa2V5KHZrKFZLX1ZPTFVNRV9VUCksIGZhbHNlKSwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdm9sdW1lX3N0ZXBzX2J5X3R3b19saWtlX3dpbmRvd3MoKSB7CiAgICAgICAgbGV0IHBjdCA9IHx2OiBmMzJ8ICh2ICogMTAwLjApLnJvdW5kKCkgYXMgaTMyOwogICAgICAgIGFzc2VydF9lcSEocGN0KG5leHRfbGV2ZWwoMC40MiwgdHJ1ZSkpLCA0NCk7CiAgICAgICAgYXNzZXJ0X2VxIShwY3QobmV4dF9sZXZlbCgwLjQyLCBmYWxzZSkpLCA0MCk7CiAgICAgICAgYXNzZXJ0X2VxIShwY3QobmV4dF9sZXZlbCgwLjQzLCB0cnVlKSksIDQ0KTsKICAgICAgICBhc3NlcnRfZXEhKHBjdChuZXh0X2xldmVsKDAuNDMsIGZhbHNlKSksIDQyKTsKICAgICAgICBhc3NlcnRfZXEhKHBjdChuZXh0X2xldmVsKDEuMCwgdHJ1ZSkpLCAxMDApOwogICAgICAgIGFzc2VydF9lcSEocGN0KG5leHRfbGV2ZWwoMC4wMSwgZmFsc2UpKSwgMCk7CiAgICAgICAgYXNzZXJ0X2VxIShwY3QobmV4dF9sZXZlbCgwLjAsIGZhbHNlKSksIDApOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGtleV9yb3VuZF90cmlwc190aHJvdWdoX3RoZV90aHJlYWRfbWVzc2FnZSgpIHsKICAgICAgICBmb3IgayBpbiBbVm9sdW1lS2V5OjpVcCwgVm9sdW1lS2V5OjpEb3duLCBWb2x1bWVLZXk6Ok11dGVdIHsKICAgICAgICAgICAgYXNzZXJ0X2VxIShWb2x1bWVLZXk6OmZyb21fcmF3KGsgYXMgdXNpemUpLCBTb21lKGspKTsKICAgICAgICB9CiAgICAgICAgYXNzZXJ0X2VxIShWb2x1bWVLZXk6OmZyb21fcmF3KDkpLCBOb25lKTsKICAgIH0KfQo=
+//! Takes the volume keys from Windows while the notch shows the volume
+//! popup, so Windows' own volume popup doesn't show as well.
+//!
+//! A low-level keyboard hook on its own thread (so a busy UI thread can't
+//! delay typing or get the hook dropped by Windows) swallows Volume Up,
+//! Down and Mute and makes the same change through Core Audio; the notch
+//! hears it through its usual volume callback. That includes volume keys a
+//! program sends: many laptops' own keys arrive that way. Every other key
+//! passes straight through, and nothing is taken unless `set_taking(true)`.
+
+use std::sync::atomic::{AtomicBool, AtomicU32, Ordering};
+use std::sync::mpsc::Sender;
+use std::thread::JoinHandle;
+
+use windows::Win32::Foundation::{LPARAM, LRESULT, WPARAM};
+use windows::Win32::System::Com::{COINIT_MULTITHREADED, CoInitializeEx};
+use windows::Win32::System::LibraryLoader::GetModuleHandleW;
+use windows::Win32::System::Threading::GetCurrentThreadId;
+use windows::Win32::UI::Input::KeyboardAndMouse::{VK_VOLUME_DOWN, VK_VOLUME_MUTE, VK_VOLUME_UP};
+use windows::Win32::UI::WindowsAndMessaging::{
+    CallNextHookEx, GetMessageW, HC_ACTION, KBDLLHOOKSTRUCT, MSG, PM_NOREMOVE, PeekMessageW,
+    PostThreadMessageW, SetWindowsHookExW, UnhookWindowsHookEx, WH_KEYBOARD_LL, WM_APP, WM_KEYDOWN, WM_QUIT,
+    WM_SYSKEYDOWN,
+};
+
+use crate::controls::audio::Audio;
+use crate::log;
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum VolumeKey {
+    Up,
+    Down,
+    Mute,
+}
+
+impl VolumeKey {
+    fn from_raw(v: usize) -> Option<VolumeKey> {
+        [VolumeKey::Up, VolumeKey::Down, VolumeKey::Mute].into_iter().find(|k| *k as usize == v)
+    }
+}
+
+/// The volume key `vk` is, if it should be taken: nothing unless `taking`.
+pub fn take_key(vk: u32, taking: bool) -> Option<VolumeKey> {
+    if !taking {
+        return None;
+    }
+    match u16::try_from(vk).ok()? {
+        k if k == VK_VOLUME_UP.0 => Some(VolumeKey::Up),
+        k if k == VK_VOLUME_DOWN.0 => Some(VolumeKey::Down),
+        k if k == VK_VOLUME_MUTE.0 => Some(VolumeKey::Mute),
+        _ => None,
+    }
+}
+
+/// The level one key press moves to: the next even percent, as Windows does.
+pub fn next_level(level: f32, up: bool) -> f32 {
+    let pct = (level.clamp(0.0, 1.0) * 100.0).round() as i32;
+    let next = if up { pct / 2 * 2 + 2 } else { (pct + 1) / 2 * 2 - 2 };
+    next.clamp(0, 100) as f32 / 100.0
+}
+
+static TAKING: AtomicBool = AtomicBool::new(false);
+/// The hook thread's id, for posting it key presses.
+static THREAD: AtomicU32 = AtomicU32::new(0);
+/// Thread message: wParam is a `VolumeKey`.
+const WM_VOLUME_KEY: u32 = WM_APP + 1;
+
+/// Whether the volume keys are taken right now (the notch would show them).
+pub fn set_taking(on: bool) {
+    TAKING.store(on, Ordering::Relaxed);
+}
+
+/// The hook and its thread; dropping it gives the keys back to Windows.
+pub struct VolumeKeys {
+    thread_id: u32,
+    handle: Option<JoinHandle<()>>,
+}
+
+impl VolumeKeys {
+    pub fn start() -> Result<VolumeKeys, String> {
+        let (tx, rx) = std::sync::mpsc::channel();
+        let handle = std::thread::Builder::new()
+            .name("volume-keys".into())
+            .spawn(move || run(&tx))
+            .map_err(|e| format!("volume keys thread: {e}"))?;
+        match rx.recv() {
+            Ok(Ok(thread_id)) => Ok(VolumeKeys { thread_id, handle: Some(handle) }),
+            Ok(Err(e)) => {
+                let _ = handle.join();
+                Err(e)
+            }
+            Err(_) => Err("volume keys thread ended early".into()),
+        }
+    }
+}
+
+impl Drop for VolumeKeys {
+    fn drop(&mut self) {
+        unsafe {
+            let _ = PostThreadMessageW(self.thread_id, WM_QUIT, WPARAM(0), LPARAM(0));
+        }
+        if let Some(h) = self.handle.take() {
+            let _ = h.join();
+        }
+    }
+}
+
+fn run(ready: &Sender<Result<u32, String>>) {
+    unsafe {
+        let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+    }
+    let audio = match Audio::new() {
+        Ok(a) => a,
+        Err(e) => {
+            let _ = ready.send(Err(format!("volume keys audio: {e}")));
+            return;
+        }
+    };
+    let mut msg = MSG::default();
+    let id = unsafe {
+        // Give the thread its message queue before anyone posts to it.
+        let _ = PeekMessageW(&mut msg, None, 0, 0, PM_NOREMOVE);
+        GetCurrentThreadId()
+    };
+    THREAD.store(id, Ordering::Relaxed);
+    let hook = unsafe {
+        GetModuleHandleW(None).and_then(|m| SetWindowsHookExW(WH_KEYBOARD_LL, Some(hook_proc), Some(m.into()), 0))
+    };
+    let hook = match hook {
+        Ok(h) => h,
+        Err(e) => {
+            let _ = ready.send(Err(format!("volume keys hook: {e}")));
+            return;
+        }
+    };
+    let _ = ready.send(Ok(id));
+    while unsafe { GetMessageW(&mut msg, None, 0, 0) }.0 > 0 {
+        if msg.message == WM_VOLUME_KEY
+            && let Some(key) = VolumeKey::from_raw(msg.wParam.0)
+            && let Err(e) = apply(&audio, key)
+        {
+            log::debug(&format!("volume key failed: {e}"));
+        }
+    }
+    unsafe {
+        let _ = UnhookWindowsHookEx(hook);
+    }
+    THREAD.store(0, Ordering::Relaxed);
+}
+
+/// Makes the change the key asks for (no output device: nothing to do).
+fn apply(audio: &Audio, key: VolumeKey) -> windows::core::Result<()> {
+    let Some((level, muted)) = audio.volume() else { return Ok(()) };
+    match key {
+        VolumeKey::Mute => audio.set_speaker_mute(!muted),
+        // Like Windows, a step also unmutes (set_volume does above 0).
+        VolumeKey::Up => audio.set_volume(next_level(level, true)),
+        VolumeKey::Down => audio.set_volume(next_level(level, false)),
+    }
+}
+
+/// Runs for every key on the system: decides fast and hands the work to
+/// the thread's loop.
+unsafe extern "system" fn hook_proc(code: i32, wp: WPARAM, lp: LPARAM) -> LRESULT {
+    if code == HC_ACTION as i32 {
+        // SAFETY: for HC_ACTION, lParam points to the key's KBDLLHOOKSTRUCT.
+        let k = unsafe { &*(lp.0 as *const KBDLLHOOKSTRUCT) };
+        if let Some(key) = take_key(k.vkCode, TAKING.load(Ordering::Relaxed)) {
+            if matches!(wp.0 as u32, WM_KEYDOWN | WM_SYSKEYDOWN) {
+                unsafe {
+                    let _ = PostThreadMessageW(THREAD.load(Ordering::Relaxed), WM_VOLUME_KEY, WPARAM(key as usize), LPARAM(0));
+                }
+            }
+            // Swallowed (down and up): Windows never sees it, so no popup.
+            return LRESULT(1);
+        }
+    }
+    unsafe { CallNextHookEx(None, code, wp, lp) }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use windows::Win32::UI::Input::KeyboardAndMouse::{VK_A, VK_VOLUME_DOWN, VK_VOLUME_MUTE, VK_VOLUME_UP};
+
+    #[test]
+    fn volume_keys_are_taken_but_typed_keys_pass() {
+        let vk = |k: windows::Win32::UI::Input::KeyboardAndMouse::VIRTUAL_KEY| u32::from(k.0);
+        assert_eq!(take_key(vk(VK_VOLUME_UP), true), Some(VolumeKey::Up));
+        assert_eq!(take_key(vk(VK_VOLUME_DOWN), true), Some(VolumeKey::Down));
+        assert_eq!(take_key(vk(VK_VOLUME_MUTE), true), Some(VolumeKey::Mute));
+        assert_eq!(take_key(vk(VK_A), true), None);
+        assert_eq!(take_key(vk(VK_VOLUME_UP), false), None);
+    }
+
+    #[test]
+    fn volume_steps_by_two_like_windows() {
+        let pct = |v: f32| (v * 100.0).round() as i32;
+        assert_eq!(pct(next_level(0.42, true)), 44);
+        assert_eq!(pct(next_level(0.42, false)), 40);
+        assert_eq!(pct(next_level(0.43, true)), 44);
+        assert_eq!(pct(next_level(0.43, false)), 42);
+        assert_eq!(pct(next_level(1.0, true)), 100);
+        assert_eq!(pct(next_level(0.01, false)), 0);
+        assert_eq!(pct(next_level(0.0, false)), 0);
+    }
+
+    #[test]
+    fn key_round_trips_through_the_thread_message() {
+        for k in [VolumeKey::Up, VolumeKey::Down, VolumeKey::Mute] {
+            assert_eq!(VolumeKey::from_raw(k as usize), Some(k));
+        }
+        assert_eq!(VolumeKey::from_raw(9), None);
+    }
+}

@@ -1,1 +1,265 @@
-Ly8hIENoYW5nZXMgc2luZ2xlIGtleXMgaW4gY29uZmlnLnRvbWwgdGV4dCwga2VlcGluZyBldmVyeXRoaW5nIGVsc2UgKHRoZQ0KLy8hIHVzZXIncyBjb21tZW50cywgb3JkZXIgYW5kIG93biB0aGVtZXMpIGV4YWN0bHkgYXMgaXQgd2FzLg0KDQovLy8gYHRleHRgIHdpdGggYGtleSA9IHZhbHVlYCBzZXQgaW5zaWRlIGBbdGFibGVdYCAoIiIgPSB0b3AgbGV2ZWwpLg0KLy8vIGB2YWx1ZWAgaXMgYWxyZWFkeSBUT01MIChgdHJ1ZWAsIGAyNTBgLCBgImdsYXNzImAsIGBbImEiXWApLg0KcHViIGZuIHNldF92YWx1ZSh0ZXh0OiAmc3RyLCB0YWJsZTogJnN0ciwga2V5OiAmc3RyLCB2YWx1ZTogJnN0cikgLT4gU3RyaW5nIHsNCiAgICBsZXQgbmwgPSBpZiB0ZXh0LmNvbnRhaW5zKCJcclxuIikgeyAiXHJcbiIgfSBlbHNlIHsgIlxuIiB9Ow0KICAgIGxldCBtdXQgbGluZXM6IFZlYzxTdHJpbmc+ID0gdGV4dC5saW5lcygpLm1hcChzdHI6OnRvX3N0cmluZykuY29sbGVjdCgpOw0KICAgIGxldCBlbnRyeSA9IGZvcm1hdCEoIntrZXl9ID0ge3ZhbHVlfSIpOw0KICAgIGxldCBpc19oZWFkZXIgPSB8bDogJnN0cnwgbC50cmltX3N0YXJ0KCkuc3RhcnRzX3dpdGgoJ1snKSAmJiBsLmNvbnRhaW5zKCddJyk7DQogICAgLy8gVGhlIHRhYmxlJ3MgbGluZSByYW5nZTogYWZ0ZXIgaXRzIGhlYWRlciB1cCB0byB0aGUgbmV4dCBoZWFkZXIuDQogICAgbGV0IHN0YXJ0ID0gaWYgdGFibGUuaXNfZW1wdHkoKSB7DQogICAgICAgIFNvbWUoMCkNCiAgICB9IGVsc2Ugew0KICAgICAgICBsaW5lcy5pdGVyKCkucG9zaXRpb24ofGx8IHsNCiAgICAgICAgICAgIGxldCBoZWFkID0gbC5zcGxpdCgnIycpLm5leHQoKS51bndyYXBfb3IoIiIpLnRyaW0oKTsNCiAgICAgICAgICAgIGhlYWQuc3RyaXBfcHJlZml4KCdbJykuYW5kX3RoZW4ofHN8IHMuc3RyaXBfc3VmZml4KCddJykpLmlzX3NvbWVfYW5kKHxzfCBuYW1lKHMpID09IHRhYmxlKQ0KICAgICAgICB9KS5tYXAofGl8IGkgKyAxKQ0KICAgIH07DQogICAgbGV0IFNvbWUoc3RhcnQpID0gc3RhcnQgZWxzZSB7DQogICAgICAgIGxldCBtdXQgb3V0ID0gdGV4dC50b19zdHJpbmcoKTsNCiAgICAgICAgaWYgIW91dC5pc19lbXB0eSgpICYmICFvdXQuZW5kc193aXRoKCdcbicpIHsNCiAgICAgICAgICAgIG91dC5wdXNoX3N0cihubCk7DQogICAgICAgIH0NCiAgICAgICAgaWYgIW91dC50cmltKCkuaXNfZW1wdHkoKSB7DQogICAgICAgICAgICBvdXQucHVzaF9zdHIobmwpOw0KICAgICAgICB9DQogICAgICAgIG91dC5wdXNoX3N0cigmZm9ybWF0ISgiW3t0YWJsZX1de25sfXtlbnRyeX17bmx9IikpOw0KICAgICAgICByZXR1cm4gb3V0Ow0KICAgIH07DQogICAgbGV0IG11dCBlbmQgPSBzdGFydDsNCiAgICBsZXQgbXV0IGZvdW5kID0gTm9uZTsNCiAgICB3aGlsZSBlbmQgPCBsaW5lcy5sZW4oKSAmJiAhaXNfaGVhZGVyKCZsaW5lc1tlbmRdKSB7DQogICAgICAgIGlmIGxldCBTb21lKGspID0ga2V5X29mKCZsaW5lc1tlbmRdKSB7DQogICAgICAgICAgICBpZiBrID09IGtleSB7DQogICAgICAgICAgICAgICAgZm91bmQgPSBTb21lKGVuZCk7DQogICAgICAgICAgICAgICAgYnJlYWs7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBlbmQgPSB2YWx1ZV9lbmQoJmxpbmVzLCBlbmQpOw0KICAgICAgICB9DQogICAgICAgIGVuZCArPSAxOw0KICAgIH0NCiAgICBtYXRjaCBmb3VuZCB7DQogICAgICAgIFNvbWUoaSkgPT4gew0KICAgICAgICAgICAgbGV0IGxhc3QgPSB2YWx1ZV9lbmQoJmxpbmVzLCBpKTsNCiAgICAgICAgICAgIGxldCBpbmRlbnQ6IFN0cmluZyA9IGxpbmVzW2ldLmNoYXJzKCkudGFrZV93aGlsZSh8Y3wgYy5pc193aGl0ZXNwYWNlKCkpLmNvbGxlY3QoKTsNCiAgICAgICAgICAgIGxpbmVzLnNwbGljZShpLi49bGFzdCwgW2Zvcm1hdCEoIntpbmRlbnR9e2VudHJ5fSIpXSk7DQogICAgICAgIH0NCiAgICAgICAgTm9uZSA9PiB7DQogICAgICAgICAgICAvLyBBZnRlciB0aGUgdGFibGUncyBsYXN0IG5vbi1ibGFuayBsaW5lICh0b3AgbGV2ZWw6IGJlZm9yZSB0aGUgZmlyc3QgdGFibGUpLg0KICAgICAgICAgICAgbGV0IGF0ID0gaWYgdGFibGUuaXNfZW1wdHkoKSB7DQogICAgICAgICAgICAgICAgZW5kDQogICAgICAgICAgICB9IGVsc2Ugew0KICAgICAgICAgICAgICAgIChzdGFydC4uZW5kKS5yZXYoKS5maW5kKHwmaXwgIWxpbmVzW2ldLnRyaW0oKS5pc19lbXB0eSgpKS5tYXBfb3Ioc3RhcnQsIHxpfCBpICsgMSkNCiAgICAgICAgICAgIH07DQogICAgICAgICAgICBsaW5lcy5pbnNlcnQoYXQsIGVudHJ5KTsNCiAgICAgICAgfQ0KICAgIH0NCiAgICBsZXQgbXV0IG91dCA9IGxpbmVzLmpvaW4obmwpOw0KICAgIG91dC5wdXNoX3N0cihubCk7DQogICAgb3V0DQp9DQoNCi8vIFNldHRpbmdzIHdyaXRlcyBzaW1wbGUgbmFtZXMsIHdoaWNoIFRPTUwgYWxzbyBhbGxvd3MgaW4gcXVvdGVzLg0KZm4gbmFtZShzOiAmc3RyKSAtPiAmc3RyIHsNCiAgICBsZXQgcyA9IHMudHJpbSgpOw0KICAgIFsnIicsICdcJyddLmludG9faXRlcigpLmZpbmRfbWFwKHxxfCBzLnN0cmlwX3ByZWZpeChxKT8uc3RyaXBfc3VmZml4KHEpKS51bndyYXBfb3IocykNCn0NCg0KLy8vIFRoZSBrZXkgYSBga2V5ID0gdmFsdWVgIGxpbmUgc2V0cywgaWYgaXQgaXMgb25lLg0KZm4ga2V5X29mKGxpbmU6ICZzdHIpIC0+IE9wdGlvbjwmc3RyPiB7DQogICAgbGV0IHQgPSBsaW5lLnRyaW1fc3RhcnQoKTsNCiAgICBpZiB0LnN0YXJ0c193aXRoKCcjJykgfHwgdC5zdGFydHNfd2l0aCgnWycpIHsNCiAgICAgICAgcmV0dXJuIE5vbmU7DQogICAgfQ0KICAgIFNvbWUobmFtZSh0LnNwbGl0X29uY2UoJz0nKT8uMCkpDQp9DQoNCi8vLyBUaGUgbGFzdCBsaW5lIG9mIHRoZSB2YWx1ZSBzdGFydGluZyBvbiBsaW5lIGBpYCAobXVsdGktbGluZSBhcnJheXMpLg0KZm4gdmFsdWVfZW5kKGxpbmVzOiAmW1N0cmluZ10sIGk6IHVzaXplKSAtPiB1c2l6ZSB7DQogICAgbGV0IG11dCBkZXB0aCA9IDBpMzI7DQogICAgZm9yIChqLCBsKSBpbiBsaW5lcy5pdGVyKCkuZW51bWVyYXRlKCkuc2tpcChpKSB7DQogICAgICAgIGxldCB2ID0gaWYgaiA9PSBpIHsgbC5zcGxpdF9vbmNlKCc9JykubWFwX29yKCIiLCB8eHwgeC4xKSB9IGVsc2UgeyBsLmFzX3N0cigpIH07DQogICAgICAgIGxldCBtdXQgcXVvdGUgPSBOb25lOw0KICAgICAgICBsZXQgbXV0IGNoYXJzID0gdi5jaGFycygpOw0KICAgICAgICB3aGlsZSBsZXQgU29tZShjKSA9IGNoYXJzLm5leHQoKSB7DQogICAgICAgICAgICBpZiBsZXQgU29tZShxKSA9IHF1b3RlIHsNCiAgICAgICAgICAgICAgICBpZiBxID09ICciJyAmJiBjID09ICdcXCcgew0KICAgICAgICAgICAgICAgICAgICBjaGFycy5uZXh0KCk7DQogICAgICAgICAgICAgICAgfSBlbHNlIGlmIGMgPT0gcSB7DQogICAgICAgICAgICAgICAgICAgIHF1b3RlID0gTm9uZTsNCiAgICAgICAgICAgICAgICB9DQogICAgICAgICAgICAgICAgY29udGludWU7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBtYXRjaCBjIHsNCiAgICAgICAgICAgICAgICAnIicgfCAnXCcnID0+IHF1b3RlID0gU29tZShjKSwNCiAgICAgICAgICAgICAgICAnIycgPT4gYnJlYWssDQogICAgICAgICAgICAgICAgJ1snID0+IGRlcHRoICs9IDEsDQogICAgICAgICAgICAgICAgJ10nID0+IGRlcHRoIC09IDEsDQogICAgICAgICAgICAgICAgXyA9PiB7fQ0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGlmIGRlcHRoIDw9IDAgew0KICAgICAgICAgICAgcmV0dXJuIGo7DQogICAgICAgIH0NCiAgICB9DQogICAgaQ0KfQ0KDQovLy8gU2V0cyBvbmUga2V5IGluIGNvbmZpZy50b21sIG9uIGRpc2sgKHRoZSBpc2xhbmQgcmVsb2FkcyBpdCBieSBpdHNlbGYpLg0KLy8vIFJlZnVzZXMgYSBjaGFuZ2UgdGhlIGNvbmZpZyB3b3VsZCByZWplY3Q7IHJldHVybnMgdGhlIG5ldyBjb25maWcuDQpwdWIgZm4gc2F2ZV9rZXkodGFibGU6ICZzdHIsIGtleTogJnN0ciwgdmFsdWU6ICZzdHIpIC0+IFJlc3VsdDxjcmF0ZTo6Y29uZmlnOjpDb25maWcsIFN0cmluZz4gew0KICAgIHNhdmVfa2V5cyh0YWJsZSwgJlsoa2V5LCB2YWx1ZSldKQ0KfQ0KDQovLy8gU2V0cyBzZXZlcmFsIGtleXMgb2Ygb25lIHRhYmxlIGF0IG9uY2UuDQpwdWIgZm4gc2F2ZV9rZXlzKHRhYmxlOiAmc3RyLCBrZXlzOiAmWygmc3RyLCAmc3RyKV0pIC0+IFJlc3VsdDxjcmF0ZTo6Y29uZmlnOjpDb25maWcsIFN0cmluZz4gew0KICAgIGxldCBwYXRoID0gY3JhdGU6OmNvbmZpZzo6Y29uZmlnX3BhdGgoKTsNCiAgICBsZXQgb2xkID0gbWF0Y2ggc3RkOjpmczo6cmVhZF90b19zdHJpbmcoJnBhdGgpIHsNCiAgICAgICAgT2sodCkgPT4gdCwNCiAgICAgICAgRXJyKGUpIGlmIGUua2luZCgpID09IHN0ZDo6aW86OkVycm9yS2luZDo6Tm90Rm91bmQgPT4gU3RyaW5nOjpuZXcoKSwNCiAgICAgICAgLy8gTG9ja2VkIG9yIGRhbWFnZWQ6IHdyaXRpbmcgbm93IHdvdWxkIGxvc2UgZXZlcnkgb3RoZXIgc2V0dGluZy4NCiAgICAgICAgRXJyKGUpID0+IHJldHVybiBFcnIoZm9ybWF0ISgiY2FuJ3QgcmVhZCB0aGUgc2V0dGluZ3M6IHtlfSIpKSwNCiAgICB9Ow0KICAgIGxldCBuZXcgPSBrZXlzLml0ZXIoKS5mb2xkKG9sZCwgfHRleHQsIChrZXksIHZhbHVlKXwgc2V0X3ZhbHVlKCZ0ZXh0LCB0YWJsZSwga2V5LCB2YWx1ZSkpOw0KICAgIGxldCBjZmcgPSBjcmF0ZTo6Y29uZmlnOjpwYXJzZSgmbmV3KS5tYXBfZXJyKHxlfCBmb3JtYXQhKCJyZWZ1c2VkIHt0YWJsZX0ge2tleXM6P306IHtlfSIpKT87DQogICAgbGV0IHRtcCA9IHBhdGgud2l0aF9leHRlbnNpb24oInRvbWwudG1wIik7DQogICAgc3RkOjpmczo6d3JpdGUoJnRtcCwgJm5ldykuYW5kX3RoZW4ofF98IHN0ZDo6ZnM6OnJlbmFtZSgmdG1wLCAmcGF0aCkpLm1hcF9lcnIofGV8IGZvcm1hdCEoInNhdmUgZmFpbGVkOiB7ZX0iKSk/Ow0KICAgIE9rKGNmZykNCn0NCg0KLy8vIEEgVE9NTCBiYXNpYyBzdHJpbmcuDQpwdWIgZm4gdG9tbF9zdHJpbmcoczogJnN0cikgLT4gU3RyaW5nIHsNCiAgICB1c2Ugc3RkOjpmbXQ6OldyaXRlOw0KICAgIGxldCBtdXQgb3V0ID0gU3RyaW5nOjpmcm9tKCJcIiIpOw0KICAgIGZvciBjIGluIHMuY2hhcnMoKSB7DQogICAgICAgIG1hdGNoIGMgew0KICAgICAgICAgICAgJ1xcJyA9PiBvdXQucHVzaF9zdHIoIlxcXFwiKSwNCiAgICAgICAgICAgICciJyA9PiBvdXQucHVzaF9zdHIoIlxcXCIiKSwNCiAgICAgICAgICAgICdccicgPT4gb3V0LnB1c2hfc3RyKCJcXHIiKSwNCiAgICAgICAgICAgICdcbicgPT4gb3V0LnB1c2hfc3RyKCJcXG4iKSwNCiAgICAgICAgICAgICdcdCcgPT4gb3V0LnB1c2hfc3RyKCJcXHQiKSwNCiAgICAgICAgICAgIGMgaWYgYy5pc19hc2NpaV9jb250cm9sKCkgPT4gd3JpdGUhKG91dCwgIlxcdXs6MDRYfSIsIGMgYXMgdTMyKS51bndyYXAoKSwNCiAgICAgICAgICAgIGMgPT4gb3V0LnB1c2goYyksDQogICAgICAgIH0NCiAgICB9DQogICAgb3V0LnB1c2goJyInKTsNCiAgICBvdXQNCn0NCg0KLy8vIEEgb25lLWxpbmUgVE9NTCBhcnJheSBvZiBzdHJpbmdzLg0KcHViIGZuIHRvbWxfYXJyYXkoaXRlbXM6ICZbU3RyaW5nXSkgLT4gU3RyaW5nIHsNCiAgICBmb3JtYXQhKCJbe31dIiwgaXRlbXMuaXRlcigpLm1hcCh8c3wgdG9tbF9zdHJpbmcocykpLmNvbGxlY3Q6OjxWZWM8Xz4+KCkuam9pbigiLCAiKSkNCn0NCg0KI1tjZmcodGVzdCldDQptb2QgdGVzdHMgew0KICAgIHVzZSBzdXBlcjo6KjsNCg0KICAgICNbdGVzdF0NCiAgICBmbiByZXBsYWNlc19hX2tleV9pbl9pdHNfdGFibGVfYW5kX2tlZXBzX2NvbW1lbnRzKCkgew0KICAgICAgICBsZXQgdCA9ICIjIG1pbmVcbltpc2xhbmRdXG4jIGRlbGF5XG5ob3Zlcl9kZWxheV9tcyA9IDI1MCAjIGZhc3RcbnNoYXBlID0gXCJoYW5naW5nXCJcbiI7DQogICAgICAgIGFzc2VydF9lcSEoDQogICAgICAgICAgICBzZXRfdmFsdWUodCwgImlzbGFuZCIsICJob3Zlcl9kZWxheV9tcyIsICI0MDAiKSwNCiAgICAgICAgICAgICIjIG1pbmVcbltpc2xhbmRdXG4jIGRlbGF5XG5ob3Zlcl9kZWxheV9tcyA9IDQwMFxuc2hhcGUgPSBcImhhbmdpbmdcIlxuIg0KICAgICAgICApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBrZXlfbmFtZXNfbXVzdF9tYXRjaF9leGFjdGx5KCkgew0KICAgICAgICBsZXQgdCA9ICJbaXNsYW5kXVxuaG92ZXJfZGVsYXlfbXNfeCA9IDFcbiI7DQogICAgICAgIGFzc2VydF9lcSEoc2V0X3ZhbHVlKHQsICJpc2xhbmQiLCAiaG92ZXJfZGVsYXlfbXMiLCAiMiIpLCAiW2lzbGFuZF1cbmhvdmVyX2RlbGF5X21zX3ggPSAxXG5ob3Zlcl9kZWxheV9tcyA9IDJcbiIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBpbnNlcnRzX2ludG9fYW5fZXhpc3RpbmdfdGFibGVfYmVmb3JlX3RoZV9uZXh0X29uZSgpIHsNCiAgICAgICAgbGV0IHQgPSAiW2lzbGFuZF1cbnNoYXBlID0gXCJoYW5naW5nXCJcblxuW3BvcHVwc11cbm1pYyA9IHRydWVcbiI7DQogICAgICAgIGFzc2VydF9lcSEoDQogICAgICAgICAgICBzZXRfdmFsdWUodCwgImlzbGFuZCIsICJkb2RnZSIsICJcIm9mZlwiIiksDQogICAgICAgICAgICAiW2lzbGFuZF1cbnNoYXBlID0gXCJoYW5naW5nXCJcbmRvZGdlID0gXCJvZmZcIlxuXG5bcG9wdXBzXVxubWljID0gdHJ1ZVxuIg0KICAgICAgICApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhcHBlbmRzX2FfbWlzc2luZ190YWJsZSgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShzZXRfdmFsdWUoInRoZW1lID0gXCJnbGFzc1wiXG4iLCAibXVzaWMiLCAibHlyaWNzIiwgInRydWUiKSwgInRoZW1lID0gXCJnbGFzc1wiXG5cblttdXNpY11cbmx5cmljcyA9IHRydWVcbiIpOw0KICAgICAgICBhc3NlcnRfZXEhKHNldF92YWx1ZSgiIiwgIm11c2ljIiwgImx5cmljcyIsICJ0cnVlIiksICJbbXVzaWNdXG5seXJpY3MgPSB0cnVlXG4iKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdG9wX2xldmVsX2tleXNfZ29fYmVmb3JlX3RoZV9maXJzdF90YWJsZSgpIHsNCiAgICAgICAgbGV0IHQgPSAiIyBoaVxuW2lzbGFuZF1cbnNoYXBlID0gXCJoYW5naW5nXCJcbiI7DQogICAgICAgIGFzc2VydF9lcSEoc2V0X3ZhbHVlKHQsICIiLCAidGhlbWUiLCAiXCJibGFja1wiIiksICIjIGhpXG50aGVtZSA9IFwiYmxhY2tcIlxuW2lzbGFuZF1cbnNoYXBlID0gXCJoYW5naW5nXCJcbiIpOw0KICAgICAgICBsZXQgdDIgPSAidGhlbWUgPSBcImdsYXNzXCJcbltpc2xhbmRdXG4iOw0KICAgICAgICBhc3NlcnRfZXEhKHNldF92YWx1ZSh0MiwgIiIsICJ0aGVtZSIsICJcImxpZ2h0XCIiKSwgInRoZW1lID0gXCJsaWdodFwiXG5baXNsYW5kXVxuIik7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfbXVsdGlfbGluZV9hcnJheV9pc19yZXBsYWNlZF93aG9sZSgpIHsNCiAgICAgICAgbGV0IHQgPSAicGFuZWxzID0gW1xuICBcIm11c2ljXCIsXG4gIFwiY2xpcGJvYXJkXCIsXG5dXG5baXNsYW5kXVxuIjsNCiAgICAgICAgYXNzZXJ0X2VxIShzZXRfdmFsdWUodCwgIiIsICJwYW5lbHMiLCAiW1wibXVzaWNcIl0iKSwgInBhbmVscyA9IFtcIm11c2ljXCJdXG5baXNsYW5kXVxuIik7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHdpbmRvd3NfbGluZV9lbmRpbmdzX2FyZV9rZXB0KCkgew0KICAgICAgICBsZXQgdCA9ICJbaXNsYW5kXVxyXG5zaGFwZSA9IFwiaGFuZ2luZ1wiXHJcbiI7DQogICAgICAgIGFzc2VydF9lcSEoc2V0X3ZhbHVlKHQsICJpc2xhbmQiLCAic2hhcGUiLCAiXCJmbG9hdGluZ1wiIiksICJbaXNsYW5kXVxyXG5zaGFwZSA9IFwiZmxvYXRpbmdcIlxyXG4iKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdG9tbF9zdHJpbmdzX2FyZV9lc2NhcGVkKCkgew0KICAgICAgICBhc3NlcnRfZXEhKHRvbWxfc3RyaW5nKHIjImEiYlxjIiMpLCByIyIiYVwiYlxcYyIiIyk7DQogICAgICAgIGFzc2VydF9lcSEodG9tbF9hcnJheSgmWyJtdXNpYyIuaW50bygpLCAidGFza21nciIuaW50bygpXSksICJbXCJtdXNpY1wiLCBcInRhc2ttZ3JcIl0iKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYV9jb21tZW50X2RvZXNfbm90X2NhdXNlX2FfZHVwbGljYXRlX3RhYmxlKCkgew0KICAgICAgICBsZXQgdCA9ICJbbXVzaWNdICMgcGxheWVyID0gYXV0b1xubHlyaWNzID0gZmFsc2VcbiI7DQogICAgICAgIGFzc2VydF9lcSEoc2V0X3ZhbHVlKHQsICJtdXNpYyIsICJseXJpY3MiLCAidHJ1ZSIpLCAiW211c2ljXSAjIHBsYXllciA9IGF1dG9cbmx5cmljcyA9IHRydWVcbiIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBtYXRjaGluZ19rZXlzX2luX2FfbmVpZ2hib3VyaW5nX3RhYmxlX2FyZV9sZWZ0X2Fsb25lKCkgew0KICAgICAgICBsZXQgdCA9ICJbYV1cbltiXSAjIHggPSAyXG54ID0gMlxuIjsNCiAgICAgICAgYXNzZXJ0X2VxIShzZXRfdmFsdWUodCwgImEiLCAieCIsICIxIiksICJbYV1cbnggPSAxXG5bYl0gIyB4ID0gMlxueCA9IDJcbiIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX3NwYWNlZF9oZWFkZXJfc3RheXNfYXNfd3JpdHRlbigpIHsNCiAgICAgICAgbGV0IHQgPSAiWyAgaXNsYW5kXHRdICAjIGxheW91dFxyXG4gIGRvZGdlID0gdHJ1ZVxyXG4iOw0KICAgICAgICBhc3NlcnRfZXEhKHNldF92YWx1ZSh0LCAiaXNsYW5kIiwgImRvZGdlIiwgImZhbHNlIiksICJbICBpc2xhbmRcdF0gICMgbGF5b3V0XHJcbiAgZG9kZ2UgPSBmYWxzZVxyXG4iKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gcXVvdGVkX2tleXNfYW5kX3RhYmxlX25hbWVzX2Nhbl9iZV9jaGFuZ2VkKCkgew0KICAgICAgICBsZXQgdCA9ICJbJ211c2ljJ11cblwibHlyaWNzXCIgPSBmYWxzZVxuJ3BsYXllcicgPSAnYXV0bydcbiI7DQogICAgICAgIGxldCB0ID0gc2V0X3ZhbHVlKHQsICJtdXNpYyIsICJseXJpY3MiLCAidHJ1ZSIpOw0KICAgICAgICBhc3NlcnRfZXEhKHNldF92YWx1ZSgmdCwgIm11c2ljIiwgInBsYXllciIsICInbmV3JyIpLCAiWydtdXNpYyddXG5seXJpY3MgPSB0cnVlXG5wbGF5ZXIgPSAnbmV3J1xuIik7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGxpdGVyYWxfcGF0aHNfZG9fbm90X2VuZF9hbl9hcnJheV9lYXJseSgpIHsNCiAgICAgICAgbGV0IHQgPSAicGF0aHMgPSBbXG4gICdEOlxcbXVzaWNdI2RlbW8nLFxuICAnb3RoZXInLFxuXVxua2VlcCA9IHRydWVcbiI7DQogICAgICAgIGFzc2VydF9lcSEoc2V0X3ZhbHVlKHQsICIiLCAicGF0aHMiLCAiW10iKSwgInBhdGhzID0gW11cbmtlZXAgPSB0cnVlXG4iKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gZXNjYXBlZF9xdW90ZXNfYW5kX2JhY2tzbGFzaGVzX2RvX25vdF9jaGFuZ2VfYnJhY2tldF9kZXB0aCgpIHsNCiAgICAgICAgbGV0IHQgPSAiaXRlbXMgPSBbXG4gIFwiYVxcXCJdXCIsXG4gIFwidGFpbFxcXFxcIiwgIyBdXG5dXG5rZWVwID0gMVxuIjsNCiAgICAgICAgYXNzZXJ0X2VxIShzZXRfdmFsdWUodCwgIiIsICJpdGVtcyIsICJbXSIpLCAiaXRlbXMgPSBbXVxua2VlcCA9IDFcbiIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBuZXN0ZWRfYXJyYXlfcm93c19hcmVfbm90X3RhYmxlX2hlYWRlcnMoKSB7DQogICAgICAgIGxldCB0ID0gIlthXVxucm93cyA9IFtcbiAgWzEsIDJdLFxuICBbMywgNF0sXG5dXG54ID0gMlxuW2JdXG54ID0gN1xuIjsNCiAgICAgICAgYXNzZXJ0X2VxIShzZXRfdmFsdWUodCwgImEiLCAieCIsICI1IiksIHQucmVwbGFjZW4oInggPSAyIiwgInggPSA1IiwgMSkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwYXN0ZWRfbGluZV9icmVha3NfYW5kX2NvbnRyb2xfYnl0ZXNfcm91bmRfdHJpcF9hc19lc2NhcGVzKCkgew0KICAgICAgICBhc3NlcnRfZXEhKHRvbWxfc3RyaW5nKCJhXHJcbmJcdGMiKSwgciMiImFcclxuYlx0YyIiIyk7DQogICAgICAgIGFzc2VydF9lcSEodG9tbF9zdHJpbmcoImNhZsOpXHV7MH1cdXs3Zn0iKSwgciMiImNhZsOpXHUwMDAwXHUwMDdGIiIjKTsNCiAgICAgICAgYXNzZXJ0X2VxISh0b21sX2FycmF5KCZbImFcbmIiLmludG8oKV0pLCByIyJbImFcbmIiXSIjKTsNCiAgICB9DQp9DQo=
+//! Changes single keys in config.toml text, keeping everything else (the
+//! user's comments, order and own themes) exactly as it was.
+
+/// `text` with `key = value` set inside `[table]` ("" = top level).
+/// `value` is already TOML (`true`, `250`, `"glass"`, `["a"]`).
+pub fn set_value(text: &str, table: &str, key: &str, value: &str) -> String {
+    let nl = if text.contains("\r\n") { "\r\n" } else { "\n" };
+    let mut lines: Vec<String> = text.lines().map(str::to_string).collect();
+    let entry = format!("{key} = {value}");
+    let is_header = |l: &str| l.trim_start().starts_with('[') && l.contains(']');
+    // The table's line range: after its header up to the next header.
+    let start = if table.is_empty() {
+        Some(0)
+    } else {
+        lines.iter().position(|l| {
+            let head = l.split('#').next().unwrap_or("").trim();
+            head.strip_prefix('[').and_then(|s| s.strip_suffix(']')).is_some_and(|s| name(s) == table)
+        }).map(|i| i + 1)
+    };
+    let Some(start) = start else {
+        let mut out = text.to_string();
+        if !out.is_empty() && !out.ends_with('\n') {
+            out.push_str(nl);
+        }
+        if !out.trim().is_empty() {
+            out.push_str(nl);
+        }
+        out.push_str(&format!("[{table}]{nl}{entry}{nl}"));
+        return out;
+    };
+    let mut end = start;
+    let mut found = None;
+    while end < lines.len() && !is_header(&lines[end]) {
+        if let Some(k) = key_of(&lines[end]) {
+            if k == key {
+                found = Some(end);
+                break;
+            }
+            end = value_end(&lines, end);
+        }
+        end += 1;
+    }
+    match found {
+        Some(i) => {
+            let last = value_end(&lines, i);
+            let indent: String = lines[i].chars().take_while(|c| c.is_whitespace()).collect();
+            lines.splice(i..=last, [format!("{indent}{entry}")]);
+        }
+        None => {
+            // After the table's last non-blank line (top level: before the first table).
+            let at = if table.is_empty() {
+                end
+            } else {
+                (start..end).rev().find(|&i| !lines[i].trim().is_empty()).map_or(start, |i| i + 1)
+            };
+            lines.insert(at, entry);
+        }
+    }
+    let mut out = lines.join(nl);
+    out.push_str(nl);
+    out
+}
+
+// Settings writes simple names, which TOML also allows in quotes.
+fn name(s: &str) -> &str {
+    let s = s.trim();
+    ['"', '\''].into_iter().find_map(|q| s.strip_prefix(q)?.strip_suffix(q)).unwrap_or(s)
+}
+
+/// The key a `key = value` line sets, if it is one.
+fn key_of(line: &str) -> Option<&str> {
+    let t = line.trim_start();
+    if t.starts_with('#') || t.starts_with('[') {
+        return None;
+    }
+    Some(name(t.split_once('=')?.0))
+}
+
+/// The last line of the value starting on line `i` (multi-line arrays).
+fn value_end(lines: &[String], i: usize) -> usize {
+    let mut depth = 0i32;
+    for (j, l) in lines.iter().enumerate().skip(i) {
+        let v = if j == i { l.split_once('=').map_or("", |x| x.1) } else { l.as_str() };
+        let mut quote = None;
+        let mut chars = v.chars();
+        while let Some(c) = chars.next() {
+            if let Some(q) = quote {
+                if q == '"' && c == '\\' {
+                    chars.next();
+                } else if c == q {
+                    quote = None;
+                }
+                continue;
+            }
+            match c {
+                '"' | '\'' => quote = Some(c),
+                '#' => break,
+                '[' => depth += 1,
+                ']' => depth -= 1,
+                _ => {}
+            }
+        }
+        if depth <= 0 {
+            return j;
+        }
+    }
+    i
+}
+
+/// Sets one key in config.toml on disk (the island reloads it by itself).
+/// Refuses a change the config would reject; returns the new config.
+pub fn save_key(table: &str, key: &str, value: &str) -> Result<crate::config::Config, String> {
+    save_keys(table, &[(key, value)])
+}
+
+/// Sets several keys of one table at once.
+pub fn save_keys(table: &str, keys: &[(&str, &str)]) -> Result<crate::config::Config, String> {
+    let path = crate::config::config_path();
+    let old = match std::fs::read_to_string(&path) {
+        Ok(t) => t,
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound => String::new(),
+        // Locked or damaged: writing now would lose every other setting.
+        Err(e) => return Err(format!("can't read the settings: {e}")),
+    };
+    let new = keys.iter().fold(old, |text, (key, value)| set_value(&text, table, key, value));
+    let cfg = crate::config::parse(&new).map_err(|e| format!("refused {table} {keys:?}: {e}"))?;
+    let tmp = path.with_extension("toml.tmp");
+    std::fs::write(&tmp, &new).and_then(|_| std::fs::rename(&tmp, &path)).map_err(|e| format!("save failed: {e}"))?;
+    Ok(cfg)
+}
+
+/// A TOML basic string.
+pub fn toml_string(s: &str) -> String {
+    use std::fmt::Write;
+    let mut out = String::from("\"");
+    for c in s.chars() {
+        match c {
+            '\\' => out.push_str("\\\\"),
+            '"' => out.push_str("\\\""),
+            '\r' => out.push_str("\\r"),
+            '\n' => out.push_str("\\n"),
+            '\t' => out.push_str("\\t"),
+            c if c.is_ascii_control() => write!(out, "\\u{:04X}", c as u32).unwrap(),
+            c => out.push(c),
+        }
+    }
+    out.push('"');
+    out
+}
+
+/// A one-line TOML array of strings.
+pub fn toml_array(items: &[String]) -> String {
+    format!("[{}]", items.iter().map(|s| toml_string(s)).collect::<Vec<_>>().join(", "))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn replaces_a_key_in_its_table_and_keeps_comments() {
+        let t = "# mine\n[island]\n# delay\nhover_delay_ms = 250 # fast\nshape = \"hanging\"\n";
+        assert_eq!(
+            set_value(t, "island", "hover_delay_ms", "400"),
+            "# mine\n[island]\n# delay\nhover_delay_ms = 400\nshape = \"hanging\"\n"
+        );
+    }
+
+    #[test]
+    fn key_names_must_match_exactly() {
+        let t = "[island]\nhover_delay_ms_x = 1\n";
+        assert_eq!(set_value(t, "island", "hover_delay_ms", "2"), "[island]\nhover_delay_ms_x = 1\nhover_delay_ms = 2\n");
+    }
+
+    #[test]
+    fn inserts_into_an_existing_table_before_the_next_one() {
+        let t = "[island]\nshape = \"hanging\"\n\n[popups]\nmic = true\n";
+        assert_eq!(
+            set_value(t, "island", "dodge", "\"off\""),
+            "[island]\nshape = \"hanging\"\ndodge = \"off\"\n\n[popups]\nmic = true\n"
+        );
+    }
+
+    #[test]
+    fn appends_a_missing_table() {
+        assert_eq!(set_value("theme = \"glass\"\n", "music", "lyrics", "true"), "theme = \"glass\"\n\n[music]\nlyrics = true\n");
+        assert_eq!(set_value("", "music", "lyrics", "true"), "[music]\nlyrics = true\n");
+    }
+
+    #[test]
+    fn top_level_keys_go_before_the_first_table() {
+        let t = "# hi\n[island]\nshape = \"hanging\"\n";
+        assert_eq!(set_value(t, "", "theme", "\"black\""), "# hi\ntheme = \"black\"\n[island]\nshape = \"hanging\"\n");
+        let t2 = "theme = \"glass\"\n[island]\n";
+        assert_eq!(set_value(t2, "", "theme", "\"light\""), "theme = \"light\"\n[island]\n");
+    }
+
+    #[test]
+    fn a_multi_line_array_is_replaced_whole() {
+        let t = "panels = [\n  \"music\",\n  \"clipboard\",\n]\n[island]\n";
+        assert_eq!(set_value(t, "", "panels", "[\"music\"]"), "panels = [\"music\"]\n[island]\n");
+    }
+
+    #[test]
+    fn windows_line_endings_are_kept() {
+        let t = "[island]\r\nshape = \"hanging\"\r\n";
+        assert_eq!(set_value(t, "island", "shape", "\"floating\""), "[island]\r\nshape = \"floating\"\r\n");
+    }
+
+    #[test]
+    fn toml_strings_are_escaped() {
+        assert_eq!(toml_string(r#"a"b\c"#), r#""a\"b\\c""#);
+        assert_eq!(toml_array(&["music".into(), "taskmgr".into()]), "[\"music\", \"taskmgr\"]");
+    }
+
+    #[test]
+    fn a_comment_does_not_cause_a_duplicate_table() {
+        let t = "[music] # player = auto\nlyrics = false\n";
+        assert_eq!(set_value(t, "music", "lyrics", "true"), "[music] # player = auto\nlyrics = true\n");
+    }
+
+    #[test]
+    fn matching_keys_in_a_neighbouring_table_are_left_alone() {
+        let t = "[a]\n[b] # x = 2\nx = 2\n";
+        assert_eq!(set_value(t, "a", "x", "1"), "[a]\nx = 1\n[b] # x = 2\nx = 2\n");
+    }
+
+    #[test]
+    fn a_spaced_header_stays_as_written() {
+        let t = "[  island\t]  # layout\r\n  dodge = true\r\n";
+        assert_eq!(set_value(t, "island", "dodge", "false"), "[  island\t]  # layout\r\n  dodge = false\r\n");
+    }
+
+    #[test]
+    fn quoted_keys_and_table_names_can_be_changed() {
+        let t = "['music']\n\"lyrics\" = false\n'player' = 'auto'\n";
+        let t = set_value(t, "music", "lyrics", "true");
+        assert_eq!(set_value(&t, "music", "player", "'new'"), "['music']\nlyrics = true\nplayer = 'new'\n");
+    }
+
+    #[test]
+    fn literal_paths_do_not_end_an_array_early() {
+        let t = "paths = [\n  'D:\\music]#demo',\n  'other',\n]\nkeep = true\n";
+        assert_eq!(set_value(t, "", "paths", "[]"), "paths = []\nkeep = true\n");
+    }
+
+    #[test]
+    fn escaped_quotes_and_backslashes_do_not_change_bracket_depth() {
+        let t = "items = [\n  \"a\\\"]\",\n  \"tail\\\\\", # ]\n]\nkeep = 1\n";
+        assert_eq!(set_value(t, "", "items", "[]"), "items = []\nkeep = 1\n");
+    }
+
+    #[test]
+    fn nested_array_rows_are_not_table_headers() {
+        let t = "[a]\nrows = [\n  [1, 2],\n  [3, 4],\n]\nx = 2\n[b]\nx = 7\n";
+        assert_eq!(set_value(t, "a", "x", "5"), t.replacen("x = 2", "x = 5", 1));
+    }
+
+    #[test]
+    fn pasted_line_breaks_and_control_bytes_round_trip_as_escapes() {
+        assert_eq!(toml_string("a\r\nb\tc"), r#""a\r\nb\tc""#);
+        assert_eq!(toml_string("café\u{0}\u{7f}"), r#""café\u0000\u007F""#);
+        assert_eq!(toml_array(&["a\nb".into()]), r#"["a\nb"]"#);
+    }
+}

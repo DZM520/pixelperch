@@ -1,1 +1,85 @@
-Ly8hIFdpbmRvd3MnIG93biBzd2l0Y2hlcyB0aGF0IGFyZSB2YWx1ZXMgaW4gdGhlIHVzZXIncyByZWdpc3RyeS4KCnVzZSBzdGQ6Om9zOjp3aW5kb3dzOjpwcm9jZXNzOjpDb21tYW5kRXh0Owp1c2Ugc3RkOjpwcm9jZXNzOjp7Q29tbWFuZCwgU3RkaW99OwoKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjpFUlJPUl9TVUNDRVNTOwp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6UmVnaXN0cnk6OntIS0VZX0NVUlJFTlRfVVNFUiwgUkVHX0JJTkFSWSwgUkVHX0RXT1JELCBSRUdfVkFMVUVfVFlQRSwgUlJGX1JUX1JFR19EV09SRCwgUmVnR2V0VmFsdWVXLCBSZWdTZXRLZXlWYWx1ZVd9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6VGhyZWFkaW5nOjpDUkVBVEVfTk9fV0lORE9XOwp1c2Ugd2luZG93czo6Y29yZTo6UENXU1RSOwoKdXNlIGNyYXRlOjpzdG9yZTo6U1RPUkU7CgovLy8gQSBudW1iZXIgb2YgdGhlIHVzZXIncywgb3IgTm9uZSB3aGVuIGl0IGlzbid0IHRoZXJlLgpwdWIgZm4gcmVhZF9udW1iZXIoa2V5OiBQQ1dTVFIsIG5hbWU6IFBDV1NUUikgLT4gT3B0aW9uPHUzMj4gewogICAgbGV0IG11dCB2ID0gMHUzMjsKICAgIGxldCBtdXQgbGVuID0gNHUzMjsKICAgIGxldCByID0gdW5zYWZlIHsgUmVnR2V0VmFsdWVXKEhLRVlfQ1VSUkVOVF9VU0VSLCBrZXksIG5hbWUsIFJSRl9SVF9SRUdfRFdPUkQsIE5vbmUsIFNvbWUoKCZtdXQgdiBhcyAqbXV0IHUzMikuY2FzdCgpKSwgU29tZSgmbXV0IGxlbikpIH07CiAgICAociA9PSBFUlJPUl9TVUNDRVNTKS50aGVuX3NvbWUodikKfQoKcHViIGZuIHdyaXRlX251bWJlcihrZXk6IFBDV1NUUiwgbmFtZTogUENXU1RSLCB2OiB1MzIpIC0+IFJlc3VsdDwoKSwgU3RyaW5nPiB7CiAgICB3cml0ZShrZXksIG5hbWUsIFJFR19EV09SRCwgJnYudG9fbGVfYnl0ZXMoKSkKfQoKcHViIGZuIHdyaXRlX2J5dGVzKGtleTogUENXU1RSLCBuYW1lOiBQQ1dTVFIsIHY6ICZbdThdKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4gewogICAgd3JpdGUoa2V5LCBuYW1lLCBSRUdfQklOQVJZLCB2KQp9CgovLy8gV2hhdCBhbiBhcHAgZnJvbSB0aGUgU3RvcmUgd3JpdGVzIHN0YXlzIGluIGEgcmVnaXN0cnkgb2YgaXRzIG93biwgd2hpY2gKLy8vIFdpbmRvd3MgZG9lc24ndCBsb29rIGF0LiBXaW5kb3dzJyByZWcuZXhlIGlzbid0IHBhcnQgb2YgdGhlIGFwcC4KZm4gd3JpdGUoa2V5OiBQQ1dTVFIsIG5hbWU6IFBDV1NUUiwga2luZDogUkVHX1ZBTFVFX1RZUEUsIHY6ICZbdThdKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4gewogICAgaWYgIVNUT1JFIHsKICAgICAgICBsZXQgciA9IHVuc2FmZSB7IFJlZ1NldEtleVZhbHVlVyhIS0VZX0NVUlJFTlRfVVNFUiwga2V5LCBuYW1lLCBraW5kLjAsIFNvbWUodi5hc19wdHIoKS5jYXN0KCkpLCB2LmxlbigpIGFzIHUzMikgfTsKICAgICAgICByZXR1cm4gci5vaygpLm1hcF9lcnIofGV8IGUubWVzc2FnZSgpLnRvX3N0cmluZygpKTsKICAgIH0KICAgIGJ5X3JlZ19leGUoa2V5LCBuYW1lLCBraW5kLCB2KQp9CgpmbiBieV9yZWdfZXhlKGtleTogUENXU1RSLCBuYW1lOiBQQ1dTVFIsIGtpbmQ6IFJFR19WQUxVRV9UWVBFLCB2OiAmW3U4XSkgLT4gUmVzdWx0PCgpLCBTdHJpbmc+IHsKICAgIGxldCBleGUgPSBzdXBlcjo6c3lzdGVtOjpzeXN0ZW0zMigicmVnLmV4ZSIpLm9rX29yKGshKCJXaW5kb3dzJyBmb2xkZXIgd2Fzbid0IGZvdW5kIikpPzsKICAgIGxldCB0ZXh0ID0gfHM6IFBDV1NUUnwgdW5zYWZlIHsgcy50b19zdHJpbmcoKSB9Lm1hcF9lcnIofGV8IGUudG9fc3RyaW5nKCkpOwogICAgbGV0IChraW5kLCBkYXRhKSA9IGFzX3RleHQoa2luZCwgdik7CiAgICBsZXQgZG9uZSA9IENvbW1hbmQ6Om5ldyhleGUpCiAgICAgICAgLmFyZ3MoWyJhZGQiLCAmZm9ybWF0IShyIkhLQ1Vce30iLCB0ZXh0KGtleSk/KSwgIi92IiwgJnRleHQobmFtZSk/LCAiL3QiLCBraW5kLCAiL2QiLCAmZGF0YSwgIi9mIl0pCiAgICAgICAgLnN0ZGluKFN0ZGlvOjpudWxsKCkpCiAgICAgICAgLnN0ZG91dChTdGRpbzo6bnVsbCgpKQogICAgICAgIC5zdGRlcnIoU3RkaW86Om51bGwoKSkKICAgICAgICAuY3JlYXRpb25fZmxhZ3MoQ1JFQVRFX05PX1dJTkRPVy4wKQogICAgICAgIC5zdGF0dXMoKQogICAgICAgIC5tYXBfZXJyKHxlfCBlLnRvX3N0cmluZygpKT87CiAgICBpZiBkb25lLnN1Y2Nlc3MoKSB7IE9rKCgpKSB9IGVsc2UgeyBFcnIoayEoIldpbmRvd3MgcmVmdXNlZCB0aGUgY2hhbmdlIikuaW50bygpKSB9Cn0KCi8vLyBBIHZhbHVlIHRoZSB3YXkgcmVnLmV4ZSB3YW50cyBpdDogaXRzIHR5cGUncyBuYW1lLCBhbmQgdGhlIHRleHQgZm9yIGAvZGAuCmZuIGFzX3RleHQoa2luZDogUkVHX1ZBTFVFX1RZUEUsIHY6ICZbdThdKSAtPiAoJidzdGF0aWMgc3RyLCBTdHJpbmcpIHsKICAgIG1hdGNoIDxbdTg7IDRdPjo6dHJ5X2Zyb20odikgewogICAgICAgIE9rKG4pIGlmIGtpbmQgPT0gUkVHX0RXT1JEID0+ICgiUkVHX0RXT1JEIiwgdTMyOjpmcm9tX2xlX2J5dGVzKG4pLnRvX3N0cmluZygpKSwKICAgICAgICBfID0+ICgiUkVHX0JJTkFSWSIsIHYuaXRlcigpLm1hcCh8YnwgZm9ybWF0ISgie2I6MDJ4fSIpKS5jb2xsZWN0KCkpLAogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKICAgIHVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpSZWdpc3RyeTo6e1JSRl9SVF9BTlksIFJlZ0RlbGV0ZVRyZWVXLCBSZWdHZXRWYWx1ZVd9OwogICAgdXNlIHdpbmRvd3M6OmNvcmU6Onc7CgogICAgI1t0ZXN0XQogICAgZm4gYm90aF93YXlzX3dyaXRlX3RoZV9zYW1lKCkgewogICAgICAgIGxldCBrZXkgPSB3IShyIlNvZnR3YXJlXFBpeGVsUGVyY2ggdGVzdCAkYS5iIik7CiAgICAgICAgbGV0IHJlYWQgPSB8bmFtZXwgewogICAgICAgICAgICBsZXQgKG11dCBidWYsIG11dCBsZW4sIG11dCBraW5kKSA9IChbMHU4OyA2NF0sIDY0dTMyLCBSRUdfVkFMVUVfVFlQRSgwKSk7CiAgICAgICAgICAgIHVuc2FmZSB7IFJlZ0dldFZhbHVlVyhIS0VZX0NVUlJFTlRfVVNFUiwga2V5LCBuYW1lLCBSUkZfUlRfQU5ZLCBTb21lKCZtdXQga2luZCksIFNvbWUoYnVmLmFzX211dF9wdHIoKS5jYXN0KCkpLCBTb21lKCZtdXQgbGVuKSkgfS5vaygpLnVud3JhcCgpOwogICAgICAgICAgICAoa2luZCwgYnVmWy4ubGVuIGFzIHVzaXplXS50b192ZWMoKSkKICAgICAgICB9OwogICAgICAgIC8vIEZvdXIgYnl0ZXMgdGhhdCBhcmVuJ3QgYSBudW1iZXIgc3RheSBieXRlcy4KICAgICAgICBmb3IgKGtpbmQsIHYpIGluIFsoUkVHX0RXT1JELCB2ZWMhWzEsIDAsIDAsIDBdKSwgKFJFR19EV09SRCwgdmVjIVswLCAwLCAwLCAweDgwXSksIChSRUdfQklOQVJZLCB2ZWMhWzB4NDMsIDAsIDB4RkYsIDFdKSwgKFJFR19CSU5BUlksIHZlYyFbNzsgNDNdKV0gewogICAgICAgICAgICBieV9yZWdfZXhlKGtleSwgdyEoIm5ldyB3YXkiKSwga2luZCwgJnYpLnVud3JhcCgpOwogICAgICAgICAgICBhc3NlcnRfZXEhKHJlYWQodyEoIm5ldyB3YXkiKSksIChraW5kLCB2LmNsb25lKCkpKTsKICAgICAgICAgICAgd3JpdGUoa2V5LCB3ISgidXN1YWwgd2F5IiksIGtpbmQsICZ2KS51bndyYXAoKTsKICAgICAgICAgICAgYXNzZXJ0X2VxIShyZWFkKHchKCJ1c3VhbCB3YXkiKSksIChraW5kLCB2KSk7CiAgICAgICAgfQogICAgICAgIHVuc2FmZSB7IFJlZ0RlbGV0ZVRyZWVXKEhLRVlfQ1VSUkVOVF9VU0VSLCBrZXkpIH0ub2soKS51bndyYXAoKTsKICAgIH0KfQo=
+//! Windows' own switches that are values in the user's registry.
+
+use std::os::windows::process::CommandExt;
+use std::process::{Command, Stdio};
+
+use windows::Win32::Foundation::ERROR_SUCCESS;
+use windows::Win32::System::Registry::{HKEY_CURRENT_USER, REG_BINARY, REG_DWORD, REG_VALUE_TYPE, RRF_RT_REG_DWORD, RegGetValueW, RegSetKeyValueW};
+use windows::Win32::System::Threading::CREATE_NO_WINDOW;
+use windows::core::PCWSTR;
+
+use crate::store::STORE;
+
+/// A number of the user's, or None when it isn't there.
+pub fn read_number(key: PCWSTR, name: PCWSTR) -> Option<u32> {
+    let mut v = 0u32;
+    let mut len = 4u32;
+    let r = unsafe { RegGetValueW(HKEY_CURRENT_USER, key, name, RRF_RT_REG_DWORD, None, Some((&mut v as *mut u32).cast()), Some(&mut len)) };
+    (r == ERROR_SUCCESS).then_some(v)
+}
+
+pub fn write_number(key: PCWSTR, name: PCWSTR, v: u32) -> Result<(), String> {
+    write(key, name, REG_DWORD, &v.to_le_bytes())
+}
+
+pub fn write_bytes(key: PCWSTR, name: PCWSTR, v: &[u8]) -> Result<(), String> {
+    write(key, name, REG_BINARY, v)
+}
+
+/// What an app from the Store writes stays in a registry of its own, which
+/// Windows doesn't look at. Windows' reg.exe isn't part of the app.
+fn write(key: PCWSTR, name: PCWSTR, kind: REG_VALUE_TYPE, v: &[u8]) -> Result<(), String> {
+    if !STORE {
+        let r = unsafe { RegSetKeyValueW(HKEY_CURRENT_USER, key, name, kind.0, Some(v.as_ptr().cast()), v.len() as u32) };
+        return r.ok().map_err(|e| e.message().to_string());
+    }
+    by_reg_exe(key, name, kind, v)
+}
+
+fn by_reg_exe(key: PCWSTR, name: PCWSTR, kind: REG_VALUE_TYPE, v: &[u8]) -> Result<(), String> {
+    let exe = super::system::system32("reg.exe").ok_or(k!("Windows' folder wasn't found"))?;
+    let text = |s: PCWSTR| unsafe { s.to_string() }.map_err(|e| e.to_string());
+    let (kind, data) = as_text(kind, v);
+    let done = Command::new(exe)
+        .args(["add", &format!(r"HKCU\{}", text(key)?), "/v", &text(name)?, "/t", kind, "/d", &data, "/f"])
+        .stdin(Stdio::null())
+        .stdout(Stdio::null())
+        .stderr(Stdio::null())
+        .creation_flags(CREATE_NO_WINDOW.0)
+        .status()
+        .map_err(|e| e.to_string())?;
+    if done.success() { Ok(()) } else { Err(k!("Windows refused the change").into()) }
+}
+
+/// A value the way reg.exe wants it: its type's name, and the text for `/d`.
+fn as_text(kind: REG_VALUE_TYPE, v: &[u8]) -> (&'static str, String) {
+    match <[u8; 4]>::try_from(v) {
+        Ok(n) if kind == REG_DWORD => ("REG_DWORD", u32::from_le_bytes(n).to_string()),
+        _ => ("REG_BINARY", v.iter().map(|b| format!("{b:02x}")).collect()),
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use windows::Win32::System::Registry::{RRF_RT_ANY, RegDeleteTreeW, RegGetValueW};
+    use windows::core::w;
+
+    #[test]
+    fn both_ways_write_the_same() {
+        let key = w!(r"Software\PixelPerch test $a.b");
+        let read = |name| {
+            let (mut buf, mut len, mut kind) = ([0u8; 64], 64u32, REG_VALUE_TYPE(0));
+            unsafe { RegGetValueW(HKEY_CURRENT_USER, key, name, RRF_RT_ANY, Some(&mut kind), Some(buf.as_mut_ptr().cast()), Some(&mut len)) }.ok().unwrap();
+            (kind, buf[..len as usize].to_vec())
+        };
+        // Four bytes that aren't a number stay bytes.
+        for (kind, v) in [(REG_DWORD, vec![1, 0, 0, 0]), (REG_DWORD, vec![0, 0, 0, 0x80]), (REG_BINARY, vec![0x43, 0, 0xFF, 1]), (REG_BINARY, vec![7; 43])] {
+            by_reg_exe(key, w!("new way"), kind, &v).unwrap();
+            assert_eq!(read(w!("new way")), (kind, v.clone()));
+            write(key, w!("usual way"), kind, &v).unwrap();
+            assert_eq!(read(w!("usual way")), (kind, v));
+        }
+        unsafe { RegDeleteTreeW(HKEY_CURRENT_USER, key) }.ok().unwrap();
+    }
+}

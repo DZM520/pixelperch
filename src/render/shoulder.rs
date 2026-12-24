@@ -1,1 +1,272 @@
-Ly8hIFRoZSBjdXJ2ZWQgInNob3VsZGVycyIgd2hlcmUgYSBoYW5naW5nIG5vdGNoIG1lZXRzIHRoZSB0b3AgZWRnZTogdHdvDQovLyEgc21hbGwgY29ybmVyIHBpZWNlcyB3aXRoIGEgY29uY2F2ZSBlZGdlLCBmaWxsZWQgd2l0aCB0aGUgc2FtZSBiYWNrZHJvcA0KLy8hIGFuZCB0aW50IGFzIHRoZSBpc2xhbmQuIFRoZXkgc2l0IGluIHRoZSBpc2xhbmQncyBvdXRlciBgc2AgcHggY29sdW1ucw0KLy8hICh0aGUgYm9keSBpcyBpbnNldCBieSBgc2ApIGFuZCBmb2xsb3cgaXQgd2hpbGUgaXQgYW5pbWF0ZXMuDQoNCnVzZSBzdGQ6OmYzMjo6Y29uc3RzOjpGUkFDX1BJXzI7DQoNCnVzZSB3aW5kb3dzOjpGb3VuZGF0aW9uOjpOdW1lcmljczo6VmVjdG9yMjsNCnVzZSB3aW5kb3dzOjpHcmFwaGljczo6e0lHZW9tZXRyeVNvdXJjZTJELCBJR2VvbWV0cnlTb3VyY2UyRF9JbXBsfTsNCnVzZSB3aW5kb3dzOjpVSTo6Q29tcG9zaXRpb246OntDb21wb3NpdGlvbkJydXNoLCBDb21wb3NpdGlvblBhdGgsIENvbXBvc2l0b3IsIENvbnRhaW5lclZpc3VhbCwgU3ByaXRlVmlzdWFsfTsNCnVzZSB3aW5kb3dzOjpXaW4zMjo6R3JhcGhpY3M6OkRpcmVjdDJEOjpDb21tb246OntEMkQxX0ZJR1VSRV9CRUdJTl9GSUxMRUQsIEQyRDFfRklHVVJFX0VORF9DTE9TRUR9Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpHcmFwaGljczo6RGlyZWN0MkQ6OntJRDJEMUZhY3RvcnksIElEMkQxRmFjdG9yeTEsIElEMkQxR2VvbWV0cnl9Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OldpblJUOjpHcmFwaGljczo6RGlyZWN0MkQ6OntJR2VvbWV0cnlTb3VyY2UyREludGVyb3AsIElHZW9tZXRyeVNvdXJjZTJESW50ZXJvcF9JbXBsfTsNCnVzZSB3aW5kb3dzOjpjb3JlOjp7SFNUUklORywgSW50ZXJmYWNlLCBSZWYsIFJlc3VsdCwgaW1wbGVtZW50fTsNCg0KLy8vIEhhbmRzIGEgY2xvc2VkIHBvbHlnb24gdG8gdGhlIGNvbXBvc2l0b3IgYXMgYSBEMkQgZ2VvbWV0cnkNCi8vLyAoQ29tcG9zaXRpb25QYXRoIG5lZWRzIHRoaXMpOyByZWJ1aWx0IG9uIHdoaWNoZXZlciBmYWN0b3J5IGl0IGFza3MgZm9yLg0KI1tpbXBsZW1lbnQoSUdlb21ldHJ5U291cmNlMkQsIElHZW9tZXRyeVNvdXJjZTJESW50ZXJvcCldDQpzdHJ1Y3QgR2VvbWV0cnlTb3VyY2Ugew0KICAgIGdlbzogSUQyRDFHZW9tZXRyeSwNCiAgICBwdHM6IFZlYzxWZWN0b3IyPiwNCn0NCg0KaW1wbCBJR2VvbWV0cnlTb3VyY2UyRF9JbXBsIGZvciBHZW9tZXRyeVNvdXJjZV9JbXBsIHt9DQoNCmltcGwgSUdlb21ldHJ5U291cmNlMkRJbnRlcm9wX0ltcGwgZm9yIEdlb21ldHJ5U291cmNlX0ltcGwgew0KICAgIGZuIEdldEdlb21ldHJ5KCZzZWxmKSAtPiBSZXN1bHQ8SUQyRDFHZW9tZXRyeT4gew0KICAgICAgICBPayhzZWxmLmdlby5jbG9uZSgpKQ0KICAgIH0NCg0KICAgIGZuIFRyeUdldEdlb21ldHJ5VXNpbmdGYWN0b3J5KCZzZWxmLCBmYWN0b3J5OiBSZWY8SUQyRDFGYWN0b3J5PikgLT4gUmVzdWx0PElEMkQxR2VvbWV0cnk+IHsNCiAgICAgICAgbGV0IGYgPSBmYWN0b3J5Lm9rKCk/Ow0KICAgICAgICBwb2x5Z29uKGYsICZzZWxmLnB0cykNCiAgICB9DQp9DQoNCmZuIHBvbHlnb24oZmFjdG9yeTogJklEMkQxRmFjdG9yeSwgcHRzOiAmW1ZlY3RvcjJdKSAtPiBSZXN1bHQ8SUQyRDFHZW9tZXRyeT4gew0KICAgIHVuc2FmZSB7DQogICAgICAgIGxldCBnZW8gPSBmYWN0b3J5LkNyZWF0ZVBhdGhHZW9tZXRyeSgpPzsNCiAgICAgICAgbGV0IHNpbmsgPSBnZW8uT3BlbigpPzsNCiAgICAgICAgc2luay5CZWdpbkZpZ3VyZShwdHNbMF0sIEQyRDFfRklHVVJFX0JFR0lOX0ZJTExFRCk7DQogICAgICAgIHNpbmsuQWRkTGluZXMoJnB0c1sxLi5dKTsNCiAgICAgICAgc2luay5FbmRGaWd1cmUoRDJEMV9GSUdVUkVfRU5EX0NMT1NFRCk7DQogICAgICAgIHNpbmsuQ2xvc2UoKT87DQogICAgICAgIGdlby5jYXN0KCkNCiAgICB9DQp9DQoNCi8vLyBQb2ludHMgb2YgYSBzaG91bGRlciBgc2AgcHggc3F1YXJlOiBmaWxsZWQgYWxvbmcgdGhlIHRvcCBhbmQgdGhlIHNpZGUNCi8vLyB0aGF0IHRvdWNoZXMgdGhlIGlzbGFuZCwgd2l0aCBhIHF1YXJ0ZXItY2lyY2xlIGhvbGxvdyBmYWNpbmcgb3V0d2FyZC4NCnB1YiBmbiBzaG91bGRlcl9wb2ludHMoczogZjMyLCBsZWZ0OiBib29sKSAtPiBWZWM8VmVjdG9yMj4gew0KICAgIGNvbnN0IEFSQ19TVEVQUzogdXNpemUgPSAyNDsNCiAgICBsZXQgbWlycm9yID0gfHg6IGYzMnwgaWYgbGVmdCB7IHggfSBlbHNlIHsgcyAtIHggfTsNCiAgICBsZXQgbXV0IHB0cyA9IHZlYyFbVmVjdG9yMiB7IHg6IG1pcnJvcigwLjApLCB5OiAwLjAgfSwgVmVjdG9yMiB7IHg6IG1pcnJvcihzKSwgeTogMC4wIH0sIFZlY3RvcjIgeyB4OiBtaXJyb3IocyksIHk6IHMgfV07DQogICAgLy8gQXJjIGNlbnRyZWQgb24gdGhlIG91dGVyIGJvdHRvbSBjb3JuZXIsIGZyb20gdGhlIGlubmVyIGJvdHRvbSBjb3JuZXIgdXAgdG8gdGhlIG91dGVyIHRvcC4NCiAgICBmb3IgaSBpbiAxLi5BUkNfU1RFUFMgew0KICAgICAgICBsZXQgdCA9IC1GUkFDX1BJXzIgKiBpIGFzIGYzMiAvIEFSQ19TVEVQUyBhcyBmMzI7DQogICAgICAgIHB0cy5wdXNoKFZlY3RvcjIgeyB4OiBtaXJyb3IocyAqIHQuY29zKCkpLCB5OiBzICsgcyAqIHQuc2luKCkgfSk7DQogICAgfQ0KICAgIHB0cw0KfQ0KDQovLy8gVGhlIHNjcmVlbiBlZGdlIGEgbm90Y2ggaGFuZ3MgZnJvbS4NCiNbZGVyaXZlKENsb25lLCBDb3B5LCBQYXJ0aWFsRXEsIEVxLCBEZWJ1ZyldDQpwdWIgZW51bSBFZGdlIHsNCiAgICBUb3AsDQogICAgQm90dG9tLA0KICAgIExlZnQsDQogICAgUmlnaHQsDQp9DQoNCi8vLyBBIHNob3VsZGVyIHBpZWNlIGBzYCBweCBzcXVhcmUgZm9yIGEgbm90Y2ggb24gYGVkZ2VgOiBmaWxsZWQgYWxvbmcgdGhlDQovLy8gc2NyZWVuIGVkZ2UgYW5kIHRoZSBzaWRlIHRvdWNoaW5nIHRoZSBib2R5LCBob2xsb3dlZCBhd2F5IGZyb20gYm90aC4NCi8vLyBgZmlyc3RgIGlzIHRoZSBwaWVjZSBhdCB0aGUgc3RhcnQgb2YgdGhlIGJvZHkgKGxlZnQsIG9yIHRvcCkuDQpwdWIgZm4gc2hvdWxkZXJfcGllY2UoZWRnZTogRWRnZSwgczogZjMyLCBmaXJzdDogYm9vbCkgLT4gVmVjPFZlY3RvcjI+IHsNCiAgICBsZXQgcHRzID0gc2hvdWxkZXJfcG9pbnRzKHMsIGZpcnN0KTsNCiAgICBsZXQgbWFwID0gfHA6IFZlY3RvcjJ8IG1hdGNoIGVkZ2Ugew0KICAgICAgICBFZGdlOjpUb3AgPT4gcCwNCiAgICAgICAgRWRnZTo6Qm90dG9tID0+IFZlY3RvcjIgeyB4OiBwLngsIHk6IHMgLSBwLnkgfSwNCiAgICAgICAgRWRnZTo6TGVmdCA9PiBWZWN0b3IyIHsgeDogcC55LCB5OiBwLnggfSwNCiAgICAgICAgRWRnZTo6UmlnaHQgPT4gVmVjdG9yMiB7IHg6IHMgLSBwLnksIHk6IHAueCB9LA0KICAgIH07DQogICAgcHRzLmludG9faXRlcigpLm1hcChtYXApLmNvbGxlY3QoKQ0KfQ0KDQovLy8gV2hlcmUgYSBwaWVjZSBzaXRzIG9uIHRoZSBpc2xhbmQ6ICh4LCB5KSBhcyBmcmFjdGlvbnMgKDAgb3IgMSkgb2YgdGhlDQovLy8gaXNsYW5kJ3Mgc2l6ZSBsZXNzIHRoZSBwaWVjZSdzLg0KcHViIGZuIHNob3VsZGVyX2Nvcm5lcihlZGdlOiBFZGdlLCBmaXJzdDogYm9vbCkgLT4gKGYzMiwgZjMyKSB7DQogICAgbGV0IGVuZCA9IGlmIGZpcnN0IHsgMC4wIH0gZWxzZSB7IDEuMCB9Ow0KICAgIG1hdGNoIGVkZ2Ugew0KICAgICAgICBFZGdlOjpUb3AgPT4gKGVuZCwgMC4wKSwNCiAgICAgICAgRWRnZTo6Qm90dG9tID0+IChlbmQsIDEuMCksDQogICAgICAgIEVkZ2U6OkxlZnQgPT4gKDAuMCwgZW5kKSwNCiAgICAgICAgRWRnZTo6UmlnaHQgPT4gKDEuMCwgZW5kKSwNCiAgICB9DQp9DQoNCi8vLyBUaGUgYm9keSdzIGNsaXAgKG9mZnNldCwgc2l6ZSkgaW5zaWRlIGFuIGlzbGFuZCBvZiBgc2l6ZWA6IGJldHdlZW4gdGhlDQovLy8gc2hvdWxkZXJzLCBhbmQsIHdoZW4gaGFuZ2luZywgcHVzaGVkIG9uZSBgcmFkaXVzYCBwYXN0IGl0cyBlZGdlIHNvIG9ubHkNCi8vLyB0aGUgY29ybmVycyBhd2F5IGZyb20gdGhlIGVkZ2Ugcm91bmQuDQpwdWIgZm4gYm9keV9jbGlwKGhhbmc6IE9wdGlvbjxFZGdlPiwgc2l6ZTogVmVjdG9yMiwgcmFkaXVzOiBmMzIsIHNob3VsZGVyOiBmMzIpIC0+IChWZWN0b3IyLCBWZWN0b3IyKSB7DQogICAgbGV0IChyLCBzaCkgPSAocmFkaXVzLCBzaG91bGRlcik7DQogICAgbGV0IGFjcm9zcyA9IHxsZW46IGYzMnwgKGxlbiAtIDIuMCAqIHNoKS5tYXgoMS4wKTsNCiAgICBsZXQgdiA9IHx4OiBmMzIsIHk6IGYzMnwgVmVjdG9yMiB7IHgsIHkgfTsNCiAgICBtYXRjaCBoYW5nIHsNCiAgICAgICAgTm9uZSA9PiAodihzaCwgMC4wKSwgdihhY3Jvc3Moc2l6ZS54KSwgc2l6ZS55KSksDQogICAgICAgIFNvbWUoRWRnZTo6VG9wKSA9PiAodihzaCwgLXIpLCB2KGFjcm9zcyhzaXplLngpLCBzaXplLnkgKyByKSksDQogICAgICAgIFNvbWUoRWRnZTo6Qm90dG9tKSA9PiAodihzaCwgMC4wKSwgdihhY3Jvc3Moc2l6ZS54KSwgc2l6ZS55ICsgcikpLA0KICAgICAgICBTb21lKEVkZ2U6OkxlZnQpID0+ICh2KC1yLCBzaCksIHYoc2l6ZS54ICsgciwgYWNyb3NzKHNpemUueSkpKSwNCiAgICAgICAgU29tZShFZGdlOjpSaWdodCkgPT4gKHYoMC4wLCBzaCksIHYoc2l6ZS54ICsgciwgYWNyb3NzKHNpemUueSkpKSwNCiAgICB9DQp9DQoNCmZuIHBhdGgoZmFjdG9yeTogJklEMkQxRmFjdG9yeTEsIHB0czogJltWZWN0b3IyXSkgLT4gUmVzdWx0PENvbXBvc2l0aW9uUGF0aD4gew0KICAgIGxldCBnZW8gPSBwb2x5Z29uKCZmYWN0b3J5LmNhc3QoKT8sIHB0cyk/Ow0KICAgIGxldCBzb3VyY2U6IElHZW9tZXRyeVNvdXJjZTJEID0gR2VvbWV0cnlTb3VyY2UgeyBnZW8sIHB0czogcHRzLnRvX3ZlYygpIH0uaW50bygpOw0KICAgIENvbXBvc2l0aW9uUGF0aDo6Q3JlYXRlKCZzb3VyY2UpDQp9DQoNCnN0cnVjdCBQaWVjZSB7DQogICAgcm9vdDogQ29udGFpbmVyVmlzdWFsLA0KICAgIGJhY2tkcm9wOiBTcHJpdGVWaXN1YWwsDQogICAgdGludDogU3ByaXRlVmlzdWFsLA0KfQ0KDQpwdWIgc3RydWN0IFNob3VsZGVycyB7DQogICAgYzogQ29tcG9zaXRvciwNCiAgICBmYWN0b3J5OiBJRDJEMUZhY3RvcnkxLA0KICAgIGlzbGFuZDogQ29udGFpbmVyVmlzdWFsLA0KICAgIHBpZWNlczogW1BpZWNlOyAyXSwNCiAgICBzaXplX3B4OiBmMzIsDQogICAgZWRnZTogRWRnZSwNCn0NCg0KaW1wbCBTaG91bGRlcnMgew0KICAgIHB1YiBmbiBuZXcoYzogJkNvbXBvc2l0b3IsIGZhY3Rvcnk6ICZJRDJEMUZhY3RvcnkxLCBwYXJlbnQ6ICZDb250YWluZXJWaXN1YWwsIGlzbGFuZDogJkNvbnRhaW5lclZpc3VhbCkgLT4gUmVzdWx0PFNlbGY+IHsNCiAgICAgICAgbGV0IHBpZWNlID0gfHwgLT4gUmVzdWx0PFBpZWNlPiB7DQogICAgICAgICAgICBsZXQgcm9vdCA9IGMuQ3JlYXRlQ29udGFpbmVyVmlzdWFsKCk/Ow0KICAgICAgICAgICAgcm9vdC5TZXRJc1Zpc2libGUoZmFsc2UpPzsNCiAgICAgICAgICAgIGxldCBiYWNrZHJvcCA9IGMuQ3JlYXRlU3ByaXRlVmlzdWFsKCk/Ow0KICAgICAgICAgICAgbGV0IHRpbnQgPSBjLkNyZWF0ZVNwcml0ZVZpc3VhbCgpPzsNCiAgICAgICAgICAgIGZvciB2IGluIFsmYmFja2Ryb3AsICZ0aW50XSB7DQogICAgICAgICAgICAgICAgdi5TZXRSZWxhdGl2ZVNpemVBZGp1c3RtZW50KFZlY3RvcjIgeyB4OiAxLjAsIHk6IDEuMCB9KT87DQogICAgICAgICAgICAgICAgcm9vdC5DaGlsZHJlbigpPy5JbnNlcnRBdFRvcCh2KT87DQogICAgICAgICAgICB9DQogICAgICAgICAgICBwYXJlbnQuQ2hpbGRyZW4oKT8uSW5zZXJ0QXRCb3R0b20oJnJvb3QpPzsNCiAgICAgICAgICAgIE9rKFBpZWNlIHsgcm9vdCwgYmFja2Ryb3AsIHRpbnQgfSkNCiAgICAgICAgfTsNCiAgICAgICAgT2soU2VsZiB7IGM6IGMuY2xvbmUoKSwgZmFjdG9yeTogZmFjdG9yeS5jbG9uZSgpLCBpc2xhbmQ6IGlzbGFuZC5jbG9uZSgpLCBwaWVjZXM6IFtwaWVjZSgpPywgcGllY2UoKT9dLCBzaXplX3B4OiAwLjAsIGVkZ2U6IEVkZ2U6OlRvcCB9KQ0KICAgIH0NCg0KICAgIHB1YiBmbiBzZXRfYnJ1c2hlcygmc2VsZiwgYmFja2Ryb3A6ICZDb21wb3NpdGlvbkJydXNoLCB0aW50OiBPcHRpb248JkNvbXBvc2l0aW9uQnJ1c2g+KSAtPiBSZXN1bHQ8KCk+IHsNCiAgICAgICAgZm9yIHAgaW4gJnNlbGYucGllY2VzIHsNCiAgICAgICAgICAgIHAuYmFja2Ryb3AuU2V0QnJ1c2goYmFja2Ryb3ApPzsNCiAgICAgICAgICAgIHAudGludC5TZXRCcnVzaCh0aW50KT87DQogICAgICAgIH0NCiAgICAgICAgT2soKCkpDQogICAgfQ0KDQogICAgLy8vIFNob3dzIHNob3VsZGVycyBgc2AgcHggd2lkZSBmb3IgYSBub3RjaCBvbiBgZWRnZWAgKDAgaGlkZXMgdGhlbSkuDQogICAgLy8vIFRoZXkgdHJhY2sgdGhlIGlzbGFuZCdzIGFuaW1hdGVkIG9mZnNldCBhbmQgc2l6ZSB0aHJvdWdoIGV4cHJlc3Npb24NCiAgICAvLy8gYW5pbWF0aW9ucy4NCiAgICBwdWIgZm4gc2V0X3NpemUoJm11dCBzZWxmLCBlZGdlOiBFZGdlLCBzOiBmMzIpIC0+IFJlc3VsdDwoKT4gew0KICAgICAgICBpZiBzIDw9IDAuMCB7DQogICAgICAgICAgICBmb3IgcCBpbiAmc2VsZi5waWVjZXMgew0KICAgICAgICAgICAgICAgIHAucm9vdC5TZXRJc1Zpc2libGUoZmFsc2UpPzsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHNlbGYuc2l6ZV9weCA9IDAuMDsNCiAgICAgICAgICAgIHJldHVybiBPaygoKSk7DQogICAgICAgIH0NCiAgICAgICAgaWYgKHMgLSBzZWxmLnNpemVfcHgpLmFicygpID4gMC4wMSB8fCBlZGdlICE9IHNlbGYuZWRnZSB7DQogICAgICAgICAgICBjb25zdCBFWFBSOiAmc3RyID0gIlZlY3RvcjMoaXNsYW5kLk9mZnNldC5YICsgYXggKiAoaXNsYW5kLlNpemUuWCAtIHMpLCBpc2xhbmQuT2Zmc2V0LlkgKyBheSAqIChpc2xhbmQuU2l6ZS5ZIC0gcyksIDApIjsNCiAgICAgICAgICAgIGZvciAoaSwgcCkgaW4gc2VsZi5waWVjZXMuaXRlcigpLmVudW1lcmF0ZSgpIHsNCiAgICAgICAgICAgICAgICBsZXQgZmlyc3QgPSBpID09IDA7DQogICAgICAgICAgICAgICAgcC5yb290LlNldFNpemUoVmVjdG9yMiB7IHg6IHMsIHk6IHMgfSk/Ow0KICAgICAgICAgICAgICAgIGxldCBnZW8gPSBzZWxmLmMuQ3JlYXRlUGF0aEdlb21ldHJ5V2l0aFBhdGgoJnBhdGgoJnNlbGYuZmFjdG9yeSwgJnNob3VsZGVyX3BpZWNlKGVkZ2UsIHMsIGZpcnN0KSk/KT87DQogICAgICAgICAgICAgICAgcC5yb290LlNldENsaXAoJnNlbGYuYy5DcmVhdGVHZW9tZXRyaWNDbGlwV2l0aEdlb21ldHJ5KCZnZW8pPyk/Ow0KICAgICAgICAgICAgICAgIGxldCAoYXgsIGF5KSA9IHNob3VsZGVyX2Nvcm5lcihlZGdlLCBmaXJzdCk7DQogICAgICAgICAgICAgICAgbGV0IGEgPSBzZWxmLmMuQ3JlYXRlRXhwcmVzc2lvbkFuaW1hdGlvbldpdGhFeHByZXNzaW9uKCZIU1RSSU5HOjpmcm9tKEVYUFIpKT87DQogICAgICAgICAgICAgICAgYS5TZXRSZWZlcmVuY2VQYXJhbWV0ZXIoJkhTVFJJTkc6OmZyb20oImlzbGFuZCIpLCAmc2VsZi5pc2xhbmQpPzsNCiAgICAgICAgICAgICAgICBhLlNldFNjYWxhclBhcmFtZXRlcigmSFNUUklORzo6ZnJvbSgicyIpLCBzKT87DQogICAgICAgICAgICAgICAgYS5TZXRTY2FsYXJQYXJhbWV0ZXIoJkhTVFJJTkc6OmZyb20oImF4IiksIGF4KT87DQogICAgICAgICAgICAgICAgYS5TZXRTY2FsYXJQYXJhbWV0ZXIoJkhTVFJJTkc6OmZyb20oImF5IiksIGF5KT87DQogICAgICAgICAgICAgICAgcC5yb290LlN0YXJ0QW5pbWF0aW9uKCZIU1RSSU5HOjpmcm9tKCJPZmZzZXQiKSwgJmEpPzsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIHNlbGYuc2l6ZV9weCA9IHM7DQogICAgICAgICAgICBzZWxmLmVkZ2UgPSBlZGdlOw0KICAgICAgICB9DQogICAgICAgIGZvciBwIGluICZzZWxmLnBpZWNlcyB7DQogICAgICAgICAgICBwLnJvb3QuU2V0SXNWaXNpYmxlKHRydWUpPzsNCiAgICAgICAgfQ0KICAgICAgICBPaygoKSkNCiAgICB9DQp9DQoNCiNbY2ZnKHRlc3QpXQ0KbW9kIHRlc3RzIHsNCiAgICB1c2Ugc3VwZXI6Oio7DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gbGVmdF9zaG91bGRlcl9odWdzX3RoZV90b3BfYW5kX2l0c19pbm5lcl9zaWRlKCkgew0KICAgICAgICBsZXQgcCA9IHNob3VsZGVyX3BvaW50cygxMC4wLCB0cnVlKTsNCiAgICAgICAgYXNzZXJ0X2VxISgocFswXS54LCBwWzBdLnkpLCAoMC4wLCAwLjApKTsNCiAgICAgICAgYXNzZXJ0X2VxISgocFsyXS54LCBwWzJdLnkpLCAoMTAuMCwgMTAuMCkpOw0KICAgICAgICAvLyBUaGUgaG9sbG93IGJvd3MgdG93YXJkIHRoZSBvdXRlciBib3R0b20gY29ybmVyOiBpdHMgbWlkcG9pbnQgbGllcw0KICAgICAgICAvLyBvbiB0aGUgY2lyY2xlIGFyb3VuZCAoMCwgMTApLg0KICAgICAgICBsZXQgbWlkID0gcFsyICsgMTJdOw0KICAgICAgICBsZXQgZCA9IChtaWQueCAqIG1pZC54ICsgKG1pZC55IC0gMTAuMCkgKiAobWlkLnkgLSAxMC4wKSkuc3FydCgpOw0KICAgICAgICBhc3NlcnQhKChkIC0gMTAuMCkuYWJzKCkgPCAwLjAxLCAie2R9Iik7DQogICAgICAgIGFzc2VydCEocC5pdGVyKCkuYWxsKHx2fCAoMC4wLi49MTAuMCkuY29udGFpbnMoJnYueCkgJiYgKDAuMC4uPTEwLjApLmNvbnRhaW5zKCZ2LnkpKSk7DQogICAgfQ0KDQogICAgZm4gb25fY2lyY2xlKHA6IFZlY3RvcjIsIGN4OiBmMzIsIGN5OiBmMzIsIHI6IGYzMikgLT4gYm9vbCB7DQogICAgICAgICgoKHAueCAtIGN4KS5wb3dpKDIpICsgKHAueSAtIGN5KS5wb3dpKDIpKS5zcXJ0KCkgLSByKS5hYnMoKSA8IDAuMDENCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdG9wX3BpZWNlc19hcmVfdGhlX29yaWdpbmFsX3Nob3VsZGVycygpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShzaG91bGRlcl9waWVjZShFZGdlOjpUb3AsIDEwLjAsIHRydWUpLCBzaG91bGRlcl9wb2ludHMoMTAuMCwgdHJ1ZSkpOw0KICAgICAgICBhc3NlcnRfZXEhKHNob3VsZGVyX3BpZWNlKEVkZ2U6OlRvcCwgMTAuMCwgZmFsc2UpLCBzaG91bGRlcl9wb2ludHMoMTAuMCwgZmFsc2UpKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gZWFjaF9lZGdlX2ZpbGxzX2Fsb25nX3RoZV9zY3JlZW5fZWRnZV9hbmRfaG9sbG93c19hd2F5X2Zyb21faXQoKSB7DQogICAgICAgIC8vIChlZGdlLCBmaXJzdCBwaWVjZT8sIHRoZSBzY3JlZW4tZWRnZSBzaWRlJ3MgdHdvIGNvcm5lcnMsIHRoZSBob2xsb3cncyBjZW50cmUpDQogICAgICAgIGxldCBjYXNlcyA9IFsNCiAgICAgICAgICAgIChFZGdlOjpCb3R0b20sIHRydWUsIFsoMC4wLCAxMC4wKSwgKDEwLjAsIDEwLjApXSwgKDAuMCwgMC4wKSksDQogICAgICAgICAgICAoRWRnZTo6TGVmdCwgdHJ1ZSwgWygwLjAsIDAuMCksICgwLjAsIDEwLjApXSwgKDEwLjAsIDAuMCkpLA0KICAgICAgICAgICAgKEVkZ2U6OkxlZnQsIGZhbHNlLCBbKDAuMCwgMTAuMCksICgwLjAsIDAuMCldLCAoMTAuMCwgMTAuMCkpLA0KICAgICAgICAgICAgKEVkZ2U6OlJpZ2h0LCB0cnVlLCBbKDEwLjAsIDAuMCksICgxMC4wLCAxMC4wKV0sICgwLjAsIDAuMCkpLA0KICAgICAgICAgICAgKEVkZ2U6OlJpZ2h0LCBmYWxzZSwgWygxMC4wLCAxMC4wKSwgKDEwLjAsIDAuMCldLCAoMC4wLCAxMC4wKSksDQogICAgICAgIF07DQogICAgICAgIGZvciAoZWRnZSwgZmlyc3QsIGFsb25nLCAoY3gsIGN5KSkgaW4gY2FzZXMgew0KICAgICAgICAgICAgbGV0IHAgPSBzaG91bGRlcl9waWVjZShlZGdlLCAxMC4wLCBmaXJzdCk7DQogICAgICAgICAgICBhc3NlcnRfZXEhKFsocFswXS54LCBwWzBdLnkpLCAocFsxXS54LCBwWzFdLnkpXSwgYWxvbmcsICJ7ZWRnZTo/fSB7Zmlyc3R9Iik7DQogICAgICAgICAgICBhc3NlcnQhKG9uX2NpcmNsZShwWzIgKyAxMl0sIGN4LCBjeSwgMTAuMCksICJ7ZWRnZTo/fSB7Zmlyc3R9OiB7Oj99IiwgcFsxNF0pOw0KICAgICAgICAgICAgYXNzZXJ0IShwLml0ZXIoKS5hbGwofHZ8ICgwLjAuLj0xMC4wKS5jb250YWlucygmdi54KSAmJiAoMC4wLi49MTAuMCkuY29udGFpbnMoJnYueSkpKTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwaWVjZXNfc2l0X2F0X3RoZV90d29fZW5kc19vZl90aGVfYm9keV9vbl9pdHNfZWRnZSgpIHsNCiAgICAgICAgLy8gKHgsIHkpIGFzIGZyYWN0aW9ucyBvZiB0aGUgaXNsYW5kJ3MgZnJlZSByb29tIChzaXplIC0gcykuDQogICAgICAgIGFzc2VydF9lcSEoKHNob3VsZGVyX2Nvcm5lcihFZGdlOjpUb3AsIHRydWUpLCBzaG91bGRlcl9jb3JuZXIoRWRnZTo6VG9wLCBmYWxzZSkpLCAoKDAuMCwgMC4wKSwgKDEuMCwgMC4wKSkpOw0KICAgICAgICBhc3NlcnRfZXEhKChzaG91bGRlcl9jb3JuZXIoRWRnZTo6Qm90dG9tLCB0cnVlKSwgc2hvdWxkZXJfY29ybmVyKEVkZ2U6OkJvdHRvbSwgZmFsc2UpKSwgKCgwLjAsIDEuMCksICgxLjAsIDEuMCkpKTsNCiAgICAgICAgYXNzZXJ0X2VxISgoc2hvdWxkZXJfY29ybmVyKEVkZ2U6OkxlZnQsIHRydWUpLCBzaG91bGRlcl9jb3JuZXIoRWRnZTo6TGVmdCwgZmFsc2UpKSwgKCgwLjAsIDAuMCksICgwLjAsIDEuMCkpKTsNCiAgICAgICAgYXNzZXJ0X2VxISgoc2hvdWxkZXJfY29ybmVyKEVkZ2U6OlJpZ2h0LCB0cnVlKSwgc2hvdWxkZXJfY29ybmVyKEVkZ2U6OlJpZ2h0LCBmYWxzZSkpLCAoKDEuMCwgMC4wKSwgKDEuMCwgMS4wKSkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB0aGVfYm9keV9ydW5zX3Bhc3RfaXRzX2VkZ2VfYW5kX2JldHdlZW5faXRzX3Nob3VsZGVycygpIHsNCiAgICAgICAgbGV0IHNpemUgPSBWZWN0b3IyIHsgeDogMTAwLjAsIHk6IDQwLjAgfTsNCiAgICAgICAgbGV0IHYgPSB8eDogZjMyLCB5OiBmMzJ8IFZlY3RvcjIgeyB4LCB5IH07DQogICAgICAgIC8vIFRvcDogaW5zZXQgOCBhdCBib3RoIGVuZHMgb2YgeDsgbGlmdGVkIDEyIGFib3ZlIHkgPSAwLg0KICAgICAgICBhc3NlcnRfZXEhKGJvZHlfY2xpcChTb21lKEVkZ2U6OlRvcCksIHNpemUsIDEyLjAsIDguMCksICh2KDguMCwgLTEyLjApLCB2KDg0LjAsIDUyLjApKSk7DQogICAgICAgIGFzc2VydF9lcSEoYm9keV9jbGlwKFNvbWUoRWRnZTo6Qm90dG9tKSwgc2l6ZSwgMTIuMCwgOC4wKSwgKHYoOC4wLCAwLjApLCB2KDg0LjAsIDUyLjApKSk7DQogICAgICAgIGxldCB0YWxsID0gVmVjdG9yMiB7IHg6IDQwLjAsIHk6IDEwMC4wIH07DQogICAgICAgIGFzc2VydF9lcSEoYm9keV9jbGlwKFNvbWUoRWRnZTo6TGVmdCksIHRhbGwsIDEyLjAsIDguMCksICh2KC0xMi4wLCA4LjApLCB2KDUyLjAsIDg0LjApKSk7DQogICAgICAgIGFzc2VydF9lcSEoYm9keV9jbGlwKFNvbWUoRWRnZTo6UmlnaHQpLCB0YWxsLCAxMi4wLCA4LjApLCAodigwLjAsIDguMCksIHYoNTIuMCwgODQuMCkpKTsNCiAgICAgICAgLy8gRmxvYXRpbmc6IHRoZSB3aG9sZSBpc2xhbmQsIGFsbCBjb3JuZXJzIHJvdW5kLg0KICAgICAgICBhc3NlcnRfZXEhKGJvZHlfY2xpcChOb25lLCBzaXplLCAxMi4wLCAwLjApLCAodigwLjAsIDAuMCksIHNpemUpKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gcmlnaHRfc2hvdWxkZXJfbWlycm9yc190aGVfbGVmdCgpIHsNCiAgICAgICAgbGV0IGwgPSBzaG91bGRlcl9wb2ludHMoMTAuMCwgdHJ1ZSk7DQogICAgICAgIGxldCByID0gc2hvdWxkZXJfcG9pbnRzKDEwLjAsIGZhbHNlKTsNCiAgICAgICAgZm9yIChhLCBiKSBpbiBsLml0ZXIoKS56aXAoJnIpIHsNCiAgICAgICAgICAgIGFzc2VydCEoKGEueCAtICgxMC4wIC0gYi54KSkuYWJzKCkgPCAxZS00ICYmIChhLnkgLSBiLnkpLmFicygpIDwgMWUtNCk7DQogICAgICAgIH0NCiAgICB9DQp9DQo=
+//! The curved "shoulders" where a hanging notch meets the top edge: two
+//! small corner pieces with a concave edge, filled with the same backdrop
+//! and tint as the island. They sit in the island's outer `s` px columns
+//! (the body is inset by `s`) and follow it while it animates.
+
+use std::f32::consts::FRAC_PI_2;
+
+use windows::Foundation::Numerics::Vector2;
+use windows::Graphics::{IGeometrySource2D, IGeometrySource2D_Impl};
+use windows::UI::Composition::{CompositionBrush, CompositionPath, Compositor, ContainerVisual, SpriteVisual};
+use windows::Win32::Graphics::Direct2D::Common::{D2D1_FIGURE_BEGIN_FILLED, D2D1_FIGURE_END_CLOSED};
+use windows::Win32::Graphics::Direct2D::{ID2D1Factory, ID2D1Factory1, ID2D1Geometry};
+use windows::Win32::System::WinRT::Graphics::Direct2D::{IGeometrySource2DInterop, IGeometrySource2DInterop_Impl};
+use windows::core::{HSTRING, Interface, Ref, Result, implement};
+
+/// Hands a closed polygon to the compositor as a D2D geometry
+/// (CompositionPath needs this); rebuilt on whichever factory it asks for.
+#[implement(IGeometrySource2D, IGeometrySource2DInterop)]
+struct GeometrySource {
+    geo: ID2D1Geometry,
+    pts: Vec<Vector2>,
+}
+
+impl IGeometrySource2D_Impl for GeometrySource_Impl {}
+
+impl IGeometrySource2DInterop_Impl for GeometrySource_Impl {
+    fn GetGeometry(&self) -> Result<ID2D1Geometry> {
+        Ok(self.geo.clone())
+    }
+
+    fn TryGetGeometryUsingFactory(&self, factory: Ref<ID2D1Factory>) -> Result<ID2D1Geometry> {
+        let f = factory.ok()?;
+        polygon(f, &self.pts)
+    }
+}
+
+fn polygon(factory: &ID2D1Factory, pts: &[Vector2]) -> Result<ID2D1Geometry> {
+    unsafe {
+        let geo = factory.CreatePathGeometry()?;
+        let sink = geo.Open()?;
+        sink.BeginFigure(pts[0], D2D1_FIGURE_BEGIN_FILLED);
+        sink.AddLines(&pts[1..]);
+        sink.EndFigure(D2D1_FIGURE_END_CLOSED);
+        sink.Close()?;
+        geo.cast()
+    }
+}
+
+/// Points of a shoulder `s` px square: filled along the top and the side
+/// that touches the island, with a quarter-circle hollow facing outward.
+pub fn shoulder_points(s: f32, left: bool) -> Vec<Vector2> {
+    const ARC_STEPS: usize = 24;
+    let mirror = |x: f32| if left { x } else { s - x };
+    let mut pts = vec![Vector2 { x: mirror(0.0), y: 0.0 }, Vector2 { x: mirror(s), y: 0.0 }, Vector2 { x: mirror(s), y: s }];
+    // Arc centred on the outer bottom corner, from the inner bottom corner up to the outer top.
+    for i in 1..ARC_STEPS {
+        let t = -FRAC_PI_2 * i as f32 / ARC_STEPS as f32;
+        pts.push(Vector2 { x: mirror(s * t.cos()), y: s + s * t.sin() });
+    }
+    pts
+}
+
+/// The screen edge a notch hangs from.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Edge {
+    Top,
+    Bottom,
+    Left,
+    Right,
+}
+
+/// A shoulder piece `s` px square for a notch on `edge`: filled along the
+/// screen edge and the side touching the body, hollowed away from both.
+/// `first` is the piece at the start of the body (left, or top).
+pub fn shoulder_piece(edge: Edge, s: f32, first: bool) -> Vec<Vector2> {
+    let pts = shoulder_points(s, first);
+    let map = |p: Vector2| match edge {
+        Edge::Top => p,
+        Edge::Bottom => Vector2 { x: p.x, y: s - p.y },
+        Edge::Left => Vector2 { x: p.y, y: p.x },
+        Edge::Right => Vector2 { x: s - p.y, y: p.x },
+    };
+    pts.into_iter().map(map).collect()
+}
+
+/// Where a piece sits on the island: (x, y) as fractions (0 or 1) of the
+/// island's size less the piece's.
+pub fn shoulder_corner(edge: Edge, first: bool) -> (f32, f32) {
+    let end = if first { 0.0 } else { 1.0 };
+    match edge {
+        Edge::Top => (end, 0.0),
+        Edge::Bottom => (end, 1.0),
+        Edge::Left => (0.0, end),
+        Edge::Right => (1.0, end),
+    }
+}
+
+/// The body's clip (offset, size) inside an island of `size`: between the
+/// shoulders, and, when hanging, pushed one `radius` past its edge so only
+/// the corners away from the edge round.
+pub fn body_clip(hang: Option<Edge>, size: Vector2, radius: f32, shoulder: f32) -> (Vector2, Vector2) {
+    let (r, sh) = (radius, shoulder);
+    let across = |len: f32| (len - 2.0 * sh).max(1.0);
+    let v = |x: f32, y: f32| Vector2 { x, y };
+    match hang {
+        None => (v(sh, 0.0), v(across(size.x), size.y)),
+        Some(Edge::Top) => (v(sh, -r), v(across(size.x), size.y + r)),
+        Some(Edge::Bottom) => (v(sh, 0.0), v(across(size.x), size.y + r)),
+        Some(Edge::Left) => (v(-r, sh), v(size.x + r, across(size.y))),
+        Some(Edge::Right) => (v(0.0, sh), v(size.x + r, across(size.y))),
+    }
+}
+
+fn path(factory: &ID2D1Factory1, pts: &[Vector2]) -> Result<CompositionPath> {
+    let geo = polygon(&factory.cast()?, pts)?;
+    let source: IGeometrySource2D = GeometrySource { geo, pts: pts.to_vec() }.into();
+    CompositionPath::Create(&source)
+}
+
+struct Piece {
+    root: ContainerVisual,
+    backdrop: SpriteVisual,
+    tint: SpriteVisual,
+}
+
+pub struct Shoulders {
+    c: Compositor,
+    factory: ID2D1Factory1,
+    island: ContainerVisual,
+    pieces: [Piece; 2],
+    size_px: f32,
+    edge: Edge,
+}
+
+impl Shoulders {
+    pub fn new(c: &Compositor, factory: &ID2D1Factory1, parent: &ContainerVisual, island: &ContainerVisual) -> Result<Self> {
+        let piece = || -> Result<Piece> {
+            let root = c.CreateContainerVisual()?;
+            root.SetIsVisible(false)?;
+            let backdrop = c.CreateSpriteVisual()?;
+            let tint = c.CreateSpriteVisual()?;
+            for v in [&backdrop, &tint] {
+                v.SetRelativeSizeAdjustment(Vector2 { x: 1.0, y: 1.0 })?;
+                root.Children()?.InsertAtTop(v)?;
+            }
+            parent.Children()?.InsertAtBottom(&root)?;
+            Ok(Piece { root, backdrop, tint })
+        };
+        Ok(Self { c: c.clone(), factory: factory.clone(), island: island.clone(), pieces: [piece()?, piece()?], size_px: 0.0, edge: Edge::Top })
+    }
+
+    pub fn set_brushes(&self, backdrop: &CompositionBrush, tint: Option<&CompositionBrush>) -> Result<()> {
+        for p in &self.pieces {
+            p.backdrop.SetBrush(backdrop)?;
+            p.tint.SetBrush(tint)?;
+        }
+        Ok(())
+    }
+
+    /// Shows shoulders `s` px wide for a notch on `edge` (0 hides them).
+    /// They track the island's animated offset and size through expression
+    /// animations.
+    pub fn set_size(&mut self, edge: Edge, s: f32) -> Result<()> {
+        if s <= 0.0 {
+            for p in &self.pieces {
+                p.root.SetIsVisible(false)?;
+            }
+            self.size_px = 0.0;
+            return Ok(());
+        }
+        if (s - self.size_px).abs() > 0.01 || edge != self.edge {
+            const EXPR: &str = "Vector3(island.Offset.X + ax * (island.Size.X - s), island.Offset.Y + ay * (island.Size.Y - s), 0)";
+            for (i, p) in self.pieces.iter().enumerate() {
+                let first = i == 0;
+                p.root.SetSize(Vector2 { x: s, y: s })?;
+                let geo = self.c.CreatePathGeometryWithPath(&path(&self.factory, &shoulder_piece(edge, s, first))?)?;
+                p.root.SetClip(&self.c.CreateGeometricClipWithGeometry(&geo)?)?;
+                let (ax, ay) = shoulder_corner(edge, first);
+                let a = self.c.CreateExpressionAnimationWithExpression(&HSTRING::from(EXPR))?;
+                a.SetReferenceParameter(&HSTRING::from("island"), &self.island)?;
+                a.SetScalarParameter(&HSTRING::from("s"), s)?;
+                a.SetScalarParameter(&HSTRING::from("ax"), ax)?;
+                a.SetScalarParameter(&HSTRING::from("ay"), ay)?;
+                p.root.StartAnimation(&HSTRING::from("Offset"), &a)?;
+            }
+            self.size_px = s;
+            self.edge = edge;
+        }
+        for p in &self.pieces {
+            p.root.SetIsVisible(true)?;
+        }
+        Ok(())
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn left_shoulder_hugs_the_top_and_its_inner_side() {
+        let p = shoulder_points(10.0, true);
+        assert_eq!((p[0].x, p[0].y), (0.0, 0.0));
+        assert_eq!((p[2].x, p[2].y), (10.0, 10.0));
+        // The hollow bows toward the outer bottom corner: its midpoint lies
+        // on the circle around (0, 10).
+        let mid = p[2 + 12];
+        let d = (mid.x * mid.x + (mid.y - 10.0) * (mid.y - 10.0)).sqrt();
+        assert!((d - 10.0).abs() < 0.01, "{d}");
+        assert!(p.iter().all(|v| (0.0..=10.0).contains(&v.x) && (0.0..=10.0).contains(&v.y)));
+    }
+
+    fn on_circle(p: Vector2, cx: f32, cy: f32, r: f32) -> bool {
+        (((p.x - cx).powi(2) + (p.y - cy).powi(2)).sqrt() - r).abs() < 0.01
+    }
+
+    #[test]
+    fn top_pieces_are_the_original_shoulders() {
+        assert_eq!(shoulder_piece(Edge::Top, 10.0, true), shoulder_points(10.0, true));
+        assert_eq!(shoulder_piece(Edge::Top, 10.0, false), shoulder_points(10.0, false));
+    }
+
+    #[test]
+    fn each_edge_fills_along_the_screen_edge_and_hollows_away_from_it() {
+        // (edge, first piece?, the screen-edge side's two corners, the hollow's centre)
+        let cases = [
+            (Edge::Bottom, true, [(0.0, 10.0), (10.0, 10.0)], (0.0, 0.0)),
+            (Edge::Left, true, [(0.0, 0.0), (0.0, 10.0)], (10.0, 0.0)),
+            (Edge::Left, false, [(0.0, 10.0), (0.0, 0.0)], (10.0, 10.0)),
+            (Edge::Right, true, [(10.0, 0.0), (10.0, 10.0)], (0.0, 0.0)),
+            (Edge::Right, false, [(10.0, 10.0), (10.0, 0.0)], (0.0, 10.0)),
+        ];
+        for (edge, first, along, (cx, cy)) in cases {
+            let p = shoulder_piece(edge, 10.0, first);
+            assert_eq!([(p[0].x, p[0].y), (p[1].x, p[1].y)], along, "{edge:?} {first}");
+            assert!(on_circle(p[2 + 12], cx, cy, 10.0), "{edge:?} {first}: {:?}", p[14]);
+            assert!(p.iter().all(|v| (0.0..=10.0).contains(&v.x) && (0.0..=10.0).contains(&v.y)));
+        }
+    }
+
+    #[test]
+    fn pieces_sit_at_the_two_ends_of_the_body_on_its_edge() {
+        // (x, y) as fractions of the island's free room (size - s).
+        assert_eq!((shoulder_corner(Edge::Top, true), shoulder_corner(Edge::Top, false)), ((0.0, 0.0), (1.0, 0.0)));
+        assert_eq!((shoulder_corner(Edge::Bottom, true), shoulder_corner(Edge::Bottom, false)), ((0.0, 1.0), (1.0, 1.0)));
+        assert_eq!((shoulder_corner(Edge::Left, true), shoulder_corner(Edge::Left, false)), ((0.0, 0.0), (0.0, 1.0)));
+        assert_eq!((shoulder_corner(Edge::Right, true), shoulder_corner(Edge::Right, false)), ((1.0, 0.0), (1.0, 1.0)));
+    }
+
+    #[test]
+    fn the_body_runs_past_its_edge_and_between_its_shoulders() {
+        let size = Vector2 { x: 100.0, y: 40.0 };
+        let v = |x: f32, y: f32| Vector2 { x, y };
+        // Top: inset 8 at both ends of x; lifted 12 above y = 0.
+        assert_eq!(body_clip(Some(Edge::Top), size, 12.0, 8.0), (v(8.0, -12.0), v(84.0, 52.0)));
+        assert_eq!(body_clip(Some(Edge::Bottom), size, 12.0, 8.0), (v(8.0, 0.0), v(84.0, 52.0)));
+        let tall = Vector2 { x: 40.0, y: 100.0 };
+        assert_eq!(body_clip(Some(Edge::Left), tall, 12.0, 8.0), (v(-12.0, 8.0), v(52.0, 84.0)));
+        assert_eq!(body_clip(Some(Edge::Right), tall, 12.0, 8.0), (v(0.0, 8.0), v(52.0, 84.0)));
+        // Floating: the whole island, all corners round.
+        assert_eq!(body_clip(None, size, 12.0, 0.0), (v(0.0, 0.0), size));
+    }
+
+    #[test]
+    fn right_shoulder_mirrors_the_left() {
+        let l = shoulder_points(10.0, true);
+        let r = shoulder_points(10.0, false);
+        for (a, b) in l.iter().zip(&r) {
+            assert!((a.x - (10.0 - b.x)).abs() < 1e-4 && (a.y - b.y).abs() < 1e-4);
+        }
+    }
+}

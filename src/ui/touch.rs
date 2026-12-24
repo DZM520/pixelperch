@@ -1,1 +1,191 @@
-Ly8hIEEgZmluZ2VyIG9uIHRoZSBpc2xhbmQgb3IgaW4gU2V0dGluZ3M6IHRhcHMgc3RheSBjbGlja3MsIGEgc2lkZXdheXMKLy8hIHN3aXBlIGNoYW5nZXMgdGFicywgYW4gdXB3YXJkIHN3aXBlIGZyb20gdGhlIHRhYiByb3cgY2xvc2VzIHRoZSBpc2xhbmQsCi8vISBhbmQgYSBkcmFnIHVwIG9yIGRvd24gc2Nyb2xscyB0aGUgbGlzdCB1bmRlciBpdC4KLy8hCi8vISBPbmx5IHRvdWNoZXMgdGhhdCBzdGFydCBvbiBvdXIgb3duIHdpbmRvd3MgY291bnQsIHNvIFdpbmRvd3MnIG93bgovLyEgZ2VzdHVyZXMgKGVkZ2Ugc3dpcGVzLCB0aHJlZSBhbmQgZm91ciBmaW5nZXJzIG9uIGEgdG91Y2hwYWQpIGFyZSBsZWZ0Ci8vISBhbG9uZS4gTW91c2UgYW5kIHRvdWNocGFkIGlucHV0IG5ldmVyIGNvbWVzIGhlcmU6IFdpbmRvd3MgbWFya3MgdGhlCi8vISBtb3VzZSBtZXNzYWdlcyBhIHRvdWNoIG1ha2VzLCBhbmQgb25seSB0aG9zZSBhcmUgcmVhZCBhcyBhIGZpbmdlci4KCnVzZSB3aW5kb3dzOjpXaW4zMjo6VUk6OldpbmRvd3NBbmRNZXNzYWdpbmc6OkdldE1lc3NhZ2VFeHRyYUluZm87CgovLy8gV2luZG93cycgbWFyayBvbiBtb3VzZSBtZXNzYWdlcyBtYWRlIGJ5IGEgcGVuIG9yIGEgZmluZ2VyLCBhbmQgdGhlIGJpdAovLy8gdGhhdCBzYXlzIGEgZmluZ2VyLgpjb25zdCBNQVJLX01BU0s6IHVzaXplID0gMHhGRkZGX0ZGMDA7CmNvbnN0IE1BUks6IHVzaXplID0gMHhGRjUxXzU3MDA7CmNvbnN0IEZJTkdFUjogdXNpemUgPSAweDgwOwoKLy8vIEhvdyBmYXIgYSBmaW5nZXIgbW92ZXMgYmVmb3JlIGl0IGlzIGEgZHJhZywgbm90IGEgdGFwIChESVApLgpjb25zdCBERUNJREVfRElQOiBmMzIgPSAxMi4wOwovLy8gSG93IGZhciBhIHN3aXBlIG11c3QgZ28gdG8gY2hhbmdlIGEgdGFiIG9yIGNsb3NlIChESVApLgpjb25zdCBTV0lQRV9ESVA6IGYzMiA9IDQ4LjA7Ci8vLyBPbmUgd2hlZWwgbm90Y2ggZm9yIGVhY2ggdGhpcyBtYW55IERJUHMgZHJhZ2dlZC4KY29uc3QgRElQX1BFUl9OT1RDSDogZjMyID0gNDAuMDsKY29uc3QgTk9UQ0g6IGYzMiA9IDEyMC4wOwoKLy8vIFdoZXRoZXIgdGhlIG1vdXNlIG1lc3NhZ2UgYmVpbmcgaGFuZGxlZCB3YXMgbWFkZSBieSBhIGZpbmdlci4KcHViIGZuIGZyb21fZmluZ2VyKCkgLT4gYm9vbCB7CiAgICBmaW5nZXJfbWFyayh1bnNhZmUgeyBHZXRNZXNzYWdlRXh0cmFJbmZvKCkgfS4wIGFzIHVzaXplKQp9CgovLy8gV2hldGhlciBhIGZpbmdlciB0aGF0IG1vdmVkIGJ5IChgZHhgLCBgZHlgKSBESVBzIGlzIGRyYWdnaW5nLCBub3QgdGFwcGluZy4KcHViIGZuIGlzX2RyYWcoZHg6IGYzMiwgZHk6IGYzMikgLT4gYm9vbCB7CiAgICBkeC5oeXBvdChkeSkgPj0gREVDSURFX0RJUAp9CgpmbiBmaW5nZXJfbWFyayhpbmZvOiB1c2l6ZSkgLT4gYm9vbCB7CiAgICBpbmZvICYgTUFSS19NQVNLID09IE1BUksgJiYgaW5mbyAmIEZJTkdFUiAhPSAwCn0KCiNbZGVyaXZlKENsb25lLCBDb3B5LCBQYXJ0aWFsRXEsIERlYnVnKV0KZW51bSBXYXkgewogICAgVW5kZWNpZGVkLAogICAgU2lkZXdheXMsCiAgICAvLy8gVXAgb3IgZG93biBvdmVyIGEgbGlzdDogaXQgc2Nyb2xscy4KICAgIFNjcm9sbCwKICAgIC8vLyBVcCBvciBkb3duIG9uIHRoZSB0YWIgcm93OiBtYXliZSBhIHN3aXBlIHRoYXQgY2xvc2VzLgogICAgVGFiUm93LAp9CgovLy8gV2hhdCBhIGZpbmdlcidzIGxpZnQgbWVhbnMuCiNbZGVyaXZlKENsb25lLCBDb3B5LCBQYXJ0aWFsRXEsIEVxLCBEZWJ1ZyldCnB1YiBlbnVtIExpZnQgewogICAgLy8vIEJhcmVseSBtb3ZlZDogYSBjbGljayB3aGVyZSBpdCB3YXMgcHV0IGRvd24uCiAgICBUYXAsCiAgICAvLy8gU3dpcGVkIGxlZnQ6IHRoZSBuZXh0IHRhYiAoYXMgcGFnZXMgdHVybiBvbiBhIHBob25lKS4KICAgIE5leHRUYWIsCiAgICBQcmV2aW91c1RhYiwKICAgIC8vLyBTd2lwZWQgdXAgZnJvbSB0aGUgdGFiIHJvdy4KICAgIENsb3NlLAogICAgLy8vIFNjcm9sbGVkLCBvciB3ZW50IHRvbyBzaG9ydCBhIHdheTogbm90aGluZyBtb3JlIHRvIGRvLgogICAgTm90aGluZywKfQoKLy8vIE9uZSBmaW5nZXIsIGZyb20gdG91Y2gtZG93biB0byBsaWZ0LgojW2Rlcml2ZShDbG9uZSwgRGVidWcpXQpwdWIgc3RydWN0IFRvdWNoRHJhZyB7CiAgICBzdGFydDogKGYzMiwgZjMyKSwKICAgIG9uX3RhYnM6IGJvb2wsCiAgICB3YXk6IFdheSwKICAgIC8vLyBEcmFnZ2VkIGJ1dCBub3QgeWV0IHNlbnQgYXMgd2hlZWwgc3RlcHMgKERJUCkuCiAgICB1bnNlbnQ6IGYzMiwKICAgIGxhc3RfeTogZjMyLAp9CgppbXBsIFRvdWNoRHJhZyB7CiAgICAvLy8gQSBmaW5nZXIgcHV0IGRvd24gYXQgKGB4YCwgYHlgKTsgYG9uX3RhYnNgIHdoZW4gdGhhdCBpcyB0aGUgdGFiIHJvdy4KICAgIHB1YiBmbiBuZXcoeDogZjMyLCB5OiBmMzIsIG9uX3RhYnM6IGJvb2wpIC0+IFNlbGYgewogICAgICAgIFRvdWNoRHJhZyB7IHN0YXJ0OiAoeCwgeSksIG9uX3RhYnMsIHdheTogV2F5OjpVbmRlY2lkZWQsIHVuc2VudDogMC4wLCBsYXN0X3k6IHkgfQogICAgfQoKICAgIC8vLyBXaGV0aGVyIGl0IGhhcyBiZWNvbWUgYSBkcmFnOiB0aGUgY2xpY2sgYW5kIHByZXNzIHVuZGVyIGl0IGFyZSBvZmYuCiAgICBwdWIgZm4gbW92ZWQoJnNlbGYpIC0+IGJvb2wgewogICAgICAgIHNlbGYud2F5ICE9IFdheTo6VW5kZWNpZGVkCiAgICB9CgogICAgLy8vIFRoZSBmaW5nZXIgaXMgYXQgKGB4YCwgYHlgKTsgcmV0dXJucyB3aGVlbCBzdGVwcyB0byBzY3JvbGwgYnkKICAgIC8vLyAocG9zaXRpdmU6IHVwLCBhcyB0aGUgd2hlZWwgc2F5cyBpdCksIDAgZm9yIG5vbmUuCiAgICBwdWIgZm4gbW92ZV90bygmbXV0IHNlbGYsIHg6IGYzMiwgeTogZjMyKSAtPiBpMzIgewogICAgICAgIGxldCAoZHgsIGR5KSA9ICh4IC0gc2VsZi5zdGFydC4wLCB5IC0gc2VsZi5zdGFydC4xKTsKICAgICAgICBpZiBzZWxmLndheSA9PSBXYXk6OlVuZGVjaWRlZCAmJiBpc19kcmFnKGR4LCBkeSkgewogICAgICAgICAgICBzZWxmLndheSA9IG1hdGNoICgpIHsKICAgICAgICAgICAgICAgIF8gaWYgZHguYWJzKCkgPiBkeS5hYnMoKSA9PiBXYXk6OlNpZGV3YXlzLAogICAgICAgICAgICAgICAgXyBpZiBzZWxmLm9uX3RhYnMgPT4gV2F5OjpUYWJSb3csCiAgICAgICAgICAgICAgICBfID0+IFdheTo6U2Nyb2xsLAogICAgICAgICAgICB9OwogICAgICAgICAgICBzZWxmLmxhc3RfeSA9IHk7CiAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgIH0KICAgICAgICBpZiBzZWxmLndheSAhPSBXYXk6OlNjcm9sbCB7CiAgICAgICAgICAgIHJldHVybiAwOwogICAgICAgIH0KICAgICAgICAvLyBUaGUgbGlzdCBmb2xsb3dzIHRoZSBmaW5nZXI6IGRvd24gZHJhZ3MgaXQgZG93biwgYXMgdGhlIHdoZWVsJ3MgdXAuCiAgICAgICAgc2VsZi51bnNlbnQgKz0geSAtIHNlbGYubGFzdF95OwogICAgICAgIHNlbGYubGFzdF95ID0geTsKICAgICAgICBsZXQgbm90Y2hlcyA9IChzZWxmLnVuc2VudCAvIERJUF9QRVJfTk9UQ0ggKiBOT1RDSCkgYXMgaTMyOwogICAgICAgIHNlbGYudW5zZW50IC09IG5vdGNoZXMgYXMgZjMyIC8gTk9UQ0ggKiBESVBfUEVSX05PVENIOwogICAgICAgIG5vdGNoZXMKICAgIH0KCiAgICAvLy8gVGhlIGZpbmdlciBsaWZ0ZWQgYXQgKGB4YCwgYHlgKS4KICAgIHB1YiBmbiBsaWZ0KCZzZWxmLCB4OiBmMzIsIHk6IGYzMikgLT4gTGlmdCB7CiAgICAgICAgbGV0IChkeCwgZHkpID0gKHggLSBzZWxmLnN0YXJ0LjAsIHkgLSBzZWxmLnN0YXJ0LjEpOwogICAgICAgIG1hdGNoIHNlbGYud2F5IHsKICAgICAgICAgICAgV2F5OjpVbmRlY2lkZWQgPT4gTGlmdDo6VGFwLAogICAgICAgICAgICBXYXk6OlNpZGV3YXlzIGlmIGR4IDw9IC1TV0lQRV9ESVAgPT4gTGlmdDo6TmV4dFRhYiwKICAgICAgICAgICAgV2F5OjpTaWRld2F5cyBpZiBkeCA+PSBTV0lQRV9ESVAgPT4gTGlmdDo6UHJldmlvdXNUYWIsCiAgICAgICAgICAgIFdheTo6VGFiUm93IGlmIGR5IDw9IC1TV0lQRV9ESVAgPT4gTGlmdDo6Q2xvc2UsCiAgICAgICAgICAgIF8gPT4gTGlmdDo6Tm90aGluZywKICAgICAgICB9CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIG9ubHlfYV9maW5nZXJzX21vdXNlX21lc3NhZ2VzX2NvdW50X2FzX3RvdWNoKCkgewogICAgICAgIGFzc2VydCEoZmluZ2VyX21hcmsoMHhGRjUxXzU3ODApKTsKICAgICAgICBhc3NlcnQhKGZpbmdlcl9tYXJrKDB4RkY1MV81NzgxKSk7CiAgICAgICAgLy8gQSBwZW4uCiAgICAgICAgYXNzZXJ0ISghZmluZ2VyX21hcmsoMHhGRjUxXzU3MDApKTsKICAgICAgICAvLyBBIHJlYWwgbW91c2UsIGEgdG91Y2hwYWQsIG9yIGFub3RoZXIgYXBwJ3Mgb3duIG1hcmsuCiAgICAgICAgYXNzZXJ0ISghZmluZ2VyX21hcmsoMCkpOwogICAgICAgIGFzc2VydCEoIWZpbmdlcl9tYXJrKDB4MTIzNF81NjgwKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9maW5nZXJfZHJhZ3Nfb25jZV9pdF9oYXNfbW92ZWRfdHdlbHZlX2RpcHMoKSB7CiAgICAgICAgYXNzZXJ0ISghaXNfZHJhZyg1LjAsIDguMCkpOwogICAgICAgIGFzc2VydCEoaXNfZHJhZygwLjAsIC0xMi4wKSk7CiAgICAgICAgYXNzZXJ0IShpc19kcmFnKDkuMCwgOS4wKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9zaG9ydF90b3VjaF9pc19hX3RhcCgpIHsKICAgICAgICBsZXQgbXV0IHQgPSBUb3VjaERyYWc6Om5ldygxMDAuMCwgMTAwLjAsIGZhbHNlKTsKICAgICAgICBhc3NlcnRfZXEhKHQubW92ZV90bygxMDUuMCwgMTA0LjApLCAwKTsKICAgICAgICBhc3NlcnQhKCF0Lm1vdmVkKCkpOwogICAgICAgIGFzc2VydF9lcSEodC5saWZ0KDEwNS4wLCAxMDQuMCksIExpZnQ6OlRhcCk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9zd2lwZV9sZWZ0X2dvZXNfdG9fdGhlX25leHRfdGFiX2FuZF9yaWdodF90b190aGVfb25lX2JlZm9yZSgpIHsKICAgICAgICBsZXQgbXV0IHQgPSBUb3VjaERyYWc6Om5ldygzMDAuMCwgMTIwLjAsIGZhbHNlKTsKICAgICAgICB0Lm1vdmVfdG8oMjgwLjAsIDEyMi4wKTsKICAgICAgICB0Lm1vdmVfdG8oMjMwLjAsIDEyNS4wKTsKICAgICAgICBhc3NlcnQhKHQubW92ZWQoKSk7CiAgICAgICAgYXNzZXJ0X2VxISh0LmxpZnQoMjMwLjAsIDEyNS4wKSwgTGlmdDo6TmV4dFRhYik7CiAgICAgICAgbGV0IG11dCB0ID0gVG91Y2hEcmFnOjpuZXcoMzAwLjAsIDEyMC4wLCB0cnVlKTsKICAgICAgICB0Lm1vdmVfdG8oMzYwLjAsIDExOC4wKTsKICAgICAgICBhc3NlcnRfZXEhKHQubGlmdCgzNjAuMCwgMTE4LjApLCBMaWZ0OjpQcmV2aW91c1RhYik7CiAgICAgICAgLy8gVG9vIHNob3J0IGEgd2F5OiBub3RoaW5nLCBhbmQgbm8gY2xpY2sgZWl0aGVyLgogICAgICAgIGxldCBtdXQgdCA9IFRvdWNoRHJhZzo6bmV3KDMwMC4wLCAxMjAuMCwgZmFsc2UpOwogICAgICAgIHQubW92ZV90bygyODAuMCwgMTIwLjApOwogICAgICAgIGFzc2VydF9lcSEodC5saWZ0KDI3MC4wLCAxMjAuMCksIExpZnQ6Ok5vdGhpbmcpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRyYWdnaW5nX2FfbGlzdF9zY3JvbGxzX2l0X3dpdGhfdGhlX2ZpbmdlcigpIHsKICAgICAgICBsZXQgbXV0IHQgPSBUb3VjaERyYWc6Om5ldygyMDAuMCwgMTUwLjAsIGZhbHNlKTsKICAgICAgICBhc3NlcnRfZXEhKHQubW92ZV90bygyMDAuMCwgMTY1LjApLCAwKTsgLy8gZGVjaWRlczogYSBzY3JvbGwKICAgICAgICAvLyA0MCBESVBzIGRvd246IG9uZSBub3RjaCB1cCwgYXMgdGhlIHdoZWVsIG1vdmVzIGEgbGlzdCBkb3duLgogICAgICAgIGxldCBzZW50OiBpMzIgPSAoMS4uPTgpLm1hcCh8aXwgdC5tb3ZlX3RvKDIwMC4wLCAxNjUuMCArIDUuMCAqIGkgYXMgZjMyKSkuc3VtKCk7CiAgICAgICAgYXNzZXJ0X2VxIShzZW50LCAxMjApOwogICAgICAgIGxldCBiYWNrOiBpMzIgPSAoMS4uPTE2KS5tYXAofGl8IHQubW92ZV90bygyMDAuMCwgMjA1LjAgLSA1LjAgKiBpIGFzIGYzMikpLnN1bSgpOwogICAgICAgIGFzc2VydF9lcSEoYmFjaywgLTI0MCk7CiAgICAgICAgYXNzZXJ0X2VxISh0LmxpZnQoMjAwLjAsIDEyNS4wKSwgTGlmdDo6Tm90aGluZyk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9zd2lwZV91cF9mcm9tX3RoZV90YWJfcm93X2Nsb3Nlc19idXRfb25lX29uX2FfbGlzdF9vbmx5X3Njcm9sbHMoKSB7CiAgICAgICAgbGV0IG11dCB0ID0gVG91Y2hEcmFnOjpuZXcoMjAwLjAsIDIwLjAsIHRydWUpOwogICAgICAgIGFzc2VydF9lcSEodC5tb3ZlX3RvKDIwMC4wLCA1LjApICsgdC5tb3ZlX3RvKDIwMC4wLCAtNDAuMCksIDApOwogICAgICAgIGFzc2VydF9lcSEodC5saWZ0KDIwMC4wLCAtNDAuMCksIExpZnQ6OkNsb3NlKTsKICAgICAgICBsZXQgbXV0IHQgPSBUb3VjaERyYWc6Om5ldygyMDAuMCwgMTUwLjAsIGZhbHNlKTsKICAgICAgICB0Lm1vdmVfdG8oMjAwLjAsIDEzMC4wKTsKICAgICAgICB0Lm1vdmVfdG8oMjAwLjAsIDgwLjApOwogICAgICAgIGFzc2VydF9lcSEodC5saWZ0KDIwMC4wLCA4MC4wKSwgTGlmdDo6Tm90aGluZyk7CiAgICB9Cn0K
+//! A finger on the island or in Settings: taps stay clicks, a sideways
+//! swipe changes tabs, an upward swipe from the tab row closes the island,
+//! and a drag up or down scrolls the list under it.
+//!
+//! Only touches that start on our own windows count, so Windows' own
+//! gestures (edge swipes, three and four fingers on a touchpad) are left
+//! alone. Mouse and touchpad input never comes here: Windows marks the
+//! mouse messages a touch makes, and only those are read as a finger.
+
+use windows::Win32::UI::WindowsAndMessaging::GetMessageExtraInfo;
+
+/// Windows' mark on mouse messages made by a pen or a finger, and the bit
+/// that says a finger.
+const MARK_MASK: usize = 0xFFFF_FF00;
+const MARK: usize = 0xFF51_5700;
+const FINGER: usize = 0x80;
+
+/// How far a finger moves before it is a drag, not a tap (DIP).
+const DECIDE_DIP: f32 = 12.0;
+/// How far a swipe must go to change a tab or close (DIP).
+const SWIPE_DIP: f32 = 48.0;
+/// One wheel notch for each this many DIPs dragged.
+const DIP_PER_NOTCH: f32 = 40.0;
+const NOTCH: f32 = 120.0;
+
+/// Whether the mouse message being handled was made by a finger.
+pub fn from_finger() -> bool {
+    finger_mark(unsafe { GetMessageExtraInfo() }.0 as usize)
+}
+
+/// Whether a finger that moved by (`dx`, `dy`) DIPs is dragging, not tapping.
+pub fn is_drag(dx: f32, dy: f32) -> bool {
+    dx.hypot(dy) >= DECIDE_DIP
+}
+
+fn finger_mark(info: usize) -> bool {
+    info & MARK_MASK == MARK && info & FINGER != 0
+}
+
+#[derive(Clone, Copy, PartialEq, Debug)]
+enum Way {
+    Undecided,
+    Sideways,
+    /// Up or down over a list: it scrolls.
+    Scroll,
+    /// Up or down on the tab row: maybe a swipe that closes.
+    TabRow,
+}
+
+/// What a finger's lift means.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Lift {
+    /// Barely moved: a click where it was put down.
+    Tap,
+    /// Swiped left: the next tab (as pages turn on a phone).
+    NextTab,
+    PreviousTab,
+    /// Swiped up from the tab row.
+    Close,
+    /// Scrolled, or went too short a way: nothing more to do.
+    Nothing,
+}
+
+/// One finger, from touch-down to lift.
+#[derive(Clone, Debug)]
+pub struct TouchDrag {
+    start: (f32, f32),
+    on_tabs: bool,
+    way: Way,
+    /// Dragged but not yet sent as wheel steps (DIP).
+    unsent: f32,
+    last_y: f32,
+}
+
+impl TouchDrag {
+    /// A finger put down at (`x`, `y`); `on_tabs` when that is the tab row.
+    pub fn new(x: f32, y: f32, on_tabs: bool) -> Self {
+        TouchDrag { start: (x, y), on_tabs, way: Way::Undecided, unsent: 0.0, last_y: y }
+    }
+
+    /// Whether it has become a drag: the click and press under it are off.
+    pub fn moved(&self) -> bool {
+        self.way != Way::Undecided
+    }
+
+    /// The finger is at (`x`, `y`); returns wheel steps to scroll by
+    /// (positive: up, as the wheel says it), 0 for none.
+    pub fn move_to(&mut self, x: f32, y: f32) -> i32 {
+        let (dx, dy) = (x - self.start.0, y - self.start.1);
+        if self.way == Way::Undecided && is_drag(dx, dy) {
+            self.way = match () {
+                _ if dx.abs() > dy.abs() => Way::Sideways,
+                _ if self.on_tabs => Way::TabRow,
+                _ => Way::Scroll,
+            };
+            self.last_y = y;
+            return 0;
+        }
+        if self.way != Way::Scroll {
+            return 0;
+        }
+        // The list follows the finger: down drags it down, as the wheel's up.
+        self.unsent += y - self.last_y;
+        self.last_y = y;
+        let notches = (self.unsent / DIP_PER_NOTCH * NOTCH) as i32;
+        self.unsent -= notches as f32 / NOTCH * DIP_PER_NOTCH;
+        notches
+    }
+
+    /// The finger lifted at (`x`, `y`).
+    pub fn lift(&self, x: f32, y: f32) -> Lift {
+        let (dx, dy) = (x - self.start.0, y - self.start.1);
+        match self.way {
+            Way::Undecided => Lift::Tap,
+            Way::Sideways if dx <= -SWIPE_DIP => Lift::NextTab,
+            Way::Sideways if dx >= SWIPE_DIP => Lift::PreviousTab,
+            Way::TabRow if dy <= -SWIPE_DIP => Lift::Close,
+            _ => Lift::Nothing,
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn only_a_fingers_mouse_messages_count_as_touch() {
+        assert!(finger_mark(0xFF51_5780));
+        assert!(finger_mark(0xFF51_5781));
+        // A pen.
+        assert!(!finger_mark(0xFF51_5700));
+        // A real mouse, a touchpad, or another app's own mark.
+        assert!(!finger_mark(0));
+        assert!(!finger_mark(0x1234_5680));
+    }
+
+    #[test]
+    fn a_finger_drags_once_it_has_moved_twelve_dips() {
+        assert!(!is_drag(5.0, 8.0));
+        assert!(is_drag(0.0, -12.0));
+        assert!(is_drag(9.0, 9.0));
+    }
+
+    #[test]
+    fn a_short_touch_is_a_tap() {
+        let mut t = TouchDrag::new(100.0, 100.0, false);
+        assert_eq!(t.move_to(105.0, 104.0), 0);
+        assert!(!t.moved());
+        assert_eq!(t.lift(105.0, 104.0), Lift::Tap);
+    }
+
+    #[test]
+    fn a_swipe_left_goes_to_the_next_tab_and_right_to_the_one_before() {
+        let mut t = TouchDrag::new(300.0, 120.0, false);
+        t.move_to(280.0, 122.0);
+        t.move_to(230.0, 125.0);
+        assert!(t.moved());
+        assert_eq!(t.lift(230.0, 125.0), Lift::NextTab);
+        let mut t = TouchDrag::new(300.0, 120.0, true);
+        t.move_to(360.0, 118.0);
+        assert_eq!(t.lift(360.0, 118.0), Lift::PreviousTab);
+        // Too short a way: nothing, and no click either.
+        let mut t = TouchDrag::new(300.0, 120.0, false);
+        t.move_to(280.0, 120.0);
+        assert_eq!(t.lift(270.0, 120.0), Lift::Nothing);
+    }
+
+    #[test]
+    fn dragging_a_list_scrolls_it_with_the_finger() {
+        let mut t = TouchDrag::new(200.0, 150.0, false);
+        assert_eq!(t.move_to(200.0, 165.0), 0); // decides: a scroll
+        // 40 DIPs down: one notch up, as the wheel moves a list down.
+        let sent: i32 = (1..=8).map(|i| t.move_to(200.0, 165.0 + 5.0 * i as f32)).sum();
+        assert_eq!(sent, 120);
+        let back: i32 = (1..=16).map(|i| t.move_to(200.0, 205.0 - 5.0 * i as f32)).sum();
+        assert_eq!(back, -240);
+        assert_eq!(t.lift(200.0, 125.0), Lift::Nothing);
+    }
+
+    #[test]
+    fn a_swipe_up_from_the_tab_row_closes_but_one_on_a_list_only_scrolls() {
+        let mut t = TouchDrag::new(200.0, 20.0, true);
+        assert_eq!(t.move_to(200.0, 5.0) + t.move_to(200.0, -40.0), 0);
+        assert_eq!(t.lift(200.0, -40.0), Lift::Close);
+        let mut t = TouchDrag::new(200.0, 150.0, false);
+        t.move_to(200.0, 130.0);
+        t.move_to(200.0, 80.0);
+        assert_eq!(t.lift(200.0, 80.0), Lift::Nothing);
+    }
+}

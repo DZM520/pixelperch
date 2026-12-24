@@ -1,1 +1,234 @@
-Ly8hIFNvdW5kIGFuZCB2aWRlbyBpbnRvIG90aGVyIGZvcm1hdHMsIHdpdGggV2luZG93cycgb3duIHRyYW5zY29kZXIuCgp1c2Ugc3RkOjpwYXRoOjpQYXRoOwp1c2Ugc3RkOjpzeW5jOjphdG9taWM6OntBdG9taWNCb29sLCBPcmRlcmluZ307CnVzZSBzdGQ6OnN5bmM6Om1wc2M6OntSZWN2VGltZW91dEVycm9yLCBjaGFubmVsfTsKdXNlIHN0ZDo6dGltZTo6RHVyYXRpb247Cgp1c2Ugd2luZG93czo6Rm91bmRhdGlvbjo6e0FzeW5jQWN0aW9uUHJvZ3Jlc3NIYW5kbGVyLCBBc3luY0FjdGlvbldpdGhQcm9ncmVzc0NvbXBsZXRlZEhhbmRsZXIsIEFzeW5jU3RhdHVzfTsKdXNlIHdpbmRvd3M6Ok1lZGlhOjpNZWRpYVByb3BlcnRpZXM6OntBdWRpb0VuY29kaW5nUXVhbGl0eSwgTWVkaWFFbmNvZGluZ1Byb2ZpbGUsIFZpZGVvRW5jb2RpbmdRdWFsaXR5fTsKdXNlIHdpbmRvd3M6Ok1lZGlhOjpUcmFuc2NvZGluZzo6e01lZGlhVHJhbnNjb2RlciwgVHJhbnNjb2RlRmFpbHVyZVJlYXNvbn07CnVzZSB3aW5kb3dzOjpTdG9yYWdlOjpTdG9yYWdlRmlsZTsKdXNlIHdpbmRvd3M6OmNvcmU6OntIU1RSSU5HLCBSZXN1bHR9OwoKdXNlIHN1cGVyOjpjb252ZXJ0OjpUbzsKdXNlIGNyYXRlOjppMThuOjp0cjsKdXNlIGNyYXRlOjpsb2c7CgovLy8gSG93IG9mdGVuIGEgcnVubmluZyBqb2IgbG9va3Mgd2hldGhlciBpdCBzaG91bGQgc3RvcC4KY29uc3QgTE9PSzogRHVyYXRpb24gPSBEdXJhdGlvbjo6ZnJvbV9taWxsaXMoMTAwKTsKY29uc3QgU01BTExfU0lERTogZjY0ID0gNzIwLjA7CgpmbiBwcm9maWxlKHRvOiBUbykgLT4gUmVzdWx0PE1lZGlhRW5jb2RpbmdQcm9maWxlPiB7CiAgICBtYXRjaCB0byB7CiAgICAgICAgVG86Ok1wMyA9PiBNZWRpYUVuY29kaW5nUHJvZmlsZTo6Q3JlYXRlTXAzKEF1ZGlvRW5jb2RpbmdRdWFsaXR5OjpIaWdoKSwKICAgICAgICBUbzo6TTRhID0+IE1lZGlhRW5jb2RpbmdQcm9maWxlOjpDcmVhdGVNNGEoQXVkaW9FbmNvZGluZ1F1YWxpdHk6OkhpZ2gpLAogICAgICAgIFRvOjpGbGFjID0+IE1lZGlhRW5jb2RpbmdQcm9maWxlOjpDcmVhdGVGbGFjKEF1ZGlvRW5jb2RpbmdRdWFsaXR5OjpIaWdoKSwKICAgICAgICBUbzo6TXA0ID0+IE1lZGlhRW5jb2RpbmdQcm9maWxlOjpDcmVhdGVNcDQoVmlkZW9FbmNvZGluZ1F1YWxpdHk6OkF1dG8pLAogICAgICAgIFRvOjpNcDRTbWFsbCA9PiBNZWRpYUVuY29kaW5nUHJvZmlsZTo6Q3JlYXRlTXA0KFZpZGVvRW5jb2RpbmdRdWFsaXR5OjpIRDcyMHApLAogICAgICAgIF8gPT4gTWVkaWFFbmNvZGluZ1Byb2ZpbGU6OkNyZWF0ZVdhdihBdWRpb0VuY29kaW5nUXVhbGl0eTo6SGlnaCksCiAgICB9Cn0KCi8vLyBUaGUgc2l6ZSBvZiBhIGZpbG0gb2YgYHdgIMOXIGBoYCB3aXRoIGl0cyBzaG9ydCBzaWRlIGF0IG1vc3QgNzIwLCB1cHJpZ2h0Ci8vLyBvciBub3Q7IGEgc21hbGxlciBvbmUgaXNuJ3QgYmxvd24gdXAuIEVuY29kZXJzIHdhbnQgZXZlbiBudW1iZXJzLgpmbiBzbWFsbF9zaXplKHc6IHUzMiwgaDogdTMyKSAtPiAodTMyLCB1MzIpIHsKICAgIGxldCBrID0gKFNNQUxMX1NJREUgLyBmNjQ6OmZyb20ody5taW4oaCkubWF4KDEpKSkubWluKDEuMCk7CiAgICBsZXQgZXZlbiA9IHx2OiB1MzJ8ICgoZjY0Ojpmcm9tKHYpICogayAvIDIuMCkucm91bmQoKSBhcyB1MzIgKiAyKS5tYXgoMik7CiAgICAoZXZlbih3KSwgZXZlbihoKSkKfQoKLy8vIEJpdHMgYSBzZWNvbmQgZm9yIGEgZmlsbSBtYWRlIGZyb20gYG93bmAgdG8gYG5ld2Agc2l6ZTogYXMgbWFueSBmb3IgZWFjaAovLy8gcG9pbnQgYXMgaXQgaGFkLCBzbyB0aGF0IGl0IGRvZXMgZ2V0IHNtYWxsZXIuCmZuIHNtYWxsX3JhdGUocmF0ZTogdTMyLCBvd246ICh1MzIsIHUzMiksIG5ldzogKHUzMiwgdTMyKSkgLT4gdTMyIHsKICAgIGxldCBwb2ludHMgPSB8czogKHUzMiwgdTMyKXwgZjY0Ojpmcm9tKHMuMC5tYXgoMSkpICogZjY0Ojpmcm9tKHMuMS5tYXgoMSkpOwogICAgKGY2NDo6ZnJvbShyYXRlKSAqIChwb2ludHMobmV3KSAvIHBvaW50cyhvd24pKS5taW4oMS4wKSkgYXMgdTMyCn0KCi8vLyBLZWVwcyBhIHNtYWxsZXIgZmlsbSdzIHNoYXBlIGFuZCBzcGVuZHMgbm8gbW9yZSBvbiBpdCB0aGFuIG5lZWRlZC4KZm4gZml0X3NtYWxsKHByb2ZpbGU6ICZNZWRpYUVuY29kaW5nUHJvZmlsZSwgc291cmNlOiAmU3RvcmFnZUZpbGUpIC0+IFJlc3VsdDwoKT4gewogICAgbGV0IG93biA9IE1lZGlhRW5jb2RpbmdQcm9maWxlOjpDcmVhdGVGcm9tRmlsZUFzeW5jKHNvdXJjZSk/LmpvaW4oKT8uVmlkZW8oKT87CiAgICBsZXQgbWFkZSA9IHByb2ZpbGUuVmlkZW8oKT87CiAgICBsZXQgKHcsIGgpID0gKG93bi5XaWR0aCgpPywgb3duLkhlaWdodCgpPyk7CiAgICBpZiB3ID09IDAgfHwgaCA9PSAwIHsKICAgICAgICByZXR1cm4gT2soKCkpOwogICAgfQogICAgbGV0IG5ldyA9IHNtYWxsX3NpemUodywgaCk7CiAgICBtYWRlLlNldFdpZHRoKG5ldy4wKT87CiAgICBtYWRlLlNldEhlaWdodChuZXcuMSk/OwogICAgbGV0IHJhdGUgPSBzbWFsbF9yYXRlKG93bi5CaXRyYXRlKCk/LCAodywgaCksIG5ldyk7CiAgICBpZiByYXRlID4gMCB7CiAgICAgICAgbWFkZS5TZXRCaXRyYXRlKHJhdGUubWluKG1hZGUuQml0cmF0ZSgpPykpPzsKICAgIH0KICAgIE9rKCgpKQp9CgpmbiB3aHkocmVhc29uOiBUcmFuc2NvZGVGYWlsdXJlUmVhc29uKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgbWF0Y2ggcmVhc29uIHsKICAgICAgICBUcmFuc2NvZGVGYWlsdXJlUmVhc29uOjpDb2RlY05vdEZvdW5kID0+IHRyKCJXaW5kb3dzIGhhcyBubyBzdXBwb3J0IGZvciB0aGlzIGZpbGUncyBmb3JtYXQiKSwKICAgICAgICBUcmFuc2NvZGVGYWlsdXJlUmVhc29uOjpJbnZhbGlkUHJvZmlsZSA9PiB0cigiVGhpcyBmaWxlIGNhbid0IGJlIG1hZGUgaW50byB0aGF0IGZvcm1hdCIpLAogICAgICAgIF8gPT4gdHIoIlRoaXMgZmlsZSBjb3VsZG4ndCBiZSBjb252ZXJ0ZWQiKSwKICAgIH0KfQoKLy8vIEZpbGxzIGB0b19maWxlYCAodGhlcmUgYWxyZWFkeSwgYW5kIGVtcHR5KSBmcm9tIGBmcm9tYC4gQW4gZW1wdHkgZXJyb3IKLy8vIG1lYW5zIGl0IHdhcyBzdG9wcGVkLgpwdWIgZm4gY29udmVydChmcm9tOiAmUGF0aCwgdG9fZmlsZTogJlBhdGgsIHRvOiBUbywgc3RvcDogJkF0b21pY0Jvb2wsIHByb2dyZXNzOiAmKGR5biBGbihmMzIpICsgU3luYykpIC0+IHN0ZDo6cmVzdWx0OjpSZXN1bHQ8KCksIFN0cmluZz4gewogICAgbGV0IGRvbmUgPSBydW4oZnJvbSwgdG9fZmlsZSwgdG8sIHN0b3AsIHByb2dyZXNzKTsKICAgIGRvbmUudW53cmFwX29yX2Vsc2UofGV8IHsKICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJjb252ZXJ0OiB7ZX0iKSk7CiAgICAgICAgRXJyKHRyKCJUaGlzIGZpbGUgY291bGRuJ3QgYmUgY29udmVydGVkIikuaW50bygpKQogICAgfSkKfQoKdHlwZSBPdXRjb21lID0gc3RkOjpyZXN1bHQ6OlJlc3VsdDwoKSwgU3RyaW5nPjsKCmZuIHJ1bihmcm9tOiAmUGF0aCwgdG9fZmlsZTogJlBhdGgsIHRvOiBUbywgc3RvcDogJkF0b21pY0Jvb2wsIHByb2dyZXNzOiAmKGR5biBGbihmMzIpICsgU3luYykpIC0+IFJlc3VsdDxPdXRjb21lPiB7CiAgICBsZXQgc291cmNlID0gU3RvcmFnZUZpbGU6OkdldEZpbGVGcm9tUGF0aEFzeW5jKCZIU1RSSU5HOjpmcm9tKGZyb20pKT8uam9pbigpPzsKICAgIGxldCBtYWRlID0gU3RvcmFnZUZpbGU6OkdldEZpbGVGcm9tUGF0aEFzeW5jKCZIU1RSSU5HOjpmcm9tKHRvX2ZpbGUpKT8uam9pbigpPzsKICAgIGxldCBwcm9maWxlID0gcHJvZmlsZSh0byk/OwogICAgaWYgdG8gPT0gVG86Ok1wNFNtYWxsIHsKICAgICAgICBmaXRfc21hbGwoJnByb2ZpbGUsICZzb3VyY2UpPzsKICAgIH0KICAgIGxldCBjb2RlciA9IE1lZGlhVHJhbnNjb2Rlcjo6bmV3KCk/OwogICAgbGV0IHJlYWR5ID0gY29kZXIuUHJlcGFyZUZpbGVUcmFuc2NvZGVBc3luYygmc291cmNlLCAmbWFkZSwgJnByb2ZpbGUpPy5qb2luKCk/OwogICAgaWYgIXJlYWR5LkNhblRyYW5zY29kZSgpPyB7CiAgICAgICAgcmV0dXJuIE9rKEVycih3aHkocmVhZHkuRmFpbHVyZVJlYXNvbigpPykuaW50bygpKSk7CiAgICB9CiAgICBsZXQgam9iID0gcmVhZHkuVHJhbnNjb2RlQXN5bmMoKT87CiAgICBlbnVtIFdvcmQgewogICAgICAgIFBhcnQoZjY0KSwKICAgICAgICBPdmVyKEFzeW5jU3RhdHVzKSwKICAgIH0KICAgIGxldCAoc2F5LCBoZWFyKSA9IGNoYW5uZWwoKTsKICAgIGxldCBvdmVyID0gc2F5LmNsb25lKCk7CiAgICBqb2IuU2V0UHJvZ3Jlc3MoJkFzeW5jQWN0aW9uUHJvZ3Jlc3NIYW5kbGVyOjo8ZjY0Pjo6bmV3KG1vdmUgfF8sIHB8IHsKICAgICAgICBsZXQgXyA9IHNheS5zZW5kKFdvcmQ6OlBhcnQocCkpOwogICAgICAgIE9rKCgpKQogICAgfSkpPzsKICAgIGpvYi5TZXRDb21wbGV0ZWQoJkFzeW5jQWN0aW9uV2l0aFByb2dyZXNzQ29tcGxldGVkSGFuZGxlcjo6bmV3KG1vdmUgfF8sIHN8IHsKICAgICAgICBsZXQgXyA9IG92ZXIuc2VuZChXb3JkOjpPdmVyKHMpKTsKICAgICAgICBPaygoKSkKICAgIH0pKT87CiAgICBsZXQgbXV0IHN0b3BwaW5nID0gZmFsc2U7CiAgICBsb29wIHsKICAgICAgICBtYXRjaCBoZWFyLnJlY3ZfdGltZW91dChMT09LKSB7CiAgICAgICAgICAgIE9rKFdvcmQ6OlBhcnQocCkpID0+IHByb2dyZXNzKChwIC8gMTAwLjApLmNsYW1wKDAuMCwgMS4wKSBhcyBmMzIpLAogICAgICAgICAgICBPayhXb3JkOjpPdmVyKEFzeW5jU3RhdHVzOjpDb21wbGV0ZWQpKSA9PiByZXR1cm4gT2soT2soKCkpKSwKICAgICAgICAgICAgT2soV29yZDo6T3ZlcihfKSkgaWYgc3RvcHBpbmcgPT4gcmV0dXJuIE9rKEVycihTdHJpbmc6Om5ldygpKSksCiAgICAgICAgICAgIE9rKFdvcmQ6Ok92ZXIoXykpIHwgRXJyKFJlY3ZUaW1lb3V0RXJyb3I6OkRpc2Nvbm5lY3RlZCkgPT4gewogICAgICAgICAgICAgICAgam9iLkdldFJlc3VsdHMoKT87CiAgICAgICAgICAgICAgICByZXR1cm4gT2soRXJyKHRyKCJUaGlzIGZpbGUgY291bGRuJ3QgYmUgY29udmVydGVkIikuaW50bygpKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgRXJyKFJlY3ZUaW1lb3V0RXJyb3I6OlRpbWVvdXQpID0+IHt9CiAgICAgICAgfQogICAgICAgIGlmICFzdG9wcGluZyAmJiBzdG9wLmxvYWQoT3JkZXJpbmc6OlJlbGF4ZWQpIHsKICAgICAgICAgICAgc3RvcHBpbmcgPSB0cnVlOwogICAgICAgICAgICBqb2IuQ2FuY2VsKCk/OwogICAgICAgIH0KICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6OnN1cGVyOjpjb252ZXJ0Ojp7S2luZCwgT3V0Y29tZSwgY29udmVydCBhcyBjb252ZXJ0X2ZpbGVzfTsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAvLy8gSGFsZiBhIHNlY29uZCBvZiBhIHRvbmU6IGEgc291bmQgZmlsZSB0byBjb252ZXJ0LgogICAgZm4gd2F2KCkgLT4gVmVjPHU4PiB7CiAgICAgICAgbGV0IGRhdGE6IFZlYzx1OD4gPSAoMC4uMjJfMDUwdTMyKS5mbGF0X21hcCh8aXwgKChmNjQ6OmZyb20oaSkgKiAwLjA2KS5zaW4oKSAqIDhfMDAwLjApLnRvX2xlX2J5dGVzMTYoKSkuY29sbGVjdCgpOwogICAgICAgIGxldCBtdXQgYiA9IGIiUklGRiIudG9fdmVjKCk7CiAgICAgICAgYi5leHRlbmQoKDM2ICsgZGF0YS5sZW4oKSBhcyB1MzIpLnRvX2xlX2J5dGVzKCkpOwogICAgICAgIGIuZXh0ZW5kKGIiV0FWRWZtdCAiKTsKICAgICAgICBiLmV4dGVuZCgxNnUzMi50b19sZV9ieXRlcygpKTsKICAgICAgICBiLmV4dGVuZCgxdTE2LnRvX2xlX2J5dGVzKCkpOwogICAgICAgIGIuZXh0ZW5kKDF1MTYudG9fbGVfYnl0ZXMoKSk7CiAgICAgICAgYi5leHRlbmQoNDRfMTAwdTMyLnRvX2xlX2J5dGVzKCkpOwogICAgICAgIGIuZXh0ZW5kKDg4XzIwMHUzMi50b19sZV9ieXRlcygpKTsKICAgICAgICBiLmV4dGVuZCgydTE2LnRvX2xlX2J5dGVzKCkpOwogICAgICAgIGIuZXh0ZW5kKDE2dTE2LnRvX2xlX2J5dGVzKCkpOwogICAgICAgIGIuZXh0ZW5kKGIiZGF0YSIpOwogICAgICAgIGIuZXh0ZW5kKChkYXRhLmxlbigpIGFzIHUzMikudG9fbGVfYnl0ZXMoKSk7CiAgICAgICAgYi5leHRlbmQoZGF0YSk7CiAgICAgICAgYgogICAgfQoKICAgIHRyYWl0IEJ5dGVzMTYgewogICAgICAgIGZuIHRvX2xlX2J5dGVzMTYoc2VsZikgLT4gW3U4OyAyXTsKICAgIH0KICAgIGltcGwgQnl0ZXMxNiBmb3IgZjY0IHsKICAgICAgICBmbiB0b19sZV9ieXRlczE2KHNlbGYpIC0+IFt1ODsgMl0gewogICAgICAgICAgICAoc2VsZiBhcyBpMTYpLnRvX2xlX2J5dGVzKCkKICAgICAgICB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9zb3VuZF9iZWNvbWVzX2V2ZXJ5X2Zvcm1hdF9vZmZlcmVkX2Zvcl9zb3VuZHMoKSB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OkNvSW5pdGlhbGl6ZUV4KE5vbmUsIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6Q09JTklUX01VTFRJVEhSRUFERUQpOwogICAgICAgIH0KICAgICAgICBsZXQgZGlyID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKCJucC1tZWRpYS17fSIsIHN0ZDo6cHJvY2Vzczo6aWQoKSkpOwogICAgICAgIHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKCZkaXIpLnVud3JhcCgpOwogICAgICAgIGxldCBmcm9tID0gZGlyLmpvaW4oInRvbmUud2F2Iik7CiAgICAgICAgc3RkOjpmczo6d3JpdGUoJmZyb20sIHdhdigpKS51bndyYXAoKTsKICAgICAgICBsZXQgZ28gPSBBdG9taWNCb29sOjpuZXcoZmFsc2UpOwogICAgICAgIGxldCBvbmUgPSB8cDogJlBhdGh8IHZlYyFbcC50b19zdHJpbmdfbG9zc3koKS5pbnRvX293bmVkKCldOwogICAgICAgIGZvciB0byBpbiBbVG86Ok1wMywgVG86Ok00YSwgVG86OkZsYWMsIFRvOjpXYXZdIHsKICAgICAgICAgICAgbGV0IG8gPSBjb252ZXJ0X2ZpbGVzKCZvbmUoJmZyb20pLCBLaW5kOjpTb3VuZCwgdG8sICZnbywgJnxffCB7fSk7CiAgICAgICAgICAgIGFzc2VydF9lcSEoKG8ubWFkZS5sZW4oKSwgby53aHkuYXNfc3RyKCkpLCAoMSwgIiIpLCAie3RvOj99Iik7CiAgICAgICAgICAgIGFzc2VydCEoby5tYWRlWzBdLmVuZHNfd2l0aCh0by5lbmRpbmcoKSkgJiYgc3RkOjpmczo6bWV0YWRhdGEoJm8ubWFkZVswXSkudW53cmFwKCkubGVuKCkgPiAxXzAwMCwgInt0bzo/fSIpOwogICAgICAgIH0KICAgICAgICAvLyBOb3QgYSBzb3VuZCBhdCBhbGw6IHNhaWQgcGxhaW5seSwgYW5kIG5vdGhpbmcgaXMgbGVmdCBiZWhpbmQuCiAgICAgICAgbGV0IGJhZCA9IGRpci5qb2luKCJiYWQubXAzIik7CiAgICAgICAgc3RkOjpmczo6d3JpdGUoJmJhZCwgYiJubyBzb3VuZCBoZXJlIikudW53cmFwKCk7CiAgICAgICAgbGV0IG8gPSBjb252ZXJ0X2ZpbGVzKCZvbmUoJmJhZCksIEtpbmQ6OlNvdW5kLCBUbzo6V2F2LCAmZ28sICZ8X3wge30pOwogICAgICAgIGFzc2VydCEoby5tYWRlLmlzX2VtcHR5KCkgJiYgby5mYWlsZWQgPT0gb25lKCZiYWQpICYmICFvLndoeS5pc19lbXB0eSgpKTsKICAgICAgICAvLyBUaGUgZml2ZSBzb3VuZHMgYW5kIHRoZSBiYWQgb25lLCBhcyB0aGV5IHdlcmUuCiAgICAgICAgYXNzZXJ0X2VxIShzdGQ6OmZzOjpyZWFkX2RpcigmZGlyKS51bndyYXAoKS5jb3VudCgpLCA2KTsKICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OnJlbW92ZV9kaXJfYWxsKCZkaXIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfc21hbGxlcl9maWxtX2tlZXBzX2l0c19zaGFwZSgpIHsKICAgICAgICBhc3NlcnRfZXEhKHNtYWxsX3NpemUoMTkyMCwgMTA4MCksICgxMjgwLCA3MjApKTsKICAgICAgICBhc3NlcnRfZXEhKHNtYWxsX3NpemUoMTA4MCwgMTkyMCksICg3MjAsIDEyODApKTsKICAgICAgICBhc3NlcnRfZXEhKHNtYWxsX3NpemUoMjU2MCwgMTA4MCksICgxNzA2LCA3MjApKTsKICAgICAgICAvLyBBbHJlYWR5IHNtYWxsOiBhcyBpdCBpcywgYnV0IGV2ZW4uCiAgICAgICAgYXNzZXJ0X2VxIShzbWFsbF9zaXplKDY0MCwgMzYwKSwgKDY0MCwgMzYwKSk7CiAgICAgICAgYXNzZXJ0X2VxIShzbWFsbF9zaXplKDY0MSwgMzYxKS4wICUgMiwgMCk7CiAgICAgICAgYXNzZXJ0X2VxIShzbWFsbF9yYXRlKDlfMDAwXzAwMCwgKDE5MjAsIDEwODApLCAoMTI4MCwgNzIwKSksIDRfMDAwXzAwMCk7CiAgICAgICAgYXNzZXJ0X2VxIShzbWFsbF9yYXRlKDFfMDAwXzAwMCwgKDY0MCwgMzYwKSwgKDY0MCwgMzYwKSksIDFfMDAwXzAwMCk7CiAgICB9CgogICAgLy8vIExpdmUgY2hlY2sgKHJ1biB3aXRoIC0taWdub3JlZCk6IHRoZSBmaWxtIGF0IE5QX0ZJTE0gYmVjb21lcyBldmVyeQogICAgLy8vIGZvcm1hdCBvZmZlcmVkIGZvciBmaWxtcywgbmV4dCB0byBpdCwgYW5kIHN0b3BwaW5nIGxlYXZlcyBub3RoaW5nLgogICAgI1t0ZXN0XQogICAgI1tpZ25vcmVdCiAgICBmbiBhX2ZpbG1faXNfY29udmVydGVkX2FuZF9jYW5fYmVfc3RvcHBlZCgpIHsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgXyA9IHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6Q29Jbml0aWFsaXplRXgoTm9uZSwgd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjpDT0lOSVRfTVVMVElUSFJFQURFRCk7CiAgICAgICAgfQogICAgICAgIGxldCBmcm9tID0gc3RkOjpwYXRoOjpQYXRoQnVmOjpmcm9tKHN0ZDo6ZW52Ojp2YXIoIk5QX0ZJTE0iKS5leHBlY3QoIk5QX0ZJTE0iKSk7CiAgICAgICAgbGV0IGZpbGVzID0gdmVjIVtmcm9tLnRvX3N0cmluZ19sb3NzeSgpLmludG9fb3duZWQoKV07CiAgICAgICAgbGV0IHRoZXJlID0gfHwgc3RkOjpmczo6cmVhZF9kaXIoZnJvbS5wYXJlbnQoKS51bndyYXAoKSkudW53cmFwKCkuY291bnQoKTsKICAgICAgICBsZXQgYmVmb3JlID0gdGhlcmUoKTsKICAgICAgICBsZXQgZ28gPSBzdGQ6OnN5bmM6OkFyYzo6bmV3KEF0b21pY0Jvb2w6Om5ldyhmYWxzZSkpOwogICAgICAgIGZvciB0byBpbiBbVG86Ok1wNFNtYWxsLCBUbzo6TXA0LCBUbzo6TXAzLCBUbzo6V2F2XSB7CiAgICAgICAgICAgIGxldCBzdGVwcyA9IHN0ZDo6c3luYzo6YXRvbWljOjpBdG9taWNVMzI6Om5ldygwKTsKICAgICAgICAgICAgbGV0IHQgPSBzdGQ6OnRpbWU6Okluc3RhbnQ6Om5vdygpOwogICAgICAgICAgICBsZXQgbyA9IGNvbnZlcnRfZmlsZXMoJmZpbGVzLCBLaW5kOjpWaWRlbywgdG8sICZnbywgJnxffCB7CiAgICAgICAgICAgICAgICBzdGVwcy5mZXRjaF9hZGQoMSwgT3JkZXJpbmc6OlJlbGF4ZWQpOwogICAgICAgICAgICB9KTsKICAgICAgICAgICAgYXNzZXJ0X2VxISgoby5tYWRlLmxlbigpLCBvLndoeS5hc19zdHIoKSksICgxLCAiIiksICJ7dG86P30iKTsKICAgICAgICAgICAgcHJpbnRsbiEoInt0bzo/fToge30gc3RlcHMsIHs6P30sIHt9IGJ5dGVzIiwgc3RlcHMubG9hZChPcmRlcmluZzo6UmVsYXhlZCksIHQuZWxhcHNlZCgpLCBzdGQ6OmZzOjptZXRhZGF0YSgmby5tYWRlWzBdKS51bndyYXAoKS5sZW4oKSk7CiAgICAgICAgICAgIHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZvLm1hZGVbMF0pLnVud3JhcCgpOwogICAgICAgIH0KICAgICAgICBsZXQgbGF0ZXIgPSBnby5jbG9uZSgpOwogICAgICAgIHN0ZDo6dGhyZWFkOjpzcGF3bihtb3ZlIHx8IHsKICAgICAgICAgICAgc3RkOjp0aHJlYWQ6OnNsZWVwKER1cmF0aW9uOjpmcm9tX21pbGxpcyg0MDApKTsKICAgICAgICAgICAgbGF0ZXIuc3RvcmUodHJ1ZSwgT3JkZXJpbmc6OlJlbGF4ZWQpOwogICAgICAgIH0pOwogICAgICAgIGFzc2VydF9lcSEoY29udmVydF9maWxlcygmZmlsZXMsIEtpbmQ6OlZpZGVvLCBUbzo6TXA0U21hbGwsICZnbywgJnxffCB7fSksIE91dGNvbWUgeyBzdG9wcGVkOiB0cnVlLCAuLkRlZmF1bHQ6OmRlZmF1bHQoKSB9KTsKICAgICAgICBhc3NlcnRfZXEhKHRoZXJlKCksIGJlZm9yZSk7CiAgICB9Cn0K
+//! Sound and video into other formats, with Windows' own transcoder.
+
+use std::path::Path;
+use std::sync::atomic::{AtomicBool, Ordering};
+use std::sync::mpsc::{RecvTimeoutError, channel};
+use std::time::Duration;
+
+use windows::Foundation::{AsyncActionProgressHandler, AsyncActionWithProgressCompletedHandler, AsyncStatus};
+use windows::Media::MediaProperties::{AudioEncodingQuality, MediaEncodingProfile, VideoEncodingQuality};
+use windows::Media::Transcoding::{MediaTranscoder, TranscodeFailureReason};
+use windows::Storage::StorageFile;
+use windows::core::{HSTRING, Result};
+
+use super::convert::To;
+use crate::i18n::tr;
+use crate::log;
+
+/// How often a running job looks whether it should stop.
+const LOOK: Duration = Duration::from_millis(100);
+const SMALL_SIDE: f64 = 720.0;
+
+fn profile(to: To) -> Result<MediaEncodingProfile> {
+    match to {
+        To::Mp3 => MediaEncodingProfile::CreateMp3(AudioEncodingQuality::High),
+        To::M4a => MediaEncodingProfile::CreateM4a(AudioEncodingQuality::High),
+        To::Flac => MediaEncodingProfile::CreateFlac(AudioEncodingQuality::High),
+        To::Mp4 => MediaEncodingProfile::CreateMp4(VideoEncodingQuality::Auto),
+        To::Mp4Small => MediaEncodingProfile::CreateMp4(VideoEncodingQuality::HD720p),
+        _ => MediaEncodingProfile::CreateWav(AudioEncodingQuality::High),
+    }
+}
+
+/// The size of a film of `w` × `h` with its short side at most 720, upright
+/// or not; a smaller one isn't blown up. Encoders want even numbers.
+fn small_size(w: u32, h: u32) -> (u32, u32) {
+    let k = (SMALL_SIDE / f64::from(w.min(h).max(1))).min(1.0);
+    let even = |v: u32| ((f64::from(v) * k / 2.0).round() as u32 * 2).max(2);
+    (even(w), even(h))
+}
+
+/// Bits a second for a film made from `own` to `new` size: as many for each
+/// point as it had, so that it does get smaller.
+fn small_rate(rate: u32, own: (u32, u32), new: (u32, u32)) -> u32 {
+    let points = |s: (u32, u32)| f64::from(s.0.max(1)) * f64::from(s.1.max(1));
+    (f64::from(rate) * (points(new) / points(own)).min(1.0)) as u32
+}
+
+/// Keeps a smaller film's shape and spends no more on it than needed.
+fn fit_small(profile: &MediaEncodingProfile, source: &StorageFile) -> Result<()> {
+    let own = MediaEncodingProfile::CreateFromFileAsync(source)?.join()?.Video()?;
+    let made = profile.Video()?;
+    let (w, h) = (own.Width()?, own.Height()?);
+    if w == 0 || h == 0 {
+        return Ok(());
+    }
+    let new = small_size(w, h);
+    made.SetWidth(new.0)?;
+    made.SetHeight(new.1)?;
+    let rate = small_rate(own.Bitrate()?, (w, h), new);
+    if rate > 0 {
+        made.SetBitrate(rate.min(made.Bitrate()?))?;
+    }
+    Ok(())
+}
+
+fn why(reason: TranscodeFailureReason) -> &'static str {
+    match reason {
+        TranscodeFailureReason::CodecNotFound => tr("Windows has no support for this file's format"),
+        TranscodeFailureReason::InvalidProfile => tr("This file can't be made into that format"),
+        _ => tr("This file couldn't be converted"),
+    }
+}
+
+/// Fills `to_file` (there already, and empty) from `from`. An empty error
+/// means it was stopped.
+pub fn convert(from: &Path, to_file: &Path, to: To, stop: &AtomicBool, progress: &(dyn Fn(f32) + Sync)) -> std::result::Result<(), String> {
+    let done = run(from, to_file, to, stop, progress);
+    done.unwrap_or_else(|e| {
+        log::debug(&format!("convert: {e}"));
+        Err(tr("This file couldn't be converted").into())
+    })
+}
+
+type Outcome = std::result::Result<(), String>;
+
+fn run(from: &Path, to_file: &Path, to: To, stop: &AtomicBool, progress: &(dyn Fn(f32) + Sync)) -> Result<Outcome> {
+    let source = StorageFile::GetFileFromPathAsync(&HSTRING::from(from))?.join()?;
+    let made = StorageFile::GetFileFromPathAsync(&HSTRING::from(to_file))?.join()?;
+    let profile = profile(to)?;
+    if to == To::Mp4Small {
+        fit_small(&profile, &source)?;
+    }
+    let coder = MediaTranscoder::new()?;
+    let ready = coder.PrepareFileTranscodeAsync(&source, &made, &profile)?.join()?;
+    if !ready.CanTranscode()? {
+        return Ok(Err(why(ready.FailureReason()?).into()));
+    }
+    let job = ready.TranscodeAsync()?;
+    enum Word {
+        Part(f64),
+        Over(AsyncStatus),
+    }
+    let (say, hear) = channel();
+    let over = say.clone();
+    job.SetProgress(&AsyncActionProgressHandler::<f64>::new(move |_, p| {
+        let _ = say.send(Word::Part(p));
+        Ok(())
+    }))?;
+    job.SetCompleted(&AsyncActionWithProgressCompletedHandler::new(move |_, s| {
+        let _ = over.send(Word::Over(s));
+        Ok(())
+    }))?;
+    let mut stopping = false;
+    loop {
+        match hear.recv_timeout(LOOK) {
+            Ok(Word::Part(p)) => progress((p / 100.0).clamp(0.0, 1.0) as f32),
+            Ok(Word::Over(AsyncStatus::Completed)) => return Ok(Ok(())),
+            Ok(Word::Over(_)) if stopping => return Ok(Err(String::new())),
+            Ok(Word::Over(_)) | Err(RecvTimeoutError::Disconnected) => {
+                job.GetResults()?;
+                return Ok(Err(tr("This file couldn't be converted").into()));
+            }
+            Err(RecvTimeoutError::Timeout) => {}
+        }
+        if !stopping && stop.load(Ordering::Relaxed) {
+            stopping = true;
+            job.Cancel()?;
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::super::convert::{Kind, Outcome, convert as convert_files};
+    use super::*;
+
+    /// Half a second of a tone: a sound file to convert.
+    fn wav() -> Vec<u8> {
+        let data: Vec<u8> = (0..22_050u32).flat_map(|i| ((f64::from(i) * 0.06).sin() * 8_000.0).to_le_bytes16()).collect();
+        let mut b = b"RIFF".to_vec();
+        b.extend((36 + data.len() as u32).to_le_bytes());
+        b.extend(b"WAVEfmt ");
+        b.extend(16u32.to_le_bytes());
+        b.extend(1u16.to_le_bytes());
+        b.extend(1u16.to_le_bytes());
+        b.extend(44_100u32.to_le_bytes());
+        b.extend(88_200u32.to_le_bytes());
+        b.extend(2u16.to_le_bytes());
+        b.extend(16u16.to_le_bytes());
+        b.extend(b"data");
+        b.extend((data.len() as u32).to_le_bytes());
+        b.extend(data);
+        b
+    }
+
+    trait Bytes16 {
+        fn to_le_bytes16(self) -> [u8; 2];
+    }
+    impl Bytes16 for f64 {
+        fn to_le_bytes16(self) -> [u8; 2] {
+            (self as i16).to_le_bytes()
+        }
+    }
+
+    #[test]
+    fn a_sound_becomes_every_format_offered_for_sounds() {
+        unsafe {
+            let _ = windows::Win32::System::Com::CoInitializeEx(None, windows::Win32::System::Com::COINIT_MULTITHREADED);
+        }
+        let dir = std::env::temp_dir().join(format!("np-media-{}", std::process::id()));
+        std::fs::create_dir_all(&dir).unwrap();
+        let from = dir.join("tone.wav");
+        std::fs::write(&from, wav()).unwrap();
+        let go = AtomicBool::new(false);
+        let one = |p: &Path| vec![p.to_string_lossy().into_owned()];
+        for to in [To::Mp3, To::M4a, To::Flac, To::Wav] {
+            let o = convert_files(&one(&from), Kind::Sound, to, &go, &|_| {});
+            assert_eq!((o.made.len(), o.why.as_str()), (1, ""), "{to:?}");
+            assert!(o.made[0].ends_with(to.ending()) && std::fs::metadata(&o.made[0]).unwrap().len() > 1_000, "{to:?}");
+        }
+        // Not a sound at all: said plainly, and nothing is left behind.
+        let bad = dir.join("bad.mp3");
+        std::fs::write(&bad, b"no sound here").unwrap();
+        let o = convert_files(&one(&bad), Kind::Sound, To::Wav, &go, &|_| {});
+        assert!(o.made.is_empty() && o.failed == one(&bad) && !o.why.is_empty());
+        // The five sounds and the bad one, as they were.
+        assert_eq!(std::fs::read_dir(&dir).unwrap().count(), 6);
+        let _ = std::fs::remove_dir_all(&dir);
+    }
+
+    #[test]
+    fn a_smaller_film_keeps_its_shape() {
+        assert_eq!(small_size(1920, 1080), (1280, 720));
+        assert_eq!(small_size(1080, 1920), (720, 1280));
+        assert_eq!(small_size(2560, 1080), (1706, 720));
+        // Already small: as it is, but even.
+        assert_eq!(small_size(640, 360), (640, 360));
+        assert_eq!(small_size(641, 361).0 % 2, 0);
+        assert_eq!(small_rate(9_000_000, (1920, 1080), (1280, 720)), 4_000_000);
+        assert_eq!(small_rate(1_000_000, (640, 360), (640, 360)), 1_000_000);
+    }
+
+    /// Live check (run with --ignored): the film at NP_FILM becomes every
+    /// format offered for films, next to it, and stopping leaves nothing.
+    #[test]
+    #[ignore]
+    fn a_film_is_converted_and_can_be_stopped() {
+        unsafe {
+            let _ = windows::Win32::System::Com::CoInitializeEx(None, windows::Win32::System::Com::COINIT_MULTITHREADED);
+        }
+        let from = std::path::PathBuf::from(std::env::var("NP_FILM").expect("NP_FILM"));
+        let files = vec![from.to_string_lossy().into_owned()];
+        let there = || std::fs::read_dir(from.parent().unwrap()).unwrap().count();
+        let before = there();
+        let go = std::sync::Arc::new(AtomicBool::new(false));
+        for to in [To::Mp4Small, To::Mp4, To::Mp3, To::Wav] {
+            let steps = std::sync::atomic::AtomicU32::new(0);
+            let t = std::time::Instant::now();
+            let o = convert_files(&files, Kind::Video, to, &go, &|_| {
+                steps.fetch_add(1, Ordering::Relaxed);
+            });
+            assert_eq!((o.made.len(), o.why.as_str()), (1, ""), "{to:?}");
+            println!("{to:?}: {} steps, {:?}, {} bytes", steps.load(Ordering::Relaxed), t.elapsed(), std::fs::metadata(&o.made[0]).unwrap().len());
+            std::fs::remove_file(&o.made[0]).unwrap();
+        }
+        let later = go.clone();
+        std::thread::spawn(move || {
+            std::thread::sleep(Duration::from_millis(400));
+            later.store(true, Ordering::Relaxed);
+        });
+        assert_eq!(convert_files(&files, Kind::Video, To::Mp4Small, &go, &|_| {}), Outcome { stopped: true, ..Default::default() });
+        assert_eq!(there(), before);
+    }
+}

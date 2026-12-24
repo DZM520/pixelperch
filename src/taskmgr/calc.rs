@@ -1,1 +1,363 @@
-Ly8hIFB1cmUgY2FsY3VsYXRpb25zIGZvciB0aGUgdGFzayBtYW5hZ2VyLg0KDQp1c2Ugc3RkOjpjb2xsZWN0aW9uczo6SGFzaE1hcDsNCg0KdXNlIGNyYXRlOjpjb25maWc6OlNvcnRCeTsNCg0KI1tkZXJpdmUoQ2xvbmUsIENvcHksIFBhcnRpYWxFcSwgRXEsIEhhc2gsIERlYnVnKV0NCnB1YiBzdHJ1Y3QgUHJvY0lkIHsNCiAgICBwdWIgcGlkOiB1MzIsDQogICAgcHViIGNyZWF0ZV90aW1lOiB1NjQsDQp9DQoNCiNbZGVyaXZlKENsb25lLCBEZWJ1ZyldDQpwdWIgc3RydWN0IFByb2NSYXcgew0KICAgIHB1YiBpZDogUHJvY0lkLA0KICAgIHB1YiBpbWFnZTogU3RyaW5nLA0KICAgIHB1YiBjcHVfMTAwbnM6IHU2NCwNCiAgICBwdWIgcHJpdmF0ZV93czogdTY0LA0KfQ0KDQojW2Rlcml2ZShDbG9uZSwgRGVidWcpXQ0KcHViIHN0cnVjdCBBcHBSb3cgew0KICAgIC8vLyBMb3dlcmNhc2UgaW1hZ2UgbmFtZTsgdGhlIGdyb3VwaW5nIGtleS4NCiAgICBwdWIga2V5OiBTdHJpbmcsDQogICAgcHViIGRpc3BsYXk6IFN0cmluZywNCiAgICBwdWIgZXhlX3BhdGg6IE9wdGlvbjxTdHJpbmc+LA0KICAgIHB1YiBwcm9jczogVmVjPFByb2NJZD4sDQogICAgLy8vIDAuLjEwMCwgc2hhcmUgb2YgdGhlIHdob2xlIG1hY2hpbmUuDQogICAgcHViIGNwdTogZjMyLA0KICAgIHB1YiBtZW06IHU2NCwNCiAgICBwdWIgcHJvdGVjdGVkOiBib29sLA0KICAgIC8vLyBBdCBsZWFzdCBvbmUgcHJvY2VzcyBydW5zIGVsZXZhdGVkICh3ZSBjYW4ndCBlbmQgaXQgd2l0aG91dCBhZG1pbikuDQogICAgcHViIGFkbWluOiBib29sLA0KfQ0KDQovLy8gU2hhcmUgb2YgdGhlIHdob2xlIG1hY2hpbmUgKDAuLjEwMCkgYSBwcm9jZXNzIHVzZWQgYmV0d2VlbiB0d28gc2FtcGxlcy4NCnB1YiBmbiBjcHVfcGVyY2VudChwcmV2OiB1NjQsIGN1cjogdTY0LCBlbGFwc2VkXzEwMG5zOiB1NjQsIGNwdXM6IHUzMikgLT4gZjMyIHsNCiAgICBpZiBjdXIgPCBwcmV2IHx8IGVsYXBzZWRfMTAwbnMgPT0gMCB8fCBjcHVzID09IDAgew0KICAgICAgICByZXR1cm4gMC4wOw0KICAgIH0NCiAgICBsZXQgcGN0ID0gKGN1ciAtIHByZXYpIGFzIGY2NCAqIDEwMC4wIC8gKGVsYXBzZWRfMTAwbnMgYXMgZjY0ICogY3B1cyBhcyBmNjQpOw0KICAgIHBjdC5taW4oMTAwLjApIGFzIGYzMg0KfQ0KDQovLy8gR3JvdXBzIHByb2Nlc3NlcyBieSBsb3dlcmNhc2UgaW1hZ2UgbmFtZTsgQ1BVIGZyb20gdGhlIHByZXZpb3VzIHNhbXBsZSdzDQovLy8gY291bnRlcnMgKGEgcHJvY2VzcyBhYnNlbnQgZnJvbSBgcHJldmAgY29udHJpYnV0ZXMgMCBvbiBpdHMgZmlyc3Qgc2FtcGxlKS4NCnB1YiBmbiBncm91cChwcmV2OiAmSGFzaE1hcDxQcm9jSWQsIHU2ND4sIGN1cjogJltQcm9jUmF3XSwgZWxhcHNlZF8xMDBuczogdTY0LCBjcHVzOiB1MzIpIC0+IFZlYzxBcHBSb3c+IHsNCiAgICBsZXQgbXV0IGJ5X2tleTogSGFzaE1hcDxTdHJpbmcsIEFwcFJvdz4gPSBIYXNoTWFwOjpuZXcoKTsNCiAgICBmb3IgcCBpbiBjdXIgew0KICAgICAgICBsZXQga2V5ID0gcC5pbWFnZS50b19sb3dlcmNhc2UoKTsNCiAgICAgICAgbGV0IGNwdSA9IHByZXYNCiAgICAgICAgICAgIC5nZXQoJnAuaWQpDQogICAgICAgICAgICAubWFwX29yKDAuMCwgfCZiZWZvcmV8IGNwdV9wZXJjZW50KGJlZm9yZSwgcC5jcHVfMTAwbnMsIGVsYXBzZWRfMTAwbnMsIGNwdXMpKTsNCiAgICAgICAgbGV0IHByb3RlY3RlZCA9IGlzX3Byb3RlY3RlZCgma2V5KSB8fCBwLmlkLnBpZCA9PSAwIHx8IHAuaWQucGlkID09IDQ7DQogICAgICAgIGxldCByb3cgPSBieV9rZXkuZW50cnkoa2V5LmNsb25lKCkpLm9yX2luc2VydF93aXRoKHx8IEFwcFJvdyB7DQogICAgICAgICAgICBkaXNwbGF5OiBkaXNwbGF5X2ZhbGxiYWNrKCZwLmltYWdlKSwNCiAgICAgICAgICAgIGtleSwNCiAgICAgICAgICAgIGV4ZV9wYXRoOiBOb25lLA0KICAgICAgICAgICAgcHJvY3M6IFZlYzo6bmV3KCksDQogICAgICAgICAgICBjcHU6IDAuMCwNCiAgICAgICAgICAgIG1lbTogMCwNCiAgICAgICAgICAgIHByb3RlY3RlZDogZmFsc2UsDQogICAgICAgICAgICBhZG1pbjogZmFsc2UsDQogICAgICAgIH0pOw0KICAgICAgICByb3cucHJvY3MucHVzaChwLmlkKTsNCiAgICAgICAgcm93LmNwdSA9IChyb3cuY3B1ICsgY3B1KS5taW4oMTAwLjApOw0KICAgICAgICByb3cubWVtICs9IHAucHJpdmF0ZV93czsNCiAgICAgICAgcm93LnByb3RlY3RlZCB8PSBwcm90ZWN0ZWQ7DQogICAgfQ0KICAgIGJ5X2tleS5pbnRvX3ZhbHVlcygpLmNvbGxlY3QoKQ0KfQ0KDQovLy8gVGhlIGltYWdlIG5hbWUgd2l0aG91dCBhIHRyYWlsaW5nIGAuZXhlYCwgdXNlZCB1bnRpbCBhIEZpbGVEZXNjcmlwdGlvbiBpcyBrbm93bi4NCnB1YiBmbiBkaXNwbGF5X2ZhbGxiYWNrKGltYWdlOiAmc3RyKSAtPiBTdHJpbmcgew0KICAgIGxldCBsb3dlciA9IGltYWdlLnRvX2FzY2lpX2xvd2VyY2FzZSgpOw0KICAgIG1hdGNoIGxvd2VyLnN0cmlwX3N1ZmZpeCgiLmV4ZSIpIHsNCiAgICAgICAgU29tZShfKSA9PiBpbWFnZVsuLmltYWdlLmxlbigpIC0gNF0udG9fc3RyaW5nKCksDQogICAgICAgIE5vbmUgPT4gaW1hZ2UudG9fc3RyaW5nKCksDQogICAgfQ0KfQ0KDQovLy8gSG93IHdlbGwgYG5hbWVgIG1hdGNoZXMgd2hhdCB3YXMgdHlwZWQ6IDAgZnJvbSBpdHMgc3RhcnQsIDEgZnJvbSB0aGUNCi8vLyBzdGFydCBvZiBvbmUgb2YgaXRzIHdvcmRzLCAyIGFueXdoZXJlLCAzIGl0cyBsZXR0ZXJzIGluIG9yZGVyOyBOb25lOiBub3QNCi8vLyBhdCBhbGwgKCMyMikuDQpwdWIgZm4gbWF0Y2hfc2NvcmUobmFtZTogJnN0ciwgdHlwZWQ6ICZzdHIpIC0+IE9wdGlvbjx1OD4gew0KICAgIGxldCAobmFtZSwgcSkgPSAobmFtZS50b19sb3dlcmNhc2UoKSwgdHlwZWQudHJpbSgpLnRvX2xvd2VyY2FzZSgpKTsNCiAgICBpZiBxLmlzX2VtcHR5KCkgew0KICAgICAgICByZXR1cm4gTm9uZTsNCiAgICB9DQogICAgaWYgbmFtZS5zdGFydHNfd2l0aCgmcSkgew0KICAgICAgICByZXR1cm4gU29tZSgwKTsNCiAgICB9DQogICAgaWYgbmFtZS5zcGxpdCh8YzogY2hhcnwgIWMuaXNfYWxwaGFudW1lcmljKCkpLmFueSh8d3wgdy5zdGFydHNfd2l0aCgmcSkpIHsNCiAgICAgICAgcmV0dXJuIFNvbWUoMSk7DQogICAgfQ0KICAgIGlmIG5hbWUuY29udGFpbnMoJnEpIHsNCiAgICAgICAgcmV0dXJuIFNvbWUoMik7DQogICAgfQ0KICAgIGxldCBtdXQgcmVzdCA9IG5hbWUuY2hhcnMoKTsNCiAgICBxLmNoYXJzKCkuZmlsdGVyKHxjfCAhYy5pc193aGl0ZXNwYWNlKCkpLmFsbCh8Y3wgcmVzdC5hbnkofG58IG4gPT0gYykpLnRoZW5fc29tZSgzKQ0KfQ0KDQovLy8gT2YgZXZlcnkgYXBwLCB0aGUgYG5gIHRoYXQgbWF0Y2ggd2hhdCB3YXMgdHlwZWQgYmVzdCAoYnkgbmFtZSBvcg0KLy8vIHByb2dyYW0pOyBlcXVhbCBtYXRjaGVzLCB0aGUgYmlnZ2VyIGZpcnN0Lg0KcHViIGZuIGZpbmRfcm93cyhyb3dzOiBWZWM8QXBwUm93PiwgdHlwZWQ6ICZzdHIsIG46IHVzaXplKSAtPiBWZWM8QXBwUm93PiB7DQogICAgbGV0IG11dCBmb3VuZDogVmVjPCh1OCwgQXBwUm93KT4gPSByb3dzDQogICAgICAgIC5pbnRvX2l0ZXIoKQ0KICAgICAgICAuZmlsdGVyX21hcCh8cnwgU29tZSgoW21hdGNoX3Njb3JlKCZyLmRpc3BsYXksIHR5cGVkKSwgbWF0Y2hfc2NvcmUoJnIua2V5LCB0eXBlZCldLmludG9faXRlcigpLmZsYXR0ZW4oKS5taW4oKT8sIHIpKSkNCiAgICAgICAgLmNvbGxlY3QoKTsNCiAgICBmb3VuZC5zb3J0X2J5KHwoYSwgeCksIChiLCB5KXwgYS5jbXAoYikudGhlbih5Lm1lbS5jbXAoJngubWVtKSkudGhlbl93aXRoKHx8IHgua2V5LmNtcCgmeS5rZXkpKSk7DQogICAgZm91bmQuaW50b19pdGVyKCkubWFwKHwoXywgcil8IHIpLnRha2UobikuY29sbGVjdCgpDQp9DQoNCnB1YiBmbiB0b3BfbihtdXQgcm93czogVmVjPEFwcFJvdz4sIHNvcnQ6IFNvcnRCeSwgbjogdXNpemUpIC0+IFZlYzxBcHBSb3c+IHsNCiAgICByb3dzLnNvcnRfYnkofGEsIGJ8IHsNCiAgICAgICAgbGV0IHByaW1hcnkgPSBtYXRjaCBzb3J0IHsNCiAgICAgICAgICAgIFNvcnRCeTo6Q3B1ID0+IGIuY3B1LnRvdGFsX2NtcCgmYS5jcHUpLA0KICAgICAgICAgICAgU29ydEJ5OjpNZW1vcnkgPT4gc3RkOjpjbXA6Ok9yZGVyaW5nOjpFcXVhbCwNCiAgICAgICAgfTsNCiAgICAgICAgcHJpbWFyeS50aGVuKGIubWVtLmNtcCgmYS5tZW0pKS50aGVuX3dpdGgofHwgYS5rZXkuY21wKCZiLmtleSkpDQogICAgfSk7DQogICAgcm93cy50cnVuY2F0ZShuKTsNCiAgICByb3dzDQp9DQoNCmNvbnN0IFBST1RFQ1RFRDogWyZzdHI7IDEzXSA9IFsNCiAgICAic3lzdGVtIiwNCiAgICAicmVnaXN0cnkiLA0KICAgICJzbXNzLmV4ZSIsDQogICAgImNzcnNzLmV4ZSIsDQogICAgIndpbmluaXQuZXhlIiwNCiAgICAid2lubG9nb24uZXhlIiwNCiAgICAic2VydmljZXMuZXhlIiwNCiAgICAibHNhc3MuZXhlIiwNCiAgICAibWVtY29tcHJlc3Npb24iLA0KICAgICJtZW1vcnkgY29tcHJlc3Npb24iLA0KICAgICJkd20uZXhlIiwNCiAgICAiZm9udGRydmhvc3QuZXhlIiwNCiAgICAicGl4ZWxwZXJjaC5leGUiLA0KXTsNCg0KcHViIGZuIGlzX3Byb3RlY3RlZChpbWFnZTogJnN0cikgLT4gYm9vbCB7DQogICAgbGV0IGxvd2VyID0gaW1hZ2UudG9fbG93ZXJjYXNlKCk7DQogICAgUFJPVEVDVEVELmNvbnRhaW5zKCZsb3dlci5hc19zdHIoKSkNCn0NCg0KLy8vIEVuZ2luZSBpbnN0YW5jZSBuYW1lIC0+IGl0cyBlbmdpbmUgdHlwZSAoYC4uLl9lbmd0eXBlXzNEYCAtPiBgM0RgKS4NCmZuIGVuZ2luZV90eXBlKGluc3RhbmNlOiAmc3RyKSAtPiBPcHRpb248JnN0cj4gew0KICAgIGluc3RhbmNlLnJzcGxpdF9vbmNlKCJfZW5ndHlwZV8iKS5tYXAofChfLCB0KXwgdCkuZmlsdGVyKHx0fCAhdC50cmltKCkuaXNfZW1wdHkoKSkNCn0NCg0KLy8vIFN1bSBwcm9jZXNzZXMgc2hhcmluZyBhbiBlbmdpbmUsIHRoZW4gdGFrZSB0aGUgYnVzaWVzdCBlbmdpbmUuDQovLy8gQW4gaWRsZSBlbmdpbmUgZ2l2ZXMgemVyby4gTm8gdXNhYmxlIGNvdW50ZXJzIGdpdmVzIE5vbmUuDQpwdWIgZm4gZ3B1X3BlcmNlbnQoaW5zdGFuY2VzOiAmWyhTdHJpbmcsIGY2NCldKSAtPiBPcHRpb248ZjMyPiB7DQogICAgbGV0IG11dCBlbmdpbmVzID0gSGFzaE1hcDo6bmV3KCk7DQogICAgZm9yIChuYW1lLCB2KSBpbiBpbnN0YW5jZXMgew0KICAgICAgICBpZiAhdi5pc19maW5pdGUoKSB8fCAqdiA8IDAuMCB7DQogICAgICAgICAgICBjb250aW51ZTsNCiAgICAgICAgfQ0KICAgICAgICBpZiBsZXQgU29tZSh0KSA9IGVuZ2luZV90eXBlKG5hbWUpIHsNCiAgICAgICAgICAgIGxldCBlbmdpbmUgPSBuYW1lLnNwbGl0X29uY2UoIl9waHlzXyIpLm1hcCh8KF8sIHRhaWwpfCB0YWlsKTsNCiAgICAgICAgICAgICplbmdpbmVzLmVudHJ5KChhZGFwdGVyKG5hbWUpLCBlbmdpbmUudW53cmFwX29yKHQpKSkub3JfaW5zZXJ0KDAuMCkgKz0gdjsNCiAgICAgICAgfQ0KICAgIH0NCiAgICBsZXQgYnVzaWVzdCA9IGVuZ2luZXMudmFsdWVzKCkuY29waWVkKCkucmVkdWNlKGY2NDo6bWF4KT87DQogICAgU29tZShidXNpZXN0Lm1pbigxMDAuMCkgYXMgZjMyKQ0KfQ0KDQovLy8gV2hldGhlciBhbnkgZW5naW5lIG9uIHRoZSBhZGFwdGVyIHdpdGggdGhpcyBMVUlEIGxvdyBwYXJ0IGlzIGRvaW5nIHdvcmsuDQpwdWIgZm4gbHVpZF9idXN5KGluc3RhbmNlczogJlsoU3RyaW5nLCBmNjQpXSwgbHVpZF9sb3c6IHUzMikgLT4gYm9vbCB7DQogICAgaW5zdGFuY2VzLml0ZXIoKS5hbnkofChuYW1lLCB2KXwgew0KICAgICAgICB2LmlzX2Zpbml0ZSgpICYmICp2ID4gMC4wICYmIGVuZ2luZV90eXBlKG5hbWUpLmlzX3NvbWUoKQ0KICAgICAgICAgICAgJiYgYWRhcHRlcihuYW1lKS5pc19zb21lX2FuZCh8KF8sIGxvdyl8IGxvdyA9PSBsdWlkX2xvdykNCiAgICB9KQ0KfQ0KDQpmbiBhZGFwdGVyKG5hbWU6ICZzdHIpIC0+IE9wdGlvbjwodTMyLCB1MzIpPiB7DQogICAgbGV0IGhleCA9IHxzOiAmc3RyfCB7DQogICAgICAgIGxldCBkaWdpdHMgPSBzLnN0cmlwX3ByZWZpeCgiMHgiKS5vcl9lbHNlKHx8IHMuc3RyaXBfcHJlZml4KCIwWCIpKT87DQogICAgICAgIHUzMjo6ZnJvbV9zdHJfcmFkaXgoZGlnaXRzLCAxNikub2soKQ0KICAgIH07DQogICAgbGV0IG11dCBmaWVsZHMgPSBuYW1lLnNwbGl0X29uY2UoIl9sdWlkXyIpPy4xLnNwbGl0KCdfJyk7DQogICAgU29tZSgoaGV4KGZpZWxkcy5uZXh0KCk/KT8sIGhleChmaWVsZHMubmV4dCgpPyk/KSkNCn0NCg0KI1tjZmcodGVzdCldDQptb2QgdGVzdHMgew0KICAgIHVzZSBzdXBlcjo6KjsNCg0KICAgIGZuIHJhdyhwaWQ6IHUzMiwgY3Q6IHU2NCwgaW1hZ2U6ICZzdHIsIGNwdTogdTY0LCBtZW06IHU2NCkgLT4gUHJvY1JhdyB7DQogICAgICAgIFByb2NSYXcgeyBpZDogUHJvY0lkIHsgcGlkLCBjcmVhdGVfdGltZTogY3QgfSwgaW1hZ2U6IGltYWdlLmludG8oKSwgY3B1XzEwMG5zOiBjcHUsIHByaXZhdGVfd3M6IG1lbSB9DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGNwdV9wZXJjZW50X25vcm1hbGlzZXNfYnlfY3B1cygpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShjcHVfcGVyY2VudCgwLCAxMF8wMDBfMDAwLCAxMF8wMDBfMDAwLCA0KSwgMjUuMCk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGNwdV9wZXJjZW50X3plcm9fb25fY291bnRlcl9yZXNldCgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShjcHVfcGVyY2VudCg1MDAsIDEwMCwgMTBfMDAwXzAwMCwgNCksIDAuMCk7DQogICAgICAgIGFzc2VydF9lcSEoY3B1X3BlcmNlbnQoMCwgMTAwLCAwLCA0KSwgMC4wKTsNCiAgICAgICAgYXNzZXJ0X2VxIShjcHVfcGVyY2VudCgwLCA5OV8wMDBfMDAwLCAxMF8wMDBfMDAwLCAxKSwgMTAwLjApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBncm91cF9zdW1zX2Nocm9tZV9wcm9jZXNzZXMoKSB7DQogICAgICAgIGxldCBwcmV2ID0gSGFzaE1hcDo6ZnJvbShbKFByb2NJZCB7IHBpZDogMSwgY3JlYXRlX3RpbWU6IDEgfSwgMCksIChQcm9jSWQgeyBwaWQ6IDIsIGNyZWF0ZV90aW1lOiAxIH0sIDApXSk7DQogICAgICAgIGxldCBjdXIgPSBbcmF3KDEsIDEsICJjaHJvbWUuZXhlIiwgNV8wMDBfMDAwLCAxMDApLCByYXcoMiwgMSwgIkNocm9tZS5leGUiLCA1XzAwMF8wMDAsIDUwKV07DQogICAgICAgIGxldCByb3dzID0gZ3JvdXAoJnByZXYsICZjdXIsIDEwXzAwMF8wMDAsIDIpOw0KICAgICAgICBhc3NlcnRfZXEhKHJvd3MubGVuKCksIDEpOw0KICAgICAgICBhc3NlcnRfZXEhKChyb3dzWzBdLmtleS5hc19zdHIoKSwgcm93c1swXS5tZW0sIHJvd3NbMF0ucHJvY3MubGVuKCkpLCAoImNocm9tZS5leGUiLCAxNTAsIDIpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShyb3dzWzBdLmNwdSwgNTAuMCk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIG5ld19wcm9jZXNzX2NvbnRyaWJ1dGVzX3plcm9fY3B1X2ZpcnN0X3NhbXBsZSgpIHsNCiAgICAgICAgbGV0IHJvd3MgPSBncm91cCgmSGFzaE1hcDo6bmV3KCksICZbcmF3KDksIDEsICJuZXcuZXhlIiwgOV8wMDBfMDAwLCAxKV0sIDEwXzAwMF8wMDAsIDEpOw0KICAgICAgICBhc3NlcnRfZXEhKHJvd3NbMF0uY3B1LCAwLjApOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwcm9jX2lkX2Rpc3Rpbmd1aXNoZXNfcmV1c2VkX3BpZCgpIHsNCiAgICAgICAgbGV0IHByZXYgPSBIYXNoTWFwOjpmcm9tKFsoUHJvY0lkIHsgcGlkOiA3LCBjcmVhdGVfdGltZTogMSB9LCAxXzAwMCldKTsNCiAgICAgICAgbGV0IHJvd3MgPSBncm91cCgmcHJldiwgJltyYXcoNywgMiwgImEuZXhlIiwgOV8wMDBfMDAwLCAxKV0sIDEwXzAwMF8wMDAsIDEpOw0KICAgICAgICBhc3NlcnRfZXEhKHJvd3NbMF0uY3B1LCAwLjAsICJhIG5ldyBwcm9jZXNzIHdpdGggYSByZXVzZWQgcGlkIHN0YXJ0cyBmcm9tIHplcm8iKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYV9uYW1lX21hdGNoZXNfYmVzdF9mcm9tX2l0c19zdGFydF90aGVuX2Ffd29yZF90aGVuX2FueXdoZXJlX3RoZW5faW5fb3JkZXIoKSB7DQogICAgICAgIGFzc2VydF9lcSEobWF0Y2hfc2NvcmUoIkRpc2NvcmQiLCAiZGlzIiksIFNvbWUoMCkpOw0KICAgICAgICBhc3NlcnRfZXEhKG1hdGNoX3Njb3JlKCJHb29nbGUgQ2hyb21lIiwgImNociIpLCBTb21lKDEpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShtYXRjaF9zY29yZSgibm90ZXBhZC5leGUiLCAicGFkIiksIFNvbWUoMikpOw0KICAgICAgICBhc3NlcnRfZXEhKG1hdGNoX3Njb3JlKCJWaXN1YWwgU3R1ZGlvIENvZGUiLCAidnNjIiksIFNvbWUoMykpOw0KICAgICAgICBhc3NlcnRfZXEhKG1hdGNoX3Njb3JlKCJTcG90aWZ5IiwgInh5eiIpLCBOb25lKTsNCiAgICAgICAgYXNzZXJ0X2VxIShtYXRjaF9zY29yZSgiU3BvdGlmeSIsICIiKSwgTm9uZSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfc2VhcmNoX2xvb2tzX3Rocm91Z2hfZXZlcnlfYXBwX2Jlc3RfbWF0Y2hfZmlyc3QoKSB7DQogICAgICAgIGxldCBuYW1lZCA9IHxrZXk6ICZzdHIsIGRpc3BsYXk6ICZzdHIsIG1lbTogdTY0fCBBcHBSb3cgeyBkaXNwbGF5OiBkaXNwbGF5LmludG8oKSwgLi5yb3coa2V5LCAwLjAsIG1lbSkgfTsNCiAgICAgICAgbGV0IHJvd3MgPSB2ZWMhW25hbWVkKCJjb2RlLmV4ZSIsICJWaXN1YWwgU3R1ZGlvIENvZGUiLCA5MDApLCBuYW1lZCgiY29kZWMuZXhlIiwgIkNvZGVjIGhvc3QiLCAxMCksIG5hbWVkKCJ4LmV4ZSIsICJPdGhlciIsIDUpXTsNCiAgICAgICAgbGV0IGZvdW5kOiBWZWM8U3RyaW5nPiA9IGZpbmRfcm93cyhyb3dzLCAiY29kZSIsIDUpLmludG9faXRlcigpLm1hcCh8cnwgci5rZXkpLmNvbGxlY3QoKTsNCiAgICAgICAgLy8gQm90aCBzdGFydCB3aXRoIGl0OiB0aGUgYmlnZ2VyIGZpcnN0OyB0aGUgdGhpcmQgZG9lc24ndCBtYXRjaC4NCiAgICAgICAgYXNzZXJ0X2VxIShmb3VuZCwgWyJjb2RlLmV4ZSIsICJjb2RlYy5leGUiXSk7DQogICAgfQ0KDQogICAgZm4gcm93KGtleTogJnN0ciwgY3B1OiBmMzIsIG1lbTogdTY0KSAtPiBBcHBSb3cgew0KICAgICAgICBBcHBSb3cgew0KICAgICAgICAgICAga2V5OiBrZXkuaW50bygpLA0KICAgICAgICAgICAgZGlzcGxheToga2V5LmludG8oKSwNCiAgICAgICAgICAgIGV4ZV9wYXRoOiBOb25lLA0KICAgICAgICAgICAgcHJvY3M6IHZlYyFbXSwNCiAgICAgICAgICAgIGNwdSwNCiAgICAgICAgICAgIG1lbSwNCiAgICAgICAgICAgIHByb3RlY3RlZDogZmFsc2UsDQogICAgICAgICAgICBhZG1pbjogZmFsc2UsDQogICAgICAgIH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdG9wX25fc29ydHNfYnlfbWVtb3J5X3dpdGhfdGllc19ieV9uYW1lKCkgew0KICAgICAgICBsZXQgcm93cyA9IHZlYyFbcm93KCJiIiwgMS4wLCAxMCksIHJvdygiYSIsIDIuMCwgMTApLCByb3coImMiLCAwLjAsIDk5KV07DQogICAgICAgIGxldCB0b3A6IFZlYzxfPiA9IHRvcF9uKHJvd3MsIFNvcnRCeTo6TWVtb3J5LCAyKS5pbnRvX2l0ZXIoKS5tYXAofHJ8IHIua2V5KS5jb2xsZWN0KCk7DQogICAgICAgIGFzc2VydF9lcSEodG9wLCBbImMiLCAiYSJdKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdG9wX25fc29ydHNfYnlfY3B1X3RoZW5fbWVtb3J5KCkgew0KICAgICAgICBsZXQgcm93cyA9IHZlYyFbcm93KCJ4IiwgNS4wLCAxKSwgcm93KCJ5IiwgNS4wLCA5KSwgcm93KCJ6IiwgOS4wLCAwKV07DQogICAgICAgIGxldCB0b3A6IFZlYzxfPiA9IHRvcF9uKHJvd3MsIFNvcnRCeTo6Q3B1LCAzKS5pbnRvX2l0ZXIoKS5tYXAofHJ8IHIua2V5KS5jb2xsZWN0KCk7DQogICAgICAgIGFzc2VydF9lcSEodG9wLCBbInoiLCAieSIsICJ4Il0pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwcm90ZWN0ZWRfaXNfY2FzZV9pbnNlbnNpdGl2ZSgpIHsNCiAgICAgICAgYXNzZXJ0IShpc19wcm90ZWN0ZWQoIkNTUlNTLkVYRSIpKTsNCiAgICAgICAgYXNzZXJ0IShpc19wcm90ZWN0ZWQoIlBpeGVsUGVyY2guZXhlIikpOw0KICAgICAgICBhc3NlcnQhKGlzX3Byb3RlY3RlZCgiTWVtb3J5IENvbXByZXNzaW9uIikpOw0KICAgICAgICBhc3NlcnQhKCFpc19wcm90ZWN0ZWQoImNocm9tZS5leGUiKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGdwdV9wZXJjZW50X3Rha2VzX3RoZV9idXNpZXN0X2VuZ2luZV90eXBlKCkgew0KICAgICAgICBsZXQgaW5zdCA9IFsNCiAgICAgICAgICAgICgicGlkXzFfbHVpZF8weDBfMHgxX3BoeXNfMF9lbmdfMF9lbmd0eXBlXzNEIi50b19zdHJpbmcoKSwgMjAuMCksDQogICAgICAgICAgICAoInBpZF8yX2x1aWRfMHgwXzB4MV9waHlzXzBfZW5nXzBfZW5ndHlwZV8zRCIudG9fc3RyaW5nKCksIDE1LjApLA0KICAgICAgICAgICAgKCJwaWRfM19sdWlkXzB4MF8weDFfcGh5c18wX2VuZ181X2VuZ3R5cGVfVmlkZW9EZWNvZGUiLnRvX3N0cmluZygpLCAzMC4wKSwNCiAgICAgICAgXTsNCiAgICAgICAgYXNzZXJ0X2VxIShncHVfcGVyY2VudCgmaW5zdCksIFNvbWUoMzUuMCkpOw0KICAgICAgICBhc3NlcnRfZXEhKGdwdV9wZXJjZW50KCZbXSksIE5vbmUpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBsdWlkX2J1c3lfcmVhZHNfZW5naW5lX2luc3RhbmNlc19mb3JfdGhhdF9hZGFwdGVyKCkgew0KICAgICAgICBsZXQgaW5zdCA9IFsNCiAgICAgICAgICAgICgicGlkXzFfbHVpZF8weDAwMDAwMDAwXzB4MDAwMEQ1QTFfcGh5c18wX2VuZ18wX2VuZ3R5cGVfM0QiLnRvX3N0cmluZygpLCAwLjApLA0KICAgICAgICAgICAgKCJwaWRfMl9sdWlkXzB4MDAwMDAwMDBfMHgwMDAxMUFCQ19waHlzXzBfZW5nXzBfZW5ndHlwZV8zRCIudG9fc3RyaW5nKCksIDQuMCksDQogICAgICAgIF07DQogICAgICAgIGFzc2VydCEoIWx1aWRfYnVzeSgmaW5zdCwgMHhENUExKSk7DQogICAgICAgIGFzc2VydCEobHVpZF9idXN5KCZpbnN0LCAweDExQUJDKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIG1pc3NpbmdfZW5naW5lX25hbWVzX2RvX25vdF9yZXBvcnRfemVyb191c2FnZSgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShncHVfcGVyY2VudCgmWygiX1RvdGFsIi5pbnRvKCksIDE4LjApLCAoInhfZW5ndHlwZV8iLmludG8oKSwgNS4wKV0pLCBOb25lKTsNCiAgICAgICAgYXNzZXJ0X2VxIShncHVfcGVyY2VudCgmWygieF9lbmd0eXBlXzNEIi5pbnRvKCksIDAuMCldKSwgU29tZSgwLjApKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gb25lX2JhZF9yZWFkaW5nX2RvZXNfbm90X2hpZGVfdGhlX290aGVyX3Byb2Nlc3NlcygpIHsNCiAgICAgICAgbGV0IG5hbWUgPSAieF9lbmd0eXBlXzNEIi50b19zdHJpbmcoKTsNCiAgICAgICAgZm9yIGJhZCBpbiBbLTEwLjAsIGY2NDo6TkFOLCBmNjQ6OklORklOSVRZLCBmNjQ6Ok5FR19JTkZJTklUWV0gew0KICAgICAgICAgICAgYXNzZXJ0X2VxIShncHVfcGVyY2VudCgmWyhuYW1lLmNsb25lKCksIGJhZCldKSwgTm9uZSk7DQogICAgICAgICAgICBhc3NlcnRfZXEhKGdwdV9wZXJjZW50KCZbKG5hbWUuY2xvbmUoKSwgYmFkKSwgKG5hbWUuY2xvbmUoKSwgMjQuMCldKSwgU29tZSgyNC4wKSk7DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdGhlX2hpZ2hfaGFsZl9vZl9hbl9hZGFwdGVyX2lkX2lzX25vdF9pdHNfbG93X2hhbGYoKSB7DQogICAgICAgIGxldCBpbnN0ID0gWygicGlkXzFfbHVpZF8weDAwMDAwMEFCXzB4MDAwMDAwMTJfcGh5c18wX2VuZ18wX2VuZ3R5cGVfM0QiLmludG8oKSwgNS4wKV07DQogICAgICAgIGFzc2VydCEoIWx1aWRfYnVzeSgmaW5zdCwgMHhhYikpOw0KICAgICAgICBhc3NlcnQhKGx1aWRfYnVzeSgmaW5zdCwgMHgxMikpOw0KICAgICAgICBhc3NlcnQhKGx1aWRfYnVzeSgmWygicGlkXzFfbHVpZF8weDBfMFhhYl9waHlzXzBfZW5nXzBfZW5ndHlwZV8zRCIuaW50bygpLCAxLjApXSwgMHhhYikpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBvbmx5X2FfbGl2ZV9lbmdpbmVfY2FuX21hcmtfYW5fYWRhcHRlcl9idXN5KCkgew0KICAgICAgICBsZXQgbmFtZSA9ICJwaWRfMl9sdWlkXzB4MF8weDFfcGh5c18wX2VuZ18wX2VuZ3R5cGVfM0QiOw0KICAgICAgICBmb3IgdmFsdWUgaW4gWzAuMCwgLTEuMCwgZjY0OjpOQU4sIGY2NDo6SU5GSU5JVFldIHsNCiAgICAgICAgICAgIGFzc2VydCEoIWx1aWRfYnVzeSgmWyhuYW1lLmludG8oKSwgdmFsdWUpXSwgMSkpOw0KICAgICAgICB9DQogICAgICAgIGFzc2VydCEoIWx1aWRfYnVzeSgmWygicGlkXzJfbHVpZF8weDBfMHgxX3BoeXNfMCIuaW50bygpLCAxMi4wKV0sIDEpKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdHdvX2dyYXBoaWNzX2NhcmRzX2RvX25vdF9zaGFyZV9hX3RocmVlX2RfY291bnRlcigpIHsNCiAgICAgICAgbGV0IHNhbXBsZXMgPSBbDQogICAgICAgICAgICAoInBpZF8xX2x1aWRfMHgwXzB4MV9waHlzXzBfZW5nXzBfZW5ndHlwZV8zRCIuaW50bygpLCA0MC4wKSwNCiAgICAgICAgICAgICgicGlkXzJfbHVpZF8weDBfMHgyX3BoeXNfMF9lbmdfMF9lbmd0eXBlXzNEIi5pbnRvKCksIDM1LjApLA0KICAgICAgICAgICAgKCJwaWRfM19sdWlkXzB4MF8weDFfcGh5c18wX2VuZ18wX2VuZ3R5cGVfM0QiLmludG8oKSwgMTAuMCksDQogICAgICAgIF07DQogICAgICAgIGFzc2VydF9lcSEoZ3B1X3BlcmNlbnQoJnNhbXBsZXMpLCBTb21lKDUwLjApKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gc2VwYXJhdGVfZW5naW5lc19vZl90aGVfc2FtZV9raW5kX2Nhbl93b3JrX2luX3BhcmFsbGVsKCkgew0KICAgICAgICBsZXQgc2FtcGxlcyA9IFsNCiAgICAgICAgICAgICgicGlkXzFfbHVpZF8weDBfMHgxX3BoeXNfMF9lbmdfMF9lbmd0eXBlX0NvcHkiLmludG8oKSwgMzAuMCksDQogICAgICAgICAgICAoInBpZF8yX2x1aWRfMHgwXzB4MV9waHlzXzBfZW5nXzFfZW5ndHlwZV9Db3B5Ii5pbnRvKCksIDUwLjApLA0KICAgICAgICAgICAgKCJwaWRfM19sdWlkXzB4MF8weDFfcGh5c18xX2VuZ18xX2VuZ3R5cGVfQ29weSIuaW50bygpLCA0MC4wKSwNCiAgICAgICAgXTsNCiAgICAgICAgYXNzZXJ0X2VxIShncHVfcGVyY2VudCgmc2FtcGxlcyksIFNvbWUoNTAuMCkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhX2J1c3lfc2FtcGxlX2Nhbm5vdF9sZWFrX2ludG9fdGhlX25leHRfcmVhZGluZygpIHsNCiAgICAgICAgbGV0IG5hbWUgPSB8cGlkfCBmb3JtYXQhKCJwaWRfe3BpZH1fbHVpZF8weDBfMHgxX3BoeXNfMF9lbmdfMl9lbmd0eXBlXzNEIik7DQogICAgICAgIGFzc2VydF9lcSEoZ3B1X3BlcmNlbnQoJlsobmFtZSgxKSwgNzAuMCksIChuYW1lKDIpLCA0NS4wKV0pLCBTb21lKDEwMC4wKSk7DQogICAgICAgIGFzc2VydF9lcSEoZ3B1X3BlcmNlbnQoJlsobmFtZSgxKSwgMC4wKV0pLCBTb21lKDAuMCkpOw0KICAgICAgICBhc3NlcnRfZXEhKGdwdV9wZXJjZW50KCZbXSksIE5vbmUpOw0KICAgIH0NCn0NCg==
+//! Pure calculations for the task manager.
+
+use std::collections::HashMap;
+
+use crate::config::SortBy;
+
+#[derive(Clone, Copy, PartialEq, Eq, Hash, Debug)]
+pub struct ProcId {
+    pub pid: u32,
+    pub create_time: u64,
+}
+
+#[derive(Clone, Debug)]
+pub struct ProcRaw {
+    pub id: ProcId,
+    pub image: String,
+    pub cpu_100ns: u64,
+    pub private_ws: u64,
+}
+
+#[derive(Clone, Debug)]
+pub struct AppRow {
+    /// Lowercase image name; the grouping key.
+    pub key: String,
+    pub display: String,
+    pub exe_path: Option<String>,
+    pub procs: Vec<ProcId>,
+    /// 0..100, share of the whole machine.
+    pub cpu: f32,
+    pub mem: u64,
+    pub protected: bool,
+    /// At least one process runs elevated (we can't end it without admin).
+    pub admin: bool,
+}
+
+/// Share of the whole machine (0..100) a process used between two samples.
+pub fn cpu_percent(prev: u64, cur: u64, elapsed_100ns: u64, cpus: u32) -> f32 {
+    if cur < prev || elapsed_100ns == 0 || cpus == 0 {
+        return 0.0;
+    }
+    let pct = (cur - prev) as f64 * 100.0 / (elapsed_100ns as f64 * cpus as f64);
+    pct.min(100.0) as f32
+}
+
+/// Groups processes by lowercase image name; CPU from the previous sample's
+/// counters (a process absent from `prev` contributes 0 on its first sample).
+pub fn group(prev: &HashMap<ProcId, u64>, cur: &[ProcRaw], elapsed_100ns: u64, cpus: u32) -> Vec<AppRow> {
+    let mut by_key: HashMap<String, AppRow> = HashMap::new();
+    for p in cur {
+        let key = p.image.to_lowercase();
+        let cpu = prev
+            .get(&p.id)
+            .map_or(0.0, |&before| cpu_percent(before, p.cpu_100ns, elapsed_100ns, cpus));
+        let protected = is_protected(&key) || p.id.pid == 0 || p.id.pid == 4;
+        let row = by_key.entry(key.clone()).or_insert_with(|| AppRow {
+            display: display_fallback(&p.image),
+            key,
+            exe_path: None,
+            procs: Vec::new(),
+            cpu: 0.0,
+            mem: 0,
+            protected: false,
+            admin: false,
+        });
+        row.procs.push(p.id);
+        row.cpu = (row.cpu + cpu).min(100.0);
+        row.mem += p.private_ws;
+        row.protected |= protected;
+    }
+    by_key.into_values().collect()
+}
+
+/// The image name without a trailing `.exe`, used until a FileDescription is known.
+pub fn display_fallback(image: &str) -> String {
+    let lower = image.to_ascii_lowercase();
+    match lower.strip_suffix(".exe") {
+        Some(_) => image[..image.len() - 4].to_string(),
+        None => image.to_string(),
+    }
+}
+
+/// How well `name` matches what was typed: 0 from its start, 1 from the
+/// start of one of its words, 2 anywhere, 3 its letters in order; None: not
+/// at all (#22).
+pub fn match_score(name: &str, typed: &str) -> Option<u8> {
+    let (name, q) = (name.to_lowercase(), typed.trim().to_lowercase());
+    if q.is_empty() {
+        return None;
+    }
+    if name.starts_with(&q) {
+        return Some(0);
+    }
+    if name.split(|c: char| !c.is_alphanumeric()).any(|w| w.starts_with(&q)) {
+        return Some(1);
+    }
+    if name.contains(&q) {
+        return Some(2);
+    }
+    let mut rest = name.chars();
+    q.chars().filter(|c| !c.is_whitespace()).all(|c| rest.any(|n| n == c)).then_some(3)
+}
+
+/// Of every app, the `n` that match what was typed best (by name or
+/// program); equal matches, the bigger first.
+pub fn find_rows(rows: Vec<AppRow>, typed: &str, n: usize) -> Vec<AppRow> {
+    let mut found: Vec<(u8, AppRow)> = rows
+        .into_iter()
+        .filter_map(|r| Some(([match_score(&r.display, typed), match_score(&r.key, typed)].into_iter().flatten().min()?, r)))
+        .collect();
+    found.sort_by(|(a, x), (b, y)| a.cmp(b).then(y.mem.cmp(&x.mem)).then_with(|| x.key.cmp(&y.key)));
+    found.into_iter().map(|(_, r)| r).take(n).collect()
+}
+
+pub fn top_n(mut rows: Vec<AppRow>, sort: SortBy, n: usize) -> Vec<AppRow> {
+    rows.sort_by(|a, b| {
+        let primary = match sort {
+            SortBy::Cpu => b.cpu.total_cmp(&a.cpu),
+            SortBy::Memory => std::cmp::Ordering::Equal,
+        };
+        primary.then(b.mem.cmp(&a.mem)).then_with(|| a.key.cmp(&b.key))
+    });
+    rows.truncate(n);
+    rows
+}
+
+const PROTECTED: [&str; 13] = [
+    "system",
+    "registry",
+    "smss.exe",
+    "csrss.exe",
+    "wininit.exe",
+    "winlogon.exe",
+    "services.exe",
+    "lsass.exe",
+    "memcompression",
+    "memory compression",
+    "dwm.exe",
+    "fontdrvhost.exe",
+    "pixelperch.exe",
+];
+
+pub fn is_protected(image: &str) -> bool {
+    let lower = image.to_lowercase();
+    PROTECTED.contains(&lower.as_str())
+}
+
+/// Engine instance name -> its engine type (`..._engtype_3D` -> `3D`).
+fn engine_type(instance: &str) -> Option<&str> {
+    instance.rsplit_once("_engtype_").map(|(_, t)| t).filter(|t| !t.trim().is_empty())
+}
+
+/// Sum processes sharing an engine, then take the busiest engine.
+/// An idle engine gives zero. No usable counters gives None.
+pub fn gpu_percent(instances: &[(String, f64)]) -> Option<f32> {
+    let mut engines = HashMap::new();
+    for (name, v) in instances {
+        if !v.is_finite() || *v < 0.0 {
+            continue;
+        }
+        if let Some(t) = engine_type(name) {
+            let engine = name.split_once("_phys_").map(|(_, tail)| tail);
+            *engines.entry((adapter(name), engine.unwrap_or(t))).or_insert(0.0) += v;
+        }
+    }
+    let busiest = engines.values().copied().reduce(f64::max)?;
+    Some(busiest.min(100.0) as f32)
+}
+
+/// Whether any engine on the adapter with this LUID low part is doing work.
+pub fn luid_busy(instances: &[(String, f64)], luid_low: u32) -> bool {
+    instances.iter().any(|(name, v)| {
+        v.is_finite() && *v > 0.0 && engine_type(name).is_some()
+            && adapter(name).is_some_and(|(_, low)| low == luid_low)
+    })
+}
+
+fn adapter(name: &str) -> Option<(u32, u32)> {
+    let hex = |s: &str| {
+        let digits = s.strip_prefix("0x").or_else(|| s.strip_prefix("0X"))?;
+        u32::from_str_radix(digits, 16).ok()
+    };
+    let mut fields = name.split_once("_luid_")?.1.split('_');
+    Some((hex(fields.next()?)?, hex(fields.next()?)?))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn raw(pid: u32, ct: u64, image: &str, cpu: u64, mem: u64) -> ProcRaw {
+        ProcRaw { id: ProcId { pid, create_time: ct }, image: image.into(), cpu_100ns: cpu, private_ws: mem }
+    }
+
+    #[test]
+    fn cpu_percent_normalises_by_cpus() {
+        assert_eq!(cpu_percent(0, 10_000_000, 10_000_000, 4), 25.0);
+    }
+
+    #[test]
+    fn cpu_percent_zero_on_counter_reset() {
+        assert_eq!(cpu_percent(500, 100, 10_000_000, 4), 0.0);
+        assert_eq!(cpu_percent(0, 100, 0, 4), 0.0);
+        assert_eq!(cpu_percent(0, 99_000_000, 10_000_000, 1), 100.0);
+    }
+
+    #[test]
+    fn group_sums_chrome_processes() {
+        let prev = HashMap::from([(ProcId { pid: 1, create_time: 1 }, 0), (ProcId { pid: 2, create_time: 1 }, 0)]);
+        let cur = [raw(1, 1, "chrome.exe", 5_000_000, 100), raw(2, 1, "Chrome.exe", 5_000_000, 50)];
+        let rows = group(&prev, &cur, 10_000_000, 2);
+        assert_eq!(rows.len(), 1);
+        assert_eq!((rows[0].key.as_str(), rows[0].mem, rows[0].procs.len()), ("chrome.exe", 150, 2));
+        assert_eq!(rows[0].cpu, 50.0);
+    }
+
+    #[test]
+    fn new_process_contributes_zero_cpu_first_sample() {
+        let rows = group(&HashMap::new(), &[raw(9, 1, "new.exe", 9_000_000, 1)], 10_000_000, 1);
+        assert_eq!(rows[0].cpu, 0.0);
+    }
+
+    #[test]
+    fn proc_id_distinguishes_reused_pid() {
+        let prev = HashMap::from([(ProcId { pid: 7, create_time: 1 }, 1_000)]);
+        let rows = group(&prev, &[raw(7, 2, "a.exe", 9_000_000, 1)], 10_000_000, 1);
+        assert_eq!(rows[0].cpu, 0.0, "a new process with a reused pid starts from zero");
+    }
+
+    #[test]
+    fn a_name_matches_best_from_its_start_then_a_word_then_anywhere_then_in_order() {
+        assert_eq!(match_score("Discord", "dis"), Some(0));
+        assert_eq!(match_score("Google Chrome", "chr"), Some(1));
+        assert_eq!(match_score("notepad.exe", "pad"), Some(2));
+        assert_eq!(match_score("Visual Studio Code", "vsc"), Some(3));
+        assert_eq!(match_score("Spotify", "xyz"), None);
+        assert_eq!(match_score("Spotify", ""), None);
+    }
+
+    #[test]
+    fn a_search_looks_through_every_app_best_match_first() {
+        let named = |key: &str, display: &str, mem: u64| AppRow { display: display.into(), ..row(key, 0.0, mem) };
+        let rows = vec![named("code.exe", "Visual Studio Code", 900), named("codec.exe", "Codec host", 10), named("x.exe", "Other", 5)];
+        let found: Vec<String> = find_rows(rows, "code", 5).into_iter().map(|r| r.key).collect();
+        // Both start with it: the bigger first; the third doesn't match.
+        assert_eq!(found, ["code.exe", "codec.exe"]);
+    }
+
+    fn row(key: &str, cpu: f32, mem: u64) -> AppRow {
+        AppRow {
+            key: key.into(),
+            display: key.into(),
+            exe_path: None,
+            procs: vec![],
+            cpu,
+            mem,
+            protected: false,
+            admin: false,
+        }
+    }
+
+    #[test]
+    fn top_n_sorts_by_memory_with_ties_by_name() {
+        let rows = vec![row("b", 1.0, 10), row("a", 2.0, 10), row("c", 0.0, 99)];
+        let top: Vec<_> = top_n(rows, SortBy::Memory, 2).into_iter().map(|r| r.key).collect();
+        assert_eq!(top, ["c", "a"]);
+    }
+
+    #[test]
+    fn top_n_sorts_by_cpu_then_memory() {
+        let rows = vec![row("x", 5.0, 1), row("y", 5.0, 9), row("z", 9.0, 0)];
+        let top: Vec<_> = top_n(rows, SortBy::Cpu, 3).into_iter().map(|r| r.key).collect();
+        assert_eq!(top, ["z", "y", "x"]);
+    }
+
+    #[test]
+    fn protected_is_case_insensitive() {
+        assert!(is_protected("CSRSS.EXE"));
+        assert!(is_protected("PixelPerch.exe"));
+        assert!(is_protected("Memory Compression"));
+        assert!(!is_protected("chrome.exe"));
+    }
+
+    #[test]
+    fn gpu_percent_takes_the_busiest_engine_type() {
+        let inst = [
+            ("pid_1_luid_0x0_0x1_phys_0_eng_0_engtype_3D".to_string(), 20.0),
+            ("pid_2_luid_0x0_0x1_phys_0_eng_0_engtype_3D".to_string(), 15.0),
+            ("pid_3_luid_0x0_0x1_phys_0_eng_5_engtype_VideoDecode".to_string(), 30.0),
+        ];
+        assert_eq!(gpu_percent(&inst), Some(35.0));
+        assert_eq!(gpu_percent(&[]), None);
+    }
+
+    #[test]
+    fn luid_busy_reads_engine_instances_for_that_adapter() {
+        let inst = [
+            ("pid_1_luid_0x00000000_0x0000D5A1_phys_0_eng_0_engtype_3D".to_string(), 0.0),
+            ("pid_2_luid_0x00000000_0x00011ABC_phys_0_eng_0_engtype_3D".to_string(), 4.0),
+        ];
+        assert!(!luid_busy(&inst, 0xD5A1));
+        assert!(luid_busy(&inst, 0x11ABC));
+    }
+
+    #[test]
+    fn missing_engine_names_do_not_report_zero_usage() {
+        assert_eq!(gpu_percent(&[("_Total".into(), 18.0), ("x_engtype_".into(), 5.0)]), None);
+        assert_eq!(gpu_percent(&[("x_engtype_3D".into(), 0.0)]), Some(0.0));
+    }
+
+    #[test]
+    fn one_bad_reading_does_not_hide_the_other_processes() {
+        let name = "x_engtype_3D".to_string();
+        for bad in [-10.0, f64::NAN, f64::INFINITY, f64::NEG_INFINITY] {
+            assert_eq!(gpu_percent(&[(name.clone(), bad)]), None);
+            assert_eq!(gpu_percent(&[(name.clone(), bad), (name.clone(), 24.0)]), Some(24.0));
+        }
+    }
+
+    #[test]
+    fn the_high_half_of_an_adapter_id_is_not_its_low_half() {
+        let inst = [("pid_1_luid_0x000000AB_0x00000012_phys_0_eng_0_engtype_3D".into(), 5.0)];
+        assert!(!luid_busy(&inst, 0xab));
+        assert!(luid_busy(&inst, 0x12));
+        assert!(luid_busy(&[("pid_1_luid_0x0_0Xab_phys_0_eng_0_engtype_3D".into(), 1.0)], 0xab));
+    }
+
+    #[test]
+    fn only_a_live_engine_can_mark_an_adapter_busy() {
+        let name = "pid_2_luid_0x0_0x1_phys_0_eng_0_engtype_3D";
+        for value in [0.0, -1.0, f64::NAN, f64::INFINITY] {
+            assert!(!luid_busy(&[(name.into(), value)], 1));
+        }
+        assert!(!luid_busy(&[("pid_2_luid_0x0_0x1_phys_0".into(), 12.0)], 1));
+    }
+
+    #[test]
+    fn two_graphics_cards_do_not_share_a_three_d_counter() {
+        let samples = [
+            ("pid_1_luid_0x0_0x1_phys_0_eng_0_engtype_3D".into(), 40.0),
+            ("pid_2_luid_0x0_0x2_phys_0_eng_0_engtype_3D".into(), 35.0),
+            ("pid_3_luid_0x0_0x1_phys_0_eng_0_engtype_3D".into(), 10.0),
+        ];
+        assert_eq!(gpu_percent(&samples), Some(50.0));
+    }
+
+    #[test]
+    fn separate_engines_of_the_same_kind_can_work_in_parallel() {
+        let samples = [
+            ("pid_1_luid_0x0_0x1_phys_0_eng_0_engtype_Copy".into(), 30.0),
+            ("pid_2_luid_0x0_0x1_phys_0_eng_1_engtype_Copy".into(), 50.0),
+            ("pid_3_luid_0x0_0x1_phys_1_eng_1_engtype_Copy".into(), 40.0),
+        ];
+        assert_eq!(gpu_percent(&samples), Some(50.0));
+    }
+
+    #[test]
+    fn a_busy_sample_cannot_leak_into_the_next_reading() {
+        let name = |pid| format!("pid_{pid}_luid_0x0_0x1_phys_0_eng_2_engtype_3D");
+        assert_eq!(gpu_percent(&[(name(1), 70.0), (name(2), 45.0)]), Some(100.0));
+        assert_eq!(gpu_percent(&[(name(1), 0.0)]), Some(0.0));
+        assert_eq!(gpu_percent(&[]), None);
+    }
+}

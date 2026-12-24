@@ -1,1 +1,54 @@
-Ly8hIFRoZSBOb3RlcyB0YWI6IHNob3J0IG5vdGVzLCBrZXB0IGluIGBkYXRhXG5vdGVzLmpzb25gIGJ5IHRoZW1zZWx2ZXMuCgpwdWIgbW9kIHBhbmVsOwoKdXNlIHNlcmRlOjp7RGVzZXJpYWxpemUsIFNlcmlhbGl6ZX07CgovLy8gVGhlIG1vc3Qgbm90ZXMgdGhlcmUgYXJlLgpwdWIgY29uc3QgTU9TVDogdXNpemUgPSAxMDA7CgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldCnB1YiBzdHJ1Y3QgTm90ZSB7CiAgICBwdWIgdGV4dDogU3RyaW5nLAogICAgLy8vIFdoZW4gaXQgd2FzIGxhc3Qgd3JpdHRlbiBpbiAobXMgc2luY2UgMTk3MCkuCiAgICBwdWIgYXRfbXM6IGk2NCwKfQoKaW1wbCBOb3RlIHsKICAgIHB1YiBmbiBpc19ibGFuaygmc2VsZikgLT4gYm9vbCB7CiAgICAgICAgc2VsZi50ZXh0LnRyaW0oKS5pc19lbXB0eSgpCiAgICB9CgogICAgLy8vIEl0cyBmaXJzdCBsaW5lIHdpdGggc29tZXRoaW5nIGluIGl0LgogICAgcHViIGZuIHRpdGxlKCZzZWxmKSAtPiAmc3RyIHsKICAgICAgICBzZWxmLnRleHQubGluZXMoKS5tYXAoc3RyOjp0cmltKS5maW5kKHxsfCAhbC5pc19lbXB0eSgpKS51bndyYXBfb3IoY3JhdGU6OmkxOG46OnRyKCJOZXcgbm90ZSIpKQogICAgfQp9CgovLy8gV2l0aG91dCB0aGUgYmxhbmsgb25lcywgdGhlIGxhc3Qgd3JpdHRlbiBpbiBmaXJzdC4KcHViIGZuIHRpZGllZChub3RlczogJltOb3RlXSkgLT4gVmVjPE5vdGU+IHsKICAgIGxldCBtdXQgb3V0OiBWZWM8Tm90ZT4gPSBub3Rlcy5pdGVyKCkuZmlsdGVyKHxufCAhbi5pc19ibGFuaygpKS5jbG9uZWQoKS5jb2xsZWN0KCk7CiAgICBvdXQuc29ydF9ieV9rZXkofG58IHN0ZDo6Y21wOjpSZXZlcnNlKG4uYXRfbXMpKTsKICAgIG91dAp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICBmbiBub3RlKHRleHQ6ICZzdHIsIGF0X21zOiBpNjQpIC0+IE5vdGUgewogICAgICAgIE5vdGUgeyB0ZXh0OiB0ZXh0LmludG8oKSwgYXRfbXMgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfbm90ZV9pc19jYWxsZWRfYnlfaXRzX2ZpcnN0X3dvcmRzKCkgewogICAgICAgIGFzc2VydF9lcSEobm90ZSgiXG4gIFNob3BwaW5nIFxubWlsayIsIDApLnRpdGxlKCksICJTaG9wcGluZyIpOwogICAgICAgIGFzc2VydF9lcSEobm90ZSgiIFxuIiwgMCkudGl0bGUoKSwgIk5ldyBub3RlIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2xhc3Rfd3JpdHRlbl9jb21lc19maXJzdF9hbmRfYmxhbmtfb25lc19nbygpIHsKICAgICAgICBsZXQgbiA9IHRpZGllZCgmW25vdGUoIm9sZCIsIDEpLCBub3RlKCIgICIsIDkpLCBub3RlKCJuZXciLCA1KV0pOwogICAgICAgIGFzc2VydF9lcSEobiwgW25vdGUoIm5ldyIsIDUpLCBub3RlKCJvbGQiLCAxKV0pOwogICAgfQp9Cg==
+//! The Notes tab: short notes, kept in `data\notes.json` by themselves.
+
+pub mod panel;
+
+use serde::{Deserialize, Serialize};
+
+/// The most notes there are.
+pub const MOST: usize = 100;
+
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+pub struct Note {
+    pub text: String,
+    /// When it was last written in (ms since 1970).
+    pub at_ms: i64,
+}
+
+impl Note {
+    pub fn is_blank(&self) -> bool {
+        self.text.trim().is_empty()
+    }
+
+    /// Its first line with something in it.
+    pub fn title(&self) -> &str {
+        self.text.lines().map(str::trim).find(|l| !l.is_empty()).unwrap_or(crate::i18n::tr("New note"))
+    }
+}
+
+/// Without the blank ones, the last written in first.
+pub fn tidied(notes: &[Note]) -> Vec<Note> {
+    let mut out: Vec<Note> = notes.iter().filter(|n| !n.is_blank()).cloned().collect();
+    out.sort_by_key(|n| std::cmp::Reverse(n.at_ms));
+    out
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn note(text: &str, at_ms: i64) -> Note {
+        Note { text: text.into(), at_ms }
+    }
+
+    #[test]
+    fn a_note_is_called_by_its_first_words() {
+        assert_eq!(note("\n  Shopping \nmilk", 0).title(), "Shopping");
+        assert_eq!(note(" \n", 0).title(), "New note");
+    }
+
+    #[test]
+    fn the_last_written_comes_first_and_blank_ones_go() {
+        let n = tidied(&[note("old", 1), note("  ", 9), note("new", 5)]);
+        assert_eq!(n, [note("new", 5), note("old", 1)]);
+    }
+}

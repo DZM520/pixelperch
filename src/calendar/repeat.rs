@@ -1,1 +1,319 @@
-Ly8hIFRoZSBkYXlzIGEgcmVwZWF0aW5nIGV2ZW50IGZhbGxzIG9uOiBSUlVMRSBvZiBSRkMgNTU0NSwgZm9yIGV2ZW50cyB0aGF0Ci8vISByZXBlYXQgZGFpbHkgb3IgbGVzcyBvZnRlbi4KCnVzZSBjaHJvbm86OntEYXRlbGlrZSwgRHVyYXRpb24sIE5haXZlRGF0ZSwgTmFpdmVEYXRlVGltZSwgV2Vla2RheX07CgojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSldCmVudW0gRXZlcnkgewogICAgRGF5LAogICAgV2VlaywKICAgIE1vbnRoLAogICAgWWVhciwKfQoKLy8vIFRoZSBsYXN0IHRpbWUgaXQgbWF5IGJlLCB0b2xkIGluIFVUQyBvciBhcyB0aGUgZXZlbnQncyBvd24gY2xvY2sgc2hvd3MuCiNbZGVyaXZlKENsb25lLCBDb3B5LCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIGVudW0gVW50aWwgewogICAgVXRjKE5haXZlRGF0ZVRpbWUpLAogICAgQ2xvY2soTmFpdmVEYXRlVGltZSksCn0KCiNbZGVyaXZlKERlYnVnKV0KcHViIHN0cnVjdCBSdWxlIHsKICAgIGV2ZXJ5OiBFdmVyeSwKICAgIGludGVydmFsOiBpNjQsCiAgICBjb3VudDogT3B0aW9uPHUzMj4sCiAgICBwdWIgdW50aWw6IE9wdGlvbjxVbnRpbD4sCiAgICB3ZWVrX3N0YXJ0OiBXZWVrZGF5LAogICAgLy8vIFdlZWtkYXlzOyB3aXRoIGEgbnVtYmVyLCB0aGUgZmlyc3QsIHNlY29uZCBvciBsYXN0IG9mIHRoZW0uCiAgICBkYXlzOiBWZWM8KGkzMiwgV2Vla2RheSk+LAogICAgbW9udGhfZGF5czogVmVjPGkzMj4sCiAgICB5ZWFyX2RheXM6IFZlYzxpMzI+LAogICAgbW9udGhzOiBWZWM8dTMyPiwKICAgIHBsYWNlczogVmVjPGkzMj4sCn0KCmZuIHdlZWtkYXkoczogJnN0cikgLT4gT3B0aW9uPFdlZWtkYXk+IHsKICAgIFNvbWUobWF0Y2ggcyB7CiAgICAgICAgIk1PIiA9PiBXZWVrZGF5OjpNb24sCiAgICAgICAgIlRVIiA9PiBXZWVrZGF5OjpUdWUsCiAgICAgICAgIldFIiA9PiBXZWVrZGF5OjpXZWQsCiAgICAgICAgIlRIIiA9PiBXZWVrZGF5OjpUaHUsCiAgICAgICAgIkZSIiA9PiBXZWVrZGF5OjpGcmksCiAgICAgICAgIlNBIiA9PiBXZWVrZGF5OjpTYXQsCiAgICAgICAgIlNVIiA9PiBXZWVrZGF5OjpTdW4sCiAgICAgICAgXyA9PiByZXR1cm4gTm9uZSwKICAgIH0pCn0KCi8vLyBXaG9sZSBudW1iZXJzIGZyb20gMSAob3IgLTEpIHRvIGBtb3N0YCwgYnkgY29tbWFzLgpmbiBudW1iZXJzKHY6ICZzdHIsIG1vc3Q6IGkzMikgLT4gT3B0aW9uPFZlYzxpMzI+PiB7CiAgICB2LnNwbGl0KCcsJykubWFwKHxufCBuLnRyaW0oKS5wYXJzZSgpLm9rKCkuZmlsdGVyKHxuOiAmaTMyfCAqbiAhPSAwICYmIG4uYWJzKCkgPD0gbW9zdCkpLmNvbGxlY3QoKQp9CgpmbiB1bnRpbCh2OiAmc3RyKSAtPiBPcHRpb248VW50aWw+IHsKICAgIGxldCAodiwgdXRjKSA9IHYuc3RyaXBfc3VmZml4KCdaJykubWFwX29yKCh2LCBmYWxzZSksIHx2fCAodiwgdHJ1ZSkpOwogICAgaWYgbGV0IE9rKGRheSkgPSBOYWl2ZURhdGU6OnBhcnNlX2Zyb21fc3RyKHYsICIlWSVtJWQiKSB7CiAgICAgICAgcmV0dXJuIFNvbWUoVW50aWw6OkNsb2NrKGRheS5hbmRfaG1zX29wdCgyMywgNTksIDU5KT8pKTsKICAgIH0KICAgIGxldCBhdCA9IE5haXZlRGF0ZVRpbWU6OnBhcnNlX2Zyb21fc3RyKHYsICIlWSVtJWRUJUglTSVTIikub2soKT87CiAgICBTb21lKGlmIHV0YyB7IFVudGlsOjpVdGMoYXQpIH0gZWxzZSB7IFVudGlsOjpDbG9jayhhdCkgfSkKfQoKaW1wbCBSdWxlIHsKICAgIC8vLyBgTm9uZWAgZm9yIGEgcnVsZSB0aGF0IGlzIHdyb25nLCBvciB0aGF0IHRoaXMgY2FuJ3QgZm9sbG93OiBtb3JlIG9mdGVuCiAgICAvLy8gdGhhbiBkYWlseSwgb3IgYnkgdGhlIHdlZWsncyBudW1iZXIgb3IgdGhlIGhvdXIuCiAgICBwdWIgZm4gb2YodGV4dDogJnN0cikgLT4gT3B0aW9uPFJ1bGU+IHsKICAgICAgICBsZXQgdGV4dCA9IHRleHQudHJpbSgpLnRvX2FzY2lpX3VwcGVyY2FzZSgpOwogICAgICAgIGxldCBwYXJ0cyA9IHRleHQuc3BsaXQoJzsnKS5maWx0ZXIofHB8ICFwLmlzX2VtcHR5KCkpLm1hcCh8cHwgcC5zcGxpdF9vbmNlKCc9JykpLmNvbGxlY3Q6OjxPcHRpb248VmVjPF8+Pj4oKT87CiAgICAgICAgbGV0IGV2ZXJ5ID0gbWF0Y2ggcGFydHMuaXRlcigpLmZpbmQofChrLCBfKXwgKmsgPT0gIkZSRVEiKT8uMSB7CiAgICAgICAgICAgICJEQUlMWSIgPT4gRXZlcnk6OkRheSwKICAgICAgICAgICAgIldFRUtMWSIgPT4gRXZlcnk6OldlZWssCiAgICAgICAgICAgICJNT05USExZIiA9PiBFdmVyeTo6TW9udGgsCiAgICAgICAgICAgICJZRUFSTFkiID0+IEV2ZXJ5OjpZZWFyLAogICAgICAgICAgICBfID0+IHJldHVybiBOb25lLAogICAgICAgIH07CiAgICAgICAgbGV0IG11dCByID0KICAgICAgICAgICAgUnVsZSB7IGV2ZXJ5LCBpbnRlcnZhbDogMSwgY291bnQ6IE5vbmUsIHVudGlsOiBOb25lLCB3ZWVrX3N0YXJ0OiBXZWVrZGF5OjpNb24sIGRheXM6IHZlYyFbXSwgbW9udGhfZGF5czogdmVjIVtdLCB5ZWFyX2RheXM6IHZlYyFbXSwgbW9udGhzOiB2ZWMhW10sIHBsYWNlczogdmVjIVtdIH07CiAgICAgICAgZm9yIChrLCB2KSBpbiBwYXJ0cyB7CiAgICAgICAgICAgIG1hdGNoIGsgewogICAgICAgICAgICAgICAgIkZSRVEiID0+IHt9CiAgICAgICAgICAgICAgICAiSU5URVJWQUwiID0+IHIuaW50ZXJ2YWwgPSB2LnBhcnNlOjo8dTE2PigpLm9rKCkuZmlsdGVyKHxufCAqbiA+IDApPy5pbnRvKCksCiAgICAgICAgICAgICAgICAiQ09VTlQiID0+IHIuY291bnQgPSBTb21lKHYucGFyc2UoKS5vaygpPyksCiAgICAgICAgICAgICAgICAiVU5USUwiID0+IHIudW50aWwgPSBTb21lKHVudGlsKHYpPyksCiAgICAgICAgICAgICAgICAiV0tTVCIgPT4gci53ZWVrX3N0YXJ0ID0gd2Vla2RheSh2KT8sCiAgICAgICAgICAgICAgICAiQllEQVkiID0+IHsKICAgICAgICAgICAgICAgICAgICByLmRheXMgPSB2CiAgICAgICAgICAgICAgICAgICAgICAgIC5zcGxpdCgnLCcpCiAgICAgICAgICAgICAgICAgICAgICAgIC5tYXAofGR8IHsKICAgICAgICAgICAgICAgICAgICAgICAgICAgIGxldCBkID0gZC50cmltKCk7CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBsZXQgKG4sIG5hbWUpID0gZC5zcGxpdF9hdF9jaGVja2VkKGQubGVuKCkuY2hlY2tlZF9zdWIoMik/KT87CiAgICAgICAgICAgICAgICAgICAgICAgICAgICBTb21lKChpZiBuLmlzX2VtcHR5KCkgeyAwIH0gZWxzZSB7IG4ucGFyc2UoKS5vaygpLmZpbHRlcih8bjogJmkzMnwgKm4gIT0gMCAmJiBuLmFicygpIDw9IDUzKT8gfSwgd2Vla2RheShuYW1lKT8pKQogICAgICAgICAgICAgICAgICAgICAgICB9KQogICAgICAgICAgICAgICAgICAgICAgICAuY29sbGVjdDo6PE9wdGlvbjxfPj4oKT87CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICAiQllNT05USERBWSIgPT4gci5tb250aF9kYXlzID0gbnVtYmVycyh2LCAzMSk/LAogICAgICAgICAgICAgICAgIkJZWUVBUkRBWSIgPT4gci55ZWFyX2RheXMgPSBudW1iZXJzKHYsIDM2Nik/LAogICAgICAgICAgICAgICAgIkJZTU9OVEgiID0+IHIubW9udGhzID0gbnVtYmVycyh2LCAxMik/LmludG9faXRlcigpLm1hcCh8bXwgdTMyOjp0cnlfZnJvbShtKS5vaygpKS5jb2xsZWN0Ojo8T3B0aW9uPF8+PigpPywKICAgICAgICAgICAgICAgICJCWVNFVFBPUyIgPT4gci5wbGFjZXMgPSBudW1iZXJzKHYsIDM2Nik/LAogICAgICAgICAgICAgICAgayBpZiBrLnN0YXJ0c193aXRoKCJCWSIpID0+IHJldHVybiBOb25lLAogICAgICAgICAgICAgICAgXyA9PiB7fQogICAgICAgICAgICB9CiAgICAgICAgfQogICAgICAgIFNvbWUocikKICAgIH0KCiAgICAvLy8gV2hhdCBpc24ndCBzYWlkIGdvZXMgYnkgdGhlIGZpcnN0IHRpbWUuCiAgICBmbiBmaWxsZWQobXV0IHNlbGYsIGZpcnN0OiBOYWl2ZURhdGUpIC0+IFJ1bGUgewogICAgICAgIGlmIHNlbGYuZGF5cy5pc19lbXB0eSgpICYmIHNlbGYubW9udGhfZGF5cy5pc19lbXB0eSgpICYmIHNlbGYueWVhcl9kYXlzLmlzX2VtcHR5KCkgewogICAgICAgICAgICBtYXRjaCBzZWxmLmV2ZXJ5IHsKICAgICAgICAgICAgICAgIEV2ZXJ5OjpZZWFyID0+IHsKICAgICAgICAgICAgICAgICAgICBpZiBzZWxmLm1vbnRocy5pc19lbXB0eSgpIHsKICAgICAgICAgICAgICAgICAgICAgICAgc2VsZi5tb250aHMgPSB2ZWMhW2ZpcnN0Lm1vbnRoKCldOwogICAgICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgICAgICBzZWxmLm1vbnRoX2RheXMgPSB2ZWMhW2ZpcnN0LmRheSgpIGFzIGkzMl07CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBFdmVyeTo6TW9udGggPT4gc2VsZi5tb250aF9kYXlzID0gdmVjIVtmaXJzdC5kYXkoKSBhcyBpMzJdLAogICAgICAgICAgICAgICAgRXZlcnk6OldlZWsgPT4gc2VsZi5kYXlzID0gdmVjIVsoMCwgZmlyc3Qud2Vla2RheSgpKV0sCiAgICAgICAgICAgICAgICBFdmVyeTo6RGF5ID0+IHt9CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgc2VsZgogICAgfQoKICAgIC8vLyBUaGUgYGtgdGggZGF5LCB3ZWVrLCBtb250aCBvciB5ZWFyIGZyb20gdGhlIG9uZSBgZmlyc3RgIGlzIGluOiBpdHMKICAgIC8vLyBmaXJzdCBkYXksIGFuZCB0aGUgZGF5IGFmdGVyIGl0LgogICAgZm4gcGVyaW9kKCZzZWxmLCBmaXJzdDogTmFpdmVEYXRlLCBrOiBpNjQpIC0+IE9wdGlvbjwoTmFpdmVEYXRlLCBOYWl2ZURhdGUpPiB7CiAgICAgICAgbGV0IGsgPSBrLmNoZWNrZWRfbXVsKHNlbGYuaW50ZXJ2YWwpPzsKICAgICAgICBsZXQgbW9udGggPSB8bjogaTY0fCBOYWl2ZURhdGU6OmZyb21feW1kX29wdChpMzI6OnRyeV9mcm9tKG4uZGl2X2V1Y2xpZCgxMikpLm9rKCk/LCBuLnJlbV9ldWNsaWQoMTIpIGFzIHUzMiArIDEsIDEpOwogICAgICAgIG1hdGNoIHNlbGYuZXZlcnkgewogICAgICAgICAgICBFdmVyeTo6RGF5ID0+IHsKICAgICAgICAgICAgICAgIGxldCBkYXkgPSBmaXJzdC5jaGVja2VkX2FkZF9zaWduZWQoRHVyYXRpb246OnRyeV9kYXlzKGspPyk/OwogICAgICAgICAgICAgICAgU29tZSgoZGF5LCBkYXkuc3VjY19vcHQoKT8pKQogICAgICAgICAgICB9CiAgICAgICAgICAgIEV2ZXJ5OjpXZWVrID0+IHsKICAgICAgICAgICAgICAgIGxldCBzdGFydCA9IGZpcnN0LndlZWsoc2VsZi53ZWVrX3N0YXJ0KS5jaGVja2VkX2ZpcnN0X2RheSgpPy5jaGVja2VkX2FkZF9zaWduZWQoRHVyYXRpb246OnRyeV9kYXlzKGsuY2hlY2tlZF9tdWwoNyk/KT8pPzsKICAgICAgICAgICAgICAgIFNvbWUoKHN0YXJ0LCBzdGFydC5jaGVja2VkX2FkZF9zaWduZWQoRHVyYXRpb246OmRheXMoNykpPykpCiAgICAgICAgICAgIH0KICAgICAgICAgICAgRXZlcnk6Ok1vbnRoID0+IHsKICAgICAgICAgICAgICAgIGxldCBuID0gaTY0Ojpmcm9tKGZpcnN0LnllYXIoKSkgKiAxMiArIGk2NDo6ZnJvbShmaXJzdC5tb250aDAoKSkgKyBrOwogICAgICAgICAgICAgICAgU29tZSgobW9udGgobik/LCBtb250aChuICsgMSk/KSkKICAgICAgICAgICAgfQogICAgICAgICAgICBFdmVyeTo6WWVhciA9PiB7CiAgICAgICAgICAgICAgICBsZXQgeSA9IGkzMjo6dHJ5X2Zyb20oaTY0Ojpmcm9tKGZpcnN0LnllYXIoKSkgKyBrKS5vaygpPzsKICAgICAgICAgICAgICAgIFNvbWUoKE5haXZlRGF0ZTo6ZnJvbV95bWRfb3B0KHksIDEsIDEpPywgTmFpdmVEYXRlOjpmcm9tX3ltZF9vcHQoeS5jaGVja2VkX2FkZCgxKT8sIDEsIDEpPykpCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgLy8vIFdoZXRoZXIgdGhlIHJ1bGUncyBgQlnigKZgIHBhcnRzIHRha2UgYGRheWAuCiAgICBmbiB0YWtlcygmc2VsZiwgZGF5OiBOYWl2ZURhdGUpIC0+IGJvb2wgewogICAgICAgIGxldCBvZl9tb250aCA9IG1vbnRoX2xlbmd0aChkYXkpOwogICAgICAgIGxldCBvZl95ZWFyID0gaWYgZGF5LmxlYXBfeWVhcigpIHsgMzY2IH0gZWxzZSB7IDM2NSB9OwogICAgICAgIGxldCBpcyA9IHxsaXN0OiAmW2kzMl0sIG46IGkzMiwgbGVuZ3RoOiBpMzJ8IGxpc3QuaXNfZW1wdHkoKSB8fCBsaXN0LmNvbnRhaW5zKCZuKSB8fCBsaXN0LmNvbnRhaW5zKCYobiAtIGxlbmd0aCAtIDEpKTsKICAgICAgICAoc2VsZi5tb250aHMuaXNfZW1wdHkoKSB8fCBzZWxmLm1vbnRocy5jb250YWlucygmZGF5Lm1vbnRoKCkpKQogICAgICAgICAgICAmJiBpcygmc2VsZi5tb250aF9kYXlzLCBkYXkuZGF5KCkgYXMgaTMyLCBvZl9tb250aCkKICAgICAgICAgICAgJiYgaXMoJnNlbGYueWVhcl9kYXlzLCBkYXkub3JkaW5hbCgpIGFzIGkzMiwgb2ZfeWVhcikKICAgICAgICAgICAgJiYgKHNlbGYuZGF5cy5pc19lbXB0eSgpIHx8IHNlbGYuZGF5cy5pdGVyKCkuYW55KHwobiwgdyl8ICp3ID09IGRheS53ZWVrZGF5KCkgJiYgc2VsZi5pc19udGgoKm4sIGRheSwgb2ZfbW9udGgsIG9mX3llYXIpKSkKICAgIH0KCiAgICAvLy8gV2hldGhlciBgZGF5YCBpcyB0aGUgYG5gdGggb2YgaXRzIHdlZWtkYXkgaW4gdGhlIG1vbnRoLCBvciBpbiB0aGUgeWVhcgogICAgLy8vIGZvciBhIHllYXJseSBydWxlIHRoYXQgbmFtZXMgbm8gbW9udGguCiAgICBmbiBpc19udGgoJnNlbGYsIG46IGkzMiwgZGF5OiBOYWl2ZURhdGUsIG9mX21vbnRoOiBpMzIsIG9mX3llYXI6IGkzMikgLT4gYm9vbCB7CiAgICAgICAgaWYgbiA9PSAwIHx8IG1hdGNoZXMhKHNlbGYuZXZlcnksIEV2ZXJ5OjpEYXkgfCBFdmVyeTo6V2VlaykgewogICAgICAgICAgICByZXR1cm4gdHJ1ZTsKICAgICAgICB9CiAgICAgICAgbGV0IChhdCwgbGVuZ3RoKSA9IGlmIHNlbGYuZXZlcnkgPT0gRXZlcnk6OlllYXIgJiYgc2VsZi5tb250aHMuaXNfZW1wdHkoKSB7IChkYXkub3JkaW5hbDAoKSBhcyBpMzIsIG9mX3llYXIpIH0gZWxzZSB7IChkYXkuZGF5MCgpIGFzIGkzMiwgb2ZfbW9udGgpIH07CiAgICAgICAgaWYgbiA+IDAgeyBhdCAvIDcgKyAxID09IG4gfSBlbHNlIHsgKGxlbmd0aCAtIDEgLSBhdCkgLyA3ICsgMSA9PSAtbiB9CiAgICB9CgogICAgLy8vIFRoZSB0aW1lcyBmcm9tIGBmcm9tYCB0byBgdG9gIHRoZSBydWxlIGdpdmVzIHRvIGFuIGV2ZW50IGZpcnN0IG9uCiAgICAvLy8gYGZpcnN0YCwgYXQgbW9zdCBgbW9zdGAuIGB1dGNgIHRlbGxzIG9uZSBvZiB0aGVtIGluIFVUQy4KICAgIHB1YiBmbiB0aW1lcyhzZWxmLCBmaXJzdDogTmFpdmVEYXRlVGltZSwgZnJvbTogTmFpdmVEYXRlVGltZSwgdG86IE5haXZlRGF0ZVRpbWUsIG1vc3Q6IHVzaXplLCB1dGM6ICZkeW4gRm4oTmFpdmVEYXRlVGltZSkgLT4gT3B0aW9uPE5haXZlRGF0ZVRpbWU+KSAtPiBWZWM8TmFpdmVEYXRlVGltZT4gewogICAgICAgIGxldCByID0gc2VsZi5maWxsZWQoZmlyc3QuZGF0ZSgpKTsKICAgICAgICBsZXQgbXV0IGxlZnQgPSByLmNvdW50OwogICAgICAgIGxldCBtdXQgb3V0ID0gVmVjOjpuZXcoKTsKICAgICAgICAvLyBDb3VudGVkIG9uZXMgbXVzdCBiZSBjb3VudGVkIGZyb20gdGhlIGZpcnN0OyBvdGhlcnMgY2FuIHN0YXJ0IG5lYXIuCiAgICAgICAgbGV0IGxlbmd0aCA9IG1hdGNoIHIuZXZlcnkgewogICAgICAgICAgICBFdmVyeTo6RGF5ID0+IDEsCiAgICAgICAgICAgIEV2ZXJ5OjpXZWVrID0+IDcsCiAgICAgICAgICAgIEV2ZXJ5OjpNb250aCA9PiAzMSwKICAgICAgICAgICAgRXZlcnk6OlllYXIgPT4gMzY2LAogICAgICAgIH07CiAgICAgICAgbGV0IHNraXBwZWQgPSBpZiBsZWZ0LmlzX3NvbWUoKSB7IDAgfSBlbHNlIHsgKChmcm9tIC0gZmlyc3QpLm51bV9kYXlzKCkgLyAobGVuZ3RoICogci5pbnRlcnZhbCkgLSAxKS5tYXgoMCkgfTsKICAgICAgICBmb3IgayBpbiBza2lwcGVkLi4gewogICAgICAgICAgICBsZXQgU29tZSgoc3RhcnQsIGVuZCkpID0gci5wZXJpb2QoZmlyc3QuZGF0ZSgpLCBrKSBlbHNlIHsgYnJlYWsgfTsKICAgICAgICAgICAgaWYgc3RhcnQgPiB0by5kYXRlKCkgewogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgLy8gVGhlIGZpcnN0IHdlZWsgYmVnaW5zIHdpdGggdGhlIGV2ZW50OiBCWVNFVFBPUyBjb3VudHMgZnJvbSB0aGVyZS4KICAgICAgICAgICAgbGV0IHN0YXJ0ID0gaWYgci5ldmVyeSA9PSBFdmVyeTo6V2VlayB7IHN0YXJ0Lm1heChmaXJzdC5kYXRlKCkpIH0gZWxzZSB7IHN0YXJ0IH07CiAgICAgICAgICAgIGxldCBkYXlzOiBWZWM8TmFpdmVEYXRlPiA9IHN0YXJ0Lml0ZXJfZGF5cygpLnRha2Vfd2hpbGUofGR8ICpkIDwgZW5kKS5maWx0ZXIofGR8IHIudGFrZXMoKmQpKS5jb2xsZWN0KCk7CiAgICAgICAgICAgIGxldCBuID0gZGF5cy5sZW4oKSBhcyBpMzI7CiAgICAgICAgICAgIGxldCBwbGFjZWQgPSB8aTogaTMyfCByLnBsYWNlcy5pc19lbXB0eSgpIHx8IHIucGxhY2VzLmNvbnRhaW5zKCYoaSArIDEpKSB8fCByLnBsYWNlcy5jb250YWlucygmKGkgLSBuKSk7CiAgICAgICAgICAgIGZvciAoXywgZGF5KSBpbiBkYXlzLml0ZXIoKS5lbnVtZXJhdGUoKS5maWx0ZXIofChpLCBfKXwgcGxhY2VkKCppIGFzIGkzMikpIHsKICAgICAgICAgICAgICAgIGxldCBhdCA9IGRheS5hbmRfdGltZShmaXJzdC50aW1lKCkpOwogICAgICAgICAgICAgICAgaWYgYXQgPCBmaXJzdCB7CiAgICAgICAgICAgICAgICAgICAgY29udGludWU7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBsZXQgb3ZlciA9IG1hdGNoIHIudW50aWwgewogICAgICAgICAgICAgICAgICAgIFNvbWUoVW50aWw6OkNsb2NrKGxhc3QpKSA9PiBhdCA+IGxhc3QsCiAgICAgICAgICAgICAgICAgICAgU29tZShVbnRpbDo6VXRjKGxhc3QpKSA9PiB1dGMoYXQpLmlzX25vbmVfb3IofHV8IHUgPiBsYXN0KSwKICAgICAgICAgICAgICAgICAgICBOb25lID0+IGZhbHNlLAogICAgICAgICAgICAgICAgfTsKICAgICAgICAgICAgICAgIGlmIG92ZXIgfHwgYXQgPiB0byB8fCBsZWZ0ID09IFNvbWUoMCkgfHwgb3V0LmxlbigpID49IG1vc3QgewogICAgICAgICAgICAgICAgICAgIHJldHVybiBvdXQ7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBsZWZ0ID0gbGVmdC5tYXAofG58IG4gLSAxKTsKICAgICAgICAgICAgICAgIGlmIGF0ID49IGZyb20gewogICAgICAgICAgICAgICAgICAgIG91dC5wdXNoKGF0KTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBvdXQKICAgIH0KfQoKZm4gbW9udGhfbGVuZ3RoKGRheTogTmFpdmVEYXRlKSAtPiBpMzIgewogICAgaTMyOjpmcm9tKGRheS5udW1fZGF5c19pbl9tb250aCgpKQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICBmbiBhdCh5OiBpMzIsIG06IHUzMiwgZDogdTMyKSAtPiBOYWl2ZURhdGVUaW1lIHsKICAgICAgICBOYWl2ZURhdGU6OmZyb21feW1kX29wdCh5LCBtLCBkKS51bndyYXAoKS5hbmRfaG1zX29wdCg5LCAzMCwgMCkudW53cmFwKCkKICAgIH0KCiAgICAvLy8gV2hhdCB0aGUgYHJydWxlYCBjcmF0ZSBtYWtlcyBvZiBpdCAoZm9yIHRoZSB0ZXN0cyBvbmx5KS4KICAgIGZuIHRoZWlycyhydWxlOiAmc3RyLCBmaXJzdDogTmFpdmVEYXRlVGltZSwgZnJvbTogTmFpdmVEYXRlVGltZSwgdG86IE5haXZlRGF0ZVRpbWUpIC0+IE9wdGlvbjxWZWM8TmFpdmVEYXRlVGltZT4+IHsKICAgICAgICBsZXQgdXRjID0gfHQ6IE5haXZlRGF0ZVRpbWV8IHQuYW5kX3V0YygpLndpdGhfdGltZXpvbmUoJnJydWxlOjpUejo6VVRDKTsKICAgICAgICBsZXQgcjogcnJ1bGU6OlJSdWxlPHJydWxlOjpVbnZhbGlkYXRlZD4gPSBydWxlLnBhcnNlKCkub2soKT87CiAgICAgICAgbGV0IHNldCA9IHJydWxlOjpSUnVsZVNldDo6bmV3KHV0YyhmaXJzdCkpLnJydWxlKHIudmFsaWRhdGUodXRjKGZpcnN0KSkub2soKT8pLmFmdGVyKHV0Yyhmcm9tKSkuYmVmb3JlKHV0Yyh0bykpOwogICAgICAgIFNvbWUoc2V0LmFsbCgxMDAwKS5kYXRlcy5pbnRvX2l0ZXIoKS5tYXAofGR8IGQubmFpdmVfdXRjKCkpLmNvbGxlY3QoKSkKICAgIH0KCiAgICBmbiBvdXJzKHJ1bGU6ICZzdHIsIGZpcnN0OiBOYWl2ZURhdGVUaW1lLCBmcm9tOiBOYWl2ZURhdGVUaW1lLCB0bzogTmFpdmVEYXRlVGltZSkgLT4gVmVjPE5haXZlRGF0ZVRpbWU+IHsKICAgICAgICBSdWxlOjpvZihydWxlKS51bndyYXBfb3JfZWxzZSh8fCBwYW5pYyEoIntydWxlfSIpKS50aW1lcyhmaXJzdCwgZnJvbSwgdG8sIDEwMDAsICZTb21lKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9ydWxlc19jYWxlbmRhcnNfd3JpdGVfZ2l2ZV90aGVfcmlnaHRfZGF5cygpIHsKICAgICAgICBsZXQgKGZyb20sIHRvKSA9IChhdCgyMDI2LCAxLCAxKSwgYXQoMjAyNiwgMTIsIDMxKSk7CiAgICAgICAgbGV0IGRheXMgPSB8cnVsZTogJnN0ciwgZmlyc3R8IG91cnMocnVsZSwgZmlyc3QsIGZyb20sIHRvKS5pbnRvX2l0ZXIoKS5tYXAofHR8ICh0Lm1vbnRoKCksIHQuZGF5KCkpKS5jb2xsZWN0Ojo8VmVjPF8+PigpOwogICAgICAgIGFzc2VydF9lcSEoZGF5cygiRlJFUT1XRUVLTFk7QllEQVk9TU8sV0U7Q09VTlQ9NCIsIGF0KDIwMjYsIDEyLCA3KSksIFsoMTIsIDcpLCAoMTIsIDkpLCAoMTIsIDE0KSwgKDEyLCAxNildKTsKICAgICAgICBhc3NlcnRfZXEhKGRheXMoIkZSRVE9V0VFS0xZO0lOVEVSVkFMPTI7QllEQVk9VFUiLCBhdCgyMDI2LCAxMiwgMSkpLCBbKDEyLCAxKSwgKDEyLCAxNSksICgxMiwgMjkpXSk7CiAgICAgICAgYXNzZXJ0X2VxIShkYXlzKCJGUkVRPU1PTlRITFk7QllEQVk9LTFGUjtVTlRJTD0yMDI2MDQzMCIsIGF0KDIwMjYsIDEsIDMwKSksIFsoMSwgMzApLCAoMiwgMjcpLCAoMywgMjcpLCAoNCwgMjQpXSk7CiAgICAgICAgLy8gTm8gMzFzdCBpbiBoYWxmIG9mIHRoZSBtb250aHMuCiAgICAgICAgYXNzZXJ0X2VxIShkYXlzKCJGUkVRPU1PTlRITFkiLCBhdCgyMDI2LCAxLCAzMSkpLmxlbigpLCA3KTsKICAgICAgICBhc3NlcnRfZXEhKGRheXMoIkZSRVE9TU9OVEhMWTtCWU1PTlRIREFZPS0xO0NPVU5UPTIiLCBhdCgyMDI2LCAyLCAxKSksIFsoMiwgMjgpLCAoMywgMzEpXSk7CiAgICAgICAgLy8gVGhlIGxhc3Qgd29ya2luZyBkYXkgb2YgdGhlIG1vbnRoLgogICAgICAgIGFzc2VydF9lcSEoZGF5cygiRlJFUT1NT05USExZO0JZREFZPU1PLFRVLFdFLFRILEZSO0JZU0VUUE9TPS0xO0NPVU5UPTIiLCBhdCgyMDI2LCAxLCAxKSksIFsoMSwgMzApLCAoMiwgMjcpXSk7CiAgICAgICAgYXNzZXJ0X2VxIShkYXlzKCJGUkVRPVlFQVJMWTtCWU1PTlRIPTExO0JZREFZPTRUSCIsIGF0KDIwMjAsIDExLCAyNikpLCBbKDExLCAyNildKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB3cm9uZ19ydWxlc19hbmRfdGhvc2VfaXRfY2Fubm90X2ZvbGxvd19hcmVfbm9uZSgpIHsKICAgICAgICBmb3IgcnVsZSBpbiBbIiIsICJGUkVRPVNPTUVUSU1FUyIsICJGUkVRPUhPVVJMWSIsICJJTlRFUlZBTD0yIiwgIkZSRVE9REFJTFk7SU5URVJWQUw9MCIsICJGUkVRPVdFRUtMWTtCWURBWT1YWCIsICJGUkVRPVdFRUtMWTtCWURBWT3DqSIsICJGUkVRPVlFQVJMWTtCWVdFRUtOTz0zIiwgIkZSRVE9REFJTFk7QllIT1VSPTMiLCAiRlJFUT1NT05USExZO0JZTU9OVEhEQVk9MCIsICJGUkVRPURBSUxZO0NPVU5UPXgiLCAiRlJFUSJdIHsKICAgICAgICAgICAgYXNzZXJ0IShSdWxlOjpvZihydWxlKS5pc19ub25lKCksICJ7cnVsZX0iKTsKICAgICAgICB9CiAgICB9CgogICAgLy8vIFRob3VzYW5kcyBvZiBtYWRlLXVwIHJ1bGVzOiB0aGUgc2FtZSBkYXlzIGFzIHRoZSBgcnJ1bGVgIGNyYXRlLgogICAgI1t0ZXN0XQogICAgZm4gZXZlcnlfcnVsZV9naXZlc193aGF0X3RoZV9ycnVsZV9jcmF0ZV9naXZlcygpIHsKICAgICAgICBsZXQgbXV0IHNlZWQgPSAweDI1NDVfRjQ5MXUzMjsKICAgICAgICBsZXQgbXV0IHBpY2sgPSB8bjogdTMyfCB7CiAgICAgICAgICAgIHNlZWQgXj0gc2VlZCA8PCAxMzsKICAgICAgICAgICAgc2VlZCBePSBzZWVkID4+IDE3OwogICAgICAgICAgICBzZWVkIF49IHNlZWQgPDwgNTsKICAgICAgICAgICAgc2VlZCAlIG4KICAgICAgICB9OwogICAgICAgIGNvbnN0IERBWVM6IFsmc3RyOyA3XSA9IFsiTU8iLCAiVFUiLCAiV0UiLCAiVEgiLCAiRlIiLCAiU0EiLCAiU1UiXTsKICAgICAgICBsZXQgbXV0IGNvbXBhcmVkID0gMDsKICAgICAgICBmb3IgXyBpbiAwLi42MDAwIHsKICAgICAgICAgICAgbGV0IGZpcnN0ID0gYXQoMjAxOCArIHBpY2soMTApIGFzIGkzMiwgMSArIHBpY2soMTIpLCAxICsgcGljaygyOCkpICsgRHVyYXRpb246OmRheXMocGljayg0KS5pbnRvKCkpOwogICAgICAgICAgICBsZXQgZnJlcSA9IFsiREFJTFkiLCAiV0VFS0xZIiwgIk1PTlRITFkiLCAiWUVBUkxZIl1bcGljayg0KSBhcyB1c2l6ZV07CiAgICAgICAgICAgIGxldCBtdXQgcnVsZSA9IGZvcm1hdCEoIkZSRVE9e2ZyZXF9O0lOVEVSVkFMPXt9IiwgMSArIHBpY2soNCkpOwogICAgICAgICAgICBtYXRjaCBwaWNrKDQpIHsKICAgICAgICAgICAgICAgIDAgPT4gcnVsZSArPSAmZm9ybWF0ISgiO0NPVU5UPXt9IiwgMSArIHBpY2soNDApKSwKICAgICAgICAgICAgICAgIDEgPT4gcnVsZSArPSAmZm9ybWF0ISgiO1VOVElMPXt9WiIsIGF0KDIwMjYgKyBwaWNrKDMpIGFzIGkzMiwgMSArIHBpY2soMTIpLCAxICsgcGljaygyOCkpLmZvcm1hdCgiJVklbSVkVCVIJU0lUyIpKSwKICAgICAgICAgICAgICAgIF8gPT4ge30KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBwaWNrKDMpID09IDAgewogICAgICAgICAgICAgICAgcnVsZSArPSAmZm9ybWF0ISgiO0JZTU9OVEg9e30se30iLCAxICsgcGljayg2KSwgNyArIHBpY2soNikpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCBtdXQgYnkgPSBmYWxzZTsKICAgICAgICAgICAgbWF0Y2ggcGljayg1KSB7CiAgICAgICAgICAgICAgICAwIHwgMSA9PiB7CiAgICAgICAgICAgICAgICAgICAgbGV0IG50aCA9IG1hdGNoZXMhKGZyZXEsICJNT05USExZIiB8ICJZRUFSTFkiKSAmJiBwaWNrKDIpID09IDA7CiAgICAgICAgICAgICAgICAgICAgbGV0IG4gPSBpZiBudGggeyBbIjEiLCAiMiIsICItMSIsICItMiIsICI0Il1bcGljayg1KSBhcyB1c2l6ZV0gfSBlbHNlIHsgIiIgfTsKICAgICAgICAgICAgICAgICAgICBsZXQgZCA9IHBpY2soNikgYXMgdXNpemU7CiAgICAgICAgICAgICAgICAgICAgcnVsZSArPSAmZm9ybWF0ISgiO0JZREFZPXtufXt9LHtufXt9IiwgREFZU1tkXSwgREFZU1tkICsgMV0pOwogICAgICAgICAgICAgICAgICAgIGJ5ID0gdHJ1ZTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIDIgaWYgZnJlcSAhPSAiV0VFS0xZIiA9PiB7CiAgICAgICAgICAgICAgICAgICAgcnVsZSArPSAmZm9ybWF0ISgiO0JZTU9OVEhEQVk9e30se30iLCAxICsgcGljaygzMSksIC0xIC0gcGljayg1KSBhcyBpMzIpOwogICAgICAgICAgICAgICAgICAgIGJ5ID0gdHJ1ZTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIDMgaWYgZnJlcSA9PSAiWUVBUkxZIiA9PiB7CiAgICAgICAgICAgICAgICAgICAgcnVsZSArPSAmZm9ybWF0ISgiO0JZWUVBUkRBWT17fSwtMSIsIDEgKyBwaWNrKDM2NSkpOwogICAgICAgICAgICAgICAgICAgIGJ5ID0gdHJ1ZTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIF8gPT4ge30KICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBieSAmJiBmcmVxICE9ICJEQUlMWSIgJiYgcGljaygzKSA9PSAwIHsKICAgICAgICAgICAgICAgIHJ1bGUgKz0gJmZvcm1hdCEoIjtCWVNFVFBPUz17fSIsIFsiMSIsICItMSIsICIyIl1bcGljaygzKSBhcyB1c2l6ZV0pOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIHBpY2soMykgPT0gMCB7CiAgICAgICAgICAgICAgICBydWxlICs9ICI7V0tTVD1TVSI7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgbGV0IChmcm9tLCB0bykgPSAoYXQoMjAyNiwgMSArIHBpY2soMTIpLCAxKSwgYXQoMjAyOCwgMSArIHBpY2soMTIpLCAyOCkpOwogICAgICAgICAgICBsZXQgU29tZSh3YW50KSA9IHRoZWlycygmcnVsZSwgZmlyc3QsIGZyb20sIHRvKSBlbHNlIHsgY29udGludWUgfTsKICAgICAgICAgICAgYXNzZXJ0X2VxIShvdXJzKCZydWxlLCBmaXJzdCwgZnJvbSwgdG8pLCB3YW50LCAie3J1bGV9IGZyb20ge2ZpcnN0fSIpOwogICAgICAgICAgICBjb21wYXJlZCArPSAxOwogICAgICAgIH0KICAgICAgICBhc3NlcnQhKGNvbXBhcmVkID4gNTAwMCwgIntjb21wYXJlZH0iKTsKICAgIH0KfQo=
+//! The days a repeating event falls on: RRULE of RFC 5545, for events that
+//! repeat daily or less often.
+
+use chrono::{Datelike, Duration, NaiveDate, NaiveDateTime, Weekday};
+
+#[derive(Clone, Copy, Debug, PartialEq)]
+enum Every {
+    Day,
+    Week,
+    Month,
+    Year,
+}
+
+/// The last time it may be, told in UTC or as the event's own clock shows.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum Until {
+    Utc(NaiveDateTime),
+    Clock(NaiveDateTime),
+}
+
+#[derive(Debug)]
+pub struct Rule {
+    every: Every,
+    interval: i64,
+    count: Option<u32>,
+    pub until: Option<Until>,
+    week_start: Weekday,
+    /// Weekdays; with a number, the first, second or last of them.
+    days: Vec<(i32, Weekday)>,
+    month_days: Vec<i32>,
+    year_days: Vec<i32>,
+    months: Vec<u32>,
+    places: Vec<i32>,
+}
+
+fn weekday(s: &str) -> Option<Weekday> {
+    Some(match s {
+        "MO" => Weekday::Mon,
+        "TU" => Weekday::Tue,
+        "WE" => Weekday::Wed,
+        "TH" => Weekday::Thu,
+        "FR" => Weekday::Fri,
+        "SA" => Weekday::Sat,
+        "SU" => Weekday::Sun,
+        _ => return None,
+    })
+}
+
+/// Whole numbers from 1 (or -1) to `most`, by commas.
+fn numbers(v: &str, most: i32) -> Option<Vec<i32>> {
+    v.split(',').map(|n| n.trim().parse().ok().filter(|n: &i32| *n != 0 && n.abs() <= most)).collect()
+}
+
+fn until(v: &str) -> Option<Until> {
+    let (v, utc) = v.strip_suffix('Z').map_or((v, false), |v| (v, true));
+    if let Ok(day) = NaiveDate::parse_from_str(v, "%Y%m%d") {
+        return Some(Until::Clock(day.and_hms_opt(23, 59, 59)?));
+    }
+    let at = NaiveDateTime::parse_from_str(v, "%Y%m%dT%H%M%S").ok()?;
+    Some(if utc { Until::Utc(at) } else { Until::Clock(at) })
+}
+
+impl Rule {
+    /// `None` for a rule that is wrong, or that this can't follow: more often
+    /// than daily, or by the week's number or the hour.
+    pub fn of(text: &str) -> Option<Rule> {
+        let text = text.trim().to_ascii_uppercase();
+        let parts = text.split(';').filter(|p| !p.is_empty()).map(|p| p.split_once('=')).collect::<Option<Vec<_>>>()?;
+        let every = match parts.iter().find(|(k, _)| *k == "FREQ")?.1 {
+            "DAILY" => Every::Day,
+            "WEEKLY" => Every::Week,
+            "MONTHLY" => Every::Month,
+            "YEARLY" => Every::Year,
+            _ => return None,
+        };
+        let mut r =
+            Rule { every, interval: 1, count: None, until: None, week_start: Weekday::Mon, days: vec![], month_days: vec![], year_days: vec![], months: vec![], places: vec![] };
+        for (k, v) in parts {
+            match k {
+                "FREQ" => {}
+                "INTERVAL" => r.interval = v.parse::<u16>().ok().filter(|n| *n > 0)?.into(),
+                "COUNT" => r.count = Some(v.parse().ok()?),
+                "UNTIL" => r.until = Some(until(v)?),
+                "WKST" => r.week_start = weekday(v)?,
+                "BYDAY" => {
+                    r.days = v
+                        .split(',')
+                        .map(|d| {
+                            let d = d.trim();
+                            let (n, name) = d.split_at_checked(d.len().checked_sub(2)?)?;
+                            Some((if n.is_empty() { 0 } else { n.parse().ok().filter(|n: &i32| *n != 0 && n.abs() <= 53)? }, weekday(name)?))
+                        })
+                        .collect::<Option<_>>()?;
+                }
+                "BYMONTHDAY" => r.month_days = numbers(v, 31)?,
+                "BYYEARDAY" => r.year_days = numbers(v, 366)?,
+                "BYMONTH" => r.months = numbers(v, 12)?.into_iter().map(|m| u32::try_from(m).ok()).collect::<Option<_>>()?,
+                "BYSETPOS" => r.places = numbers(v, 366)?,
+                k if k.starts_with("BY") => return None,
+                _ => {}
+            }
+        }
+        Some(r)
+    }
+
+    /// What isn't said goes by the first time.
+    fn filled(mut self, first: NaiveDate) -> Rule {
+        if self.days.is_empty() && self.month_days.is_empty() && self.year_days.is_empty() {
+            match self.every {
+                Every::Year => {
+                    if self.months.is_empty() {
+                        self.months = vec![first.month()];
+                    }
+                    self.month_days = vec![first.day() as i32];
+                }
+                Every::Month => self.month_days = vec![first.day() as i32],
+                Every::Week => self.days = vec![(0, first.weekday())],
+                Every::Day => {}
+            }
+        }
+        self
+    }
+
+    /// The `k`th day, week, month or year from the one `first` is in: its
+    /// first day, and the day after it.
+    fn period(&self, first: NaiveDate, k: i64) -> Option<(NaiveDate, NaiveDate)> {
+        let k = k.checked_mul(self.interval)?;
+        let month = |n: i64| NaiveDate::from_ymd_opt(i32::try_from(n.div_euclid(12)).ok()?, n.rem_euclid(12) as u32 + 1, 1);
+        match self.every {
+            Every::Day => {
+                let day = first.checked_add_signed(Duration::try_days(k)?)?;
+                Some((day, day.succ_opt()?))
+            }
+            Every::Week => {
+                let start = first.week(self.week_start).checked_first_day()?.checked_add_signed(Duration::try_days(k.checked_mul(7)?)?)?;
+                Some((start, start.checked_add_signed(Duration::days(7))?))
+            }
+            Every::Month => {
+                let n = i64::from(first.year()) * 12 + i64::from(first.month0()) + k;
+                Some((month(n)?, month(n + 1)?))
+            }
+            Every::Year => {
+                let y = i32::try_from(i64::from(first.year()) + k).ok()?;
+                Some((NaiveDate::from_ymd_opt(y, 1, 1)?, NaiveDate::from_ymd_opt(y.checked_add(1)?, 1, 1)?))
+            }
+        }
+    }
+
+    /// Whether the rule's `BY…` parts take `day`.
+    fn takes(&self, day: NaiveDate) -> bool {
+        let of_month = month_length(day);
+        let of_year = if day.leap_year() { 366 } else { 365 };
+        let is = |list: &[i32], n: i32, length: i32| list.is_empty() || list.contains(&n) || list.contains(&(n - length - 1));
+        (self.months.is_empty() || self.months.contains(&day.month()))
+            && is(&self.month_days, day.day() as i32, of_month)
+            && is(&self.year_days, day.ordinal() as i32, of_year)
+            && (self.days.is_empty() || self.days.iter().any(|(n, w)| *w == day.weekday() && self.is_nth(*n, day, of_month, of_year)))
+    }
+
+    /// Whether `day` is the `n`th of its weekday in the month, or in the year
+    /// for a yearly rule that names no month.
+    fn is_nth(&self, n: i32, day: NaiveDate, of_month: i32, of_year: i32) -> bool {
+        if n == 0 || matches!(self.every, Every::Day | Every::Week) {
+            return true;
+        }
+        let (at, length) = if self.every == Every::Year && self.months.is_empty() { (day.ordinal0() as i32, of_year) } else { (day.day0() as i32, of_month) };
+        if n > 0 { at / 7 + 1 == n } else { (length - 1 - at) / 7 + 1 == -n }
+    }
+
+    /// The times from `from` to `to` the rule gives to an event first on
+    /// `first`, at most `most`. `utc` tells one of them in UTC.
+    pub fn times(self, first: NaiveDateTime, from: NaiveDateTime, to: NaiveDateTime, most: usize, utc: &dyn Fn(NaiveDateTime) -> Option<NaiveDateTime>) -> Vec<NaiveDateTime> {
+        let r = self.filled(first.date());
+        let mut left = r.count;
+        let mut out = Vec::new();
+        // Counted ones must be counted from the first; others can start near.
+        let length = match r.every {
+            Every::Day => 1,
+            Every::Week => 7,
+            Every::Month => 31,
+            Every::Year => 366,
+        };
+        let skipped = if left.is_some() { 0 } else { ((from - first).num_days() / (length * r.interval) - 1).max(0) };
+        for k in skipped.. {
+            let Some((start, end)) = r.period(first.date(), k) else { break };
+            if start > to.date() {
+                break;
+            }
+            // The first week begins with the event: BYSETPOS counts from there.
+            let start = if r.every == Every::Week { start.max(first.date()) } else { start };
+            let days: Vec<NaiveDate> = start.iter_days().take_while(|d| *d < end).filter(|d| r.takes(*d)).collect();
+            let n = days.len() as i32;
+            let placed = |i: i32| r.places.is_empty() || r.places.contains(&(i + 1)) || r.places.contains(&(i - n));
+            for (_, day) in days.iter().enumerate().filter(|(i, _)| placed(*i as i32)) {
+                let at = day.and_time(first.time());
+                if at < first {
+                    continue;
+                }
+                let over = match r.until {
+                    Some(Until::Clock(last)) => at > last,
+                    Some(Until::Utc(last)) => utc(at).is_none_or(|u| u > last),
+                    None => false,
+                };
+                if over || at > to || left == Some(0) || out.len() >= most {
+                    return out;
+                }
+                left = left.map(|n| n - 1);
+                if at >= from {
+                    out.push(at);
+                }
+            }
+        }
+        out
+    }
+}
+
+fn month_length(day: NaiveDate) -> i32 {
+    i32::from(day.num_days_in_month())
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn at(y: i32, m: u32, d: u32) -> NaiveDateTime {
+        NaiveDate::from_ymd_opt(y, m, d).unwrap().and_hms_opt(9, 30, 0).unwrap()
+    }
+
+    /// What the `rrule` crate makes of it (for the tests only).
+    fn theirs(rule: &str, first: NaiveDateTime, from: NaiveDateTime, to: NaiveDateTime) -> Option<Vec<NaiveDateTime>> {
+        let utc = |t: NaiveDateTime| t.and_utc().with_timezone(&rrule::Tz::UTC);
+        let r: rrule::RRule<rrule::Unvalidated> = rule.parse().ok()?;
+        let set = rrule::RRuleSet::new(utc(first)).rrule(r.validate(utc(first)).ok()?).after(utc(from)).before(utc(to));
+        Some(set.all(1000).dates.into_iter().map(|d| d.naive_utc()).collect())
+    }
+
+    fn ours(rule: &str, first: NaiveDateTime, from: NaiveDateTime, to: NaiveDateTime) -> Vec<NaiveDateTime> {
+        Rule::of(rule).unwrap_or_else(|| panic!("{rule}")).times(first, from, to, 1000, &Some)
+    }
+
+    #[test]
+    fn the_rules_calendars_write_give_the_right_days() {
+        let (from, to) = (at(2026, 1, 1), at(2026, 12, 31));
+        let days = |rule: &str, first| ours(rule, first, from, to).into_iter().map(|t| (t.month(), t.day())).collect::<Vec<_>>();
+        assert_eq!(days("FREQ=WEEKLY;BYDAY=MO,WE;COUNT=4", at(2026, 12, 7)), [(12, 7), (12, 9), (12, 14), (12, 16)]);
+        assert_eq!(days("FREQ=WEEKLY;INTERVAL=2;BYDAY=TU", at(2026, 12, 1)), [(12, 1), (12, 15), (12, 29)]);
+        assert_eq!(days("FREQ=MONTHLY;BYDAY=-1FR;UNTIL=20260430", at(2026, 1, 30)), [(1, 30), (2, 27), (3, 27), (4, 24)]);
+        // No 31st in half of the months.
+        assert_eq!(days("FREQ=MONTHLY", at(2026, 1, 31)).len(), 7);
+        assert_eq!(days("FREQ=MONTHLY;BYMONTHDAY=-1;COUNT=2", at(2026, 2, 1)), [(2, 28), (3, 31)]);
+        // The last working day of the month.
+        assert_eq!(days("FREQ=MONTHLY;BYDAY=MO,TU,WE,TH,FR;BYSETPOS=-1;COUNT=2", at(2026, 1, 1)), [(1, 30), (2, 27)]);
+        assert_eq!(days("FREQ=YEARLY;BYMONTH=11;BYDAY=4TH", at(2020, 11, 26)), [(11, 26)]);
+    }
+
+    #[test]
+    fn wrong_rules_and_those_it_cannot_follow_are_none() {
+        for rule in ["", "FREQ=SOMETIMES", "FREQ=HOURLY", "INTERVAL=2", "FREQ=DAILY;INTERVAL=0", "FREQ=WEEKLY;BYDAY=XX", "FREQ=WEEKLY;BYDAY=é", "FREQ=YEARLY;BYWEEKNO=3", "FREQ=DAILY;BYHOUR=3", "FREQ=MONTHLY;BYMONTHDAY=0", "FREQ=DAILY;COUNT=x", "FREQ"] {
+            assert!(Rule::of(rule).is_none(), "{rule}");
+        }
+    }
+
+    /// Thousands of made-up rules: the same days as the `rrule` crate.
+    #[test]
+    fn every_rule_gives_what_the_rrule_crate_gives() {
+        let mut seed = 0x2545_F491u32;
+        let mut pick = |n: u32| {
+            seed ^= seed << 13;
+            seed ^= seed >> 17;
+            seed ^= seed << 5;
+            seed % n
+        };
+        const DAYS: [&str; 7] = ["MO", "TU", "WE", "TH", "FR", "SA", "SU"];
+        let mut compared = 0;
+        for _ in 0..6000 {
+            let first = at(2018 + pick(10) as i32, 1 + pick(12), 1 + pick(28)) + Duration::days(pick(4).into());
+            let freq = ["DAILY", "WEEKLY", "MONTHLY", "YEARLY"][pick(4) as usize];
+            let mut rule = format!("FREQ={freq};INTERVAL={}", 1 + pick(4));
+            match pick(4) {
+                0 => rule += &format!(";COUNT={}", 1 + pick(40)),
+                1 => rule += &format!(";UNTIL={}Z", at(2026 + pick(3) as i32, 1 + pick(12), 1 + pick(28)).format("%Y%m%dT%H%M%S")),
+                _ => {}
+            }
+            if pick(3) == 0 {
+                rule += &format!(";BYMONTH={},{}", 1 + pick(6), 7 + pick(6));
+            }
+            let mut by = false;
+            match pick(5) {
+                0 | 1 => {
+                    let nth = matches!(freq, "MONTHLY" | "YEARLY") && pick(2) == 0;
+                    let n = if nth { ["1", "2", "-1", "-2", "4"][pick(5) as usize] } else { "" };
+                    let d = pick(6) as usize;
+                    rule += &format!(";BYDAY={n}{},{n}{}", DAYS[d], DAYS[d + 1]);
+                    by = true;
+                }
+                2 if freq != "WEEKLY" => {
+                    rule += &format!(";BYMONTHDAY={},{}", 1 + pick(31), -1 - pick(5) as i32);
+                    by = true;
+                }
+                3 if freq == "YEARLY" => {
+                    rule += &format!(";BYYEARDAY={},-1", 1 + pick(365));
+                    by = true;
+                }
+                _ => {}
+            }
+            if by && freq != "DAILY" && pick(3) == 0 {
+                rule += &format!(";BYSETPOS={}", ["1", "-1", "2"][pick(3) as usize]);
+            }
+            if pick(3) == 0 {
+                rule += ";WKST=SU";
+            }
+            let (from, to) = (at(2026, 1 + pick(12), 1), at(2028, 1 + pick(12), 28));
+            let Some(want) = theirs(&rule, first, from, to) else { continue };
+            assert_eq!(ours(&rule, first, from, to), want, "{rule} from {first}");
+            compared += 1;
+        }
+        assert!(compared > 5000, "{compared}");
+    }
+}

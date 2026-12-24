@@ -1,1 +1,357 @@
-Ly8hIFNob3J0IHBvcHVwcyAodm9sdW1lLCBtaWMsIGNhcHMgbG9jaywgYnJpZ2h0bmVzcywgQmx1ZXRvb3RoLCBlcnJvcnMsCi8vISBub3RpZmljYXRpb25zKSwgb25lIGF0IGEgdGltZTogbGV2ZWxzIGFuZCBzaW5nbGUgd29yZHMgaW4gYSBzbWFsbCBwaWxsLAovLyEgdGhlIHJlc3QgYXQgYFNpemVDbGFzczo6UG9wdXBgLgoKcHViIG1vZCBvc2Q7CnB1YiBtb2Qgc291cmNlczsKcHViIG1vZCB2b2x1bWVfa2V5czsKCnVzZSBzdGQ6OmNvbGxlY3Rpb25zOjpWZWNEZXF1ZTsKdXNlIHN0ZDo6bWVtOjpkaXNjcmltaW5hbnQ7Cgp1c2UgY3JhdGU6OmkxOG46Ont0ciwgdHJmfTsKdXNlIGNyYXRlOjpjb25maWc6OlJnYmE7CnVzZSBjcmF0ZTo6bGF5b3V0Ojp7UmVjdEYsIFNpemVDbGFzc307CnVzZSBjcmF0ZTo6dWk6OnBhaW50ZXI6OntBbGlnbiwgUGFpbnRlciwgVGV4dFN0eWxlfTsKCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIGVudW0gUG9wdXBLaW5kIHsKICAgIFZvbHVtZSB7IGxldmVsOiBmMzIsIG11dGVkOiBib29sIH0sCiAgICBNaWMoYm9vbCksCiAgICBDYXBzKGJvb2wpLAogICAgQnJpZ2h0bmVzcyh1OCksCiAgICBCbHVldG9vdGggeyBuYW1lOiBTdHJpbmcsIGJhdHRlcnk6IE9wdGlvbjx1OD4gfSwKICAgIC8vLyBBIEJsdWV0b290aCBkZXZpY2Ugd2VudCBhd2F5ICgjNzQpLgogICAgQmx1ZXRvb3RoR29uZSB7IG5hbWU6IFN0cmluZyB9LAogICAgLy8vIEEgV2ktRmkgbmV0d29yayBqb2luZWQsIG9yIGxlZnQgKCM3NCkuCiAgICBXaWZpIHsgbmFtZTogU3RyaW5nLCBjb25uZWN0ZWQ6IGJvb2wgfSwKICAgIEVycm9yKFN0cmluZyksCiAgICAvLy8gVGhlIFdpZGdldHMgdGFiJ3MgdGltZXIgcmFuIG91dC4KICAgIFRpbWVyIHsgbWludXRlczogdTMyIH0sCiAgICAvLy8gQSByZW1pbmRlciBmcm9tIHRoZSBDYWxlbmRhciB0YWIuCiAgICBSZW1pbmRlciB7IHdoYXQ6IFN0cmluZywgd2hlbjogU3RyaW5nIH0sCiAgICAvLy8gYGF1bWlkYDogdGhlIGFwcCBpdCBjYW1lIGZyb20sIG9wZW5lZCBieSBhIGNsaWNrIChlbXB0eTogdW5rbm93bikuCiAgICBOb3RpZmljYXRpb24geyBhcHA6IFN0cmluZywgdGl0bGU6IFN0cmluZywgYXVtaWQ6IFN0cmluZyB9LAogICAgLy8vIFNvbWV0aGluZyB0aGUgVG9vbHMgdGFiIGhhcyBkb25lIChvciBjb3VsZG4ndCBkbykuCiAgICBOb3RlIHsgZ2x5cGg6IGNoYXIsIHRpdGxlOiBTdHJpbmcsIGRldGFpbDogU3RyaW5nIH0sCn0KCmNvbnN0IEVSUk9SX01TOiB1NjQgPSA1MDAwOwpjb25zdCBUSU1FUl9NUzogdTY0ID0gODAwMDsKY29uc3QgUkVNSU5ERVJfTVM6IHU2NCA9IDEyXzAwMDsKY29uc3QgTE9OR19NUzogdTY0ID0gMzAwMDsKCmltcGwgUG9wdXBLaW5kIHsKICAgIC8vLyBIb3cgbG9uZyB0aGlzIGtpbmQgc2hvd3M7IGBjb25maWd1cmVkYCBpcyBgcG9wdXBzLmR1cmF0aW9uX21zYC4KICAgIGZuIGR1cmF0aW9uKCZzZWxmLCBjb25maWd1cmVkOiB1NjQpIC0+IHU2NCB7CiAgICAgICAgbWF0Y2ggc2VsZiB7CiAgICAgICAgICAgIFBvcHVwS2luZDo6RXJyb3IoXykgPT4gRVJST1JfTVMsCiAgICAgICAgICAgIFBvcHVwS2luZDo6VGltZXIgeyAuLiB9ID0+IFRJTUVSX01TLAogICAgICAgICAgICBQb3B1cEtpbmQ6OlJlbWluZGVyIHsgLi4gfSA9PiBSRU1JTkRFUl9NUywKICAgICAgICAgICAgUG9wdXBLaW5kOjpCbHVldG9vdGggeyAuLiB9IHwgUG9wdXBLaW5kOjpCbHVldG9vdGhHb25lIHsgLi4gfSB8IFBvcHVwS2luZDo6V2lmaSB7IC4uIH0gfCBQb3B1cEtpbmQ6Ok5vdGlmaWNhdGlvbiB7IC4uIH0gfCBQb3B1cEtpbmQ6Ok5vdGUgeyAuLiB9ID0+IExPTkdfTVMsCiAgICAgICAgICAgIF8gPT4gY29uZmlndXJlZCwKICAgICAgICB9CiAgICB9CgogICAgLy8vIFRoZSBpc2xhbmQncyBzaXplIGZvciBpdC4KICAgIHB1YiBmbiBzaXplKCZzZWxmKSAtPiBTaXplQ2xhc3MgewogICAgICAgIG1hdGNoIHNlbGYgewogICAgICAgICAgICBQb3B1cEtpbmQ6OlZvbHVtZSB7IC4uIH0gfCBQb3B1cEtpbmQ6OkJyaWdodG5lc3MoXykgfCBQb3B1cEtpbmQ6Ok1pYyhfKSB8IFBvcHVwS2luZDo6Q2FwcyhfKSA9PiBTaXplQ2xhc3M6OkxldmVsLAogICAgICAgICAgICBQb3B1cEtpbmQ6OkJsdWV0b290aCB7IC4uIH0gfCBQb3B1cEtpbmQ6OkJsdWV0b290aEdvbmUgeyAuLiB9IHwgUG9wdXBLaW5kOjpXaWZpIHsgLi4gfSB8IFBvcHVwS2luZDo6RXJyb3IoXykgfCBQb3B1cEtpbmQ6OlRpbWVyIHsgLi4gfSB8IFBvcHVwS2luZDo6UmVtaW5kZXIgeyAuLiB9IHwgUG9wdXBLaW5kOjpOb3RpZmljYXRpb24geyAuLiB9IHwgUG9wdXBLaW5kOjpOb3RlIHsgLi4gfSA9PiB7CiAgICAgICAgICAgICAgICBTaXplQ2xhc3M6OlBvcHVwCiAgICAgICAgICAgIH0sCiAgICAgICAgfQogICAgfQoKICAgIC8vLyBXaW5kb3dzIGhhcyBhIHBvcHVwIG9mIGl0cyBvd24gZm9yIGl0LgogICAgcHViIGZuIGRvdWJsZXNfd2luZG93cygmc2VsZikgLT4gYm9vbCB7CiAgICAgICAgbWF0Y2hlcyEoc2VsZiwgUG9wdXBLaW5kOjpWb2x1bWUgeyAuLiB9IHwgUG9wdXBLaW5kOjpCcmlnaHRuZXNzKF8pKQogICAgfQoKICAgIC8vLyBXYWl0cyB1bnRpbCBpdCBjYW4gYmUgc2Vlbiwgd2hlbiB0aGUgaXNsYW5kIGlzIGhpZGRlbiBvciBvcGVuLgogICAgcHViIGZuIGNhbl93YWl0KCZzZWxmKSAtPiBib29sIHsKICAgICAgICBtYXRjaGVzIShzZWxmLCBQb3B1cEtpbmQ6OlJlbWluZGVyIHsgLi4gfSkKICAgIH0KCiAgICAvLy8gYG90aGVyYCB0YWtlcyBpdHMgcGxhY2U7IHR3byByZW1pbmRlcnMgYm90aCBzaG93LgogICAgZm4gc2FtZV92YXJpYW50KCZzZWxmLCBvdGhlcjogJlBvcHVwS2luZCkgLT4gYm9vbCB7CiAgICAgICAgZGlzY3JpbWluYW50KHNlbGYpID09IGRpc2NyaW1pbmFudChvdGhlcikgJiYgKCFzZWxmLmNhbl93YWl0KCkgfHwgc2VsZiA9PSBvdGhlcikKICAgIH0KfQoKLy8vIE9uZSBwb3B1cCBhdCBhIHRpbWUuIEEgcG9wdXAgb2YgdGhlIHNhbWUga2luZCByZXBsYWNlcyB0aGUgc2hvd2luZyBvbmUKLy8vIChvciBhIHdhaXRpbmcgb25lKSBhbmQgcmVzdGFydHMgaXRzIHRpbWVyOyBvdGhlciBraW5kcyB3YWl0IGluIG9yZGVyLiBBCi8vLyB3YWl0aW5nIHBvcHVwJ3MgdGltZSBzdGFydHMgd2hlbiB0aGUgb25lIGJlZm9yZSBpdCBlbmRzLgojW2Rlcml2ZShEZWZhdWx0KV0KcHViIHN0cnVjdCBQb3B1cFF1ZXVlIHsKICAgIHNob3dpbmc6IE9wdGlvbjwoUG9wdXBLaW5kLCB1NjQpPiwKICAgIHdhaXRpbmc6IFZlY0RlcXVlPChQb3B1cEtpbmQsIHU2NCk+LAp9CgppbXBsIFBvcHVwUXVldWUgewogICAgcHViIGZuIHB1c2goJm11dCBzZWxmLCBrOiBQb3B1cEtpbmQsIG5vd19tczogdTY0LCBkdXJhdGlvbl9tczogdTY0KSB7CiAgICAgICAgbGV0IGR1ciA9IGsuZHVyYXRpb24oZHVyYXRpb25fbXMpOwogICAgICAgIGlmIGxldCBTb21lKChjdXIsIGRlYWRsaW5lKSkgPSAmbXV0IHNlbGYuc2hvd2luZyB7CiAgICAgICAgICAgIGlmIGN1ci5zYW1lX3ZhcmlhbnQoJmspIHsKICAgICAgICAgICAgICAgICpjdXIgPSBrOwogICAgICAgICAgICAgICAgKmRlYWRsaW5lID0gbm93X21zICsgZHVyOwogICAgICAgICAgICAgICAgcmV0dXJuOwogICAgICAgICAgICB9CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgc2VsZi5zaG93aW5nID0gU29tZSgoaywgbm93X21zICsgZHVyKSk7CiAgICAgICAgICAgIHJldHVybjsKICAgICAgICB9CiAgICAgICAgaWYgbGV0IFNvbWUoc2xvdCkgPSBzZWxmLndhaXRpbmcuaXRlcl9tdXQoKS5maW5kKHwodywgXyl8IHcuc2FtZV92YXJpYW50KCZrKSkgewogICAgICAgICAgICAqc2xvdCA9IChrLCBkdXIpOwogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIHNlbGYud2FpdGluZy5wdXNoX2JhY2soKGssIGR1cikpOwogICAgICAgIH0KICAgIH0KCiAgICAvLy8gVGhlIHBvcHVwIHRvIHNob3cgYXQgYG5vd19tc2AsIGFkdmFuY2luZyBwYXN0IGV4cGlyZWQgb25lcy4KICAgIHB1YiBmbiBjdXJyZW50KCZtdXQgc2VsZiwgbm93X21zOiB1NjQpIC0+IE9wdGlvbjwmUG9wdXBLaW5kPiB7CiAgICAgICAgd2hpbGUgbGV0IFNvbWUoKF8sIGRlYWRsaW5lKSkgPSBzZWxmLnNob3dpbmcgewogICAgICAgICAgICBpZiBub3dfbXMgPCBkZWFkbGluZSB7CiAgICAgICAgICAgICAgICBicmVhazsKICAgICAgICAgICAgfQogICAgICAgICAgICBzZWxmLnNob3dpbmcgPSBzZWxmLndhaXRpbmcucG9wX2Zyb250KCkubWFwKHwoaywgZCl8IChrLCBkZWFkbGluZSArIGQpKTsKICAgICAgICB9CiAgICAgICAgc2VsZi5zaG93aW5nLmFzX3JlZigpLm1hcCh8KGssIF8pfCBrKQogICAgfQoKICAgIC8vLyBXaGVuIHRoZSBzaG93aW5nIHBvcHVwIGVuZHMgKGZvciBhcm1pbmcgYSBvbmUtc2hvdCB0aW1lcikuCiAgICBwdWIgZm4gZGVhZGxpbmUoJnNlbGYpIC0+IE9wdGlvbjx1NjQ+IHsKICAgICAgICBzZWxmLnNob3dpbmcuYXNfcmVmKCkubWFwKHwoXywgZCl8ICpkKQogICAgfQoKICAgIC8vLyBFbXB0aWVzIGl0OyB0aG9zZSB0aGF0IGhhZG4ndCBzaG93biB5ZXQgYW5kIG11c3QgYmUgc2VlbiBjb21lIGJhY2suCiAgICBwdWIgZm4gY2xlYXIoJm11dCBzZWxmKSAtPiBWZWM8UG9wdXBLaW5kPiB7CiAgICAgICAgc2VsZi5zaG93aW5nID0gTm9uZTsKICAgICAgICBzZWxmLndhaXRpbmcuZHJhaW4oLi4pLm1hcCh8KGssIF8pfCBrKS5maWx0ZXIoUG9wdXBLaW5kOjpjYW5fd2FpdCkuY29sbGVjdCgpCiAgICB9Cn0KCi8vLyBXaGF0IGEgcG9wdXAgc2hvd3M6IGFuIGljb24sIGEgdGl0bGUsIGEgZGV0YWlsIGxpbmUgYW5kIG9wdGlvbmFsbHkgYSBsZXZlbCBiYXIuCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIHN0cnVjdCBQb3B1cENvbnRlbnQgewogICAgcHViIGdseXBoOiBjaGFyLAogICAgcHViIHRpdGxlOiBTdHJpbmcsCiAgICBwdWIgZGV0YWlsOiBTdHJpbmcsCiAgICAvLy8gMC4uPTEgZm9yIGxldmVsIHBvcHVwcyAodm9sdW1lLCBicmlnaHRuZXNzKS4KICAgIHB1YiBsZXZlbDogT3B0aW9uPGYzMj4sCiAgICAvLy8gTXV0ZWQ6IGl0cyBsZXZlbCBiYXIgaXMgZGltbWVkLgogICAgcHViIG11dGVkOiBib29sLAp9CgpmbiBvbl9vZmYoYjogYm9vbCkgLT4gU3RyaW5nIHsKICAgIGlmIGIgeyB0cigiT24iKS5pbnRvKCkgfSBlbHNlIHsgdHIoIk9mZiIpLmludG8oKSB9Cn0KCnB1YiBmbiBwb3B1cF9jb250ZW50KGs6ICZQb3B1cEtpbmQpIC0+IFBvcHVwQ29udGVudCB7CiAgICBsZXQgKGdseXBoLCB0aXRsZSwgZGV0YWlsLCBsZXZlbCkgPSBtYXRjaCBrIHsKICAgICAgICBQb3B1cEtpbmQ6OlZvbHVtZSB7IGxldmVsLCBtdXRlZCB9ID0+IHsKICAgICAgICAgICAgbGV0IGdseXBoID0gbWF0Y2ggKCptdXRlZCwgKmxldmVsKSB7CiAgICAgICAgICAgICAgICAodHJ1ZSwgXykgPT4gJ1x1e0U3NEZ9JywKICAgICAgICAgICAgICAgIChfLCBsKSBpZiBsIDwgMC4wMSA9PiAnXHV7RTk5Mn0nLAogICAgICAgICAgICAgICAgKF8sIGwpIGlmIGwgPCAwLjM0ID0+ICdcdXtFOTkzfScsCiAgICAgICAgICAgICAgICAoXywgbCkgaWYgbCA8IDAuNjcgPT4gJ1x1e0U5OTR9JywKICAgICAgICAgICAgICAgIF8gPT4gJ1x1e0U5OTV9JywKICAgICAgICAgICAgfTsKICAgICAgICAgICAgbGV0IGRldGFpbCA9IGlmICptdXRlZCB7IHRyKCJNdXRlZCIpLmludG8oKSB9IGVsc2UgeyBmb3JtYXQhKCJ7fSUiLCAobGV2ZWwgKiAxMDAuMCkucm91bmQoKSBhcyB1MzIpIH07CiAgICAgICAgICAgIChnbHlwaCwgdHIoIlZvbHVtZSIpLmludG8oKSwgZGV0YWlsLCBTb21lKCpsZXZlbCkpCiAgICAgICAgfQogICAgICAgIFBvcHVwS2luZDo6TWljKG11dGVkKSA9PiB7CiAgICAgICAgICAgIGxldCBnbHlwaCA9IGlmICptdXRlZCB7ICdcdXtFQzU0fScgfSBlbHNlIHsgJ1x1e0U3MjB9JyB9OwogICAgICAgICAgICAoZ2x5cGgsIHRyKCJNaWNyb3Bob25lIikuaW50bygpLCBpZiAqbXV0ZWQgeyB0cigiTXV0ZWQiKS5pbnRvKCkgfSBlbHNlIHsgdHIoIk9uIikuaW50bygpIH0sIE5vbmUpCiAgICAgICAgfQogICAgICAgIFBvcHVwS2luZDo6Q2FwcyhvbikgPT4gKCdcdXtFNzY1fScsIHRyKCJDYXBzIExvY2siKS5pbnRvKCksIG9uX29mZigqb24pLCBOb25lKSwKICAgICAgICBQb3B1cEtpbmQ6OkJyaWdodG5lc3MoYikgPT4gKCdcdXtFNzA2fScsIHRyKCJCcmlnaHRuZXNzIikuaW50bygpLCBmb3JtYXQhKCJ7Yn0lIiksIFNvbWUoKmIgYXMgZjMyIC8gMTAwLjApKSwKICAgICAgICBQb3B1cEtpbmQ6OkJsdWV0b290aCB7IG5hbWUsIGJhdHRlcnkgfSA9PiB7CiAgICAgICAgICAgIGxldCBkZXRhaWwgPSBtYXRjaCBiYXR0ZXJ5IHsKICAgICAgICAgICAgICAgIFNvbWUoYikgPT4gZm9ybWF0ISgie30gwrcge2J9JSIsIHRyKCJDb25uZWN0ZWQiKSksCiAgICAgICAgICAgICAgICBOb25lID0+IHRyKCJDb25uZWN0ZWQiKS5pbnRvKCksCiAgICAgICAgICAgIH07CiAgICAgICAgICAgICgnXHV7RTcwMn0nLCBuYW1lLmNsb25lKCksIGRldGFpbCwgTm9uZSkKICAgICAgICB9CiAgICAgICAgUG9wdXBLaW5kOjpCbHVldG9vdGhHb25lIHsgbmFtZSB9ID0+ICgnXHV7RTcwMn0nLCBuYW1lLmNsb25lKCksIHRyKCJEaXNjb25uZWN0ZWQiKS5pbnRvKCksIE5vbmUpLAogICAgICAgIFBvcHVwS2luZDo6V2lmaSB7IG5hbWUsIGNvbm5lY3RlZCB9ID0+IHsKICAgICAgICAgICAgbGV0IHdvcmQgPSBpZiAqY29ubmVjdGVkIHsgdHIoIkNvbm5lY3RlZCIpIH0gZWxzZSB7IHRyKCJEaXNjb25uZWN0ZWQiKSB9OwogICAgICAgICAgICAoJ1x1e0U3MDF9JywgbmFtZS5jbG9uZSgpLCB3b3JkLmludG8oKSwgTm9uZSkKICAgICAgICB9CiAgICAgICAgUG9wdXBLaW5kOjpFcnJvcihtc2cpID0+ICgnXHV7RTc4M30nLCB0cigiU2V0dGluZ3MgZXJyb3IiKS5pbnRvKCksIG1zZy5jbG9uZSgpLCBOb25lKSwKICAgICAgICBQb3B1cEtpbmQ6OlRpbWVyIHsgbWludXRlcyB9ID0+ICgnXHV7RTkxNn0nLCB0cigiVGltZSdzIHVwIikuaW50bygpLCB0cmYoIllvdXIge30gbWludXRlIHRpbWVyIiwgJlttaW51dGVzXSksIE5vbmUpLAogICAgICAgIFBvcHVwS2luZDo6UmVtaW5kZXIgeyB3aGF0LCB3aGVuIH0gPT4gKCdcdXtFNzg3fScsIHdoYXQuY2xvbmUoKSwgd2hlbi5jbG9uZSgpLCBOb25lKSwKICAgICAgICBQb3B1cEtpbmQ6Ok5vdGlmaWNhdGlvbiB7IGFwcCwgdGl0bGUsIC4uIH0gPT4gKCdcdXtFQThGfScsIGFwcC5jbG9uZSgpLCB0aXRsZS5jbG9uZSgpLCBOb25lKSwKICAgICAgICBQb3B1cEtpbmQ6Ok5vdGUgeyBnbHlwaCwgdGl0bGUsIGRldGFpbCB9ID0+ICgqZ2x5cGgsIHRpdGxlLmNsb25lKCksIGRldGFpbC5jbG9uZSgpLCBOb25lKSwKICAgIH07CiAgICBsZXQgbXV0ZWQgPSBtYXRjaGVzIShrLCBQb3B1cEtpbmQ6OlZvbHVtZSB7IG11dGVkOiB0cnVlLCAuLiB9KTsKICAgIFBvcHVwQ29udGVudCB7IGdseXBoLCB0aXRsZSwgZGV0YWlsLCBsZXZlbCwgbXV0ZWQgfQp9CgovLy8gVGhlIHNtYWxsIHBpbGw6IGFuIGljb24sIHRoZW4gYSBiYXIgYW5kIGl0cyBudW1iZXIsIG9yIGEgbmFtZSBhbmQgYSB3b3JkLgpmbiBkcmF3X3NtYWxsKHA6ICZtdXQgUGFpbnRlciwgcjogUmVjdEYsIGM6ICZQb3B1cENvbnRlbnQpIHsKICAgIGxldCB0aGVtZSA9IHAudGhlbWUuY2xvbmUoKTsKICAgIGxldCBpY29uID0gUmVjdEYgeyB4OiByLnggKyAxMi4wLCB5OiByLnksIHc6IDIwLjAsIGg6IHIuaCB9OwogICAgcC5pY29uKGMuZ2x5cGgsIGljb24sIDE1LjAsIHRoZW1lLnRleHQpOwogICAgbGV0IHdvcmQgPSBUZXh0U3R5bGUgeyBzaXplOiAxMi41LCB3ZWlnaHQ6IDYwMCwgY29sb3I6IHRoZW1lLnRleHQsIGFsaWduOiBBbGlnbjo6UmlnaHQsIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgIGxldCAobGVmdCwgcmlnaHQpID0gKGljb24ueCArIGljb24udyArIDEwLjAsIHIueCArIHIudyAtIDE2LjApOwogICAgLy8gUm9vbSBmb3IgdGhlIHdvcmQsIGhvd2V2ZXIgbG9uZyBpdCBpcyBpbiB0aGlzIGxhbmd1YWdlLgogICAgbGV0IHdvcmRfdyA9IChwLnRleHRfd2lkdGgoJmMuZGV0YWlsLCAmd29yZCkuY2VpbCgpICsgMi4wKS5jbGFtcCg0Ni4wLCAocmlnaHQgLSBsZWZ0KSAvIDIuMCk7CiAgICBwLnRleHQoJmMuZGV0YWlsLCBSZWN0RiB7IHg6IHJpZ2h0IC0gd29yZF93LCB5OiByLnksIHc6IHdvcmRfdywgaDogci5oIH0sICZ3b3JkKTsKICAgIGxldCByZXN0ID0gUmVjdEYgeyB4OiBsZWZ0LCB5OiByLnksIHc6IHJpZ2h0IC0gd29yZF93IC0gOC4wIC0gbGVmdCwgaDogci5oIH07CiAgICBtYXRjaCBjLmxldmVsIHsKICAgICAgICBTb21lKGxldmVsKSA9PiB7CiAgICAgICAgICAgIGxldCBjb2xvciA9IGlmIGMubXV0ZWQgeyB0aGVtZS5zdWJ0ZXh0IH0gZWxzZSB7IHRoZW1lLmFjY2VudCB9OwogICAgICAgICAgICBwLnByb2dyZXNzKFJlY3RGIHsgeTogci55ICsgKHIuaCAtIDUuMCkgLyAyLjAsIGg6IDUuMCwgLi5yZXN0IH0sIGxldmVsLCBjb2xvcik7CiAgICAgICAgfQogICAgICAgIE5vbmUgPT4gcC50ZXh0KCZjLnRpdGxlLCByZXN0LCAmVGV4dFN0eWxlIHsgYWxpZ246IEFsaWduOjpMZWZ0LCAuLndvcmQgfSksCiAgICB9Cn0KCi8vLyBEcmF3cyBhIHBvcHVwIGZpbGxpbmcgYHJgICh0aGUgaXNsYW5kIGF0IHRoZSBwb3B1cCdzIHNpemUpLgpwdWIgZm4gZHJhdyhwOiAmbXV0IFBhaW50ZXIsIHI6IFJlY3RGLCBrOiAmUG9wdXBLaW5kKSB7CiAgICBsZXQgYyA9IHBvcHVwX2NvbnRlbnQoayk7CiAgICBpZiBrLnNpemUoKSA9PSBTaXplQ2xhc3M6OkxldmVsIHsKICAgICAgICByZXR1cm4gZHJhd19zbWFsbChwLCByLCAmYyk7CiAgICB9CiAgICBsZXQgdGhlbWUgPSBwLnRoZW1lLmNsb25lKCk7CiAgICBsZXQgYWNjZW50ID0gaWYgbWF0Y2hlcyEoaywgUG9wdXBLaW5kOjpFcnJvcihfKSkgeyBSZ2JhKDB4RkYsIDB4NkIsIDB4NkIsIDB4RkYpIH0gZWxzZSB7IHRoZW1lLmFjY2VudCB9OwogICAgbGV0IHRpbGUgPSBSZWN0RiB7IHg6IHIueCArIDEyLjAsIHk6IHIueSArIChyLmggLSA0MC4wKSAvIDIuMCwgdzogNDAuMCwgaDogNDAuMCB9OwogICAgLy8gQSBub3RpZmljYXRpb24gc2hvd3MgaXRzIGFwcCdzIG93biBwaWN0dXJlIG9uY2UgaXQgaXMgcmVhZHkgKCMyNCkuCiAgICBsZXQgYXBwID0gbWF0Y2ggayB7CiAgICAgICAgUG9wdXBLaW5kOjpOb3RpZmljYXRpb24geyBhdW1pZCwgLi4gfSA9PiBjcmF0ZTo6dWk6OmFwcF9pY29uczo6Z2V0KGF1bWlkKSwKICAgICAgICBfID0+IE5vbmUsCiAgICB9OwogICAgbWF0Y2ggYXBwIHsKICAgICAgICBTb21lKGJtcCkgPT4gcC5zY2FsZWRfaW1hZ2UoJmJtcCwgUmVjdEYgeyB4OiB0aWxlLnggKyA0LjAsIHk6IHRpbGUueSArIDQuMCwgdzogMzIuMCwgaDogMzIuMCB9KSwKICAgICAgICBOb25lID0+IHsKICAgICAgICAgICAgcC5yb3VuZF9yZWN0KHRpbGUsIDEyLjAsIFJnYmEoYWNjZW50LjAsIGFjY2VudC4xLCBhY2NlbnQuMiwgMHgyRSkpOwogICAgICAgICAgICBwLmljb24oYy5nbHlwaCwgdGlsZSwgMTguMCwgYWNjZW50KTsKICAgICAgICB9CiAgICB9CgogICAgbGV0IHRleHRfeCA9IHRpbGUueCArIHRpbGUudyArIDEyLjA7CiAgICBsZXQgdGV4dF93ID0gci54ICsgci53IC0gMTYuMCAtIHRleHRfeDsKICAgIGxldCB0aXRsZSA9IFRleHRTdHlsZSB7IHNpemU6IDEzLjAsIHdlaWdodDogNjAwLCBjb2xvcjogdGhlbWUudGV4dCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgbGV0IHN1YiA9IFRleHRTdHlsZSB7IHNpemU6IDEyLjAsIHdlaWdodDogNDAwLCBjb2xvcjogdGhlbWUuc3VidGV4dCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgcC50ZXh0KCZjLnRpdGxlLCBSZWN0RiB7IHg6IHRleHRfeCwgeTogci55ICsgMTAuMCwgdzogdGV4dF93LCBoOiAyMC4wIH0sICZ0aXRsZSk7CiAgICBwLnRleHQoJmMuZGV0YWlsLCBSZWN0RiB7IHg6IHRleHRfeCwgeTogci55ICsgMzAuMCwgdzogdGV4dF93LCBoOiAxOC4wIH0sICZzdWIpOwp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiB2b2x1bWVfY29udGVudF9zaG93c19wZXJjZW50X2FuZF9tdXRlX2dseXBoKCkgewogICAgICAgIGxldCBjID0gcG9wdXBfY29udGVudCgmUG9wdXBLaW5kOjpWb2x1bWUgeyBsZXZlbDogMC40MiwgbXV0ZWQ6IGZhbHNlIH0pOwogICAgICAgIGFzc2VydF9lcSEoKGMudGl0bGUuYXNfc3RyKCksIGMuZGV0YWlsLmFzX3N0cigpLCBjLmxldmVsKSwgKCJWb2x1bWUiLCAiNDIlIiwgU29tZSgwLjQyKSkpOwogICAgICAgIGxldCBtID0gcG9wdXBfY29udGVudCgmUG9wdXBLaW5kOjpWb2x1bWUgeyBsZXZlbDogMC40MiwgbXV0ZWQ6IHRydWUgfSk7CiAgICAgICAgYXNzZXJ0X2VxISgobS5nbHlwaCwgbS5kZXRhaWwuYXNfc3RyKCkpLCAoJ1x1e0U3NEZ9JywgIk11dGVkIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfZGV2aWNlX29yX25ldHdvcmtfdGhhdF9nb2VzX2F3YXlfc2F5c19kaXNjb25uZWN0ZWQoKSB7CiAgICAgICAgLy8gIzc0LCB3aXRoIG5hbWVzIG1hZGUgdXAgaGVyZS4KICAgICAgICBsZXQgYiA9IHBvcHVwX2NvbnRlbnQoJlBvcHVwS2luZDo6Qmx1ZXRvb3RoR29uZSB7IG5hbWU6ICJCdWRzIi5pbnRvKCkgfSk7CiAgICAgICAgYXNzZXJ0X2VxISgoYi5nbHlwaCwgYi50aXRsZS5hc19zdHIoKSwgYi5kZXRhaWwuYXNfc3RyKCkpLCAoJ1x1e0U3MDJ9JywgIkJ1ZHMiLCAiRGlzY29ubmVjdGVkIikpOwogICAgICAgIGxldCBvbiA9IHBvcHVwX2NvbnRlbnQoJlBvcHVwS2luZDo6V2lmaSB7IG5hbWU6ICJIb21lIi5pbnRvKCksIGNvbm5lY3RlZDogdHJ1ZSB9KTsKICAgICAgICBhc3NlcnRfZXEhKChvbi50aXRsZS5hc19zdHIoKSwgb24uZGV0YWlsLmFzX3N0cigpKSwgKCJIb21lIiwgIkNvbm5lY3RlZCIpKTsKICAgICAgICBsZXQgb2ZmID0gcG9wdXBfY29udGVudCgmUG9wdXBLaW5kOjpXaWZpIHsgbmFtZTogIkhvbWUiLmludG8oKSwgY29ubmVjdGVkOiBmYWxzZSB9KTsKICAgICAgICBhc3NlcnRfZXEhKG9mZi5kZXRhaWwsICJEaXNjb25uZWN0ZWQiKTsKICAgICAgICBmb3IgayBpbiBbUG9wdXBLaW5kOjpCbHVldG9vdGhHb25lIHsgbmFtZTogIngiLmludG8oKSB9LCBQb3B1cEtpbmQ6OldpZmkgeyBuYW1lOiAieCIuaW50bygpLCBjb25uZWN0ZWQ6IHRydWUgfV0gewogICAgICAgICAgICBhc3NlcnRfZXEhKGsuc2l6ZSgpLCBTaXplQ2xhc3M6OlBvcHVwKTsKICAgICAgICB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYmx1ZXRvb3RoX2NvbnRlbnRfc2hvd3NfYmF0dGVyeV93aGVuX2tub3duKCkgewogICAgICAgIGxldCBjID0gcG9wdXBfY29udGVudCgmUG9wdXBLaW5kOjpCbHVldG9vdGggeyBuYW1lOiAiQnVkcyIuaW50bygpLCBiYXR0ZXJ5OiBTb21lKDgwKSB9KTsKICAgICAgICBhc3NlcnRfZXEhKChjLnRpdGxlLmFzX3N0cigpLCBjLmRldGFpbC5hc19zdHIoKSwgYy5sZXZlbCksICgiQnVkcyIsICJDb25uZWN0ZWQgwrcgODAlIiwgTm9uZSkpOwogICAgICAgIGxldCBuID0gcG9wdXBfY29udGVudCgmUG9wdXBLaW5kOjpCbHVldG9vdGggeyBuYW1lOiAiTW91c2UiLmludG8oKSwgYmF0dGVyeTogTm9uZSB9KTsKICAgICAgICBhc3NlcnRfZXEhKG4uZGV0YWlsLCAiQ29ubmVjdGVkIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gY2Fwc19hbmRfbWljX2NvbnRlbnQoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShwb3B1cF9jb250ZW50KCZQb3B1cEtpbmQ6OkNhcHModHJ1ZSkpLmRldGFpbCwgIk9uIik7CiAgICAgICAgYXNzZXJ0X2VxIShwb3B1cF9jb250ZW50KCZQb3B1cEtpbmQ6Ok1pYyh0cnVlKSkuZ2x5cGgsICdcdXtFQzU0fScpOwogICAgICAgIGFzc2VydF9lcSEocG9wdXBfY29udGVudCgmUG9wdXBLaW5kOjpCcmlnaHRuZXNzKDcwKSkubGV2ZWwsIFNvbWUoMC43KSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gc2FtZV9raW5kX3JlcGxhY2VzX2FuZF9leHRlbmRzKCkgewogICAgICAgIGxldCBtdXQgcSA9IFBvcHVwUXVldWU6OmRlZmF1bHQoKTsKICAgICAgICBxLnB1c2goUG9wdXBLaW5kOjpWb2x1bWUgeyBsZXZlbDogMC4yLCBtdXRlZDogZmFsc2UgfSwgMCwgMTUwMCk7CiAgICAgICAgcS5wdXNoKFBvcHVwS2luZDo6Vm9sdW1lIHsgbGV2ZWw6IDAuNCwgbXV0ZWQ6IGZhbHNlIH0sIDEwMDAsIDE1MDApOwogICAgICAgIGFzc2VydF9lcSEocS5jdXJyZW50KDI0MDApLCBTb21lKCZQb3B1cEtpbmQ6OlZvbHVtZSB7IGxldmVsOiAwLjQsIG11dGVkOiBmYWxzZSB9KSk7CiAgICAgICAgYXNzZXJ0X2VxIShxLmN1cnJlbnQoMjYwMCksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGRpZmZlcmVudF9raW5kX3F1ZXVlc19maWZvKCkgewogICAgICAgIGxldCBtdXQgcSA9IFBvcHVwUXVldWU6OmRlZmF1bHQoKTsKICAgICAgICBxLnB1c2goUG9wdXBLaW5kOjpDYXBzKHRydWUpLCAwLCAxNTAwKTsKICAgICAgICBxLnB1c2goUG9wdXBLaW5kOjpNaWModHJ1ZSksIDEwMCwgMTUwMCk7CiAgICAgICAgYXNzZXJ0X2VxIShxLmN1cnJlbnQoMjAwKSwgU29tZSgmUG9wdXBLaW5kOjpDYXBzKHRydWUpKSk7CiAgICAgICAgYXNzZXJ0X2VxIShxLmN1cnJlbnQoMTYwMCksIFNvbWUoJlBvcHVwS2luZDo6TWljKHRydWUpKSk7CiAgICAgICAgYXNzZXJ0X2VxIShxLmN1cnJlbnQoMzIwMCksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHR3b19yZW1pbmRlcnNfZm9yX3RoZV9zYW1lX3RpbWVfYm90aF9zaG93KCkgewogICAgICAgIGxldCByID0gfHdoYXQ6ICZzdHJ8IFBvcHVwS2luZDo6UmVtaW5kZXIgeyB3aGF0OiB3aGF0LmludG8oKSwgd2hlbjogIlRvZGF5LCAxODowMCIuaW50bygpIH07CiAgICAgICAgbGV0IG11dCBxID0gUG9wdXBRdWV1ZTo6ZGVmYXVsdCgpOwogICAgICAgIHEucHVzaChyKCJhIiksIDAsIDEwMDApOwogICAgICAgIHEucHVzaChyKCJiIiksIDAsIDEwMDApOwogICAgICAgIHEucHVzaChyKCJjIiksIDAsIDEwMDApOwogICAgICAgIGFzc2VydF9lcSEocS5jdXJyZW50KFJFTUlOREVSX01TIC0gMSksIFNvbWUoJnIoImEiKSkpOwogICAgICAgIGFzc2VydF9lcSEocS5jdXJyZW50KFJFTUlOREVSX01TICsgMSksIFNvbWUoJnIoImIiKSkpOwogICAgICAgIGFzc2VydF9lcSEocS5jdXJyZW50KDIgKiBSRU1JTkRFUl9NUyArIDEpLCBTb21lKCZyKCJjIikpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvcGVuaW5nX3RoZV9pc2xhbmRfa2VlcHNfdGhlX3JlbWluZGVyc19ub3Rfc2hvd25feWV0KCkgewogICAgICAgIGxldCByID0gfHdoYXQ6ICZzdHJ8IFBvcHVwS2luZDo6UmVtaW5kZXIgeyB3aGF0OiB3aGF0LmludG8oKSwgd2hlbjogIlRvZGF5LCAxODowMCIuaW50bygpIH07CiAgICAgICAgbGV0IG11dCBxID0gUG9wdXBRdWV1ZTo6ZGVmYXVsdCgpOwogICAgICAgIHEucHVzaChyKCJzZWVuIiksIDAsIDEwMDApOwogICAgICAgIHEucHVzaChQb3B1cEtpbmQ6OlRpbWVyIHsgbWludXRlczogNSB9LCAwLCAxMDAwKTsKICAgICAgICBxLnB1c2gocigibmV4dCIpLCAwLCAxMDAwKTsKICAgICAgICBhc3NlcnRfZXEhKHEuY2xlYXIoKSwgW3IoIm5leHQiKV0pOwogICAgICAgIGFzc2VydF9lcSEocS5jdXJyZW50KDApLCBOb25lKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBleHBpcmVkX3BvcHVwX2FkdmFuY2VzKCkgewogICAgICAgIGxldCBtdXQgcSA9IFBvcHVwUXVldWU6OmRlZmF1bHQoKTsKICAgICAgICBxLnB1c2goUG9wdXBLaW5kOjpCcmlnaHRuZXNzKDUwKSwgMCwgMTAwMCk7CiAgICAgICAgcS5wdXNoKFBvcHVwS2luZDo6Q2FwcyhmYWxzZSksIDAsIDEwMDApOwogICAgICAgIGFzc2VydF9lcSEocS5jdXJyZW50KDEwMDEpLCBTb21lKCZQb3B1cEtpbmQ6OkNhcHMoZmFsc2UpKSk7CiAgICAgICAgYXNzZXJ0IShxLmRlYWRsaW5lKCkuaXNfc29tZSgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBlcnJvcl91c2VzXzUwMDBtcygpIHsKICAgICAgICBsZXQgbXV0IHEgPSBQb3B1cFF1ZXVlOjpkZWZhdWx0KCk7CiAgICAgICAgcS5wdXNoKFBvcHVwS2luZDo6RXJyb3IoImJhZCIuaW50bygpKSwgMCwgMTUwMCk7CiAgICAgICAgYXNzZXJ0IShxLmN1cnJlbnQoNDk5OSkuaXNfc29tZSgpKTsKICAgICAgICBhc3NlcnQhKHEuY3VycmVudCg1MDAxKS5pc19ub25lKCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGJsdWV0b290aF9hbmRfbm90aWZpY2F0aW9uX3VzZV8zMDAwbXMoKSB7CiAgICAgICAgbGV0IG11dCBxID0gUG9wdXBRdWV1ZTo6ZGVmYXVsdCgpOwogICAgICAgIHEucHVzaChQb3B1cEtpbmQ6OkJsdWV0b290aCB7IG5hbWU6ICJCdWRzIi5pbnRvKCksIGJhdHRlcnk6IFNvbWUoODApIH0sIDAsIDE1MDApOwogICAgICAgIGFzc2VydCEocS5jdXJyZW50KDI5OTkpLmlzX3NvbWUoKSk7CiAgICAgICAgYXNzZXJ0IShxLmN1cnJlbnQoMzAwMSkuaXNfbm9uZSgpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBzYW1lX2tpbmRfd2FpdGluZ19pbl9xdWV1ZV9pc191cGRhdGVkX2luX3BsYWNlKCkgewogICAgICAgIGxldCBtdXQgcSA9IFBvcHVwUXVldWU6OmRlZmF1bHQoKTsKICAgICAgICBxLnB1c2goUG9wdXBLaW5kOjpDYXBzKHRydWUpLCAwLCAxMDAwKTsKICAgICAgICBxLnB1c2goUG9wdXBLaW5kOjpWb2x1bWUgeyBsZXZlbDogMC4xLCBtdXRlZDogZmFsc2UgfSwgMCwgMTAwMCk7CiAgICAgICAgcS5wdXNoKFBvcHVwS2luZDo6Vm9sdW1lIHsgbGV2ZWw6IDAuOSwgbXV0ZWQ6IGZhbHNlIH0sIDEwLCAxMDAwKTsKICAgICAgICBhc3NlcnRfZXEhKHEuY3VycmVudCgxMDAxKSwgU29tZSgmUG9wdXBLaW5kOjpWb2x1bWUgeyBsZXZlbDogMC45LCBtdXRlZDogZmFsc2UgfSkpOwogICAgfQp9Cg==
+//! Short popups (volume, mic, caps lock, brightness, Bluetooth, errors,
+//! notifications), one at a time: levels and single words in a small pill,
+//! the rest at `SizeClass::Popup`.
+
+pub mod osd;
+pub mod sources;
+pub mod volume_keys;
+
+use std::collections::VecDeque;
+use std::mem::discriminant;
+
+use crate::i18n::{tr, trf};
+use crate::config::Rgba;
+use crate::layout::{RectF, SizeClass};
+use crate::ui::painter::{Align, Painter, TextStyle};
+
+#[derive(Clone, Debug, PartialEq)]
+pub enum PopupKind {
+    Volume { level: f32, muted: bool },
+    Mic(bool),
+    Caps(bool),
+    Brightness(u8),
+    Bluetooth { name: String, battery: Option<u8> },
+    /// A Bluetooth device went away (#74).
+    BluetoothGone { name: String },
+    /// A Wi-Fi network joined, or left (#74).
+    Wifi { name: String, connected: bool },
+    Error(String),
+    /// The Widgets tab's timer ran out.
+    Timer { minutes: u32 },
+    /// A reminder from the Calendar tab.
+    Reminder { what: String, when: String },
+    /// `aumid`: the app it came from, opened by a click (empty: unknown).
+    Notification { app: String, title: String, aumid: String },
+    /// Something the Tools tab has done (or couldn't do).
+    Note { glyph: char, title: String, detail: String },
+}
+
+const ERROR_MS: u64 = 5000;
+const TIMER_MS: u64 = 8000;
+const REMINDER_MS: u64 = 12_000;
+const LONG_MS: u64 = 3000;
+
+impl PopupKind {
+    /// How long this kind shows; `configured` is `popups.duration_ms`.
+    fn duration(&self, configured: u64) -> u64 {
+        match self {
+            PopupKind::Error(_) => ERROR_MS,
+            PopupKind::Timer { .. } => TIMER_MS,
+            PopupKind::Reminder { .. } => REMINDER_MS,
+            PopupKind::Bluetooth { .. } | PopupKind::BluetoothGone { .. } | PopupKind::Wifi { .. } | PopupKind::Notification { .. } | PopupKind::Note { .. } => LONG_MS,
+            _ => configured,
+        }
+    }
+
+    /// The island's size for it.
+    pub fn size(&self) -> SizeClass {
+        match self {
+            PopupKind::Volume { .. } | PopupKind::Brightness(_) | PopupKind::Mic(_) | PopupKind::Caps(_) => SizeClass::Level,
+            PopupKind::Bluetooth { .. } | PopupKind::BluetoothGone { .. } | PopupKind::Wifi { .. } | PopupKind::Error(_) | PopupKind::Timer { .. } | PopupKind::Reminder { .. } | PopupKind::Notification { .. } | PopupKind::Note { .. } => {
+                SizeClass::Popup
+            },
+        }
+    }
+
+    /// Windows has a popup of its own for it.
+    pub fn doubles_windows(&self) -> bool {
+        matches!(self, PopupKind::Volume { .. } | PopupKind::Brightness(_))
+    }
+
+    /// Waits until it can be seen, when the island is hidden or open.
+    pub fn can_wait(&self) -> bool {
+        matches!(self, PopupKind::Reminder { .. })
+    }
+
+    /// `other` takes its place; two reminders both show.
+    fn same_variant(&self, other: &PopupKind) -> bool {
+        discriminant(self) == discriminant(other) && (!self.can_wait() || self == other)
+    }
+}
+
+/// One popup at a time. A popup of the same kind replaces the showing one
+/// (or a waiting one) and restarts its timer; other kinds wait in order. A
+/// waiting popup's time starts when the one before it ends.
+#[derive(Default)]
+pub struct PopupQueue {
+    showing: Option<(PopupKind, u64)>,
+    waiting: VecDeque<(PopupKind, u64)>,
+}
+
+impl PopupQueue {
+    pub fn push(&mut self, k: PopupKind, now_ms: u64, duration_ms: u64) {
+        let dur = k.duration(duration_ms);
+        if let Some((cur, deadline)) = &mut self.showing {
+            if cur.same_variant(&k) {
+                *cur = k;
+                *deadline = now_ms + dur;
+                return;
+            }
+        } else {
+            self.showing = Some((k, now_ms + dur));
+            return;
+        }
+        if let Some(slot) = self.waiting.iter_mut().find(|(w, _)| w.same_variant(&k)) {
+            *slot = (k, dur);
+        } else {
+            self.waiting.push_back((k, dur));
+        }
+    }
+
+    /// The popup to show at `now_ms`, advancing past expired ones.
+    pub fn current(&mut self, now_ms: u64) -> Option<&PopupKind> {
+        while let Some((_, deadline)) = self.showing {
+            if now_ms < deadline {
+                break;
+            }
+            self.showing = self.waiting.pop_front().map(|(k, d)| (k, deadline + d));
+        }
+        self.showing.as_ref().map(|(k, _)| k)
+    }
+
+    /// When the showing popup ends (for arming a one-shot timer).
+    pub fn deadline(&self) -> Option<u64> {
+        self.showing.as_ref().map(|(_, d)| *d)
+    }
+
+    /// Empties it; those that hadn't shown yet and must be seen come back.
+    pub fn clear(&mut self) -> Vec<PopupKind> {
+        self.showing = None;
+        self.waiting.drain(..).map(|(k, _)| k).filter(PopupKind::can_wait).collect()
+    }
+}
+
+/// What a popup shows: an icon, a title, a detail line and optionally a level bar.
+#[derive(Clone, Debug, PartialEq)]
+pub struct PopupContent {
+    pub glyph: char,
+    pub title: String,
+    pub detail: String,
+    /// 0..=1 for level popups (volume, brightness).
+    pub level: Option<f32>,
+    /// Muted: its level bar is dimmed.
+    pub muted: bool,
+}
+
+fn on_off(b: bool) -> String {
+    if b { tr("On").into() } else { tr("Off").into() }
+}
+
+pub fn popup_content(k: &PopupKind) -> PopupContent {
+    let (glyph, title, detail, level) = match k {
+        PopupKind::Volume { level, muted } => {
+            let glyph = match (*muted, *level) {
+                (true, _) => '\u{E74F}',
+                (_, l) if l < 0.01 => '\u{E992}',
+                (_, l) if l < 0.34 => '\u{E993}',
+                (_, l) if l < 0.67 => '\u{E994}',
+                _ => '\u{E995}',
+            };
+            let detail = if *muted { tr("Muted").into() } else { format!("{}%", (level * 100.0).round() as u32) };
+            (glyph, tr("Volume").into(), detail, Some(*level))
+        }
+        PopupKind::Mic(muted) => {
+            let glyph = if *muted { '\u{EC54}' } else { '\u{E720}' };
+            (glyph, tr("Microphone").into(), if *muted { tr("Muted").into() } else { tr("On").into() }, None)
+        }
+        PopupKind::Caps(on) => ('\u{E765}', tr("Caps Lock").into(), on_off(*on), None),
+        PopupKind::Brightness(b) => ('\u{E706}', tr("Brightness").into(), format!("{b}%"), Some(*b as f32 / 100.0)),
+        PopupKind::Bluetooth { name, battery } => {
+            let detail = match battery {
+                Some(b) => format!("{} · {b}%", tr("Connected")),
+                None => tr("Connected").into(),
+            };
+            ('\u{E702}', name.clone(), detail, None)
+        }
+        PopupKind::BluetoothGone { name } => ('\u{E702}', name.clone(), tr("Disconnected").into(), None),
+        PopupKind::Wifi { name, connected } => {
+            let word = if *connected { tr("Connected") } else { tr("Disconnected") };
+            ('\u{E701}', name.clone(), word.into(), None)
+        }
+        PopupKind::Error(msg) => ('\u{E783}', tr("Settings error").into(), msg.clone(), None),
+        PopupKind::Timer { minutes } => ('\u{E916}', tr("Time's up").into(), trf("Your {} minute timer", &[minutes]), None),
+        PopupKind::Reminder { what, when } => ('\u{E787}', what.clone(), when.clone(), None),
+        PopupKind::Notification { app, title, .. } => ('\u{EA8F}', app.clone(), title.clone(), None),
+        PopupKind::Note { glyph, title, detail } => (*glyph, title.clone(), detail.clone(), None),
+    };
+    let muted = matches!(k, PopupKind::Volume { muted: true, .. });
+    PopupContent { glyph, title, detail, level, muted }
+}
+
+/// The small pill: an icon, then a bar and its number, or a name and a word.
+fn draw_small(p: &mut Painter, r: RectF, c: &PopupContent) {
+    let theme = p.theme.clone();
+    let icon = RectF { x: r.x + 12.0, y: r.y, w: 20.0, h: r.h };
+    p.icon(c.glyph, icon, 15.0, theme.text);
+    let word = TextStyle { size: 12.5, weight: 600, color: theme.text, align: Align::Right, ..TextStyle::default() };
+    let (left, right) = (icon.x + icon.w + 10.0, r.x + r.w - 16.0);
+    // Room for the word, however long it is in this language.
+    let word_w = (p.text_width(&c.detail, &word).ceil() + 2.0).clamp(46.0, (right - left) / 2.0);
+    p.text(&c.detail, RectF { x: right - word_w, y: r.y, w: word_w, h: r.h }, &word);
+    let rest = RectF { x: left, y: r.y, w: right - word_w - 8.0 - left, h: r.h };
+    match c.level {
+        Some(level) => {
+            let color = if c.muted { theme.subtext } else { theme.accent };
+            p.progress(RectF { y: r.y + (r.h - 5.0) / 2.0, h: 5.0, ..rest }, level, color);
+        }
+        None => p.text(&c.title, rest, &TextStyle { align: Align::Left, ..word }),
+    }
+}
+
+/// Draws a popup filling `r` (the island at the popup's size).
+pub fn draw(p: &mut Painter, r: RectF, k: &PopupKind) {
+    let c = popup_content(k);
+    if k.size() == SizeClass::Level {
+        return draw_small(p, r, &c);
+    }
+    let theme = p.theme.clone();
+    let accent = if matches!(k, PopupKind::Error(_)) { Rgba(0xFF, 0x6B, 0x6B, 0xFF) } else { theme.accent };
+    let tile = RectF { x: r.x + 12.0, y: r.y + (r.h - 40.0) / 2.0, w: 40.0, h: 40.0 };
+    // A notification shows its app's own picture once it is ready (#24).
+    let app = match k {
+        PopupKind::Notification { aumid, .. } => crate::ui::app_icons::get(aumid),
+        _ => None,
+    };
+    match app {
+        Some(bmp) => p.scaled_image(&bmp, RectF { x: tile.x + 4.0, y: tile.y + 4.0, w: 32.0, h: 32.0 }),
+        None => {
+            p.round_rect(tile, 12.0, Rgba(accent.0, accent.1, accent.2, 0x2E));
+            p.icon(c.glyph, tile, 18.0, accent);
+        }
+    }
+
+    let text_x = tile.x + tile.w + 12.0;
+    let text_w = r.x + r.w - 16.0 - text_x;
+    let title = TextStyle { size: 13.0, weight: 600, color: theme.text, ..TextStyle::default() };
+    let sub = TextStyle { size: 12.0, weight: 400, color: theme.subtext, ..TextStyle::default() };
+    p.text(&c.title, RectF { x: text_x, y: r.y + 10.0, w: text_w, h: 20.0 }, &title);
+    p.text(&c.detail, RectF { x: text_x, y: r.y + 30.0, w: text_w, h: 18.0 }, &sub);
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn volume_content_shows_percent_and_mute_glyph() {
+        let c = popup_content(&PopupKind::Volume { level: 0.42, muted: false });
+        assert_eq!((c.title.as_str(), c.detail.as_str(), c.level), ("Volume", "42%", Some(0.42)));
+        let m = popup_content(&PopupKind::Volume { level: 0.42, muted: true });
+        assert_eq!((m.glyph, m.detail.as_str()), ('\u{E74F}', "Muted"));
+    }
+
+    #[test]
+    fn a_device_or_network_that_goes_away_says_disconnected() {
+        // #74, with names made up here.
+        let b = popup_content(&PopupKind::BluetoothGone { name: "Buds".into() });
+        assert_eq!((b.glyph, b.title.as_str(), b.detail.as_str()), ('\u{E702}', "Buds", "Disconnected"));
+        let on = popup_content(&PopupKind::Wifi { name: "Home".into(), connected: true });
+        assert_eq!((on.title.as_str(), on.detail.as_str()), ("Home", "Connected"));
+        let off = popup_content(&PopupKind::Wifi { name: "Home".into(), connected: false });
+        assert_eq!(off.detail, "Disconnected");
+        for k in [PopupKind::BluetoothGone { name: "x".into() }, PopupKind::Wifi { name: "x".into(), connected: true }] {
+            assert_eq!(k.size(), SizeClass::Popup);
+        }
+    }
+
+    #[test]
+    fn bluetooth_content_shows_battery_when_known() {
+        let c = popup_content(&PopupKind::Bluetooth { name: "Buds".into(), battery: Some(80) });
+        assert_eq!((c.title.as_str(), c.detail.as_str(), c.level), ("Buds", "Connected · 80%", None));
+        let n = popup_content(&PopupKind::Bluetooth { name: "Mouse".into(), battery: None });
+        assert_eq!(n.detail, "Connected");
+    }
+
+    #[test]
+    fn caps_and_mic_content() {
+        assert_eq!(popup_content(&PopupKind::Caps(true)).detail, "On");
+        assert_eq!(popup_content(&PopupKind::Mic(true)).glyph, '\u{EC54}');
+        assert_eq!(popup_content(&PopupKind::Brightness(70)).level, Some(0.7));
+    }
+
+    #[test]
+    fn same_kind_replaces_and_extends() {
+        let mut q = PopupQueue::default();
+        q.push(PopupKind::Volume { level: 0.2, muted: false }, 0, 1500);
+        q.push(PopupKind::Volume { level: 0.4, muted: false }, 1000, 1500);
+        assert_eq!(q.current(2400), Some(&PopupKind::Volume { level: 0.4, muted: false }));
+        assert_eq!(q.current(2600), None);
+    }
+
+    #[test]
+    fn different_kind_queues_fifo() {
+        let mut q = PopupQueue::default();
+        q.push(PopupKind::Caps(true), 0, 1500);
+        q.push(PopupKind::Mic(true), 100, 1500);
+        assert_eq!(q.current(200), Some(&PopupKind::Caps(true)));
+        assert_eq!(q.current(1600), Some(&PopupKind::Mic(true)));
+        assert_eq!(q.current(3200), None);
+    }
+
+    #[test]
+    fn two_reminders_for_the_same_time_both_show() {
+        let r = |what: &str| PopupKind::Reminder { what: what.into(), when: "Today, 18:00".into() };
+        let mut q = PopupQueue::default();
+        q.push(r("a"), 0, 1000);
+        q.push(r("b"), 0, 1000);
+        q.push(r("c"), 0, 1000);
+        assert_eq!(q.current(REMINDER_MS - 1), Some(&r("a")));
+        assert_eq!(q.current(REMINDER_MS + 1), Some(&r("b")));
+        assert_eq!(q.current(2 * REMINDER_MS + 1), Some(&r("c")));
+    }
+
+    #[test]
+    fn opening_the_island_keeps_the_reminders_not_shown_yet() {
+        let r = |what: &str| PopupKind::Reminder { what: what.into(), when: "Today, 18:00".into() };
+        let mut q = PopupQueue::default();
+        q.push(r("seen"), 0, 1000);
+        q.push(PopupKind::Timer { minutes: 5 }, 0, 1000);
+        q.push(r("next"), 0, 1000);
+        assert_eq!(q.clear(), [r("next")]);
+        assert_eq!(q.current(0), None);
+    }
+
+    #[test]
+    fn expired_popup_advances() {
+        let mut q = PopupQueue::default();
+        q.push(PopupKind::Brightness(50), 0, 1000);
+        q.push(PopupKind::Caps(false), 0, 1000);
+        assert_eq!(q.current(1001), Some(&PopupKind::Caps(false)));
+        assert!(q.deadline().is_some());
+    }
+
+    #[test]
+    fn error_uses_5000ms() {
+        let mut q = PopupQueue::default();
+        q.push(PopupKind::Error("bad".into()), 0, 1500);
+        assert!(q.current(4999).is_some());
+        assert!(q.current(5001).is_none());
+    }
+
+    #[test]
+    fn bluetooth_and_notification_use_3000ms() {
+        let mut q = PopupQueue::default();
+        q.push(PopupKind::Bluetooth { name: "Buds".into(), battery: Some(80) }, 0, 1500);
+        assert!(q.current(2999).is_some());
+        assert!(q.current(3001).is_none());
+    }
+
+    #[test]
+    fn same_kind_waiting_in_queue_is_updated_in_place() {
+        let mut q = PopupQueue::default();
+        q.push(PopupKind::Caps(true), 0, 1000);
+        q.push(PopupKind::Volume { level: 0.1, muted: false }, 0, 1000);
+        q.push(PopupKind::Volume { level: 0.9, muted: false }, 10, 1000);
+        assert_eq!(q.current(1001), Some(&PopupKind::Volume { level: 0.9, muted: false }));
+    }
+}

@@ -1,1 +1,87 @@
-Ly8hIFBpY3R1cmVzIGFzIHRoZSBwYWdlcyBvZiBhIFBERiwgd3JpdHRlbiBieSBoYW5kOiBlYWNoIHBhZ2UgaG9sZHMgb25lCi8vISBKUEVHLCBlZGdlIHRvIGVkZ2UuCgovLy8gQSBKUEVHIGFuZCBpdHMgc2l6ZSBpbiBwaXhlbHMuCnB1YiBzdHJ1Y3QgUGFnZSB7CiAgICBwdWIganBlZzogVmVjPHU4PiwKICAgIHB1YiBzaXplOiAodTMyLCB1MzIpLAp9CgovLy8gQW4gQTQgc2hlZXQncyBsb25nIHNpZGUgaW4gcG9pbnRzOiBwYWdlcyBwcmludCBhdCBhIHVzdWFsIHNpemUuCmNvbnN0IExPTkdfU0lERTogZjMyID0gODQyLjA7CgovLy8gQSBwYWdlJ3Mgc2l6ZSBpbiBwb2ludHMsIGluIHRoZSBzaGFwZSBvZiBpdHMgcGljdHVyZS4KZm4gcGFnZV9zaXplKCh3LCBoKTogKHUzMiwgdTMyKSkgLT4gKGYzMiwgZjMyKSB7CiAgICBsZXQgayA9IExPTkdfU0lERSAvIHcubWF4KGgpLm1heCgxKSBhcyBmMzI7CiAgICAody5tYXgoMSkgYXMgZjMyICogaywgaC5tYXgoMSkgYXMgZjMyICogaykKfQoKLy8vIFRoZSB3aG9sZSBmaWxlLiBPYmplY3RzOiAxIHRoZSBjYXRhbG9ndWUsIDIgdGhlIGxpc3Qgb2YgcGFnZXMsIHRoZW4gZm9yCi8vLyBlYWNoIHBhZ2UgaXRzZWxmLCB3aGF0IGlzIGRyYXduIG9uIGl0LCBhbmQgaXRzIHBpY3R1cmUuCnB1YiBmbiB3cml0ZShwYWdlczogJltQYWdlXSkgLT4gVmVjPHU4PiB7CiAgICBsZXQgbXV0IG91dDogVmVjPHU4PiA9IGIiJVBERi0xLjRcbiVceEUyXHhFM1x4Q0ZceEQzXG4iLnRvX3ZlYygpOwogICAgbGV0IG11dCBzdGFydHMgPSBWZWM6Om5ldygpOwogICAgbGV0IG11dCBvYmplY3QgPSB8b3V0OiAmbXV0IFZlYzx1OD4sIGJvZHk6ICZbJlt1OF1dfCB7CiAgICAgICAgc3RhcnRzLnB1c2gob3V0LmxlbigpKTsKICAgICAgICBvdXQuZXh0ZW5kX2Zyb21fc2xpY2UoZm9ybWF0ISgie30gMCBvYmpcbiIsIHN0YXJ0cy5sZW4oKSkuYXNfYnl0ZXMoKSk7CiAgICAgICAgYm9keS5pdGVyKCkuZm9yX2VhY2gofGJ8IG91dC5leHRlbmRfZnJvbV9zbGljZShiKSk7CiAgICAgICAgb3V0LmV4dGVuZF9mcm9tX3NsaWNlKGIiXG5lbmRvYmpcbiIpOwogICAgfTsKICAgIG9iamVjdCgmbXV0IG91dCwgJltiIjw8IC9UeXBlIC9DYXRhbG9nIC9QYWdlcyAyIDAgUiA+PiJdKTsKICAgIGxldCBraWRzOiBWZWM8U3RyaW5nPiA9ICgwLi5wYWdlcy5sZW4oKSkubWFwKHxpfCBmb3JtYXQhKCJ7fSAwIFIiLCAzICsgaSAqIDMpKS5jb2xsZWN0KCk7CiAgICBvYmplY3QoJm11dCBvdXQsICZbZm9ybWF0ISgiPDwgL1R5cGUgL1BhZ2VzIC9Db3VudCB7fSAvS2lkcyBbe31dID4+IiwgcGFnZXMubGVuKCksIGtpZHMuam9pbigiICIpKS5hc19ieXRlcygpXSk7CiAgICBmb3IgKGksIHApIGluIHBhZ2VzLml0ZXIoKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgbGV0ICh3LCBoKSA9IHBhZ2Vfc2l6ZShwLnNpemUpOwogICAgICAgIGxldCAoZHJhd24sIHBpY3R1cmUpID0gKDQgKyBpICogMywgNSArIGkgKiAzKTsKICAgICAgICBsZXQgcGFnZSA9IGZvcm1hdCEoCiAgICAgICAgICAgICI8PCAvVHlwZSAvUGFnZSAvUGFyZW50IDIgMCBSIC9NZWRpYUJveCBbMCAwIHt3Oi4yfSB7aDouMn1dIC9Db250ZW50cyB7ZHJhd259IDAgUiAvUmVzb3VyY2VzIDw8IC9YT2JqZWN0IDw8IC9QIHtwaWN0dXJlfSAwIFIgPj4gPj4gPj4iCiAgICAgICAgKTsKICAgICAgICBvYmplY3QoJm11dCBvdXQsICZbcGFnZS5hc19ieXRlcygpXSk7CiAgICAgICAgbGV0IGRyYXcgPSBmb3JtYXQhKCJxIHt3Oi4yfSAwIDAge2g6LjJ9IDAgMCBjbSAvUCBEbyBRIik7CiAgICAgICAgb2JqZWN0KCZtdXQgb3V0LCAmW2Zvcm1hdCEoIjw8IC9MZW5ndGgge30gPj5cbnN0cmVhbVxue2RyYXd9XG5lbmRzdHJlYW0iLCBkcmF3LmxlbigpKS5hc19ieXRlcygpXSk7CiAgICAgICAgbGV0IGhlYWQgPSBmb3JtYXQhKAogICAgICAgICAgICAiPDwgL1R5cGUgL1hPYmplY3QgL1N1YnR5cGUgL0ltYWdlIC9XaWR0aCB7fSAvSGVpZ2h0IHt9IC9Db2xvclNwYWNlIC9EZXZpY2VSR0IgL0JpdHNQZXJDb21wb25lbnQgOCAvRmlsdGVyIC9EQ1REZWNvZGUgL0xlbmd0aCB7fSA+Plxuc3RyZWFtXG4iLAogICAgICAgICAgICBwLnNpemUuMCwKICAgICAgICAgICAgcC5zaXplLjEsCiAgICAgICAgICAgIHAuanBlZy5sZW4oKQogICAgICAgICk7CiAgICAgICAgb2JqZWN0KCZtdXQgb3V0LCAmW2hlYWQuYXNfYnl0ZXMoKSwgJnAuanBlZywgYiJcbmVuZHN0cmVhbSJdKTsKICAgIH0KICAgIGxldCB0YWJsZSA9IG91dC5sZW4oKTsKICAgIG91dC5leHRlbmRfZnJvbV9zbGljZShmb3JtYXQhKCJ4cmVmXG4wIHt9XG4wMDAwMDAwMDAwIDY1NTM1IGYgXG4iLCBzdGFydHMubGVuKCkgKyAxKS5hc19ieXRlcygpKTsKICAgIGZvciBzIGluICZzdGFydHMgewogICAgICAgIG91dC5leHRlbmRfZnJvbV9zbGljZShmb3JtYXQhKCJ7czowMTB9IDAwMDAwIG4gXG4iKS5hc19ieXRlcygpKTsKICAgIH0KICAgIG91dC5leHRlbmRfZnJvbV9zbGljZShmb3JtYXQhKCJ0cmFpbGVyXG48PCAvU2l6ZSB7fSAvUm9vdCAxIDAgUiA+Plxuc3RhcnR4cmVmXG57dGFibGV9XG4lJUVPRlxuIiwgc3RhcnRzLmxlbigpICsgMSkuYXNfYnl0ZXMoKSk7CiAgICBvdXQKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgZm4gZmluZChoYXk6ICZbdThdLCBuZWVkbGU6ICZbdThdKSAtPiB1c2l6ZSB7CiAgICAgICAgaGF5LndpbmRvd3MobmVlZGxlLmxlbigpKS5wb3NpdGlvbih8d3wgdyA9PSBuZWVkbGUpLmV4cGVjdCgiZm91bmQiKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHBhZ2VzX2hhdmVfdGhlaXJfcGljdHVyZXNfc2hhcGVfYXRfYV9wcmludGFibGVfc2l6ZSgpIHsKICAgICAgICBhc3NlcnRfZXEhKHBhZ2Vfc2l6ZSgoNDAwMCwgMjAwMCkpLCAoODQyLjAsIDQyMS4wKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYWdlX3NpemUoKDEwMCwgMjAwKSksICg0MjEuMCwgODQyLjApKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfdGFibGVfcG9pbnRzX2F0X2V2ZXJ5X29iamVjdCgpIHsKICAgICAgICBsZXQgcGFnZSA9IHxuOiB1OHwgUGFnZSB7IGpwZWc6IHZlYyFbMHhGRiwgMHhEOCwgbiwgMHhGRiwgMHhEOV0sIHNpemU6ICg0MCwgMjApIH07CiAgICAgICAgbGV0IHBkZiA9IHdyaXRlKCZbcGFnZSgxKSwgcGFnZSgyKV0pOwogICAgICAgIGFzc2VydCEocGRmLnN0YXJ0c193aXRoKGIiJVBERi0xLjQiKSAmJiBwZGYuZW5kc193aXRoKGIiJSVFT0ZcbiIpKTsKICAgICAgICBsZXQgdGFibGUgPSBmaW5kKCZwZGYsIGIieHJlZlxuMCA5XG4iKTsKICAgICAgICBhc3NlcnRfZXEhKCZwZGZbZmluZCgmcGRmLCBiInN0YXJ0eHJlZlxuIikgKyAxMC4uXVsuLnRhYmxlLnRvX3N0cmluZygpLmxlbigpXSwgdGFibGUudG9fc3RyaW5nKCkuYXNfYnl0ZXMoKSk7CiAgICAgICAgLy8gU2tpcHMgdGhlIGhlYWRpbmcgYW5kIHRoZSBmcmVlIGVudHJ5OyBlYWNoIGVudHJ5IGhhcyAyMCBieXRlcy4KICAgICAgICBsZXQgZW50cmllcyA9ICZwZGZbdGFibGUgKyA5ICsgMjAuLl07CiAgICAgICAgZm9yIGkgaW4gMC4uOCB7CiAgICAgICAgICAgIGxldCBhdDogdXNpemUgPSBzdGQ6OnN0cjo6ZnJvbV91dGY4KCZlbnRyaWVzW2kgKiAyMC4uaSAqIDIwICsgMTBdKS51bndyYXAoKS5wYXJzZSgpLnVud3JhcCgpOwogICAgICAgICAgICBhc3NlcnQhKHBkZlthdC4uXS5zdGFydHNfd2l0aChmb3JtYXQhKCJ7fSAwIG9iaiIsIGkgKyAxKS5hc19ieXRlcygpKSwgIm9iamVjdCB7fSIsIGkgKyAxKTsKICAgICAgICB9CiAgICB9Cn0K
+//! Pictures as the pages of a PDF, written by hand: each page holds one
+//! JPEG, edge to edge.
+
+/// A JPEG and its size in pixels.
+pub struct Page {
+    pub jpeg: Vec<u8>,
+    pub size: (u32, u32),
+}
+
+/// An A4 sheet's long side in points: pages print at a usual size.
+const LONG_SIDE: f32 = 842.0;
+
+/// A page's size in points, in the shape of its picture.
+fn page_size((w, h): (u32, u32)) -> (f32, f32) {
+    let k = LONG_SIDE / w.max(h).max(1) as f32;
+    (w.max(1) as f32 * k, h.max(1) as f32 * k)
+}
+
+/// The whole file. Objects: 1 the catalogue, 2 the list of pages, then for
+/// each page itself, what is drawn on it, and its picture.
+pub fn write(pages: &[Page]) -> Vec<u8> {
+    let mut out: Vec<u8> = b"%PDF-1.4\n%\xE2\xE3\xCF\xD3\n".to_vec();
+    let mut starts = Vec::new();
+    let mut object = |out: &mut Vec<u8>, body: &[&[u8]]| {
+        starts.push(out.len());
+        out.extend_from_slice(format!("{} 0 obj\n", starts.len()).as_bytes());
+        body.iter().for_each(|b| out.extend_from_slice(b));
+        out.extend_from_slice(b"\nendobj\n");
+    };
+    object(&mut out, &[b"<< /Type /Catalog /Pages 2 0 R >>"]);
+    let kids: Vec<String> = (0..pages.len()).map(|i| format!("{} 0 R", 3 + i * 3)).collect();
+    object(&mut out, &[format!("<< /Type /Pages /Count {} /Kids [{}] >>", pages.len(), kids.join(" ")).as_bytes()]);
+    for (i, p) in pages.iter().enumerate() {
+        let (w, h) = page_size(p.size);
+        let (drawn, picture) = (4 + i * 3, 5 + i * 3);
+        let page = format!(
+            "<< /Type /Page /Parent 2 0 R /MediaBox [0 0 {w:.2} {h:.2}] /Contents {drawn} 0 R /Resources << /XObject << /P {picture} 0 R >> >> >>"
+        );
+        object(&mut out, &[page.as_bytes()]);
+        let draw = format!("q {w:.2} 0 0 {h:.2} 0 0 cm /P Do Q");
+        object(&mut out, &[format!("<< /Length {} >>\nstream\n{draw}\nendstream", draw.len()).as_bytes()]);
+        let head = format!(
+            "<< /Type /XObject /Subtype /Image /Width {} /Height {} /ColorSpace /DeviceRGB /BitsPerComponent 8 /Filter /DCTDecode /Length {} >>\nstream\n",
+            p.size.0,
+            p.size.1,
+            p.jpeg.len()
+        );
+        object(&mut out, &[head.as_bytes(), &p.jpeg, b"\nendstream"]);
+    }
+    let table = out.len();
+    out.extend_from_slice(format!("xref\n0 {}\n0000000000 65535 f \n", starts.len() + 1).as_bytes());
+    for s in &starts {
+        out.extend_from_slice(format!("{s:010} 00000 n \n").as_bytes());
+    }
+    out.extend_from_slice(format!("trailer\n<< /Size {} /Root 1 0 R >>\nstartxref\n{table}\n%%EOF\n", starts.len() + 1).as_bytes());
+    out
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn find(hay: &[u8], needle: &[u8]) -> usize {
+        hay.windows(needle.len()).position(|w| w == needle).expect("found")
+    }
+
+    #[test]
+    fn pages_have_their_pictures_shape_at_a_printable_size() {
+        assert_eq!(page_size((4000, 2000)), (842.0, 421.0));
+        assert_eq!(page_size((100, 200)), (421.0, 842.0));
+    }
+
+    #[test]
+    fn the_table_points_at_every_object() {
+        let page = |n: u8| Page { jpeg: vec![0xFF, 0xD8, n, 0xFF, 0xD9], size: (40, 20) };
+        let pdf = write(&[page(1), page(2)]);
+        assert!(pdf.starts_with(b"%PDF-1.4") && pdf.ends_with(b"%%EOF\n"));
+        let table = find(&pdf, b"xref\n0 9\n");
+        assert_eq!(&pdf[find(&pdf, b"startxref\n") + 10..][..table.to_string().len()], table.to_string().as_bytes());
+        // Skips the heading and the free entry; each entry has 20 bytes.
+        let entries = &pdf[table + 9 + 20..];
+        for i in 0..8 {
+            let at: usize = std::str::from_utf8(&entries[i * 20..i * 20 + 10]).unwrap().parse().unwrap();
+            assert!(pdf[at..].starts_with(format!("{} 0 obj", i + 1).as_bytes()), "object {}", i + 1);
+        }
+    }
+}

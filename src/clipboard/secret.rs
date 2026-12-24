@@ -1,1 +1,77 @@
-Ly8hIFByaXZhdGUgY2xpcGJvYXJkIHRleHQgaXMgc2VhbGVkIHdpdGggV2luZG93cyBEUEFQSSAocGVyIHVzZXIgYWNjb3VudCkKLy8hIGJlZm9yZSBpdCB0b3VjaGVzIHRoZSBkaXNrOyBhbm90aGVyIGFjY291bnQgb3IgUEMgY2FuJ3QgcmVhZCBpdC4KCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0hMT0NBTCwgTG9jYWxGcmVlfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTZWN1cml0eTo6Q3J5cHRvZ3JhcGh5Ojp7CiAgICBDUllQVF9JTlRFR0VSX0JMT0IsIENSWVBUUFJPVEVDVF9VSV9GT1JCSURERU4sIENyeXB0UHJvdGVjdERhdGEsIENyeXB0VW5wcm90ZWN0RGF0YSwKfTsKCmNvbnN0IFBSRUZJWDogJnN0ciA9ICJkcGFwaToiOwoKZm4gYmxvYihiOiAmW3U4XSkgLT4gQ1JZUFRfSU5URUdFUl9CTE9CIHsKICAgIENSWVBUX0lOVEVHRVJfQkxPQiB7IGNiRGF0YTogYi5sZW4oKSBhcyB1MzIsIHBiRGF0YTogYi5hc19wdHIoKSBhcyAqbXV0IHU4IH0KfQoKZm4gdGFrZShvdXQ6IENSWVBUX0lOVEVHRVJfQkxPQikgLT4gVmVjPHU4PiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCB2ID0gc3RkOjpzbGljZTo6ZnJvbV9yYXdfcGFydHMob3V0LnBiRGF0YSwgb3V0LmNiRGF0YSBhcyB1c2l6ZSkudG9fdmVjKCk7CiAgICAgICAgbGV0IF8gPSBMb2NhbEZyZWUoU29tZShITE9DQUwob3V0LnBiRGF0YSBhcyAqbXV0IF8pKSk7CiAgICAgICAgdgogICAgfQp9CgovLy8gRW5jcnlwdHMgYGJ5dGVzYCBmb3IgdGhlIGN1cnJlbnQgV2luZG93cyB1c2VyIChgb25gKSwgb3IgZGVjcnlwdHMgdGhlbQovLy8gYWdhaW47IGBOb25lYCBpZiBXaW5kb3dzIHJlZnVzZXMuCnB1YiBmbiBwcm90ZWN0KGJ5dGVzOiAmW3U4XSwgb246IGJvb2wpIC0+IE9wdGlvbjxWZWM8dTg+PiB7CiAgICBsZXQgaW5wdXQgPSBibG9iKGJ5dGVzKTsKICAgIGxldCBtdXQgb3V0ID0gQ1JZUFRfSU5URUdFUl9CTE9COjpkZWZhdWx0KCk7CiAgICB1bnNhZmUgewogICAgICAgIGlmIG9uIHsKICAgICAgICAgICAgQ3J5cHRQcm90ZWN0RGF0YSgmaW5wdXQsIE5vbmUsIE5vbmUsIE5vbmUsIE5vbmUsIENSWVBUUFJPVEVDVF9VSV9GT1JCSURERU4sICZtdXQgb3V0KQogICAgICAgIH0gZWxzZSB7CiAgICAgICAgICAgIENyeXB0VW5wcm90ZWN0RGF0YSgmaW5wdXQsIE5vbmUsIE5vbmUsIE5vbmUsIE5vbmUsIENSWVBUUFJPVEVDVF9VSV9GT1JCSURERU4sICZtdXQgb3V0KQogICAgICAgIH0KICAgIH0KICAgIC5vaygpPzsKICAgIFNvbWUodGFrZShvdXQpKQp9CgovLy8gYHRleHRgLCBlbmNyeXB0ZWQgZm9yIHRoZSBjdXJyZW50IFdpbmRvd3MgdXNlciwgYXMgdGV4dCBhZ2Fpbi4KcHViIGZuIHNlYWwodGV4dDogJnN0cikgLT4gT3B0aW9uPFN0cmluZz4gewogICAgbGV0IGJ5dGVzID0gcHJvdGVjdCh0ZXh0LmFzX2J5dGVzKCksIHRydWUpPzsKICAgIFNvbWUoZm9ybWF0ISgie1BSRUZJWH17fSIsIGJ5dGVzLml0ZXIoKS5tYXAofGJ8IGZvcm1hdCEoIntiOjAyeH0iKSkuY29sbGVjdDo6PFN0cmluZz4oKSkpCn0KCi8vLyBEZWNyeXB0cyB3aGF0IGBzZWFsYCBtYWRlOyBgTm9uZWAgZm9yIGFueXRoaW5nIGVsc2Ugb3IgYW5vdGhlciB1c2VyJ3MgZGF0YS4KcHViIGZuIHVuc2VhbChzZWFsZWQ6ICZzdHIpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgIGxldCBoZXggPSBzZWFsZWQuc3RyaXBfcHJlZml4KFBSRUZJWCk/OwogICAgaWYgaGV4LmxlbigpICUgMiAhPSAwIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIGxldCBieXRlczogVmVjPHU4PiA9ICgwLi5oZXgubGVuKCkpLnN0ZXBfYnkoMikubWFwKHxpfCB1ODo6ZnJvbV9zdHJfcmFkaXgoJmhleFtpLi5pICsgMl0sIDE2KS5vaygpKS5jb2xsZWN0Ojo8T3B0aW9uPF8+PigpPzsKICAgIFN0cmluZzo6ZnJvbV91dGY4KHByb3RlY3QoJmJ5dGVzLCBmYWxzZSk/KS5vaygpCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIHNlYWxfcm91bmRfdHJpcHNfYW5kX2hpZGVzX3RoZV90ZXh0KCkgewogICAgICAgIGxldCBzID0gc2VhbCgiaHVudGVyMiIpLnVud3JhcCgpOwogICAgICAgIGFzc2VydCEocy5zdGFydHNfd2l0aChQUkVGSVgpKTsKICAgICAgICBhc3NlcnQhKCFzLmNvbnRhaW5zKCJodW50ZXIyIikpOwogICAgICAgIGFzc2VydF9lcSEodW5zZWFsKCZzKS5hc19kZXJlZigpLCBTb21lKCJodW50ZXIyIikpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHVuc2VhbF9yZWplY3RzX3RhbXBlcmVkX29yX3BsYWluX3RleHQoKSB7CiAgICAgICAgYXNzZXJ0X2VxISh1bnNlYWwoImh1bnRlcjIiKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxISh1bnNlYWwoImRwYXBpOnp6IiksIE5vbmUpOwogICAgICAgIGxldCBtdXQgcyA9IHNlYWwoIngiKS51bndyYXAoKTsKICAgICAgICAvLyBBbHdheXMgYSBkaWZmZXJlbnQgbGFzdCBieXRlIChpdCBjYW4gYWxyZWFkeSBiZSAwMCkuCiAgICAgICAgbGV0IHRhaWwgPSBpZiBzLmVuZHNfd2l0aCgiMDAiKSB7ICJmZiIgfSBlbHNlIHsgIjAwIiB9OwogICAgICAgIHMucmVwbGFjZV9yYW5nZShzLmxlbigpIC0gMi4uLCB0YWlsKTsKICAgICAgICBhc3NlcnRfZXEhKHVuc2VhbCgmcyksIE5vbmUpOwogICAgfQp9Cg==
+//! Private clipboard text is sealed with Windows DPAPI (per user account)
+//! before it touches the disk; another account or PC can't read it.
+
+use windows::Win32::Foundation::{HLOCAL, LocalFree};
+use windows::Win32::Security::Cryptography::{
+    CRYPT_INTEGER_BLOB, CRYPTPROTECT_UI_FORBIDDEN, CryptProtectData, CryptUnprotectData,
+};
+
+const PREFIX: &str = "dpapi:";
+
+fn blob(b: &[u8]) -> CRYPT_INTEGER_BLOB {
+    CRYPT_INTEGER_BLOB { cbData: b.len() as u32, pbData: b.as_ptr() as *mut u8 }
+}
+
+fn take(out: CRYPT_INTEGER_BLOB) -> Vec<u8> {
+    unsafe {
+        let v = std::slice::from_raw_parts(out.pbData, out.cbData as usize).to_vec();
+        let _ = LocalFree(Some(HLOCAL(out.pbData as *mut _)));
+        v
+    }
+}
+
+/// Encrypts `bytes` for the current Windows user (`on`), or decrypts them
+/// again; `None` if Windows refuses.
+pub fn protect(bytes: &[u8], on: bool) -> Option<Vec<u8>> {
+    let input = blob(bytes);
+    let mut out = CRYPT_INTEGER_BLOB::default();
+    unsafe {
+        if on {
+            CryptProtectData(&input, None, None, None, None, CRYPTPROTECT_UI_FORBIDDEN, &mut out)
+        } else {
+            CryptUnprotectData(&input, None, None, None, None, CRYPTPROTECT_UI_FORBIDDEN, &mut out)
+        }
+    }
+    .ok()?;
+    Some(take(out))
+}
+
+/// `text`, encrypted for the current Windows user, as text again.
+pub fn seal(text: &str) -> Option<String> {
+    let bytes = protect(text.as_bytes(), true)?;
+    Some(format!("{PREFIX}{}", bytes.iter().map(|b| format!("{b:02x}")).collect::<String>()))
+}
+
+/// Decrypts what `seal` made; `None` for anything else or another user's data.
+pub fn unseal(sealed: &str) -> Option<String> {
+    let hex = sealed.strip_prefix(PREFIX)?;
+    if hex.len() % 2 != 0 {
+        return None;
+    }
+    let bytes: Vec<u8> = (0..hex.len()).step_by(2).map(|i| u8::from_str_radix(&hex[i..i + 2], 16).ok()).collect::<Option<_>>()?;
+    String::from_utf8(protect(&bytes, false)?).ok()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn seal_round_trips_and_hides_the_text() {
+        let s = seal("hunter2").unwrap();
+        assert!(s.starts_with(PREFIX));
+        assert!(!s.contains("hunter2"));
+        assert_eq!(unseal(&s).as_deref(), Some("hunter2"));
+    }
+
+    #[test]
+    fn unseal_rejects_tampered_or_plain_text() {
+        assert_eq!(unseal("hunter2"), None);
+        assert_eq!(unseal("dpapi:zz"), None);
+        let mut s = seal("x").unwrap();
+        // Always a different last byte (it can already be 00).
+        let tail = if s.ends_with("00") { "ff" } else { "00" };
+        s.replace_range(s.len() - 2.., tail);
+        assert_eq!(unseal(&s), None);
+    }
+}

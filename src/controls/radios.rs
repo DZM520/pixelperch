@@ -1,1 +1,112 @@
-Ly8hIFdpLUZpIGFuZCBCbHVldG9vdGggb24vb2ZmIChXaW5kb3dzLkRldmljZXMuUmFkaW9zLCBsaWtlIHF1aWNrIHNldHRpbmdzKS4KCnVzZSB3aW5kb3dzOjpEZXZpY2VzOjpSYWRpb3M6OntSYWRpbywgUmFkaW9BY2Nlc3NTdGF0dXMsIFJhZGlvS2luZCwgUmFkaW9TdGF0ZX07CnVzZSB3aW5kb3dzOjpjb3JlOjpSZXN1bHQ7CgojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBlbnVtIEtpbmQgewogICAgV2lmaSwKICAgIEJsdWV0b290aCwKfQoKZm4gdG9fd2lucnQoazogS2luZCkgLT4gUmFkaW9LaW5kIHsKICAgIG1hdGNoIGsgewogICAgICAgIEtpbmQ6OldpZmkgPT4gUmFkaW9LaW5kOjpXaUZpLAogICAgICAgIEtpbmQ6OkJsdWV0b290aCA9PiBSYWRpb0tpbmQ6OkJsdWV0b290aCwKICAgIH0KfQoKcHViIHN0cnVjdCBSYWRpb3MgewogICAgYWxsb3dlZDogYm9vbCwKfQoKaW1wbCBSYWRpb3MgewogICAgcHViIGZuIG5ldygpIC0+IFJhZGlvcyB7CiAgICAgICAgbGV0IGFsbG93ZWQgPSBSYWRpbzo6UmVxdWVzdEFjY2Vzc0FzeW5jKCkuYW5kX3RoZW4ofG9wfCBvcC5qb2luKCkpLmlzX29rX2FuZCh8c3wgcyA9PSBSYWRpb0FjY2Vzc1N0YXR1czo6QWxsb3dlZCk7CiAgICAgICAgUmFkaW9zIHsgYWxsb3dlZCB9CiAgICB9CgogICAgZm4gZmluZCgmc2VsZiwgazogS2luZCkgLT4gUmVzdWx0PE9wdGlvbjxSYWRpbz4+IHsKICAgICAgICBsZXQgbGlzdCA9IFJhZGlvOjpHZXRSYWRpb3NBc3luYygpPy5qb2luKCk/OwogICAgICAgIE9rKGxpc3QuaW50b19pdGVyKCkuZmluZCh8cnwgci5LaW5kKCkuaXNfb2tfYW5kKHx4fCB4ID09IHRvX3dpbnJ0KGspKSkpCiAgICB9CgogICAgLy8vIChXaS1GaSwgQmx1ZXRvb3RoKTogTm9uZSB3aGVuIHRoYXQgcmFkaW8gaXNuJ3QgaW4gdGhpcyBQQy4KICAgIHB1YiBmbiBzdGF0ZXMoJnNlbGYpIC0+IChPcHRpb248Ym9vbD4sIE9wdGlvbjxib29sPikgewogICAgICAgIGxldCBPayhsaXN0KSA9IFJhZGlvOjpHZXRSYWRpb3NBc3luYygpLmFuZF90aGVuKHxvcHwgb3Auam9pbigpKSBlbHNlIHsgcmV0dXJuIChOb25lLCBOb25lKSB9OwogICAgICAgIGxldCBsaXN0OiBWZWM8UmFkaW8+ID0gbGlzdC5pbnRvX2l0ZXIoKS5jb2xsZWN0KCk7CiAgICAgICAgbGV0IG9uID0gfGs6IEtpbmR8IHsKICAgICAgICAgICAgbGlzdC5pdGVyKCkuZmluZCh8cnwgci5LaW5kKCkuaXNfb2tfYW5kKHx4fCB4ID09IHRvX3dpbnJ0KGspKSkuYW5kX3RoZW4ofHJ8IHIuU3RhdGUoKS5vaygpKS5tYXAofHN8IHMgPT0gUmFkaW9TdGF0ZTo6T24pCiAgICAgICAgfTsKICAgICAgICAob24oS2luZDo6V2lmaSksIG9uKEtpbmQ6OkJsdWV0b290aCkpCiAgICB9CgogICAgcHViIGZuIHNldCgmc2VsZiwgazogS2luZCwgb246IGJvb2wpIC0+IFJlc3VsdDwoKT4gewogICAgICAgIGlmICFzZWxmLmFsbG93ZWQgewogICAgICAgICAgICByZXR1cm4gRXJyKHdpbmRvd3M6OmNvcmU6OkVycm9yOjpmcm9tX2hyZXN1bHQod2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OkVfQUNDRVNTREVOSUVEKSk7CiAgICAgICAgfQogICAgICAgIGlmIGxldCBTb21lKHIpID0gc2VsZi5maW5kKGspPyB7CiAgICAgICAgICAgIGxldCBzYWlkID0gci5TZXRTdGF0ZUFzeW5jKGlmIG9uIHsgUmFkaW9TdGF0ZTo6T24gfSBlbHNlIHsgUmFkaW9TdGF0ZTo6T2ZmIH0pPy5qb2luKCk/OwogICAgICAgICAgICBpZiBzYWlkICE9IFJhZGlvQWNjZXNzU3RhdHVzOjpBbGxvd2VkIHsKICAgICAgICAgICAgICAgIHJldHVybiBFcnIod2luZG93czo6Y29yZTo6RXJyb3I6OmZyb21faHJlc3VsdCh3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6RV9BQ0NFU1NERU5JRUQpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBPaygoKSkKICAgIH0KfQoKLy8vIEFpcnBsYW5lIG1vZGUgaXMgb247IE5vbmUgd2hlbiB0aGlzIFBDIGhhcyBubyByYWRpbyBtYW5hZ2VyLgpwdWIgZm4gYWlycGxhbmUoKSAtPiBPcHRpb248Ym9vbD4gewogICAgcm06OmFpcnBsYW5lKCkub2soKQp9CgpwdWIgZm4gc2V0X2FpcnBsYW5lKG9uOiBib29sKSAtPiBSZXN1bHQ8KCk+IHsKICAgIHJtOjpzZXRfYWlycGxhbmUob24pCn0KCi8vLyBXaW5kb3dzJyByYWRpbyBtYW5hZ2VyICh0aGUgb2JqZWN0IGJlaGluZCB0aGUgQWlycGxhbmUgbW9kZSB0aWxlKS4KLy8vIFVuZG9jdW1lbnRlZDsgb25seSB0aGUgc3lzdGVtLXdpZGUgcmFkaW8gc3RhdGUgaXMgdXNlZC4KI1thbGxvdyhub25fc25ha2VfY2FzZSldCm1vZCBybSB7CiAgICB1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjp7Q0xTQ1RYX0FMTCwgQ29DcmVhdGVJbnN0YW5jZX07CiAgICB1c2Ugd2luZG93czo6Y29yZTo6e0dVSUQsIEhSRVNVTFQsIElVbmtub3duLCBSZXN1bHQsIGludGVyZmFjZX07CgogICAgY29uc3QgQ0xTSURfUkFESU9fTUFOQUdFTUVOVDogR1VJRCA9IEdVSUQ6OmZyb21fdTEyOCgweDU4MTMzM2Y2XzI4ZGJfNDFiZV9iYzdhX2ZmMjAxZjEyZjNmNik7CgogICAgI1tpbnRlcmZhY2UoImRiM2FmYmZiLTA4ZTYtNDZjNi1hYTcwLWJmOWEzNGMzMGFiNyIpXQogICAgdW5zYWZlIHRyYWl0IElSYWRpb01hbmFnZXI6IElVbmtub3duIHsKICAgICAgICBmbiBJc1JNU3VwcG9ydGVkKCZzZWxmLCBzdXBwb3J0ZWQ6ICptdXQgdTMyKSAtPiBIUkVTVUxUOwogICAgICAgIGZuIEdldFVJUmFkaW9JbnN0YW5jZXMoJnNlbGYsIGluc3RhbmNlczogKm11dCAqbXV0IGNvcmU6OmZmaTo6Y192b2lkKSAtPiBIUkVTVUxUOwogICAgICAgIGZuIEdldFN5c3RlbVJhZGlvU3RhdGUoJnNlbGYsIGVuYWJsZWQ6ICptdXQgaTMyLCBwb2xpY3k6ICptdXQgaTMyLCByZWFzb246ICptdXQgaTMyKSAtPiBIUkVTVUxUOwogICAgICAgIGZuIFNldFN5c3RlbVJhZGlvU3RhdGUoJnNlbGYsIGVuYWJsZWQ6IGkzMikgLT4gSFJFU1VMVDsKICAgIH0KCiAgICBmbiBtYW5hZ2VyKCkgLT4gUmVzdWx0PElSYWRpb01hbmFnZXI+IHsKICAgICAgICB1bnNhZmUgeyBDb0NyZWF0ZUluc3RhbmNlKCZDTFNJRF9SQURJT19NQU5BR0VNRU5ULCBOb25lLCBDTFNDVFhfQUxMKSB9CiAgICB9CgogICAgcHViIGZuIGFpcnBsYW5lKCkgLT4gUmVzdWx0PGJvb2w+IHsKICAgICAgICBsZXQgKG11dCBlbmFibGVkLCBtdXQgcG9saWN5LCBtdXQgcmVhc29uKSA9ICgwaTMyLCAwaTMyLCAwaTMyKTsKICAgICAgICB1bnNhZmUgeyBtYW5hZ2VyKCk/LkdldFN5c3RlbVJhZGlvU3RhdGUoJm11dCBlbmFibGVkLCAmbXV0IHBvbGljeSwgJm11dCByZWFzb24pLm9rKCk/IH07CiAgICAgICAgT2soZW5hYmxlZCA9PSAwKQogICAgfQoKICAgIHB1YiBmbiBzZXRfYWlycGxhbmUob246IGJvb2wpIC0+IFJlc3VsdDwoKT4gewogICAgICAgIHVuc2FmZSB7IG1hbmFnZXIoKT8uU2V0U3lzdGVtUmFkaW9TdGF0ZShpZiBvbiB7IDAgfSBlbHNlIHsgMSB9KS5vaygpIH0KICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgLy8vIFdoYXQgV2luZG93cyBzYXlzIHRoZSByYWRpb3MgYXJlLCBvbiBvciBvZmYgb25seS4KICAgICNbdGVzdF0KICAgICNbaWdub3JlID0gInJlYWRzIHRoaXMgUEMncyByYWRpb3MiXQogICAgZm4gbGl2ZV9yYWRpb19zdGF0ZXMoKSB7CiAgICAgICAgbGV0IHIgPSBSYWRpb3M6Om5ldygpOwogICAgICAgIGxldCBsaXN0ID0gUmFkaW86OkdldFJhZGlvc0FzeW5jKCkuYW5kX3RoZW4ofG9wfCBvcC5qb2luKCkpLm1hcCh8bHwgbC5pbnRvX2l0ZXIoKS5jb2xsZWN0Ojo8VmVjPF8+PigpKS51bndyYXBfb3JfZGVmYXVsdCgpOwogICAgICAgIGxldCBidDogVmVjPF8+ID0gbGlzdC5pdGVyKCkuZmlsdGVyKHxyfCByLktpbmQoKS5pc19va19hbmQofGt8IGsgPT0gUmFkaW9LaW5kOjpCbHVldG9vdGgpKS5tYXAofHJ8IHIuU3RhdGUoKS5vaygpLm1hcCh8c3wgcyA9PSBSYWRpb1N0YXRlOjpPbikpLmNvbGxlY3QoKTsKICAgICAgICBwcmludGxuISgiYWxsb3dlZCB7fSwgKHdpZmksIGJsdWV0b290aCkgezo/fSwgYmx1ZXRvb3RoIHJhZGlvcyB7Oj99Iiwgci5hbGxvd2VkLCByLnN0YXRlcygpLCBidCk7CiAgICB9Cn0K
+//! Wi-Fi and Bluetooth on/off (Windows.Devices.Radios, like quick settings).
+
+use windows::Devices::Radios::{Radio, RadioAccessStatus, RadioKind, RadioState};
+use windows::core::Result;
+
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum Kind {
+    Wifi,
+    Bluetooth,
+}
+
+fn to_winrt(k: Kind) -> RadioKind {
+    match k {
+        Kind::Wifi => RadioKind::WiFi,
+        Kind::Bluetooth => RadioKind::Bluetooth,
+    }
+}
+
+pub struct Radios {
+    allowed: bool,
+}
+
+impl Radios {
+    pub fn new() -> Radios {
+        let allowed = Radio::RequestAccessAsync().and_then(|op| op.join()).is_ok_and(|s| s == RadioAccessStatus::Allowed);
+        Radios { allowed }
+    }
+
+    fn find(&self, k: Kind) -> Result<Option<Radio>> {
+        let list = Radio::GetRadiosAsync()?.join()?;
+        Ok(list.into_iter().find(|r| r.Kind().is_ok_and(|x| x == to_winrt(k))))
+    }
+
+    /// (Wi-Fi, Bluetooth): None when that radio isn't in this PC.
+    pub fn states(&self) -> (Option<bool>, Option<bool>) {
+        let Ok(list) = Radio::GetRadiosAsync().and_then(|op| op.join()) else { return (None, None) };
+        let list: Vec<Radio> = list.into_iter().collect();
+        let on = |k: Kind| {
+            list.iter().find(|r| r.Kind().is_ok_and(|x| x == to_winrt(k))).and_then(|r| r.State().ok()).map(|s| s == RadioState::On)
+        };
+        (on(Kind::Wifi), on(Kind::Bluetooth))
+    }
+
+    pub fn set(&self, k: Kind, on: bool) -> Result<()> {
+        if !self.allowed {
+            return Err(windows::core::Error::from_hresult(windows::Win32::Foundation::E_ACCESSDENIED));
+        }
+        if let Some(r) = self.find(k)? {
+            let said = r.SetStateAsync(if on { RadioState::On } else { RadioState::Off })?.join()?;
+            if said != RadioAccessStatus::Allowed {
+                return Err(windows::core::Error::from_hresult(windows::Win32::Foundation::E_ACCESSDENIED));
+            }
+        }
+        Ok(())
+    }
+}
+
+/// Airplane mode is on; None when this PC has no radio manager.
+pub fn airplane() -> Option<bool> {
+    rm::airplane().ok()
+}
+
+pub fn set_airplane(on: bool) -> Result<()> {
+    rm::set_airplane(on)
+}
+
+/// Windows' radio manager (the object behind the Airplane mode tile).
+/// Undocumented; only the system-wide radio state is used.
+#[allow(non_snake_case)]
+mod rm {
+    use windows::Win32::System::Com::{CLSCTX_ALL, CoCreateInstance};
+    use windows::core::{GUID, HRESULT, IUnknown, Result, interface};
+
+    const CLSID_RADIO_MANAGEMENT: GUID = GUID::from_u128(0x581333f6_28db_41be_bc7a_ff201f12f3f6);
+
+    #[interface("db3afbfb-08e6-46c6-aa70-bf9a34c30ab7")]
+    unsafe trait IRadioManager: IUnknown {
+        fn IsRMSupported(&self, supported: *mut u32) -> HRESULT;
+        fn GetUIRadioInstances(&self, instances: *mut *mut core::ffi::c_void) -> HRESULT;
+        fn GetSystemRadioState(&self, enabled: *mut i32, policy: *mut i32, reason: *mut i32) -> HRESULT;
+        fn SetSystemRadioState(&self, enabled: i32) -> HRESULT;
+    }
+
+    fn manager() -> Result<IRadioManager> {
+        unsafe { CoCreateInstance(&CLSID_RADIO_MANAGEMENT, None, CLSCTX_ALL) }
+    }
+
+    pub fn airplane() -> Result<bool> {
+        let (mut enabled, mut policy, mut reason) = (0i32, 0i32, 0i32);
+        unsafe { manager()?.GetSystemRadioState(&mut enabled, &mut policy, &mut reason).ok()? };
+        Ok(enabled == 0)
+    }
+
+    pub fn set_airplane(on: bool) -> Result<()> {
+        unsafe { manager()?.SetSystemRadioState(if on { 0 } else { 1 }).ok() }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// What Windows says the radios are, on or off only.
+    #[test]
+    #[ignore = "reads this PC's radios"]
+    fn live_radio_states() {
+        let r = Radios::new();
+        let list = Radio::GetRadiosAsync().and_then(|op| op.join()).map(|l| l.into_iter().collect::<Vec<_>>()).unwrap_or_default();
+        let bt: Vec<_> = list.iter().filter(|r| r.Kind().is_ok_and(|k| k == RadioKind::Bluetooth)).map(|r| r.State().ok().map(|s| s == RadioState::On)).collect();
+        println!("allowed {}, (wifi, bluetooth) {:?}, bluetooth radios {:?}", r.allowed, r.states(), bt);
+    }
+}

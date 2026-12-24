@@ -1,1 +1,279 @@
-Ly8hIFNldHRpbmdzJyBhcHAgcGlja2VycyAoIzI3KTogd2hpY2ggYXNzaXN0YW50cyB0aGUgQUkgdGFiIHNob3dzLCBhZGRpbmcKLy8hIHRoZSB1c2VyJ3Mgb3duLCBhbmQgdGhlIG11c2ljIHBsYXllciB0aGUgaXNsYW5kIGZvbGxvd3MuCgp1c2Ugc3RkOjpzeW5jOjpNdXRleDsKdXNlIHN0ZDo6c3luYzo6YXRvbWljOjp7QXRvbWljQm9vbCwgT3JkZXJpbmd9OwoKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6e0NPSU5JVF9BUEFSVE1FTlRUSFJFQURFRCwgQ29Jbml0aWFsaXplRXh9OwoKdXNlIHN1cGVyOjp3aWRnZXRzOjp7c2VsZiwgSU5TRVQsIFBvaW50ZXIsIGZhaW50fTsKdXNlIGNyYXRlOjphaTo6e3NlbGYsIExJTktTfTsKdXNlIGNyYXRlOjpjb25maWc6OntBaUFwcCwgQ29uZmlnfTsKdXNlIGNyYXRlOjppMThuOjp0cjsKdXNlIGNyYXRlOjpsYXlvdXQ6OlJlY3RGOwp1c2UgY3JhdGU6OmxvZzsKdXNlIGNyYXRlOjp1aTo6cGFpbnRlcjo6e1BhaW50ZXIsIFRleHRTdHlsZX07CgovLy8gV2hhdCBhIHByZXNzIGRvZXMgaGVyZS4KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEpXQpwdWIgZW51bSBBcHBzSGl0IHsKICAgIC8vLyBBIGJ1aWx0LWluIGFzc2lzdGFudCBzaG93biAodHJ1ZSkgb3IgaGlkZGVuLgogICAgU2hvdygmJ3N0YXRpYyBzdHIsIGJvb2wpLAogICAgLy8vIFRha2VzIHRoZSB1c2VyJ3Mgb3duIGFzc2lzdGFudCBudW1iZXIgYG5gIGF3YXkuCiAgICBSZW1vdmUodXNpemUpLAogICAgQWRkKEFpQXBwKSwKICAgIFBhc3RlLAogICAgLy8vIFRoZSBwbGF5ZXIgdG8gZm9sbG93OyAiIiA9IHRoZSBvbmUgcGxheWluZy4KICAgIFBsYXllcihTdHJpbmcpLAp9CgovLy8gRnJvbSB0aGUgcm93J3MgdG9wIHRvIHRoZSBmaXJzdCBjaGlwOyBjaGlwcycgbGVhc3Qgd2lkdGgsIGhlaWdodCBhbmQgZ2FwLgpjb25zdCBUT1A6IGYzMiA9IDYwLjA7CmNvbnN0IENISVBfVzogZjMyID0gMTUwLjA7CmNvbnN0IENISVBfSDogZjMyID0gNDIuMDsKY29uc3QgR0FQOiBmMzIgPSAxMC4wOwpjb25zdCBMSU5FX0g6IGYzMiA9IDIwLjA7CmNvbnN0IEJVVFRPTl9IOiBmMzIgPSAzMC4wOwovLy8gVW5kZXIgdGhlIGxhc3QgdGhpbmcgaW4gYSByb3cuCmNvbnN0IEJPVFRPTTogZjMyID0gMjAuMDsKCmZuIGluX3Jvdyh3OiBmMzIpIC0+IHVzaXplIHsKICAgICgodyAtIDIuMCAqIElOU0VUICsgR0FQKSAvIChDSElQX1cgKyBHQVApKS5tYXgoMS4wKSBhcyB1c2l6ZQp9CgovLy8gQ2hpcCBudW1iZXIgYGlgLCB0aGUgY2hpcHMgc2hhcmluZyB0aGUgY2FyZCdzIHdpZHRoLgpmbiBjaGlwX2F0KHI6IFJlY3RGLCB0b3A6IGYzMiwgaTogdXNpemUpIC0+IFJlY3RGIHsKICAgIGxldCBuID0gaW5fcm93KHIudyk7CiAgICBsZXQgdyA9IChyLncgLSAyLjAgKiBJTlNFVCAtIChuIC0gMSkgYXMgZjMyICogR0FQKSAvIG4gYXMgZjMyOwogICAgUmVjdEYgeyB4OiByLnggKyBJTlNFVCArIChpICUgbikgYXMgZjMyICogKHcgKyBHQVApLCB5OiB0b3AgKyAoaSAvIG4pIGFzIGYzMiAqIChDSElQX0ggKyBHQVApLCB3LCBoOiBDSElQX0ggfQp9CgpmbiBncmlkX2goY291bnQ6IHVzaXplLCB3OiBmMzIpIC0+IGYzMiB7CiAgICBpZiBjb3VudCA9PSAwIHsgMC4wIH0gZWxzZSB7IGNvdW50LmRpdl9jZWlsKGluX3Jvdyh3KSkgYXMgZjMyICogKENISVBfSCArIEdBUCkgLSBHQVAgfQp9CgpmbiBub3RlKHA6ICZtdXQgUGFpbnRlciwgcjogUmVjdEYsIHk6IGYzMiwgd29yZHM6ICZzdHIpIHsKICAgIGxldCBzdCA9IFRleHRTdHlsZSB7IHNpemU6IDEyLjAsIGNvbG9yOiBmYWludCgweDgwKSwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgcC50ZXh0KHdvcmRzLCBSZWN0RiB7IHg6IHIueCArIElOU0VULCB5LCB3OiByLncgLSAyLjAgKiBJTlNFVCwgaDogTElORV9IIH0sICZzdCk7Cn0KCi8vIC0tLSBXaGljaCBhc3Npc3RhbnRzIHRoZSBBSSB0YWIgc2hvd3MgLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tCgpwdWIgZm4gYXNzaXN0YW50c19oZWlnaHQoY2ZnOiAmQ29uZmlnLCB3OiBmMzIpIC0+IGYzMiB7CiAgICBUT1AgKyBncmlkX2goTElOS1MubGVuKCkgKyBjZmcuYWkuYXBwcy5sZW4oKSwgdykgKyBCT1RUT00KfQoKLy8vIFRoZSBidWlsdC1pbiBvbmVzIGxpdCB3aGVuIHNob3duLCB0aGVuIHRoZSB1c2VyJ3Mgb3duIHdpdGggw5cuCnB1YiBmbiBkcmF3X2Fzc2lzdGFudHMocDogJm11dCBQYWludGVyLCBwdHI6ICZQb2ludGVyLCByOiBSZWN0RiwgY2ZnOiAmQ29uZmlnLCBoaXRzOiAmbXV0IFZlYzwoUmVjdEYsIEFwcHNIaXQpPikgewogICAgbGV0IHRvcCA9IHIueSArIFRPUDsKICAgIGZvciAoaSwgbCkgaW4gTElOS1MuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICBsZXQgY2hpcCA9IGNoaXBfYXQociwgdG9wLCBpKTsKICAgICAgICBsZXQgc2hvd24gPSAhYWk6OmlzX2hpZGRlbigmY2ZnLmFpLCBsLmlkKTsKICAgICAgICB3aWRnZXRzOjpjaGlwKHAsIHB0ciwgY2hpcCwgbC5uYW1lLCBOb25lLCBzaG93bik7CiAgICAgICAgaGl0cy5wdXNoKChjaGlwLCBBcHBzSGl0OjpTaG93KGwuaWQsICFzaG93bikpKTsKICAgIH0KICAgIGZvciAoaiwgYSkgaW4gY2ZnLmFpLmFwcHMuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICBsZXQgY2hpcCA9IGNoaXBfYXQociwgdG9wLCBMSU5LUy5sZW4oKSArIGopOwogICAgICAgIGxldCBraW5kID0gaWYgYWk6OmlzX3NpdGUoJmEudGFyZ2V0KSB7IHRyKCJXZWJzaXRlIikgfSBlbHNlIHsgdHIoIkFwcCIpIH07CiAgICAgICAgd2lkZ2V0czo6b3duX2NoaXAocCwgcHRyLCBjaGlwLCAmYS5uYW1lLCBTb21lKGtpbmQpKTsKICAgICAgICBsZXQgeCA9IFJlY3RGIHsgeDogY2hpcC54ICsgY2hpcC53IC0gMzAuMCwgdzogMjYuMCwgLi5jaGlwIH07CiAgICAgICAgd2lkZ2V0czo6Y3Jvc3MocCwgcHRyLCB4LCA5LjApOwogICAgICAgIGhpdHMucHVzaCgoeCwgQXBwc0hpdDo6UmVtb3ZlKGopKSk7CiAgICB9Cn0KCi8vLyBgYWkuaGlkZGVuYCBhZnRlciBzaG93aW5nIG9yIGhpZGluZyBgaWRgOyB0aGUgbGFzdCB0aWxlIHNob3duIHN0YXlzLgpwdWIgZm4gaGlkZGVuX2FmdGVyKGNmZzogJkNvbmZpZywgaWQ6ICZzdHIsIHNob3c6IGJvb2wpIC0+IE9wdGlvbjxWZWM8U3RyaW5nPj4gewogICAgbGV0IGxpc3Q6IFZlYzxTdHJpbmc+ID0gaWYgc2hvdyB7CiAgICAgICAgY2ZnLmFpLmhpZGRlbi5pdGVyKCkuZmlsdGVyKHxofCAqaCAhPSBpZCkuY2xvbmVkKCkuY29sbGVjdCgpCiAgICB9IGVsc2UgewogICAgICAgIGNmZy5haS5oaWRkZW4uaXRlcigpLmNsb25lZCgpLmNoYWluKFtpZC50b19zdHJpbmcoKV0pLmNvbGxlY3QoKQogICAgfTsKICAgIGxldCBsZWZ0ID0gY3JhdGU6OmNvbmZpZzo6QWlDZmcgeyBoaWRkZW46IGxpc3QuY2xvbmUoKSwgYXBwczogY2ZnLmFpLmFwcHMuY2xvbmUoKSB9OwogICAgKHNob3cgfHwgIWFpOjp0aWxlcygmbGVmdCkuaXNfZW1wdHkoKSkudGhlbl9zb21lKGxpc3QpCn0KCi8vIC0tLSBBZGRpbmcgb25lJ3Mgb3duIC0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKLy8vIFRoZSBhcHBzIFdpbmRvd3MgbGlzdHMgKG5hbWUsIEFwcFVzZXJNb2RlbElEKSwgb25jZSByZWFkLgpzdGF0aWMgQVBQUzogTXV0ZXg8T3B0aW9uPFZlYzwoU3RyaW5nLCBTdHJpbmcpPj4+ID0gTXV0ZXg6Om5ldyhOb25lKTsKc3RhdGljIExPT0tJTkc6IEF0b21pY0Jvb2wgPSBBdG9taWNCb29sOjpuZXcoZmFsc2UpOwoKLy8vIFJlYWRzIHRoZSBhcHBzIG9uIHRoaXMgUEMgYWdhaW4sIG9uIGEgdGhyZWFkIG9mIGl0cyBvd24uCnB1YiBmbiBsb29rX2FnYWluKCkgewogICAgaWYgTE9PS0lORy5zd2FwKHRydWUsIE9yZGVyaW5nOjpTZXFDc3QpIHsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBpZiBsZXQgT2sobXV0IGEpID0gQVBQUy5sb2NrKCkgewogICAgICAgICphID0gTm9uZTsKICAgIH0KICAgIGxldCBzcGF3bmVkID0gc3RkOjp0aHJlYWQ6OkJ1aWxkZXI6Om5ldygpLm5hbWUoInNldHRpbmdzLWFwcHMiLmludG8oKSkuc3Bhd24ofHwgewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBfID0gQ29Jbml0aWFsaXplRXgoTm9uZSwgQ09JTklUX0FQQVJUTUVOVFRIUkVBREVEKTsKICAgICAgICB9CiAgICAgICAgbGV0IGxpc3QgPSBjcmF0ZTo6c2VhcmNoOjpzaGVsbDo6YXBwX2xpc3QoKTsKICAgICAgICBpZiBsZXQgT2sobXV0IGEpID0gQVBQUy5sb2NrKCkgewogICAgICAgICAgICAqYSA9IFNvbWUobGlzdCk7CiAgICAgICAgfQogICAgICAgIExPT0tJTkcuc3RvcmUoZmFsc2UsIE9yZGVyaW5nOjpTZXFDc3QpOwogICAgfSk7CiAgICBpZiBsZXQgRXJyKGUpID0gc3Bhd25lZCB7CiAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgic2V0dGluZ3MgYXBwczoge2V9IikpOwogICAgICAgIExPT0tJTkcuc3RvcmUoZmFsc2UsIE9yZGVyaW5nOjpTZXFDc3QpOwogICAgfQp9CgovLy8gV2hldGhlciB0aGUgYXBwcyBhcmUgc3RpbGwgYmVpbmcgcmVhZC4KcHViIGZuIGxvb2tpbmcoKSAtPiBib29sIHsKICAgIExPT0tJTkcubG9hZChPcmRlcmluZzo6U2VxQ3N0KQp9CgovLy8gVGhlIGFzc2lzdGFudHMgb24gdGhpcyBQQyBub3QgYWRkZWQgeWV0OyBOb25lIHdoaWxlIHN0aWxsIGxvb2tpbmcuCmZuIGZvdW5kKGNmZzogJkNvbmZpZykgLT4gT3B0aW9uPFZlYzxBaUFwcD4+IHsKICAgIEFQUFMubG9jaygpLm9rKCk/LmFzX3JlZigpLm1hcCh8bGlzdHwgYWk6OmZvdW5kKGxpc3QsICZjZmcuYWkpKQp9CgovLy8gV2hhdCBzaG93cyBpbiB0aGUgZm91bmQgcGFydDogdGhlIGFwcHMsIG9yIGEgbGluZSBzYXlpbmcgd2h5IG5vbmUuCmVudW0gRm91bmQgewogICAgQXBwcyhWZWM8QWlBcHA+KSwKICAgIFdvcmRzKCYnc3RhdGljIHN0ciksCn0KCmZuIGZvdW5kX3BhcnQoY2ZnOiAmQ29uZmlnKSAtPiBGb3VuZCB7CiAgICBpZiAhYWk6Omhhc19yb29tKCZjZmcuYWkpIHsKICAgICAgICByZXR1cm4gRm91bmQ6OldvcmRzKGshKCJUaGUgQUkgdGFiIGlzIGZ1bGw6IGhpZGUgb25lIHRvIGFkZCBhbm90aGVyLiIpKTsKICAgIH0KICAgIG1hdGNoIGZvdW5kKGNmZykgewogICAgICAgIE5vbmUgPT4gRm91bmQ6OldvcmRzKGshKCJMb29raW5nIGZvciBhcHBzIG9uIHRoaXMgUENcdXsyMDI2fSIpKSwKICAgICAgICBTb21lKGxpc3QpIGlmIGxpc3QuaXNfZW1wdHkoKSA9PiBGb3VuZDo6V29yZHMoayEoIk5vIEFJIGFwcHMgZm91bmQgb24gdGhpcyBQQy4iKSksCiAgICAgICAgU29tZShsaXN0KSA9PiBGb3VuZDo6QXBwcyhsaXN0KSwKICAgIH0KfQoKcHViIGZuIGFkZF9oZWlnaHQoY2ZnOiAmQ29uZmlnLCB3OiBmMzIpIC0+IGYzMiB7CiAgICBsZXQgcGFydCA9IG1hdGNoIGZvdW5kX3BhcnQoY2ZnKSB7CiAgICAgICAgRm91bmQ6OkFwcHMobGlzdCkgPT4gZ3JpZF9oKGxpc3QubGVuKCksIHcpLAogICAgICAgIEZvdW5kOjpXb3JkcyhfKSA9PiBMSU5FX0gsCiAgICB9OwogICAgVE9QICsgcGFydCArIEdBUCArIExJTkVfSCArIDguMCArIEJVVFRPTl9IICsgQk9UVE9NCn0KCi8vLyBUaGUgYXNzaXN0YW50cyBmb3VuZCBvbiB0aGlzIFBDLCB0aGVuIFBhc3RlIGxpbms7IGBzYWlkYCBpcyB3aGF0IHRoZQovLy8gbGFzdCBwYXN0ZSBmb3VuZCB3cm9uZy4KcHViIGZuIGRyYXdfYWRkKHA6ICZtdXQgUGFpbnRlciwgcHRyOiAmUG9pbnRlciwgcjogUmVjdEYsIGNmZzogJkNvbmZpZywgc2FpZDogT3B0aW9uPCZzdHI+LCBoaXRzOiAmbXV0IFZlYzwoUmVjdEYsIEFwcHNIaXQpPikgewogICAgbGV0IHRvcCA9IHIueSArIFRPUDsKICAgIGxldCBtdXQgeSA9IHRvcDsKICAgIG1hdGNoIGZvdW5kX3BhcnQoY2ZnKSB7CiAgICAgICAgRm91bmQ6OkFwcHMobGlzdCkgPT4gewogICAgICAgICAgICBmb3IgKGksIGEpIGluIGxpc3QuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICAgICAgICAgIGxldCBjaGlwID0gY2hpcF9hdChyLCB0b3AsIGkpOwogICAgICAgICAgICAgICAgd2lkZ2V0czo6Y2hpcChwLCBwdHIsIGNoaXAsICZhLm5hbWUsIFNvbWUodHIoIkNsaWNrIHRvIGFkZCIpKSwgZmFsc2UpOwogICAgICAgICAgICAgICAgaGl0cy5wdXNoKChjaGlwLCBBcHBzSGl0OjpBZGQoYS5jbG9uZSgpKSkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHkgKz0gZ3JpZF9oKGxpc3QubGVuKCksIHIudyk7CiAgICAgICAgfQogICAgICAgIEZvdW5kOjpXb3Jkcyh3KSA9PiB7CiAgICAgICAgICAgIG5vdGUocCwgciwgeSwgdHIodykpOwogICAgICAgICAgICB5ICs9IExJTkVfSDsKICAgICAgICB9CiAgICB9CiAgICB5ICs9IEdBUDsKICAgIG5vdGUocCwgciwgeSwgdHIoIk9yIGNvcHkgYSB3ZWJzaXRlJ3MgbGluayBvciBhIHByb2dyYW0ncyBwYXRoLCB0aGVuIHByZXNzIFBhc3RlIGxpbmsuIikpOwogICAgeSArPSBMSU5FX0ggKyA4LjA7CiAgICBpZiBhaTo6aGFzX3Jvb20oJmNmZy5haSkgewogICAgICAgIGxldCBiID0gd2lkZ2V0czo6YnV0dG9uKHAsIHB0ciwgci54ICsgSU5TRVQsIHksIHRyKCJQYXN0ZSBsaW5rIikpOwogICAgICAgIGhpdHMucHVzaCgoYiwgQXBwc0hpdDo6UGFzdGUpKTsKICAgICAgICBpZiBsZXQgU29tZShzYWlkKSA9IHNhaWQgewogICAgICAgICAgICBsZXQgc3QgPSBUZXh0U3R5bGUgeyBzaXplOiAxMi4wLCBjb2xvcjogZmFpbnQoMHhCMCksIC4uVGV4dFN0eWxlOjpkZWZhdWx0KCkgfTsKICAgICAgICAgICAgcC50ZXh0KHNhaWQsIFJlY3RGIHsgeDogYi54ICsgYi53ICsgMTIuMCwgeTogeSArIDUuMCwgdzogci54ICsgci53IC0gSU5TRVQgLSBiLnggLSBiLncgLSAxMi4wLCBoOiBMSU5FX0ggfSwgJnN0KTsKICAgICAgICB9CiAgICB9Cn0KCi8vLyBgYWkuYXBwc2Agd2l0aCBgbmV3YCBhZGRlZCBhdCB0aGUgZW5kLCB1bmxlc3MgaXQgaXMgdGhlcmUgYWxyZWFkeSBvcgovLy8gdGhlIHRhYiBpcyBmdWxsLgpwdWIgZm4gYXBwc19hZnRlcl9hZGRpbmcoY2ZnOiAmQ29uZmlnLCBuZXc6IEFpQXBwKSAtPiBPcHRpb248VmVjPEFpQXBwPj4gewogICAgbGV0IHRoZXJlID0gY2ZnLmFpLmFwcHMuaXRlcigpLmFueSh8YXwgYS50YXJnZXQuZXFfaWdub3JlX2FzY2lpX2Nhc2UoJm5ldy50YXJnZXQpKTsKICAgICghdGhlcmUgJiYgYWk6Omhhc19yb29tKCZjZmcuYWkpICYmIGFpOjpvcGVucygmbmV3LnRhcmdldCkpLnRoZW4ofHwgY2ZnLmFpLmFwcHMuaXRlcigpLmNsb25lZCgpLmNoYWluKFtuZXddKS5jb2xsZWN0KCkpCn0KCi8vIC0tLSBUaGUgbXVzaWMgcGxheWVyIHRvIGZvbGxvdyAtLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLS0tLQoKLy8vIFRoZSBwbGF5ZXJzIHRvIHBpY2sgZnJvbTogdGhvc2Ugc2VlbiB3aXRoIG11c2ljLCBhbmQgdGhlIGNob3NlbiBvbmUuCmZuIHBsYXllcnMoY2ZnOiAmQ29uZmlnKSAtPiBWZWM8U3RyaW5nPiB7CiAgICBsZXQgbXV0IGxpc3QgPSBjcmF0ZTo6bXVzaWM6OnNlc3Npb246OnBsYXllcnNfc2VlbigpOwogICAgbGV0IGNob3NlbiA9ICZjZmcubXVzaWMucGxheWVyOwogICAgaWYgIWNob3Nlbi5pc19lbXB0eSgpICYmICFsaXN0Lml0ZXIoKS5hbnkofHB8IHAuZXFfaWdub3JlX2FzY2lpX2Nhc2UoY2hvc2VuKSkgewogICAgICAgIGxpc3QucHVzaChjaG9zZW4uY2xvbmUoKSk7CiAgICB9CiAgICBsaXN0Cn0KCnB1YiBmbiBwbGF5ZXJfaGVpZ2h0KGNmZzogJkNvbmZpZywgdzogZjMyKSAtPiBmMzIgewogICAgbGV0IG4gPSBwbGF5ZXJzKGNmZykubGVuKCk7CiAgICBUT1AgKyBncmlkX2gobiArIDEsIHcpICsgaWYgbiA9PSAwIHsgR0FQICsgTElORV9IIH0gZWxzZSB7IDAuMCB9ICsgQk9UVE9NCn0KCnB1YiBmbiBkcmF3X3BsYXllcihwOiAmbXV0IFBhaW50ZXIsIHB0cjogJlBvaW50ZXIsIHI6IFJlY3RGLCBjZmc6ICZDb25maWcsIGhpdHM6ICZtdXQgVmVjPChSZWN0RiwgQXBwc0hpdCk+KSB7CiAgICBsZXQgdG9wID0gci55ICsgVE9QOwogICAgbGV0IGNob3NlbiA9ICZjZmcubXVzaWMucGxheWVyOwogICAgbGV0IGF1dG8gPSBjaGlwX2F0KHIsIHRvcCwgMCk7CiAgICB3aWRnZXRzOjpjaGlwKHAsIHB0ciwgYXV0bywgdHIoIkF1dG9tYXRpYyIpLCBTb21lKHRyKCJUaGUgb25lIHBsYXlpbmciKSksIGNob3Nlbi5pc19lbXB0eSgpKTsKICAgIGhpdHMucHVzaCgoYXV0bywgQXBwc0hpdDo6UGxheWVyKFN0cmluZzo6bmV3KCkpKSk7CiAgICBsZXQgbGlzdCA9IHBsYXllcnMoY2ZnKTsKICAgIGZvciAoaSwgaWQpIGluIGxpc3QuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICBsZXQgY2hpcCA9IGNoaXBfYXQociwgdG9wLCBpICsgMSk7CiAgICAgICAgbGV0IG5hbWUgPSBjcmF0ZTo6bXVzaWM6OnBhbmVsOjphcHBfbmFtZShpZCk7CiAgICAgICAgd2lkZ2V0czo6Y2hpcChwLCBwdHIsIGNoaXAsICZuYW1lLCBOb25lLCBpZC5lcV9pZ25vcmVfYXNjaWlfY2FzZShjaG9zZW4pKTsKICAgICAgICBoaXRzLnB1c2goKGNoaXAsIEFwcHNIaXQ6OlBsYXllcihpZC5jbG9uZSgpKSkpOwogICAgfQogICAgaWYgbGlzdC5pc19lbXB0eSgpIHsKICAgICAgICBub3RlKHAsIHIsIHRvcCArIENISVBfSCArIEdBUCwgdHIoIkFwcHMgc2hvdyB1cCBoZXJlIG9uY2UgdGhleSBwbGF5IHNvbWV0aGluZy4iKSk7CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIGhpZGluZ19hbmRfc2hvd2luZ19hbl9hc3Npc3RhbnRfd3JpdGVzX3RoZV9saXN0X29uY2VfZWFjaCgpIHsKICAgICAgICBsZXQgbXV0IGNmZyA9IENvbmZpZzo6ZGVmYXVsdCgpOwogICAgICAgIGxldCBoaWRkZW4gPSBoaWRkZW5fYWZ0ZXIoJmNmZywgInBvZSIsIGZhbHNlKS5leHBlY3QoImhpZGRlbiIpOwogICAgICAgIGFzc2VydF9lcSEoaGlkZGVuLCB2ZWMhWyJwb2UiLnRvX3N0cmluZygpXSk7CiAgICAgICAgY2ZnLmFpLmhpZGRlbiA9IGhpZGRlbjsKICAgICAgICBhc3NlcnRfZXEhKGhpZGRlbl9hZnRlcigmY2ZnLCAicG9lIiwgdHJ1ZSksIFNvbWUodmVjIVtdKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2xhc3RfYXNzaXN0YW50X3Nob3duX3N0YXlzKCkgewogICAgICAgIGxldCBtdXQgY2ZnID0gQ29uZmlnOjpkZWZhdWx0KCk7CiAgICAgICAgY2ZnLmFpLmhpZGRlbiA9IExJTktTLml0ZXIoKS5za2lwKDEpLm1hcCh8bHwgbC5pZC50b19zdHJpbmcoKSkuY29sbGVjdCgpOwogICAgICAgIGFzc2VydF9lcSEoaGlkZGVuX2FmdGVyKCZjZmcsIExJTktTWzBdLmlkLCBmYWxzZSksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFuX2Fzc2lzdGFudF9pc19hZGRlZF9vbmNlX2FuZF9vbmx5X3doaWxlX3RoZXJlX2lzX3Jvb20oKSB7CiAgICAgICAgbGV0IG11dCBjZmcgPSBDb25maWc6OmRlZmF1bHQoKTsKICAgICAgICBsZXQgamFuID0gQWlBcHAgeyBuYW1lOiAiSmFuIi5pbnRvKCksIHRhcmdldDogciJzaGVsbDpBcHBzRm9sZGVyXEphbi5haSFBcHAiLmludG8oKSB9OwogICAgICAgIGxldCBsaXN0ID0gYXBwc19hZnRlcl9hZGRpbmcoJmNmZywgamFuLmNsb25lKCkpLmV4cGVjdCgiYWRkZWQiKTsKICAgICAgICBjZmcuYWkuYXBwcyA9IGxpc3Q7CiAgICAgICAgYXNzZXJ0X2VxIShhcHBzX2FmdGVyX2FkZGluZygmY2ZnLCBqYW4pLCBOb25lLCAiYWxyZWFkeSB0aGVyZSIpOwogICAgICAgIGNmZy5haS5hcHBzID0gKDAuLjcpLm1hcCh8aXwgQWlBcHAgeyBuYW1lOiBmb3JtYXQhKCJTe2l9IiksIHRhcmdldDogZm9ybWF0ISgiaHR0cHM6Ly9ze2l9LmV4YW1wbGUuY29tLyIpIH0pLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnRfZXEhKGFwcHNfYWZ0ZXJfYWRkaW5nKCZjZmcsIEFpQXBwIHsgbmFtZTogIlgiLmludG8oKSwgdGFyZ2V0OiAiaHR0cHM6Ly94LmV4YW1wbGUuY29tLyIuaW50bygpIH0pLCBOb25lLCAiZnVsbCIpOwogICAgICAgIGFzc2VydF9lcSEoYXBwc19hZnRlcl9hZGRpbmcoJkNvbmZpZzo6ZGVmYXVsdCgpLCBBaUFwcCB7IG5hbWU6ICJYIi5pbnRvKCksIHRhcmdldDogImNtZCAvYyB4Ii5pbnRvKCkgfSksIE5vbmUsICJub3Qgb3BlbmFibGUiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjaGlwc19zdGF5X2luc2lkZV90aGVfY2FyZF9hbmRfaGVpZ2h0c19ncm93X3dpdGhfdGhlbSgpIHsKICAgICAgICBsZXQgciA9IFJlY3RGIHsgeDogMC4wLCB5OiAwLjAsIHc6IDYwMC4wLCBoOiA0MDAuMCB9OwogICAgICAgIGZvciBpIGluIDAuLjIwIHsKICAgICAgICAgICAgbGV0IGMgPSBjaGlwX2F0KHIsIFRPUCwgaSk7CiAgICAgICAgICAgIGFzc2VydCEoYy54ID49IElOU0VUIC0gMC4wMSAmJiBjLnggKyBjLncgPD0gci53IC0gSU5TRVQgKyAwLjAxKTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBjZmcgPSBDb25maWc6OmRlZmF1bHQoKTsKICAgICAgICBsZXQgYmVmb3JlID0gYXNzaXN0YW50c19oZWlnaHQoJmNmZywgci53KTsKICAgICAgICBjZmcuYWkuYXBwcyA9ICgwLi40KS5tYXAofGl8IEFpQXBwIHsgbmFtZTogZm9ybWF0ISgiU3tpfSIpLCB0YXJnZXQ6IGZvcm1hdCEoImh0dHBzOi8vc3tpfS5leGFtcGxlLmNvbS8iKSB9KS5jb2xsZWN0KCk7CiAgICAgICAgYXNzZXJ0IShhc3Npc3RhbnRzX2hlaWdodCgmY2ZnLCByLncpID4gYmVmb3JlKTsKICAgIH0KfQo=
+//! Settings' app pickers (#27): which assistants the AI tab shows, adding
+//! the user's own, and the music player the island follows.
+
+use std::sync::Mutex;
+use std::sync::atomic::{AtomicBool, Ordering};
+
+use windows::Win32::System::Com::{COINIT_APARTMENTTHREADED, CoInitializeEx};
+
+use super::widgets::{self, INSET, Pointer, faint};
+use crate::ai::{self, LINKS};
+use crate::config::{AiApp, Config};
+use crate::i18n::tr;
+use crate::layout::RectF;
+use crate::log;
+use crate::ui::painter::{Painter, TextStyle};
+
+/// What a press does here.
+#[derive(Clone, Debug, PartialEq)]
+pub enum AppsHit {
+    /// A built-in assistant shown (true) or hidden.
+    Show(&'static str, bool),
+    /// Takes the user's own assistant number `n` away.
+    Remove(usize),
+    Add(AiApp),
+    Paste,
+    /// The player to follow; "" = the one playing.
+    Player(String),
+}
+
+/// From the row's top to the first chip; chips' least width, height and gap.
+const TOP: f32 = 60.0;
+const CHIP_W: f32 = 150.0;
+const CHIP_H: f32 = 42.0;
+const GAP: f32 = 10.0;
+const LINE_H: f32 = 20.0;
+const BUTTON_H: f32 = 30.0;
+/// Under the last thing in a row.
+const BOTTOM: f32 = 20.0;
+
+fn in_row(w: f32) -> usize {
+    ((w - 2.0 * INSET + GAP) / (CHIP_W + GAP)).max(1.0) as usize
+}
+
+/// Chip number `i`, the chips sharing the card's width.
+fn chip_at(r: RectF, top: f32, i: usize) -> RectF {
+    let n = in_row(r.w);
+    let w = (r.w - 2.0 * INSET - (n - 1) as f32 * GAP) / n as f32;
+    RectF { x: r.x + INSET + (i % n) as f32 * (w + GAP), y: top + (i / n) as f32 * (CHIP_H + GAP), w, h: CHIP_H }
+}
+
+fn grid_h(count: usize, w: f32) -> f32 {
+    if count == 0 { 0.0 } else { count.div_ceil(in_row(w)) as f32 * (CHIP_H + GAP) - GAP }
+}
+
+fn note(p: &mut Painter, r: RectF, y: f32, words: &str) {
+    let st = TextStyle { size: 12.0, color: faint(0x80), ..TextStyle::default() };
+    p.text(words, RectF { x: r.x + INSET, y, w: r.w - 2.0 * INSET, h: LINE_H }, &st);
+}
+
+// --- Which assistants the AI tab shows ---------------------------------
+
+pub fn assistants_height(cfg: &Config, w: f32) -> f32 {
+    TOP + grid_h(LINKS.len() + cfg.ai.apps.len(), w) + BOTTOM
+}
+
+/// The built-in ones lit when shown, then the user's own with ×.
+pub fn draw_assistants(p: &mut Painter, ptr: &Pointer, r: RectF, cfg: &Config, hits: &mut Vec<(RectF, AppsHit)>) {
+    let top = r.y + TOP;
+    for (i, l) in LINKS.iter().enumerate() {
+        let chip = chip_at(r, top, i);
+        let shown = !ai::is_hidden(&cfg.ai, l.id);
+        widgets::chip(p, ptr, chip, l.name, None, shown);
+        hits.push((chip, AppsHit::Show(l.id, !shown)));
+    }
+    for (j, a) in cfg.ai.apps.iter().enumerate() {
+        let chip = chip_at(r, top, LINKS.len() + j);
+        let kind = if ai::is_site(&a.target) { tr("Website") } else { tr("App") };
+        widgets::own_chip(p, ptr, chip, &a.name, Some(kind));
+        let x = RectF { x: chip.x + chip.w - 30.0, w: 26.0, ..chip };
+        widgets::cross(p, ptr, x, 9.0);
+        hits.push((x, AppsHit::Remove(j)));
+    }
+}
+
+/// `ai.hidden` after showing or hiding `id`; the last tile shown stays.
+pub fn hidden_after(cfg: &Config, id: &str, show: bool) -> Option<Vec<String>> {
+    let list: Vec<String> = if show {
+        cfg.ai.hidden.iter().filter(|h| *h != id).cloned().collect()
+    } else {
+        cfg.ai.hidden.iter().cloned().chain([id.to_string()]).collect()
+    };
+    let left = crate::config::AiCfg { hidden: list.clone(), apps: cfg.ai.apps.clone() };
+    (show || !ai::tiles(&left).is_empty()).then_some(list)
+}
+
+// --- Adding one's own ---------------------------------------------------
+
+/// The apps Windows lists (name, AppUserModelID), once read.
+static APPS: Mutex<Option<Vec<(String, String)>>> = Mutex::new(None);
+static LOOKING: AtomicBool = AtomicBool::new(false);
+
+/// Reads the apps on this PC again, on a thread of its own.
+pub fn look_again() {
+    if LOOKING.swap(true, Ordering::SeqCst) {
+        return;
+    }
+    if let Ok(mut a) = APPS.lock() {
+        *a = None;
+    }
+    let spawned = std::thread::Builder::new().name("settings-apps".into()).spawn(|| {
+        unsafe {
+            let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
+        }
+        let list = crate::search::shell::app_list();
+        if let Ok(mut a) = APPS.lock() {
+            *a = Some(list);
+        }
+        LOOKING.store(false, Ordering::SeqCst);
+    });
+    if let Err(e) = spawned {
+        log::debug(&format!("settings apps: {e}"));
+        LOOKING.store(false, Ordering::SeqCst);
+    }
+}
+
+/// Whether the apps are still being read.
+pub fn looking() -> bool {
+    LOOKING.load(Ordering::SeqCst)
+}
+
+/// The assistants on this PC not added yet; None while still looking.
+fn found(cfg: &Config) -> Option<Vec<AiApp>> {
+    APPS.lock().ok()?.as_ref().map(|list| ai::found(list, &cfg.ai))
+}
+
+/// What shows in the found part: the apps, or a line saying why none.
+enum Found {
+    Apps(Vec<AiApp>),
+    Words(&'static str),
+}
+
+fn found_part(cfg: &Config) -> Found {
+    if !ai::has_room(&cfg.ai) {
+        return Found::Words(k!("The AI tab is full: hide one to add another."));
+    }
+    match found(cfg) {
+        None => Found::Words(k!("Looking for apps on this PC\u{2026}")),
+        Some(list) if list.is_empty() => Found::Words(k!("No AI apps found on this PC.")),
+        Some(list) => Found::Apps(list),
+    }
+}
+
+pub fn add_height(cfg: &Config, w: f32) -> f32 {
+    let part = match found_part(cfg) {
+        Found::Apps(list) => grid_h(list.len(), w),
+        Found::Words(_) => LINE_H,
+    };
+    TOP + part + GAP + LINE_H + 8.0 + BUTTON_H + BOTTOM
+}
+
+/// The assistants found on this PC, then Paste link; `said` is what the
+/// last paste found wrong.
+pub fn draw_add(p: &mut Painter, ptr: &Pointer, r: RectF, cfg: &Config, said: Option<&str>, hits: &mut Vec<(RectF, AppsHit)>) {
+    let top = r.y + TOP;
+    let mut y = top;
+    match found_part(cfg) {
+        Found::Apps(list) => {
+            for (i, a) in list.iter().enumerate() {
+                let chip = chip_at(r, top, i);
+                widgets::chip(p, ptr, chip, &a.name, Some(tr("Click to add")), false);
+                hits.push((chip, AppsHit::Add(a.clone())));
+            }
+            y += grid_h(list.len(), r.w);
+        }
+        Found::Words(w) => {
+            note(p, r, y, tr(w));
+            y += LINE_H;
+        }
+    }
+    y += GAP;
+    note(p, r, y, tr("Or copy a website's link or a program's path, then press Paste link."));
+    y += LINE_H + 8.0;
+    if ai::has_room(&cfg.ai) {
+        let b = widgets::button(p, ptr, r.x + INSET, y, tr("Paste link"));
+        hits.push((b, AppsHit::Paste));
+        if let Some(said) = said {
+            let st = TextStyle { size: 12.0, color: faint(0xB0), ..TextStyle::default() };
+            p.text(said, RectF { x: b.x + b.w + 12.0, y: y + 5.0, w: r.x + r.w - INSET - b.x - b.w - 12.0, h: LINE_H }, &st);
+        }
+    }
+}
+
+/// `ai.apps` with `new` added at the end, unless it is there already or
+/// the tab is full.
+pub fn apps_after_adding(cfg: &Config, new: AiApp) -> Option<Vec<AiApp>> {
+    let there = cfg.ai.apps.iter().any(|a| a.target.eq_ignore_ascii_case(&new.target));
+    (!there && ai::has_room(&cfg.ai) && ai::opens(&new.target)).then(|| cfg.ai.apps.iter().cloned().chain([new]).collect())
+}
+
+// --- The music player to follow -----------------------------------------
+
+/// The players to pick from: those seen with music, and the chosen one.
+fn players(cfg: &Config) -> Vec<String> {
+    let mut list = crate::music::session::players_seen();
+    let chosen = &cfg.music.player;
+    if !chosen.is_empty() && !list.iter().any(|p| p.eq_ignore_ascii_case(chosen)) {
+        list.push(chosen.clone());
+    }
+    list
+}
+
+pub fn player_height(cfg: &Config, w: f32) -> f32 {
+    let n = players(cfg).len();
+    TOP + grid_h(n + 1, w) + if n == 0 { GAP + LINE_H } else { 0.0 } + BOTTOM
+}
+
+pub fn draw_player(p: &mut Painter, ptr: &Pointer, r: RectF, cfg: &Config, hits: &mut Vec<(RectF, AppsHit)>) {
+    let top = r.y + TOP;
+    let chosen = &cfg.music.player;
+    let auto = chip_at(r, top, 0);
+    widgets::chip(p, ptr, auto, tr("Automatic"), Some(tr("The one playing")), chosen.is_empty());
+    hits.push((auto, AppsHit::Player(String::new())));
+    let list = players(cfg);
+    for (i, id) in list.iter().enumerate() {
+        let chip = chip_at(r, top, i + 1);
+        let name = crate::music::panel::app_name(id);
+        widgets::chip(p, ptr, chip, &name, None, id.eq_ignore_ascii_case(chosen));
+        hits.push((chip, AppsHit::Player(id.clone())));
+    }
+    if list.is_empty() {
+        note(p, r, top + CHIP_H + GAP, tr("Apps show up here once they play something."));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn hiding_and_showing_an_assistant_writes_the_list_once_each() {
+        let mut cfg = Config::default();
+        let hidden = hidden_after(&cfg, "poe", false).expect("hidden");
+        assert_eq!(hidden, vec!["poe".to_string()]);
+        cfg.ai.hidden = hidden;
+        assert_eq!(hidden_after(&cfg, "poe", true), Some(vec![]));
+    }
+
+    #[test]
+    fn the_last_assistant_shown_stays() {
+        let mut cfg = Config::default();
+        cfg.ai.hidden = LINKS.iter().skip(1).map(|l| l.id.to_string()).collect();
+        assert_eq!(hidden_after(&cfg, LINKS[0].id, false), None);
+    }
+
+    #[test]
+    fn an_assistant_is_added_once_and_only_while_there_is_room() {
+        let mut cfg = Config::default();
+        let jan = AiApp { name: "Jan".into(), target: r"shell:AppsFolder\Jan.ai!App".into() };
+        let list = apps_after_adding(&cfg, jan.clone()).expect("added");
+        cfg.ai.apps = list;
+        assert_eq!(apps_after_adding(&cfg, jan), None, "already there");
+        cfg.ai.apps = (0..7).map(|i| AiApp { name: format!("S{i}"), target: format!("https://s{i}.example.com/") }).collect();
+        assert_eq!(apps_after_adding(&cfg, AiApp { name: "X".into(), target: "https://x.example.com/".into() }), None, "full");
+        assert_eq!(apps_after_adding(&Config::default(), AiApp { name: "X".into(), target: "cmd /c x".into() }), None, "not openable");
+    }
+
+    #[test]
+    fn chips_stay_inside_the_card_and_heights_grow_with_them() {
+        let r = RectF { x: 0.0, y: 0.0, w: 600.0, h: 400.0 };
+        for i in 0..20 {
+            let c = chip_at(r, TOP, i);
+            assert!(c.x >= INSET - 0.01 && c.x + c.w <= r.w - INSET + 0.01);
+        }
+        let mut cfg = Config::default();
+        let before = assistants_height(&cfg, r.w);
+        cfg.ai.apps = (0..4).map(|i| AiApp { name: format!("S{i}"), target: format!("https://s{i}.example.com/") }).collect();
+        assert!(assistants_height(&cfg, r.w) > before);
+    }
+}

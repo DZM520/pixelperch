@@ -1,1 +1,284 @@
-Ly8hIEZpbGVzIGJ5IG5hbWUgZnJvbSBXaW5kb3dzJyBvd24gc2VhcmNoIGluZGV4LCBhc2tlZCBkaXJlY3RseS4KCnVzZSBzdGQ6OmZmaTo6Y192b2lkOwp1c2Ugc3RkOjpzeW5jOjptcHNjOjp7UmVjZWl2ZXIsIFNlbmRlciwgY2hhbm5lbH07Cgp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjp7Q0xTQ1RYX0lOUFJPQ19TRVJWRVIsIENPSU5JVF9NVUxUSVRIUkVBREVELCBDb0NyZWF0ZUluc3RhbmNlLCBDb0luaXRpYWxpemVFeCwgQ29UYXNrTWVtRnJlZX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpTZWFyY2g6OnsKICAgIERCX1NfRU5ET0ZST1dTRVQsIERCQUNDRVNTT1JfUk9XREFUQSwgREJCSU5ESU5HLCBEQk1FTU9XTkVSX0NMSUVOVE9XTkVELCBEQlBBUlRfU1RBVFVTLCBEQlBBUlRfVkFMVUUsIERCU1RBVFVTX1NfT0ssIERCVFlQRV9XU1RSLCBIQUNDRVNTT1IsCiAgICBJQWNjZXNzb3IsIElDb21tYW5kVGV4dCwgSURCQ3JlYXRlQ29tbWFuZCwgSURCQ3JlYXRlU2Vzc2lvbiwgSURCSW5pdGlhbGl6ZSwgSURhdGFJbml0aWFsaXplLCBJUm93c2V0LCBNU0RBSU5JVElBTElaRSwKfTsKdXNlIHdpbmRvd3M6OmNvcmU6OntHVUlELCBIU1RSSU5HLCBJVW5rbm93biwgSW50ZXJmYWNlLCBSZXN1bHQsIHd9OwoKdXNlIHN1cGVyOjp7TmV3cywgc3BsaXRfcGF0aH07CnVzZSBjcmF0ZTo6ZXZlbnRzOjp7QXBwRXZlbnQsIEV2ZW50U2VuZGVyfTsKdXNlIGNyYXRlOjpsb2c7CgovLy8gUm93cyBsb29rZWQgdGhyb3VnaCBhdCBtb3N0LCBhbmQgZmlsZXMga2VwdC4KY29uc3QgUk9XUzogdXNpemUgPSA4MDA7CmNvbnN0IEtFRVA6IHVzaXplID0gNDA7CmNvbnN0IEJBVENIOiB1c2l6ZSA9IDY0OwovLy8gQSBwYXRoJ3Mgcm9vbSBpbiBhIHJvdywgaW4gVVRGLTE2IHVuaXRzLgpjb25zdCBQQVRIX1VOSVRTOiB1c2l6ZSA9IDEwMjQ7Ci8vLyAiVGhlIHByb3ZpZGVyJ3Mgb3duIGxhbmd1YWdlIjogYERCR1VJRF9ERUZBVUxUYC4KY29uc3QgREVGQVVMVF9ESUFMRUNUOiBHVUlEID0gR1VJRDo6ZnJvbV91MTI4KDB4YzhiNTIxZmJfNWNmM18xMWNlX2FkZTVfMDBhYTAwNDQ3NzNkKTsKCi8vLyBTaWducyBpbnNpZGUgd29yZHMgdGhhdCBhcmVuJ3QgbGV0dGVycyBieSB0aGVtc2VsdmVzOiBhY2NlbnRzLCBhbmQgd2hhdAovLy8gam9pbnMgY29uc29uYW50cyBvciBjaGFuZ2VzIHRvbmVzIGluIEJlbmdhbGksIEhpbmRpLCBUaGFpIGFuZCBvdGhlcnMuCmZuIGpvaW5zKGM6IGNoYXIpIC0+IGJvb2wgewogICAgbGV0IG4gPSB1MzI6OmZyb20oYyk7CiAgICBtYXRjaCBuIHsKICAgICAgICAweDAzMDAuLj0weDAzNkYgfCAweDBFNDcuLj0weDBFNEUgfCAweDEwMzkuLj0weDEwM0EgfCAweDE3RDIgfCAweDIwMEMuLj0weDIwMEQgPT4gdHJ1ZSwKICAgICAgICAvLyBFdmVyeSBJbmRpYW4gc2NyaXB0IGhhcyB0aGVtIGF0IHRoZSBzYW1lIHBsYWNlIGluIGl0cyBibG9jay4KICAgICAgICAweDA5MDAuLj0weDBERkYgPT4gbWF0Y2hlcyEobiAmIDB4N0YsIDB4M0MgfCAweDREKSwKICAgICAgICBfID0+IGZhbHNlLAogICAgfQp9CgovLy8gVGhlIHdvcmRzIG9mIGBxdWVyeWAgdGhhdCBjYW4gYmUgYXNrZWQgZm9yOiBsZXR0ZXJzLCBkaWdpdHMgYW5kIHRoZSBzaWducwovLy8gaW4gd29yZHMgb25seSwgc28gbm90aGluZyB0eXBlZCBjYW4gY2hhbmdlIHRoZSBxdWVzdGlvbi4KZm4gd29yZHMocXVlcnk6ICZzdHIpIC0+IFZlYzxTdHJpbmc+IHsKICAgIHF1ZXJ5LnNwbGl0KHxjOiBjaGFyfCAhYy5pc19hbHBoYW51bWVyaWMoKSAmJiAham9pbnMoYykpLmZpbHRlcih8d3wgIXcuaXNfZW1wdHkoKSkubWFwKHN0cjo6dG9fbG93ZXJjYXNlKS5jb2xsZWN0KCkKfQoKLy8vIFRoZSBxdWVzdGlvbiBmb3IgdGhlIGluZGV4LCBvciBgTm9uZWAgd2hlbiB0b28gbGl0dGxlIHdhcyB0eXBlZC4KZm4gcXVlc3Rpb24ocXVlcnk6ICZzdHIpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgIGxldCB3b3JkcyA9IHdvcmRzKHF1ZXJ5KTsKICAgIGlmIHdvcmRzLml0ZXIoKS5tYXAofHd8IHcuY2hhcnMoKS5jb3VudCgpKS5tYXgoKT8gPCAyIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIGxldCBhbGwgPSB3b3Jkcy5pdGVyKCkubWFwKHx3fCBmb3JtYXQhKCJcInt3fSpcIiIpKS5jb2xsZWN0Ojo8VmVjPF8+PigpLmpvaW4oIiBBTkQgIik7CiAgICBTb21lKGZvcm1hdCEoCiAgICAgICAgIlNFTEVDVCBUT1Age1JPV1N9IFN5c3RlbS5JdGVtVXJsIEZST00gU3lzdGVtSW5kZXggV0hFUkUgU0NPUEU9J2ZpbGU6JyBBTkQgQ09OVEFJTlMoU3lzdGVtLkZpbGVOYW1lLCd7YWxsfScpIE9SREVSIEJZIFN5c3RlbS5EYXRlTW9kaWZpZWQgREVTQyIKICAgICkpCn0KCi8vLyBUaGUgZmlsZSBhIGBmaWxlOmAgVVJMIGZyb20gdGhlIGluZGV4IGlzLCBhcyAiQzpcZm9sZGVyXG5hbWUiLgovLy8KLy8vIE5vdCBgU3lzdGVtLkl0ZW1QYXRoRGlzcGxheWA6IHRoYXQgb25lIGhhcyB0aGUgZm9sZGVycycgc2hvd24gbmFtZXMsIGFuZAovLy8gb24gYSBXaW5kb3dzIGluIGFub3RoZXIgbGFuZ3VhZ2UgIkM6XFVzZXJzXG1lXERlc2t0b3AiIHNob3dzIGFzCi8vLyAiQzpcS3VsbGFuxLFjxLFsYXJcbWVcTWFzYcO8c3TDvCIsIHdoaWNoIGNhbid0IGJlIG9wZW5lZCAoIzExOSkuIFRoZSBVUkwKLy8vIGtlZXBzIHRoZSByZWFsIG5hbWVzLCB1bmVuY29kZWQgKCJmaWxlOkM6L2EgYi8jMSAxMDAlLnR4dCIpLgpmbiBwYXRoX29mKHVybDogJnN0cikgLT4gT3B0aW9uPFN0cmluZz4gewogICAgbGV0IHJlc3QgPSB1cmwuZ2V0KC4uNSkuZmlsdGVyKHxoZWFkfCBoZWFkLmVxX2lnbm9yZV9hc2NpaV9jYXNlKCJmaWxlOiIpKS5tYXAofF98ICZ1cmxbNS4uXSk/OwogICAgbGV0IHBhdGggPSByZXN0LnJlcGxhY2UoJy8nLCAiXFwiKTsKICAgIGxldCBiID0gcGF0aC5hc19ieXRlcygpOwogICAgKGIubGVuKCkgPiAzICYmIGJbMF0uaXNfYXNjaWlfYWxwaGFiZXRpYygpICYmIGJbMV0gPT0gYic6JyAmJiBiWzJdID09IGInXFwnKS50aGVuX3NvbWUocGF0aCkKfQoKLy8vIEZvbGRlcnMgZnVsbCBvZiBmaWxlcyBub2JvZHkgbG9va3MgZm9yIGJ5IGhhbmQuCmZuIHdvcnRoX3Nob3dpbmcocGF0aDogJnN0cikgLT4gYm9vbCB7CiAgICBjb25zdCBTS0lQOiBbJnN0cjsgOF0gPSBbIm5vZGVfbW9kdWxlcyIsICJhcHBkYXRhIiwgIl9fcHljYWNoZV9fIiwgInNpdGUtcGFja2FnZXMiLCAiJHJlY3ljbGUuYmluIiwgIndpbnN4cyIsICJwcm9ncmFtZGF0YSIsICJ0YXJnZXQiXTsKICAgIGxldCAobmFtZSwgZGlyKSA9IHNwbGl0X3BhdGgocGF0aCk7CiAgICBwYXRoLmNvbnRhaW5zKCI6XFwiKQogICAgICAgICYmICFuYW1lLnN0YXJ0c193aXRoKFsnLicsICd+J10pCiAgICAgICAgJiYgIWRpci5zcGxpdCgnXFwnKS5hbnkofHBhcnR8IHBhcnQuc3RhcnRzX3dpdGgoJy4nKSB8fCBTS0lQLml0ZXIoKS5hbnkofHN8IHBhcnQuZXFfaWdub3JlX2FzY2lpX2Nhc2UocykpKQp9CgovLy8gT25lIHJvdyBhcyB0aGUgaW5kZXggZmlsbHMgaXQgaW4uCiNbcmVwcihDKV0Kc3RydWN0IFJvdyB7CiAgICBzdGF0dXM6IHUzMiwKICAgIHBhdGg6IFt1MTY7IFBBVEhfVU5JVFNdLAp9CgpzdHJ1Y3QgSW5kZXgoSURCQ3JlYXRlQ29tbWFuZCk7CgppbXBsIEluZGV4IHsKICAgIGZuIG9wZW4oKSAtPiBSZXN1bHQ8SW5kZXg+IHsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgaW5pdDogSURhdGFJbml0aWFsaXplID0gQ29DcmVhdGVJbnN0YW5jZSgmTVNEQUlOSVRJQUxJWkUsIE5vbmUsIENMU0NUWF9JTlBST0NfU0VSVkVSKT87CiAgICAgICAgICAgIGxldCBtdXQgc291cmNlOiBPcHRpb248SVVua25vd24+ID0gTm9uZTsKICAgICAgICAgICAgaW5pdC5HZXREYXRhU291cmNlKAogICAgICAgICAgICAgICAgTm9uZSwKICAgICAgICAgICAgICAgIENMU0NUWF9JTlBST0NfU0VSVkVSLjAsCiAgICAgICAgICAgICAgICB3ISgicHJvdmlkZXI9U2VhcmNoLkNvbGxhdG9yRFNPLjE7RVhURU5ERUQgUFJPUEVSVElFUz1cIkFwcGxpY2F0aW9uPVdpbmRvd3NcIiIpLAogICAgICAgICAgICAgICAgJklEQkluaXRpYWxpemU6OklJRCwKICAgICAgICAgICAgICAgICZtdXQgc291cmNlLAogICAgICAgICAgICApPzsKICAgICAgICAgICAgbGV0IHNvdXJjZTogSURCSW5pdGlhbGl6ZSA9IHNvdXJjZS5va19vcl9lbHNlKHdpbmRvd3M6OmNvcmU6OkVycm9yOjplbXB0eSk/LmNhc3QoKT87CiAgICAgICAgICAgIHNvdXJjZS5Jbml0aWFsaXplKCk/OwogICAgICAgICAgICBsZXQgc2Vzc2lvbiA9IHNvdXJjZS5jYXN0Ojo8SURCQ3JlYXRlU2Vzc2lvbj4oKT8uQ3JlYXRlU2Vzc2lvbihOb25lLCAmSURCQ3JlYXRlQ29tbWFuZDo6SUlEKT87CiAgICAgICAgICAgIE9rKEluZGV4KHNlc3Npb24uY2FzdCgpPykpCiAgICAgICAgfQogICAgfQoKICAgIGZuIHBhdGhzKCZzZWxmLCBzcWw6ICZzdHIpIC0+IFJlc3VsdDxWZWM8U3RyaW5nPj4gewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBjb21tYW5kOiBJQ29tbWFuZFRleHQgPSBzZWxmLjAuQ3JlYXRlQ29tbWFuZChOb25lLCAmSUNvbW1hbmRUZXh0OjpJSUQpPy5jYXN0KCk/OwogICAgICAgICAgICBjb21tYW5kLlNldENvbW1hbmRUZXh0KCZERUZBVUxUX0RJQUxFQ1QsICZIU1RSSU5HOjpmcm9tKHNxbCkpPzsKICAgICAgICAgICAgbGV0IG11dCByb3dzOiBPcHRpb248SVVua25vd24+ID0gTm9uZTsKICAgICAgICAgICAgY29tbWFuZC5FeGVjdXRlKE5vbmUsICZJUm93c2V0OjpJSUQsIE5vbmUsIE5vbmUsIFNvbWUoJm11dCByb3dzKSk/OwogICAgICAgICAgICBsZXQgU29tZShyb3dzKSA9IHJvd3MgZWxzZSB7IHJldHVybiBPayhWZWM6Om5ldygpKSB9OwogICAgICAgICAgICBsZXQgcm93czogSVJvd3NldCA9IHJvd3MuY2FzdCgpPzsKICAgICAgICAgICAgbGV0IGFjY2Vzc29yOiBJQWNjZXNzb3IgPSByb3dzLmNhc3QoKT87CiAgICAgICAgICAgIGxldCBiaW5kID0gREJCSU5ESU5HIHsKICAgICAgICAgICAgICAgIGlPcmRpbmFsOiAxLAogICAgICAgICAgICAgICAgb2JTdGF0dXM6IHN0ZDo6bWVtOjpvZmZzZXRfb2YhKFJvdywgc3RhdHVzKSwKICAgICAgICAgICAgICAgIG9iVmFsdWU6IHN0ZDo6bWVtOjpvZmZzZXRfb2YhKFJvdywgcGF0aCksCiAgICAgICAgICAgICAgICBkd1BhcnQ6IChEQlBBUlRfVkFMVUUuMCB8IERCUEFSVF9TVEFUVVMuMCkgYXMgdTMyLAogICAgICAgICAgICAgICAgZHdNZW1Pd25lcjogREJNRU1PV05FUl9DTElFTlRPV05FRC4wIGFzIHUzMiwKICAgICAgICAgICAgICAgIGNiTWF4TGVuOiBQQVRIX1VOSVRTICogMiwKICAgICAgICAgICAgICAgIHdUeXBlOiBEQlRZUEVfV1NUUi4wIGFzIHUxNiwKICAgICAgICAgICAgICAgIC4uRGVmYXVsdDo6ZGVmYXVsdCgpCiAgICAgICAgICAgIH07CiAgICAgICAgICAgIGxldCBtdXQgaCA9IEhBQ0NFU1NPUjo6ZGVmYXVsdCgpOwogICAgICAgICAgICBhY2Nlc3Nvci5DcmVhdGVBY2Nlc3NvcihEQkFDQ0VTU09SX1JPV0RBVEEuMCBhcyB1MzIsIDEsICZiaW5kLCBzaXplX29mOjo8Um93PigpLCAmbXV0IGgsIE5vbmUpPzsKICAgICAgICAgICAgbGV0IGZvdW5kID0gcmVhZF9yb3dzKCZyb3dzLCBoKTsKICAgICAgICAgICAgbGV0IF8gPSBhY2Nlc3Nvci5SZWxlYXNlQWNjZXNzb3IoaCwgTm9uZSk7CiAgICAgICAgICAgIGZvdW5kCiAgICAgICAgfQogICAgfQp9Cgp1bnNhZmUgZm4gcmVhZF9yb3dzKHJvd3M6ICZJUm93c2V0LCBhY2Nlc3NvcjogSEFDQ0VTU09SKSAtPiBSZXN1bHQ8VmVjPFN0cmluZz4+IHsKICAgIGxldCBtdXQgb3V0ID0gVmVjOjpuZXcoKTsKICAgIGxldCBtdXQgcm93ID0gQm94OjpuZXcoUm93IHsgc3RhdHVzOiAwLCBwYXRoOiBbMDsgUEFUSF9VTklUU10gfSk7CiAgICB3aGlsZSBvdXQubGVuKCkgPCBLRUVQIHsKICAgICAgICBsZXQgKG11dCBnb3QsIG11dCBsaXN0KSA9ICgwdXNpemUsIHN0ZDo6cHRyOjpudWxsX211dDo6PHVzaXplPigpKTsKICAgICAgICBsZXQgZW5kID0gdW5zYWZlIHsgKEludGVyZmFjZTo6dnRhYmxlKHJvd3MpLkdldE5leHRSb3dzKShJbnRlcmZhY2U6OmFzX3Jhdyhyb3dzKSwgMCwgMCwgQkFUQ0ggYXMgaXNpemUsICZtdXQgZ290LCAmbXV0IGxpc3QpIH07CiAgICAgICAgZW5kLm9rKCk/OwogICAgICAgIGlmIGdvdCA+IDAgJiYgIWxpc3QuaXNfbnVsbCgpIHsKICAgICAgICAgICAgLy8gU0FGRVRZOiB0aGUgcHJvdmlkZXIgYWxsb2NhdGVkIGBnb3RgIHJvdyBoYW5kbGVzIGF0IGBsaXN0YC4KICAgICAgICAgICAgbGV0IGhhbmRsZXMgPSB1bnNhZmUgeyBzdGQ6OnNsaWNlOjpmcm9tX3Jhd19wYXJ0cyhsaXN0LCBnb3QpIH07CiAgICAgICAgICAgIGZvciBoYW5kbGUgaW4gaGFuZGxlcyB7CiAgICAgICAgICAgICAgICBsZXQgZmlsbGVkID0gdW5zYWZlIHsgcm93cy5HZXREYXRhKCpoYW5kbGUsIGFjY2Vzc29yLCAoJnJhdyBtdXQgKnJvdykuY2FzdDo6PGNfdm9pZD4oKSkgfTsKICAgICAgICAgICAgICAgIGlmIGZpbGxlZC5pc19vaygpICYmIHJvdy5zdGF0dXMgPT0gREJTVEFUVVNfU19PSy4wIGFzIHUzMiB7CiAgICAgICAgICAgICAgICAgICAgbGV0IG4gPSByb3cucGF0aC5pdGVyKCkucG9zaXRpb24ofGN8ICpjID09IDApLnVud3JhcF9vcihQQVRIX1VOSVRTKTsKICAgICAgICAgICAgICAgICAgICBsZXQgdXJsID0gU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZyb3cucGF0aFsuLm5dKTsKICAgICAgICAgICAgICAgICAgICBpZiBsZXQgU29tZShwYXRoKSA9IHBhdGhfb2YoJnVybCkuZmlsdGVyKHxwfCB3b3J0aF9zaG93aW5nKHApKQogICAgICAgICAgICAgICAgICAgICAgICAmJiBvdXQubGVuKCkgPCBLRUVQCiAgICAgICAgICAgICAgICAgICAgewogICAgICAgICAgICAgICAgICAgICAgICBvdXQucHVzaChwYXRoKTsKICAgICAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgICAgIGxldCBfID0gcm93cy5SZWxlYXNlUm93cyhnb3QsIGxpc3QsIHN0ZDo6cHRyOjpudWxsKCksIHN0ZDo6cHRyOjpudWxsX211dCgpLCBzdGQ6OnB0cjo6bnVsbF9tdXQoKSk7CiAgICAgICAgICAgICAgICBDb1Rhc2tNZW1GcmVlKFNvbWUobGlzdC5jYXN0KCkpKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBpZiBnb3QgPT0gMCB8fCBlbmQgPT0gREJfU19FTkRPRlJPV1NFVCB7CiAgICAgICAgICAgIGJyZWFrOwogICAgICAgIH0KICAgIH0KICAgIE9rKG91dCkKfQoKLy8vIEFza3MgdGhlIGluZGV4IGZyb20gaXRzIG93biB0aHJlYWQ7IG9mIHF1ZXN0aW9ucyBhc2tlZCBpbiBhIGh1cnJ5IG9ubHkKLy8vIHRoZSBsYXN0IGlzIGFuc3dlcmVkLgpwdWIgc3RydWN0IEZpbGVzKFNlbmRlcjwodTY0LCBTdHJpbmcpPik7CgppbXBsIEZpbGVzIHsKICAgIHB1YiBmbiBzdGFydCh0eDogRXZlbnRTZW5kZXIpIC0+IEZpbGVzIHsKICAgICAgICBsZXQgKGFzaywgYXNrZWQpID0gY2hhbm5lbCgpOwogICAgICAgIGxldCBzcGF3bmVkID0gc3RkOjp0aHJlYWQ6OkJ1aWxkZXI6Om5ldygpLm5hbWUoInNlYXJjaC1maWxlcyIuaW50bygpKS5zcGF3bihtb3ZlIHx8IHJ1bigmYXNrZWQsICZ0eCkpOwogICAgICAgIGlmIGxldCBFcnIoZSkgPSBzcGF3bmVkIHsKICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgiZmlsZSBzZWFyY2ggdGhyZWFkIGZhaWxlZDoge2V9IikpOwogICAgICAgIH0KICAgICAgICBGaWxlcyhhc2spCiAgICB9CgogICAgcHViIGZuIGFzaygmc2VsZiwgbnVtYmVyOiB1NjQsIHF1ZXJ5OiAmc3RyKSB7CiAgICAgICAgLy8gQSBkZWFkIHRocmVhZCBtZWFucyBubyBmaWxlczsgYXBwcyBhbmQgc2V0dGluZ3Mgc3RpbGwgd29yay4KICAgICAgICBsZXQgXyA9IHNlbGYuMC5zZW5kKChudW1iZXIsIHF1ZXJ5LnRvX3N0cmluZygpKSk7CiAgICB9Cn0KCmZuIHJ1bihhc2tlZDogJlJlY2VpdmVyPCh1NjQsIFN0cmluZyk+LCB0eDogJkV2ZW50U2VuZGVyKSB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBfID0gQ29Jbml0aWFsaXplRXgoTm9uZSwgQ09JTklUX01VTFRJVEhSRUFERUQpOwogICAgfQogICAgbGV0IG11dCBpbmRleDogT3B0aW9uPEluZGV4PiA9IE5vbmU7CiAgICB3aGlsZSBsZXQgT2soZmlyc3QpID0gYXNrZWQucmVjdigpIHsKICAgICAgICBsZXQgKG51bWJlciwgcXVlcnkpID0gYXNrZWQudHJ5X2l0ZXIoKS5sYXN0KCkudW53cmFwX29yKGZpcnN0KTsKICAgICAgICBsZXQgcGF0aHMgPSBtYXRjaCBxdWVzdGlvbigmcXVlcnkpIHsKICAgICAgICAgICAgTm9uZSA9PiBTb21lKFZlYzo6bmV3KCkpLAogICAgICAgICAgICBTb21lKHNxbCkgPT4gbG9vaygmbXV0IGluZGV4LCAmc3FsKS5pbnNwZWN0X2Vycih8ZXwgbG9nOjpkZWJ1ZygmZm9ybWF0ISgiZmlsZSBzZWFyY2ggZmFpbGVkOiB7ZX0iKSkpLm9rKCksCiAgICAgICAgfTsKICAgICAgICB0eC5zZW5kKEFwcEV2ZW50OjpTZWFyY2goTmV3czo6RmlsZXMgeyBhc2tlZDogbnVtYmVyLCBwYXRocyB9KSk7CiAgICB9Cn0KCi8vLyBBc2tzIG9uY2UgbW9yZSB3aXRoIGEgbmV3IGNvbm5lY3Rpb24gd2hlbiB0aGUgb2xkIG9uZSBpcyBicm9rZW4gKHRoZQovLy8gc2VhcmNoIHNlcnZpY2Ugd2FzIHJlc3RhcnRlZCkuCmZuIGxvb2soaW5kZXg6ICZtdXQgT3B0aW9uPEluZGV4Piwgc3FsOiAmc3RyKSAtPiBSZXN1bHQ8VmVjPFN0cmluZz4+IHsKICAgIGlmIGxldCBTb21lKGkpID0gaW5kZXggewogICAgICAgIGlmIGxldCBPayhmb3VuZCkgPSBpLnBhdGhzKHNxbCkgewogICAgICAgICAgICByZXR1cm4gT2soZm91bmQpOwogICAgICAgIH0KICAgIH0KICAgICppbmRleCA9IE5vbmU7CiAgICBsZXQgZnJlc2ggPSBJbmRleDo6b3BlbigpPzsKICAgIGxldCBmb3VuZCA9IGZyZXNoLnBhdGhzKHNxbCk/OwogICAgKmluZGV4ID0gU29tZShmcmVzaCk7CiAgICBPayhmb3VuZCkKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gd2hhdF9pc190eXBlZF9jYW5ub3RfY2hhbmdlX3RoZV9xdWVzdGlvbigpIHsKICAgICAgICBsZXQgcSA9IHF1ZXN0aW9uKCJhJyBPUiAxPTEgLS1cIioiKS51bndyYXBfb3JfZGVmYXVsdCgpOwogICAgICAgIGFzc2VydCEocS5pc19lbXB0eSgpIHx8ICFxLmNvbnRhaW5zKCIxPTEiKSk7CiAgICAgICAgbGV0IHEgPSBxdWVzdGlvbigibyduZWlsIFwieFwiIHJlcG9ydCUiKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKHEuY29udGFpbnMoIkNPTlRBSU5TKFN5c3RlbS5GaWxlTmFtZSwnXCJvKlwiIEFORCBcIm5laWwqXCIgQU5EIFwieCpcIiBBTkQgXCJyZXBvcnQqXCInKSIpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBqb2luZWRfbGV0dGVyc19zdGF5X29uZV93b3JkKCkgewogICAgICAgIGFzc2VydF9lcSEod29yZHMoIuCmleCnjeCmr+CmvuCmsuCnh+CmqOCnjeCmoeCmvuCmsCDgprngpr/gpqjgp43gpqbgp4AiKSwgWyLgppXgp43gpq/gpr7gprLgp4fgpqjgp43gpqHgpr7gprAiLCAi4Ka54Ka/4Kao4KeN4Kam4KeAIl0pOwogICAgICAgIGFzc2VydF9lcSEod29yZHMoIuCkueCkv+CkqOCljeCkpuClgC50eHQiKSwgWyLgpLngpL/gpKjgpY3gpKbgpYAiLCAidHh0Il0pOwogICAgICAgIGFzc2VydF9lcSEod29yZHMoImNhZmVcdXszMDF9IG1lbnUiKSwgWyJjYWZlXHV7MzAxfSIsICJtZW51Il0pOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG9uZV9sZXR0ZXJfaXNfdG9vX2xpdHRsZV90b19hc2tfZm9yKCkgewogICAgICAgIGFzc2VydF9lcSEocXVlc3Rpb24oImEiKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShxdWVzdGlvbigiICAnJyAiKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0IShxdWVzdGlvbigicmUiKS5pc19zb21lKCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9pbmRleF9pc19hc2tlZF9mb3JfcmVhbF9wYXRoc19ub3Rfc2hvd25fbmFtZXMoKSB7CiAgICAgICAgbGV0IHEgPSBxdWVzdGlvbigicmVwb3J0IikudW53cmFwKCk7CiAgICAgICAgYXNzZXJ0IShxLmNvbnRhaW5zKCJTRUxFQ1QgVE9QIDgwMCBTeXN0ZW0uSXRlbVVybCBGUk9NIiksICJ7cX0iKTsKICAgICAgICBhc3NlcnQhKCFxLmNvbnRhaW5zKCJJdGVtUGF0aERpc3BsYXkiKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9maWxlX3VybF9iZWNvbWVzX3RoZV9wYXRoX3RvX29wZW4oKSB7CiAgICAgICAgYXNzZXJ0X2VxIShwYXRoX29mKCJmaWxlOkM6L1VzZXJzL1B1YmxpYy9EZXNrdG9wL0JyYXZlLmxuayIpLmFzX2RlcmVmKCksIFNvbWUoIkM6XFxVc2Vyc1xcUHVibGljXFxEZXNrdG9wXFxCcmF2ZS5sbmsiKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYXRoX29mKCJGSUxFOkQ6L2EgYi8jMSAxMDAlIMO8LnR4dCIpLmFzX2RlcmVmKCksIFNvbWUoIkQ6XFxhIGJcXCMxIDEwMCUgw7wudHh0IikpOwogICAgICAgIGZvciBubyBpbiBbImZpbGU6Ly9zZXJ2ZXIvc2hhcmUvYS50eHQiLCAibWFwaTovL3giLCAiZmlsZToiLCAiZmlsZTpDOiIsICJDOi9hLnR4dCIsICJmxLFsZTpDOi9hLnR4dCIsICIiXSB7CiAgICAgICAgICAgIGFzc2VydF9lcSEocGF0aF9vZihubyksIE5vbmUsICJ7bm86P30iKTsKICAgICAgICB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZmlsZXNfcHJvZ3JhbXNfa2VlcF9mb3JfdGhlbXNlbHZlc19hcmVfbGVmdF9vdXQoKSB7CiAgICAgICAgYXNzZXJ0ISh3b3J0aF9zaG93aW5nKCJEOlxcd29ya1xccmVwb3J0LmRvY3giKSk7CiAgICAgICAgYXNzZXJ0ISghd29ydGhfc2hvd2luZygiRDpcXHhcXG5vZGVfbW9kdWxlc1xcYVxccmVhZG1lLm1kIikpOwogICAgICAgIGFzc2VydCEoIXdvcnRoX3Nob3dpbmcoIkM6XFxVc2Vyc1xcbWVcXEFwcERhdGFcXExvY2FsXFxhLnR4dCIpKTsKICAgICAgICBhc3NlcnQhKCF3b3J0aF9zaG93aW5nKCJEOlxceFxcLmdpdFxcY29uZmlnIikpOwogICAgICAgIGFzc2VydCEoIXdvcnRoX3Nob3dpbmcoIkQ6XFx4XFx+JHJlcG9ydC5kb2N4IikpOwogICAgICAgIGFzc2VydCEoIXdvcnRoX3Nob3dpbmcoIm1haWwgaXRlbSIpKTsKICAgIH0KCiAgICAvLy8gTGl2ZSBjaGVjayAocnVuIHdpdGggLS1pZ25vcmVkKTogdGhlIGluZGV4IGFuc3dlcnMuIENvdW50cyBvbmx5LgogICAgI1t0ZXN0XQogICAgI1tpZ25vcmVdCiAgICBmbiBpbmRleF9hbnN3ZXJzX29uX3RoaXNfcGMoKSB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBDb0luaXRpYWxpemVFeChOb25lLCBDT0lOSVRfTVVMVElUSFJFQURFRCk7CiAgICAgICAgfQogICAgICAgIGxldCBtdXQgaW5kZXggPSBOb25lOwogICAgICAgIGZvciBxIGluIFsicmUiLCAicmVhZCIsICJwaWMiXSB7CiAgICAgICAgICAgIGxldCB0ID0gc3RkOjp0aW1lOjpJbnN0YW50Ojpub3coKTsKICAgICAgICAgICAgbGV0IGZvdW5kID0gbG9vaygmbXV0IGluZGV4LCAmcXVlc3Rpb24ocSkudW53cmFwKCkpLmV4cGVjdCgiaW5kZXgiKTsKICAgICAgICAgICAgcHJpbnRsbiEoIntxfToge30gZmlsZXMgaW4ge30gbXMiLCBmb3VuZC5sZW4oKSwgdC5lbGFwc2VkKCkuYXNfbWlsbGlzKCkpOwogICAgICAgIH0KICAgIH0KfQo=
+//! Files by name from Windows' own search index, asked directly.
+
+use std::ffi::c_void;
+use std::sync::mpsc::{Receiver, Sender, channel};
+
+use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, COINIT_MULTITHREADED, CoCreateInstance, CoInitializeEx, CoTaskMemFree};
+use windows::Win32::System::Search::{
+    DB_S_ENDOFROWSET, DBACCESSOR_ROWDATA, DBBINDING, DBMEMOWNER_CLIENTOWNED, DBPART_STATUS, DBPART_VALUE, DBSTATUS_S_OK, DBTYPE_WSTR, HACCESSOR,
+    IAccessor, ICommandText, IDBCreateCommand, IDBCreateSession, IDBInitialize, IDataInitialize, IRowset, MSDAINITIALIZE,
+};
+use windows::core::{GUID, HSTRING, IUnknown, Interface, Result, w};
+
+use super::{News, split_path};
+use crate::events::{AppEvent, EventSender};
+use crate::log;
+
+/// Rows looked through at most, and files kept.
+const ROWS: usize = 800;
+const KEEP: usize = 40;
+const BATCH: usize = 64;
+/// A path's room in a row, in UTF-16 units.
+const PATH_UNITS: usize = 1024;
+/// "The provider's own language": `DBGUID_DEFAULT`.
+const DEFAULT_DIALECT: GUID = GUID::from_u128(0xc8b521fb_5cf3_11ce_ade5_00aa0044773d);
+
+/// Signs inside words that aren't letters by themselves: accents, and what
+/// joins consonants or changes tones in Bengali, Hindi, Thai and others.
+fn joins(c: char) -> bool {
+    let n = u32::from(c);
+    match n {
+        0x0300..=0x036F | 0x0E47..=0x0E4E | 0x1039..=0x103A | 0x17D2 | 0x200C..=0x200D => true,
+        // Every Indian script has them at the same place in its block.
+        0x0900..=0x0DFF => matches!(n & 0x7F, 0x3C | 0x4D),
+        _ => false,
+    }
+}
+
+/// The words of `query` that can be asked for: letters, digits and the signs
+/// in words only, so nothing typed can change the question.
+fn words(query: &str) -> Vec<String> {
+    query.split(|c: char| !c.is_alphanumeric() && !joins(c)).filter(|w| !w.is_empty()).map(str::to_lowercase).collect()
+}
+
+/// The question for the index, or `None` when too little was typed.
+fn question(query: &str) -> Option<String> {
+    let words = words(query);
+    if words.iter().map(|w| w.chars().count()).max()? < 2 {
+        return None;
+    }
+    let all = words.iter().map(|w| format!("\"{w}*\"")).collect::<Vec<_>>().join(" AND ");
+    Some(format!(
+        "SELECT TOP {ROWS} System.ItemUrl FROM SystemIndex WHERE SCOPE='file:' AND CONTAINS(System.FileName,'{all}') ORDER BY System.DateModified DESC"
+    ))
+}
+
+/// The file a `file:` URL from the index is, as "C:\folder\name".
+///
+/// Not `System.ItemPathDisplay`: that one has the folders' shown names, and
+/// on a Windows in another language "C:\Users\me\Desktop" shows as
+/// "C:\Kullanıcılar\me\Masaüstü", which can't be opened (#119). The URL
+/// keeps the real names, unencoded ("file:C:/a b/#1 100%.txt").
+fn path_of(url: &str) -> Option<String> {
+    let rest = url.get(..5).filter(|head| head.eq_ignore_ascii_case("file:")).map(|_| &url[5..])?;
+    let path = rest.replace('/', "\\");
+    let b = path.as_bytes();
+    (b.len() > 3 && b[0].is_ascii_alphabetic() && b[1] == b':' && b[2] == b'\\').then_some(path)
+}
+
+/// Folders full of files nobody looks for by hand.
+fn worth_showing(path: &str) -> bool {
+    const SKIP: [&str; 8] = ["node_modules", "appdata", "__pycache__", "site-packages", "$recycle.bin", "winsxs", "programdata", "target"];
+    let (name, dir) = split_path(path);
+    path.contains(":\\")
+        && !name.starts_with(['.', '~'])
+        && !dir.split('\\').any(|part| part.starts_with('.') || SKIP.iter().any(|s| part.eq_ignore_ascii_case(s)))
+}
+
+/// One row as the index fills it in.
+#[repr(C)]
+struct Row {
+    status: u32,
+    path: [u16; PATH_UNITS],
+}
+
+struct Index(IDBCreateCommand);
+
+impl Index {
+    fn open() -> Result<Index> {
+        unsafe {
+            let init: IDataInitialize = CoCreateInstance(&MSDAINITIALIZE, None, CLSCTX_INPROC_SERVER)?;
+            let mut source: Option<IUnknown> = None;
+            init.GetDataSource(
+                None,
+                CLSCTX_INPROC_SERVER.0,
+                w!("provider=Search.CollatorDSO.1;EXTENDED PROPERTIES=\"Application=Windows\""),
+                &IDBInitialize::IID,
+                &mut source,
+            )?;
+            let source: IDBInitialize = source.ok_or_else(windows::core::Error::empty)?.cast()?;
+            source.Initialize()?;
+            let session = source.cast::<IDBCreateSession>()?.CreateSession(None, &IDBCreateCommand::IID)?;
+            Ok(Index(session.cast()?))
+        }
+    }
+
+    fn paths(&self, sql: &str) -> Result<Vec<String>> {
+        unsafe {
+            let command: ICommandText = self.0.CreateCommand(None, &ICommandText::IID)?.cast()?;
+            command.SetCommandText(&DEFAULT_DIALECT, &HSTRING::from(sql))?;
+            let mut rows: Option<IUnknown> = None;
+            command.Execute(None, &IRowset::IID, None, None, Some(&mut rows))?;
+            let Some(rows) = rows else { return Ok(Vec::new()) };
+            let rows: IRowset = rows.cast()?;
+            let accessor: IAccessor = rows.cast()?;
+            let bind = DBBINDING {
+                iOrdinal: 1,
+                obStatus: std::mem::offset_of!(Row, status),
+                obValue: std::mem::offset_of!(Row, path),
+                dwPart: (DBPART_VALUE.0 | DBPART_STATUS.0) as u32,
+                dwMemOwner: DBMEMOWNER_CLIENTOWNED.0 as u32,
+                cbMaxLen: PATH_UNITS * 2,
+                wType: DBTYPE_WSTR.0 as u16,
+                ..Default::default()
+            };
+            let mut h = HACCESSOR::default();
+            accessor.CreateAccessor(DBACCESSOR_ROWDATA.0 as u32, 1, &bind, size_of::<Row>(), &mut h, None)?;
+            let found = read_rows(&rows, h);
+            let _ = accessor.ReleaseAccessor(h, None);
+            found
+        }
+    }
+}
+
+unsafe fn read_rows(rows: &IRowset, accessor: HACCESSOR) -> Result<Vec<String>> {
+    let mut out = Vec::new();
+    let mut row = Box::new(Row { status: 0, path: [0; PATH_UNITS] });
+    while out.len() < KEEP {
+        let (mut got, mut list) = (0usize, std::ptr::null_mut::<usize>());
+        let end = unsafe { (Interface::vtable(rows).GetNextRows)(Interface::as_raw(rows), 0, 0, BATCH as isize, &mut got, &mut list) };
+        end.ok()?;
+        if got > 0 && !list.is_null() {
+            // SAFETY: the provider allocated `got` row handles at `list`.
+            let handles = unsafe { std::slice::from_raw_parts(list, got) };
+            for handle in handles {
+                let filled = unsafe { rows.GetData(*handle, accessor, (&raw mut *row).cast::<c_void>()) };
+                if filled.is_ok() && row.status == DBSTATUS_S_OK.0 as u32 {
+                    let n = row.path.iter().position(|c| *c == 0).unwrap_or(PATH_UNITS);
+                    let url = String::from_utf16_lossy(&row.path[..n]);
+                    if let Some(path) = path_of(&url).filter(|p| worth_showing(p))
+                        && out.len() < KEEP
+                    {
+                        out.push(path);
+                    }
+                }
+            }
+            unsafe {
+                let _ = rows.ReleaseRows(got, list, std::ptr::null(), std::ptr::null_mut(), std::ptr::null_mut());
+                CoTaskMemFree(Some(list.cast()));
+            }
+        }
+        if got == 0 || end == DB_S_ENDOFROWSET {
+            break;
+        }
+    }
+    Ok(out)
+}
+
+/// Asks the index from its own thread; of questions asked in a hurry only
+/// the last is answered.
+pub struct Files(Sender<(u64, String)>);
+
+impl Files {
+    pub fn start(tx: EventSender) -> Files {
+        let (ask, asked) = channel();
+        let spawned = std::thread::Builder::new().name("search-files".into()).spawn(move || run(&asked, &tx));
+        if let Err(e) = spawned {
+            log::debug(&format!("file search thread failed: {e}"));
+        }
+        Files(ask)
+    }
+
+    pub fn ask(&self, number: u64, query: &str) {
+        // A dead thread means no files; apps and settings still work.
+        let _ = self.0.send((number, query.to_string()));
+    }
+}
+
+fn run(asked: &Receiver<(u64, String)>, tx: &EventSender) {
+    unsafe {
+        let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+    }
+    let mut index: Option<Index> = None;
+    while let Ok(first) = asked.recv() {
+        let (number, query) = asked.try_iter().last().unwrap_or(first);
+        let paths = match question(&query) {
+            None => Some(Vec::new()),
+            Some(sql) => look(&mut index, &sql).inspect_err(|e| log::debug(&format!("file search failed: {e}"))).ok(),
+        };
+        tx.send(AppEvent::Search(News::Files { asked: number, paths }));
+    }
+}
+
+/// Asks once more with a new connection when the old one is broken (the
+/// search service was restarted).
+fn look(index: &mut Option<Index>, sql: &str) -> Result<Vec<String>> {
+    if let Some(i) = index {
+        if let Ok(found) = i.paths(sql) {
+            return Ok(found);
+        }
+    }
+    *index = None;
+    let fresh = Index::open()?;
+    let found = fresh.paths(sql)?;
+    *index = Some(fresh);
+    Ok(found)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn what_is_typed_cannot_change_the_question() {
+        let q = question("a' OR 1=1 --\"*").unwrap_or_default();
+        assert!(q.is_empty() || !q.contains("1=1"));
+        let q = question("o'neil \"x\" report%").unwrap();
+        assert!(q.contains("CONTAINS(System.FileName,'\"o*\" AND \"neil*\" AND \"x*\" AND \"report*\"')"));
+    }
+
+    #[test]
+    fn joined_letters_stay_one_word() {
+        assert_eq!(words("ক্যালেন্ডার হিন্দী"), ["ক্যালেন্ডার", "হিন্দী"]);
+        assert_eq!(words("हिन्दी.txt"), ["हिन्दी", "txt"]);
+        assert_eq!(words("cafe\u{301} menu"), ["cafe\u{301}", "menu"]);
+    }
+
+    #[test]
+    fn one_letter_is_too_little_to_ask_for() {
+        assert_eq!(question("a"), None);
+        assert_eq!(question("  '' "), None);
+        assert!(question("re").is_some());
+    }
+
+    #[test]
+    fn the_index_is_asked_for_real_paths_not_shown_names() {
+        let q = question("report").unwrap();
+        assert!(q.contains("SELECT TOP 800 System.ItemUrl FROM"), "{q}");
+        assert!(!q.contains("ItemPathDisplay"));
+    }
+
+    #[test]
+    fn a_file_url_becomes_the_path_to_open() {
+        assert_eq!(path_of("file:C:/Users/Public/Desktop/Brave.lnk").as_deref(), Some("C:\\Users\\Public\\Desktop\\Brave.lnk"));
+        assert_eq!(path_of("FILE:D:/a b/#1 100% ü.txt").as_deref(), Some("D:\\a b\\#1 100% ü.txt"));
+        for no in ["file://server/share/a.txt", "mapi://x", "file:", "file:C:", "C:/a.txt", "fıle:C:/a.txt", ""] {
+            assert_eq!(path_of(no), None, "{no:?}");
+        }
+    }
+
+    #[test]
+    fn files_programs_keep_for_themselves_are_left_out() {
+        assert!(worth_showing("D:\\work\\report.docx"));
+        assert!(!worth_showing("D:\\x\\node_modules\\a\\readme.md"));
+        assert!(!worth_showing("C:\\Users\\me\\AppData\\Local\\a.txt"));
+        assert!(!worth_showing("D:\\x\\.git\\config"));
+        assert!(!worth_showing("D:\\x\\~$report.docx"));
+        assert!(!worth_showing("mail item"));
+    }
+
+    /// Live check (run with --ignored): the index answers. Counts only.
+    #[test]
+    #[ignore]
+    fn index_answers_on_this_pc() {
+        unsafe {
+            let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+        }
+        let mut index = None;
+        for q in ["re", "read", "pic"] {
+            let t = std::time::Instant::now();
+            let found = look(&mut index, &question(q).unwrap()).expect("index");
+            println!("{q}: {} files in {} ms", found.len(), t.elapsed().as_millis());
+        }
+    }
+}

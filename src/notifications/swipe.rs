@@ -1,1 +1,132 @@
-Ly8hIEEgbm90aWZpY2F0aW9uIGNhcmQgZHJhZ2dlZCBzaWRld2F5cyBpcyBzd2lwZWQgYXdheSAoIzczKTsgZHJhZ2dlZCB1cCBvcgovLyEgZG93biwgdGhlIGxpc3Qgc2Nyb2xsczsgcHJlc3NlZCBhbmQgbGV0IGdvIHdoZXJlIGl0IHdhcywgaXQgd2FzIGEgY2xpY2suCgovLy8gTW92ZWQgbGVzcyB0aGFuIHRoaXMgKERJUCksIHRoZSBwcmVzcyBpcyBzdGlsbCBhIGNsaWNrIGFuZCBoYXMgbm8gd2F5IHlldC4KY29uc3QgTE9DS19ESVA6IGYzMiA9IDYuMDsKLy8vIEhvdyBmYXIgYSBjYXJkIGdvZXMgYmVmb3JlIGxldHRpbmcgZ28gc3dpcGVzIGl0IGF3YXk6IHRoaXMgc2hhcmUgb2YgaXRzCi8vLyB3aWR0aCwgYnV0IG5ldmVyIG1vcmUgdGhhbiBgRElTTUlTU19NQVhfRElQYC4KY29uc3QgRElTTUlTU19TSEFSRTogZjMyID0gMC4zNTsKY29uc3QgRElTTUlTU19NQVhfRElQOiBmMzIgPSA5MC4wOwoKI1tkZXJpdmUoQ2xvbmUsIENvcHksIERlYnVnLCBQYXJ0aWFsRXEpXQplbnVtIFdheSB7CiAgICBBY3Jvc3MsCiAgICBBbG9uZywKfQoKLy8vIFdoYXQgbGV0dGluZyBnbyBvZiBhIGNhcmQgZGlkLgojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSwgRXEpXQpwdWIgZW51bSBMaWZ0IHsKICAgIC8vLyBQcmVzc2VkIGFuZCBsZXQgZ28gaW4gcGxhY2U6IG9wZW4gaXQuCiAgICBUYXAodTMyKSwKICAgIC8vLyBTd2lwZWQgYXdheS4KICAgIERpc21pc3ModTMyKSwKICAgIC8vLyBOb3QgZmFyIGVub3VnaCwgb3IgaXQgc2Nyb2xsZWQ6IG5vdGhpbmcuCiAgICBCYWNrLAp9CgovLy8gQSBjYXJkIGJlaW5nIHByZXNzZWQgb3IgZHJhZ2dlZC4KI1tkZXJpdmUoQ2xvbmUsIENvcHksIERlYnVnKV0KcHViIHN0cnVjdCBTd2lwZSB7CiAgICBpZDogdTMyLAogICAgZnJvbTogKGYzMiwgZjMyKSwKICAgIG5vdzogKGYzMiwgZjMyKSwKICAgIHdheTogT3B0aW9uPFdheT4sCiAgICB3aWR0aDogZjMyLAogICAgc2Nyb2xsX2Zyb206IGYzMiwKfQoKaW1wbCBTd2lwZSB7CiAgICAvLy8gQ2FyZCBgaWRgLCBgd2lkdGhgIHdpZGUsIHByZXNzZWQgYXQgKGB4YCwgYHlgKSB3aXRoIHRoZSBsaXN0CiAgICAvLy8gc2Nyb2xsZWQgYHNjcm9sbGAgZG93bi4KICAgIHB1YiBmbiBzdGFydChpZDogdTMyLCB4OiBmMzIsIHk6IGYzMiwgd2lkdGg6IGYzMiwgc2Nyb2xsOiBmMzIpIC0+IFNlbGYgewogICAgICAgIFN3aXBlIHsgaWQsIGZyb206ICh4LCB5KSwgbm93OiAoeCwgeSksIHdheTogTm9uZSwgd2lkdGgsIHNjcm9sbF9mcm9tOiBzY3JvbGwgfQogICAgfQoKICAgIHB1YiBmbiBpZCgmc2VsZikgLT4gdTMyIHsKICAgICAgICBzZWxmLmlkCiAgICB9CgogICAgcHViIGZuIG1vdmVfdG8oJm11dCBzZWxmLCB4OiBmMzIsIHk6IGYzMikgewogICAgICAgIHNlbGYubm93ID0gKHgsIHkpOwogICAgICAgIGlmIHNlbGYud2F5LmlzX25vbmUoKSB7CiAgICAgICAgICAgIGxldCAoZHgsIGR5KSA9ICh4IC0gc2VsZi5mcm9tLjAsIHkgLSBzZWxmLmZyb20uMSk7CiAgICAgICAgICAgIGlmIGR4LmFicygpLm1heChkeS5hYnMoKSkgPj0gTE9DS19ESVAgewogICAgICAgICAgICAgICAgc2VsZi53YXkgPSBTb21lKGlmIGR4LmFicygpID4gZHkuYWJzKCkgeyBXYXk6OkFjcm9zcyB9IGVsc2UgeyBXYXk6OkFsb25nIH0pOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQoKICAgIC8vLyBIb3cgZmFyIHRoZSBjYXJkIGlzIGRyYXduIGZyb20gaXRzIHBsYWNlLgogICAgcHViIGZuIG9mZnNldCgmc2VsZikgLT4gZjMyIHsKICAgICAgICBpZiBzZWxmLndheSA9PSBTb21lKFdheTo6QWNyb3NzKSB7IHNlbGYubm93LjAgLSBzZWxmLmZyb20uMCB9IGVsc2UgeyAwLjAgfQogICAgfQoKICAgIC8vLyBXaGVyZSB0aGUgbGlzdCBpcyBzY3JvbGxlZCB0bywgd2hpbGUgZHJhZ2dlZCB1cCBvciBkb3duLgogICAgcHViIGZuIHNjcm9sbCgmc2VsZikgLT4gT3B0aW9uPGYzMj4gewogICAgICAgIChzZWxmLndheSA9PSBTb21lKFdheTo6QWxvbmcpKS50aGVuKHx8IHNlbGYuc2Nyb2xsX2Zyb20gLSAoc2VsZi5ub3cuMSAtIHNlbGYuZnJvbS4xKSkKICAgIH0KCiAgICBwdWIgZm4gZW5kKCZzZWxmKSAtPiBMaWZ0IHsKICAgICAgICBtYXRjaCBzZWxmLndheSB7CiAgICAgICAgICAgIE5vbmUgPT4gTGlmdDo6VGFwKHNlbGYuaWQpLAogICAgICAgICAgICBTb21lKFdheTo6QWNyb3NzKSBpZiBzZWxmLm9mZnNldCgpLmFicygpID49IChzZWxmLndpZHRoICogRElTTUlTU19TSEFSRSkubWluKERJU01JU1NfTUFYX0RJUCkgPT4gTGlmdDo6RGlzbWlzcyhzZWxmLmlkKSwKICAgICAgICAgICAgU29tZShfKSA9PiBMaWZ0OjpCYWNrLAogICAgICAgIH0KICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgY29uc3QgVzogZjMyID0gNDAwLjA7CgogICAgI1t0ZXN0XQogICAgZm4gYV9wcmVzc19sZXRfZ29faW5fcGxhY2VfaXNfYV9jbGljaygpIHsKICAgICAgICBsZXQgcyA9IFN3aXBlOjpzdGFydCg3LCAxMDAuMCwgNTAuMCwgVywgMC4wKTsKICAgICAgICBhc3NlcnRfZXEhKHMuZW5kKCksIExpZnQ6OlRhcCg3KSk7CiAgICAgICAgbGV0IG11dCBzaGFreSA9IFN3aXBlOjpzdGFydCg3LCAxMDAuMCwgNTAuMCwgVywgMC4wKTsKICAgICAgICBzaGFreS5tb3ZlX3RvKDEwMy4wLCA1MS4wKTsKICAgICAgICBhc3NlcnRfZXEhKHNoYWt5LmVuZCgpLCBMaWZ0OjpUYXAoNyksICJhIGhhbmQncyB0cmVtYmxlIGlzIHN0aWxsIGEgY2xpY2siKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBmYXJfZW5vdWdoX2VpdGhlcl93YXlfc3dpcGVzX2l0X2F3YXkoKSB7CiAgICAgICAgZm9yIHRvIGluIFsyMzAuMCwgLTMwLjBdIHsKICAgICAgICAgICAgbGV0IG11dCBzID0gU3dpcGU6OnN0YXJ0KDcsIDEwMC4wLCA1MC4wLCBXLCAwLjApOwogICAgICAgICAgICBzLm1vdmVfdG8odG8sIDU1LjApOwogICAgICAgICAgICBhc3NlcnRfZXEhKHMub2Zmc2V0KCksIHRvIC0gMTAwLjApOwogICAgICAgICAgICBhc3NlcnRfZXEhKHMuZW5kKCksIExpZnQ6OkRpc21pc3MoNykpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBub3RfZmFyX2Vub3VnaF9zcHJpbmdzX2JhY2soKSB7CiAgICAgICAgbGV0IG11dCBzID0gU3dpcGU6OnN0YXJ0KDcsIDEwMC4wLCA1MC4wLCBXLCAwLjApOwogICAgICAgIHMubW92ZV90bygxNDAuMCwgNTAuMCk7CiAgICAgICAgYXNzZXJ0X2VxIShzLm9mZnNldCgpLCA0MC4wKTsKICAgICAgICBhc3NlcnRfZXEhKHMuZW5kKCksIExpZnQ6OkJhY2spOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHVwX29yX2Rvd25fc2Nyb2xsc190aGVfbGlzdF9pbnN0ZWFkKCkgewogICAgICAgIGxldCBtdXQgcyA9IFN3aXBlOjpzdGFydCg3LCAxMDAuMCwgNTAuMCwgVywgMzAuMCk7CiAgICAgICAgcy5tb3ZlX3RvKDEwMi4wLCAxMC4wKTsKICAgICAgICBhc3NlcnRfZXEhKHMub2Zmc2V0KCksIDAuMCk7CiAgICAgICAgYXNzZXJ0X2VxIShzLnNjcm9sbCgpLCBTb21lKDcwLjApLCAiZHJhZ2dlZCB1cCA0MCBmcm9tIDMwIik7CiAgICAgICAgLy8gT25jZSBpdCBzY3JvbGxzLCBnb2luZyBzaWRld2F5cyBkb2Vzbid0IHN3aXBlLgogICAgICAgIHMubW92ZV90bygzMDAuMCwgMTAuMCk7CiAgICAgICAgYXNzZXJ0X2VxIShzLm9mZnNldCgpLCAwLjApOwogICAgICAgIGFzc2VydF9lcSEocy5lbmQoKSwgTGlmdDo6QmFjayk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gb25jZV9pdF9zd2lwZXNfaXRfZG9lc19ub3Rfc2Nyb2xsKCkgewogICAgICAgIGxldCBtdXQgcyA9IFN3aXBlOjpzdGFydCg3LCAxMDAuMCwgNTAuMCwgVywgMC4wKTsKICAgICAgICBzLm1vdmVfdG8oMTMwLjAsIDUwLjApOwogICAgICAgIHMubW92ZV90bygxMzAuMCwgMjAwLjApOwogICAgICAgIGFzc2VydF9lcSEocy5zY3JvbGwoKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShzLm9mZnNldCgpLCAzMC4wKTsKICAgIH0KfQo=
+//! A notification card dragged sideways is swiped away (#73); dragged up or
+//! down, the list scrolls; pressed and let go where it was, it was a click.
+
+/// Moved less than this (DIP), the press is still a click and has no way yet.
+const LOCK_DIP: f32 = 6.0;
+/// How far a card goes before letting go swipes it away: this share of its
+/// width, but never more than `DISMISS_MAX_DIP`.
+const DISMISS_SHARE: f32 = 0.35;
+const DISMISS_MAX_DIP: f32 = 90.0;
+
+#[derive(Clone, Copy, Debug, PartialEq)]
+enum Way {
+    Across,
+    Along,
+}
+
+/// What letting go of a card did.
+#[derive(Clone, Copy, Debug, PartialEq, Eq)]
+pub enum Lift {
+    /// Pressed and let go in place: open it.
+    Tap(u32),
+    /// Swiped away.
+    Dismiss(u32),
+    /// Not far enough, or it scrolled: nothing.
+    Back,
+}
+
+/// A card being pressed or dragged.
+#[derive(Clone, Copy, Debug)]
+pub struct Swipe {
+    id: u32,
+    from: (f32, f32),
+    now: (f32, f32),
+    way: Option<Way>,
+    width: f32,
+    scroll_from: f32,
+}
+
+impl Swipe {
+    /// Card `id`, `width` wide, pressed at (`x`, `y`) with the list
+    /// scrolled `scroll` down.
+    pub fn start(id: u32, x: f32, y: f32, width: f32, scroll: f32) -> Self {
+        Swipe { id, from: (x, y), now: (x, y), way: None, width, scroll_from: scroll }
+    }
+
+    pub fn id(&self) -> u32 {
+        self.id
+    }
+
+    pub fn move_to(&mut self, x: f32, y: f32) {
+        self.now = (x, y);
+        if self.way.is_none() {
+            let (dx, dy) = (x - self.from.0, y - self.from.1);
+            if dx.abs().max(dy.abs()) >= LOCK_DIP {
+                self.way = Some(if dx.abs() > dy.abs() { Way::Across } else { Way::Along });
+            }
+        }
+    }
+
+    /// How far the card is drawn from its place.
+    pub fn offset(&self) -> f32 {
+        if self.way == Some(Way::Across) { self.now.0 - self.from.0 } else { 0.0 }
+    }
+
+    /// Where the list is scrolled to, while dragged up or down.
+    pub fn scroll(&self) -> Option<f32> {
+        (self.way == Some(Way::Along)).then(|| self.scroll_from - (self.now.1 - self.from.1))
+    }
+
+    pub fn end(&self) -> Lift {
+        match self.way {
+            None => Lift::Tap(self.id),
+            Some(Way::Across) if self.offset().abs() >= (self.width * DISMISS_SHARE).min(DISMISS_MAX_DIP) => Lift::Dismiss(self.id),
+            Some(_) => Lift::Back,
+        }
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const W: f32 = 400.0;
+
+    #[test]
+    fn a_press_let_go_in_place_is_a_click() {
+        let s = Swipe::start(7, 100.0, 50.0, W, 0.0);
+        assert_eq!(s.end(), Lift::Tap(7));
+        let mut shaky = Swipe::start(7, 100.0, 50.0, W, 0.0);
+        shaky.move_to(103.0, 51.0);
+        assert_eq!(shaky.end(), Lift::Tap(7), "a hand's tremble is still a click");
+    }
+
+    #[test]
+    fn far_enough_either_way_swipes_it_away() {
+        for to in [230.0, -30.0] {
+            let mut s = Swipe::start(7, 100.0, 50.0, W, 0.0);
+            s.move_to(to, 55.0);
+            assert_eq!(s.offset(), to - 100.0);
+            assert_eq!(s.end(), Lift::Dismiss(7));
+        }
+    }
+
+    #[test]
+    fn not_far_enough_springs_back() {
+        let mut s = Swipe::start(7, 100.0, 50.0, W, 0.0);
+        s.move_to(140.0, 50.0);
+        assert_eq!(s.offset(), 40.0);
+        assert_eq!(s.end(), Lift::Back);
+    }
+
+    #[test]
+    fn up_or_down_scrolls_the_list_instead() {
+        let mut s = Swipe::start(7, 100.0, 50.0, W, 30.0);
+        s.move_to(102.0, 10.0);
+        assert_eq!(s.offset(), 0.0);
+        assert_eq!(s.scroll(), Some(70.0), "dragged up 40 from 30");
+        // Once it scrolls, going sideways doesn't swipe.
+        s.move_to(300.0, 10.0);
+        assert_eq!(s.offset(), 0.0);
+        assert_eq!(s.end(), Lift::Back);
+    }
+
+    #[test]
+    fn once_it_swipes_it_does_not_scroll() {
+        let mut s = Swipe::start(7, 100.0, 50.0, W, 0.0);
+        s.move_to(130.0, 50.0);
+        s.move_to(130.0, 200.0);
+        assert_eq!(s.scroll(), None);
+        assert_eq!(s.offset(), 30.0);
+    }
+}

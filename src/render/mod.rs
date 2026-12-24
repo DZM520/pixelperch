@@ -1,1 +1,76 @@
-cHViIG1vZCBkZXZpY2U7CnB1YiBtb2QgaW1hZ2U7CnB1YiBtb2QgaXNsYW5kOwpwdWIgbW9kIHNob3VsZGVyOwoKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlJlZ2lzdHJ5Ojp7SEtFWV9DVVJSRU5UX1VTRVIsIFJSRl9SVF9SRUdfRFdPUkQsIFJlZ0dldFZhbHVlV307CnVzZSB3aW5kb3dzOjpjb3JlOjp3OwoKdXNlIGNyYXRlOjpjb25maWc6OlJnYmE7CgovLy8gVGludCBvcGFjaXR5IGZvciBnbGFzcyB3aGVuIFdpbmRvd3MgZHJhd3Mgbm8gYmx1ciBiZWhpbmQgaXQuCmNvbnN0IEdMQVNTX05PX0JMVVJfQUxQSEE6IHU4ID0gMHhBQzsKCi8vLyBXaW5kb3dzJyAiVHJhbnNwYXJlbmN5IGVmZmVjdHMiIHN3aXRjaCAoU2V0dGluZ3MgPiBQZXJzb25hbGlzYXRpb24gPgovLy8gQ29sb3VycykuIFdoZW4gaXQgaXMgb2ZmLCBXaW5kb3dzIGRyYXdzIGV2ZXJ5IGJsdXIgYXMgYSBmbGF0IGNvbG91ci4KcHViIGZuIHRyYW5zcGFyZW5jeV9lbmFibGVkKCkgLT4gYm9vbCB7CiAgICBsZXQgbXV0IHYgPSAxdTMyOwogICAgbGV0IG11dCBsZW4gPSBzaXplX29mOjo8dTMyPigpIGFzIHUzMjsKICAgIGxldCByID0gdW5zYWZlIHsKICAgICAgICBSZWdHZXRWYWx1ZVcoCiAgICAgICAgICAgIEhLRVlfQ1VSUkVOVF9VU0VSLAogICAgICAgICAgICB3IShyIlNvZnR3YXJlXE1pY3Jvc29mdFxXaW5kb3dzXEN1cnJlbnRWZXJzaW9uXFRoZW1lc1xQZXJzb25hbGl6ZSIpLAogICAgICAgICAgICB3ISgiRW5hYmxlVHJhbnNwYXJlbmN5IiksCiAgICAgICAgICAgIFJSRl9SVF9SRUdfRFdPUkQsCiAgICAgICAgICAgIE5vbmUsCiAgICAgICAgICAgIFNvbWUoKCZtdXQgdiBhcyAqbXV0IHUzMikuY2FzdCgpKSwKICAgICAgICAgICAgU29tZSgmbXV0IGxlbiksCiAgICAgICAgKQogICAgfTsKICAgIHIuaXNfZXJyKCkgfHwgdiAhPSAwCn0KCi8vLyBUaGUgZ2xhc3MgdGludCB0byB1c2UuIFdpdGggV2luZG93cycgdHJhbnNwYXJlbmN5IGVmZmVjdHMgb2ZmIHRoZXJlIGlzIG5vCi8vLyBibHVyIGJlaGluZCBpdCwgc28gdGhlIHRpbnQgZ2V0cyBkZW5zZXIgdG8ga2VlcCB0ZXh0IHJlYWRhYmxlLCB1bmxlc3MgdGhlCi8vLyB1c2VyIGNob3NlIGhvdyBkZW5zZSBpdCBpcy4KcHViIGZuIGdsYXNzX3RpbnQodGludDogUmdiYSwgYXNfaXM6IGJvb2wpIC0+IFJnYmEgewogICAgaWYgYXNfaXMgeyB0aW50IH0gZWxzZSB7IFJnYmEodGludC4wLCB0aW50LjEsIHRpbnQuMiwgdGludC4zLm1heChHTEFTU19OT19CTFVSX0FMUEhBKSkgfQp9CgovLy8gSG93IGZhciB0aGUgaXNsYW5kJ3MgdGludCBsZWFucyB0b3dhcmRzIHRoZSBtdXNpYydzIGNvbG91ci4KY29uc3QgTVVTSUNfTUlYOiBmMzIgPSAwLjQ1OwoKLy8vIFRoZSBpc2xhbmQncyB0aW50IHdoaWxlIG11c2ljIHBsYXlzOiBsZWFuaW5nIHRvd2FyZHMgdGhlIG11c2ljJ3MgY29sb3VyLAovLy8ganVzdCBhcyBzZWUtdGhyb3VnaCBhcyBgYmFzZWAuCnB1YiBmbiBtdXNpY190aW50KGJhc2U6IFJnYmEsIG11c2ljOiBSZ2JhKSAtPiBSZ2JhIHsKICAgIGxldCBtaXggPSB8YTogdTgsIGI6IHU4fCAoYSBhcyBmMzIgKyAoYiBhcyBmMzIgLSBhIGFzIGYzMikgKiBNVVNJQ19NSVgpLnJvdW5kKCkgYXMgdTg7CiAgICBSZ2JhKG1peChiYXNlLjAsIG11c2ljLjApLCBtaXgoYmFzZS4xLCBtdXNpYy4xKSwgbWl4KGJhc2UuMiwgbXVzaWMuMiksIGJhc2UuMykKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gbXVzaWNfbGVhbnNfdGhlX3RpbnRfdG93YXJkc19pdHNfY29sb3VyX2FuZF9rZWVwc190aGVfZ2xhc3MoKSB7CiAgICAgICAgbGV0IGJhc2UgPSBSZ2JhKDB4MTAsIDB4MTAsIDB4MTAsIDB4OTkpOwogICAgICAgIGxldCByZWQgPSBSZ2JhKDB4RjAsIDB4MjAsIDB4MjAsIDB4RkYpOwogICAgICAgIGxldCB0ID0gbXVzaWNfdGludChiYXNlLCByZWQpOwogICAgICAgIGFzc2VydF9lcSEodC4zLCBiYXNlLjMsICJhcyBzZWUtdGhyb3VnaCBhcyBiZWZvcmUiKTsKICAgICAgICBhc3NlcnQhKHQuMCA+IGJhc2UuMCAmJiB0LjAgPCByZWQuMCAmJiB0LjEgPiBiYXNlLjEgJiYgdC4xIDwgcmVkLjEgJiYgdC4yID4gYmFzZS4yICYmIHQuMiA8IHJlZC4yLCAie3Q6P30iKTsKICAgICAgICAvLyBSZWQgc3RheXMgdGhlIHN0cm9uZ2VzdC4KICAgICAgICBhc3NlcnQhKHQuMCA+IHQuMSAmJiB0LjAgPiB0LjIpOwogICAgICAgIC8vIFdoaXRlIG11c2ljIChubyBwaWN0dXJlKSBnaXZlcyBhIGxpZ2h0IGdyZXksIG5ldmVyIHB1cmUgd2hpdGUuCiAgICAgICAgbGV0IHcgPSBtdXNpY190aW50KGJhc2UsIFJnYmEoMHhGRiwgMHhGRiwgMHhGRiwgMHhGRikpOwogICAgICAgIGFzc2VydCEody4wIDwgMHhBMCAmJiB3LjAgPT0gdy4xICYmIHcuMSA9PSB3LjIsICJ7dzo/fSIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRpbnRfZ2V0c19kZW5zZXJfd2l0aG91dF9ibHVyKCkgewogICAgICAgIGxldCB0ID0gUmdiYSgweDFDLCAweDFDLCAweDFFLCAweDk5KTsKICAgICAgICBhc3NlcnRfZXEhKGdsYXNzX3RpbnQodCwgdHJ1ZSksIHQpOwogICAgICAgIGFzc2VydF9lcSEoZ2xhc3NfdGludCh0LCBmYWxzZSksIFJnYmEoMHgxQywgMHgxQywgMHgxRSwgR0xBU1NfTk9fQkxVUl9BTFBIQSkpOwogICAgICAgIGFzc2VydF9lcSEoZ2xhc3NfdGludChSZ2JhKDEsIDIsIDMsIDB4RkYpLCBmYWxzZSkuMywgMHhGRik7CiAgICB9Cn0KcHViIG1vZCBwaWN0dXJlOwo=
+pub mod device;
+pub mod image;
+pub mod island;
+pub mod shoulder;
+
+use windows::Win32::System::Registry::{HKEY_CURRENT_USER, RRF_RT_REG_DWORD, RegGetValueW};
+use windows::core::w;
+
+use crate::config::Rgba;
+
+/// Tint opacity for glass when Windows draws no blur behind it.
+const GLASS_NO_BLUR_ALPHA: u8 = 0xAC;
+
+/// Windows' "Transparency effects" switch (Settings > Personalisation >
+/// Colours). When it is off, Windows draws every blur as a flat colour.
+pub fn transparency_enabled() -> bool {
+    let mut v = 1u32;
+    let mut len = size_of::<u32>() as u32;
+    let r = unsafe {
+        RegGetValueW(
+            HKEY_CURRENT_USER,
+            w!(r"Software\Microsoft\Windows\CurrentVersion\Themes\Personalize"),
+            w!("EnableTransparency"),
+            RRF_RT_REG_DWORD,
+            None,
+            Some((&mut v as *mut u32).cast()),
+            Some(&mut len),
+        )
+    };
+    r.is_err() || v != 0
+}
+
+/// The glass tint to use. With Windows' transparency effects off there is no
+/// blur behind it, so the tint gets denser to keep text readable, unless the
+/// user chose how dense it is.
+pub fn glass_tint(tint: Rgba, as_is: bool) -> Rgba {
+    if as_is { tint } else { Rgba(tint.0, tint.1, tint.2, tint.3.max(GLASS_NO_BLUR_ALPHA)) }
+}
+
+/// How far the island's tint leans towards the music's colour.
+const MUSIC_MIX: f32 = 0.45;
+
+/// The island's tint while music plays: leaning towards the music's colour,
+/// just as see-through as `base`.
+pub fn music_tint(base: Rgba, music: Rgba) -> Rgba {
+    let mix = |a: u8, b: u8| (a as f32 + (b as f32 - a as f32) * MUSIC_MIX).round() as u8;
+    Rgba(mix(base.0, music.0), mix(base.1, music.1), mix(base.2, music.2), base.3)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn music_leans_the_tint_towards_its_colour_and_keeps_the_glass() {
+        let base = Rgba(0x10, 0x10, 0x10, 0x99);
+        let red = Rgba(0xF0, 0x20, 0x20, 0xFF);
+        let t = music_tint(base, red);
+        assert_eq!(t.3, base.3, "as see-through as before");
+        assert!(t.0 > base.0 && t.0 < red.0 && t.1 > base.1 && t.1 < red.1 && t.2 > base.2 && t.2 < red.2, "{t:?}");
+        // Red stays the strongest.
+        assert!(t.0 > t.1 && t.0 > t.2);
+        // White music (no picture) gives a light grey, never pure white.
+        let w = music_tint(base, Rgba(0xFF, 0xFF, 0xFF, 0xFF));
+        assert!(w.0 < 0xA0 && w.0 == w.1 && w.1 == w.2, "{w:?}");
+    }
+
+    #[test]
+    fn tint_gets_denser_without_blur() {
+        let t = Rgba(0x1C, 0x1C, 0x1E, 0x99);
+        assert_eq!(glass_tint(t, true), t);
+        assert_eq!(glass_tint(t, false), Rgba(0x1C, 0x1C, 0x1E, GLASS_NO_BLUR_ALPHA));
+        assert_eq!(glass_tint(Rgba(1, 2, 3, 0xFF), false).3, 0xFF);
+    }
+}
+pub mod picture;

@@ -1,1 +1,80 @@
-Ly8hIFRoZSBQcm9qZWN0IHBhZ2U6IFBDIHNjcmVlbiBvbmx5LCBEdXBsaWNhdGUsIEV4dGVuZCwgU2Vjb25kIHNjcmVlbiBvbmx5Ci8vISAodGhlIHNhbWUgZm91ciBjaG9pY2VzIGFzIFdpbitQKS4KCnVzZSBjcmF0ZTo6aTE4bjo6dHI7CnVzZSB3aW5kb3dzOjpXaW4zMjo6RGV2aWNlczo6RGlzcGxheTo6ewogICAgRElTUExBWUNPTkZJR19NT0RFX0lORk8sIERJU1BMQVlDT05GSUdfUEFUSF9JTkZPLCBESVNQTEFZQ09ORklHX1RPUE9MT0dZX0lELCBHZXREaXNwbGF5Q29uZmlnQnVmZmVyU2l6ZXMsIFFEQ19EQVRBQkFTRV9DVVJSRU5ULAogICAgUXVlcnlEaXNwbGF5Q29uZmlnLCBTRENfQVBQTFksIFNFVF9ESVNQTEFZX0NPTkZJR19GTEFHUywgU2V0RGlzcGxheUNvbmZpZywKfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjpFUlJPUl9TVUNDRVNTOwoKI1tkZXJpdmUoQ2xvbmUsIENvcHksIERlYnVnLCBQYXJ0aWFsRXEpXQpwdWIgZW51bSBQcm9qZWN0TW9kZSB7CiAgICBQY09ubHksCiAgICBEdXBsaWNhdGUsCiAgICBFeHRlbmQsCiAgICBTZWNvbmRPbmx5LAp9CgpwdWIgY29uc3QgQUxMOiBbUHJvamVjdE1vZGU7IDRdID0gW1Byb2plY3RNb2RlOjpQY09ubHksIFByb2plY3RNb2RlOjpEdXBsaWNhdGUsIFByb2plY3RNb2RlOjpFeHRlbmQsIFByb2plY3RNb2RlOjpTZWNvbmRPbmx5XTsKCi8vLyBXaW5kb3dzJyB0b3BvbG9neSBiaXRzOiBpbnRlcm5hbCAxLCBjbG9uZSAyLCBleHRlbmQgNCwgZXh0ZXJuYWwgOCAodGhlCi8vLyBzYW1lIHZhbHVlcyBmb3IgcmVhZGluZyBhbmQgZm9yIHNldHRpbmcpLgpwdWIgZm4gdG9wb2xvZ3lfYml0cyhtOiBQcm9qZWN0TW9kZSkgLT4gdTMyIHsKICAgIG1hdGNoIG0gewogICAgICAgIFByb2plY3RNb2RlOjpQY09ubHkgPT4gMSwKICAgICAgICBQcm9qZWN0TW9kZTo6RHVwbGljYXRlID0+IDIsCiAgICAgICAgUHJvamVjdE1vZGU6OkV4dGVuZCA9PiA0LAogICAgICAgIFByb2plY3RNb2RlOjpTZWNvbmRPbmx5ID0+IDgsCiAgICB9Cn0KCnB1YiBmbiBtb2RlX29mKGJpdHM6IHUzMikgLT4gT3B0aW9uPFByb2plY3RNb2RlPiB7CiAgICBBTEwuaW50b19pdGVyKCkuZmluZCh8bXwgdG9wb2xvZ3lfYml0cygqbSkgPT0gYml0cykKfQoKcHViIGZuIGxhYmVsKG06IFByb2plY3RNb2RlKSAtPiAmJ3N0YXRpYyBzdHIgewogICAgbWF0Y2ggbSB7CiAgICAgICAgUHJvamVjdE1vZGU6OlBjT25seSA9PiB0cigiUEMgc2NyZWVuIG9ubHkiKSwKICAgICAgICBQcm9qZWN0TW9kZTo6RHVwbGljYXRlID0+IHRyKCJEdXBsaWNhdGUiKSwKICAgICAgICBQcm9qZWN0TW9kZTo6RXh0ZW5kID0+IHRyKCJFeHRlbmQiKSwKICAgICAgICBQcm9qZWN0TW9kZTo6U2Vjb25kT25seSA9PiB0cigiU2Vjb25kIHNjcmVlbiBvbmx5IiksCiAgICB9Cn0KCnB1YiBmbiBjdXJyZW50KCkgLT4gT3B0aW9uPFByb2plY3RNb2RlPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCAobXV0IG5wLCBtdXQgbm0pID0gKDB1MzIsIDB1MzIpOwogICAgICAgIGlmIEdldERpc3BsYXlDb25maWdCdWZmZXJTaXplcyhRRENfREFUQUJBU0VfQ1VSUkVOVCwgJm11dCBucCwgJm11dCBubSkgIT0gRVJST1JfU1VDQ0VTUyB7CiAgICAgICAgICAgIHJldHVybiBOb25lOwogICAgICAgIH0KICAgICAgICBsZXQgbXV0IHBhdGhzID0gdmVjIVtESVNQTEFZQ09ORklHX1BBVEhfSU5GTzo6ZGVmYXVsdCgpOyBucCBhcyB1c2l6ZV07CiAgICAgICAgbGV0IG11dCBtb2RlcyA9IHZlYyFbRElTUExBWUNPTkZJR19NT0RFX0lORk86OmRlZmF1bHQoKTsgbm0gYXMgdXNpemVdOwogICAgICAgIGxldCBtdXQgdG9wbyA9IERJU1BMQVlDT05GSUdfVE9QT0xPR1lfSUQ6OmRlZmF1bHQoKTsKICAgICAgICBsZXQgciA9IFF1ZXJ5RGlzcGxheUNvbmZpZyhRRENfREFUQUJBU0VfQ1VSUkVOVCwgJm11dCBucCwgcGF0aHMuYXNfbXV0X3B0cigpLCAmbXV0IG5tLCBtb2Rlcy5hc19tdXRfcHRyKCksIFNvbWUoJm11dCB0b3BvKSk7CiAgICAgICAgaWYgciAhPSBFUlJPUl9TVUNDRVNTIHsKICAgICAgICAgICAgcmV0dXJuIE5vbmU7CiAgICAgICAgfQogICAgICAgIG1vZGVfb2YodG9wby4wIGFzIHUzMikKICAgIH0KfQoKcHViIGZuIHNldChtOiBQcm9qZWN0TW9kZSkgLT4gUmVzdWx0PCgpLCBTdHJpbmc+IHsKICAgIGxldCBmbGFncyA9IFNFVF9ESVNQTEFZX0NPTkZJR19GTEFHUyh0b3BvbG9neV9iaXRzKG0pKSB8IFNEQ19BUFBMWTsKICAgIGxldCByID0gdW5zYWZlIHsgU2V0RGlzcGxheUNvbmZpZyhOb25lLCBOb25lLCBmbGFncykgfTsKICAgIGlmIHIgPT0gMCB7IE9rKCgpKSB9IGVsc2UgeyBFcnIoayEoIldpbmRvd3MgY291bGRuJ3Qgc3dpdGNoIHRoZSBkaXNwbGF5IG1vZGUiKS5pbnRvKCkpIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gZXZlcnlfbW9kZV9yb3VuZF90cmlwc190aHJvdWdoX3dpbmRvd3NfdG9wb2xvZ3lfYml0cygpIHsKICAgICAgICBmb3IgbSBpbiBBTEwgewogICAgICAgICAgICBhc3NlcnRfZXEhKG1vZGVfb2YodG9wb2xvZ3lfYml0cyhtKSksIFNvbWUobSkpOwogICAgICAgIH0KICAgICAgICBhc3NlcnRfZXEhKHRvcG9sb2d5X2JpdHMoUHJvamVjdE1vZGU6OkV4dGVuZCksIHdpbmRvd3M6OldpbjMyOjpEZXZpY2VzOjpEaXNwbGF5OjpTRENfVE9QT0xPR1lfRVhURU5ELjApOwogICAgICAgIGFzc2VydF9lcSEobW9kZV9vZigwKSwgTm9uZSk7CiAgICB9Cn0K
+//! The Project page: PC screen only, Duplicate, Extend, Second screen only
+//! (the same four choices as Win+P).
+
+use crate::i18n::tr;
+use windows::Win32::Devices::Display::{
+    DISPLAYCONFIG_MODE_INFO, DISPLAYCONFIG_PATH_INFO, DISPLAYCONFIG_TOPOLOGY_ID, GetDisplayConfigBufferSizes, QDC_DATABASE_CURRENT,
+    QueryDisplayConfig, SDC_APPLY, SET_DISPLAY_CONFIG_FLAGS, SetDisplayConfig,
+};
+use windows::Win32::Foundation::ERROR_SUCCESS;
+
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum ProjectMode {
+    PcOnly,
+    Duplicate,
+    Extend,
+    SecondOnly,
+}
+
+pub const ALL: [ProjectMode; 4] = [ProjectMode::PcOnly, ProjectMode::Duplicate, ProjectMode::Extend, ProjectMode::SecondOnly];
+
+/// Windows' topology bits: internal 1, clone 2, extend 4, external 8 (the
+/// same values for reading and for setting).
+pub fn topology_bits(m: ProjectMode) -> u32 {
+    match m {
+        ProjectMode::PcOnly => 1,
+        ProjectMode::Duplicate => 2,
+        ProjectMode::Extend => 4,
+        ProjectMode::SecondOnly => 8,
+    }
+}
+
+pub fn mode_of(bits: u32) -> Option<ProjectMode> {
+    ALL.into_iter().find(|m| topology_bits(*m) == bits)
+}
+
+pub fn label(m: ProjectMode) -> &'static str {
+    match m {
+        ProjectMode::PcOnly => tr("PC screen only"),
+        ProjectMode::Duplicate => tr("Duplicate"),
+        ProjectMode::Extend => tr("Extend"),
+        ProjectMode::SecondOnly => tr("Second screen only"),
+    }
+}
+
+pub fn current() -> Option<ProjectMode> {
+    unsafe {
+        let (mut np, mut nm) = (0u32, 0u32);
+        if GetDisplayConfigBufferSizes(QDC_DATABASE_CURRENT, &mut np, &mut nm) != ERROR_SUCCESS {
+            return None;
+        }
+        let mut paths = vec![DISPLAYCONFIG_PATH_INFO::default(); np as usize];
+        let mut modes = vec![DISPLAYCONFIG_MODE_INFO::default(); nm as usize];
+        let mut topo = DISPLAYCONFIG_TOPOLOGY_ID::default();
+        let r = QueryDisplayConfig(QDC_DATABASE_CURRENT, &mut np, paths.as_mut_ptr(), &mut nm, modes.as_mut_ptr(), Some(&mut topo));
+        if r != ERROR_SUCCESS {
+            return None;
+        }
+        mode_of(topo.0 as u32)
+    }
+}
+
+pub fn set(m: ProjectMode) -> Result<(), String> {
+    let flags = SET_DISPLAY_CONFIG_FLAGS(topology_bits(m)) | SDC_APPLY;
+    let r = unsafe { SetDisplayConfig(None, None, flags) };
+    if r == 0 { Ok(()) } else { Err(k!("Windows couldn't switch the display mode").into()) }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn every_mode_round_trips_through_windows_topology_bits() {
+        for m in ALL {
+            assert_eq!(mode_of(topology_bits(m)), Some(m));
+        }
+        assert_eq!(topology_bits(ProjectMode::Extend), windows::Win32::Devices::Display::SDC_TOPOLOGY_EXTEND.0);
+        assert_eq!(mode_of(0), None);
+    }
+}

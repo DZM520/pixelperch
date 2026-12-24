@@ -1,1 +1,252 @@
-IiIiVGhlIFJFQURNRSdzIHNob3J0IGZpbG0sIGFuZCB0aGUgcGljdHVyZSBzaG93biB3aXRoIGxpbmtzIHRvIHRoZSBwYWdlLgoKICAgIHB5dGhvbiBzY3JpcHRzL2ZpbG0ucHkgICAgICAgIChuZWVkcyBQaWxsb3csIG51bXB5IGFuZCBmZm1wZWc7IHRha2VzIHNvbWUgbWludXRlcykKCkxpa2UgcGljdHVyZXMucHk6IHRlc3RzIGNhbGxlZCBgZmlsbV8uLi5gIGRyYXcgZWFjaCBtb21lbnQgd2l0aCB0aGUgYXBwJ3Mgb3duCmNvZGUgYW5kIG1hZGUtdXAgY29udGVudDsgdGhpcyBtb3ZlcyB0aGVtIG92ZXIgYSBtYWRlLXVwIHdhbGxwYXBlci4gSXQgd3JpdGVzCmRvY3MvcGljdHVyZXMvZmlsbS53ZWJwICh0aGUgUkVBRE1FKSBhbmQgbGluay5wbmcsIGFuZCBkaXN0L2ZpbG0ubXA0IHRvIHNoYXJlLgoiIiIKaW1wb3J0IG1hdGgKaW1wb3J0IG9zCmltcG9ydCBzdWJwcm9jZXNzCgppbXBvcnQgbnVtcHkgYXMgbnAKZnJvbSBQSUwgaW1wb3J0IEltYWdlLCBJbWFnZURyYXcsIEltYWdlRmlsdGVyLCBJbWFnZUZvbnQKCmZyb20gcGljdHVyZXMgaW1wb3J0IE9VVCwgUk9PVCwgUywgVElOVCwgZHJhd2luZ3MsIGZsb2F0aW5nLCBoYW5naW5nLCBwdXQsIHdhbGxwYXBlcgoKVywgSCA9IDkwMCwgNTA2ICAjIERJUApGUFMgPSAyNQpPUEVOLCBDTE9TRUQgPSAoNTM2LCAyNjAsIDI4LCAxNCksICgxNjAsIDMwLCAxNSwgOCkgICMgd2lkdGgsIGhlaWdodCwgcmFkaXVzLCBzaG91bGRlcgpET0NLX1VQID0gOApGT05ULCBCT0xEID0gInNlZ29ldWkudHRmIiwgInNlZ3Vpc2IudHRmIgoKIyBXaGVuIHRoaW5ncyBoYXBwZW4gKHMpLgpQT0lOVCwgVFlQRSwgU0VULCBEUkFHLCBEUk9QLCBMRUFWRSwgQUxPTkcsIEVORCwgU1RPUCA9IDAuOSwgNC4xLCA2LjAsIDcuNSwgOC43LCAxMC4wLCAxMC42LCAxMi41LCAxNC42CkNBTEVOREFSX0FULCBTSEVMRl9BVCA9IDMuNSwgRFJBRyArIDAuNQpDQVBUSU9OUyA9IFsKICAgIChQT0lOVCArIDAuMiwgQ0FMRU5EQVJfQVQsICJQb2ludCBhdCB0aGUgbm90Y2guIEl0IG9wZW5zLiIpLAogICAgKENBTEVOREFSX0FUICsgMC4xLCBEUkFHLCAiVHlwZSBhIHJlbWluZGVyIGluIHlvdXIgb3duIHdvcmRzIiksCiAgICAoRFJBRyArIDAuMSwgTEVBVkUsICJEcm9wIGZpbGVzIG9uIGl0LCB0YWtlIHRoZW0gb3V0IGFueXdoZXJlIiksCiAgICAoTEVBVkUgKyAwLjMsIEVORCwgIkFuZCBhIGdsYXNzIGRvY2sgZm9yIHlvdXIgYXBwcyIpLApdCgoKZGVmIGZvbnQobmFtZSwgZGlwKToKICAgIHJldHVybiBJbWFnZUZvbnQudHJ1ZXR5cGUobmFtZSwgcm91bmQoZGlwICogUykpCgoKZGVmIGVhc2UodCk6CiAgICB0ID0gbWluKDEsIG1heCgwLCB0KSkKICAgIHJldHVybiB0ICogdCAqICgzIC0gMiAqIHQpCgoKZGVmIGZhZGUodCwgYSwgYiwgcmFtcD0wLjI1KToKICAgIHJldHVybiBlYXNlKCh0IC0gYSkgLyByYW1wKSAqIGVhc2UoKGIgLSB0KSAvIHJhbXApCgoKZGVmIHNwcmluZyh0KToKICAgICIiIlRoZSBpc2xhbmQncyBvd246IDAgdG8gMSwgYSBsaXR0bGUgb3ZlciwgYW5kIGJhY2suIiIiCiAgICBpZiB0IDw9IDA6CiAgICAgICAgcmV0dXJuIDAuMAogICAgeiwgdyA9IDAuODIsIDIyLjAKICAgIGQgPSB3ICogbWF0aC5zcXJ0KDEgLSB6ICogeikKICAgIHJldHVybiAxIC0gbWF0aC5leHAoLXogKiB3ICogdCkgKiAobWF0aC5jb3MoZCAqIHQpICsgeiAqIHcgLyBkICogbWF0aC5zaW4oZCAqIHQpKQoKCmRlZiBvcGVuZWQodCk6CiAgICByZXR1cm4gc3ByaW5nKHQgLSBQT0lOVCkgLSBzcHJpbmcodCAtIExFQVZFKQoKCmRlZiBhbG9uZyh0KToKICAgICIiIkhvdyBmYXIgdGhlIGZpbG0gb2YgdGhlIGRvY2sgaXMsIDAgdG8gMS4iIiIKICAgIHJldHVybiBtaW4oMSwgbWF4KDAsICh0IC0gQUxPTkcpIC8gKEVORCAtIEFMT05HKSkpCgoKIyBUaGUgcG9pbnRlcjogKHRpbWUsIHgsIHkpIGluIERJUDsgaXQgZ2xpZGVzIGJldHdlZW4gdGhlbS4KRE9DS19XID0gNTcxCkRPQ0tfWCA9IChXIC0gRE9DS19XKSAvIDIKVEFCID0gbGFtYmRhIHg6ICgoVyAtIE9QRU5bMF0pIC8gMiArIHgsIDIxKQpQQVRIID0gWwogICAgKDAuMCwgNjIwLCAzMzApLCAoMC4yNSwgNjIwLCAzMzApLCAoUE9JTlQsIDQ1MiwgMTYpLCAoMS41LCA0NzAsIDEyMCksICgyLjksIDQ3MCwgMTIwKSwgKENBTEVOREFSX0FUIC0gMC4xLCAqVEFCKDE1NikpLCAoVFlQRSAtIDAuMywgKlRBQigxNTYpKSwKICAgIChUWVBFLCAzOTUsIDI1MCksIChTRVQgKyAwLjYsIDM5NSwgMjUwKSwgKERSQUcgLSAwLjQsIDE5MCwgMzcyKSwgKERSQUcsIDE5MCwgMzcyKSwgKERST1AgLSAwLjE1LCAzNDUsIDEzMCksIChEUk9QICsgMC4yLCAzNDUsIDEzMCksCiAgICAoTEVBVkUgLSAwLjYsIDM2MCwgMTUwKSwgKEFMT05HLCBET0NLX1ggKyBET0NLX1cgKiAwLjA4LCBIIC0gMzQpLCAoRU5ELCBET0NLX1ggKyBET0NLX1cgKiAwLjY4LCBIIC0gMzQpLCAoU1RPUCAtIDAuMiwgNjIwLCAzMzApLCAoU1RPUCwgNjIwLCAzMzApLApdCgoKZGVmIHBvaW50ZXIodCk6CiAgICBpZiBBTE9ORyA8PSB0IDw9IEVORDogICMgYXMgaW4gZmlsbV9kb2NrCiAgICAgICAgcmV0dXJuIERPQ0tfWCArIERPQ0tfVyAqICgwLjA4ICsgMC42ICogYWxvbmcodCkpLCBIIC0gMzQKICAgIGZvciAoYSwgYXgsIGF5KSwgKGIsIGJ4LCBieSkgaW4gemlwKFBBVEgsIFBBVEhbMTpdKToKICAgICAgICBpZiB0IDwgYjoKICAgICAgICAgICAgayA9IGVhc2UoKHQgLSBhKSAvIChiIC0gYSkpCiAgICAgICAgICAgIHJldHVybiBheCArIChieCAtIGF4KSAqIGssIGF5ICsgKGJ5IC0gYXkpICogawogICAgcmV0dXJuIFBBVEhbLTFdWzE6XQoKCmRlZiBhcnJvdygpOgogICAgbiA9IDQKICAgIGltZyA9IEltYWdlLm5ldygiUkdCQSIsICgyMCAqIFMgKiBuLCAyNiAqIFMgKiBuKSkKICAgIHAgPSBbKHggKiBTICogbiArIDIgKiBTICogbiwgeSAqIFMgKiBuICsgMiAqIFMgKiBuKSBmb3IgeCwgeSBpbiBbKDAsIDApLCAoMCwgMTYuNSksICgzLjksIDEyLjkpLCAoNi40LCAxOC42KSwgKDkuMCwgMTcuNSksICg2LjUsIDExLjkpLCAoMTEuNywgMTEuNyldXQogICAgSW1hZ2VEcmF3LkRyYXcoaW1nKS5wb2x5Z29uKHAsIGZpbGw9IndoaXRlIiwgb3V0bGluZT0iYmxhY2siLCB3aWR0aD1TICogbikKICAgIHJldHVybiBpbWcucmVzaXplKCgyMCAqIFMsIDI2ICogUyksIEltYWdlLkxBTkNaT1MpCgoKZGVmIHBob3RvKGRyYXduKToKICAgICIiIlRoZSBmaWxlIGJlaW5nIGRyYWdnZWQ6IGl0cyB0aWxlIG9uIHRoZSBzaGVsZiwgY3V0IG91dC4iIiIKICAgIHRpbGUgPSBkcmF3bi5jcm9wKCgxNiAqIFMsIDgwICogUywgMTEyICogUywgMTYxICogUykpCiAgICBjYXJkID0gSW1hZ2UubmV3KCJSR0JBIiwgdGlsZS5zaXplLCAoNTIsIDQ2LCA3NCwgMjM1KSkKICAgIGNhcmQuYWxwaGFfY29tcG9zaXRlKHRpbGUpCiAgICBJbWFnZURyYXcuRHJhdyhjYXJkKS5yZWN0YW5nbGUoWzgwICogUywgMiAqIFMsIDk0ICogUywgMTggKiBTXSwgZmlsbD1jYXJkLmdldHBpeGVsKCg3NiAqIFMsIDEwICogUykpKSAgIyBubyAieCIgb24gaXQgeWV0CiAgICBjYXJkLnB1dGFscGhhKGZsb2F0aW5nKGNhcmQud2lkdGgsIGNhcmQuaGVpZ2h0LCAxMCAqIFMpKQogICAgcmV0dXJuIGNhcmQKCgpkZWYgZmFkZWQoaW1nLCBrKToKICAgIGlmIGsgPj0gMC45OTk6CiAgICAgICAgcmV0dXJuIGltZwogICAgb3V0ID0gaW1nLmNvcHkoKQogICAgb3V0LnB1dGFscGhhKGltZy5nZXRjaGFubmVsKCJBIikucG9pbnQobGFtYmRhIHY6IGludCh2ICogaykpKQogICAgcmV0dXJuIG91dAoKCmNsYXNzIEZpbG06CiAgICBkZWYgX19pbml0X18oc2VsZiwgbWFkZSk6CiAgICAgICAgc2VsZi5tYWRlID0gbWFkZQogICAgICAgIHNlbGYuYmFjayA9IHdhbGxwYXBlcihXICogUywgSCAqIFMpCiAgICAgICAgZ2xhc3MgPSBzZWxmLmJhY2suZmlsdGVyKEltYWdlRmlsdGVyLkdhdXNzaWFuQmx1cigzMCAqIFMpKQogICAgICAgIHNlbGYuZ2xhc3MgPSBJbWFnZS5ibGVuZChnbGFzcywgSW1hZ2UubmV3KCJSR0IiLCBnbGFzcy5zaXplLCBUSU5UWzozXSksIFRJTlRbM10gLyAyNTUpCiAgICAgICAgc2VsZi5hcnJvdywgc2VsZi5waG90byA9IGFycm93KCksIHBob3RvKG1hZGVbImZpbG0tc2hlbGYtMDAxIl0pCiAgICAgICAgc2VsZi50ZXh0cyA9IHt0ZXh0OiBzZWxmLndvcmRzKHRleHQsIGZvbnQoQk9MRCwgMjUpKSBmb3IgXywgXywgdGV4dCBpbiBDQVBUSU9OU30KCiAgICBkZWYgd29yZHMoc2VsZiwgdGV4dCwgZik6CiAgICAgICAgaW1nID0gSW1hZ2UubmV3KCJSR0JBIiwgKFcgKiBTLCA2MCAqIFMpKQogICAgICAgIGF0ID0gKGltZy53aWR0aCAvLyAyLCBpbWcuaGVpZ2h0IC8vIDIpCiAgICAgICAgSW1hZ2VEcmF3LkRyYXcoaW1nKS50ZXh0KGF0LCB0ZXh0LCBmb250PWYsIGZpbGw9KDAsIDAsIDAsIDE1MCksIGFuY2hvcj0ibW0iKQogICAgICAgIGltZyA9IGltZy5maWx0ZXIoSW1hZ2VGaWx0ZXIuR2F1c3NpYW5CbHVyKDUgKiBTKSkKICAgICAgICBJbWFnZURyYXcuRHJhdyhpbWcpLnRleHQoYXQsIHRleHQsIGZvbnQ9ZiwgZmlsbD0id2hpdGUiLCBhbmNob3I9Im1tIikKICAgICAgICByZXR1cm4gaW1nCgogICAgZGVmIG9uX2dsYXNzKHNlbGYsIGltZywgc2hhcGUsIGF0KToKICAgICAgICBuID0gOCAgIyBhIHNoYWRvdyBpcyBzb2Z0OiBpdCBpcyBtYWRlIHNtYWxsCiAgICAgICAgc21hbGwgPSBJbWFnZS5uZXcoIkwiLCAoaW1nLndpZHRoIC8vIG4sIGltZy5oZWlnaHQgLy8gbikpCiAgICAgICAgc21hbGwucGFzdGUoc2hhcGUucmVzaXplKChtYXgoMSwgc2hhcGUud2lkdGggLy8gbiksIG1heCgxLCBzaGFwZS5oZWlnaHQgLy8gbikpKSwgKGF0WzBdIC8vIG4sIGF0WzFdIC8vIG4gKyBTKSkKICAgICAgICBzaGFkb3cgPSBzbWFsbC5maWx0ZXIoSW1hZ2VGaWx0ZXIuR2F1c3NpYW5CbHVyKDE0ICogUyAvIG4pKS5wb2ludChsYW1iZGEgdjogaW50KHYgKiAwLjM1KSkucmVzaXplKGltZy5zaXplLCBJbWFnZS5CSUNVQklDKQogICAgICAgIGltZy5wYXN0ZSgoMCwgMCwgMCksIG1hc2s9c2hhZG93KQogICAgICAgIG1hc2sgPSBJbWFnZS5uZXcoIkwiLCBpbWcuc2l6ZSkKICAgICAgICBtYXNrLnBhc3RlKHNoYXBlLCBhdCkKICAgICAgICBpbWcucGFzdGUoc2VsZi5nbGFzcywgbWFzaz1tYXNrKQoKICAgIGRlZiBjb250ZW50KHNlbGYsIHQpOgogICAgICAgICIiIldoYXQgdGhlIG9wZW4gaXNsYW5kIHNob3dzLCBhbmQgaG93IHN0cm9uZ2x5ICgwIHRvIDEpLiIiIgogICAgICAgIHNob3duID0gZWFzZSgodCAtIFBPSU5UIC0gMC4wOSkgLyAwLjE2KSAqICgxIC0gZWFzZSgodCAtIExFQVZFKSAvIDAuMDkpKQogICAgICAgIGlmIHQgPCBDQUxFTkRBUl9BVDoKICAgICAgICAgICAgcmV0dXJuIGYiZmlsbS1tdXNpYy17aW50KHQgKiBGUFMpICUgMzU6MDN9Iiwgc2hvd24KICAgICAgICBpZiB0IDwgU0hFTEZfQVQ6CiAgICAgICAgICAgIHR5cGVkID0gMjIgaWYgdCA+PSBTRVQgZWxzZSBtaW4oMjEsIG1heCgwLCBpbnQoKHQgLSBUWVBFKSAvIChTRVQgLSAwLjM1IC0gVFlQRSkgKiAyMSkpKQogICAgICAgICAgICByZXR1cm4gZiJmaWxtLWNhbGVuZGFyLXt0eXBlZDowM30iLCBzaG93biAqIGVhc2UoKHQgLSBDQUxFTkRBUl9BVCkgLyAwLjE2KQogICAgICAgIGlmIHQgPCBEUk9QOgogICAgICAgICAgICByZXR1cm4gImZpbG0tc2hlbGYtMDAwIiwgc2hvd24gKiBlYXNlKCh0IC0gU0hFTEZfQVQpIC8gMC4xNikKICAgICAgICByZXR1cm4gImZpbG0tc2hlbGYtMDAxIiwgc2hvd24gKiBlYXNlKCh0IC0gRFJPUCkgLyAwLjE2KQoKICAgIGRlZiBpc2xhbmQoc2VsZiwgaW1nLCB0KToKICAgICAgICBrID0gb3BlbmVkKHQpCiAgICAgICAgdywgaCwgciwgcyA9IChyb3VuZCgoYSArIChiIC0gYSkgKiBrKSAqIFMpIGZvciBhLCBiIGluIHppcChDTE9TRUQsIE9QRU4pKQogICAgICAgIHNoYXBlID0gaGFuZ2luZyh3LCBoLCByLCBzKQogICAgICAgIHggPSAoaW1nLndpZHRoIC0gc2hhcGUud2lkdGgpIC8vIDIKICAgICAgICBzZWxmLm9uX2dsYXNzKGltZywgc2hhcGUsICh4LCAwKSkKICAgICAgICBsYXllciA9IEltYWdlLm5ldygiUkdCQSIsIHNoYXBlLnNpemUpCiAgICAgICAgcmVzdCA9ICgxIC0gZWFzZSgodCAtIFBPSU5UKSAvIDAuMDkpKSBpZiB0IDwgTEVBVkUgZWxzZSBlYXNlKCh0IC0gTEVBVkUgLSAwLjA5KSAvIDAuMTYpCiAgICAgICAgbmFtZSwgc3RyZW5ndGggPSBzZWxmLmNvbnRlbnQodCkKICAgICAgICBmb3IgcGljdHVyZSwgayBpbiBbKHNlbGYubWFkZVsiY2xvc2VkIl0sIHJlc3QpLCAoc2VsZi5tYWRlLmdldChuYW1lKSwgc3RyZW5ndGgpXToKICAgICAgICAgICAgaWYgayA+IDAuMDE6CiAgICAgICAgICAgICAgICBsYXllci5wYXN0ZShmYWRlZChwaWN0dXJlLCBrKSwgKChsYXllci53aWR0aCAtIHBpY3R1cmUud2lkdGgpIC8vIDIsIDApKQogICAgICAgIGFscGhhID0gbnAubWluaW11bShucC5hc2FycmF5KGxheWVyLmdldGNoYW5uZWwoIkEiKSksIG5wLmFzYXJyYXkoc2hhcGUpKQogICAgICAgIGxheWVyLnB1dGFscGhhKEltYWdlLmZyb21hcnJheShhbHBoYSkpCiAgICAgICAgaW1nLnBhc3RlKGxheWVyLCAoeCwgMCksIGxheWVyKQoKICAgIGRlZiBkb2NrKHNlbGYsIGltZywgdCk6CiAgICAgICAgb24gPSBBTE9ORyA8PSB0IDw9IEVORAogICAgICAgIGkgPSByb3VuZChhbG9uZyh0KSAqIDQzKSBpZiBvbiBlbHNlIDAKICAgICAgICBkcmF3biA9IHNlbGYubWFkZVtmImZpbG0tZG9jay17aTowM30iXQogICAgICAgICMgQXMgbXVjaCBhcyB0aGUgZG9jayBoYXMgZ3Jvd246IGZpbG1fZG9jaydzIG93biBudW1iZXJzLCBhbmQgbGVucy5ycydzLgogICAgICAgIGdyb3duID0gZWFzZShtaW4oaSwgNDMgLSBpKSAvIDQpIGlmIG9uIGVsc2UgMAogICAgICAgIGggPSByb3VuZCgoNDggKyAxMCAqIGdyb3duKSAqIFMpCiAgICAgICAgc2hhcGUgPSBmbG9hdGluZyhkcmF3bi53aWR0aCwgaCwgMTQgKiBTKQogICAgICAgIHgsIGJvdHRvbSA9IChpbWcud2lkdGggLSBkcmF3bi53aWR0aCkgLy8gMiwgaW1nLmhlaWdodCAtIERPQ0tfVVAgKiBTCiAgICAgICAgc2VsZi5vbl9nbGFzcyhpbWcsIHNoYXBlLCAoeCwgYm90dG9tIC0gaCkpCiAgICAgICAgaW1nLnBhc3RlKGRyYXduLCAoeCwgYm90dG9tIC0gZHJhd24uaGVpZ2h0KSwgZHJhd24pCgogICAgZGVmIGVuZChzZWxmLCBpbWcsIHQpOgogICAgICAgIGsgPSBmYWRlKHQsIEVORCArIDAuMSwgU1RPUCAtIDAuMDUsIDAuMykKICAgICAgICBpZiBrIDw9IDA6CiAgICAgICAgICAgIHJldHVybgogICAgICAgIGxvZ28gPSBJbWFnZS5vcGVuKG9zLnBhdGguam9pbihST09ULCAicGFja2FnZSIsICJjb250ZW50IiwgIkFzc2V0cyIsICJsb2dvLnBuZyIpKS5jb252ZXJ0KCJSR0JBIikucmVzaXplKCg3NiAqIFMsIDc2ICogUyksIEltYWdlLkxBTkNaT1MpCiAgICAgICAgbGF5ZXIgPSBJbWFnZS5uZXcoIlJHQkEiLCBpbWcuc2l6ZSkKICAgICAgICBsYXllci5wYXN0ZShsb2dvLCAoKGltZy53aWR0aCAtIGxvZ28ud2lkdGgpIC8vIDIsIDEwOCAqIFMpLCBsb2dvKQogICAgICAgIGxheWVyLmFscGhhX2NvbXBvc2l0ZShzZWxmLndvcmRzKCJQaXhlbFBlcmNoIiwgZm9udChCT0xELCA0NCkpLCAoMCwgMTk2ICogUykpCiAgICAgICAgbGF5ZXIuYWxwaGFfY29tcG9zaXRlKHNlbGYud29yZHMoIkZyZWUgYW5kIG9wZW4gc291cmNlLiBPbmUgc21hbGwgZG93bmxvYWQuIiwgZm9udChGT05ULCAyMSkpLCAoMCwgMjQ2ICogUykpCiAgICAgICAgbGF5ZXIgPSBmYWRlZChsYXllciwgaykKICAgICAgICBpbWcucGFzdGUobGF5ZXIsICgwLCAwKSwgbGF5ZXIpCgogICAgZGVmIGZyYW1lKHNlbGYsIHQpOgogICAgICAgIGltZyA9IHNlbGYuYmFjay5jb3B5KCkKICAgICAgICBzZWxmLmRvY2soaW1nLCB0KQogICAgICAgIHNlbGYuaXNsYW5kKGltZywgdCkKICAgICAgICBmb3IgYSwgYiwgdGV4dCBpbiBDQVBUSU9OUzoKICAgICAgICAgICAgayA9IGZhZGUodCwgYSwgYikKICAgICAgICAgICAgaWYgayA+IDAuMDE6CiAgICAgICAgICAgICAgICB3b3JkcyA9IGZhZGVkKHNlbGYudGV4dHNbdGV4dF0sIGspCiAgICAgICAgICAgICAgICBpbWcucGFzdGUod29yZHMsICgwLCAzMTggKiBTKSwgd29yZHMpCiAgICAgICAgc2VsZi5lbmQoaW1nLCB0KQogICAgICAgIHgsIHkgPSBwb2ludGVyKHQpCiAgICAgICAgY2FycmllZCA9IGZhZGUodCwgRFJBRyAtIDAuMzUsIERST1AgKyAwLjEsIDAuMikKICAgICAgICBpZiBjYXJyaWVkID4gMC4wMToKICAgICAgICAgICAgY2FyZCA9IGZhZGVkKHNlbGYucGhvdG8sIGNhcnJpZWQpCiAgICAgICAgICAgIGltZy5wYXN0ZShjYXJkLCAocm91bmQoKHggLSA3MCkgKiBTKSwgcm91bmQoKHkgLSA0MCkgKiBTKSksIGNhcmQpCiAgICAgICAgaW1nLnBhc3RlKHNlbGYuYXJyb3csIChyb3VuZCgoeCAtIDIpICogUyksIHJvdW5kKCh5IC0gMikgKiBTKSksIHNlbGYuYXJyb3cpCiAgICAgICAgcmV0dXJuIGltZwoKCmRlZiBsaW5rX3BpY3R1cmUobWFkZSk6CiAgICAiIiIxMjgweDY0MCwgYXMgR2l0SHViIGFza3MgZm9yLiIiIgogICAgaW1nID0gd2FsbHBhcGVyKDEyODAsIDY0MCkKICAgIHNtYWxsZXIgPSBsYW1iZGEgaSwgazogaS5yZXNpemUoKHJvdW5kKGkud2lkdGggKiBrKSwgcm91bmQoaS5oZWlnaHQgKiBrKSksIEltYWdlLkxBTkNaT1MpCiAgICBkID0gbWFkZVsidGFiLW11c2ljIl0KICAgIHNoYXBlID0gc21hbGxlcihoYW5naW5nKGQud2lkdGgsIGQuaGVpZ2h0LCAyOCAqIFMsIDE0ICogUyksIDAuNjIpCiAgICBwdXQoaW1nLCBzbWFsbGVyKGQsIDAuNjIpLCBzaGFwZSwgKCgxMjgwIC0gc2hhcGUud2lkdGgpIC8vIDIsIDApKQogICAgZCA9IHNtYWxsZXIobWFkZVsiZG9jayJdLCAwLjgpCiAgICBwdXQoaW1nLCBkLCBmbG9hdGluZyhkLndpZHRoLCBkLmhlaWdodCwgMjIpLCAoKDEyODAgLSBkLndpZHRoKSAvLyAyLCA2NDAgLSBkLmhlaWdodCAtIDE4KSkKICAgIGZvciB0ZXh0LCBmLCB5IGluIFsoIlBpeGVsUGVyY2giLCBJbWFnZUZvbnQudHJ1ZXR5cGUoQk9MRCwgNzYpLCA0MDQpLCAoIkEgRHluYW1pYyBJc2xhbmQgYW5kIGEgZ2xhc3MgZG9jayBmb3IgV2luZG93cyAxMSIsIEltYWdlRm9udC50cnVldHlwZShGT05ULCAzMyksIDQ3NCldOgogICAgICAgIHNvZnQgPSBJbWFnZS5uZXcoIlJHQkEiLCBpbWcuc2l6ZSkKICAgICAgICBJbWFnZURyYXcuRHJhdyhzb2Z0KS50ZXh0KCg2NDAsIHkpLCB0ZXh0LCBmb250PWYsIGZpbGw9KDAsIDAsIDAsIDE3MCksIGFuY2hvcj0ibW0iKQogICAgICAgIHNvZnQgPSBzb2Z0LmZpbHRlcihJbWFnZUZpbHRlci5HYXVzc2lhbkJsdXIoMTApKQogICAgICAgIEltYWdlRHJhdy5EcmF3KHNvZnQpLnRleHQoKDY0MCwgeSksIHRleHQsIGZvbnQ9ZiwgZmlsbD0id2hpdGUiLCBhbmNob3I9Im1tIikKICAgICAgICBpbWcucGFzdGUoc29mdCwgKDAsIDApLCBzb2Z0KQogICAgaW1nLnNhdmUob3MucGF0aC5qb2luKE9VVCwgImxpbmsucG5nIiksIG9wdGltaXplPVRydWUpCgoKZGVmIGVuY29kZSgqaG93KToKICAgIHNpemUgPSBmIntXICogU314e0ggKiBTfSIKICAgIHJldHVybiBzdWJwcm9jZXNzLlBvcGVuKFsiZmZtcGVnIiwgIi15IiwgIi12IiwgImVycm9yIiwgIi1mIiwgInJhd3ZpZGVvIiwgIi1waXhfZm10IiwgInJnYjI0IiwgIi1zIiwgc2l6ZSwgIi1yIiwgc3RyKEZQUyksICItaSIsICItIiwgKmhvd10sIHN0ZGluPXN1YnByb2Nlc3MuUElQRSkKCgpkZWYgbWFpbigpOgogICAgbWFkZSA9IGRyYXdpbmdzKCJmaWxtX2NhbGVuZGFyIiwgImZpbG1fbXVzaWMiLCAiZmlsbV9zaGVsZiIsICJmaWxtX2RvY2siLCAicGljdHVyZV8iKQogICAgbGlua19waWN0dXJlKG1hZGUpCiAgICBmaWxtID0gRmlsbShtYWRlKQogICAgb3MubWFrZWRpcnMob3MucGF0aC5qb2luKFJPT1QsICJkaXN0IiksIGV4aXN0X29rPVRydWUpCiAgICBtcDQgPSBlbmNvZGUoIi12ZiIsICJzY2FsZT0xODAwOi0yIiwgIi1jOnYiLCAibGlieDI2NCIsICItY3JmIiwgIjE4IiwgIi1waXhfZm10IiwgInl1djQyMHAiLCAiLW1vdmZsYWdzIiwgIitmYXN0c3RhcnQiLCBvcy5wYXRoLmpvaW4oUk9PVCwgImRpc3QiLCAiZmlsbS5tcDQiKSkKICAgIHdlYnAgPSBlbmNvZGUoIi12ZiIsIGYic2NhbGU9e1d9Oi0xOmZsYWdzPWxhbmN6b3MiLCAiLWM6diIsICJsaWJ3ZWJwX2FuaW0iLCAiLXF1YWxpdHkiLCAiOTIiLCAiLWNvbXByZXNzaW9uX2xldmVsIiwgIjYiLCAiLWxvb3AiLCAiMCIsIG9zLnBhdGguam9pbihPVVQsICJmaWxtLndlYnAiKSkKICAgIGZvciBpIGluIHJhbmdlKHJvdW5kKFNUT1AgKiBGUFMpKToKICAgICAgICByYXcgPSBmaWxtLmZyYW1lKGkgLyBGUFMpLnRvYnl0ZXMoKQogICAgICAgIGZvciB0byBpbiAobXA0LCB3ZWJwKToKICAgICAgICAgICAgdG8uc3RkaW4ud3JpdGUocmF3KQogICAgZm9yIHRvIGluIChtcDQsIHdlYnApOgogICAgICAgIHRvLnN0ZGluLmNsb3NlKCkKICAgICAgICBpZiB0by53YWl0KCkgIT0gMDoKICAgICAgICAgICAgcmFpc2UgU3lzdGVtRXhpdCgiZmZtcGVnIGZhaWxlZCIpCgoKaWYgX19uYW1lX18gPT0gIl9fbWFpbl9fIjoKICAgIG1haW4oKQo=
+"""The README's short film, and the picture shown with links to the page.
+
+    python scripts/film.py        (needs Pillow, numpy and ffmpeg; takes some minutes)
+
+Like pictures.py: tests called `film_...` draw each moment with the app's own
+code and made-up content; this moves them over a made-up wallpaper. It writes
+docs/pictures/film.webp (the README) and link.png, and dist/film.mp4 to share.
+"""
+import math
+import os
+import subprocess
+
+import numpy as np
+from PIL import Image, ImageDraw, ImageFilter, ImageFont
+
+from pictures import OUT, ROOT, S, TINT, drawings, floating, hanging, put, wallpaper
+
+W, H = 900, 506  # DIP
+FPS = 25
+OPEN, CLOSED = (536, 260, 28, 14), (160, 30, 15, 8)  # width, height, radius, shoulder
+DOCK_UP = 8
+FONT, BOLD = "segoeui.ttf", "seguisb.ttf"
+
+# When things happen (s).
+POINT, TYPE, SET, DRAG, DROP, LEAVE, ALONG, END, STOP = 0.9, 4.1, 6.0, 7.5, 8.7, 10.0, 10.6, 12.5, 14.6
+CALENDAR_AT, SHELF_AT = 3.5, DRAG + 0.5
+CAPTIONS = [
+    (POINT + 0.2, CALENDAR_AT, "Point at the notch. It opens."),
+    (CALENDAR_AT + 0.1, DRAG, "Type a reminder in your own words"),
+    (DRAG + 0.1, LEAVE, "Drop files on it, take them out anywhere"),
+    (LEAVE + 0.3, END, "And a glass dock for your apps"),
+]
+
+
+def font(name, dip):
+    return ImageFont.truetype(name, round(dip * S))
+
+
+def ease(t):
+    t = min(1, max(0, t))
+    return t * t * (3 - 2 * t)
+
+
+def fade(t, a, b, ramp=0.25):
+    return ease((t - a) / ramp) * ease((b - t) / ramp)
+
+
+def spring(t):
+    """The island's own: 0 to 1, a little over, and back."""
+    if t <= 0:
+        return 0.0
+    z, w = 0.82, 22.0
+    d = w * math.sqrt(1 - z * z)
+    return 1 - math.exp(-z * w * t) * (math.cos(d * t) + z * w / d * math.sin(d * t))
+
+
+def opened(t):
+    return spring(t - POINT) - spring(t - LEAVE)
+
+
+def along(t):
+    """How far the film of the dock is, 0 to 1."""
+    return min(1, max(0, (t - ALONG) / (END - ALONG)))
+
+
+# The pointer: (time, x, y) in DIP; it glides between them.
+DOCK_W = 571
+DOCK_X = (W - DOCK_W) / 2
+TAB = lambda x: ((W - OPEN[0]) / 2 + x, 21)
+PATH = [
+    (0.0, 620, 330), (0.25, 620, 330), (POINT, 452, 16), (1.5, 470, 120), (2.9, 470, 120), (CALENDAR_AT - 0.1, *TAB(156)), (TYPE - 0.3, *TAB(156)),
+    (TYPE, 395, 250), (SET + 0.6, 395, 250), (DRAG - 0.4, 190, 372), (DRAG, 190, 372), (DROP - 0.15, 345, 130), (DROP + 0.2, 345, 130),
+    (LEAVE - 0.6, 360, 150), (ALONG, DOCK_X + DOCK_W * 0.08, H - 34), (END, DOCK_X + DOCK_W * 0.68, H - 34), (STOP - 0.2, 620, 330), (STOP, 620, 330),
+]
+
+
+def pointer(t):
+    if ALONG <= t <= END:  # as in film_dock
+        return DOCK_X + DOCK_W * (0.08 + 0.6 * along(t)), H - 34
+    for (a, ax, ay), (b, bx, by) in zip(PATH, PATH[1:]):
+        if t < b:
+            k = ease((t - a) / (b - a))
+            return ax + (bx - ax) * k, ay + (by - ay) * k
+    return PATH[-1][1:]
+
+
+def arrow():
+    n = 4
+    img = Image.new("RGBA", (20 * S * n, 26 * S * n))
+    p = [(x * S * n + 2 * S * n, y * S * n + 2 * S * n) for x, y in [(0, 0), (0, 16.5), (3.9, 12.9), (6.4, 18.6), (9.0, 17.5), (6.5, 11.9), (11.7, 11.7)]]
+    ImageDraw.Draw(img).polygon(p, fill="white", outline="black", width=S * n)
+    return img.resize((20 * S, 26 * S), Image.LANCZOS)
+
+
+def photo(drawn):
+    """The file being dragged: its tile on the shelf, cut out."""
+    tile = drawn.crop((16 * S, 80 * S, 112 * S, 161 * S))
+    card = Image.new("RGBA", tile.size, (52, 46, 74, 235))
+    card.alpha_composite(tile)
+    ImageDraw.Draw(card).rectangle([80 * S, 2 * S, 94 * S, 18 * S], fill=card.getpixel((76 * S, 10 * S)))  # no "x" on it yet
+    card.putalpha(floating(card.width, card.height, 10 * S))
+    return card
+
+
+def faded(img, k):
+    if k >= 0.999:
+        return img
+    out = img.copy()
+    out.putalpha(img.getchannel("A").point(lambda v: int(v * k)))
+    return out
+
+
+class Film:
+    def __init__(self, made):
+        self.made = made
+        self.back = wallpaper(W * S, H * S)
+        glass = self.back.filter(ImageFilter.GaussianBlur(30 * S))
+        self.glass = Image.blend(glass, Image.new("RGB", glass.size, TINT[:3]), TINT[3] / 255)
+        self.arrow, self.photo = arrow(), photo(made["film-shelf-001"])
+        self.texts = {text: self.words(text, font(BOLD, 25)) for _, _, text in CAPTIONS}
+
+    def words(self, text, f):
+        img = Image.new("RGBA", (W * S, 60 * S))
+        at = (img.width // 2, img.height // 2)
+        ImageDraw.Draw(img).text(at, text, font=f, fill=(0, 0, 0, 150), anchor="mm")
+        img = img.filter(ImageFilter.GaussianBlur(5 * S))
+        ImageDraw.Draw(img).text(at, text, font=f, fill="white", anchor="mm")
+        return img
+
+    def on_glass(self, img, shape, at):
+        n = 8  # a shadow is soft: it is made small
+        small = Image.new("L", (img.width // n, img.height // n))
+        small.paste(shape.resize((max(1, shape.width // n), max(1, shape.height // n))), (at[0] // n, at[1] // n + S))
+        shadow = small.filter(ImageFilter.GaussianBlur(14 * S / n)).point(lambda v: int(v * 0.35)).resize(img.size, Image.BICUBIC)
+        img.paste((0, 0, 0), mask=shadow)
+        mask = Image.new("L", img.size)
+        mask.paste(shape, at)
+        img.paste(self.glass, mask=mask)
+
+    def content(self, t):
+        """What the open island shows, and how strongly (0 to 1)."""
+        shown = ease((t - POINT - 0.09) / 0.16) * (1 - ease((t - LEAVE) / 0.09))
+        if t < CALENDAR_AT:
+            return f"film-music-{int(t * FPS) % 35:03}", shown
+        if t < SHELF_AT:
+            typed = 22 if t >= SET else min(21, max(0, int((t - TYPE) / (SET - 0.35 - TYPE) * 21)))
+            return f"film-calendar-{typed:03}", shown * ease((t - CALENDAR_AT) / 0.16)
+        if t < DROP:
+            return "film-shelf-000", shown * ease((t - SHELF_AT) / 0.16)
+        return "film-shelf-001", shown * ease((t - DROP) / 0.16)
+
+    def island(self, img, t):
+        k = opened(t)
+        w, h, r, s = (round((a + (b - a) * k) * S) for a, b in zip(CLOSED, OPEN))
+        shape = hanging(w, h, r, s)
+        x = (img.width - shape.width) // 2
+        self.on_glass(img, shape, (x, 0))
+        layer = Image.new("RGBA", shape.size)
+        rest = (1 - ease((t - POINT) / 0.09)) if t < LEAVE else ease((t - LEAVE - 0.09) / 0.16)
+        name, strength = self.content(t)
+        for picture, k in [(self.made["closed"], rest), (self.made.get(name), strength)]:
+            if k > 0.01:
+                layer.paste(faded(picture, k), ((layer.width - picture.width) // 2, 0))
+        alpha = np.minimum(np.asarray(layer.getchannel("A")), np.asarray(shape))
+        layer.putalpha(Image.fromarray(alpha))
+        img.paste(layer, (x, 0), layer)
+
+    def dock(self, img, t):
+        on = ALONG <= t <= END
+        i = round(along(t) * 43) if on else 0
+        drawn = self.made[f"film-dock-{i:03}"]
+        # As much as the dock has grown: film_dock's own numbers, and lens.rs's.
+        grown = ease(min(i, 43 - i) / 4) if on else 0
+        h = round((48 + 10 * grown) * S)
+        shape = floating(drawn.width, h, 14 * S)
+        x, bottom = (img.width - drawn.width) // 2, img.height - DOCK_UP * S
+        self.on_glass(img, shape, (x, bottom - h))
+        img.paste(drawn, (x, bottom - drawn.height), drawn)
+
+    def end(self, img, t):
+        k = fade(t, END + 0.1, STOP - 0.05, 0.3)
+        if k <= 0:
+            return
+        logo = Image.open(os.path.join(ROOT, "package", "content", "Assets", "logo.png")).convert("RGBA").resize((76 * S, 76 * S), Image.LANCZOS)
+        layer = Image.new("RGBA", img.size)
+        layer.paste(logo, ((img.width - logo.width) // 2, 108 * S), logo)
+        layer.alpha_composite(self.words("PixelPerch", font(BOLD, 44)), (0, 196 * S))
+        layer.alpha_composite(self.words("Free and open source. One small download.", font(FONT, 21)), (0, 246 * S))
+        layer = faded(layer, k)
+        img.paste(layer, (0, 0), layer)
+
+    def frame(self, t):
+        img = self.back.copy()
+        self.dock(img, t)
+        self.island(img, t)
+        for a, b, text in CAPTIONS:
+            k = fade(t, a, b)
+            if k > 0.01:
+                words = faded(self.texts[text], k)
+                img.paste(words, (0, 318 * S), words)
+        self.end(img, t)
+        x, y = pointer(t)
+        carried = fade(t, DRAG - 0.35, DROP + 0.1, 0.2)
+        if carried > 0.01:
+            card = faded(self.photo, carried)
+            img.paste(card, (round((x - 70) * S), round((y - 40) * S)), card)
+        img.paste(self.arrow, (round((x - 2) * S), round((y - 2) * S)), self.arrow)
+        return img
+
+
+def link_picture(made):
+    """1280x640, as GitHub asks for."""
+    img = wallpaper(1280, 640)
+    smaller = lambda i, k: i.resize((round(i.width * k), round(i.height * k)), Image.LANCZOS)
+    d = made["tab-music"]
+    shape = smaller(hanging(d.width, d.height, 28 * S, 14 * S), 0.62)
+    put(img, smaller(d, 0.62), shape, ((1280 - shape.width) // 2, 0))
+    d = smaller(made["dock"], 0.8)
+    put(img, d, floating(d.width, d.height, 22), ((1280 - d.width) // 2, 640 - d.height - 18))
+    for text, f, y in [("PixelPerch", ImageFont.truetype(BOLD, 76), 404), ("A Dynamic Island and a glass dock for Windows 11", ImageFont.truetype(FONT, 33), 474)]:
+        soft = Image.new("RGBA", img.size)
+        ImageDraw.Draw(soft).text((640, y), text, font=f, fill=(0, 0, 0, 170), anchor="mm")
+        soft = soft.filter(ImageFilter.GaussianBlur(10))
+        ImageDraw.Draw(soft).text((640, y), text, font=f, fill="white", anchor="mm")
+        img.paste(soft, (0, 0), soft)
+    img.save(os.path.join(OUT, "link.png"), optimize=True)
+
+
+def encode(*how):
+    size = f"{W * S}x{H * S}"
+    return subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", size, "-r", str(FPS), "-i", "-", *how], stdin=subprocess.PIPE)
+
+
+def main():
+    made = drawings("film_calendar", "film_music", "film_shelf", "film_dock", "picture_")
+    link_picture(made)
+    film = Film(made)
+    os.makedirs(os.path.join(ROOT, "dist"), exist_ok=True)
+    mp4 = encode("-vf", "scale=1800:-2", "-c:v", "libx264", "-crf", "18", "-pix_fmt", "yuv420p", "-movflags", "+faststart", os.path.join(ROOT, "dist", "film.mp4"))
+    webp = encode("-vf", f"scale={W}:-1:flags=lanczos", "-c:v", "libwebp_anim", "-quality", "92", "-compression_level", "6", "-loop", "0", os.path.join(OUT, "film.webp"))
+    for i in range(round(STOP * FPS)):
+        raw = film.frame(i / FPS).tobytes()
+        for to in (mp4, webp):
+            to.stdin.write(raw)
+    for to in (mp4, webp):
+        to.stdin.close()
+        if to.wait() != 0:
+            raise SystemExit("ffmpeg failed")
+
+
+if __name__ == "__main__":
+    main()

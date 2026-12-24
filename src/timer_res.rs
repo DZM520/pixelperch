@@ -1,1 +1,40 @@
-Ly8hIFJhaXNlcyBXaW5kb3dzJyB0aW1lciByZXNvbHV0aW9uIHRvIDEgbXMgd2hpbGUgYW4gYW5pbWF0aW9uIHJ1bnMuCi8vIQovLyEgYFNldFRpbWVyYCBpcyBtaWxsaXNlY29uZC1iYXNlZCwgYnV0IHdpdGhvdXQgdGhpcyBhIHRpbWVyIGZpcmVzIG9ubHkgb24gdGhlCi8vISBzeXN0ZW0gdGljayAoYWJvdXQgZXZlcnkgMTUuNiBtcyksIHNvIGEgMTYgbXMgYW5pbWF0aW9uIHRpbWVyIGFycml2ZXMgbGF0ZQovLyEgYW5kIHVuZXZlbmx5LiBIb2xkaW5nIGEgYFNjb3BlYCBtYWtlcyBhbmltYXRpb24gZnJhbWVzIGxhbmQgb24gdGltZSBhbmQgaXMKLy8hIGRyb3BwZWQgYXMgc29vbiBhcyBub3RoaW5nIG1vdmVzLCBzbyBpZGxlIHBvd2VyIHVzZSBpcyB1bnRvdWNoZWQuCgp1c2Ugc3RkOjpzeW5jOjphdG9taWM6OntBdG9taWNVMzIsIE9yZGVyaW5nfTsKCiNbbGluayhuYW1lID0gIndpbm1tIildCnVuc2FmZSBleHRlcm4gInN5c3RlbSIgewogICAgZm4gdGltZUJlZ2luUGVyaW9kKHVQZXJpb2Q6IHUzMikgLT4gdTMyOwogICAgZm4gdGltZUVuZFBlcmlvZCh1UGVyaW9kOiB1MzIpIC0+IHUzMjsKfQoKc3RhdGljIEFDVElWRTogQXRvbWljVTMyID0gQXRvbWljVTMyOjpuZXcoMCk7CgovLy8gS2VlcHMgdGhlIDEgbXMgdGltZXIgcmVzb2x1dGlvbiB1bnRpbCBkcm9wcGVkLgpwdWIgc3RydWN0IFNjb3BlOwoKaW1wbCBTY29wZSB7CiAgICBwdWIgZm4gbmV3KCkgLT4gU2VsZiB7CiAgICAgICAgaWYgQUNUSVZFLmZldGNoX2FkZCgxLCBPcmRlcmluZzo6QWNxUmVsKSA9PSAwIHsKICAgICAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgICAgIHRpbWVCZWdpblBlcmlvZCgxKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBTY29wZQogICAgfQp9CgppbXBsIERyb3AgZm9yIFNjb3BlIHsKICAgIGZuIGRyb3AoJm11dCBzZWxmKSB7CiAgICAgICAgaWYgQUNUSVZFLmZldGNoX3N1YigxLCBPcmRlcmluZzo6QWNxUmVsKSA9PSAxIHsKICAgICAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgICAgIHRpbWVFbmRQZXJpb2QoMSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0=
+//! Raises Windows' timer resolution to 1 ms while an animation runs.
+//!
+//! `SetTimer` is millisecond-based, but without this a timer fires only on the
+//! system tick (about every 15.6 ms), so a 16 ms animation timer arrives late
+//! and unevenly. Holding a `Scope` makes animation frames land on time and is
+//! dropped as soon as nothing moves, so idle power use is untouched.
+
+use std::sync::atomic::{AtomicU32, Ordering};
+
+#[link(name = "winmm")]
+unsafe extern "system" {
+    fn timeBeginPeriod(uPeriod: u32) -> u32;
+    fn timeEndPeriod(uPeriod: u32) -> u32;
+}
+
+static ACTIVE: AtomicU32 = AtomicU32::new(0);
+
+/// Keeps the 1 ms timer resolution until dropped.
+pub struct Scope;
+
+impl Scope {
+    pub fn new() -> Self {
+        if ACTIVE.fetch_add(1, Ordering::AcqRel) == 0 {
+            unsafe {
+                timeBeginPeriod(1);
+            }
+        }
+        Scope
+    }
+}
+
+impl Drop for Scope {
+    fn drop(&mut self) {
+        if ACTIVE.fetch_sub(1, Ordering::AcqRel) == 1 {
+            unsafe {
+                timeEndPeriod(1);
+            }
+        }
+    }
+}

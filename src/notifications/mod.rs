@@ -1,1 +1,7 @@
-Ly8hIFdpbmRvd3Mgbm90aWZpY2F0aW9ucyBtaXJyb3JlZCBpbnRvIHRoZSBpc2xhbmQuCgpwdWIgbW9kIGxpc3RlbmVyOwpwdWIgbW9kIHdpbmRvd3Nfc2V0dGluZ3M7CnB1YiBtb2QgcGFuZWw7CnB1YiBtb2Qgc3RvcmU7CnB1YiBtb2Qgc3dpcGU7Cg==
+//! Windows notifications mirrored into the island.
+
+pub mod listener;
+pub mod windows_settings;
+pub mod panel;
+pub mod store;
+pub mod swipe;

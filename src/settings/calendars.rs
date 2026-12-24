@@ -1,1 +1,161 @@
-Ly8hIFNldHRpbmdzJyAiWW91ciBjYWxlbmRhcnMiOiBmb2xsb3dpbmcgYSBjYWxlbmRhciBieSBpdHMgc2VjcmV0IGxpbmssIHdpdGgKLy8hIHRoZSBzdGVwcyB0byBmaW5kIHRoYXQgbGluayBhdCBHb29nbGUgQ2FsZW5kYXIsIE91dGxvb2sgYW5kIFRvZG9pc3QuCgp1c2UgY3JhdGU6OmNhbGVuZGFyOjpmZWVkczo6e3NlbGYsIENoZWNrLCBGZWVkfTsKdXNlIGNyYXRlOjpjb25maWc6OlJnYmE7CnVzZSBjcmF0ZTo6aTE4bjo6e3RyLCB0cmZ9Owp1c2UgY3JhdGU6OmxheW91dDo6UmVjdEY7CnVzZSBzdXBlcjo6d2lkZ2V0czo6e3NlbGYsIFBvaW50ZXIsIGZhaW50fTsKdXNlIGNyYXRlOjp1aTo6cGFpbnRlcjo6e0FsaWduLCBQYWludGVyLCBUZXh0U3R5bGV9OwoKLy8vIFdoZXJlIHRoZSBsaW5rIGlzIGZvdW5kOiB0aGUgbmFtZSwgdGhlIHNldHRpbmdzIHBhZ2UsIGFuZCB0aGUgc3RlcHMuCnB1YiBzdHJ1Y3QgUHJvdmlkZXIgewogICAgcHViIG5hbWU6ICYnc3RhdGljIHN0ciwKICAgIHB1YiBwYWdlOiAmJ3N0YXRpYyBzdHIsCiAgICBwdWIgc3RlcHM6IFsmJ3N0YXRpYyBzdHI7IDNdLAp9CgpwdWIgY29uc3QgUFJPVklERVJTOiBbUHJvdmlkZXI7IDNdID0gWwogICAgUHJvdmlkZXIgewogICAgICAgIG5hbWU6ICJHb29nbGUiLAogICAgICAgIHBhZ2U6ICJodHRwczovL2NhbGVuZGFyLmdvb2dsZS5jb20vY2FsZW5kYXIvci9zZXR0aW5ncyIsCiAgICAgICAgc3RlcHM6IFsKICAgICAgICAgICAgayEoIk9wZW4gR29vZ2xlIENhbGVuZGFyJ3Mgc2V0dGluZ3Mgd2l0aCB0aGUgYnV0dG9uIGJlbG93LiIpLAogICAgICAgICAgICBrISgiT24gdGhlIGxlZnQsIHVuZGVyIFx1ezIwMUN9U2V0dGluZ3MgZm9yIG15IGNhbGVuZGFyc1x1ezIwMUR9LCBwaWNrIGEgY2FsZW5kYXIuIiksCiAgICAgICAgICAgIGshKCJDb3B5IFx1ezIwMUN9U2VjcmV0IGFkZHJlc3MgaW4gaUNhbCBmb3JtYXRcdXsyMDFEfSwgdGhlbiBwcmVzcyBQYXN0ZSBsaW5rLiIpLAogICAgICAgIF0sCiAgICB9LAogICAgUHJvdmlkZXIgewogICAgICAgIG5hbWU6ICJPdXRsb29rIiwKICAgICAgICBwYWdlOiAiaHR0cHM6Ly9vdXRsb29rLmxpdmUuY29tL2NhbGVuZGFyLzAvb3B0aW9ucy9jYWxlbmRhci9TaGFyZWRDYWxlbmRhcnMiLAogICAgICAgIHN0ZXBzOiBbCiAgICAgICAgICAgIGshKCJPcGVuIE91dGxvb2sncyBzaGFyZWQgY2FsZW5kYXIgc2V0dGluZ3Mgd2l0aCB0aGUgYnV0dG9uIGJlbG93LiIpLAogICAgICAgICAgICBrISgiVW5kZXIgXHV7MjAxQ31QdWJsaXNoIGEgY2FsZW5kYXJcdXsyMDFEfSwgcGljayBhIGNhbGVuZGFyIGFuZCBcdXsyMDFDfUNhbiB2aWV3IGFsbCBkZXRhaWxzXHV7MjAxRH0sIHRoZW4gUHVibGlzaC4iKSwKICAgICAgICAgICAgayEoIkNvcHkgdGhlIElDUyBsaW5rLCB0aGVuIHByZXNzIFBhc3RlIGxpbmsuIiksCiAgICAgICAgXSwKICAgIH0sCiAgICBQcm92aWRlciB7CiAgICAgICAgbmFtZTogIlRvZG9pc3QiLAogICAgICAgIHBhZ2U6ICJodHRwczovL2FwcC50b2RvaXN0LmNvbS9hcHAvc2V0dGluZ3MvaW50ZWdyYXRpb25zIiwKICAgICAgICBzdGVwczogWwogICAgICAgICAgICBrISgiT3BlbiBUb2RvaXN0J3MgaW50ZWdyYXRpb24gc2V0dGluZ3Mgd2l0aCB0aGUgYnV0dG9uIGJlbG93LiIpLAogICAgICAgICAgICBrISgiRmluZCBcdXsyMDFDfUNhbGVuZGFyIFN1YnNjcmlwdGlvbiBVUkxcdXsyMDFEfSAob3IgYSBwcm9qZWN0J3MgXHV7MjAxQ31Qcm9qZWN0IGNhbGVuZGFyIGZlZWRcdXsyMDFEfSkuIiksCiAgICAgICAgICAgIGshKCJDb3B5IHRoZSBsaW5rLCB0aGVuIHByZXNzIFBhc3RlIGxpbmsuIiksCiAgICAgICAgXSwKICAgIH0sCl07Cgpjb25zdCBHT09EOiBSZ2JhID0gUmdiYSgweDVFLCAweEQ2LCAweDdFLCAweEZGKTsKY29uc3QgVFJPVUJMRTogUmdiYSA9IFJnYmEoMHhGRiwgMHhDNCwgMHg0RCwgMHhGRik7CmNvbnN0IExJTkVfSDogZjMyID0gMjAuMDsKY29uc3QgRkVFRF9IOiBmMzIgPSAzMC4wOwovLy8gRnJvbSB0aGUgcm93J3MgdG9wIHRvIHRoZSBwcm92aWRlciBjaG9pY2UuCmNvbnN0IEZJUlNUOiBmMzIgPSA2Mi4wOwovLy8gVGhlIHBhcnQgYWJvdmUgdGhlIGxpc3Qgb2YgY2FsZW5kYXJzLgpjb25zdCBBQk9WRV9MSVNUOiBmMzIgPSAyNDAuMDsKCi8vLyBXaGF0IGEgcHJlc3MgZG9lcyBoZXJlLgojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBlbnVtIENhbEhpdCB7CiAgICBQcm92aWRlcih1c2l6ZSksCiAgICBPcGVuKHVzaXplKSwKICAgIFBhc3RlLAogICAgUmVtb3ZlKHVzaXplKSwKfQoKLy8vIFRoZSByb3cncyBoZWlnaHQgd2l0aCBgZmVlZHNgIGNhbGVuZGFycyBmb2xsb3dlZC4KcHViIGZuIGhlaWdodChmZWVkczogdXNpemUpIC0+IGYzMiB7CiAgICBBQk9WRV9MSVNUICsgZmVlZHMgYXMgZjMyICogRkVFRF9IICsgMTIuMAp9CgovLy8gV2hhdCB0aGUgbGFzdCBsaW5rIGFkZGVkIGNhbWUgdG8sIGFuZCBpbiB3aGF0IGNvbG91ci4KcHViIGZuIHdvcmRzKGM6ICZDaGVjaykgLT4gKFN0cmluZywgT3B0aW9uPFJnYmE+KSB7CiAgICBtYXRjaCBjIHsKICAgICAgICBDaGVjazo6SWRsZSA9PiAodHIoIk9ubHkgcmVhZDogUGl4ZWxQZXJjaCBuZXZlciBjaGFuZ2VzIHlvdXIgY2FsZW5kYXIuIikuaW50bygpLCBOb25lKSwKICAgICAgICBDaGVjazo6Q2hlY2tpbmcgPT4gKHRyKCJDaGVja2luZyB0aGUgbGlua1x1ezIwMjZ9IikuaW50bygpLCBOb25lKSwKICAgICAgICBDaGVjazo6Rm91bmQgeyBuYW1lLCBldmVudHMgfSA9PiAoaWYgKmV2ZW50cyA9PSAxIHsgdHJmKCJGb3VuZCAxIGV2ZW50IGluIHt9IFx1ezI3MTN9IiwgJltuYW1lXSkgfSBlbHNlIHsgdHJmKCJGb3VuZCB7fSBldmVudHMgaW4ge30gXHV7MjcxM30iLCAmW2V2ZW50cywgbmFtZV0pIH0sIFNvbWUoR09PRCkpLAogICAgICAgIENoZWNrOjpOb3RBTGluayA9PiAodHIoIlRoYXQgaXNuJ3QgYSBjYWxlbmRhciBsaW5rOiBjb3B5IHRoZSBsaW5rIGZpcnN0LCB0aGVuIHByZXNzIFBhc3RlIGxpbmsuIikuaW50bygpLCBTb21lKFRST1VCTEUpKSwKICAgICAgICBDaGVjazo6Tm90Q2FsZW5kYXIgPT4gKHRyKCJUaGF0IGxpbmsgZ2l2ZXMgYSB3ZWIgcGFnZSwgbm90IGEgY2FsZW5kYXI6IGNvcHkgdGhlIHNlY3JldCAoaUNhbCkgYWRkcmVzcy4iKS5pbnRvKCksIFNvbWUoVFJPVUJMRSkpLAogICAgICAgIENoZWNrOjpOb0Fuc3dlciA9PiAodHIoIlRoZSBsaW5rIGRpZG4ndCBhbnN3ZXI6IGNoZWNrIHRoZSBpbnRlcm5ldCBjb25uZWN0aW9uLCBvciBjb3B5IGl0IGFnYWluLiIpLmludG8oKSwgU29tZShUUk9VQkxFKSksCiAgICAgICAgQ2hlY2s6OkFscmVhZHkgPT4gKHRyKCJUaGF0IGNhbGVuZGFyIGlzIGhlcmUgYWxyZWFkeS4iKS5pbnRvKCksIE5vbmUpLAogICAgICAgIENoZWNrOjpUb29NYW55ID0+ICh0cigiVXAgdG8gOCBjYWxlbmRhcnMgY2FuIGJlIGZvbGxvd2VkLiIpLmludG8oKSwgU29tZShUUk9VQkxFKSksCiAgICB9Cn0KCi8vLyBIb3cgYSBmb2xsb3dlZCBjYWxlbmRhciBpcyBkb2luZy4KZm4gc3RhdGVfb2YoZjogJkZlZWQpIC0+IFN0cmluZyB7CiAgICBtYXRjaCBmLmNvdW50IHsKICAgICAgICBTb21lKDEpID0+IHRyKCIxIGV2ZW50IikuaW50bygpLAogICAgICAgIFNvbWUobikgPT4gdHJmKCJ7fSBldmVudHMiLCAmWyZuXSksCiAgICAgICAgTm9uZSA9PiB0cigiTm90IHJlYWQgeWV0IikuaW50bygpLAogICAgfQp9CgovLy8gRHJhd3MgdGhlIHBhcnQgYmVsb3cgdGhlIHJvdydzIGxhYmVsOyBgY2hvc2VuYCBpcyB0aGUgcHJvdmlkZXIgc2hvd24uCnB1YiBmbiBkcmF3KHA6ICZtdXQgUGFpbnRlciwgcHRyOiAmUG9pbnRlciwgcjogUmVjdEYsIGNob3NlbjogdXNpemUsIGhpdHM6ICZtdXQgVmVjPChSZWN0RiwgQ2FsSGl0KT4pIHsKICAgIGxldCB4MCA9IHIueCArIHdpZGdldHM6OklOU0VUOwogICAgbGV0IHkgPSByLnkgKyBGSVJTVDsKICAgIGxldCBuYW1lcyA9IFBST1ZJREVSUy5tYXAofHByfCBwci5uYW1lKTsKICAgIGxldCBzZWdzID0gd2lkZ2V0czo6c2VnbWVudHMocCwgcHRyLCB4MCwgeSArIDE0LjAsICZuYW1lcywgU29tZShjaG9zZW4pKTsKICAgIGhpdHMuZXh0ZW5kKHNlZ3MuaW50b19pdGVyKCkuZW51bWVyYXRlKCkubWFwKHwoaSwgcyl8IChzLCBDYWxIaXQ6OlByb3ZpZGVyKGkpKSkpOwogICAgbGV0IHByID0gJlBST1ZJREVSU1tjaG9zZW4ubWluKFBST1ZJREVSUy5sZW4oKSAtIDEpXTsKICAgIGxldCBzdGVwID0gVGV4dFN0eWxlIHsgc2l6ZTogMTIuMCwgY29sb3I6IGZhaW50KDB4RDgpLCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICBmb3IgKGssIHMpIGluIHByLnN0ZXBzLml0ZXIoKS5lbnVtZXJhdGUoKSB7CiAgICAgICAgcC50ZXh0KCZmb3JtYXQhKCJ7fS4gIHt9IiwgayArIDEsIHRyKHMpKSwgUmVjdEYgeyB4OiB4MCwgeTogeSArIDQwLjAgKyBrIGFzIGYzMiAqIExJTkVfSCwgdzogci53IC0gMzYuMCwgaDogTElORV9IIH0sICZzdGVwKTsKICAgIH0KICAgIGxldCBieSA9IHkgKyA0MC4wICsgMy4wICogTElORV9IICsgOC4wOwogICAgbGV0IG9wZW4gPSB3aWRnZXRzOjpidXR0b24ocCwgcHRyLCB4MCwgYnksICZ0cmYoIk9wZW4ge30iLCAmWyZwci5uYW1lXSkpOwogICAgaGl0cy5wdXNoKChvcGVuLCBDYWxIaXQ6Ok9wZW4oY2hvc2VuKSkpOwogICAgbGV0IHBhc3RlID0gd2lkZ2V0czo6YnV0dG9uKHAsIHB0ciwgb3Blbi54ICsgb3Blbi53ICsgMTAuMCwgYnksIHRyKCJQYXN0ZSBsaW5rIikpOwogICAgaGl0cy5wdXNoKChwYXN0ZSwgQ2FsSGl0OjpQYXN0ZSkpOwogICAgbGV0IChzYWlkLCBjb2xvdXIpID0gd29yZHMoJmZlZWRzOjpjaGVjaygpKTsKICAgIGxldCBzdCA9IFRleHRTdHlsZSB7IHNpemU6IDEyLjAsIHdlaWdodDogaWYgY29sb3VyLmlzX3NvbWUoKSB7IDYwMCB9IGVsc2UgeyA0MDAgfSwgY29sb3I6IGNvbG91ci51bndyYXBfb3IoZmFpbnQoMHg4OCkpLCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICBwLnRleHQoJnNhaWQsIFJlY3RGIHsgeDogeDAsIHk6IGJ5ICsgNDAuMCwgdzogci53IC0gMzYuMCwgaDogTElORV9IIH0sICZzdCk7CiAgICBsZXQgbXV0IGZ5ID0gci55ICsgQUJPVkVfTElTVDsKICAgIGZvciAoaSwgZikgaW4gZmVlZHM6OmZlZWRzKCkuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICBsZXQgbGluZSA9IFJlY3RGIHsgeDogeDAsIHk6IGZ5LCB3OiByLncgLSAzNi4wLCBoOiBGRUVEX0ggfTsKICAgICAgICBwLmNpcmNsZShsaW5lLnggKyA1LjAsIGxpbmUueSArIEZFRURfSCAvIDIuMCwgNC4wLCBmLmNvbG91cik7CiAgICAgICAgbGV0IG5hbWUgPSBUZXh0U3R5bGUgeyBzaXplOiAxMi41LCB3ZWlnaHQ6IDYwMCwgY29sb3I6IGZhaW50KDB4RkYpLCBlbGxpcHNpczogdHJ1ZSwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgICAgIHAudGV4dCgmZi5uYW1lLCBSZWN0RiB7IHg6IGxpbmUueCArIDE4LjAsIHc6IGxpbmUudyAqIDAuNSwgLi5saW5lIH0sICZuYW1lKTsKICAgICAgICBsZXQgc29mdCA9IFRleHRTdHlsZSB7IHNpemU6IDEyLjAsIGNvbG9yOiBmYWludCgweDg4KSwgYWxpZ246IEFsaWduOjpSaWdodCwgLi5UZXh0U3R5bGU6OmRlZmF1bHQoKSB9OwogICAgICAgIHAudGV4dCgmc3RhdGVfb2YoZiksIFJlY3RGIHsgeDogbGluZS54ICsgbGluZS53ICogMC41LCB3OiBsaW5lLncgKiAwLjUgLSAzNi4wLCAuLmxpbmUgfSwgJnNvZnQpOwogICAgICAgIGxldCB4ID0gUmVjdEYgeyB4OiBsaW5lLnggKyBsaW5lLncgLSAyOC4wLCB3OiAyOC4wLCAuLmxpbmUgfTsKICAgICAgICB3aWRnZXRzOjpjcm9zcyhwLCBwdHIsIHgsIDEwLjApOwogICAgICAgIGhpdHMucHVzaCgoeCwgQ2FsSGl0OjpSZW1vdmUoaSkpKTsKICAgICAgICBmeSArPSBGRUVEX0g7CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgICNbaWdub3JlID0gInBpY3R1cmVzIHRvIGxvb2sgYXQiXQogICAgZm4gbG9va19jYWxlbmRhcnMoKSB7CiAgICAgICAgbGV0IGV2ID0gfHN0YXJ0OiBpNjR8IGNyYXRlOjpjYWxlbmRhcjo6aWNzOjpFdmVudCB7IHRpdGxlOiBTdHJpbmc6Om5ldygpLCBzdGFydCwgZW5kOiBzdGFydCwgYWxsX2RheTogZmFsc2UgfTsKICAgICAgICBmZWVkczo6cHJldGVuZCgmWyJXb3JrIiwgIlRvZG9pc3QiXSwgdmVjIVsoMCwgZXYoMCkpLCAoMCwgZXYoMSkpLCAoMSwgZXYoMikpXSk7CiAgICAgICAgY3JhdGU6OnVpOjpwYWludGVyOjpzaG90Ojp0YWtlKCJzZXR0aW5ncy1jYWxlbmRhcnMiLCA2NDAsIGhlaWdodCgyKSBhcyB1MzIsIHxwfCB7CiAgICAgICAgICAgIGxldCBtdXQgaGl0cyA9IFZlYzo6bmV3KCk7CiAgICAgICAgICAgIGRyYXcocCwgJlBvaW50ZXI6OmRlZmF1bHQoKSwgUmVjdEYgeyB4OiAwLjAsIHk6IDAuMCwgdzogNjQwLjAsIGg6IGhlaWdodCgyKSB9LCAwLCAmbXV0IGhpdHMpOwogICAgICAgIH0pOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGVhY2hfcHJvdmlkZXJfb3BlbnNfaXRzX293bl9zZXR0aW5nc19vdmVyX2h0dHBzKCkgewogICAgICAgIGZvciBwIGluICZQUk9WSURFUlMgewogICAgICAgICAgICBhc3NlcnQhKHAucGFnZS5zdGFydHNfd2l0aCgiaHR0cHM6Ly8iKSwgInt9IiwgcC5uYW1lKTsKICAgICAgICAgICAgYXNzZXJ0IShwLnN0ZXBzLml0ZXIoKS5hbGwofHN8ICFzLmlzX2VtcHR5KCkpKTsKICAgICAgICB9CiAgICAgICAgYXNzZXJ0IShQUk9WSURFUlNbMl0uc3RlcHNbMV0uY29udGFpbnMoIkNhbGVuZGFyIFN1YnNjcmlwdGlvbiBVUkwiKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gd2hhdF9hX2xpbmtfY2FtZV90b19pc19zYWlkX3BsYWlubHkoKSB7CiAgICAgICAgYXNzZXJ0X2VxISh3b3JkcygmQ2hlY2s6OkZvdW5kIHsgbmFtZTogIldvcmsiLmludG8oKSwgZXZlbnRzOiAxMiB9KSwgKCJGb3VuZCAxMiBldmVudHMgaW4gV29yayBcdXsyNzEzfSIudG9fc3RyaW5nKCksIFNvbWUoR09PRCkpKTsKICAgICAgICBhc3NlcnQhKHdvcmRzKCZDaGVjazo6Rm91bmQgeyBuYW1lOiAiVyIuaW50bygpLCBldmVudHM6IDEgfSkuMC5jb250YWlucygiMSBldmVudCBpbiIpKTsKICAgICAgICBhc3NlcnRfZXEhKHdvcmRzKCZDaGVjazo6Tm90Q2FsZW5kYXIpLjEsIFNvbWUoVFJPVUJMRSkpOwogICAgICAgIGFzc2VydF9lcSEod29yZHMoJkNoZWNrOjpJZGxlKS4xLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGhlaWdodCgwKSArIDIuMCAqIEZFRURfSCwgaGVpZ2h0KDIpKTsKICAgIH0KfQo=
+//! Settings' "Your calendars": following a calendar by its secret link, with
+//! the steps to find that link at Google Calendar, Outlook and Todoist.
+
+use crate::calendar::feeds::{self, Check, Feed};
+use crate::config::Rgba;
+use crate::i18n::{tr, trf};
+use crate::layout::RectF;
+use super::widgets::{self, Pointer, faint};
+use crate::ui::painter::{Align, Painter, TextStyle};
+
+/// Where the link is found: the name, the settings page, and the steps.
+pub struct Provider {
+    pub name: &'static str,
+    pub page: &'static str,
+    pub steps: [&'static str; 3],
+}
+
+pub const PROVIDERS: [Provider; 3] = [
+    Provider {
+        name: "Google",
+        page: "https://calendar.google.com/calendar/r/settings",
+        steps: [
+            k!("Open Google Calendar's settings with the button below."),
+            k!("On the left, under \u{201C}Settings for my calendars\u{201D}, pick a calendar."),
+            k!("Copy \u{201C}Secret address in iCal format\u{201D}, then press Paste link."),
+        ],
+    },
+    Provider {
+        name: "Outlook",
+        page: "https://outlook.live.com/calendar/0/options/calendar/SharedCalendars",
+        steps: [
+            k!("Open Outlook's shared calendar settings with the button below."),
+            k!("Under \u{201C}Publish a calendar\u{201D}, pick a calendar and \u{201C}Can view all details\u{201D}, then Publish."),
+            k!("Copy the ICS link, then press Paste link."),
+        ],
+    },
+    Provider {
+        name: "Todoist",
+        page: "https://app.todoist.com/app/settings/integrations",
+        steps: [
+            k!("Open Todoist's integration settings with the button below."),
+            k!("Find \u{201C}Calendar Subscription URL\u{201D} (or a project's \u{201C}Project calendar feed\u{201D})."),
+            k!("Copy the link, then press Paste link."),
+        ],
+    },
+];
+
+const GOOD: Rgba = Rgba(0x5E, 0xD6, 0x7E, 0xFF);
+const TROUBLE: Rgba = Rgba(0xFF, 0xC4, 0x4D, 0xFF);
+const LINE_H: f32 = 20.0;
+const FEED_H: f32 = 30.0;
+/// From the row's top to the provider choice.
+const FIRST: f32 = 62.0;
+/// The part above the list of calendars.
+const ABOVE_LIST: f32 = 240.0;
+
+/// What a press does here.
+#[derive(Clone, Copy, Debug, PartialEq)]
+pub enum CalHit {
+    Provider(usize),
+    Open(usize),
+    Paste,
+    Remove(usize),
+}
+
+/// The row's height with `feeds` calendars followed.
+pub fn height(feeds: usize) -> f32 {
+    ABOVE_LIST + feeds as f32 * FEED_H + 12.0
+}
+
+/// What the last link added came to, and in what colour.
+pub fn words(c: &Check) -> (String, Option<Rgba>) {
+    match c {
+        Check::Idle => (tr("Only read: PixelPerch never changes your calendar.").into(), None),
+        Check::Checking => (tr("Checking the link\u{2026}").into(), None),
+        Check::Found { name, events } => (if *events == 1 { trf("Found 1 event in {} \u{2713}", &[name]) } else { trf("Found {} events in {} \u{2713}", &[events, name]) }, Some(GOOD)),
+        Check::NotALink => (tr("That isn't a calendar link: copy the link first, then press Paste link.").into(), Some(TROUBLE)),
+        Check::NotCalendar => (tr("That link gives a web page, not a calendar: copy the secret (iCal) address.").into(), Some(TROUBLE)),
+        Check::NoAnswer => (tr("The link didn't answer: check the internet connection, or copy it again.").into(), Some(TROUBLE)),
+        Check::Already => (tr("That calendar is here already.").into(), None),
+        Check::TooMany => (tr("Up to 8 calendars can be followed.").into(), Some(TROUBLE)),
+    }
+}
+
+/// How a followed calendar is doing.
+fn state_of(f: &Feed) -> String {
+    match f.count {
+        Some(1) => tr("1 event").into(),
+        Some(n) => trf("{} events", &[&n]),
+        None => tr("Not read yet").into(),
+    }
+}
+
+/// Draws the part below the row's label; `chosen` is the provider shown.
+pub fn draw(p: &mut Painter, ptr: &Pointer, r: RectF, chosen: usize, hits: &mut Vec<(RectF, CalHit)>) {
+    let x0 = r.x + widgets::INSET;
+    let y = r.y + FIRST;
+    let names = PROVIDERS.map(|pr| pr.name);
+    let segs = widgets::segments(p, ptr, x0, y + 14.0, &names, Some(chosen));
+    hits.extend(segs.into_iter().enumerate().map(|(i, s)| (s, CalHit::Provider(i))));
+    let pr = &PROVIDERS[chosen.min(PROVIDERS.len() - 1)];
+    let step = TextStyle { size: 12.0, color: faint(0xD8), ..TextStyle::default() };
+    for (k, s) in pr.steps.iter().enumerate() {
+        p.text(&format!("{}.  {}", k + 1, tr(s)), RectF { x: x0, y: y + 40.0 + k as f32 * LINE_H, w: r.w - 36.0, h: LINE_H }, &step);
+    }
+    let by = y + 40.0 + 3.0 * LINE_H + 8.0;
+    let open = widgets::button(p, ptr, x0, by, &trf("Open {}", &[&pr.name]));
+    hits.push((open, CalHit::Open(chosen)));
+    let paste = widgets::button(p, ptr, open.x + open.w + 10.0, by, tr("Paste link"));
+    hits.push((paste, CalHit::Paste));
+    let (said, colour) = words(&feeds::check());
+    let st = TextStyle { size: 12.0, weight: if colour.is_some() { 600 } else { 400 }, color: colour.unwrap_or(faint(0x88)), ..TextStyle::default() };
+    p.text(&said, RectF { x: x0, y: by + 40.0, w: r.w - 36.0, h: LINE_H }, &st);
+    let mut fy = r.y + ABOVE_LIST;
+    for (i, f) in feeds::feeds().iter().enumerate() {
+        let line = RectF { x: x0, y: fy, w: r.w - 36.0, h: FEED_H };
+        p.circle(line.x + 5.0, line.y + FEED_H / 2.0, 4.0, f.colour);
+        let name = TextStyle { size: 12.5, weight: 600, color: faint(0xFF), ellipsis: true, ..TextStyle::default() };
+        p.text(&f.name, RectF { x: line.x + 18.0, w: line.w * 0.5, ..line }, &name);
+        let soft = TextStyle { size: 12.0, color: faint(0x88), align: Align::Right, ..TextStyle::default() };
+        p.text(&state_of(f), RectF { x: line.x + line.w * 0.5, w: line.w * 0.5 - 36.0, ..line }, &soft);
+        let x = RectF { x: line.x + line.w - 28.0, w: 28.0, ..line };
+        widgets::cross(p, ptr, x, 10.0);
+        hits.push((x, CalHit::Remove(i)));
+        fy += FEED_H;
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    #[ignore = "pictures to look at"]
+    fn look_calendars() {
+        let ev = |start: i64| crate::calendar::ics::Event { title: String::new(), start, end: start, all_day: false };
+        feeds::pretend(&["Work", "Todoist"], vec![(0, ev(0)), (0, ev(1)), (1, ev(2))]);
+        crate::ui::painter::shot::take("settings-calendars", 640, height(2) as u32, |p| {
+            let mut hits = Vec::new();
+            draw(p, &Pointer::default(), RectF { x: 0.0, y: 0.0, w: 640.0, h: height(2) }, 0, &mut hits);
+        });
+    }
+
+    #[test]
+    fn each_provider_opens_its_own_settings_over_https() {
+        for p in &PROVIDERS {
+            assert!(p.page.starts_with("https://"), "{}", p.name);
+            assert!(p.steps.iter().all(|s| !s.is_empty()));
+        }
+        assert!(PROVIDERS[2].steps[1].contains("Calendar Subscription URL"));
+    }
+
+    #[test]
+    fn what_a_link_came_to_is_said_plainly() {
+        assert_eq!(words(&Check::Found { name: "Work".into(), events: 12 }), ("Found 12 events in Work \u{2713}".to_string(), Some(GOOD)));
+        assert!(words(&Check::Found { name: "W".into(), events: 1 }).0.contains("1 event in"));
+        assert_eq!(words(&Check::NotCalendar).1, Some(TROUBLE));
+        assert_eq!(words(&Check::Idle).1, None);
+        assert_eq!(height(0) + 2.0 * FEED_H, height(2));
+    }
+}

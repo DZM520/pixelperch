@@ -1,1 +1,166 @@
-Ly8hIE5pZ2h0IGxpZ2h0LiBXaW5kb3dzIGtlZXBzIGl0cyBvbi9vZmYgc3RhdGUgaW4gYSBDbG91ZFN0b3JlIHJlZ2lzdHJ5Ci8vISBibG9iIGFuZCBhcHBsaWVzIGEgY2hhbmdlIHdoZW4gYSBuZXdlciBibG9iIGlzIHdyaXR0ZW4uIFRoZSBmb3JtYXQgaXMKLy8hIHVuZG9jdW1lbnRlZCwgc28gYW55dGhpbmcgdGhhdCBkb2Vzbid0IG1hdGNoIGl0IGlzIGxlZnQgYWxvbmUuCgp1c2Ugc3RkOjp0aW1lOjp7RHVyYXRpb24sIFN5c3RlbVRpbWUsIFVOSVhfRVBPQ0h9OwoKY29uc3QgS0VZOiB3aW5kb3dzOjpjb3JlOjpQQ1dTVFIgPSB3aW5kb3dzOjpjb3JlOjp3ISgKICAgIHIiU29mdHdhcmVcTWljcm9zb2Z0XFdpbmRvd3NcQ3VycmVudFZlcnNpb25cQ2xvdWRTdG9yZVxTdG9yZVxEZWZhdWx0QWNjb3VudFxDdXJyZW50XGRlZmF1bHQkd2luZG93cy5kYXRhLmJsdWVsaWdodHJlZHVjdGlvbi5ibHVlbGlnaHRyZWR1Y3Rpb25zdGF0ZVx3aW5kb3dzLmRhdGEuYmx1ZWxpZ2h0cmVkdWN0aW9uLmJsdWVsaWdodHJlZHVjdGlvbnN0YXRlIgopOwoKLy8vIFRoZSB2YWx1ZSBXaW5kb3dzIHdyaXRlcyBiZWZvcmUgbmlnaHQgbGlnaHQgd2FzIGV2ZXIgdHVybmVkIG9uLgpjb25zdCBORVZFUl9VU0VEX0xFTjogdXNpemUgPSAxMzsKY29uc3QgU1RBVEVfQVQ6IHVzaXplID0gMTg7CmNvbnN0IE9OOiB1OCA9IDB4MTU7CmNvbnN0IE9GRjogdTggPSAweDEzOwoKLy8vIFVuc2lnbmVkIExFQjEyOCwgYXMgdGhlIGJsb2Igc3RvcmVzIGl0cyB0aW1lc3RhbXBzLgpwdWIgZm4gbGViMTI4KG11dCB2OiB1NjQpIC0+IFZlYzx1OD4gewogICAgbGV0IG11dCBvdXQgPSBWZWM6Om5ldygpOwogICAgbG9vcCB7CiAgICAgICAgbGV0IGIgPSAodiAmIDB4N0YpIGFzIHU4OwogICAgICAgIHYgPj49IDc7CiAgICAgICAgaWYgdiA9PSAwIHsKICAgICAgICAgICAgb3V0LnB1c2goYik7CiAgICAgICAgICAgIHJldHVybiBvdXQ7CiAgICAgICAgfQogICAgICAgIG91dC5wdXNoKGIgfCAweDgwKTsKICAgIH0KfQoKY29uc3QgSEVBRDogW3U4OyAxMF0gPSBbMHg0MywgMHg0MiwgMHgwMSwgMHgwMCwgMHgwQSwgMHgwMiwgMHgwMSwgMHgwMCwgMHgyQSwgMHgwNl07CmNvbnN0IE1JRDogW3U4OyAzXSA9IFsweDJBLCAweDJCLCAweDBFXTsKCi8vLyBXaGV0aGVyIHRoZSBibG9iIHNheXMgbmlnaHQgbGlnaHQgaXMgb247IE5vbmUgZm9yIGEgZm9ybWF0IHdlIGRvbid0IGtub3cuCnB1YiBmbiBpc19vbihkYXRhOiAmW3U4XSkgLT4gT3B0aW9uPGJvb2w+IHsKICAgIGlmIGRhdGEubGVuKCkgPT0gTkVWRVJfVVNFRF9MRU4gJiYgZGF0YVsuLjldID09IEhFQURbLi45XSB7CiAgICAgICAgcmV0dXJuIFNvbWUoZmFsc2UpOwogICAgfQogICAgaWYgZGF0YS5sZW4oKSA8PSBTVEFURV9BVCB8fCBkYXRhWy4uMTBdICE9IEhFQUQgfHwgZGF0YVsxNS4uMThdICE9IE1JRCB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBtYXRjaCBkYXRhW1NUQVRFX0FUXSB7CiAgICAgICAgT04gPT4gU29tZSh0cnVlKSwKICAgICAgICBPRkYgPT4gU29tZShmYWxzZSksCiAgICAgICAgXyA9PiBOb25lLAogICAgfQp9CgovLy8gQSBzdGF0ZSBibG9iIHNheWluZyBgb25gLCBzdGFtcGVkIGB1bml4X3NlY3NgIChhbmQgYGZpbGV0aW1lYCBpbnNpZGUpLgpwdWIgZm4gYmxvYihvbjogYm9vbCwgdW5peF9zZWNzOiB1NjQsIGZpbGV0aW1lOiB1NjQpIC0+IFZlYzx1OD4gewogICAgbGV0IG11dCBiID0gSEVBRC50b192ZWMoKTsKICAgIGIuZXh0ZW5kKGxlYjEyOCh1bml4X3NlY3MpKTsKICAgIGIuZXh0ZW5kKE1JRCk7CiAgICBiLnB1c2goaWYgb24geyBPTiB9IGVsc2UgeyBPRkYgfSk7CiAgICBiLmV4dGVuZChbMHg0MywgMHg0MiwgMHgwMSwgMHgwMF0pOwogICAgaWYgb24gewogICAgICAgIGIuZXh0ZW5kKFsweDEwLCAweDAwXSk7CiAgICB9CiAgICBiLmV4dGVuZChbMHhEMCwgMHgwQSwgMHgwMiwgMHhDNiwgMHgxNF0pOwogICAgYi5leHRlbmQobGViMTI4KGZpbGV0aW1lKSk7CiAgICBiLmV4dGVuZChbMHgwMCwgMHgwMCwgMHgwMCwgMHgwMF0pOwogICAgYgp9CgovLy8gVGhlIHNlY29uZCBhIHN0YXRlIGJsb2Igd2FzIHdyaXR0ZW4gaW4uCmZuIHN0YW1wKGRhdGE6ICZbdThdKSAtPiBPcHRpb248dTY0PiB7CiAgICBsZXQgYnl0ZXMgPSBkYXRhLmdldChIRUFELmxlbigpLi5IRUFELmxlbigpICsgNSk/OwogICAgU29tZShieXRlcy5pdGVyKCkuZW51bWVyYXRlKCkuZm9sZCgwLCB8diwgKGksIGIpfCB2IHwgdTY0Ojpmcm9tKGIgJiAweDdGKSA8PCAoNyAqIGkpKSkKfQoKLy8vIEhvdyBsb25nIHRvIHdhaXQgc28gdGhhdCBhIGNoYW5nZSBtYWRlIGBub3dgIGlzIGluIGEgbGF0ZXIgc2Vjb25kIHRoYW4gdGhlCi8vLyBgbGFzdGAgb25lOiBXaW5kb3dzIHRha2VzIG9ubHkgbmV3ZXIgb25lcywgYW5kIGNvdW50cyBpbiBzZWNvbmRzLiBBIGBsYXN0YAovLy8gZnJvbSB0aGUgZnV0dXJlICh0aGUgY2xvY2sgd2FzIHNldCBiYWNrKSBpc24ndCB3YWl0ZWQgZm9yLgpmbiBwYXVzZShub3c6IER1cmF0aW9uLCBsYXN0OiB1NjQpIC0+IER1cmF0aW9uIHsKICAgIGlmIG5vdy5hc19zZWNzKCkgPT0gbGFzdCB7IER1cmF0aW9uOjpmcm9tX3NlY3MobGFzdCArIDEpIC0gbm93IH0gZWxzZSB7IER1cmF0aW9uOjpaRVJPIH0KfQoKLy8vIFRoZSBjdXJyZW50IHN0YXRlOyBOb25lIHdoZW4gdGhlIHZhbHVlIGlzIG1pc3Npbmcgb3IgdW5mYW1pbGlhci4KcHViIGZuIHJlYWQoKSAtPiBPcHRpb248Ym9vbD4gewogICAgaXNfb24oJnN0b3JlZCgpPykKfQoKZm4gc3RvcmVkKCkgLT4gT3B0aW9uPFZlYzx1OD4+IHsKICAgIHVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpSZWdpc3RyeTo6e0hLRVlfQ1VSUkVOVF9VU0VSLCBSUkZfUlRfUkVHX0JJTkFSWSwgUmVnR2V0VmFsdWVXfTsKICAgIGxldCBtdXQgYnVmID0gdmVjIVswdTg7IDI1Nl07CiAgICBsZXQgbXV0IGxlbiA9IGJ1Zi5sZW4oKSBhcyB1MzI7CiAgICBsZXQgciA9IHVuc2FmZSB7CiAgICAgICAgUmVnR2V0VmFsdWVXKEhLRVlfQ1VSUkVOVF9VU0VSLCBLRVksIHdpbmRvd3M6OmNvcmU6OnchKCJEYXRhIiksIFJSRl9SVF9SRUdfQklOQVJZLCBOb25lLCBTb21lKGJ1Zi5hc19tdXRfcHRyKCkuY2FzdCgpKSwgU29tZSgmbXV0IGxlbikpCiAgICB9OwogICAgaWYgci5pc19lcnIoKSB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBidWYudHJ1bmNhdGUobGVuIGFzIHVzaXplKTsKICAgIFNvbWUoYnVmKQp9CgovLy8gVHVybnMgbmlnaHQgbGlnaHQgb24gb3Igb2ZmLiBSZWZ1c2VzIHdoZW4gdGhlIHN0b3JlZCB2YWx1ZSBpc24ndCBvbmUKLy8vIHRoaXMgY29kZSB1bmRlcnN0YW5kcywgc28gYW4gdW5rbm93biBmb3JtYXQgaXMgbmV2ZXIgb3ZlcndyaXR0ZW4uCnB1YiBmbiBzZXQob246IGJvb2wpIC0+IFJlc3VsdDwoKSwgU3RyaW5nPiB7CiAgICBsZXQgU29tZShvbGQpID0gc3RvcmVkKCkuZmlsdGVyKHxifCBpc19vbihiKS5pc19zb21lKCkpIGVsc2UgewogICAgICAgIHJldHVybiBFcnIoayEoIk5pZ2h0IGxpZ2h0IGNhbid0IGJlIGNoYW5nZWQgb24gdGhpcyBXaW5kb3dzIGJ1aWxkIikuaW50bygpKTsKICAgIH07CiAgICBsZXQgdW5peCA9IHx8IFN5c3RlbVRpbWU6Om5vdygpLmR1cmF0aW9uX3NpbmNlKFVOSVhfRVBPQ0gpLm1hcF9lcnIofGV8IGUudG9fc3RyaW5nKCkpOwogICAgaWYgbGV0IFNvbWUobGFzdCkgPSBzdGFtcCgmb2xkKSB7CiAgICAgICAgc3RkOjp0aHJlYWQ6OnNsZWVwKHBhdXNlKHVuaXgoKT8sIGxhc3QpKTsKICAgIH0KICAgIGxldCB1bml4ID0gdW5peCgpPzsKICAgIC8vIEZJTEVUSU1FOiAxMDAgbnMgdGlja3Mgc2luY2UgMTYwMS4KICAgIGxldCBmaWxldGltZSA9IHVuaXguYXNfbmFub3MoKSBhcyB1NjQgLyAxMDAgKyAxMTZfNDQ0XzczNl8wMDBfMDAwXzAwMDsKICAgIGxldCBkYXRhID0gYmxvYihvbiwgdW5peC5hc19zZWNzKCksIGZpbGV0aW1lKTsKICAgIHN1cGVyOjpyZWdpc3RyeTo6d3JpdGVfYnl0ZXMoS0VZLCB3aW5kb3dzOjpjb3JlOjp3ISgiRGF0YSIpLCAmZGF0YSk/OwogICAgLy8gV2luZG93cycgb3duIENsb3VkU3RvcmUgc2VuZHMgdGhpcyAic3RvcmUgY2hhbmdlZCIgcGluZyB3aGVuIGl0IHNhdmVzOwogICAgLy8gd2l0aG91dCBpdCBXaW5kb3dzIG5vdGljZXMgYSBkaXJlY3Qgd3JpdGUgb25seSBsYXRlci4KICAgIHN1cGVyOjpzeXN0ZW06OnB1Ymxpc2hfd25mKENMT1VEU1RPUkVfQ0hBTkdFRCwgJltdKQp9CgovLy8gVGhlIGVtcHR5IG5vdGlmaWNhdGlvbiBXaW5kb3dzLkNsb3VkU3RvcmUuZGxsIHB1Ymxpc2hlcyBhZnRlciBhIHNhdmUuCmNvbnN0IENMT1VEU1RPUkVfQ0hBTkdFRDogdTY0ID0gMHgxMjgyXzBEM0FfQTNCQ18wODc1OwoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gdGltZXN0YW1wc19hcmVfdW5zaWduZWRfbGViMTI4KCkgewogICAgICAgIGFzc2VydF9lcSEobGViMTI4KDFfNzUyXzgzMF80NzcpLCBbMHg4RCwgMHhBNCwgMHhFOCwgMHhDMywgMHgwNl0pOwogICAgICAgIGFzc2VydF9lcSEobGViMTI4KDUpLCBbMHgwNV0pOwogICAgICAgIGFzc2VydF9lcSEobGViMTI4KDMwMCksIFsweEFDLCAweDAyXSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdHdvX2NoYW5nZXNfYXJlX25ldmVyX2luX3RoZV9zYW1lX3NlY29uZCgpIHsKICAgICAgICBsZXQgdHMgPSAxXzc1Ml84MzBfNDc3OwogICAgICAgIGFzc2VydF9lcSEoc3RhbXAoJmJsb2IodHJ1ZSwgdHMsIDEpKSwgU29tZSh0cykpOwogICAgICAgIGFzc2VydF9lcSEoc3RhbXAoJlsxLCAyLCAzXSksIE5vbmUpOwogICAgICAgIGxldCBhdCA9IHxtc3wgRHVyYXRpb246OmZyb21fc2Vjcyh0cykgKyBEdXJhdGlvbjo6ZnJvbV9taWxsaXMobXMpOwogICAgICAgIGFzc2VydF9lcSEocGF1c2UoYXQoMzAwKSwgdHMpLCBEdXJhdGlvbjo6ZnJvbV9taWxsaXMoNzAwKSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYXVzZShhdCgxMDAwKSwgdHMpLCBEdXJhdGlvbjo6WkVSTyk7CiAgICAgICAgYXNzZXJ0X2VxIShwYXVzZShhdCgwKSwgdHMgKyA2MCksIER1cmF0aW9uOjpaRVJPKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfbmV2ZXJfdXNlZF92YWx1ZV9yZWFkc19hc19vZmYoKSB7CiAgICAgICAgbGV0IG5ldmVyID0gWzB4NDMsIDB4NDIsIDB4MDEsIDB4MDAsIDB4MEEsIDB4MDIsIDB4MDEsIDB4MDAsIDB4MkEsIDB4MkEsIDB4MDAsIDB4MDAsIDB4MDBdOwogICAgICAgIGFzc2VydF9lcSEoaXNfb24oJm5ldmVyKSwgU29tZShmYWxzZSkpOwogICAgICAgIGFzc2VydF9lcSEoaXNfb24oJlsxLCAyLCAzXSksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG9uX2RpZmZlcnNfZnJvbV9vZmZfYnlfdGhlX3N0YXRlX2J5dGVfYW5kX3R3b19pbnNlcnRlZF9ieXRlcygpIHsKICAgICAgICBsZXQgKHRzLCBmdCkgPSAoMV83NTJfODMwXzQ3NywgMTMzXzk2MF8wMDBfMDAwXzAwMF8wMDApOwogICAgICAgIGxldCBvbiA9IGJsb2IodHJ1ZSwgdHMsIGZ0KTsKICAgICAgICBsZXQgb2ZmID0gYmxvYihmYWxzZSwgdHMsIGZ0KTsKICAgICAgICBhc3NlcnRfZXEhKGlzX29uKCZvbiksIFNvbWUodHJ1ZSkpOwogICAgICAgIGFzc2VydF9lcSEoaXNfb24oJm9mZiksIFNvbWUoZmFsc2UpKTsKICAgICAgICBhc3NlcnRfZXEhKCZvZmZbLi4xMF0sIFsweDQzLCAweDQyLCAweDAxLCAweDAwLCAweDBBLCAweDAyLCAweDAxLCAweDAwLCAweDJBLCAweDA2XSk7CiAgICAgICAgYXNzZXJ0X2VxISgmb2ZmWzEwLi4xNV0sIGxlYjEyOCh0cykuYXNfc2xpY2UoKSk7CiAgICAgICAgYXNzZXJ0X2VxISgmb2ZmWzE1Li4yM10sIFsweDJBLCAweDJCLCAweDBFLCBPRkYsIDB4NDMsIDB4NDIsIDB4MDEsIDB4MDBdKTsKICAgICAgICBhc3NlcnRfZXEhKChvbltTVEFURV9BVF0sICZvblsyMy4uMjVdKSwgKE9OLCAmWzB4MTAsIDB4MDBdWy4uXSkpOwogICAgICAgIGxldCBtdXQgc3RyaXBwZWQgPSBvbi5jbG9uZSgpOwogICAgICAgIHN0cmlwcGVkLmRyYWluKDIzLi4yNSk7CiAgICAgICAgc3RyaXBwZWRbU1RBVEVfQVRdID0gT0ZGOwogICAgICAgIGFzc2VydF9lcSEoc3RyaXBwZWQsIG9mZik7CiAgICAgICAgYXNzZXJ0IShvZmYuZW5kc193aXRoKCZbMHgwMCwgMHgwMCwgMHgwMCwgMHgwMF0pKTsKICAgIH0KfQo=
+//! Night light. Windows keeps its on/off state in a CloudStore registry
+//! blob and applies a change when a newer blob is written. The format is
+//! undocumented, so anything that doesn't match it is left alone.
+
+use std::time::{Duration, SystemTime, UNIX_EPOCH};
+
+const KEY: windows::core::PCWSTR = windows::core::w!(
+    r"Software\Microsoft\Windows\CurrentVersion\CloudStore\Store\DefaultAccount\Current\default$windows.data.bluelightreduction.bluelightreductionstate\windows.data.bluelightreduction.bluelightreductionstate"
+);
+
+/// The value Windows writes before night light was ever turned on.
+const NEVER_USED_LEN: usize = 13;
+const STATE_AT: usize = 18;
+const ON: u8 = 0x15;
+const OFF: u8 = 0x13;
+
+/// Unsigned LEB128, as the blob stores its timestamps.
+pub fn leb128(mut v: u64) -> Vec<u8> {
+    let mut out = Vec::new();
+    loop {
+        let b = (v & 0x7F) as u8;
+        v >>= 7;
+        if v == 0 {
+            out.push(b);
+            return out;
+        }
+        out.push(b | 0x80);
+    }
+}
+
+const HEAD: [u8; 10] = [0x43, 0x42, 0x01, 0x00, 0x0A, 0x02, 0x01, 0x00, 0x2A, 0x06];
+const MID: [u8; 3] = [0x2A, 0x2B, 0x0E];
+
+/// Whether the blob says night light is on; None for a format we don't know.
+pub fn is_on(data: &[u8]) -> Option<bool> {
+    if data.len() == NEVER_USED_LEN && data[..9] == HEAD[..9] {
+        return Some(false);
+    }
+    if data.len() <= STATE_AT || data[..10] != HEAD || data[15..18] != MID {
+        return None;
+    }
+    match data[STATE_AT] {
+        ON => Some(true),
+        OFF => Some(false),
+        _ => None,
+    }
+}
+
+/// A state blob saying `on`, stamped `unix_secs` (and `filetime` inside).
+pub fn blob(on: bool, unix_secs: u64, filetime: u64) -> Vec<u8> {
+    let mut b = HEAD.to_vec();
+    b.extend(leb128(unix_secs));
+    b.extend(MID);
+    b.push(if on { ON } else { OFF });
+    b.extend([0x43, 0x42, 0x01, 0x00]);
+    if on {
+        b.extend([0x10, 0x00]);
+    }
+    b.extend([0xD0, 0x0A, 0x02, 0xC6, 0x14]);
+    b.extend(leb128(filetime));
+    b.extend([0x00, 0x00, 0x00, 0x00]);
+    b
+}
+
+/// The second a state blob was written in.
+fn stamp(data: &[u8]) -> Option<u64> {
+    let bytes = data.get(HEAD.len()..HEAD.len() + 5)?;
+    Some(bytes.iter().enumerate().fold(0, |v, (i, b)| v | u64::from(b & 0x7F) << (7 * i)))
+}
+
+/// How long to wait so that a change made `now` is in a later second than the
+/// `last` one: Windows takes only newer ones, and counts in seconds. A `last`
+/// from the future (the clock was set back) isn't waited for.
+fn pause(now: Duration, last: u64) -> Duration {
+    if now.as_secs() == last { Duration::from_secs(last + 1) - now } else { Duration::ZERO }
+}
+
+/// The current state; None when the value is missing or unfamiliar.
+pub fn read() -> Option<bool> {
+    is_on(&stored()?)
+}
+
+fn stored() -> Option<Vec<u8>> {
+    use windows::Win32::System::Registry::{HKEY_CURRENT_USER, RRF_RT_REG_BINARY, RegGetValueW};
+    let mut buf = vec![0u8; 256];
+    let mut len = buf.len() as u32;
+    let r = unsafe {
+        RegGetValueW(HKEY_CURRENT_USER, KEY, windows::core::w!("Data"), RRF_RT_REG_BINARY, None, Some(buf.as_mut_ptr().cast()), Some(&mut len))
+    };
+    if r.is_err() {
+        return None;
+    }
+    buf.truncate(len as usize);
+    Some(buf)
+}
+
+/// Turns night light on or off. Refuses when the stored value isn't one
+/// this code understands, so an unknown format is never overwritten.
+pub fn set(on: bool) -> Result<(), String> {
+    let Some(old) = stored().filter(|b| is_on(b).is_some()) else {
+        return Err(k!("Night light can't be changed on this Windows build").into());
+    };
+    let unix = || SystemTime::now().duration_since(UNIX_EPOCH).map_err(|e| e.to_string());
+    if let Some(last) = stamp(&old) {
+        std::thread::sleep(pause(unix()?, last));
+    }
+    let unix = unix()?;
+    // FILETIME: 100 ns ticks since 1601.
+    let filetime = unix.as_nanos() as u64 / 100 + 116_444_736_000_000_000;
+    let data = blob(on, unix.as_secs(), filetime);
+    super::registry::write_bytes(KEY, windows::core::w!("Data"), &data)?;
+    // Windows' own CloudStore sends this "store changed" ping when it saves;
+    // without it Windows notices a direct write only later.
+    super::system::publish_wnf(CLOUDSTORE_CHANGED, &[])
+}
+
+/// The empty notification Windows.CloudStore.dll publishes after a save.
+const CLOUDSTORE_CHANGED: u64 = 0x1282_0D3A_A3BC_0875;
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn timestamps_are_unsigned_leb128() {
+        assert_eq!(leb128(1_752_830_477), [0x8D, 0xA4, 0xE8, 0xC3, 0x06]);
+        assert_eq!(leb128(5), [0x05]);
+        assert_eq!(leb128(300), [0xAC, 0x02]);
+    }
+
+    #[test]
+    fn two_changes_are_never_in_the_same_second() {
+        let ts = 1_752_830_477;
+        assert_eq!(stamp(&blob(true, ts, 1)), Some(ts));
+        assert_eq!(stamp(&[1, 2, 3]), None);
+        let at = |ms| Duration::from_secs(ts) + Duration::from_millis(ms);
+        assert_eq!(pause(at(300), ts), Duration::from_millis(700));
+        assert_eq!(pause(at(1000), ts), Duration::ZERO);
+        assert_eq!(pause(at(0), ts + 60), Duration::ZERO);
+    }
+
+    #[test]
+    fn the_never_used_value_reads_as_off() {
+        let never = [0x43, 0x42, 0x01, 0x00, 0x0A, 0x02, 0x01, 0x00, 0x2A, 0x2A, 0x00, 0x00, 0x00];
+        assert_eq!(is_on(&never), Some(false));
+        assert_eq!(is_on(&[1, 2, 3]), None);
+    }
+
+    #[test]
+    fn on_differs_from_off_by_the_state_byte_and_two_inserted_bytes() {
+        let (ts, ft) = (1_752_830_477, 133_960_000_000_000_000);
+        let on = blob(true, ts, ft);
+        let off = blob(false, ts, ft);
+        assert_eq!(is_on(&on), Some(true));
+        assert_eq!(is_on(&off), Some(false));
+        assert_eq!(&off[..10], [0x43, 0x42, 0x01, 0x00, 0x0A, 0x02, 0x01, 0x00, 0x2A, 0x06]);
+        assert_eq!(&off[10..15], leb128(ts).as_slice());
+        assert_eq!(&off[15..23], [0x2A, 0x2B, 0x0E, OFF, 0x43, 0x42, 0x01, 0x00]);
+        assert_eq!((on[STATE_AT], &on[23..25]), (ON, &[0x10, 0x00][..]));
+        let mut stripped = on.clone();
+        stripped.drain(23..25);
+        stripped[STATE_AT] = OFF;
+        assert_eq!(stripped, off);
+        assert!(off.ends_with(&[0x00, 0x00, 0x00, 0x00]));
+    }
+}

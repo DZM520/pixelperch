@@ -1,1 +1,66 @@
-IyBQcml2YWN5CgpMYXN0IGNoYW5nZWQ6IDkgRGVjZW1iZXIgMjAyNi4gVGhpcyBpcyBmb3IgUGl4ZWxQZXJjaCBmcm9tIHRoZSBNaWNyb3NvZnQgU3RvcmUKYW5kIGZyb20gR2l0SHViLgoKKipJbiBzaG9ydDoqKiBQaXhlbFBlcmNoIGhhcyBubyBhY2NvdW50LCBubyBhZHZlcnRpc2luZyBhbmQgbm8gdHJhY2tpbmcuIEl0cwptYWtlciwgUm92ZXIxMjE4LCByZWNlaXZlcyBub3RoaW5nIGFib3V0IHlvdS4gV2hhdCB0aGUgYXBwIGtlZXBzIHN0YXlzIG9uIHlvdXIKUEMuCgojIyBXaGF0IHRoZSBhcHAgdXNlcyBvbiB5b3VyIFBDCgp8IFdoYXQgfCBXaGF0IGZvciB8IEtlcHQgfAp8LS0tfC0tLXwtLS18CnwgV2hhdCB5b3UgY29weSB8IHRoZSBjbGlwYm9hcmQgaGlzdG9yeSB8IGF0IG1vc3QgMjAwIGl0ZW1zIHVubGVzcyB5b3UgY2hvb3NlIGFub3RoZXIgbnVtYmVyLCB1bnRpbCB5b3UgZGVsZXRlIHRoZW0gfAp8IFlvdXIgbm90aWZpY2F0aW9ucywgaWYgV2luZG93cyBnaXZlcyBpdCBhY2Nlc3MgfCB0byBzaG93IHRoZW0gaW4gdGhlIGlzbGFuZCB8IG5vdCBzYXZlZCB8CnwgV2hpY2ggYXBwIGlzIGluIGZyb250IGFuZCB3aGljaCBydW4gYmVoaW5kIGl0IHwgc2NyZWVuIHRpbWU6IG5hbWVzIG9mIGFwcHMgYW5kIG1pbnV0ZXMgfCBhdCBtb3N0IDE0IGRheXMgfAp8IFdpLUZpIG5ldHdvcmtzIG5lYXJieSwgd2hlbiB5b3Ugb3BlbiB0aGVpciBsaXN0IHwgdG8gc2hvdyBhbmQgam9pbiB0aGVtLiBXaW5kb3dzIGNvdW50cyB0aGlzIGFzIHlvdXIgbG9jYXRpb24gYW5kIGFza3MgeW91IGZpcnN0IHwgbm90IHNhdmVkIHwKfCBXaGF0IHBsYXlzIG9uIHlvdXIgUEMgfCB0aGUgbXVzaWMgdGFiIHwgbm90IHNhdmVkIHwKfCBOb3RlcyBhbmQgcmVtaW5kZXJzIHlvdSB3cml0ZSB8IHRvIHNob3cgdGhlbSBhbmQgcmVtaW5kIHlvdSB8IHVudGlsIHlvdSBkZWxldGUgdGhlbTsgcmVtaW5kZXJzIHVudGlsIGEgd2VlayBhZnRlciB0aGVpciB0aW1lIHwKfCBUaGUgbGluayBvZiBlYWNoIGNhbGVuZGFyIHlvdSBmb2xsb3cgfCB0byBzaG93IGl0cyBldmVudHMgfCB1bnRpbCB5b3UgcmVtb3ZlIGl0LCBhbHdheXMgZW5jcnlwdGVkIGZvciB5b3VyIFdpbmRvd3MgYWNjb3VudDsgdGhlIGV2ZW50cyBhcmUgbm90IHNhdmVkIHwKfCBGaWxlcyB5b3UgcHV0IG9uIHRoZSBzaGVsZiB8IHRvIGRyYWcgdGhlbSBvdXQgYWdhaW4gfCBvbmx5IHdoZXJlIHRoZXkgYXJlLCBub3QgdGhlIGZpbGVzIHwKfCBTY3JlZW5zaG90cyB5b3UgdGFrZSwgd2FsbHBhcGVycyB5b3UgcGljayB8IHRvIHNob3cgYW5kIHVzZSB0aGVtIHwgdW50aWwgeW91IGRlbGV0ZSB0aGVtIHwKfCBUaGUgbGFzdCB0aGluZ3MgeW91IG9wZW5lZCBmcm9tIFNlYXJjaCB8IHRvIG9mZmVyIHRoZW0gYWdhaW4gfCB0aGUgbGFzdCAxMCB8CgpBbGwgb2YgaXQgaXMgaW4gdGhlIGFwcCdzIG93biBkYXRhIGZvbGRlciBvbiB5b3VyIFBDLCBhbmQgc28gYXJlIHlvdXIgc2V0dGluZ3MsCndpdGggdGhlIHBsYWNlIHlvdSB0eXBlZCBmb3IgdGhlIHdlYXRoZXIuCgpJbiB0aGUgY29weSBmcm9tIHRoZSBNaWNyb3NvZnQgU3RvcmUsIHRleHQgdGhhdCBpcyBrZXB0IChjbGlwYm9hcmQsIG5vdGVzLApyZW1pbmRlcnMsIHNjcmVlbiB0aW1lLCB0aGUgc2hlbGYgYW5kIFNlYXJjaCkgaXMgZW5jcnlwdGVkIGZvciB5b3VyIFdpbmRvd3MKYWNjb3VudC4gQ29waWVzIGZyb20gcGFzc3dvcmQgbWFuYWdlcnMgYXJlIGxlZnQgb3V0IHVubGVzcyB5b3Ugc3dpdGNoIHRoZW0gb24uCkluIHRoZSBjb3B5IGZyb20gR2l0SHViLCBjb3BpZXMgZnJvbSBwYXNzd29yZCBtYW5hZ2VycyBhcmUgZW5jcnlwdGVkLCBhbmQgeW91CmNhbiBsZWF2ZSB0aGVtIG91dC4gUGljdHVyZXMgYW5kIHNldHRpbmdzIGFyZSBvcmRpbmFyeSBmaWxlcyBpbiBib3RoLgoKIyMgV2hhdCBnb2VzIG9ubGluZQoKfCBTZXJ2aWNlIHwgV2hlbiB8IFdoYXQgaXQgZ2V0cyB8CnwtLS18LS0tfC0tLXwKfCBbT3Blbi1NZXRlb10oaHR0cHM6Ly9vcGVuLW1ldGVvLmNvbSkgfCBpbiB0aGUgV2lkZ2V0cyB0YWIsIG9uY2UgeW91IHR5cGVkIGEgcGxhY2UgfCB0aGF0IHBsYWNlIHwKfCBbV2FsbGhhdmVuXShodHRwczovL3dhbGxoYXZlbi5jYyksIFtQaWNzdW1dKGh0dHBzOi8vcGljc3VtLnBob3RvcyksIFtCaW5nXShodHRwczovL3d3dy5iaW5nLmNvbSkgfCBpbiB0aGUgV2FsbHBhcGVycyB0YWIsIGFuZCBvbmNlIGEgZGF5IHdpdGggIkRhaWx5IiBvbiB8IHRoZSBzZWN0aW9uIHlvdSBsb29rIGF0IHwKfCBbTFJDTElCXShodHRwczovL2xyY2xpYi5uZXQpIHwgd2hpbGUgbXVzaWMgcGxheXMsIHdpdGggIlN5bmNlZCBseXJpY3MiIG9uIChvZmYgYXQgZmlyc3QpIHwgdGhlIHNvbmcncyB0aXRsZSBhbmQgYXJ0aXN0IHwKfCBZb3VyIGNhbGVuZGFyJ3Mgc2VydmljZSAoR29vZ2xlIENhbGVuZGFyLCBPdXRsb29rLCBUb2RvaXN0KSB8IGV2ZXJ5IGhhbGYgaG91ciwgb25jZSB5b3UgcGFzdGVkIGEgY2FsZW5kYXIncyBsaW5rIGluIFNldHRpbmdzIHwgYSByZXF1ZXN0IGZvciB0aGF0IGNhbGVuZGFyLCBieSBpdHMgbGluayB8CnwgR29vZ2xlIHwgb25seSB3aGVuIHlvdSBwaWNrICJTZWFyY2ggdGhlIHdlYiBmb3Ig4oCmIiwgaW4geW91ciBicm93c2VyIHwgdGhlIHdvcmRzIHlvdSB0eXBlZCB8CnwgR2l0SHViIHwgb25seSB0aGUgY29weSBmcm9tIEdpdEh1YjogZXZlcnkgdGVuIG1pbnV0ZXMsIHdpdGggIkxvb2sgZm9yIHVwZGF0ZXMiIG9uIHwgYSByZXF1ZXN0IGZvciB0aGUgbmV3ZXN0IHZlcnNpb24gfAoKQXMgd2l0aCBhbnkgd2Vic2l0ZSwgdGhlc2Ugc2VydmljZXMgc2VlIHlvdXIgaW50ZXJuZXQgYWRkcmVzcywgYW5kIHRoZWlyIG93bgpwcml2YWN5IHJ1bGVzIGFwcGx5LiBOb3RoaW5nIGlzIHNvbGQgb3IgZ2l2ZW4gdG8gYW55b25lIGVsc2UuCgpNaWNyb3NvZnQgcnVucyB0aGUgU3RvcmUgYW5kIGhhcwpbaXRzIG93biBwcml2YWN5IHN0YXRlbWVudF0oaHR0cHM6Ly9wcml2YWN5Lm1pY3Jvc29mdC5jb20vcHJpdmFjeXN0YXRlbWVudCkuIEl0CnNob3dzIHRoZSBtYWtlciBvZiBhbiBhcHAgdG90YWxzLCBzdWNoIGFzIGhvdyBvZnRlbiBpdCB3YXMgaW5zdGFsbGVkIG9yIGNyYXNoZWQsCmJ1dCBub3Qgd2hvIHlvdSBhcmUuCgojIyBXaGF0IHlvdSBjYW4gZG8KCi0gU3dpdGNoIG9mZiBhbnkgdGFiIGluICoqU2V0dGluZ3MsIFRhYnMqKi4gU2NyZWVuIHRpbWUgYW5kIG5vdGlmaWNhdGlvbnMgc3RvcAogIHdpdGggdGhlaXJzOyB0aGUgY2xpcGJvYXJkIGhpc3RvcnkgaGFzIGl0cyBvd24gc3dpdGNoIGluIFNldHRpbmdzLgotIFRha2UgYmFjayB0aGUgYWNjZXNzIHRvIG5vdGlmaWNhdGlvbnMgaW4gV2luZG93cycgU2V0dGluZ3MsIHVuZGVyIFByaXZhY3kgJgogIHNlY3VyaXR5LCBOb3RpZmljYXRpb25zLgotIERlbGV0ZSBzaW5nbGUgZW50cmllcyBvciBldmVyeXRoaW5nIGluIGVhY2ggdGFiLCBvciBkZWxldGUgdGhlIGRhdGEgZm9sZGVyLgotIFVuaW5zdGFsbGluZyB0aGUgY29weSBmcm9tIHRoZSBTdG9yZSBkZWxldGVzIGl0cyBkYXRhLCBzY3JlZW5zaG90cyB0b286IGNvcHkKICB0aGUgb25lcyB5b3Ugd2FudCB0byBrZWVwIGZpcnN0LiBUaGUgb25lIGZyb20gR2l0SHViIGFza3Mgd2hldGhlciB0by4KCiMjIFF1ZXN0aW9ucwoKW09wZW4gYW4gaXNzdWVdKGh0dHBzOi8vZ2l0aHViLmNvbS9Sb3ZlcjEyMTgvUGl4ZWxQZXJjaC9pc3N1ZXMpLiBEb24ndCBwdXQKYW55dGhpbmcgcHJpdmF0ZSBpbiBpdDogZXZlcnlvbmUgY2FuIHJlYWQgaXQuCg==
+# Privacy
+
+Last changed: 9 December 2026. This is for PixelPerch from the Microsoft Store
+and from GitHub.
+
+**In short:** PixelPerch has no account, no advertising and no tracking. Its
+maker, Rover1218, receives nothing about you. What the app keeps stays on your
+PC.
+
+## What the app uses on your PC
+
+| What | What for | Kept |
+|---|---|---|
+| What you copy | the clipboard history | at most 200 items unless you choose another number, until you delete them |
+| Your notifications, if Windows gives it access | to show them in the island | not saved |
+| Which app is in front and which run behind it | screen time: names of apps and minutes | at most 14 days |
+| Wi-Fi networks nearby, when you open their list | to show and join them. Windows counts this as your location and asks you first | not saved |
+| What plays on your PC | the music tab | not saved |
+| Notes and reminders you write | to show them and remind you | until you delete them; reminders until a week after their time |
+| The link of each calendar you follow | to show its events | until you remove it, always encrypted for your Windows account; the events are not saved |
+| Files you put on the shelf | to drag them out again | only where they are, not the files |
+| Screenshots you take, wallpapers you pick | to show and use them | until you delete them |
+| The last things you opened from Search | to offer them again | the last 10 |
+
+All of it is in the app's own data folder on your PC, and so are your settings,
+with the place you typed for the weather.
+
+In the copy from the Microsoft Store, text that is kept (clipboard, notes,
+reminders, screen time, the shelf and Search) is encrypted for your Windows
+account. Copies from password managers are left out unless you switch them on.
+In the copy from GitHub, copies from password managers are encrypted, and you
+can leave them out. Pictures and settings are ordinary files in both.
+
+## What goes online
+
+| Service | When | What it gets |
+|---|---|---|
+| [Open-Meteo](https://open-meteo.com) | in the Widgets tab, once you typed a place | that place |
+| [Wallhaven](https://wallhaven.cc), [Picsum](https://picsum.photos), [Bing](https://www.bing.com) | in the Wallpapers tab, and once a day with "Daily" on | the section you look at |
+| [LRCLIB](https://lrclib.net) | while music plays, with "Synced lyrics" on (off at first) | the song's title and artist |
+| Your calendar's service (Google Calendar, Outlook, Todoist) | every half hour, once you pasted a calendar's link in Settings | a request for that calendar, by its link |
+| Google | only when you pick "Search the web for …", in your browser | the words you typed |
+| GitHub | only the copy from GitHub: every ten minutes, with "Look for updates" on | a request for the newest version |
+
+As with any website, these services see your internet address, and their own
+privacy rules apply. Nothing is sold or given to anyone else.
+
+Microsoft runs the Store and has
+[its own privacy statement](https://privacy.microsoft.com/privacystatement). It
+shows the maker of an app totals, such as how often it was installed or crashed,
+but not who you are.
+
+## What you can do
+
+- Switch off any tab in **Settings, Tabs**. Screen time and notifications stop
+  with theirs; the clipboard history has its own switch in Settings.
+- Take back the access to notifications in Windows' Settings, under Privacy &
+  security, Notifications.
+- Delete single entries or everything in each tab, or delete the data folder.
+- Uninstalling the copy from the Store deletes its data, screenshots too: copy
+  the ones you want to keep first. The one from GitHub asks whether to.
+
+## Questions
+
+[Open an issue](https://github.com/Rover1218/PixelPerch/issues). Don't put
+anything private in it: everyone can read it.

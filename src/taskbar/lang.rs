@@ -1,1 +1,297 @@
-Ly8hIFRoZSBrZXlib2FyZCBsYW5ndWFnZSBvbiB0aGUgZG9jayAoIzIxKS4gSXQgc2hvd3Mgb25seSB3aGVuIHRoZXJlIGlzDQovLyEgbW9yZSB0aGFuIG9uZSB0byBzd2l0Y2ggYmV0d2VlbjsgYSBjbGljayBsaXN0cyB0aGVtIHRvIHBpY2sgZnJvbS4NCg0KdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7SFdORCwgTFBBUkFNLCBXUEFSQU19Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpHbG9iYWxpemF0aW9uOjp7R2V0TG9jYWxlSW5mb0V4LCBMQ0lEVG9Mb2NhbGVOYW1lLCBMT0NBTEVfU0lTTzYzOUxBTkdOQU1FMiwgTE9DQUxFX1NJU08zMTY2Q1RSWU5BTUUsIExPQ0FMRV9TTE9DQUxJWkVERElTUExBWU5BTUV9Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6e0NMU0NUWF9JTlBST0NfU0VSVkVSLCBDb0NyZWF0ZUluc3RhbmNlfTsNCnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpSZWdpc3RyeTo6e0hLRVksIEhLRVlfTE9DQUxfTUFDSElORSwgS0VZX1JFQUQsIFJSRl9SVF9SRUdfU1osIFJlZ0Nsb3NlS2V5LCBSZWdFbnVtS2V5RXhXLCBSZWdHZXRWYWx1ZVcsIFJlZ09wZW5LZXlFeFd9Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlN5c3RlbVNlcnZpY2VzOjpMT0NBTEVfTkFNRV9NQVhfTEVOR1RIOw0KdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6VGV4dFNlcnZpY2VzOjp7DQogICAgQ0xTSURfVEZfSW5wdXRQcm9jZXNzb3JQcm9maWxlcywgSVRmSW5wdXRQcm9jZXNzb3JQcm9maWxlTWdyLCBURl9JUFBNRl9ET05UQ0FSRUNVUlJFTlRJTlBVVExBTkdVQUdFLCBURl9JUFBNRl9GT1JTRVNTSU9OLCBURl9QUk9GSUxFVFlQRV9LRVlCT0FSRExBWU9VVCwNCn07DQp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpJbnB1dDo6S2V5Ym9hcmRBbmRNb3VzZTo6e0dldEtleWJvYXJkTGF5b3V0LCBHZXRLZXlib2FyZExheW91dExpc3QsIEhLTH07DQp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpXaW5kb3dzQW5kTWVzc2FnaW5nOjp7R2V0Rm9yZWdyb3VuZFdpbmRvdywgR2V0V2luZG93VGhyZWFkUHJvY2Vzc0lkLCBQb3N0TWVzc2FnZVcsIFdNX0lOUFVUTEFOR0NIQU5HRVJFUVVFU1R9Ow0KdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6U2hlbGw6OlNITG9hZEluZGlyZWN0U3RyaW5nOw0KdXNlIHdpbmRvd3M6OmNvcmU6OntHVUlELCBIU1RSSU5HLCBQQ1dTVFIsIFBXU1RSLCBSZXN1bHR9Ow0KDQp1c2UgY3JhdGU6OmxvZzsNCg0KLy8vIFdoYXQgdGhlIGRvY2sgc2hvd3M6IHRoZSBsYW5ndWFnZSBvdmVyIGl0cyByZWdpb24sIGFzIFdpbmRvd3MnIHRhc2tiYXIgZG9lcy4NCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxLCBFcSldDQpwdWIgc3RydWN0IExhbmdMYWJlbCB7DQogICAgLy8vIFRocmVlIGxldHRlcnMsIHN1Y2ggYXMgIkVORyIuDQogICAgcHViIGxhbmc6IFN0cmluZywNCiAgICAvLy8gVHdvIGxldHRlcnMsIHN1Y2ggYXMgIklOIjsgZW1wdHkgd2hlbiBXaW5kb3dzIGdpdmVzIG5vbmUuDQogICAgcHViIHJlZ2lvbjogU3RyaW5nLA0KfQ0KDQovLy8gT25lIGluc3RhbGxlZCBrZXlib2FyZCBsYXlvdXQsIGFzIHRoZSBsYW5ndWFnZSBtZW51IGxpc3RzIGl0Lg0KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEsIEVxKV0NCnB1YiBzdHJ1Y3QgTGF5b3V0IHsNCiAgICBwdWIgaGtsOiBpc2l6ZSwNCiAgICAvLy8gSXRzIGxhbmd1YWdlIGluIHRoZSB1c2VyJ3Mgd29yZHMsIHN1Y2ggYXMgIkVuZ2xpc2ggKEluZGlhKSIuDQogICAgcHViIG5hbWU6IFN0cmluZywNCn0NCg0KLy8vIFRoZSBtZW51J3MgbGluZXM6IChsYXlvdXQsIG5hbWUsIHdoZXRoZXIgaXQgaXMgdGhlIG9uZSBpbiB1c2UpLg0KcHViIGZuIHJvd3MoYWxsOiAmW0xheW91dF0sIGN1cnJlbnQ6IGlzaXplKSAtPiBWZWM8KGlzaXplLCBTdHJpbmcsIGJvb2wpPiB7DQogICAgYWxsLml0ZXIoKS5tYXAofGx8IChsLmhrbCwgbC5uYW1lLmNsb25lKCksIGwuaGtsID09IGN1cnJlbnQpKS5jb2xsZWN0KCkNCn0NCg0KLy8vIFRoZSBkb2NrJ3MgbGFiZWwgZm9yIGEgbGFuZ3VhZ2UncyB0aHJlZSBsZXR0ZXJzIGFuZCByZWdpb24ncyB0d28uDQpwdWIgZm4gbGFiZWwobGFuZzogJnN0ciwgcmVnaW9uOiAmc3RyKSAtPiBPcHRpb248TGFuZ0xhYmVsPiB7DQogICAgbGV0IGxhbmcgPSBsYW5nLnRyaW0oKS50b191cHBlcmNhc2UoKTsNCiAgICAoIWxhbmcuaXNfZW1wdHkoKSkudGhlbih8fCBMYW5nTGFiZWwgeyBsYW5nLCByZWdpb246IHJlZ2lvbi50cmltKCkudG9fdXBwZXJjYXNlKCkgfSkNCn0NCg0KLy8vIFNob3duIHdoZW4gc3dpdGNoZWQgb24gYW5kIHRoZXJlIGlzIGFub3RoZXIgbGFuZ3VhZ2UgdG8gc3dpdGNoIHRvLg0KcHViIGZuIHdvcnRoX3Nob3dpbmcob246IGJvb2wsIGxheW91dHM6IHVzaXplKSAtPiBib29sIHsNCiAgICBvbiAmJiBsYXlvdXRzID4gMQ0KfQ0KDQovLy8gSG93IG1hbnkga2V5Ym9hcmQgbGF5b3V0cyBhcmUgaW5zdGFsbGVkLg0KcHViIGZuIGxheW91dHMoKSAtPiB1c2l6ZSB7DQogICAgdW5zYWZlIHsgR2V0S2V5Ym9hcmRMYXlvdXRMaXN0KE5vbmUpIH0ubWF4KDApIGFzIHVzaXplDQp9DQoNCi8vLyBUaGUgbGF5b3V0IHR5cGVkIGluIHRoZSB3aW5kb3cgaW4gZnJvbnQgKGFsbCB3aW5kb3dzIGJ5IGRlZmF1bHQpLg0KcHViIGZuIGN1cnJlbnRfaGtsKCkgLT4gaXNpemUgew0KICAgIC8vIFNBRkVUWTogcGxhaW4gcXVlcmllcy4NCiAgICB1bnNhZmUgeyBHZXRLZXlib2FyZExheW91dChHZXRXaW5kb3dUaHJlYWRQcm9jZXNzSWQoR2V0Rm9yZWdyb3VuZFdpbmRvdygpLCBOb25lKSkuMCBhcyBpc2l6ZSB9DQp9DQoNCi8vLyBUaGUgbGFuZ3VhZ2UgdHlwZWQgaW4gdGhlIHdpbmRvdyBpbiBmcm9udC4NCnB1YiBmbiBjdXJyZW50KCkgLT4gT3B0aW9uPExhbmdMYWJlbD4gew0KICAgIGxhYmVsKCZsb2NhbGVfaW5mbyhjdXJyZW50X2hrbCgpLCBMT0NBTEVfU0lTTzYzOUxBTkdOQU1FMik/LCAmbG9jYWxlX2luZm8oY3VycmVudF9oa2woKSwgTE9DQUxFX1NJU08zMTY2Q1RSWU5BTUUpLnVud3JhcF9vcl9kZWZhdWx0KCkpDQp9DQoNCi8vLyBFdmVyeSBpbnN0YWxsZWQgbGF5b3V0LCBpbiBXaW5kb3dzJyBvcmRlci4NCnB1YiBmbiBpbnN0YWxsZWQoKSAtPiBWZWM8TGF5b3V0PiB7DQogICAgbGV0IG11dCBhbGwgPSB2ZWMhW0hLTDo6ZGVmYXVsdCgpOyBsYXlvdXRzKCldOw0KICAgIC8vIFNBRkVUWTogdGhlIGJ1ZmZlciBpcyBhcyBsb25nIGFzIFdpbmRvd3Mgc2FpZC4NCiAgICBsZXQgbiA9IHVuc2FmZSB7IEdldEtleWJvYXJkTGF5b3V0TGlzdChTb21lKCZtdXQgYWxsKSkgfS5tYXgoMCkgYXMgdXNpemU7DQogICAgYWxsLnRydW5jYXRlKG4pOw0KICAgIGxldCByb3dzID0gYWxsDQogICAgICAgIC5pbnRvX2l0ZXIoKQ0KICAgICAgICAubWFwKHxofCBoLjAgYXMgaXNpemUpDQogICAgICAgIC5tYXAofGhrbHwgKGhrbCwgbG9jYWxlX2luZm8oaGtsLCBMT0NBTEVfU0xPQ0FMSVpFRERJU1BMQVlOQU1FKS51bndyYXBfb3JfZWxzZSh8fCBmb3JtYXQhKCJ7OjA0WH0iLCBoa2wgJiAweEZGRkYpKSkpDQogICAgICAgIC5jb2xsZWN0KCk7DQogICAgZGlzdGluY3Qocm93cywga2V5Ym9hcmRfbmFtZSkNCn0NCg0KLy8vIFRoZSBsYXlvdXRzIHdpdGggdGhlaXIgbmFtZXM7IGxheW91dHMgc2hhcmluZyBhIGxhbmd1YWdlIG5hbWUgYWxzbyBzYXkNCi8vLyB0aGVpciBrZXlib2FyZCAoYGtleWJvYXJkYCksIGFzIFdpbmRvd3MnIG93biBzd2l0Y2hlciBkb2VzICgjNjApLg0KZm4gZGlzdGluY3Qocm93czogVmVjPChpc2l6ZSwgU3RyaW5nKT4sIGtleWJvYXJkOiBpbXBsIEZuKGlzaXplKSAtPiBPcHRpb248U3RyaW5nPikgLT4gVmVjPExheW91dD4gew0KICAgIGxldCBzaGFyZWQgPSB8bmFtZTogJnN0cnwgcm93cy5pdGVyKCkuZmlsdGVyKHwoXywgbil8IG4gPT0gbmFtZSkuY291bnQoKSA+IDE7DQogICAgcm93cy5pdGVyKCkNCiAgICAgICAgLm1hcCh8KGhrbCwgbmFtZSl8IHsNCiAgICAgICAgICAgIGxldCBuYW1lID0gbWF0Y2ggc2hhcmVkKG5hbWUpLnRoZW4ofHwga2V5Ym9hcmQoKmhrbCkpLmZsYXR0ZW4oKSB7DQogICAgICAgICAgICAgICAgU29tZShrKSA9PiBmb3JtYXQhKCJ7bmFtZX0gXHV7Yjd9IHtrfSIpLA0KICAgICAgICAgICAgICAgIE5vbmUgPT4gbmFtZS5jbG9uZSgpLA0KICAgICAgICAgICAgfTsNCiAgICAgICAgICAgIExheW91dCB7IGhrbDogKmhrbCwgbmFtZSB9DQogICAgICAgIH0pDQogICAgICAgIC5jb2xsZWN0KCkNCn0NCg0KLy8vIFdoZXJlIGEgbGF5b3V0J3Mga2V5Ym9hcmQgaXMgZGVzY3JpYmVkLCB1bmRlciBXaW5kb3dzJyBrZXlib2FyZCBsYXlvdXRzLg0KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEsIEVxKV0NCmVudW0gS2xpZCB7DQogICAgLy8vIEl0cyBrZXkncyBuYW1lLCBzdWNoIGFzICIwMDAwMDQwQyIuDQogICAgS2V5KFN0cmluZyksDQogICAgLy8vIEEgdmFyaWFudCAoRHZvcmFrIGFuZCBzdWNoKTogdGhlIGtleSB3aG9zZSAiTGF5b3V0IElkIiBpcyB0aGlzLg0KICAgIExheW91dElkKHUxNiksDQp9DQoNCi8vLyBXaGVyZSBsYXlvdXQgYGhrbGAncyBrZXlib2FyZCBpcyBkZXNjcmliZWQ6IGl0cyBoaWdoIHdvcmQgbmFtZXMgaXQuDQpmbiBrbGlkX29mKGhrbDogaXNpemUpIC0+IEtsaWQgew0KICAgIGxldCBoa2wgPSBoa2wgYXMgdXNpemUgJiAweEZGRkZfRkZGRjsNCiAgICBsZXQgaGlnaCA9IChoa2wgPj4gMTYpIGFzIHUxNjsNCiAgICBtYXRjaCBoaWdoICYgMHhGMDAwIHsNCiAgICAgICAgMHhGMDAwID0+IEtsaWQ6OkxheW91dElkKGhpZ2ggJiAweDBGRkYpLA0KICAgICAgICAvLyBBbiBpbnB1dCBtZXRob2QgaXMgbmFtZWQgYnkgdGhlIHdob2xlIGhhbmRsZS4NCiAgICAgICAgMHhFMDAwID0+IEtsaWQ6OktleShmb3JtYXQhKCJ7aGtsOjA4WH0iKSksDQogICAgICAgIF8gPT4gS2xpZDo6S2V5KGZvcm1hdCEoIntoaWdoOjA4WH0iKSksDQogICAgfQ0KfQ0KDQpjb25zdCBMQVlPVVRTX0tFWTogJnN0ciA9ICJTWVNURU1cXEN1cnJlbnRDb250cm9sU2V0XFxDb250cm9sXFxLZXlib2FyZCBMYXlvdXRzIjsNCg0KLy8vIEEgdGV4dCB2YWx1ZSB1bmRlciB0aGUgbG9jYWwgbWFjaGluZSdzIHJlZ2lzdHJ5Lg0KZm4gcmVnX3RleHQocGF0aDogJnN0ciwgdmFsdWU6ICZzdHIpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICBsZXQgbXV0IGJ1ZiA9IFswdTE2OyAyNjBdOw0KICAgIGxldCBtdXQgbGVuID0gKGJ1Zi5sZW4oKSAqIDIpIGFzIHUzMjsNCiAgICAvLyBTQUZFVFk6IHRoZSBidWZmZXIgb3V0bGl2ZXMgdGhlIGNhbGwsIGFuZCBgbGVuYCBpcyBpdHMgc2l6ZSBpbiBieXRlcy4NCiAgICB1bnNhZmUgeyBSZWdHZXRWYWx1ZVcoSEtFWV9MT0NBTF9NQUNISU5FLCAmSFNUUklORzo6ZnJvbShwYXRoKSwgJkhTVFJJTkc6OmZyb20odmFsdWUpLCBSUkZfUlRfUkVHX1NaLCBOb25lLCBTb21lKGJ1Zi5hc19tdXRfcHRyKCkuY2FzdCgpKSwgU29tZSgmbXV0IGxlbikpIH0NCiAgICAgICAgLm9rKCkNCiAgICAgICAgLm9rKCk/Ow0KICAgIGxldCBuID0gKGxlbiBhcyB1c2l6ZSAvIDIpLnNhdHVyYXRpbmdfc3ViKDEpOw0KICAgIFNvbWUoU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZidWZbLi5uXSkpLmZpbHRlcih8c3wgIXMuaXNfZW1wdHkoKSkNCn0NCg0KLy8vIFRoZSBrZXkgdW5kZXIgV2luZG93cycga2V5Ym9hcmQgbGF5b3V0cyB3aG9zZSAiTGF5b3V0IElkIiBpcyBgaWRgLg0KZm4ga2V5X3dpdGhfbGF5b3V0X2lkKGlkOiB1MTYpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICBsZXQgbXV0IGtleSA9IEhLRVk6OmRlZmF1bHQoKTsNCiAgICAvLyBTQUZFVFk6IHRoZSBrZXkgaXMgY2xvc2VkIGJlbG93OyB0aGUgbmFtZSBidWZmZXIgb3V0bGl2ZXMgZWFjaCBjYWxsLg0KICAgIHVuc2FmZSB7DQogICAgICAgIFJlZ09wZW5LZXlFeFcoSEtFWV9MT0NBTF9NQUNISU5FLCAmSFNUUklORzo6ZnJvbShMQVlPVVRTX0tFWSksIE5vbmUsIEtFWV9SRUFELCAmbXV0IGtleSkub2soKS5vaygpPzsNCiAgICAgICAgbGV0IG11dCBmb3VuZCA9IE5vbmU7DQogICAgICAgIGZvciBpIGluIDAuLiB7DQogICAgICAgICAgICBsZXQgbXV0IG5hbWUgPSBbMHUxNjsgNjRdOw0KICAgICAgICAgICAgbGV0IG11dCBsZW4gPSBuYW1lLmxlbigpIGFzIHUzMjsNCiAgICAgICAgICAgIGlmIFJlZ0VudW1LZXlFeFcoa2V5LCBpLCBTb21lKFBXU1RSKG5hbWUuYXNfbXV0X3B0cigpKSksICZtdXQgbGVuLCBOb25lLCBOb25lLCBOb25lLCBOb25lKS5pc19lcnIoKSB7DQogICAgICAgICAgICAgICAgYnJlYWs7DQogICAgICAgICAgICB9DQogICAgICAgICAgICBsZXQgc3ViID0gU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZuYW1lWy4ubGVuIGFzIHVzaXplXSk7DQogICAgICAgICAgICBpZiByZWdfdGV4dCgmZm9ybWF0ISgie0xBWU9VVFNfS0VZfVxce3N1Yn0iKSwgIkxheW91dCBJZCIpLmFuZF90aGVuKHx2fCB1MTY6OmZyb21fc3RyX3JhZGl4KHYudHJpbSgpLCAxNikub2soKSkgPT0gU29tZShpZCkgew0KICAgICAgICAgICAgICAgIGZvdW5kID0gU29tZShzdWIpOw0KICAgICAgICAgICAgICAgIGJyZWFrOw0KICAgICAgICAgICAgfQ0KICAgICAgICB9DQogICAgICAgIGxldCBfID0gUmVnQ2xvc2VLZXkoa2V5KTsNCiAgICAgICAgZm91bmQNCiAgICB9DQp9DQoNCi8vLyBBICJAZmlsZSwtaWQiIHRleHQgaW4gdGhlIHVzZXIncyBsYW5ndWFnZS4NCmZuIGluZGlyZWN0KHRleHQ6ICZzdHIpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICBsZXQgbXV0IGJ1ZiA9IFswdTE2OyAyNjBdOw0KICAgIC8vIFNBRkVUWTogdGhlIGJ1ZmZlciBvdXRsaXZlcyB0aGUgY2FsbC4NCiAgICB1bnNhZmUgeyBTSExvYWRJbmRpcmVjdFN0cmluZygmSFNUUklORzo6ZnJvbSh0ZXh0KSwgJm11dCBidWYsIE5vbmUpIH0ub2soKT87DQogICAgbGV0IG4gPSBidWYuaXRlcigpLnBvc2l0aW9uKHwmY3wgYyA9PSAwKS51bndyYXBfb3IoYnVmLmxlbigpKTsNCiAgICBTb21lKFN0cmluZzo6ZnJvbV91dGYxNl9sb3NzeSgmYnVmWy4ubl0pKS5maWx0ZXIofHN8ICFzLmlzX2VtcHR5KCkpDQp9DQoNCi8vLyBUaGUga2V5Ym9hcmQgb2YgbGF5b3V0IGBoa2xgIGluIHRoZSB1c2VyJ3Mgd29yZHMsIHN1Y2ggYXMgIkZyZW5jaCIuDQpmbiBrZXlib2FyZF9uYW1lKGhrbDogaXNpemUpIC0+IE9wdGlvbjxTdHJpbmc+IHsNCiAgICBsZXQga2V5ID0gbWF0Y2gga2xpZF9vZihoa2wpIHsNCiAgICAgICAgS2xpZDo6S2V5KGspID0+IGssDQogICAgICAgIEtsaWQ6OkxheW91dElkKGlkKSA9PiBrZXlfd2l0aF9sYXlvdXRfaWQoaWQpPywNCiAgICB9Ow0KICAgIGxldCBwYXRoID0gZm9ybWF0ISgie0xBWU9VVFNfS0VZfVxce2tleX0iKTsNCiAgICByZWdfdGV4dCgmcGF0aCwgIkxheW91dCBEaXNwbGF5IE5hbWUiKS5hbmRfdGhlbih8dHwgaW5kaXJlY3QoJnQpKS5vcl9lbHNlKHx8IHJlZ190ZXh0KCZwYXRoLCAiTGF5b3V0IFRleHQiKSkNCn0NCg0KLy8vIFR5cGVzIHdpdGggYGhrbGAgZnJvbSBub3cgb24sIGluIGV2ZXJ5IGFwcCBhcyBXaW5kb3dzJyBvd24gbGFuZ3VhZ2UNCi8vLyBzd2l0Y2hlciBkb2VzICgjMzcpLiBPbmx5IGFza2luZyBgd2luZG93YCwgdGhlIGFwcCBpbiBmcm9udCwgZGlkIG5vdGhpbmcNCi8vLyBvbmNlIG91ciBtZW51IGhhZCB0YWtlbiB0aGUgZm9jdXM6IFdpbmRvd3MgaWdub3JlcyB0aGUgcmVxdWVzdCBmcm9tIGFuDQovLy8gYXBwIGluIHRoZSBiYWNrZ3JvdW5kLiBJdCBpcyBhc2tlZCB0b28sIGZvciB0aGUgc2V0dGluZyB0aGF0IGdpdmVzIGVhY2gNCi8vLyBhcHAgaXRzIG93biBsYW5ndWFnZS4NCnB1YiBmbiBzd2l0Y2hfdG8od2luZG93OiBpc2l6ZSwgaGtsOiBpc2l6ZSkgew0KICAgIGlmIGxldCBFcnIoZSkgPSBzd2l0Y2hfc2Vzc2lvbihoa2wpIHsNCiAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgibGFuZzogc2Vzc2lvbiBzd2l0Y2ggZmFpbGVkOiB7ZX0iKSk7DQogICAgfQ0KICAgIC8vIFNBRkVUWTogcG9zdGluZyB0byBhIHdpbmRvdyB0aGF0IG1heSBiZSBnb25lIG9ubHkgZmFpbHMuDQogICAgdW5zYWZlIHsNCiAgICAgICAgbGV0IF8gPSBQb3N0TWVzc2FnZVcoU29tZShIV05EKHdpbmRvdyBhcyAqbXV0IF8pKSwgV01fSU5QVVRMQU5HQ0hBTkdFUkVRVUVTVCwgV1BBUkFNKDApLCBMUEFSQU0oaGtsKSk7DQogICAgfQ0KfQ0KDQovLy8gVGhlIGxhbmd1YWdlIG9mIGxheW91dCBgaGtsYDogaXRzIGxvdyB3b3JkLg0KZm4gbGFuZ19pZChoa2w6IGlzaXplKSAtPiB1MTYgew0KICAgIChoa2wgJiAweEZGRkYpIGFzIHUxNg0KfQ0KDQovLy8gU3dpdGNoZXMgdGhlIHdob2xlIHNlc3Npb24gdG8gYGhrbGAgdGhyb3VnaCB0aGUgdGV4dCBzZXJ2aWNlcy4NCmZuIHN3aXRjaF9zZXNzaW9uKGhrbDogaXNpemUpIC0+IFJlc3VsdDwoKT4gew0KICAgIGxldCBub25lID0gR1VJRDo6emVyb2VkKCk7DQogICAgLy8gU0FGRVRZOiBDT00gaXMgc2V0IHVwIG9uIHRoaXMgKHRoZSBVSSkgdGhyZWFkOyB0aGUgR1VJRHMgb3V0bGl2ZSB0aGUgY2FsbC4NCiAgICB1bnNhZmUgew0KICAgICAgICBsZXQgbWdyOiBJVGZJbnB1dFByb2Nlc3NvclByb2ZpbGVNZ3IgPSBDb0NyZWF0ZUluc3RhbmNlKCZDTFNJRF9URl9JbnB1dFByb2Nlc3NvclByb2ZpbGVzLCBOb25lLCBDTFNDVFhfSU5QUk9DX1NFUlZFUik/Ow0KICAgICAgICBtZ3IuQWN0aXZhdGVQcm9maWxlKFRGX1BST0ZJTEVUWVBFX0tFWUJPQVJETEFZT1VULCBsYW5nX2lkKGhrbCksICZub25lLCAmbm9uZSwgSEtMKGhrbCBhcyAqbXV0IF8pLCBURl9JUFBNRl9GT1JTRVNTSU9OIHwgVEZfSVBQTUZfRE9OVENBUkVDVVJSRU5USU5QVVRMQU5HVUFHRSkNCiAgICB9DQp9DQoNCi8vLyBTb21ldGhpbmcgYWJvdXQgYSBsYXlvdXQncyBsYW5ndWFnZSwgZnJvbSBXaW5kb3dzJyBsb2NhbGUgZGF0YS4NCmZuIGxvY2FsZV9pbmZvKGhrbDogaXNpemUsIHdoYXQ6IHUzMikgLT4gT3B0aW9uPFN0cmluZz4gew0KICAgIGxldCBsYW5nX2lkID0gKGhrbCBhcyB1c2l6ZSAmIDB4RkZGRikgYXMgdTMyOw0KICAgIGxldCBtdXQgbmFtZSA9IFswdTE2OyBMT0NBTEVfTkFNRV9NQVhfTEVOR1RIIGFzIHVzaXplXTsNCiAgICAvLyBTQUZFVFk6IHRoZSBidWZmZXJzIG91dGxpdmUgdGhlIGNhbGxzLg0KICAgIHVuc2FmZSB7DQogICAgICAgIGlmIExDSURUb0xvY2FsZU5hbWUobGFuZ19pZCwgU29tZSgmbXV0IG5hbWUpLCAwKSA9PSAwIHsNCiAgICAgICAgICAgIHJldHVybiBOb25lOw0KICAgICAgICB9DQogICAgICAgIGxldCBtdXQgYnVmID0gWzB1MTY7IDEyOF07DQogICAgICAgIGxldCBuID0gR2V0TG9jYWxlSW5mb0V4KFBDV1NUUihuYW1lLmFzX3B0cigpKSwgd2hhdCwgU29tZSgmbXV0IGJ1ZikpOw0KICAgICAgICAobiA+IDEpLnRoZW4ofHwgU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZidWZbLi5uIGFzIHVzaXplIC0gMV0pKQ0KICAgIH0NCn0NCg0KI1tjZmcodGVzdCldDQptb2QgdGVzdHMgew0KICAgIHVzZSBzdXBlcjo6KjsNCg0KICAgIC8vLyBMaXZlIGNoZWNrIChydW4gd2l0aCAtLWlnbm9yZWQpOiBldmVyeSBpbnN0YWxsZWQgbGF5b3V0J3Mga2V5Ym9hcmQNCiAgICAvLy8gaXMgbmFtZWQuIFByaW50cyBjb3VudHMgb25seS4NCiAgICAjW3Rlc3RdDQogICAgI1tpZ25vcmVdDQogICAgZm4gbGl2ZV9sYW5nX25hbWVzX2V2ZXJ5X2tleWJvYXJkKCkgew0KICAgICAgICBsZXQgbXV0IGFsbCA9IHZlYyFbSEtMOjpkZWZhdWx0KCk7IGxheW91dHMoKV07DQogICAgICAgIGxldCBuID0gdW5zYWZlIHsgR2V0S2V5Ym9hcmRMYXlvdXRMaXN0KFNvbWUoJm11dCBhbGwpKSB9Lm1heCgwKSBhcyB1c2l6ZTsNCiAgICAgICAgbGV0IG5hbWVkID0gYWxsWy4ubl0uaXRlcigpLmZpbHRlcih8aHwga2V5Ym9hcmRfbmFtZShoLjAgYXMgaXNpemUpLmlzX3NvbWUoKSkuY291bnQoKTsNCiAgICAgICAgLy8gVGhlIFVTIGtleWJvYXJkIGFuZCBhIER2b3JhayB2YXJpYW50IGFyZSBvbiBldmVyeSBXaW5kb3dzLg0KICAgICAgICBsZXQgdXMgPSBrZXlib2FyZF9uYW1lKDB4MDQwOV8wNDA5KS5pc19zb21lKCk7DQogICAgICAgIGxldCBkdm9yYWsgPSBrZXlib2FyZF9uYW1lKDB4RjAwMl8wNDA5dTMyIGFzIGkzMiBhcyBpc2l6ZSkuaXNfc29tZSgpOw0KICAgICAgICBwcmludGxuISgibGF5b3V0cyB7bn0gbmFtZWQge25hbWVkfSB1cyB7dXN9IGR2b3JhayB7ZHZvcmFrfSIpOw0KICAgICAgICBhc3NlcnQhKHVzICYmIGR2b3Jhayk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFfbGF5b3V0c19yZWdpc3RyeV9pZF9jb21lc19mcm9tX2l0c19oaWdoX3dvcmQoKSB7DQogICAgICAgIGFzc2VydF9lcSEoa2xpZF9vZigweDA0MDlfMDQwOSksIEtsaWQ6OktleSgiMDAwMDA0MDkiLmludG8oKSksICJVUyIpOw0KICAgICAgICBhc3NlcnRfZXEhKGtsaWRfb2YoMHgwNDBDXzA0MDkpLCBLbGlkOjpLZXkoIjAwMDAwNDBDIi5pbnRvKCkpLCAiRW5nbGlzaCB0eXBlZCBvbiB0aGUgRnJlbmNoIGtleWJvYXJkIik7DQogICAgICAgIGFzc2VydF9lcSEoa2xpZF9vZigweEYwMDJfMDQwOXUzMiBhcyBpMzIgYXMgaXNpemUpLCBLbGlkOjpMYXlvdXRJZCgweDAwMDIpLCAiYSB2YXJpYW50LCBzdWNoIGFzIER2b3JhayIpOw0KICAgICAgICBhc3NlcnRfZXEhKGtsaWRfb2YoMHhFMDAxXzA4MDR1MzIgYXMgaTMyIGFzIGlzaXplKSwgS2xpZDo6S2V5KCJFMDAxMDgwNCIuaW50bygpKSwgImFuIGlucHV0IG1ldGhvZCIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBsYXlvdXRzX3NoYXJpbmdfYV9sYW5ndWFnZV9hcmVfdG9sZF9hcGFydF9ieV90aGVpcl9rZXlib2FyZCgpIHsNCiAgICAgICAgLy8gIzYwOiB0d28gRW5nbGlzaCAoVW5pdGVkIFN0YXRlcykgYW5kIHR3byBBcmFiaWMgKFR1bmlzaWEpIGxheW91dHMuDQogICAgICAgIGxldCByb3dzID0gdmVjIVsoMSwgIkVuZ2xpc2ggKFVuaXRlZCBTdGF0ZXMpIi50b19zdHJpbmcoKSksICgyLCAiQXJhYmljIChUdW5pc2lhKSIuaW50bygpKSwgKDMsICJFbmdsaXNoIChVbml0ZWQgU3RhdGVzKSIuaW50bygpKSwgKDQsICJBcmFiaWMgKFR1bmlzaWEpIi5pbnRvKCkpXTsNCiAgICAgICAgbGV0IGtleWJvYXJkID0gfGg6IGlzaXplfCBTb21lKFsiVVMiLCAiQXJhYmljICgxMDEpIiwgIkZyZW5jaCIsICJGcmVuY2giXVtoIGFzIHVzaXplIC0gMV0udG9fc3RyaW5nKCkpOw0KICAgICAgICBsZXQgbmFtZXM6IFZlYzxTdHJpbmc+ID0gZGlzdGluY3Qocm93cywga2V5Ym9hcmQpLmludG9faXRlcigpLm1hcCh8bHwgbC5uYW1lKS5jb2xsZWN0KCk7DQogICAgICAgIGFzc2VydF9lcSEobmFtZXMsIFsiRW5nbGlzaCAoVW5pdGVkIFN0YXRlcykgwrcgVVMiLCAiQXJhYmljIChUdW5pc2lhKSDCtyBBcmFiaWMgKDEwMSkiLCAiRW5nbGlzaCAoVW5pdGVkIFN0YXRlcykgwrcgRnJlbmNoIiwgIkFyYWJpYyAoVHVuaXNpYSkgwrcgRnJlbmNoIl0pOw0KICAgICAgICAvLyBPbmUgbGF5b3V0IHBlciBsYW5ndWFnZToganVzdCB0aGUgbGFuZ3VhZ2UsIGFuZCBubyBrZXlib2FyZCBsb29rZWQgdXAuDQogICAgICAgIGxldCBvbmUgPSBkaXN0aW5jdCh2ZWMhWygxLCAiRW5nbGlzaCAoVW5pdGVkIFN0YXRlcykiLnRvX3N0cmluZygpKSwgKDIsICJBcmFiaWMgKFR1bmlzaWEpIi5pbnRvKCkpXSwgfF98IHBhbmljISgibm90IG5lZWRlZCIpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShvbmUuaXRlcigpLm1hcCh8bHwgbC5uYW1lLmFzX3N0cigpKS5jb2xsZWN0Ojo8VmVjPF8+PigpLCBbIkVuZ2xpc2ggKFVuaXRlZCBTdGF0ZXMpIiwgIkFyYWJpYyAoVHVuaXNpYSkiXSk7DQogICAgICAgIC8vIE5vIGtleWJvYXJkIG5hbWUgZm91bmQ6IHRoZSBsYW5ndWFnZSBhbG9uZS4NCiAgICAgICAgYXNzZXJ0X2VxIShkaXN0aW5jdCh2ZWMhWygxLCAiWCIudG9fc3RyaW5nKCkpLCAoMiwgIlgiLmludG8oKSldLCB8X3wgTm9uZSlbMF0ubmFtZSwgIlgiKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYV9sYXlvdXRzX2xhbmd1YWdlX2lzX2l0c19sb3dfd29yZCgpIHsNCiAgICAgICAgLy8gRW5nbGlzaCAoSW5kaWEpIHR5cGVkIHdpdGggdGhlIFVTIGtleWJvYXJkLg0KICAgICAgICBhc3NlcnRfZXEhKGxhbmdfaWQoMHgwNDA5XzQwMDkpLCAweDQwMDkpOw0KICAgICAgICBhc3NlcnRfZXEhKGxhbmdfaWQoMHgwNDA5XzA0MDkpLCAweDA0MDkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiB0aGVfbGFiZWxfaXNfdGhlX2xhbmd1YWdlX292ZXJfaXRzX3JlZ2lvbl9pbl9jYXBpdGFscygpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShsYWJlbCgiZW5nIiwgIklOIiksIFNvbWUoTGFuZ0xhYmVsIHsgbGFuZzogIkVORyIuaW50bygpLCByZWdpb246ICJJTiIuaW50bygpIH0pKTsNCiAgICAgICAgYXNzZXJ0X2VxIShsYWJlbCgiIGhpbiAiLCAiIiksIFNvbWUoTGFuZ0xhYmVsIHsgbGFuZzogIkhJTiIuaW50bygpLCByZWdpb246IFN0cmluZzo6bmV3KCkgfSkpOw0KICAgICAgICBhc3NlcnRfZXEhKGxhYmVsKCIiLCAiVVMiKSwgTm9uZSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHRoZV9tZW51X2xpc3RzX2V2ZXJ5X2xheW91dF9pbl9vcmRlcl9hbmRfbWFya3NfdGhlX2N1cnJlbnRfb25lKCkgew0KICAgICAgICBsZXQgYWxsID0gW0xheW91dCB7IGhrbDogMSwgbmFtZTogIkVuZ2xpc2ggKEluZGlhKSIuaW50bygpIH0sIExheW91dCB7IGhrbDogMiwgbmFtZTogIkhpbmRpIChJbmRpYSkiLmludG8oKSB9XTsNCiAgICAgICAgYXNzZXJ0X2VxIShyb3dzKCZhbGwsIDIpLCB2ZWMhWygxLCAiRW5nbGlzaCAoSW5kaWEpIi50b19zdHJpbmcoKSwgZmFsc2UpLCAoMiwgIkhpbmRpIChJbmRpYSkiLnRvX3N0cmluZygpLCB0cnVlKV0pOw0KICAgICAgICBhc3NlcnQhKHJvd3MoJltdLCAyKS5pc19lbXB0eSgpKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gaXRfc2hvd3Nfb25seV93aXRoX21vcmVfdGhhbl9vbmVfbGFuZ3VhZ2VfdG9fc3dpdGNoX2JldHdlZW4oKSB7DQogICAgICAgIGFzc2VydCEoIXdvcnRoX3Nob3dpbmcodHJ1ZSwgMCkpOw0KICAgICAgICBhc3NlcnQhKCF3b3J0aF9zaG93aW5nKHRydWUsIDEpKTsNCiAgICAgICAgYXNzZXJ0ISh3b3J0aF9zaG93aW5nKHRydWUsIDIpKTsNCiAgICAgICAgYXNzZXJ0ISghd29ydGhfc2hvd2luZyhmYWxzZSwgMykpOw0KICAgIH0NCg0KICAgIC8vLyBSZWFkcyB0aGlzIFBDJ3Mga2V5Ym9hcmQgbGFuZ3VhZ2VzOyBwcmludHMgb25seSBhIGNvdW50IGFuZCB5ZXMvbm8uDQogICAgI1t0ZXN0XQ0KICAgICNbaWdub3JlXQ0KICAgIGZuIGxpdmVfbGFuZ19yZWFkc190aGVfY3VycmVudF9sYW5ndWFnZSgpIHsNCiAgICAgICAgbGV0IGwgPSBjdXJyZW50KCk7DQogICAgICAgIHByaW50bG4hKCJsYXlvdXRzPXt9IGN1cnJlbnRfZm91bmQ9e30gaGFzX3JlZ2lvbj17fSIsIGxheW91dHMoKSwgbC5pc19zb21lKCksIGwuaXNfc29tZV9hbmQofGx8ICFsLnJlZ2lvbi5pc19lbXB0eSgpKSk7DQogICAgfQ0KfQ0K
+//! The keyboard language on the dock (#21). It shows only when there is
+//! more than one to switch between; a click lists them to pick from.
+
+use windows::Win32::Foundation::{HWND, LPARAM, WPARAM};
+use windows::Win32::Globalization::{GetLocaleInfoEx, LCIDToLocaleName, LOCALE_SISO639LANGNAME2, LOCALE_SISO3166CTRYNAME, LOCALE_SLOCALIZEDDISPLAYNAME};
+use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, CoCreateInstance};
+use windows::Win32::System::Registry::{HKEY, HKEY_LOCAL_MACHINE, KEY_READ, RRF_RT_REG_SZ, RegCloseKey, RegEnumKeyExW, RegGetValueW, RegOpenKeyExW};
+use windows::Win32::System::SystemServices::LOCALE_NAME_MAX_LENGTH;
+use windows::Win32::UI::TextServices::{
+    CLSID_TF_InputProcessorProfiles, ITfInputProcessorProfileMgr, TF_IPPMF_DONTCARECURRENTINPUTLANGUAGE, TF_IPPMF_FORSESSION, TF_PROFILETYPE_KEYBOARDLAYOUT,
+};
+use windows::Win32::UI::Input::KeyboardAndMouse::{GetKeyboardLayout, GetKeyboardLayoutList, HKL};
+use windows::Win32::UI::WindowsAndMessaging::{GetForegroundWindow, GetWindowThreadProcessId, PostMessageW, WM_INPUTLANGCHANGEREQUEST};
+use windows::Win32::UI::Shell::SHLoadIndirectString;
+use windows::core::{GUID, HSTRING, PCWSTR, PWSTR, Result};
+
+use crate::log;
+
+/// What the dock shows: the language over its region, as Windows' taskbar does.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct LangLabel {
+    /// Three letters, such as "ENG".
+    pub lang: String,
+    /// Two letters, such as "IN"; empty when Windows gives none.
+    pub region: String,
+}
+
+/// One installed keyboard layout, as the language menu lists it.
+#[derive(Clone, Debug, PartialEq, Eq)]
+pub struct Layout {
+    pub hkl: isize,
+    /// Its language in the user's words, such as "English (India)".
+    pub name: String,
+}
+
+/// The menu's lines: (layout, name, whether it is the one in use).
+pub fn rows(all: &[Layout], current: isize) -> Vec<(isize, String, bool)> {
+    all.iter().map(|l| (l.hkl, l.name.clone(), l.hkl == current)).collect()
+}
+
+/// The dock's label for a language's three letters and region's two.
+pub fn label(lang: &str, region: &str) -> Option<LangLabel> {
+    let lang = lang.trim().to_uppercase();
+    (!lang.is_empty()).then(|| LangLabel { lang, region: region.trim().to_uppercase() })
+}
+
+/// Shown when switched on and there is another language to switch to.
+pub fn worth_showing(on: bool, layouts: usize) -> bool {
+    on && layouts > 1
+}
+
+/// How many keyboard layouts are installed.
+pub fn layouts() -> usize {
+    unsafe { GetKeyboardLayoutList(None) }.max(0) as usize
+}
+
+/// The layout typed in the window in front (all windows by default).
+pub fn current_hkl() -> isize {
+    // SAFETY: plain queries.
+    unsafe { GetKeyboardLayout(GetWindowThreadProcessId(GetForegroundWindow(), None)).0 as isize }
+}
+
+/// The language typed in the window in front.
+pub fn current() -> Option<LangLabel> {
+    label(&locale_info(current_hkl(), LOCALE_SISO639LANGNAME2)?, &locale_info(current_hkl(), LOCALE_SISO3166CTRYNAME).unwrap_or_default())
+}
+
+/// Every installed layout, in Windows' order.
+pub fn installed() -> Vec<Layout> {
+    let mut all = vec![HKL::default(); layouts()];
+    // SAFETY: the buffer is as long as Windows said.
+    let n = unsafe { GetKeyboardLayoutList(Some(&mut all)) }.max(0) as usize;
+    all.truncate(n);
+    let rows = all
+        .into_iter()
+        .map(|h| h.0 as isize)
+        .map(|hkl| (hkl, locale_info(hkl, LOCALE_SLOCALIZEDDISPLAYNAME).unwrap_or_else(|| format!("{:04X}", hkl & 0xFFFF))))
+        .collect();
+    distinct(rows, keyboard_name)
+}
+
+/// The layouts with their names; layouts sharing a language name also say
+/// their keyboard (`keyboard`), as Windows' own switcher does (#60).
+fn distinct(rows: Vec<(isize, String)>, keyboard: impl Fn(isize) -> Option<String>) -> Vec<Layout> {
+    let shared = |name: &str| rows.iter().filter(|(_, n)| n == name).count() > 1;
+    rows.iter()
+        .map(|(hkl, name)| {
+            let name = match shared(name).then(|| keyboard(*hkl)).flatten() {
+                Some(k) => format!("{name} \u{b7} {k}"),
+                None => name.clone(),
+            };
+            Layout { hkl: *hkl, name }
+        })
+        .collect()
+}
+
+/// Where a layout's keyboard is described, under Windows' keyboard layouts.
+#[derive(Clone, Debug, PartialEq, Eq)]
+enum Klid {
+    /// Its key's name, such as "0000040C".
+    Key(String),
+    /// A variant (Dvorak and such): the key whose "Layout Id" is this.
+    LayoutId(u16),
+}
+
+/// Where layout `hkl`'s keyboard is described: its high word names it.
+fn klid_of(hkl: isize) -> Klid {
+    let hkl = hkl as usize & 0xFFFF_FFFF;
+    let high = (hkl >> 16) as u16;
+    match high & 0xF000 {
+        0xF000 => Klid::LayoutId(high & 0x0FFF),
+        // An input method is named by the whole handle.
+        0xE000 => Klid::Key(format!("{hkl:08X}")),
+        _ => Klid::Key(format!("{high:08X}")),
+    }
+}
+
+const LAYOUTS_KEY: &str = "SYSTEM\\CurrentControlSet\\Control\\Keyboard Layouts";
+
+/// A text value under the local machine's registry.
+fn reg_text(path: &str, value: &str) -> Option<String> {
+    let mut buf = [0u16; 260];
+    let mut len = (buf.len() * 2) as u32;
+    // SAFETY: the buffer outlives the call, and `len` is its size in bytes.
+    unsafe { RegGetValueW(HKEY_LOCAL_MACHINE, &HSTRING::from(path), &HSTRING::from(value), RRF_RT_REG_SZ, None, Some(buf.as_mut_ptr().cast()), Some(&mut len)) }
+        .ok()
+        .ok()?;
+    let n = (len as usize / 2).saturating_sub(1);
+    Some(String::from_utf16_lossy(&buf[..n])).filter(|s| !s.is_empty())
+}
+
+/// The key under Windows' keyboard layouts whose "Layout Id" is `id`.
+fn key_with_layout_id(id: u16) -> Option<String> {
+    let mut key = HKEY::default();
+    // SAFETY: the key is closed below; the name buffer outlives each call.
+    unsafe {
+        RegOpenKeyExW(HKEY_LOCAL_MACHINE, &HSTRING::from(LAYOUTS_KEY), None, KEY_READ, &mut key).ok().ok()?;
+        let mut found = None;
+        for i in 0.. {
+            let mut name = [0u16; 64];
+            let mut len = name.len() as u32;
+            if RegEnumKeyExW(key, i, Some(PWSTR(name.as_mut_ptr())), &mut len, None, None, None, None).is_err() {
+                break;
+            }
+            let sub = String::from_utf16_lossy(&name[..len as usize]);
+            if reg_text(&format!("{LAYOUTS_KEY}\\{sub}"), "Layout Id").and_then(|v| u16::from_str_radix(v.trim(), 16).ok()) == Some(id) {
+                found = Some(sub);
+                break;
+            }
+        }
+        let _ = RegCloseKey(key);
+        found
+    }
+}
+
+/// A "@file,-id" text in the user's language.
+fn indirect(text: &str) -> Option<String> {
+    let mut buf = [0u16; 260];
+    // SAFETY: the buffer outlives the call.
+    unsafe { SHLoadIndirectString(&HSTRING::from(text), &mut buf, None) }.ok()?;
+    let n = buf.iter().position(|&c| c == 0).unwrap_or(buf.len());
+    Some(String::from_utf16_lossy(&buf[..n])).filter(|s| !s.is_empty())
+}
+
+/// The keyboard of layout `hkl` in the user's words, such as "French".
+fn keyboard_name(hkl: isize) -> Option<String> {
+    let key = match klid_of(hkl) {
+        Klid::Key(k) => k,
+        Klid::LayoutId(id) => key_with_layout_id(id)?,
+    };
+    let path = format!("{LAYOUTS_KEY}\\{key}");
+    reg_text(&path, "Layout Display Name").and_then(|t| indirect(&t)).or_else(|| reg_text(&path, "Layout Text"))
+}
+
+/// Types with `hkl` from now on, in every app as Windows' own language
+/// switcher does (#37). Only asking `window`, the app in front, did nothing
+/// once our menu had taken the focus: Windows ignores the request from an
+/// app in the background. It is asked too, for the setting that gives each
+/// app its own language.
+pub fn switch_to(window: isize, hkl: isize) {
+    if let Err(e) = switch_session(hkl) {
+        log::debug(&format!("lang: session switch failed: {e}"));
+    }
+    // SAFETY: posting to a window that may be gone only fails.
+    unsafe {
+        let _ = PostMessageW(Some(HWND(window as *mut _)), WM_INPUTLANGCHANGEREQUEST, WPARAM(0), LPARAM(hkl));
+    }
+}
+
+/// The language of layout `hkl`: its low word.
+fn lang_id(hkl: isize) -> u16 {
+    (hkl & 0xFFFF) as u16
+}
+
+/// Switches the whole session to `hkl` through the text services.
+fn switch_session(hkl: isize) -> Result<()> {
+    let none = GUID::zeroed();
+    // SAFETY: COM is set up on this (the UI) thread; the GUIDs outlive the call.
+    unsafe {
+        let mgr: ITfInputProcessorProfileMgr = CoCreateInstance(&CLSID_TF_InputProcessorProfiles, None, CLSCTX_INPROC_SERVER)?;
+        mgr.ActivateProfile(TF_PROFILETYPE_KEYBOARDLAYOUT, lang_id(hkl), &none, &none, HKL(hkl as *mut _), TF_IPPMF_FORSESSION | TF_IPPMF_DONTCARECURRENTINPUTLANGUAGE)
+    }
+}
+
+/// Something about a layout's language, from Windows' locale data.
+fn locale_info(hkl: isize, what: u32) -> Option<String> {
+    let lang_id = (hkl as usize & 0xFFFF) as u32;
+    let mut name = [0u16; LOCALE_NAME_MAX_LENGTH as usize];
+    // SAFETY: the buffers outlive the calls.
+    unsafe {
+        if LCIDToLocaleName(lang_id, Some(&mut name), 0) == 0 {
+            return None;
+        }
+        let mut buf = [0u16; 128];
+        let n = GetLocaleInfoEx(PCWSTR(name.as_ptr()), what, Some(&mut buf));
+        (n > 1).then(|| String::from_utf16_lossy(&buf[..n as usize - 1]))
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    /// Live check (run with --ignored): every installed layout's keyboard
+    /// is named. Prints counts only.
+    #[test]
+    #[ignore]
+    fn live_lang_names_every_keyboard() {
+        let mut all = vec![HKL::default(); layouts()];
+        let n = unsafe { GetKeyboardLayoutList(Some(&mut all)) }.max(0) as usize;
+        let named = all[..n].iter().filter(|h| keyboard_name(h.0 as isize).is_some()).count();
+        // The US keyboard and a Dvorak variant are on every Windows.
+        let us = keyboard_name(0x0409_0409).is_some();
+        let dvorak = keyboard_name(0xF002_0409u32 as i32 as isize).is_some();
+        println!("layouts {n} named {named} us {us} dvorak {dvorak}");
+        assert!(us && dvorak);
+    }
+
+    #[test]
+    fn a_layouts_registry_id_comes_from_its_high_word() {
+        assert_eq!(klid_of(0x0409_0409), Klid::Key("00000409".into()), "US");
+        assert_eq!(klid_of(0x040C_0409), Klid::Key("0000040C".into()), "English typed on the French keyboard");
+        assert_eq!(klid_of(0xF002_0409u32 as i32 as isize), Klid::LayoutId(0x0002), "a variant, such as Dvorak");
+        assert_eq!(klid_of(0xE001_0804u32 as i32 as isize), Klid::Key("E0010804".into()), "an input method");
+    }
+
+    #[test]
+    fn layouts_sharing_a_language_are_told_apart_by_their_keyboard() {
+        // #60: two English (United States) and two Arabic (Tunisia) layouts.
+        let rows = vec![(1, "English (United States)".to_string()), (2, "Arabic (Tunisia)".into()), (3, "English (United States)".into()), (4, "Arabic (Tunisia)".into())];
+        let keyboard = |h: isize| Some(["US", "Arabic (101)", "French", "French"][h as usize - 1].to_string());
+        let names: Vec<String> = distinct(rows, keyboard).into_iter().map(|l| l.name).collect();
+        assert_eq!(names, ["English (United States) · US", "Arabic (Tunisia) · Arabic (101)", "English (United States) · French", "Arabic (Tunisia) · French"]);
+        // One layout per language: just the language, and no keyboard looked up.
+        let one = distinct(vec![(1, "English (United States)".to_string()), (2, "Arabic (Tunisia)".into())], |_| panic!("not needed"));
+        assert_eq!(one.iter().map(|l| l.name.as_str()).collect::<Vec<_>>(), ["English (United States)", "Arabic (Tunisia)"]);
+        // No keyboard name found: the language alone.
+        assert_eq!(distinct(vec![(1, "X".to_string()), (2, "X".into())], |_| None)[0].name, "X");
+    }
+
+    #[test]
+    fn a_layouts_language_is_its_low_word() {
+        // English (India) typed with the US keyboard.
+        assert_eq!(lang_id(0x0409_4009), 0x4009);
+        assert_eq!(lang_id(0x0409_0409), 0x0409);
+    }
+
+    #[test]
+    fn the_label_is_the_language_over_its_region_in_capitals() {
+        assert_eq!(label("eng", "IN"), Some(LangLabel { lang: "ENG".into(), region: "IN".into() }));
+        assert_eq!(label(" hin ", ""), Some(LangLabel { lang: "HIN".into(), region: String::new() }));
+        assert_eq!(label("", "US"), None);
+    }
+
+    #[test]
+    fn the_menu_lists_every_layout_in_order_and_marks_the_current_one() {
+        let all = [Layout { hkl: 1, name: "English (India)".into() }, Layout { hkl: 2, name: "Hindi (India)".into() }];
+        assert_eq!(rows(&all, 2), vec![(1, "English (India)".to_string(), false), (2, "Hindi (India)".to_string(), true)]);
+        assert!(rows(&[], 2).is_empty());
+    }
+
+    #[test]
+    fn it_shows_only_with_more_than_one_language_to_switch_between() {
+        assert!(!worth_showing(true, 0));
+        assert!(!worth_showing(true, 1));
+        assert!(worth_showing(true, 2));
+        assert!(!worth_showing(false, 3));
+    }
+
+    /// Reads this PC's keyboard languages; prints only a count and yes/no.
+    #[test]
+    #[ignore]
+    fn live_lang_reads_the_current_language() {
+        let l = current();
+        println!("layouts={} current_found={} has_region={}", layouts(), l.is_some(), l.is_some_and(|l| !l.region.is_empty()));
+    }
+}

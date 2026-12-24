@@ -1,1 +1,533 @@
-Ly8hIENhbGVuZGFycyBmb2xsb3dlZCBieSB0aGVpciBzZWNyZXQgbGluayAoR29vZ2xlIENhbGVuZGFyLCBPdXRsb29rLAovLyEgVG9kb2lzdCk6IHJlYWQgb25seSwgbmV2ZXIgd3JpdHRlbiB0by4gVGhlIGxpbmtzIGFyZSBrZXB0IHNlYWxlZCBmb3IgdGhpcwovLyEgV2luZG93cyB1c2VyIGluIGBkYXRhXGNhbGVuZGFycy5qc29uYCAoc2VlIGBjbGlwYm9hcmQ6OnNlY3JldGApLCBhbmQgdGhlCi8vISBldmVudHMgZmV0Y2hlZCBldmVyeSBoYWxmIGhvdXIgYW5kIGtlcHQgaW4gbWVtb3J5IG9ubHkuCgp1c2Ugc3RkOjpjb2xsZWN0aW9uczo6SGFzaFNldDsKdXNlIHN0ZDo6c3luYzo6bXBzYzo6e3NlbGYsIFJlY2VpdmVyLCBTZW5kZXJ9Owp1c2Ugc3RkOjpzeW5jOjphdG9taWM6OntBdG9taWNCb29sLCBBdG9taWNVNjQsIE9yZGVyaW5nfTsKdXNlIHN0ZDo6c3luYzo6e011dGV4LCBPbmNlTG9ja307CnVzZSBzdGQ6OnRpbWU6OntEdXJhdGlvbiwgSW5zdGFudH07Cgp1c2Ugc2VyZGU6OntEZXNlcmlhbGl6ZSwgU2VyaWFsaXplfTsKCnVzZSBzdXBlcjo6ZGF0ZXM6OkRheTsKdXNlIHN1cGVyOjppY3M6OntzZWxmLCBFdmVudH07CnVzZSBzdXBlcjo6cmVtaW5kOwp1c2Ugc3VwZXI6OndvcmRzOjpEQVlfTUlOOwp1c2UgY3JhdGU6OmNsaXBib2FyZDo6c2VjcmV0Owp1c2UgY3JhdGU6OmNvbmZpZzo6e1JnYmEsIGRhdGFfZGlyfTsKdXNlIGNyYXRlOjpldmVudHM6OntBcHBFdmVudCwgRXZlbnRTZW5kZXJ9Owp1c2UgY3JhdGU6Om5ldDo6e3NlbGYsIE5ldH07CnVzZSBjcmF0ZTo6e2tlcHQsIGxvZ307CgovLy8gSG93IG9mdGVuIHRoZSBldmVudHMgYXJlIGZldGNoZWQgYWdhaW4uCmNvbnN0IEVWRVJZOiBEdXJhdGlvbiA9IER1cmF0aW9uOjpmcm9tX3NlY3MoMzAgKiA2MCk7Ci8vLyBIb3cgb2Z0ZW4gdGhlIGNsb2NrIGlzIGxvb2tlZCBhdCBmb3IgdGhlIG5vdGVzIGJlZm9yZSBldmVudHMuCmNvbnN0IExPT0s6IER1cmF0aW9uID0gRHVyYXRpb246OmZyb21fc2VjcygyMCk7Ci8vLyBUaGUgbm90ZSBjb21lcyB0aGlzIGxvbmcgYmVmb3JlIGFuIGV2ZW50IChtaW51dGVzKS4KcHViIGNvbnN0IE5PVEVfQkVGT1JFOiBpNjQgPSAxMDsKLy8vIFRoZSBkYXlzIGtlcHQsIGFyb3VuZCB0b2RheS4KY29uc3QgREFZU19CQUNLOiBpNjQgPSA2MjsKY29uc3QgREFZU19PTjogaTY0ID0gNDAwOwpjb25zdCBNT1NUX0ZFRURTOiB1c2l6ZSA9IDg7CmNvbnN0IExPTkdFU1RfTElOSzogdXNpemUgPSAyMDQ4OwovLy8gQSBsYXJnZXIgY2FsZW5kYXIgZmlsZSBpcyByZWZ1c2VkLgpjb25zdCBNT1NUX0JZVEVTOiB1MzIgPSAxMCAqIDEwMjQgKiAxMDI0OwovLy8gT25lIGNvbG91ciBwZXIgY2FsZW5kYXIsIGluIHR1cm4uCmNvbnN0IENPTE9VUlM6IFtSZ2JhOyA2XSA9IFsKICAgIFJnYmEoMHg0QywgMHg5QSwgMHhGRiwgMHhGRiksCiAgICBSZ2JhKDB4MzQsIDB4QzcsIDB4NTksIDB4RkYpLAogICAgUmdiYSgweEZGLCAweDlGLCAweDBBLCAweEZGKSwKICAgIFJnYmEoMHhGRiwgMHg1RSwgMHg4QSwgMHhGRiksCiAgICBSZ2JhKDB4QjQsIDB4N0MsIDB4RkYsIDB4RkYpLAogICAgUmdiYSgweDMwLCAweEM4LCAweEM4LCAweEZGKSwKXTsKCi8vLyBPbmUgY2FsZW5kYXIgYXMga2VwdCBvbiBkaXNrLgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldCnN0cnVjdCBLZXB0IHsKICAgIG5hbWU6IFN0cmluZywKICAgIC8vLyBUaGUgbGluaywgc2VhbGVkLgogICAgbGluazogU3RyaW5nLAogICAgY29sb3VyOiB1c2l6ZSwKfQoKLy8vIE9uZSBjYWxlbmRhciBmb2xsb3dlZC4KI1tkZXJpdmUoQ2xvbmUsIFBhcnRpYWxFcSldCnB1YiBzdHJ1Y3QgRmVlZCB7CiAgICAvLy8gSXRzIGV2ZW50cyBhcmUga25vd24gYnkgaXQsIHdoaWxlIHRoZSBhcHAgcnVucy4KICAgIGlkOiB1NjQsCiAgICBwdWIgbmFtZTogU3RyaW5nLAogICAgbGluazogU3RyaW5nLAogICAgcHViIGNvbG91cjogUmdiYSwKICAgIGNvbG91cl9pbmRleDogdXNpemUsCiAgICAvLy8gRXZlbnRzIGZvdW5kIHRoZSBsYXN0IHRpbWUgaXQgd2FzIHJlYWQ7IGBOb25lYCBiZWZvcmUuCiAgICBwdWIgY291bnQ6IE9wdGlvbjx1c2l6ZT4sCn0KCi8vLyBXaXRob3V0IHRoZSBsaW5rOiBpdCBpcyBzZWNyZXQuCmltcGwgc3RkOjpmbXQ6OkRlYnVnIGZvciBGZWVkIHsKICAgIGZuIGZtdCgmc2VsZiwgZjogJm11dCBzdGQ6OmZtdDo6Rm9ybWF0dGVyPCdfPikgLT4gc3RkOjpmbXQ6OlJlc3VsdCB7CiAgICAgICAgZi5kZWJ1Z19zdHJ1Y3QoIkZlZWQiKS5maWVsZCgiaWQiLCAmc2VsZi5pZCkuZmllbGQoIm5hbWUiLCAmc2VsZi5uYW1lKS5maWVsZCgiY29sb3VyX2luZGV4IiwgJnNlbGYuY29sb3VyX2luZGV4KS5maWVsZCgiY291bnQiLCAmc2VsZi5jb3VudCkuZmluaXNoKCkKICAgIH0KfQoKc3RhdGljIE5FWFRfSUQ6IEF0b21pY1U2NCA9IEF0b21pY1U2NDo6bmV3KDEpOwoKZm4gbmV3X2lkKCkgLT4gdTY0IHsKICAgIE5FWFRfSUQuZmV0Y2hfYWRkKDEsIE9yZGVyaW5nOjpSZWxheGVkKQp9CgovLy8gV2hlcmUgYWRkaW5nIGEgbGluayBzdGFuZHMsIGZvciBTZXR0aW5ncy4KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEsIERlZmF1bHQpXQpwdWIgZW51bSBDaGVjayB7CiAgICAjW2RlZmF1bHRdCiAgICBJZGxlLAogICAgQ2hlY2tpbmcsCiAgICBGb3VuZCB7IG5hbWU6IFN0cmluZywgZXZlbnRzOiB1c2l6ZSB9LAogICAgLy8vIE5vdCBhIHdlYiBsaW5rIHRoYXQgc3RhcnRzIHdpdGggaHR0cHM6Ly8gb3Igd2ViY2FsOi8vLgogICAgTm90QUxpbmssCiAgICAvLy8gVGhlIHBhZ2UgYW5zd2VyZWQsIGJ1dCB3aXRoIHNvbWV0aGluZyBlbHNlIChvZnRlbiBhIHNpZ24taW4gcGFnZToKICAgIC8vLyB0aGUgbGluayBpcyB0aGUgY2FsZW5kYXIncyBwdWJsaWMgb25lLCBub3QgaXRzIHNlY3JldCBvbmUpLgogICAgTm90Q2FsZW5kYXIsCiAgICBOb0Fuc3dlciwKICAgIEFscmVhZHksCiAgICBUb29NYW55LAp9CgojW2Rlcml2ZShEZWZhdWx0KV0Kc3RydWN0IFN0YXRlIHsKICAgIC8vLyBUaGUgY2FsZW5kYXJzIHdlcmUgcmVhZCBmcm9tIGRpc2suCiAgICBsb2FkZWQ6IGJvb2wsCiAgICBmZWVkczogVmVjPEZlZWQ+LAogICAgLy8vIEVhY2ggd2l0aCB0aGUgaWQgb2YgdGhlIGZlZWQgaXQgY2FtZSBmcm9tLgogICAgZXZlbnRzOiBWZWM8KHU2NCwgRXZlbnQpPiwKICAgIGNoZWNrOiBDaGVjaywKfQoKc3RhdGljIFNUQVRFOiBNdXRleDxTdGF0ZT4gPSBNdXRleDo6bmV3KFN0YXRlIHsgbG9hZGVkOiBmYWxzZSwgZmVlZHM6IFZlYzo6bmV3KCksIGV2ZW50czogVmVjOjpuZXcoKSwgY2hlY2s6IENoZWNrOjpJZGxlIH0pOwovLy8gV2hldGhlciBhIG5vdGUgY29tZXMgYmVmb3JlIGV2ZW50cyAoYFtjYWxlbmRhcl0gbm90ZXNgKS4Kc3RhdGljIE5PVEVTOiBBdG9taWNCb29sID0gQXRvbWljQm9vbDo6bmV3KHRydWUpOwoKcHViIGZuIHNldF9ub3RlcyhvbjogYm9vbCkgewogICAgTk9URVMuc3RvcmUob24sIE9yZGVyaW5nOjpSZWxheGVkKTsKfQoKLy8vIFRlbGxzIHRoZSBmZXRjaGluZyB0aHJlYWQgdG8gZmV0Y2ggbm93LgpzdGF0aWMgV0FLRTogT25jZUxvY2s8TXV0ZXg8U2VuZGVyPCgpPj4+ID0gT25jZUxvY2s6Om5ldygpOwoKLy8vIFRoZSBjYWxlbmRhcnMsIHJlYWQgZnJvbSBkaXNrIHRoZSBmaXJzdCB0aW1lLgpmbiBzdGF0ZSgpIC0+IHN0ZDo6c3luYzo6TXV0ZXhHdWFyZDwnc3RhdGljLCBTdGF0ZT4gewogICAgbGV0IG11dCBzID0gU1RBVEUubG9jaygpLnVud3JhcF9vcl9lbHNlKHxlfCBlLmludG9faW5uZXIoKSk7CiAgICBpZiAhcy5sb2FkZWQgewogICAgICAgIHMuZmVlZHMgPSBsb2FkKCk7CiAgICAgICAgcy5sb2FkZWQgPSB0cnVlOwogICAgfQogICAgcwp9CgpmbiBmaWxlKCkgLT4gc3RkOjpwYXRoOjpQYXRoQnVmIHsKICAgIGRhdGFfZGlyKCkuam9pbigiY2FsZW5kYXJzLmpzb24iKQp9CgovLy8gTG9hZHMgdGhlIGNhbGVuZGFycyBhbmQgZmV0Y2hlcyB0aGVpciBldmVudHMgbm93IGFuZCBldmVyeSBoYWxmIGhvdXIsCi8vLyB3aXRoIGEgbm90ZSBgTk9URV9CRUZPUkVgIG1pbnV0ZXMgYmVmb3JlIGVhY2ggKHNlZSBgc2V0X25vdGVzYCkuCnB1YiBmbiBzdGFydCh0eDogRXZlbnRTZW5kZXIpIHsKICAgIGlmIFdBS0UuZ2V0KCkuaXNfc29tZSgpIHsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBsZXQgKHdha2UsIHdva2VuKSA9IG1wc2M6OmNoYW5uZWwoKTsKICAgIGlmIFdBS0Uuc2V0KE11dGV4OjpuZXcod2FrZSkpLmlzX2VycigpIHsKICAgICAgICByZXR1cm47CiAgICB9CiAgICBuZXQ6OnNwYXduKCJjYWxlbmRhcnMiLCBtb3ZlIHx8IHJ1bigmdHgsICZ3b2tlbikpOwp9CgpmbiBsb2FkKCkgLT4gVmVjPEZlZWQ+IHsKICAgIGxldCBrZXB0OiBWZWM8S2VwdD4gPSBrZXB0Ojpsb2FkKCZmaWxlKCkpOwogICAga2VwdC5pbnRvX2l0ZXIoKQogICAgICAgIC5maWx0ZXJfbWFwKHxrfCB7CiAgICAgICAgICAgIGxldCBsaW5rID0gc2VjcmV0Ojp1bnNlYWwoJmsubGluayk/OwogICAgICAgICAgICBTb21lKEZlZWQgeyBpZDogbmV3X2lkKCksIG5hbWU6IGsubmFtZSwgbGluaywgY29sb3VyOiBDT0xPVVJTW2suY29sb3VyICUgQ09MT1VSUy5sZW4oKV0sIGNvbG91cl9pbmRleDogay5jb2xvdXIsIGNvdW50OiBOb25lIH0pCiAgICAgICAgfSkKICAgICAgICAuY29sbGVjdCgpCn0KCmZuIHNhdmUoZmVlZHM6ICZbRmVlZF0pIHsKICAgIGxldCBrZXB0OiBWZWM8S2VwdD4gPSBmZWVkcwogICAgICAgIC5pdGVyKCkKICAgICAgICAuZmlsdGVyX21hcCh8ZnwgewogICAgICAgICAgICBsZXQgbGluayA9IHNlY3JldDo6c2VhbCgmZi5saW5rKTsKICAgICAgICAgICAgaWYgbGluay5pc19ub25lKCkgewogICAgICAgICAgICAgICAgLy8gTmV2ZXIgdGhlIGxpbmsgaXRzZWxmLgogICAgICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgic2VhbGluZyB0aGUgbGluayBvZiBjYWxlbmRhciB7fSBmYWlsZWQ6IGl0IGlzbid0IGtlcHQiLCBmLmlkKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgU29tZShLZXB0IHsgbmFtZTogZi5uYW1lLmNsb25lKCksIGxpbms6IGxpbms/LCBjb2xvdXI6IGYuY29sb3VyX2luZGV4IH0pCiAgICAgICAgfSkKICAgICAgICAuY29sbGVjdCgpOwogICAgaWYgbGV0IEVycihlKSA9IGtlcHQ6OnNhdmUoJmZpbGUoKSwgJmtlcHQpIHsKICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJrZWVwaW5nIHRoZSBjYWxlbmRhcnMgZmFpbGVkOiB7ZX0iKSk7CiAgICB9Cn0KCmZuIHdha2UoKSB7CiAgICBpZiBsZXQgU29tZSh3KSA9IFdBS0UuZ2V0KCkgewogICAgICAgIGxldCBfID0gdy5sb2NrKCkudW53cmFwX29yX2Vsc2UofGV8IGUuaW50b19pbm5lcigpKS5zZW5kKCgpKTsKICAgIH0KfQoKZm4gcnVuKHR4OiAmRXZlbnRTZW5kZXIsIHdva2VuOiAmUmVjZWl2ZXI8KCk+KSB7CiAgICBsZXQgbXV0IGZldGNoZWQ6IE9wdGlvbjxJbnN0YW50PiA9IE5vbmU7CiAgICBsZXQgbXV0IG5vdGVkOiBIYXNoU2V0PChpNjQsIFN0cmluZyk+ID0gSGFzaFNldDo6bmV3KCk7CiAgICBsb29wIHsKICAgICAgICBpZiBmZXRjaGVkLmlzX25vbmVfb3IofHR8IHQuZWxhcHNlZCgpID49IEVWRVJZKSB7CiAgICAgICAgICAgIGZldGNoX2FsbCgpOwogICAgICAgICAgICBmZXRjaGVkID0gU29tZShJbnN0YW50Ojpub3coKSk7CiAgICAgICAgICAgIHR4LnNlbmQoQXBwRXZlbnQ6OkNhbGVuZGFyc0NoYW5nZWQpOwogICAgICAgIH0KICAgICAgICBpZiBOT1RFUy5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSB7CiAgICAgICAgICAgIGxldCBldmVudHM6IFZlYzxFdmVudD4gPSBzdGF0ZSgpLmV2ZW50cy5pdGVyKCkubWFwKHwoXywgZSl8IGUuY2xvbmUoKSkuY29sbGVjdCgpOwogICAgICAgICAgICBmb3IgZSBpbiBkdWUoJmV2ZW50cywgcmVtaW5kOjpub3coKSwgJm5vdGVkKSB7CiAgICAgICAgICAgICAgICBub3RlZC5pbnNlcnQoKGUuc3RhcnQsIGUudGl0bGUuY2xvbmUoKSkpOwogICAgICAgICAgICAgICAgdHguc2VuZChBcHBFdmVudDo6RXZlbnRTb29uIHsgd2hhdDogZS50aXRsZS5jbG9uZSgpLCBhdDogZS5zdGFydCB9KTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBtYXRjaCB3b2tlbi5yZWN2X3RpbWVvdXQoTE9PSykgewogICAgICAgICAgICBPaygoKSkgPT4gZmV0Y2hlZCA9IE5vbmUsCiAgICAgICAgICAgIEVycihtcHNjOjpSZWN2VGltZW91dEVycm9yOjpUaW1lb3V0KSA9PiB7fQogICAgICAgICAgICBFcnIobXBzYzo6UmVjdlRpbWVvdXRFcnJvcjo6RGlzY29ubmVjdGVkKSA9PiByZXR1cm4sCiAgICAgICAgfQogICAgfQp9CgovLy8gRXZlbnRzIHRoYXQgc3RhcnQgd2l0aGluIHRoZSBuZXh0IGBOT1RFX0JFRk9SRWAgbWludXRlcyBhbmQgd2VyZSBub3QKLy8vIG5vdGVkIHlldCAoYWxsLWRheSBvbmVzIG5ldmVyIGFyZSkuCmZuIGR1ZTwnYT4oZXZlbnRzOiAmJ2EgW0V2ZW50XSwgbm93OiBpNjQsIG5vdGVkOiAmSGFzaFNldDwoaTY0LCBTdHJpbmcpPikgLT4gVmVjPCYnYSBFdmVudD4gewogICAgZXZlbnRzLml0ZXIoKS5maWx0ZXIofGV8ICFlLmFsbF9kYXkgJiYgZS5zdGFydCA+IG5vdyAmJiBlLnN0YXJ0IC0gbm93IDw9IE5PVEVfQkVGT1JFICYmICFub3RlZC5jb250YWlucygmKGUuc3RhcnQsIGUudGl0bGUuY2xvbmUoKSkpKS5jb2xsZWN0KCkKfQoKLy8vIFRoZSB3aW5kb3cgb2YgZXZlbnRzIGtlcHQ6IGxvY2FsIG1pbnV0ZXMgYXJvdW5kIHRvZGF5LgpmbiB3aW5kb3coKSAtPiAoaTY0LCBpNjQpIHsKICAgIGxldCB0b2RheSA9IERheTo6dG9kYXkoKS5udW1iZXIoKTsKICAgICgodG9kYXkgLSBEQVlTX0JBQ0spICogREFZX01JTiwgKHRvZGF5ICsgREFZU19PTikgKiBEQVlfTUlOKQp9CgpmbiBsb2NhbCh0OiBjaHJvbm86OkRhdGVUaW1lPGNocm9ubzo6VXRjPikgLT4gY2hyb25vOjpOYWl2ZURhdGVUaW1lIHsKICAgIHQud2l0aF90aW1lem9uZSgmY2hyb25vOjpMb2NhbCkubmFpdmVfbG9jYWwoKQp9CgovLy8gVGhlIGNhbGVuZGFyIGJlaGluZCBgbGlua2A6IGBFcnJgIHdpdGggd2h5IG5vdC4KZm4gZmV0Y2gobGluazogJnN0cikgLT4gUmVzdWx0PChPcHRpb248U3RyaW5nPiwgVmVjPEV2ZW50PiksIENoZWNrPiB7CiAgICBsZXQgbmV0ID0gTmV0OjpuZXcoKS5tYXBfZXJyKHxffCBDaGVjazo6Tm9BbnN3ZXIpPzsKICAgIGxldCBieXRlcyA9IG5ldC5ieXRlc191cF90byhsaW5rLCBNT1NUX0JZVEVTKS5tYXBfZXJyKHxffCBDaGVjazo6Tm9BbnN3ZXIpPy5va19vcihDaGVjazo6Tm9BbnN3ZXIpPzsKICAgIGxldCB0ZXh0ID0gU3RyaW5nOjpmcm9tX3V0ZjhfbG9zc3koJmJ5dGVzKTsKICAgIGxldCAoZnJvbSwgdG8pID0gd2luZG93KCk7CiAgICBsZXQgZXZlbnRzID0gaWNzOjpyZWFkKCZ0ZXh0LCBmcm9tLCB0bywgJmxvY2FsKS5va19vcihDaGVjazo6Tm90Q2FsZW5kYXIpPzsKICAgIE9rKChpY3M6Om5hbWUoJnRleHQpLCBldmVudHMpKQp9CgpmbiBmZXRjaF9hbGwoKSB7CiAgICBsZXQgZmVlZHM6IFZlYzwodTY0LCBTdHJpbmcpPiA9IHN0YXRlKCkuZmVlZHMuaXRlcigpLm1hcCh8ZnwgKGYuaWQsIGYubGluay5jbG9uZSgpKSkuY29sbGVjdCgpOwogICAgbGV0IGZldGNoZWQgPSBmZWVkcwogICAgICAgIC5pbnRvX2l0ZXIoKQogICAgICAgIC5tYXAofChpZCwgbGluayl8IHsKICAgICAgICAgICAgbGV0IGZvdW5kID0gZmV0Y2goJmxpbmspLm1hcCh8KF8sIGxpc3QpfCBsaXN0KTsKICAgICAgICAgICAgaWYgZm91bmQuaXNfZXJyKCkgewogICAgICAgICAgICAgICAgLy8gVGhlIGxpbmsgaXMgc2VjcmV0OiBuZXZlciBpbiB0aGUgbG9nLgogICAgICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgiY2FsZW5kYXIge2lkfSBjb3VsZG4ndCBiZSByZWFkIikpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIChpZCwgZm91bmQpCiAgICAgICAgfSkKICAgICAgICAuY29sbGVjdCgpOwogICAgYXBwbHkoJm11dCBzdGF0ZSgpLCBmZXRjaGVkKTsKfQoKLy8vIFRha2VzIGluIHdoYXQgd2FzIGZldGNoZWQ6IGZvciBjYWxlbmRhcnMgc3RpbGwgZm9sbG93ZWQgb25seSAob25lIG1heQovLy8gaGF2ZSBiZWVuIHJlbW92ZWQgbWVhbndoaWxlKSwgYW5kIG9uZSB0aGF0IGNvdWxkbid0IGJlIHJlYWQga2VlcHMgdGhlCi8vLyBldmVudHMgaXQgaGFkLgpmbiBhcHBseShzOiAmbXV0IFN0YXRlLCBmZXRjaGVkOiBWZWM8KHU2NCwgUmVzdWx0PFZlYzxFdmVudD4sIENoZWNrPik+KSB7CiAgICBmb3IgKGlkLCBmb3VuZCkgaW4gZmV0Y2hlZCB7CiAgICAgICAgbGV0IE9rKGxpc3QpID0gZm91bmQgZWxzZSB7IGNvbnRpbnVlIH07CiAgICAgICAgbGV0IFNvbWUoZmVlZCkgPSBzLmZlZWRzLml0ZXJfbXV0KCkuZmluZCh8ZnwgZi5pZCA9PSBpZCkgZWxzZSB7IGNvbnRpbnVlIH07CiAgICAgICAgZmVlZC5jb3VudCA9IFNvbWUobGlzdC5sZW4oKSk7CiAgICAgICAgcy5ldmVudHMucmV0YWluKHwob2YsIF8pfCAqb2YgIT0gaWQpOwogICAgICAgIHMuZXZlbnRzLmV4dGVuZChsaXN0LmludG9faXRlcigpLm1hcCh8ZXwgKGlkLCBlKSkpOwogICAgfQp9CgovLy8gU3RvcHMgZm9sbG93aW5nIGNhbGVuZGFyIGBpYCBhbmQgZm9yZ2V0cyBpdHMgZXZlbnRzLCBub3QgdGhlIG90aGVycycuCmZuIGRyb3BfZmVlZChzOiAmbXV0IFN0YXRlLCBpOiB1c2l6ZSkgLT4gYm9vbCB7CiAgICBpZiBpID49IHMuZmVlZHMubGVuKCkgewogICAgICAgIHJldHVybiBmYWxzZTsKICAgIH0KICAgIGxldCBpZCA9IHMuZmVlZHMucmVtb3ZlKGkpLmlkOwogICAgcy5ldmVudHMucmV0YWluKHwob2YsIF8pfCAqb2YgIT0gaWQpOwogICAgdHJ1ZQp9CgovLy8gV2hldGhlciBvbmUgbW9yZSBjYWxlbmRhciwgYmVoaW5kIGBsaW5rYCwgY2FuIGJlIGZvbGxvd2VkLgpmbiByb29tX2ZvcihmZWVkczogJltGZWVkXSwgbGluazogJnN0cikgLT4gUmVzdWx0PCgpLCBDaGVjaz4gewogICAgaWYgZmVlZHMuaXRlcigpLmFueSh8ZnwgZi5saW5rID09IGxpbmspIHsKICAgICAgICByZXR1cm4gRXJyKENoZWNrOjpBbHJlYWR5KTsKICAgIH0KICAgIGlmIGZlZWRzLmxlbigpID49IE1PU1RfRkVFRFMgewogICAgICAgIHJldHVybiBFcnIoQ2hlY2s6OlRvb01hbnkpOwogICAgfQogICAgT2soKCkpCn0KCi8vLyBUaGUgbGluayBhcyBmZXRjaGVkOiB3ZWJjYWw6Ly8gaXMgaHR0cHM6Ly8sIGFuZCBub3RoaW5nIGVsc2UgaXMgdGFrZW4uCnB1YiBmbiBub3JtYWxfbGluayh0ZXh0OiAmc3RyKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICBsZXQgdCA9IHRleHQudHJpbSgpOwogICAgaWYgdC5pc19lbXB0eSgpIHx8IHQubGVuKCkgPiBMT05HRVNUX0xJTksgfHwgdC5jaGFycygpLmFueShjaGFyOjppc193aGl0ZXNwYWNlKSB7CiAgICAgICAgcmV0dXJuIE5vbmU7CiAgICB9CiAgICBsZXQgbG93ZXIgPSB0LnRvX2FzY2lpX2xvd2VyY2FzZSgpOwogICAgbGV0IHJlc3QgPSBbImh0dHBzOi8vIiwgIndlYmNhbDovLyIsICJ3ZWJjYWxzOi8vIl0uaXRlcigpLmZpbmRfbWFwKHxwfCBsb3dlci5zdGFydHNfd2l0aChwKS50aGVuKHx8ICZ0W3AubGVuKCkuLl0pKT87CiAgICAocmVzdC5jb250YWlucygnLicpICYmICFyZXN0LnN0YXJ0c193aXRoKCcvJykpLnRoZW4ofHwgZm9ybWF0ISgiaHR0cHM6Ly97cmVzdH0iKSkKfQoKLy8vIEEgbmFtZSBmb3IgYSBjYWxlbmRhciB3aXRob3V0IG9uZSBvZiBpdHMgb3duLCBmcm9tIHdoZXJlIGl0IGNvbWVzLgpwdWIgZm4gbmFtZV9mcm9tX2xpbmsobGluazogJnN0cikgLT4gU3RyaW5nIHsKICAgIGxldCBob3N0ID0gbGluay50cmltX3N0YXJ0X21hdGNoZXMoImh0dHBzOi8vIikuc3BsaXQoWycvJywgJz8nXSkubmV4dCgpLnVud3JhcF9vcigiIikudG9fYXNjaWlfbG93ZXJjYXNlKCk7CiAgICBsZXQgbmFtZSA9IGlmIGhvc3QuZW5kc193aXRoKCJnb29nbGUuY29tIikgewogICAgICAgICJHb29nbGUgQ2FsZW5kYXIiCiAgICB9IGVsc2UgaWYgaG9zdC5jb250YWlucygib3V0bG9vayIpIHx8IGhvc3QuZW5kc193aXRoKCJvZmZpY2UzNjUuY29tIikgfHwgaG9zdC5lbmRzX3dpdGgoImxpdmUuY29tIikgewogICAgICAgICJPdXRsb29rIgogICAgfSBlbHNlIGlmIGhvc3QuZW5kc193aXRoKCJ0b2RvaXN0LmNvbSIpIHsKICAgICAgICAiVG9kb2lzdCIKICAgIH0gZWxzZSB7CiAgICAgICAgIkNhbGVuZGFyIgogICAgfTsKICAgIG5hbWUuaW50bygpCn0KCi8vLyBUaGUgZmlyc3QgY29sb3VyIG5vdCB0YWtlbiB5ZXQgKG9yIHRoZSBuZXh0IGluIHR1cm4pLgpmbiBmcmVlX2NvbG91cihmZWVkczogJltGZWVkXSkgLT4gdXNpemUgewogICAgKDAuLkNPTE9VUlMubGVuKCkpLmZpbmQofGN8IGZlZWRzLml0ZXIoKS5hbGwofGZ8IGYuY29sb3VyX2luZGV4ICE9ICpjKSkudW53cmFwX29yKGZlZWRzLmxlbigpICUgQ09MT1VSUy5sZW4oKSkKfQoKLy8vIEZvbGxvd3MgdGhlIGNhbGVuZGFyIGJlaGluZCB0aGUgbGluayBvbiB0aGUgY2xpcGJvYXJkOiBjaGVja2VkIGZpcnN0LAovLy8gaW4gdGhlIGJhY2tncm91bmQgKHNlZSBgY2hlY2tgKS4KcHViIGZuIGFkZCh0ZXh0OiAmc3RyKSB7CiAgICBsZXQgU29tZShsaW5rKSA9IG5vcm1hbF9saW5rKHRleHQpIGVsc2UgewogICAgICAgIHN0YXRlKCkuY2hlY2sgPSBDaGVjazo6Tm90QUxpbms7CiAgICAgICAgcmV0dXJuOwogICAgfTsKICAgIHsKICAgICAgICBsZXQgbXV0IHMgPSBzdGF0ZSgpOwogICAgICAgIGlmIHMuY2hlY2sgPT0gQ2hlY2s6OkNoZWNraW5nIHsKICAgICAgICAgICAgLy8gT25lIGF0IGEgdGltZS4KICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBzLmNoZWNrID0gbWF0Y2ggcm9vbV9mb3IoJnMuZmVlZHMsICZsaW5rKSB7CiAgICAgICAgICAgIE9rKCgpKSA9PiBDaGVjazo6Q2hlY2tpbmcsCiAgICAgICAgICAgIEVycih3aHkpID0+IHdoeSwKICAgICAgICB9OwogICAgICAgIGlmIHMuY2hlY2sgIT0gQ2hlY2s6OkNoZWNraW5nIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgIH0KICAgIG5ldDo6c3Bhd24oImNhbGVuZGFyIGNoZWNrIiwgbW92ZSB8fCB7CiAgICAgICAgbGV0IGZvdW5kID0gZmV0Y2goJmxpbmspOwogICAgICAgIGxldCBtdXQgcyA9IHN0YXRlKCk7CiAgICAgICAgLy8gQXNrZWQgYWdhaW46IHRoZSBsaXN0IG1heSBoYXZlIGNoYW5nZWQgd2hpbGUgaXQgd2FzIHJlYWQuCiAgICAgICAgcy5jaGVjayA9IG1hdGNoIGZvdW5kLmFuZF90aGVuKHxmfCByb29tX2Zvcigmcy5mZWVkcywgJmxpbmspLm1hcCh8KCl8IGYpKSB7CiAgICAgICAgICAgIE9rKChuYW1lLCBldmVudHMpKSA9PiB7CiAgICAgICAgICAgICAgICBsZXQgbmFtZSA9IG5hbWUudW53cmFwX29yX2Vsc2UofHwgbmFtZV9mcm9tX2xpbmsoJmxpbmspKTsKICAgICAgICAgICAgICAgIGxldCBjb2xvdXJfaW5kZXggPSBmcmVlX2NvbG91cigmcy5mZWVkcyk7CiAgICAgICAgICAgICAgICBsZXQgY291bnQgPSBldmVudHMubGVuKCk7CiAgICAgICAgICAgICAgICBsZXQgaWQgPSBuZXdfaWQoKTsKICAgICAgICAgICAgICAgIHMuZmVlZHMucHVzaChGZWVkIHsgaWQsIG5hbWU6IG5hbWUuY2xvbmUoKSwgbGluaywgY29sb3VyOiBDT0xPVVJTW2NvbG91cl9pbmRleF0sIGNvbG91cl9pbmRleCwgY291bnQ6IFNvbWUoY291bnQpIH0pOwogICAgICAgICAgICAgICAgcy5ldmVudHMuZXh0ZW5kKGV2ZW50cy5pbnRvX2l0ZXIoKS5tYXAofGV8IChpZCwgZSkpKTsKICAgICAgICAgICAgICAgIHNhdmUoJnMuZmVlZHMpOwogICAgICAgICAgICAgICAgQ2hlY2s6OkZvdW5kIHsgbmFtZSwgZXZlbnRzOiBjb3VudCB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgRXJyKHdoeSkgPT4gd2h5LAogICAgICAgIH07CiAgICAgICAgZHJvcChzKTsKICAgICAgICB3YWtlKCk7CiAgICB9KTsKfQoKLy8vIFN0b3BzIGZvbGxvd2luZyBjYWxlbmRhciBgaWA7IGl0cyBsaW5rIGlzIGZvcmdvdHRlbi4KcHViIGZuIHJlbW92ZShpOiB1c2l6ZSkgewogICAgbGV0IG11dCBzID0gc3RhdGUoKTsKICAgIGlmICFkcm9wX2ZlZWQoJm11dCBzLCBpKSB7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgc2F2ZSgmcy5mZWVkcyk7CiAgICBzLmNoZWNrID0gQ2hlY2s6OklkbGU7CiAgICBkcm9wKHMpOwogICAgLy8gU28gdGhlIGNhbGVuZGFyIHNob3dzIGl0IGdvbmUuCiAgICB3YWtlKCk7Cn0KCnB1YiBmbiBmZWVkcygpIC0+IFZlYzxGZWVkPiB7CiAgICBzdGF0ZSgpLmZlZWRzLmNsb25lKCkKfQoKcHViIGZuIGNoZWNrKCkgLT4gQ2hlY2sgewogICAgc3RhdGUoKS5jaGVjay5jbG9uZSgpCn0KCi8vLyBXaGV0aGVyIGFuIGV2ZW50IGxhc3RpbmcgZnJvbSBgc3RhcnRgIHRvIGBlbmRgIGlzIG9uIGRheSBgZGAuCmZuIHRvdWNoZXMoc3RhcnQ6IGk2NCwgZW5kOiBpNjQsIGQ6IERheSkgLT4gYm9vbCB7CiAgICBsZXQgZGF5ID0gZC5udW1iZXIoKSAqIERBWV9NSU47CiAgICBzdGFydCA8IGRheSArIERBWV9NSU4gJiYgZW5kLm1heChzdGFydCArIDEpID4gZGF5Cn0KCi8vLyBUaGUgZXZlbnRzIG9uIGRheSBgZGAsIGluIHRoZWlyIGNhbGVuZGFyJ3MgY29sb3VyOiBhbGwtZGF5IG9uZXMgZmlyc3QuCnB1YiBmbiBvbihkOiBEYXkpIC0+IFZlYzwoUmdiYSwgRXZlbnQpPiB7CiAgICBsZXQgcyA9IHN0YXRlKCk7CiAgICBsZXQgY29sb3VyID0gfGlkOiB1NjR8IHMuZmVlZHMuaXRlcigpLmZpbmQofGZ8IGYuaWQgPT0gaWQpLm1hcF9vcihDT0xPVVJTWzBdLCB8ZnwgZi5jb2xvdXIpOwogICAgbGV0IG11dCBvdXQ6IFZlYzwoUmdiYSwgRXZlbnQpPiA9IHMuZXZlbnRzLml0ZXIoKS5maWx0ZXIofChfLCBlKXwgdG91Y2hlcyhlLnN0YXJ0LCBlLmVuZCwgZCkpLm1hcCh8KGlkLCBlKXwgKGNvbG91cigqaWQpLCBlLmNsb25lKCkpKS5jb2xsZWN0KCk7CiAgICBvdXQuc29ydF9ieV9rZXkofChfLCBlKXwgKCFlLmFsbF9kYXksIGUuc3RhcnQpKTsKICAgIG91dAp9CgovLy8gVGhlIGNvbG91cnMgb2YgdGhlIGNhbGVuZGFycyB3aXRoIGV2ZW50cyBvbiBkYXkgYGRgLCBvbmNlIGVhY2guCnB1YiBmbiBjb2xvdXJzX29uKGQ6IERheSkgLT4gVmVjPFJnYmE+IHsKICAgIGxldCBzID0gc3RhdGUoKTsKICAgIGxldCBzZWVuOiBIYXNoU2V0PHU2ND4gPSBzLmV2ZW50cy5pdGVyKCkuZmlsdGVyKHwoXywgZSl8IHRvdWNoZXMoZS5zdGFydCwgZS5lbmQsIGQpKS5tYXAofChpZCwgXyl8ICppZCkuY29sbGVjdCgpOwogICAgcy5mZWVkcy5pdGVyKCkuZmlsdGVyKHxmfCBzZWVuLmNvbnRhaW5zKCZmLmlkKSkubWFwKHxmfCBmLmNvbG91cikuY29sbGVjdCgpCn0KCi8vLyBDYWxlbmRhcnMgYW5kIGV2ZW50cyBhcyBpZiBmZXRjaGVkLCBmb3IgcGljdHVyZXMuCiNbY2ZnKHRlc3QpXQpwdWIgZm4gcHJldGVuZChuYW1lczogJlsmc3RyXSwgZXZlbnRzOiBWZWM8KHVzaXplLCBFdmVudCk+KSB7CiAgICBsZXQgbXV0IHMgPSBTVEFURS5sb2NrKCkudW53cmFwX29yX2Vsc2UofGV8IGUuaW50b19pbm5lcigpKTsKICAgIHMubG9hZGVkID0gdHJ1ZTsKICAgIHMuZmVlZHMgPSBuYW1lcy5pdGVyKCkuZW51bWVyYXRlKCkubWFwKHwoaSwgbil8IEZlZWQgeyBpZDogaSBhcyB1NjQsIG5hbWU6ICgqbikuaW50bygpLCBsaW5rOiBTdHJpbmc6Om5ldygpLCBjb2xvdXI6IENPTE9VUlNbaV0sIGNvbG91cl9pbmRleDogaSwgY291bnQ6IFNvbWUoZXZlbnRzLml0ZXIoKS5maWx0ZXIofChmLCBfKXwgKmYgPT0gaSkuY291bnQoKSkgfSkuY29sbGVjdCgpOwogICAgcy5ldmVudHMgPSBldmVudHMuaW50b19pdGVyKCkubWFwKHwoaSwgZSl8IChpIGFzIHU2NCwgZSkpLmNvbGxlY3QoKTsKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgI1tpZ25vcmUgPSAiZmV0Y2hlcyBHb29nbGUncyBwdWJsaWMgaG9saWRheSBjYWxlbmRhciJdCiAgICBmbiBsaXZlX2FfcHVibGljX2dvb2dsZV9jYWxlbmRhcl9yZWFkcygpIHsKICAgICAgICBsZXQgbGluayA9IG5vcm1hbF9saW5rKCJodHRwczovL2NhbGVuZGFyLmdvb2dsZS5jb20vY2FsZW5kYXIvaWNhbC9lbi51c2ElMjNob2xpZGF5JTQwZ3JvdXAudi5jYWxlbmRhci5nb29nbGUuY29tL3B1YmxpYy9iYXNpYy5pY3MiKS51bndyYXAoKTsKICAgICAgICBsZXQgdCA9IEluc3RhbnQ6Om5vdygpOwogICAgICAgIGxldCAobmFtZSwgZXZlbnRzKSA9IGZldGNoKCZsaW5rKS5leHBlY3QoInJlYWQiKTsKICAgICAgICBwcmludGxuISgibmFtZSBnaXZlbjoge30sIGV2ZW50czoge30sIGFsbCBkYXk6IHt9LCB0b29rIHt9IG1zIiwgbmFtZS5pc19zb21lKCksIGV2ZW50cy5sZW4oKSwgZXZlbnRzLml0ZXIoKS5maWx0ZXIofGV8IGUuYWxsX2RheSkuY291bnQoKSwgdC5lbGFwc2VkKCkuYXNfbWlsbGlzKCkpOwogICAgICAgIGFzc2VydCEoIWV2ZW50cy5pc19lbXB0eSgpICYmIGV2ZW50cy5pdGVyKCkuYWxsKHxlfCBlLmFsbF9kYXkgJiYgZS5lbmQgPiBlLnN0YXJ0KSk7CiAgICAgICAgYXNzZXJ0IShtYXRjaGVzIShmZXRjaCgiaHR0cHM6Ly9jYWxlbmRhci5nb29nbGUuY29tLyIpLCBFcnIoQ2hlY2s6Ok5vdENhbGVuZGFyIHwgQ2hlY2s6Ok5vQW5zd2VyKSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG9ubHlfd2ViX2xpbmtzX2FyZV90YWtlbl9hbmRfd2ViY2FsX2lzX2h0dHBzKCkgewogICAgICAgIGFzc2VydF9lcSEobm9ybWFsX2xpbmsoIiAgd2ViY2FsOi8vcDAxLmNhbGVuZGFyLmV4YW1wbGUuY29tL2EuaWNzICIpLCBTb21lKCJodHRwczovL3AwMS5jYWxlbmRhci5leGFtcGxlLmNvbS9hLmljcyIuaW50bygpKSk7CiAgICAgICAgYXNzZXJ0X2VxIShub3JtYWxfbGluaygiaHR0cHM6Ly9jYWxlbmRhci5nb29nbGUuY29tL2NhbGVuZGFyL2ljYWwveC9wcml2YXRlLXkvYmFzaWMuaWNzIikuYXNfZGVyZWYoKSwgU29tZSgiaHR0cHM6Ly9jYWxlbmRhci5nb29nbGUuY29tL2NhbGVuZGFyL2ljYWwveC9wcml2YXRlLXkvYmFzaWMuaWNzIikpOwogICAgICAgIGFzc2VydF9lcSEobm9ybWFsX2xpbmsoIkhUVFBTOi8vRXhhbXBsZS5jb20veCIpLmFzX2RlcmVmKCksIFNvbWUoImh0dHBzOi8vRXhhbXBsZS5jb20veCIpKTsKICAgICAgICBmb3IgYmFkIGluIFsiIiwgImh0dHA6Ly9leGFtcGxlLmNvbS9hLmljcyIsICJmaWxlOi8vL0M6L3guaWNzIiwgImh0dHBzOi8vIiwgImh0dHBzOi8vL3giLCAiY2FsbCBtdW0gYXQgNiIsICJodHRwczovL2EgYi5jb20iLCAiamF2YXNjcmlwdDphbGVydCgxKSJdIHsKICAgICAgICAgICAgYXNzZXJ0X2VxIShub3JtYWxfbGluayhiYWQpLCBOb25lLCAie2JhZH0iKTsKICAgICAgICB9CiAgICAgICAgYXNzZXJ0X2VxIShub3JtYWxfbGluaygmZm9ybWF0ISgiaHR0cHM6Ly9lLmNvbS97fSIsICJhIi5yZXBlYXQoTE9OR0VTVF9MSU5LKSkpLCBOb25lKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX2NhbGVuZGFyX3dpdGhvdXRfYV9uYW1lX2lzX25hbWVkX2FmdGVyX3doZXJlX2l0X2NvbWVzX2Zyb20oKSB7CiAgICAgICAgYXNzZXJ0X2VxIShuYW1lX2Zyb21fbGluaygiaHR0cHM6Ly9jYWxlbmRhci5nb29nbGUuY29tL2NhbGVuZGFyL2ljYWwveC9iYXNpYy5pY3MiKSwgIkdvb2dsZSBDYWxlbmRhciIpOwogICAgICAgIGFzc2VydF9lcSEobmFtZV9mcm9tX2xpbmsoImh0dHBzOi8vb3V0bG9vay5saXZlLmNvbS9vd2EvY2FsZW5kYXIveC9jYWxlbmRhci5pY3MiKSwgIk91dGxvb2siKTsKICAgICAgICBhc3NlcnRfZXEhKG5hbWVfZnJvbV9saW5rKCJodHRwczovL291dGxvb2sub2ZmaWNlMzY1LmNvbS9vd2EvY2FsZW5kYXIveC9jYWxlbmRhci5pY3MiKSwgIk91dGxvb2siKTsKICAgICAgICBhc3NlcnRfZXEhKG5hbWVfZnJvbV9saW5rKCJodHRwczovL2V4dC50b2RvaXN0LmNvbS9leHBvcnQvaWNhbC90b2RvaXN0P3VzZXJfaWQ9MSIpLCAiVG9kb2lzdCIpOwogICAgICAgIGFzc2VydF9lcSEobmFtZV9mcm9tX2xpbmsoImh0dHBzOi8vZXhhbXBsZS5vcmcvY2FsLmljcyIpLCAiQ2FsZW5kYXIiKTsKICAgIH0KCiAgICBmbiBldihzdGFydDogaTY0LCBhbGxfZGF5OiBib29sKSAtPiBFdmVudCB7CiAgICAgICAgRXZlbnQgeyB0aXRsZTogZm9ybWF0ISgiZXtzdGFydH0iKSwgc3RhcnQsIGVuZDogc3RhcnQgKyAzMCwgYWxsX2RheSB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX25vdGVfY29tZXNfd2l0aGluX3Rlbl9taW51dGVzX29mX3RoZV9zdGFydF9hbmRfb25seV9vbmNlKCkgewogICAgICAgIGxldCBldmVudHMgPSBbZXYoMTAwMCwgZmFsc2UpLCBldigxMDA1LCBmYWxzZSksIGV2KDEwMTEsIGZhbHNlKSwgZXYoOTkwLCBmYWxzZSksIGV2KDEwMDMsIHRydWUpXTsKICAgICAgICBsZXQgbXV0IG5vdGVkID0gSGFzaFNldDo6bmV3KCk7CiAgICAgICAgbGV0IGZpcnN0OiBWZWM8aTY0PiA9IGR1ZSgmZXZlbnRzLCAxMDAwLCAmbm90ZWQpLml0ZXIoKS5tYXAofGV8IGUuc3RhcnQpLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnRfZXEhKGZpcnN0LCBbMTAwNV0sICJub3Qgb25lIGFscmVhZHkgYmVndW4sIHRvbyBmYXIgb2ZmIG9yIGFsbCBkYXkiKTsKICAgICAgICBub3RlZC5pbnNlcnQoKDEwMDUsICJlMTAwNSIudG9fc3RyaW5nKCkpKTsKICAgICAgICBhc3NlcnQhKGR1ZSgmZXZlbnRzLCAxMDAwLCAmbm90ZWQpLmlzX2VtcHR5KCksICJub3RlZCBvbmNlIik7CiAgICAgICAgbGV0IGxhdGVyOiBWZWM8aTY0PiA9IGR1ZSgmZXZlbnRzLCAxMDAxLCAmbm90ZWQpLml0ZXIoKS5tYXAofGV8IGUuc3RhcnQpLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnRfZXEhKGxhdGVyLCBbMTAxMV0sICJub3cgMTAgbWludXRlcyBhd2F5Iik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYW5fZXZlbnRfaXNfb25fZXZlcnlfZGF5X2l0X3RvdWNoZXMoKSB7CiAgICAgICAgbGV0IGQgPSBEYXkgeyB5ZWFyOiAyMDI2LCBtb250aDogMTIsIGRheTogMTAgfTsKICAgICAgICBsZXQgbWlkbmlnaHQgPSBkLm51bWJlcigpICogREFZX01JTjsKICAgICAgICBhc3NlcnQhKHRvdWNoZXMobWlkbmlnaHQgKyA2MDAsIG1pZG5pZ2h0ICsgNjYwLCBkKSk7CiAgICAgICAgYXNzZXJ0ISghdG91Y2hlcyhtaWRuaWdodCArIERBWV9NSU4sIG1pZG5pZ2h0ICsgREFZX01JTiArIDYwLCBkKSwgInRoZSBuZXh0IGRheSdzIik7CiAgICAgICAgYXNzZXJ0ISghdG91Y2hlcyhtaWRuaWdodCAtIERBWV9NSU4sIG1pZG5pZ2h0LCBkKSwgInllc3RlcmRheSdzIGFsbC1kYXkgZXZlbnQgZW5kcyBhdCBtaWRuaWdodCIpOwogICAgICAgIGFzc2VydCEodG91Y2hlcyhtaWRuaWdodCAtIDYwLCBtaWRuaWdodCArIDYwLCBkKSwgIm92ZXIgbWlkbmlnaHQiKTsKICAgICAgICBhc3NlcnQhKHRvdWNoZXMobWlkbmlnaHQsIG1pZG5pZ2h0LCBkKSwgIm5vIGxlbmd0aCBhdCBhbGwiKTsKICAgIH0KCiAgICBmbiBmb2xsb3dlZChpZDogdTY0LCBsaW5rOiAmc3RyKSAtPiBGZWVkIHsKICAgICAgICBGZWVkIHsgaWQsIG5hbWU6IGZvcm1hdCEoImZ7aWR9IiksIGxpbms6IGxpbmsuaW50bygpLCBjb2xvdXI6IENPTE9VUlNbaWQgYXMgdXNpemUgJSBDT0xPVVJTLmxlbigpXSwgY29sb3VyX2luZGV4OiBpZCBhcyB1c2l6ZSwgY291bnQ6IE5vbmUgfQogICAgfQoKICAgIGZuIHRocmVlKCkgLT4gU3RhdGUgewogICAgICAgIFN0YXRlIHsgbG9hZGVkOiB0cnVlLCBmZWVkczogdmVjIVtmb2xsb3dlZCgxLCAiaHR0cHM6Ly9hLmNvbS8xIiksIGZvbGxvd2VkKDIsICJodHRwczovL2EuY29tLzIiKSwgZm9sbG93ZWQoMywgImh0dHBzOi8vYS5jb20vMyIpXSwgZXZlbnRzOiBWZWM6Om5ldygpLCBjaGVjazogQ2hlY2s6OklkbGUgfQogICAgfQoKICAgIGZuIGlkc19vZihzOiAmU3RhdGUpIC0+IFZlYzwodTY0LCBpNjQpPiB7CiAgICAgICAgcy5ldmVudHMuaXRlcigpLm1hcCh8KGlkLCBlKXwgKCppZCwgZS5zdGFydCkpLmNvbGxlY3QoKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfY2FsZW5kYXJfcmVtb3ZlZF93aGlsZV9mZXRjaGluZ190YWtlc19ub19vbmVfZWxzZXNfZXZlbnRzKCkgewogICAgICAgIGxldCBtdXQgcyA9IHRocmVlKCk7CiAgICAgICAgbGV0IGZldGNoZWQgPSB2ZWMhWygxLCBPayh2ZWMhW2V2KDEwLCBmYWxzZSldKSksICgyLCBPayh2ZWMhW2V2KDIwLCBmYWxzZSldKSksICgzLCBPayh2ZWMhW2V2KDMwLCBmYWxzZSldKSldOwogICAgICAgIGRyb3BfZmVlZCgmbXV0IHMsIDEpOwogICAgICAgIGFwcGx5KCZtdXQgcywgZmV0Y2hlZCk7CiAgICAgICAgYXNzZXJ0X2VxIShpZHNfb2YoJnMpLCBbKDEsIDEwKSwgKDMsIDMwKV0pOwogICAgICAgIGFzc2VydF9lcSEocy5mZWVkcy5pdGVyKCkubWFwKHxmfCBmLmNvdW50KS5jb2xsZWN0Ojo8VmVjPF8+PigpLCBbU29tZSgxKSwgU29tZSgxKV0pOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfY2FsZW5kYXJfdGhhdF9jYW50X2JlX3JlYWRfa2VlcHNfaXRzX2xhc3RfZXZlbnRzKCkgewogICAgICAgIGxldCBtdXQgcyA9IHRocmVlKCk7CiAgICAgICAgYXBwbHkoJm11dCBzLCB2ZWMhWygxLCBPayh2ZWMhW2V2KDEwLCBmYWxzZSldKSksICgyLCBPayh2ZWMhW2V2KDIwLCBmYWxzZSksIGV2KDIxLCBmYWxzZSldKSldKTsKICAgICAgICBhcHBseSgmbXV0IHMsIHZlYyFbKDEsIEVycihDaGVjazo6Tm9BbnN3ZXIpKSwgKDIsIE9rKHZlYyFbZXYoMjIsIGZhbHNlKV0pKV0pOwogICAgICAgIGFzc2VydF9lcSEoaWRzX29mKCZzKSwgWygxLCAxMCksICgyLCAyMildKTsKICAgICAgICBhc3NlcnRfZXEhKHMuZmVlZHNbMF0uY291bnQsIFNvbWUoMSksICJzdGlsbCB0aGUgbGFzdCBjb3VudCIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHJlbW92aW5nX2FfY2FsZW5kYXJfbGVhdmVzX3RoZV9vdGhlcnNfZXZlbnRzKCkgewogICAgICAgIGxldCBtdXQgcyA9IHRocmVlKCk7CiAgICAgICAgYXBwbHkoJm11dCBzLCB2ZWMhWygxLCBPayh2ZWMhW2V2KDEwLCBmYWxzZSldKSksICgyLCBPayh2ZWMhW2V2KDIwLCBmYWxzZSldKSksICgzLCBPayh2ZWMhW2V2KDMwLCBmYWxzZSldKSldKTsKICAgICAgICBkcm9wX2ZlZWQoJm11dCBzLCAwKTsKICAgICAgICBhc3NlcnRfZXEhKGlkc19vZigmcyksIFsoMiwgMjApLCAoMywgMzApXSk7CiAgICAgICAgZHJvcF9mZWVkKCZtdXQgcywgOSk7CiAgICAgICAgYXNzZXJ0X2VxIShzLmZlZWRzLmxlbigpLCAyLCAibm8gc3VjaCBjYWxlbmRhcjogbm90aGluZyBoYXBwZW5zIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX3NhbWVfbGlua190d2ljZV9vcl9vbmVfdG9vX21hbnlfaXNfcmVmdXNlZCgpIHsKICAgICAgICBsZXQgcyA9IHRocmVlKCk7CiAgICAgICAgYXNzZXJ0X2VxIShyb29tX2Zvcigmcy5mZWVkcywgImh0dHBzOi8vYS5jb20vMiIpLCBFcnIoQ2hlY2s6OkFscmVhZHkpKTsKICAgICAgICBhc3NlcnRfZXEhKHJvb21fZm9yKCZzLmZlZWRzLCAiaHR0cHM6Ly9hLmNvbS80IiksIE9rKCgpKSk7CiAgICAgICAgbGV0IGZ1bGw6IFZlYzxGZWVkPiA9ICgwLi5NT1NUX0ZFRURTIGFzIHU2NCkubWFwKHxpfCBmb2xsb3dlZChpLCAmZm9ybWF0ISgiaHR0cHM6Ly9iLmNvbS97aX0iKSkpLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnRfZXEhKHJvb21fZm9yKCZmdWxsLCAiaHR0cHM6Ly9hLmNvbS80IiksIEVycihDaGVjazo6VG9vTWFueSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfY2FsZW5kYXJzX3NlY3JldF9saW5rX2lzX25ldmVyX3ByaW50ZWQoKSB7CiAgICAgICAgbGV0IGYgPSBmb2xsb3dlZCgxLCAiaHR0cHM6Ly9jYWxlbmRhci5nb29nbGUuY29tL3ByaXZhdGUtc2VjcmV0MTIzL2Jhc2ljLmljcyIpOwogICAgICAgIGxldCBzaG93biA9IGZvcm1hdCEoIntmOj99Iik7CiAgICAgICAgYXNzZXJ0ISghc2hvd24uY29udGFpbnMoInNlY3JldDEyMyIpICYmIHNob3duLmNvbnRhaW5zKCJmMSIpLCAie3Nob3dufSIpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGVhY2hfY2FsZW5kYXJfZ2V0c19hX2NvbG91cl9vZl9pdHNfb3duKCkgewogICAgICAgIGxldCBmZWVkID0gfGM6IHVzaXplfCBGZWVkIHsgaWQ6IGMgYXMgdTY0LCBuYW1lOiBTdHJpbmc6Om5ldygpLCBsaW5rOiBTdHJpbmc6Om5ldygpLCBjb2xvdXI6IENPTE9VUlNbY10sIGNvbG91cl9pbmRleDogYywgY291bnQ6IE5vbmUgfTsKICAgICAgICBhc3NlcnRfZXEhKGZyZWVfY29sb3VyKCZbXSksIDApOwogICAgICAgIGFzc2VydF9lcSEoZnJlZV9jb2xvdXIoJltmZWVkKDApLCBmZWVkKDIpXSksIDEpOwogICAgICAgIGxldCBhbGw6IFZlYzxGZWVkPiA9ICgwLi5DT0xPVVJTLmxlbigpKS5tYXAoZmVlZCkuY29sbGVjdCgpOwogICAgICAgIGFzc2VydF9lcSEoZnJlZV9jb2xvdXIoJmFsbCksIDApOwogICAgfQp9Cg==
+//! Calendars followed by their secret link (Google Calendar, Outlook,
+//! Todoist): read only, never written to. The links are kept sealed for this
+//! Windows user in `data\calendars.json` (see `clipboard::secret`), and the
+//! events fetched every half hour and kept in memory only.
+
+use std::collections::HashSet;
+use std::sync::mpsc::{self, Receiver, Sender};
+use std::sync::atomic::{AtomicBool, AtomicU64, Ordering};
+use std::sync::{Mutex, OnceLock};
+use std::time::{Duration, Instant};
+
+use serde::{Deserialize, Serialize};
+
+use super::dates::Day;
+use super::ics::{self, Event};
+use super::remind;
+use super::words::DAY_MIN;
+use crate::clipboard::secret;
+use crate::config::{Rgba, data_dir};
+use crate::events::{AppEvent, EventSender};
+use crate::net::{self, Net};
+use crate::{kept, log};
+
+/// How often the events are fetched again.
+const EVERY: Duration = Duration::from_secs(30 * 60);
+/// How often the clock is looked at for the notes before events.
+const LOOK: Duration = Duration::from_secs(20);
+/// The note comes this long before an event (minutes).
+pub const NOTE_BEFORE: i64 = 10;
+/// The days kept, around today.
+const DAYS_BACK: i64 = 62;
+const DAYS_ON: i64 = 400;
+const MOST_FEEDS: usize = 8;
+const LONGEST_LINK: usize = 2048;
+/// A larger calendar file is refused.
+const MOST_BYTES: u32 = 10 * 1024 * 1024;
+/// One colour per calendar, in turn.
+const COLOURS: [Rgba; 6] = [
+    Rgba(0x4C, 0x9A, 0xFF, 0xFF),
+    Rgba(0x34, 0xC7, 0x59, 0xFF),
+    Rgba(0xFF, 0x9F, 0x0A, 0xFF),
+    Rgba(0xFF, 0x5E, 0x8A, 0xFF),
+    Rgba(0xB4, 0x7C, 0xFF, 0xFF),
+    Rgba(0x30, 0xC8, 0xC8, 0xFF),
+];
+
+/// One calendar as kept on disk.
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+struct Kept {
+    name: String,
+    /// The link, sealed.
+    link: String,
+    colour: usize,
+}
+
+/// One calendar followed.
+#[derive(Clone, PartialEq)]
+pub struct Feed {
+    /// Its events are known by it, while the app runs.
+    id: u64,
+    pub name: String,
+    link: String,
+    pub colour: Rgba,
+    colour_index: usize,
+    /// Events found the last time it was read; `None` before.
+    pub count: Option<usize>,
+}
+
+/// Without the link: it is secret.
+impl std::fmt::Debug for Feed {
+    fn fmt(&self, f: &mut std::fmt::Formatter<'_>) -> std::fmt::Result {
+        f.debug_struct("Feed").field("id", &self.id).field("name", &self.name).field("colour_index", &self.colour_index).field("count", &self.count).finish()
+    }
+}
+
+static NEXT_ID: AtomicU64 = AtomicU64::new(1);
+
+fn new_id() -> u64 {
+    NEXT_ID.fetch_add(1, Ordering::Relaxed)
+}
+
+/// Where adding a link stands, for Settings.
+#[derive(Clone, Debug, PartialEq, Default)]
+pub enum Check {
+    #[default]
+    Idle,
+    Checking,
+    Found { name: String, events: usize },
+    /// Not a web link that starts with https:// or webcal://.
+    NotALink,
+    /// The page answered, but with something else (often a sign-in page:
+    /// the link is the calendar's public one, not its secret one).
+    NotCalendar,
+    NoAnswer,
+    Already,
+    TooMany,
+}
+
+#[derive(Default)]
+struct State {
+    /// The calendars were read from disk.
+    loaded: bool,
+    feeds: Vec<Feed>,
+    /// Each with the id of the feed it came from.
+    events: Vec<(u64, Event)>,
+    check: Check,
+}
+
+static STATE: Mutex<State> = Mutex::new(State { loaded: false, feeds: Vec::new(), events: Vec::new(), check: Check::Idle });
+/// Whether a note comes before events (`[calendar] notes`).
+static NOTES: AtomicBool = AtomicBool::new(true);
+
+pub fn set_notes(on: bool) {
+    NOTES.store(on, Ordering::Relaxed);
+}
+
+/// Tells the fetching thread to fetch now.
+static WAKE: OnceLock<Mutex<Sender<()>>> = OnceLock::new();
+
+/// The calendars, read from disk the first time.
+fn state() -> std::sync::MutexGuard<'static, State> {
+    let mut s = STATE.lock().unwrap_or_else(|e| e.into_inner());
+    if !s.loaded {
+        s.feeds = load();
+        s.loaded = true;
+    }
+    s
+}
+
+fn file() -> std::path::PathBuf {
+    data_dir().join("calendars.json")
+}
+
+/// Loads the calendars and fetches their events now and every half hour,
+/// with a note `NOTE_BEFORE` minutes before each (see `set_notes`).
+pub fn start(tx: EventSender) {
+    if WAKE.get().is_some() {
+        return;
+    }
+    let (wake, woken) = mpsc::channel();
+    if WAKE.set(Mutex::new(wake)).is_err() {
+        return;
+    }
+    net::spawn("calendars", move || run(&tx, &woken));
+}
+
+fn load() -> Vec<Feed> {
+    let kept: Vec<Kept> = kept::load(&file());
+    kept.into_iter()
+        .filter_map(|k| {
+            let link = secret::unseal(&k.link)?;
+            Some(Feed { id: new_id(), name: k.name, link, colour: COLOURS[k.colour % COLOURS.len()], colour_index: k.colour, count: None })
+        })
+        .collect()
+}
+
+fn save(feeds: &[Feed]) {
+    let kept: Vec<Kept> = feeds
+        .iter()
+        .filter_map(|f| {
+            let link = secret::seal(&f.link);
+            if link.is_none() {
+                // Never the link itself.
+                log::debug(&format!("sealing the link of calendar {} failed: it isn't kept", f.id));
+            }
+            Some(Kept { name: f.name.clone(), link: link?, colour: f.colour_index })
+        })
+        .collect();
+    if let Err(e) = kept::save(&file(), &kept) {
+        log::debug(&format!("keeping the calendars failed: {e}"));
+    }
+}
+
+fn wake() {
+    if let Some(w) = WAKE.get() {
+        let _ = w.lock().unwrap_or_else(|e| e.into_inner()).send(());
+    }
+}
+
+fn run(tx: &EventSender, woken: &Receiver<()>) {
+    let mut fetched: Option<Instant> = None;
+    let mut noted: HashSet<(i64, String)> = HashSet::new();
+    loop {
+        if fetched.is_none_or(|t| t.elapsed() >= EVERY) {
+            fetch_all();
+            fetched = Some(Instant::now());
+            tx.send(AppEvent::CalendarsChanged);
+        }
+        if NOTES.load(Ordering::Relaxed) {
+            let events: Vec<Event> = state().events.iter().map(|(_, e)| e.clone()).collect();
+            for e in due(&events, remind::now(), &noted) {
+                noted.insert((e.start, e.title.clone()));
+                tx.send(AppEvent::EventSoon { what: e.title.clone(), at: e.start });
+            }
+        }
+        match woken.recv_timeout(LOOK) {
+            Ok(()) => fetched = None,
+            Err(mpsc::RecvTimeoutError::Timeout) => {}
+            Err(mpsc::RecvTimeoutError::Disconnected) => return,
+        }
+    }
+}
+
+/// Events that start within the next `NOTE_BEFORE` minutes and were not
+/// noted yet (all-day ones never are).
+fn due<'a>(events: &'a [Event], now: i64, noted: &HashSet<(i64, String)>) -> Vec<&'a Event> {
+    events.iter().filter(|e| !e.all_day && e.start > now && e.start - now <= NOTE_BEFORE && !noted.contains(&(e.start, e.title.clone()))).collect()
+}
+
+/// The window of events kept: local minutes around today.
+fn window() -> (i64, i64) {
+    let today = Day::today().number();
+    ((today - DAYS_BACK) * DAY_MIN, (today + DAYS_ON) * DAY_MIN)
+}
+
+fn local(t: chrono::DateTime<chrono::Utc>) -> chrono::NaiveDateTime {
+    t.with_timezone(&chrono::Local).naive_local()
+}
+
+/// The calendar behind `link`: `Err` with why not.
+fn fetch(link: &str) -> Result<(Option<String>, Vec<Event>), Check> {
+    let net = Net::new().map_err(|_| Check::NoAnswer)?;
+    let bytes = net.bytes_up_to(link, MOST_BYTES).map_err(|_| Check::NoAnswer)?.ok_or(Check::NoAnswer)?;
+    let text = String::from_utf8_lossy(&bytes);
+    let (from, to) = window();
+    let events = ics::read(&text, from, to, &local).ok_or(Check::NotCalendar)?;
+    Ok((ics::name(&text), events))
+}
+
+fn fetch_all() {
+    let feeds: Vec<(u64, String)> = state().feeds.iter().map(|f| (f.id, f.link.clone())).collect();
+    let fetched = feeds
+        .into_iter()
+        .map(|(id, link)| {
+            let found = fetch(&link).map(|(_, list)| list);
+            if found.is_err() {
+                // The link is secret: never in the log.
+                log::debug(&format!("calendar {id} couldn't be read"));
+            }
+            (id, found)
+        })
+        .collect();
+    apply(&mut state(), fetched);
+}
+
+/// Takes in what was fetched: for calendars still followed only (one may
+/// have been removed meanwhile), and one that couldn't be read keeps the
+/// events it had.
+fn apply(s: &mut State, fetched: Vec<(u64, Result<Vec<Event>, Check>)>) {
+    for (id, found) in fetched {
+        let Ok(list) = found else { continue };
+        let Some(feed) = s.feeds.iter_mut().find(|f| f.id == id) else { continue };
+        feed.count = Some(list.len());
+        s.events.retain(|(of, _)| *of != id);
+        s.events.extend(list.into_iter().map(|e| (id, e)));
+    }
+}
+
+/// Stops following calendar `i` and forgets its events, not the others'.
+fn drop_feed(s: &mut State, i: usize) -> bool {
+    if i >= s.feeds.len() {
+        return false;
+    }
+    let id = s.feeds.remove(i).id;
+    s.events.retain(|(of, _)| *of != id);
+    true
+}
+
+/// Whether one more calendar, behind `link`, can be followed.
+fn room_for(feeds: &[Feed], link: &str) -> Result<(), Check> {
+    if feeds.iter().any(|f| f.link == link) {
+        return Err(Check::Already);
+    }
+    if feeds.len() >= MOST_FEEDS {
+        return Err(Check::TooMany);
+    }
+    Ok(())
+}
+
+/// The link as fetched: webcal:// is https://, and nothing else is taken.
+pub fn normal_link(text: &str) -> Option<String> {
+    let t = text.trim();
+    if t.is_empty() || t.len() > LONGEST_LINK || t.chars().any(char::is_whitespace) {
+        return None;
+    }
+    let lower = t.to_ascii_lowercase();
+    let rest = ["https://", "webcal://", "webcals://"].iter().find_map(|p| lower.starts_with(p).then(|| &t[p.len()..]))?;
+    (rest.contains('.') && !rest.starts_with('/')).then(|| format!("https://{rest}"))
+}
+
+/// A name for a calendar without one of its own, from where it comes.
+pub fn name_from_link(link: &str) -> String {
+    let host = link.trim_start_matches("https://").split(['/', '?']).next().unwrap_or("").to_ascii_lowercase();
+    let name = if host.ends_with("google.com") {
+        "Google Calendar"
+    } else if host.contains("outlook") || host.ends_with("office365.com") || host.ends_with("live.com") {
+        "Outlook"
+    } else if host.ends_with("todoist.com") {
+        "Todoist"
+    } else {
+        "Calendar"
+    };
+    name.into()
+}
+
+/// The first colour not taken yet (or the next in turn).
+fn free_colour(feeds: &[Feed]) -> usize {
+    (0..COLOURS.len()).find(|c| feeds.iter().all(|f| f.colour_index != *c)).unwrap_or(feeds.len() % COLOURS.len())
+}
+
+/// Follows the calendar behind the link on the clipboard: checked first,
+/// in the background (see `check`).
+pub fn add(text: &str) {
+    let Some(link) = normal_link(text) else {
+        state().check = Check::NotALink;
+        return;
+    };
+    {
+        let mut s = state();
+        if s.check == Check::Checking {
+            // One at a time.
+            return;
+        }
+        s.check = match room_for(&s.feeds, &link) {
+            Ok(()) => Check::Checking,
+            Err(why) => why,
+        };
+        if s.check != Check::Checking {
+            return;
+        }
+    }
+    net::spawn("calendar check", move || {
+        let found = fetch(&link);
+        let mut s = state();
+        // Asked again: the list may have changed while it was read.
+        s.check = match found.and_then(|f| room_for(&s.feeds, &link).map(|()| f)) {
+            Ok((name, events)) => {
+                let name = name.unwrap_or_else(|| name_from_link(&link));
+                let colour_index = free_colour(&s.feeds);
+                let count = events.len();
+                let id = new_id();
+                s.feeds.push(Feed { id, name: name.clone(), link, colour: COLOURS[colour_index], colour_index, count: Some(count) });
+                s.events.extend(events.into_iter().map(|e| (id, e)));
+                save(&s.feeds);
+                Check::Found { name, events: count }
+            }
+            Err(why) => why,
+        };
+        drop(s);
+        wake();
+    });
+}
+
+/// Stops following calendar `i`; its link is forgotten.
+pub fn remove(i: usize) {
+    let mut s = state();
+    if !drop_feed(&mut s, i) {
+        return;
+    }
+    save(&s.feeds);
+    s.check = Check::Idle;
+    drop(s);
+    // So the calendar shows it gone.
+    wake();
+}
+
+pub fn feeds() -> Vec<Feed> {
+    state().feeds.clone()
+}
+
+pub fn check() -> Check {
+    state().check.clone()
+}
+
+/// Whether an event lasting from `start` to `end` is on day `d`.
+fn touches(start: i64, end: i64, d: Day) -> bool {
+    let day = d.number() * DAY_MIN;
+    start < day + DAY_MIN && end.max(start + 1) > day
+}
+
+/// The events on day `d`, in their calendar's colour: all-day ones first.
+pub fn on(d: Day) -> Vec<(Rgba, Event)> {
+    let s = state();
+    let colour = |id: u64| s.feeds.iter().find(|f| f.id == id).map_or(COLOURS[0], |f| f.colour);
+    let mut out: Vec<(Rgba, Event)> = s.events.iter().filter(|(_, e)| touches(e.start, e.end, d)).map(|(id, e)| (colour(*id), e.clone())).collect();
+    out.sort_by_key(|(_, e)| (!e.all_day, e.start));
+    out
+}
+
+/// The colours of the calendars with events on day `d`, once each.
+pub fn colours_on(d: Day) -> Vec<Rgba> {
+    let s = state();
+    let seen: HashSet<u64> = s.events.iter().filter(|(_, e)| touches(e.start, e.end, d)).map(|(id, _)| *id).collect();
+    s.feeds.iter().filter(|f| seen.contains(&f.id)).map(|f| f.colour).collect()
+}
+
+/// Calendars and events as if fetched, for pictures.
+#[cfg(test)]
+pub fn pretend(names: &[&str], events: Vec<(usize, Event)>) {
+    let mut s = STATE.lock().unwrap_or_else(|e| e.into_inner());
+    s.loaded = true;
+    s.feeds = names.iter().enumerate().map(|(i, n)| Feed { id: i as u64, name: (*n).into(), link: String::new(), colour: COLOURS[i], colour_index: i, count: Some(events.iter().filter(|(f, _)| *f == i).count()) }).collect();
+    s.events = events.into_iter().map(|(i, e)| (i as u64, e)).collect();
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    #[ignore = "fetches Google's public holiday calendar"]
+    fn live_a_public_google_calendar_reads() {
+        let link = normal_link("https://calendar.google.com/calendar/ical/en.usa%23holiday%40group.v.calendar.google.com/public/basic.ics").unwrap();
+        let t = Instant::now();
+        let (name, events) = fetch(&link).expect("read");
+        println!("name given: {}, events: {}, all day: {}, took {} ms", name.is_some(), events.len(), events.iter().filter(|e| e.all_day).count(), t.elapsed().as_millis());
+        assert!(!events.is_empty() && events.iter().all(|e| e.all_day && e.end > e.start));
+        assert!(matches!(fetch("https://calendar.google.com/"), Err(Check::NotCalendar | Check::NoAnswer)));
+    }
+
+    #[test]
+    fn only_web_links_are_taken_and_webcal_is_https() {
+        assert_eq!(normal_link("  webcal://p01.calendar.example.com/a.ics "), Some("https://p01.calendar.example.com/a.ics".into()));
+        assert_eq!(normal_link("https://calendar.google.com/calendar/ical/x/private-y/basic.ics").as_deref(), Some("https://calendar.google.com/calendar/ical/x/private-y/basic.ics"));
+        assert_eq!(normal_link("HTTPS://Example.com/x").as_deref(), Some("https://Example.com/x"));
+        for bad in ["", "http://example.com/a.ics", "file:///C:/x.ics", "https://", "https:///x", "call mum at 6", "https://a b.com", "javascript:alert(1)"] {
+            assert_eq!(normal_link(bad), None, "{bad}");
+        }
+        assert_eq!(normal_link(&format!("https://e.com/{}", "a".repeat(LONGEST_LINK))), None);
+    }
+
+    #[test]
+    fn a_calendar_without_a_name_is_named_after_where_it_comes_from() {
+        assert_eq!(name_from_link("https://calendar.google.com/calendar/ical/x/basic.ics"), "Google Calendar");
+        assert_eq!(name_from_link("https://outlook.live.com/owa/calendar/x/calendar.ics"), "Outlook");
+        assert_eq!(name_from_link("https://outlook.office365.com/owa/calendar/x/calendar.ics"), "Outlook");
+        assert_eq!(name_from_link("https://ext.todoist.com/export/ical/todoist?user_id=1"), "Todoist");
+        assert_eq!(name_from_link("https://example.org/cal.ics"), "Calendar");
+    }
+
+    fn ev(start: i64, all_day: bool) -> Event {
+        Event { title: format!("e{start}"), start, end: start + 30, all_day }
+    }
+
+    #[test]
+    fn the_note_comes_within_ten_minutes_of_the_start_and_only_once() {
+        let events = [ev(1000, false), ev(1005, false), ev(1011, false), ev(990, false), ev(1003, true)];
+        let mut noted = HashSet::new();
+        let first: Vec<i64> = due(&events, 1000, &noted).iter().map(|e| e.start).collect();
+        assert_eq!(first, [1005], "not one already begun, too far off or all day");
+        noted.insert((1005, "e1005".to_string()));
+        assert!(due(&events, 1000, &noted).is_empty(), "noted once");
+        let later: Vec<i64> = due(&events, 1001, &noted).iter().map(|e| e.start).collect();
+        assert_eq!(later, [1011], "now 10 minutes away");
+    }
+
+    #[test]
+    fn an_event_is_on_every_day_it_touches() {
+        let d = Day { year: 2026, month: 12, day: 10 };
+        let midnight = d.number() * DAY_MIN;
+        assert!(touches(midnight + 600, midnight + 660, d));
+        assert!(!touches(midnight + DAY_MIN, midnight + DAY_MIN + 60, d), "the next day's");
+        assert!(!touches(midnight - DAY_MIN, midnight, d), "yesterday's all-day event ends at midnight");
+        assert!(touches(midnight - 60, midnight + 60, d), "over midnight");
+        assert!(touches(midnight, midnight, d), "no length at all");
+    }
+
+    fn followed(id: u64, link: &str) -> Feed {
+        Feed { id, name: format!("f{id}"), link: link.into(), colour: COLOURS[id as usize % COLOURS.len()], colour_index: id as usize, count: None }
+    }
+
+    fn three() -> State {
+        State { loaded: true, feeds: vec![followed(1, "https://a.com/1"), followed(2, "https://a.com/2"), followed(3, "https://a.com/3")], events: Vec::new(), check: Check::Idle }
+    }
+
+    fn ids_of(s: &State) -> Vec<(u64, i64)> {
+        s.events.iter().map(|(id, e)| (*id, e.start)).collect()
+    }
+
+    #[test]
+    fn a_calendar_removed_while_fetching_takes_no_one_elses_events() {
+        let mut s = three();
+        let fetched = vec![(1, Ok(vec![ev(10, false)])), (2, Ok(vec![ev(20, false)])), (3, Ok(vec![ev(30, false)]))];
+        drop_feed(&mut s, 1);
+        apply(&mut s, fetched);
+        assert_eq!(ids_of(&s), [(1, 10), (3, 30)]);
+        assert_eq!(s.feeds.iter().map(|f| f.count).collect::<Vec<_>>(), [Some(1), Some(1)]);
+    }
+
+    #[test]
+    fn a_calendar_that_cant_be_read_keeps_its_last_events() {
+        let mut s = three();
+        apply(&mut s, vec![(1, Ok(vec![ev(10, false)])), (2, Ok(vec![ev(20, false), ev(21, false)]))]);
+        apply(&mut s, vec![(1, Err(Check::NoAnswer)), (2, Ok(vec![ev(22, false)]))]);
+        assert_eq!(ids_of(&s), [(1, 10), (2, 22)]);
+        assert_eq!(s.feeds[0].count, Some(1), "still the last count");
+    }
+
+    #[test]
+    fn removing_a_calendar_leaves_the_others_events() {
+        let mut s = three();
+        apply(&mut s, vec![(1, Ok(vec![ev(10, false)])), (2, Ok(vec![ev(20, false)])), (3, Ok(vec![ev(30, false)]))]);
+        drop_feed(&mut s, 0);
+        assert_eq!(ids_of(&s), [(2, 20), (3, 30)]);
+        drop_feed(&mut s, 9);
+        assert_eq!(s.feeds.len(), 2, "no such calendar: nothing happens");
+    }
+
+    #[test]
+    fn the_same_link_twice_or_one_too_many_is_refused() {
+        let s = three();
+        assert_eq!(room_for(&s.feeds, "https://a.com/2"), Err(Check::Already));
+        assert_eq!(room_for(&s.feeds, "https://a.com/4"), Ok(()));
+        let full: Vec<Feed> = (0..MOST_FEEDS as u64).map(|i| followed(i, &format!("https://b.com/{i}"))).collect();
+        assert_eq!(room_for(&full, "https://a.com/4"), Err(Check::TooMany));
+    }
+
+    #[test]
+    fn a_calendars_secret_link_is_never_printed() {
+        let f = followed(1, "https://calendar.google.com/private-secret123/basic.ics");
+        let shown = format!("{f:?}");
+        assert!(!shown.contains("secret123") && shown.contains("f1"), "{shown}");
+    }
+
+    #[test]
+    fn each_calendar_gets_a_colour_of_its_own() {
+        let feed = |c: usize| Feed { id: c as u64, name: String::new(), link: String::new(), colour: COLOURS[c], colour_index: c, count: None };
+        assert_eq!(free_colour(&[]), 0);
+        assert_eq!(free_colour(&[feed(0), feed(2)]), 1);
+        let all: Vec<Feed> = (0..COLOURS.len()).map(feed).collect();
+        assert_eq!(free_colour(&all), 0);
+    }
+}

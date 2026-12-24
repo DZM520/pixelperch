@@ -1,1 +1,126 @@
-Ly8hIFRoZSBidWlsdC1pbiBkcml2ZXMgYW5kIGhvdyBmdWxsIHRoZXkgYXJlLiBUaGUgcHJvY2Vzc29yIGFuZCBtZW1vcnkgYXJlCi8vISBpbiB0aGUgU3RhdHMgdGFiLgoKdXNlIHdpbmRvd3M6OldpbjMyOjpTdG9yYWdlOjpGaWxlU3lzdGVtOjp7R2V0RGlza0ZyZWVTcGFjZUV4VywgR2V0RHJpdmVUeXBlVywgR2V0TG9naWNhbERyaXZlc307CnVzZSB3aW5kb3dzOjpjb3JlOjpIU1RSSU5HOwoKdXNlIGNyYXRlOjpsYXlvdXQ6OlJlY3RGOwoKY29uc3QgRFJJVkVfRklYRUQ6IHUzMiA9IDM7Ci8vLyBUaGUgbW9zdCBkcml2ZXMgc2hvd24sIGFuZCB0aGUgbW9zdCBpbiBvbmUgY29sdW1uLgpwdWIgY29uc3QgTU9TVDogdXNpemUgPSAxMjsKY29uc3QgT05FX0NPTFVNTjogdXNpemUgPSA1OwovLy8gRmV3ZXIgcm93cyB0aGFuIHRoaXMgYXJlIHNwYWNlZCBhcyBpZiB0aGVyZSB3ZXJlIHRoaXMgbWFueS4KY29uc3QgUk9XU19TUFJFQUQ6IHVzaXplID0gNDsKY29uc3QgQ09MVU1OX0dBUDogZjMyID0gMTIuMDsKLy8vIFRoZSByb29tIGJldHdlZW4gdHdvIGRyaXZlcycgY2FyZHMsIHdoZXJlIHRoZXJlIGlzIHNvbWUgdG8gc3BhcmUuCmNvbnN0IENBUkRfR0FQOiBmMzIgPSA1LjA7Ci8vLyBXaGF0IGEgZHJpdmUncyBuYW1lIGFuZCBiYXIgbmVlZC4KcHViIGNvbnN0IExJTkVfSDogZjMyID0gMjQuMDsKCi8vLyBBIGxpbmUgb2YgdGhlIHRpbGU6IGhvdyBmdWxsLCAwLi49MSwgYW5kIGhvdyBtdWNoIGlzIGZyZWUgaW4gc2hvcnQuCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxKV0KcHViIHN0cnVjdCBEcml2ZSB7CiAgICBwdWIgbGV0dGVyOiBjaGFyLAogICAgcHViIGZyZWU6IFN0cmluZywKICAgIHB1YiB2YWx1ZTogZjMyLAp9CgppbXBsIERyaXZlIHsKICAgIGZuIG5ldyhsZXR0ZXI6IGNoYXIsIGZyZWU6IHU2NCwgdG90YWw6IHU2NCkgLT4gU2VsZiB7CiAgICAgICAgbGV0IHVzZWQgPSB0b3RhbC5zYXR1cmF0aW5nX3N1YihmcmVlKTsKICAgICAgICBEcml2ZSB7IGxldHRlciwgZnJlZTogc2l6ZV90ZXh0KGZyZWUpLCB2YWx1ZTogdXNlZCBhcyBmMzIgLyB0b3RhbC5tYXgoMSkgYXMgZjMyIH0KICAgIH0KfQoKLy8vICI4MTIgR0IiLCAiMS4yIFRCIi4KZm4gc2l6ZV90ZXh0KGJ5dGVzOiB1NjQpIC0+IFN0cmluZyB7CiAgICBsZXQgZ2IgPSBieXRlcyBhcyBmNjQgLyAoMXU2NCA8PCAzMCkgYXMgZjY0OwogICAgaWYgZ2IgPj0gMTAwMC4wIHsgZm9ybWF0ISgiezouMX0gVEIiLCBnYiAvIDEwMjQuMCkgfSBlbHNlIHsgZm9ybWF0ISgie2diOi4wfSBHQiIpIH0KfQoKLy8vIFdoZXJlIGVhY2ggZHJpdmUgZ29lczogb25lIGNvbHVtbiBmb3IgdGhlIHVzdWFsIGZldywgdHdvIGZvciBtb3JlLiBQYXN0Ci8vLyBgTU9TVGAgdGhlcmUgYXJlIGZld2VyIGNlbGxzIHRoYW4gZHJpdmVzLgpwdWIgZm4gY2VsbHMobjogdXNpemUsIGFyZWE6IFJlY3RGKSAtPiBWZWM8UmVjdEY+IHsKICAgIGxldCBuID0gbi5taW4oTU9TVCk7CiAgICBsZXQgY29scyA9IGlmIG4gPiBPTkVfQ09MVU1OIHsgMiB9IGVsc2UgeyAxIH07CiAgICBsZXQgdyA9IChhcmVhLncgLSAoY29scyAtIDEpIGFzIGYzMiAqIENPTFVNTl9HQVApIC8gY29scyBhcyBmMzI7CiAgICBsZXQgaCA9IGFyZWEuaCAvIG4uZGl2X2NlaWwoY29scykubWF4KFJPV1NfU1BSRUFEKSBhcyBmMzI7CiAgICAoMC4ubikubWFwKHxpfCBSZWN0RiB7IHg6IGFyZWEueCArIChpICUgY29scykgYXMgZjMyICogKHcgKyBDT0xVTU5fR0FQKSwgeTogYXJlYS55ICsgKGkgLyBjb2xzKSBhcyBmMzIgKiBoLCB3LCBoIH0pLmNvbGxlY3QoKQp9CgovLy8gVGhlIGNhcmQgaW4gYSBkcml2ZSdzIGNlbGwuIE1hbnkgZHJpdmVzIHNpdCBjbG9zZXIgdG9nZXRoZXIuCnB1YiBmbiBjYXJkKGNlbGw6IFJlY3RGKSAtPiBSZWN0RiB7CiAgICBsZXQgZ2FwID0gKGNlbGwuaCAtIExJTkVfSCkuY2xhbXAoMC4wLCBDQVJEX0dBUCk7CiAgICBSZWN0RiB7IHk6IGNlbGwueSArIGdhcCAvIDIuMCwgaDogY2VsbC5oIC0gZ2FwLCAuLmNlbGwgfQp9CgovLy8gV2hhdCBGaWxlIEV4cGxvcmVyIG9wZW5zIHRvIHNob3cgYSBkcml2ZS4KcHViIGZuIHJvb3QobGV0dGVyOiBjaGFyKSAtPiBTdHJpbmcgewogICAgZm9ybWF0ISgie2xldHRlcn06XFwiKQp9CgovLy8gVGhlIGJ1aWx0LWluIGRyaXZlcywgYW5kIHRob3NlIHBsdWdnZWQgaW4gdGhhdCBXaW5kb3dzIGNvdW50cyBhcyBzdWNoLgpwdWIgZm4gcmVhZCgpIC0+IFZlYzxEcml2ZT4gewogICAgbGV0IG1hc2sgPSB1bnNhZmUgeyBHZXRMb2dpY2FsRHJpdmVzKCkgfTsKICAgICgwLi4yNnU4KQogICAgICAgIC5maWx0ZXIofGl8IG1hc2sgJiAoMSA8PCBpKSAhPSAwKQogICAgICAgIC5maWx0ZXJfbWFwKHxpfCB7CiAgICAgICAgICAgIGxldCBsZXR0ZXIgPSBjaGFyOjpmcm9tKGInQScgKyBpKTsKICAgICAgICAgICAgbGV0IHJvb3QgPSBIU1RSSU5HOjpmcm9tKGZvcm1hdCEoIntsZXR0ZXJ9OlxcIikpOwogICAgICAgICAgICBpZiB1bnNhZmUgeyBHZXREcml2ZVR5cGVXKCZyb290KSB9ICE9IERSSVZFX0ZJWEVEIHsKICAgICAgICAgICAgICAgIHJldHVybiBOb25lOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCAobXV0IGZyZWUsIG11dCB0b3RhbCkgPSAoMHU2NCwgMHU2NCk7CiAgICAgICAgICAgIHVuc2FmZSB7IEdldERpc2tGcmVlU3BhY2VFeFcoJnJvb3QsIFNvbWUoJm11dCBmcmVlKSwgU29tZSgmbXV0IHRvdGFsKSwgTm9uZSkgfS5vaygpPzsKICAgICAgICAgICAgU29tZShEcml2ZTo6bmV3KGxldHRlciwgZnJlZSwgdG90YWwpKQogICAgICAgIH0pCiAgICAgICAgLmNvbGxlY3QoKQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBzaXplc19hcmVfc2hvcnQoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShzaXplX3RleHQoNTAwIDw8IDMwKSwgIjUwMCBHQiIpOwogICAgICAgIGFzc2VydF9lcSEoc2l6ZV90ZXh0KDEyMjkgPDwgMzApLCAiMS4yIFRCIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9kcml2ZV9zaG93c19pdHNfbGV0dGVyX3doYXRzX2ZyZWVfYW5kX2hvd19mdWxsX2l0X2lzKCkgewogICAgICAgIGxldCBkID0gRHJpdmU6Om5ldygnRicsIDEwMCA8PCAzMCwgNDAwIDw8IDMwKTsKICAgICAgICBhc3NlcnRfZXEhKGQsIERyaXZlIHsgbGV0dGVyOiAnRicsIGZyZWU6ICIxMDAgR0IiLmludG8oKSwgdmFsdWU6IDAuNzUgfSk7CiAgICAgICAgLy8gQSBkcml2ZSB0aGF0IHJlcG9ydHMgbm8gc2l6ZSBpc24ndCBhIGRpdmlzaW9uIGJ5IHplcm8uCiAgICAgICAgYXNzZXJ0X2VxIShEcml2ZTo6bmV3KCdHJywgMCwgMCkudmFsdWUsIDAuMCk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gdGhpc19wY3NfZHJpdmVzX2FyZV9saXN0ZWRfYnlfbGV0dGVyKCkgewogICAgICAgIGxldCBsZXR0ZXJzOiBWZWM8Y2hhcj4gPSByZWFkKCkuaXRlcigpLm1hcCh8ZHwgZC5sZXR0ZXIpLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnQhKCFsZXR0ZXJzLmlzX2VtcHR5KCkgJiYgbGV0dGVycy5pc19zb3J0ZWQoKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gaG93ZXZlcl9tYW55X2RyaXZlc190aGVyZV9hcmVfdGhlaXJfY2VsbHNfc3RheV9hcGFydF9hbmRfaW5zaWRlKCkgewogICAgICAgIGxldCBhcmVhID0gUmVjdEYgeyB4OiAxMC4wLCB5OiAyMC4wLCB3OiAxMjAuMCwgaDogMTUyLjAgfTsKICAgICAgICBhc3NlcnQhKGNlbGxzKDAsIGFyZWEpLmlzX2VtcHR5KCkpOwogICAgICAgIGZvciBuIGluIDEuLj0yNiB7CiAgICAgICAgICAgIGxldCBjID0gY2VsbHMobiwgYXJlYSk7CiAgICAgICAgICAgIGFzc2VydF9lcSEoYy5sZW4oKSwgbi5taW4oTU9TVCkpOwogICAgICAgICAgICBmb3IgKGksIGEpIGluIGMuaXRlcigpLmVudW1lcmF0ZSgpIHsKICAgICAgICAgICAgICAgIGFzc2VydCEoYS5oID49IExJTkVfSCAmJiBhLnggPj0gYXJlYS54ICYmIGEueSA+PSBhcmVhLnksICJ7bn0iKTsKICAgICAgICAgICAgICAgIGFzc2VydCEoYS54ICsgYS53IDw9IGFyZWEueCArIGFyZWEudyArIDAuMDEgJiYgYS55ICsgYS5oIDw9IGFyZWEueSArIGFyZWEuaCArIDAuMDEsICJ7bn0iKTsKICAgICAgICAgICAgICAgIGFzc2VydCEoY1suLmldLml0ZXIoKS5hbGwofGJ8IGEueCA+PSBiLnggKyBiLncgfHwgYS55ID49IGIueSArIGIuaCAtIDAuMDEpLCAie259Iik7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgLy8gSXRzIGNhcmQgaGFzIHJvb20gZm9yIHRoZSBkcml2ZSdzIG5hbWUgYW5kIGJhciwgYW5kIHN0YXlzIGluc2lkZS4KICAgICAgICBmb3IgbiBpbiAxLi49TU9TVCB7CiAgICAgICAgICAgIGFzc2VydCEoY2VsbHMobiwgYXJlYSkuaXRlcigpLmFsbCh8Y3wgY2FyZCgqYykuaCA+PSBMSU5FX0ggJiYgY2FyZCgqYykueSA+PSBjLnkgJiYgY2FyZCgqYykueSArIGNhcmQoKmMpLmggPD0gYy55ICsgYy5oICsgMC4wMSksICJ7bn0iKTsKICAgICAgICB9CiAgICAgICAgYXNzZXJ0X2VxIShyb290KCdEJyksICJEOlxcIik7CiAgICAgICAgLy8gVGhlIHVzdWFsIGZldyBoYXZlIHRoZSB3aG9sZSB3aWR0aC4KICAgICAgICBhc3NlcnRfZXEhKChjZWxscyg0LCBhcmVhKVswXS53LCBjZWxscyg1LCBhcmVhKVs0XS53KSwgKDEyMC4wLCAxMjAuMCkpOwogICAgfQp9Cg==
+//! The built-in drives and how full they are. The processor and memory are
+//! in the Stats tab.
+
+use windows::Win32::Storage::FileSystem::{GetDiskFreeSpaceExW, GetDriveTypeW, GetLogicalDrives};
+use windows::core::HSTRING;
+
+use crate::layout::RectF;
+
+const DRIVE_FIXED: u32 = 3;
+/// The most drives shown, and the most in one column.
+pub const MOST: usize = 12;
+const ONE_COLUMN: usize = 5;
+/// Fewer rows than this are spaced as if there were this many.
+const ROWS_SPREAD: usize = 4;
+const COLUMN_GAP: f32 = 12.0;
+/// The room between two drives' cards, where there is some to spare.
+const CARD_GAP: f32 = 5.0;
+/// What a drive's name and bar need.
+pub const LINE_H: f32 = 24.0;
+
+/// A line of the tile: how full, 0..=1, and how much is free in short.
+#[derive(Clone, Debug, PartialEq)]
+pub struct Drive {
+    pub letter: char,
+    pub free: String,
+    pub value: f32,
+}
+
+impl Drive {
+    fn new(letter: char, free: u64, total: u64) -> Self {
+        let used = total.saturating_sub(free);
+        Drive { letter, free: size_text(free), value: used as f32 / total.max(1) as f32 }
+    }
+}
+
+/// "812 GB", "1.2 TB".
+fn size_text(bytes: u64) -> String {
+    let gb = bytes as f64 / (1u64 << 30) as f64;
+    if gb >= 1000.0 { format!("{:.1} TB", gb / 1024.0) } else { format!("{gb:.0} GB") }
+}
+
+/// Where each drive goes: one column for the usual few, two for more. Past
+/// `MOST` there are fewer cells than drives.
+pub fn cells(n: usize, area: RectF) -> Vec<RectF> {
+    let n = n.min(MOST);
+    let cols = if n > ONE_COLUMN { 2 } else { 1 };
+    let w = (area.w - (cols - 1) as f32 * COLUMN_GAP) / cols as f32;
+    let h = area.h / n.div_ceil(cols).max(ROWS_SPREAD) as f32;
+    (0..n).map(|i| RectF { x: area.x + (i % cols) as f32 * (w + COLUMN_GAP), y: area.y + (i / cols) as f32 * h, w, h }).collect()
+}
+
+/// The card in a drive's cell. Many drives sit closer together.
+pub fn card(cell: RectF) -> RectF {
+    let gap = (cell.h - LINE_H).clamp(0.0, CARD_GAP);
+    RectF { y: cell.y + gap / 2.0, h: cell.h - gap, ..cell }
+}
+
+/// What File Explorer opens to show a drive.
+pub fn root(letter: char) -> String {
+    format!("{letter}:\\")
+}
+
+/// The built-in drives, and those plugged in that Windows counts as such.
+pub fn read() -> Vec<Drive> {
+    let mask = unsafe { GetLogicalDrives() };
+    (0..26u8)
+        .filter(|i| mask & (1 << i) != 0)
+        .filter_map(|i| {
+            let letter = char::from(b'A' + i);
+            let root = HSTRING::from(format!("{letter}:\\"));
+            if unsafe { GetDriveTypeW(&root) } != DRIVE_FIXED {
+                return None;
+            }
+            let (mut free, mut total) = (0u64, 0u64);
+            unsafe { GetDiskFreeSpaceExW(&root, Some(&mut free), Some(&mut total), None) }.ok()?;
+            Some(Drive::new(letter, free, total))
+        })
+        .collect()
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn sizes_are_short() {
+        assert_eq!(size_text(500 << 30), "500 GB");
+        assert_eq!(size_text(1229 << 30), "1.2 TB");
+    }
+
+    #[test]
+    fn a_drive_shows_its_letter_whats_free_and_how_full_it_is() {
+        let d = Drive::new('F', 100 << 30, 400 << 30);
+        assert_eq!(d, Drive { letter: 'F', free: "100 GB".into(), value: 0.75 });
+        // A drive that reports no size isn't a division by zero.
+        assert_eq!(Drive::new('G', 0, 0).value, 0.0);
+    }
+
+    #[test]
+    fn this_pcs_drives_are_listed_by_letter() {
+        let letters: Vec<char> = read().iter().map(|d| d.letter).collect();
+        assert!(!letters.is_empty() && letters.is_sorted());
+    }
+
+    #[test]
+    fn however_many_drives_there_are_their_cells_stay_apart_and_inside() {
+        let area = RectF { x: 10.0, y: 20.0, w: 120.0, h: 152.0 };
+        assert!(cells(0, area).is_empty());
+        for n in 1..=26 {
+            let c = cells(n, area);
+            assert_eq!(c.len(), n.min(MOST));
+            for (i, a) in c.iter().enumerate() {
+                assert!(a.h >= LINE_H && a.x >= area.x && a.y >= area.y, "{n}");
+                assert!(a.x + a.w <= area.x + area.w + 0.01 && a.y + a.h <= area.y + area.h + 0.01, "{n}");
+                assert!(c[..i].iter().all(|b| a.x >= b.x + b.w || a.y >= b.y + b.h - 0.01), "{n}");
+            }
+        }
+        // Its card has room for the drive's name and bar, and stays inside.
+        for n in 1..=MOST {
+            assert!(cells(n, area).iter().all(|c| card(*c).h >= LINE_H && card(*c).y >= c.y && card(*c).y + card(*c).h <= c.y + c.h + 0.01), "{n}");
+        }
+        assert_eq!(root('D'), "D:\\");
+        // The usual few have the whole width.
+        assert_eq!((cells(4, area)[0].w, cells(5, area)[4].w), (120.0, 120.0));
+    }
+}

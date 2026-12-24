@@ -1,1 +1,29 @@
-Ly8gRW1iZWRzIHJlcy9hcHAucmMgKFdpbmRvd3MgbWFuaWZlc3Q6IHBlci1tb25pdG9yIERQSSB2MiwgbG9uZyBwYXRoczsgdGhlCi8vIGFwcCBpY29uKS4KZm4gbWFpbigpIHsKICAgIHByaW50bG4hKCJjYXJnbzpyZXJ1bi1pZi1jaGFuZ2VkPXJlcy9hcHAucmMiKTsKICAgIHByaW50bG4hKCJjYXJnbzpyZXJ1bi1pZi1jaGFuZ2VkPXJlcy9hcHAubWFuaWZlc3QiKTsKICAgIHByaW50bG4hKCJjYXJnbzpyZXJ1bi1pZi1jaGFuZ2VkPXJlcy9waXhlbHBlcmNoLmljbyIpOwogICAgLy8gSXRzIERMTHMgY29tZSBmcm9tIFN5c3RlbTMyIG9ubHk6IHRoZSBzZXR1cCBydW5zIGluIHRoZSBkb3dubG9hZHMKICAgIC8vIGZvbGRlciwgd2hlcmUgYW55b25lJ3MgRExMIG1heSBsaWUsIGFuZCBhc2tzIGZvciBhbiBhZG1pbmlzdHJhdG9yLgogICAgcHJpbnRsbiEoImNhcmdvOnJ1c3RjLWxpbmstYXJnLWJpbnM9L0RFUEVOREVOVExPQURGTEFHOjB4ODAwIik7CiAgICBsZXQgcmMgPSBpZiBzdGQ6OmVudjo6dmFyX29zKCJDQVJHT19GRUFUVVJFX1NUT1JFIikuaXNfc29tZSgpIHsgc3RvcmVfcmVzb3VyY2VzKCkgfSBlbHNlIHsgInJlcy9hcHAucmMiLmludG8oKSB9OwogICAgZW1iZWRfcmVzb3VyY2U6OmNvbXBpbGUocmMsIGVtYmVkX3Jlc291cmNlOjpOT05FKQogICAgICAgIC5tYW5pZmVzdF9yZXF1aXJlZCgpCiAgICAgICAgLmV4cGVjdCgiZmFpbGVkIHRvIGNvbXBpbGUgcmVzL2FwcC5yYyIpOwp9CgovLy8gVGhlIFN0b3JlJ3MgcGFja2FnZSBnaXZlcyB0aGUgYXBwIGl0cyBpZGVudGl0eSwgc28gaXRzIG1hbmlmZXN0IG5hbWVzIG5vCi8vLyBvdGhlciBwYWNrYWdlLgpmbiBzdG9yZV9yZXNvdXJjZXMoKSAtPiBzdGQ6OnBhdGg6OlBhdGhCdWYgewogICAgbGV0IG91dCA9IHN0ZDo6cGF0aDo6UGF0aEJ1Zjo6ZnJvbShzdGQ6OmVudjo6dmFyX29zKCJPVVRfRElSIikuZXhwZWN0KCJPVVRfRElSIikpOwogICAgbGV0IGhlcmUgPSBzdGQ6OmVudjo6Y3VycmVudF9kaXIoKS5leHBlY3QoInRoZSBwcm9qZWN0J3MgZm9sZGVyIik7CiAgICBsZXQgbWFuaWZlc3QgPSBzdGQ6OmZzOjpyZWFkX3RvX3N0cmluZygicmVzL2FwcC5tYW5pZmVzdCIpLmV4cGVjdCgiYXBwLm1hbmlmZXN0Iik7CiAgICBsZXQga2VwdDogVmVjPCZzdHI+ID0gbWFuaWZlc3QubGluZXMoKS5maWx0ZXIofGx8ICFsLnRyaW1fc3RhcnQoKS5zdGFydHNfd2l0aCgiPG1zaXggIikpLmNvbGxlY3QoKTsKICAgIGFzc2VydF9lcSEoa2VwdC5sZW4oKSArIDEsIG1hbmlmZXN0LmxpbmVzKCkuY291bnQoKSwgIm9uZSA8bXNpeD4gbGluZSIpOwogICAgc3RkOjpmczo6d3JpdGUob3V0LmpvaW4oInN0b3JlLm1hbmlmZXN0IiksIGtlcHQuam9pbigiXG4iKSkuZXhwZWN0KCJzdG9yZS5tYW5pZmVzdCIpOwogICAgbGV0IHBhdGggPSB8cDogc3RkOjpwYXRoOjpQYXRoQnVmfCBwLmRpc3BsYXkoKS50b19zdHJpbmcoKS5yZXBsYWNlKCdcXCcsICIvIik7CiAgICBsZXQgcmMgPSBmb3JtYXQhKCIxIDI0IFwie31cIlxuMSBJQ09OIFwie31cIlxuIiwgcGF0aChvdXQuam9pbigic3RvcmUubWFuaWZlc3QiKSksIHBhdGgoaGVyZS5qb2luKCJyZXMvcGl4ZWxwZXJjaC5pY28iKSkpOwogICAgc3RkOjpmczo6d3JpdGUob3V0LmpvaW4oInN0b3JlLnJjIiksIHJjKS5leHBlY3QoInN0b3JlLnJjIik7CiAgICBvdXQuam9pbigic3RvcmUucmMiKQp9Cg==
+// Embeds res/app.rc (Windows manifest: per-monitor DPI v2, long paths; the
+// app icon).
+fn main() {
+    println!("cargo:rerun-if-changed=res/app.rc");
+    println!("cargo:rerun-if-changed=res/app.manifest");
+    println!("cargo:rerun-if-changed=res/pixelperch.ico");
+    // Its DLLs come from System32 only: the setup runs in the downloads
+    // folder, where anyone's DLL may lie, and asks for an administrator.
+    println!("cargo:rustc-link-arg-bins=/DEPENDENTLOADFLAG:0x800");
+    let rc = if std::env::var_os("CARGO_FEATURE_STORE").is_some() { store_resources() } else { "res/app.rc".into() };
+    embed_resource::compile(rc, embed_resource::NONE)
+        .manifest_required()
+        .expect("failed to compile res/app.rc");
+}
+
+/// The Store's package gives the app its identity, so its manifest names no
+/// other package.
+fn store_resources() -> std::path::PathBuf {
+    let out = std::path::PathBuf::from(std::env::var_os("OUT_DIR").expect("OUT_DIR"));
+    let here = std::env::current_dir().expect("the project's folder");
+    let manifest = std::fs::read_to_string("res/app.manifest").expect("app.manifest");
+    let kept: Vec<&str> = manifest.lines().filter(|l| !l.trim_start().starts_with("<msix ")).collect();
+    assert_eq!(kept.len() + 1, manifest.lines().count(), "one <msix> line");
+    std::fs::write(out.join("store.manifest"), kept.join("\n")).expect("store.manifest");
+    let path = |p: std::path::PathBuf| p.display().to_string().replace('\\', "/");
+    let rc = format!("1 24 \"{}\"\n1 ICON \"{}\"\n", path(out.join("store.manifest")), path(here.join("res/pixelperch.ico")));
+    std::fs::write(out.join("store.rc"), rc).expect("store.rc");
+    out.join("store.rc")
+}

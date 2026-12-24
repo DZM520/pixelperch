@@ -1,1 +1,108 @@
-Ly8hIFRoZSBUb2RvIHRhYjogdGFza3MgdG8gdGljayBvZmYsIHNvbWUgd2l0aCBhIGRheSAoInBheSByZW50IGZyaWRheSIpLAovLyEga2VwdCBpbiBgZGF0YVx0b2Rvcy5qc29uYC4KCnB1YiBtb2QgcGFuZWw7Cgp1c2Ugc2VyZGU6OntEZXNlcmlhbGl6ZSwgU2VyaWFsaXplfTsKCnVzZSBjcmF0ZTo6Y2FsZW5kYXI6OmRhdGVzOjpEYXk7CnVzZSBjcmF0ZTo6Y2FsZW5kYXI6OndvcmRzOjp7c2VsZiwgREFZX01JTn07CgovLy8gVGhlIG1vc3QgdGFza3MgdGhlcmUgYXJlOyBtb3JlIGFyZSBub3QgdGFrZW4uCnB1YiBjb25zdCBNT1NUOiB1c2l6ZSA9IDMwMDsKCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgUGFydGlhbEVxLCBTZXJpYWxpemUsIERlc2VyaWFsaXplKV0KcHViIHN0cnVjdCBUb2RvIHsKICAgIHB1YiB0ZXh0OiBTdHJpbmcsCiAgICAvLy8gTWludXRlcyBvZiBsb2NhbCB0aW1lIHNpbmNlIDE5NzAsIGFzIGluIHRoZSBjYWxlbmRhcidzIHJlbWluZGVycy4KICAgIHB1YiBkdWU6IE9wdGlvbjxpNjQ+LAogICAgcHViIGRvbmU6IGJvb2wsCiAgICBwdWIgYWRkZWRfbXM6IHU2NCwKfQoKLy8vIFdoYXQgdG8gZG8gYW5kIHdoZW47IGBOb25lYCB3aGVuIG5vdGhpbmcgaXMgdHlwZWQuIEEgdGltZSB0aGF0IGNhbid0IGJlCi8vLyByZWFkLCBvciBpcyBvdmVyLCBsZWF2ZXMgdGhlIHdvcmRzIGFzIHRoZXkgYXJlLCB3aXRob3V0IGEgZGF5LgpwdWIgZm4gcGFyc2UodGV4dDogJnN0ciwgbm93OiBpNjQpIC0+IE9wdGlvbjwoU3RyaW5nLCBPcHRpb248aTY0Pik+IHsKICAgIGxldCB0ZXh0ID0gdGV4dC50cmltKCk7CiAgICBpZiB0ZXh0LmlzX2VtcHR5KCkgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgbGV0IHRvZGF5ID0gRGF5Ojpmcm9tX251bWJlcihub3cuZGl2X2V1Y2xpZChEQVlfTUlOKSk7CiAgICBTb21lKG1hdGNoIHdvcmRzOjpyZWFkKHRleHQsIHRvZGF5LCBub3cpIHsKICAgICAgICBPaygod2hhdCwgYXQpKSA9PiAod2hhdCwgU29tZShhdCkpLAogICAgICAgIEVycihfKSA9PiAodGV4dC5pbnRvKCksIE5vbmUpLAogICAgfSkKfQoKLy8vIE9wZW4gdGFza3MgZmlyc3Q6IHRob3NlIHdpdGggYSBkYXkgYnkgdGhlaXIgdGltZSwgdGhlbiB0aGUgbmV3ZXN0LiBEb25lCi8vLyBvbmVzIGFmdGVyLCB0aGUgbmV3ZXN0IGZpcnN0LgpwdWIgZm4gb3JkZXJlZChsaXN0OiAmW1RvZG9dKSAtPiBWZWM8VG9kbz4gewogICAgbGV0IG11dCBvdXQgPSBsaXN0LnRvX3ZlYygpOwogICAgLy8gT3BlbiBiZWZvcmUgZG9uZSwgZGF0ZWQgYmVmb3JlIHVuZGF0ZWQsIHRoZW4gYnkgdGltZSBvciBuZXdlc3QuCiAgICBvdXQuc29ydF9ieV9rZXkofHR8ICh0LmRvbmUsIHQuZG9uZSB8fCB0LmR1ZS5pc19ub25lKCksIGlmIHQuZG9uZSB7IDAgfSBlbHNlIHsgdC5kdWUudW53cmFwX29yKDApIH0sIHN0ZDo6Y21wOjpSZXZlcnNlKHQuYWRkZWRfbXMpKSk7CiAgICBvdXQKfQoKLy8vIFN0aWxsIG9wZW4sIGFuZCBpdHMgdGltZSBpcyBvdmVyLgpwdWIgZm4gb3ZlcmR1ZSh0OiAmVG9kbywgbm93OiBpNjQpIC0+IGJvb2wgewogICAgIXQuZG9uZSAmJiB0LmR1ZS5pc19zb21lX2FuZCh8ZHwgZCA8IG5vdykKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CiAgICB1c2UgY3JhdGU6OmNhbGVuZGFyOjp3b3Jkczo6V2h5OwoKICAgIC8vLyBBIE1vbmRheSwgMTQ6MDUuCiAgICBjb25zdCBUT0RBWTogRGF5ID0gRGF5IHsgeWVhcjogMjAyNiwgbW9udGg6IDEyLCBkYXk6IDcgfTsKCiAgICBmbiBub3coKSAtPiBpNjQgewogICAgICAgIFRPREFZLm51bWJlcigpICogREFZX01JTiArIDE0ICogNjAgKyA1CiAgICB9CgogICAgZm4gdGFzayh0ZXh0OiAmc3RyLCBkdWU6IE9wdGlvbjxpNjQ+LCBkb25lOiBib29sLCBhZGRlZF9tczogdTY0KSAtPiBUb2RvIHsKICAgICAgICBUb2RvIHsgdGV4dDogdGV4dC5pbnRvKCksIGR1ZSwgZG9uZSwgYWRkZWRfbXMgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFfdGFza193aXRoX2FfZGF5X2dldHNfdGhhdF9kYXkoKSB7CiAgICAgICAgbGV0ICh3aGF0LCBkdWUpID0gcGFyc2UoInBheSByZW50IGZyaWRheSIsIG5vdygpKS51bndyYXAoKTsKICAgICAgICBhc3NlcnRfZXEhKHdoYXQsICJQYXkgcmVudCIpOwogICAgICAgIGFzc2VydF9lcSEoZHVlLm1hcCh8ZHwgZC5kaXZfZXVjbGlkKERBWV9NSU4pIC0gVE9EQVkubnVtYmVyKCkpLCBTb21lKDQpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3Rhc2tfd2l0aG91dF9hX3RpbWVfaGFzX25vX2RhdGUoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShwYXJzZSgiICBidXkgbWlsayAiLCBub3coKSksIFNvbWUoKCJidXkgbWlsayIuaW50bygpLCBOb25lKSkpOwogICAgICAgIGFzc2VydF9lcSEocGFyc2UoIiAgICIsIG5vdygpKSwgTm9uZSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV90aW1lX3RoYXRfaXNfb3Zlcl9rZWVwc190aGVfd29yZHNfd2l0aG91dF9hX2RhdGUoKSB7CiAgICAgICAgbGV0IHRleHQgPSAicmVwb3J0IHRvZGF5IDlhbSI7CiAgICAgICAgYXNzZXJ0X2VxISh3b3Jkczo6cmVhZCh0ZXh0LCBUT0RBWSwgbm93KCkpLCBFcnIoV2h5OjpQYXN0KSk7CiAgICAgICAgYXNzZXJ0X2VxIShwYXJzZSh0ZXh0LCBub3coKSksIFNvbWUoKHRleHQuaW50bygpLCBOb25lKSkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIG9wZW5fdGFza3NfY29tZV9maXJzdF9kYXRlZF9ieV9kYXlfdGhlbl90aGVfbmV3ZXN0KCkgewogICAgICAgIGxldCBsaXN0ID0gWwogICAgICAgICAgICB0YXNrKCJkb25lIG9sZCIsIE5vbmUsIHRydWUsIDEpLAogICAgICAgICAgICB0YXNrKCJ1bmRhdGVkIG9sZCIsIE5vbmUsIGZhbHNlLCAyKSwKICAgICAgICAgICAgdGFzaygiZnJpZGF5IiwgU29tZShub3coKSArIDQgKiBEQVlfTUlOKSwgZmFsc2UsIDMpLAogICAgICAgICAgICB0YXNrKCJkb25lIG5ldyIsIFNvbWUobm93KCkpLCB0cnVlLCA0KSwKICAgICAgICAgICAgdGFzaygidW5kYXRlZCBuZXciLCBOb25lLCBmYWxzZSwgNSksCiAgICAgICAgICAgIHRhc2soInRvbW9ycm93IiwgU29tZShub3coKSArIERBWV9NSU4pLCBmYWxzZSwgNiksCiAgICAgICAgXTsKICAgICAgICBsZXQgbmFtZXM6IFZlYzxTdHJpbmc+ID0gb3JkZXJlZCgmbGlzdCkuaW50b19pdGVyKCkubWFwKHx0fCB0LnRleHQpLmNvbGxlY3QoKTsKICAgICAgICBhc3NlcnRfZXEhKG5hbWVzLCBbInRvbW9ycm93IiwgImZyaWRheSIsICJ1bmRhdGVkIG5ldyIsICJ1bmRhdGVkIG9sZCIsICJkb25lIG5ldyIsICJkb25lIG9sZCJdKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvbmx5X29wZW5fdGFza3NfcGFzdF90aGVpcl90aW1lX2FyZV9vdmVyZHVlKCkgewogICAgICAgIGFzc2VydCEob3ZlcmR1ZSgmdGFzaygibGF0ZSIsIFNvbWUobm93KCkgLSAxKSwgZmFsc2UsIDApLCBub3coKSkpOwogICAgICAgIGFzc2VydCEoIW92ZXJkdWUoJnRhc2soImxhdGUgYnV0IGRvbmUiLCBTb21lKG5vdygpIC0gMSksIHRydWUsIDApLCBub3coKSkpOwogICAgICAgIGFzc2VydCEoIW92ZXJkdWUoJnRhc2soImxhdGVyIiwgU29tZShub3coKSArIDEpLCBmYWxzZSwgMCksIG5vdygpKSk7CiAgICAgICAgYXNzZXJ0ISghb3ZlcmR1ZSgmdGFzaygid2hlbmV2ZXIiLCBOb25lLCBmYWxzZSwgMCksIG5vdygpKSk7CiAgICB9Cn0K
+//! The Todo tab: tasks to tick off, some with a day ("pay rent friday"),
+//! kept in `data\todos.json`.
+
+pub mod panel;
+
+use serde::{Deserialize, Serialize};
+
+use crate::calendar::dates::Day;
+use crate::calendar::words::{self, DAY_MIN};
+
+/// The most tasks there are; more are not taken.
+pub const MOST: usize = 300;
+
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+pub struct Todo {
+    pub text: String,
+    /// Minutes of local time since 1970, as in the calendar's reminders.
+    pub due: Option<i64>,
+    pub done: bool,
+    pub added_ms: u64,
+}
+
+/// What to do and when; `None` when nothing is typed. A time that can't be
+/// read, or is over, leaves the words as they are, without a day.
+pub fn parse(text: &str, now: i64) -> Option<(String, Option<i64>)> {
+    let text = text.trim();
+    if text.is_empty() {
+        return None;
+    }
+    let today = Day::from_number(now.div_euclid(DAY_MIN));
+    Some(match words::read(text, today, now) {
+        Ok((what, at)) => (what, Some(at)),
+        Err(_) => (text.into(), None),
+    })
+}
+
+/// Open tasks first: those with a day by their time, then the newest. Done
+/// ones after, the newest first.
+pub fn ordered(list: &[Todo]) -> Vec<Todo> {
+    let mut out = list.to_vec();
+    // Open before done, dated before undated, then by time or newest.
+    out.sort_by_key(|t| (t.done, t.done || t.due.is_none(), if t.done { 0 } else { t.due.unwrap_or(0) }, std::cmp::Reverse(t.added_ms)));
+    out
+}
+
+/// Still open, and its time is over.
+pub fn overdue(t: &Todo, now: i64) -> bool {
+    !t.done && t.due.is_some_and(|d| d < now)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use crate::calendar::words::Why;
+
+    /// A Monday, 14:05.
+    const TODAY: Day = Day { year: 2026, month: 12, day: 7 };
+
+    fn now() -> i64 {
+        TODAY.number() * DAY_MIN + 14 * 60 + 5
+    }
+
+    fn task(text: &str, due: Option<i64>, done: bool, added_ms: u64) -> Todo {
+        Todo { text: text.into(), due, done, added_ms }
+    }
+
+    #[test]
+    fn a_task_with_a_day_gets_that_day() {
+        let (what, due) = parse("pay rent friday", now()).unwrap();
+        assert_eq!(what, "Pay rent");
+        assert_eq!(due.map(|d| d.div_euclid(DAY_MIN) - TODAY.number()), Some(4));
+    }
+
+    #[test]
+    fn a_task_without_a_time_has_no_date() {
+        assert_eq!(parse("  buy milk ", now()), Some(("buy milk".into(), None)));
+        assert_eq!(parse("   ", now()), None);
+    }
+
+    #[test]
+    fn a_time_that_is_over_keeps_the_words_without_a_date() {
+        let text = "report today 9am";
+        assert_eq!(words::read(text, TODAY, now()), Err(Why::Past));
+        assert_eq!(parse(text, now()), Some((text.into(), None)));
+    }
+
+    #[test]
+    fn open_tasks_come_first_dated_by_day_then_the_newest() {
+        let list = [
+            task("done old", None, true, 1),
+            task("undated old", None, false, 2),
+            task("friday", Some(now() + 4 * DAY_MIN), false, 3),
+            task("done new", Some(now()), true, 4),
+            task("undated new", None, false, 5),
+            task("tomorrow", Some(now() + DAY_MIN), false, 6),
+        ];
+        let names: Vec<String> = ordered(&list).into_iter().map(|t| t.text).collect();
+        assert_eq!(names, ["tomorrow", "friday", "undated new", "undated old", "done new", "done old"]);
+    }
+
+    #[test]
+    fn only_open_tasks_past_their_time_are_overdue() {
+        assert!(overdue(&task("late", Some(now() - 1), false, 0), now()));
+        assert!(!overdue(&task("late but done", Some(now() - 1), true, 0), now()));
+        assert!(!overdue(&task("later", Some(now() + 1), false, 0), now()));
+        assert!(!overdue(&task("whenever", None, false, 0), now()));
+    }
+}

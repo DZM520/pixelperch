@@ -1,1 +1,255 @@
-Ly8hIFdpbmRvd3Mgc2hvd3MgYW4gYXBwJ3Mgbm90aWZpY2F0aW9ucyBvbmx5IHRvIGFwcHMgd2l0aCBhICpwYWNrYWdlCi8vISBpZGVudGl0eSouIEEgdGlueSBzaWduZWQgcGFja2FnZSAocGFja2FnZVxwaXhlbHBlcmNoLm1zaXgsIGluIHRoaXMgZXhlKQovLyEgZ2l2ZXMgcGl4ZWxwZXJjaC5leGUgb25lIHdoaWxlIGl0IHN0YXlzIGluIGl0cyBvd24gZm9sZGVyLiBXaW5kb3dzIHRha2VzCi8vISB0aGUgcGFja2FnZSBvbmNlIGl0cyBjZXJ0aWZpY2F0ZSBpcyB0cnVzdGVkIG9uIHRoaXMgUEM6IHRoZSBvbmUgdGhpbmcKLy8hIHRoYXQgYXNrcyBmb3IgYW4gYWRtaW5pc3RyYXRvci4KLy8hCi8vISBXaGljaCBwYWNrYWdlIGEgcHJvZ3JhbSBiZWxvbmdzIHRvIHN0YW5kcyBpbiBpdHMgbWFuaWZlc3QuIFdpbmRvd3MgZW5kcwovLyEgZXZlcnkgcHJvZ3JhbSBvZiBhIHBhY2thZ2Ugd2hlbiB0aGF0IGlzIHRha2VuIGF3YXksIHNvIHRoZSBzZXR1cCBtdXN0IG5vdAovLyEgYmVsb25nIHRvIGl0OiBhcyBidWlsdCwgdGhlIG1hbmlmZXN0IG5hbWVzIGEgcGFja2FnZSB0aGF0IGRvZXNuJ3QgZXhpc3QsCi8vISBhbmQgb25seSB0aGUgY29weSB0aGF0IGlzIGluc3RhbGxlZCBnZXRzIHRoZSByZWFsIG5hbWUuCgp1c2UgY3JhdGU6OmkxOG46OnRyZjsKdXNlIHN0ZDo6cGF0aDo6UGF0aDsKCnVzZSB3aW5kb3dzOjpBcHBsaWNhdGlvbk1vZGVsOjpQYWNrYWdlOwp1c2Ugd2luZG93czo6Rm91bmRhdGlvbjo6VXJpOwp1c2Ugd2luZG93czo6TWFuYWdlbWVudDo6RGVwbG95bWVudDo6e0FkZFBhY2thZ2VPcHRpb25zLCBQYWNrYWdlTWFuYWdlcn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0Nsb3NlSGFuZGxlLCBFUlJPUl9DQU5DRUxMRUR9Owp1c2Ugd2luZG93czo6V2luMzI6OlNlY3VyaXR5OjpDcnlwdG9ncmFwaHk6OnsKICAgIENFUlRfQ09OVEVYVCwgQ0VSVF9GSU5EX0VYSVNUSU5HLCBDRVJUX0ZJTkRfU1VCSkVDVF9TVFJfVywgQ0VSVF9PUEVOX1NUT1JFX0ZMQUdTLCBDRVJUX1NUT1JFX0FERF9SRVBMQUNFX0VYSVNUSU5HLCBDRVJUX1NUT1JFX09QRU5fRVhJU1RJTkdfRkxBRywgQ0VSVF9TVE9SRV9QUk9WX1NZU1RFTV9XLAogICAgQ0VSVF9TVE9SRV9SRUFET05MWV9GTEFHLCBDRVJUX1NZU1RFTV9TVE9SRV9MT0NBTF9NQUNISU5FLCBDZXJ0QWRkRW5jb2RlZENlcnRpZmljYXRlVG9TdG9yZSwgQ2VydENsb3NlU3RvcmUsIENlcnRPcGVuU3RvcmUsIENlcnRDcmVhdGVDZXJ0aWZpY2F0ZUNvbnRleHQsIENlcnREZWxldGVDZXJ0aWZpY2F0ZUZyb21TdG9yZSwKICAgIENlcnREdXBsaWNhdGVDZXJ0aWZpY2F0ZUNvbnRleHQsIENlcnRGaW5kQ2VydGlmaWNhdGVJblN0b3JlLCBDZXJ0RnJlZUNlcnRpZmljYXRlQ29udGV4dCwgSENFUlRTVE9SRSwgUEtDU183X0FTTl9FTkNPRElORywgWDUwOV9BU05fRU5DT0RJTkcsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpUaHJlYWRpbmc6OntHZXRFeGl0Q29kZVByb2Nlc3MsIElORklOSVRFLCBXYWl0Rm9yU2luZ2xlT2JqZWN0fTsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6U2hlbGw6OntTRUVfTUFTS19OT0NMT1NFUFJPQ0VTUywgU0hFTExFWEVDVVRFSU5GT1csIFNoZWxsRXhlY3V0ZUV4V307CnVzZSB3aW5kb3dzOjpjb3JlOjp7RXJyb3IsIEhSRVNVTFQsIEhTVFJJTkcsIFBDV1NUUiwgUmVzdWx0LCB3fTsKCnVzZSBjcmF0ZTo6bG9nOwoKY29uc3QgUEFDS0FHRTogJlt1OF0gPSBpbmNsdWRlX2J5dGVzISgiLi4vLi4vcGFja2FnZS9waXhlbHBlcmNoLm1zaXgiKTsKY29uc3QgQ0VSVElGSUNBVEU6ICZbdThdID0gaW5jbHVkZV9ieXRlcyEoIi4uLy4uL3BhY2thZ2UvcGl4ZWxwZXJjaC5jZXIiKTsKLy8vIEFzIGluIHBhY2thZ2VcY29udGVudFxBcHB4TWFuaWZlc3QueG1sLgpjb25zdCBOQU1FOiAmc3RyID0gIlBpeGVsUGVyY2guUGVyc29uYWwiOwpjb25zdCBQVUJMSVNIRVI6ICZzdHIgPSAiQ049UGl4ZWxQZXJjaCBEZXYiOwpjb25zdCBWRVJTSU9OOiAodTE2LCB1MTYsIHUxNiwgdTE2KSA9ICgxLCAwLCAyLCAwKTsKLy8vIFBhcnQgb2YgdGhlIGNlcnRpZmljYXRlJ3Mgc3ViamVjdC4KY29uc3QgU1VCSkVDVDogUENXU1RSID0gdyEoIlBpeGVsUGVyY2ggRGV2Iik7CgovLy8gSW4gZnJvbnQgb2YgdGhlIG5hbWUgaW4gdGhlIG1hbmlmZXN0LCBhbmQgdGhlIHR3byBlbmRzIGl0IGNhbiBoYXZlLgpjb25zdCBOQU1FRDogJlt1OF0gPSBiInBhY2thZ2VOYW1lPVwiUGl4ZWxQZXJjaC4iOwpjb25zdCBBUFA6ICZbdTg7IDhdID0gYiJQZXJzb25hbCI7CmNvbnN0IFNFVFVQOiAmW3U4OyA4XSA9IGIiU2V0dXBBcHAiOwoKLy8vIGBwcm9ncmFtYCBhcyBvbmUgb2YgdGhlIHBhY2thZ2UgKGBhcHBgKSwgb3IgYXMgYSBzZXR1cC4KcHViIGZuIGJlbG9uZ2luZyhwcm9ncmFtOiAmW3U4XSwgYXBwOiBib29sKSAtPiBzdGQ6OnJlc3VsdDo6UmVzdWx0PFZlYzx1OD4sIFN0cmluZz4gewogICAgbGV0IG5hbWUgPSBOQU1FRC5sZW4oKS4uTkFNRUQubGVuKCkgKyBBUFAubGVuKCk7CiAgICBsZXQgaXNfbmFtZSA9IHx3OiAmW3U4XXwgdy5zdGFydHNfd2l0aChOQU1FRCkgJiYgdy5lbmRzX3dpdGgoYiJcIiIpICYmICh3W25hbWUuY2xvbmUoKV0gPT0gKkFQUCB8fCB3W25hbWUuY2xvbmUoKV0gPT0gKlNFVFVQKTsKICAgIGxldCBwbGFjZXM6IFZlYzx1c2l6ZT4gPSBwcm9ncmFtLndpbmRvd3MobmFtZS5lbmQgKyAxKS5lbnVtZXJhdGUoKS5maWx0ZXIofChfLCB3KXwgaXNfbmFtZSh3KSkubWFwKHwoaSwgXyl8IGkgKyBuYW1lLnN0YXJ0KS5jb2xsZWN0KCk7CiAgICBsZXQgJlthdF0gPSAmcGxhY2VzWy4uXSBlbHNlIHsgcmV0dXJuIEVycih0cmYoIlRoaXMgZmlsZSBpc24ndCB3aG9sZSAoe30gbmFtZXMpIiwgJlsmcGxhY2VzLmxlbigpXSkpIH07CiAgICBsZXQgbXV0IG91dCA9IHByb2dyYW0udG9fdmVjKCk7CiAgICBvdXRbYXQuLmF0ICsgQVBQLmxlbigpXS5jb3B5X2Zyb21fc2xpY2UoaWYgYXBwIHsgQVBQIH0gZWxzZSB7IFNFVFVQIH0pOwogICAgT2sob3V0KQp9CgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBlbnVtIE91dGNvbWUgewogICAgRG9uZSwKICAgIC8vLyBUaGUgYWRtaW5pc3RyYXRvcidzIHF1ZXN0aW9uIHdhcyBhbnN3ZXJlZCB3aXRoIE5vLgogICAgRGVjbGluZWQsCiAgICBGYWlsZWQoU3RyaW5nKSwKfQoKc3RydWN0IFN0b3JlKEhDRVJUU1RPUkUpOwoKaW1wbCBTdG9yZSB7CiAgICAvLy8gVGhlIGNlcnRpZmljYXRlcyB3aG9zZSBwYWNrYWdlcyB0aGlzIFBDIHRha2VzLgogICAgZm4gb3Blbih3cml0ZTogYm9vbCkgLT4gUmVzdWx0PFN0b3JlPiB7CiAgICAgICAgbGV0IGhvdyA9IENFUlRfU1lTVEVNX1NUT1JFX0xPQ0FMX01BQ0hJTkUgfCBDRVJUX1NUT1JFX09QRU5fRVhJU1RJTkdfRkxBRy4wIHwgaWYgd3JpdGUgeyAwIH0gZWxzZSB7IENFUlRfU1RPUkVfUkVBRE9OTFlfRkxBRy4wIH07CiAgICAgICAgbGV0IG5hbWUgPSB3ISgiVHJ1c3RlZFBlb3BsZSIpOwogICAgICAgIHVuc2FmZSB7IENlcnRPcGVuU3RvcmUoQ0VSVF9TVE9SRV9QUk9WX1NZU1RFTV9XLCBEZWZhdWx0OjpkZWZhdWx0KCksIE5vbmUsIENFUlRfT1BFTl9TVE9SRV9GTEFHUyhob3cpLCBTb21lKG5hbWUuYXNfcHRyKCkuY2FzdCgpKSkgfS5tYXAoU3RvcmUpCiAgICB9CgogICAgZm4gaGFzX291cnMoJnNlbGYpIC0+IGJvb2wgewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBvdXJzID0gQ2VydENyZWF0ZUNlcnRpZmljYXRlQ29udGV4dChYNTA5X0FTTl9FTkNPRElORywgQ0VSVElGSUNBVEUpOwogICAgICAgICAgICBpZiBvdXJzLmlzX251bGwoKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gZmFsc2U7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgbGV0IGZvdW5kID0gQ2VydEZpbmRDZXJ0aWZpY2F0ZUluU3RvcmUoc2VsZi4wLCBYNTA5X0FTTl9FTkNPRElORyB8IFBLQ1NfN19BU05fRU5DT0RJTkcsIDAsIENFUlRfRklORF9FWElTVElORywgU29tZShvdXJzLmNhc3RfY29uc3QoKS5jYXN0KCkpLCBOb25lKTsKICAgICAgICAgICAgbGV0IF8gPSBDZXJ0RnJlZUNlcnRpZmljYXRlQ29udGV4dChTb21lKG91cnMpKTsKICAgICAgICAgICAgbGV0IHRoZXJlID0gIWZvdW5kLmlzX251bGwoKTsKICAgICAgICAgICAgaWYgdGhlcmUgewogICAgICAgICAgICAgICAgbGV0IF8gPSBDZXJ0RnJlZUNlcnRpZmljYXRlQ29udGV4dChTb21lKGZvdW5kKSk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgdGhlcmUKICAgICAgICB9CiAgICB9CgogICAgLy8vIFRha2VzIGV2ZXJ5IGNlcnRpZmljYXRlIG9mIFBpeGVsUGVyY2gncyBvdXQgKGVhcmxpZXIgb25lcyB0b28pLgogICAgZm4gY2xlYXIoJnNlbGYpIC0+IFJlc3VsdDwoKT4gewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBtdXQgbGFzdDogT3B0aW9uPCpjb25zdCBDRVJUX0NPTlRFWFQ+ID0gTm9uZTsKICAgICAgICAgICAgbG9vcCB7CiAgICAgICAgICAgICAgICBsZXQgZm91bmQgPSBDZXJ0RmluZENlcnRpZmljYXRlSW5TdG9yZShzZWxmLjAsIFg1MDlfQVNOX0VOQ09ESU5HIHwgUEtDU183X0FTTl9FTkNPRElORywgMCwgQ0VSVF9GSU5EX1NVQkpFQ1RfU1RSX1csIFNvbWUoU1VCSkVDVC5hc19wdHIoKS5jYXN0KCkpLCBsYXN0KTsKICAgICAgICAgICAgICAgIGlmIGZvdW5kLmlzX251bGwoKSB7CiAgICAgICAgICAgICAgICAgICAgcmV0dXJuIE9rKCgpKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgICAgIC8vIERlbGV0aW5nIGZyZWVzIHdoYXQgaXQgaXMgZ2l2ZW47IHRoZSBzZWFyY2ggZ29lcyBvbiBmcm9tIGBmb3VuZGAuCiAgICAgICAgICAgICAgICBDZXJ0RGVsZXRlQ2VydGlmaWNhdGVGcm9tU3RvcmUoQ2VydER1cGxpY2F0ZUNlcnRpZmljYXRlQ29udGV4dChTb21lKGZvdW5kKSkpPzsKICAgICAgICAgICAgICAgIGxhc3QgPSBTb21lKGZvdW5kKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KfQoKaW1wbCBEcm9wIGZvciBTdG9yZSB7CiAgICBmbiBkcm9wKCZtdXQgc2VsZikgewogICAgICAgIGxldCBfID0gdW5zYWZlIHsgQ2VydENsb3NlU3RvcmUoU29tZShzZWxmLjApLCAwKSB9OwogICAgfQp9CgpwdWIgZm4gdHJ1c3RlZCgpIC0+IGJvb2wgewogICAgU3RvcmU6Om9wZW4oZmFsc2UpLmlzX29rX2FuZCh8c3wgcy5oYXNfb3VycygpKQp9CgovLy8gQXMgYW4gYWRtaW5pc3RyYXRvciAoYC0tdHJ1c3RgLCBgLS11bnRydXN0YCk6IG9ubHkgdGhpcyB2ZXJ5IGNlcnRpZmljYXRlLAovLy8gc28gbm90aGluZyBlbHNlIGNhbiBiZSBzbGlwcGVkIGluLgpwdWIgZm4gdHJ1c3Qob246IGJvb2wpIC0+IFJlc3VsdDwoKT4gewogICAgbGV0IHMgPSBTdG9yZTo6b3Blbih0cnVlKT87CiAgICBzLmNsZWFyKCk/OwogICAgaWYgb24geyB1bnNhZmUgeyBDZXJ0QWRkRW5jb2RlZENlcnRpZmljYXRlVG9TdG9yZShTb21lKHMuMCksIFg1MDlfQVNOX0VOQ09ESU5HLCBDRVJUSUZJQ0FURSwgQ0VSVF9TVE9SRV9BRERfUkVQTEFDRV9FWElTVElORywgTm9uZSkgfSB9IGVsc2UgeyBPaygoKSkgfQp9CgovLy8gUnVucyB0aGlzIGV4ZSB3aXRoIGBhcmdgIGFzIGFuIGFkbWluaXN0cmF0b3IsIGFuZCB3YWl0cyBmb3IgaXQuCmZuIGFzX2FkbWluKGFyZzogJnN0cikgLT4gT3V0Y29tZSB7CiAgICBsZXQgT2soZXhlKSA9IHN0ZDo6ZW52OjpjdXJyZW50X2V4ZSgpIGVsc2UgeyByZXR1cm4gT3V0Y29tZTo6RmFpbGVkKCJubyBwYXRoIi5pbnRvKCkpIH07CiAgICBsZXQgKGZpbGUsIGFyZ3MpID0gKEhTVFJJTkc6OmZyb20oZXhlLmFzX3BhdGgoKSksIEhTVFJJTkc6OmZyb20oYXJnKSk7CiAgICBsZXQgbXV0IGluZm8gPSBTSEVMTEVYRUNVVEVJTkZPVyB7CiAgICAgICAgY2JTaXplOiBzaXplX29mOjo8U0hFTExFWEVDVVRFSU5GT1c+KCkgYXMgdTMyLAogICAgICAgIGZNYXNrOiBTRUVfTUFTS19OT0NMT1NFUFJPQ0VTUywKICAgICAgICBscFZlcmI6IHchKCJydW5hcyIpLAogICAgICAgIGxwRmlsZTogUENXU1RSKGZpbGUuYXNfcHRyKCkpLAogICAgICAgIGxwUGFyYW1ldGVyczogUENXU1RSKGFyZ3MuYXNfcHRyKCkpLAogICAgICAgIC4uRGVmYXVsdDo6ZGVmYXVsdCgpCiAgICB9OwogICAgdW5zYWZlIHsKICAgICAgICBpZiBsZXQgRXJyKGUpID0gU2hlbGxFeGVjdXRlRXhXKCZtdXQgaW5mbykgewogICAgICAgICAgICByZXR1cm4gaWYgZS5jb2RlKCkgPT0gRVJST1JfQ0FOQ0VMTEVELnRvX2hyZXN1bHQoKSB7IE91dGNvbWU6OkRlY2xpbmVkIH0gZWxzZSB7IE91dGNvbWU6OkZhaWxlZChlLm1lc3NhZ2UoKS50b19zdHJpbmcoKSkgfTsKICAgICAgICB9CiAgICAgICAgV2FpdEZvclNpbmdsZU9iamVjdChpbmZvLmhQcm9jZXNzLCBJTkZJTklURSk7CiAgICAgICAgbGV0IG11dCBjb2RlID0gMTsKICAgICAgICBsZXQgXyA9IEdldEV4aXRDb2RlUHJvY2VzcyhpbmZvLmhQcm9jZXNzLCAmbXV0IGNvZGUpOwogICAgICAgIGxldCBfID0gQ2xvc2VIYW5kbGUoaW5mby5oUHJvY2Vzcyk7CiAgICAgICAgaWYgY29kZSA9PSAwIHsgT3V0Y29tZTo6RG9uZSB9IGVsc2UgeyBPdXRjb21lOjpGYWlsZWQoY3JhdGU6OmkxOG46OnRyKCJXaW5kb3dzIGRpZG4ndCB0YWtlIHRoZSBjZXJ0aWZpY2F0ZSIpLmludG8oKSkgfQogICAgfQp9CgpmbiByZWdpc3RlcmVkKCkgLT4gVmVjPFBhY2thZ2U+IHsKICAgIGxldCBhbGwgPSBQYWNrYWdlTWFuYWdlcjo6bmV3KCkuYW5kX3RoZW4ofG18IG0uRmluZFBhY2thZ2VzQnlVc2VyU2VjdXJpdHlJZE5hbWVQdWJsaXNoZXIoJkhTVFJJTkc6Om5ldygpLCAmTkFNRS5pbnRvKCksICZQVUJMSVNIRVIuaW50bygpKSk7CiAgICBhbGwubWFwKHx2fCB2LmludG9faXRlcigpLmNvbGxlY3QoKSkudW53cmFwX29yX2RlZmF1bHQoKQp9CgovLy8gVGhpcyBwYWNrYWdlLCBmb3IgdGhlIGV4ZSBpbiBgZGlyYC4KZm4gaXNfY3VycmVudChwOiAmUGFja2FnZSwgZGlyOiAmUGF0aCkgLT4gYm9vbCB7CiAgICBsZXQgdmVyc2lvbiA9IHAuSWQoKS5hbmRfdGhlbih8aXwgaS5WZXJzaW9uKCkpLm1hcCh8dnwgKHYuTWFqb3IsIHYuTWlub3IsIHYuQnVpbGQsIHYuUmV2aXNpb24pKTsKICAgIGxldCBhdCA9IHAuRWZmZWN0aXZlRXh0ZXJuYWxQYXRoKCkubWFwKHxzfCBzLnRvX3N0cmluZ19sb3NzeSgpKTsKICAgIHZlcnNpb24uaXNfb2tfYW5kKHx2fCB2ID09IFZFUlNJT04pICYmIGF0LmlzX29rX2FuZCh8YXwgc2FtZV9mb2xkZXIoJmEsICZkaXIudG9fc3RyaW5nX2xvc3N5KCkpKQp9CgpmbiBzYW1lX2ZvbGRlcihhOiAmc3RyLCBiOiAmc3RyKSAtPiBib29sIHsKICAgIGxldCBwbGFpbiA9IHxzOiAmc3RyfCBzLnRyaW1fZW5kX21hdGNoZXMoJ1xcJykudG9fbG93ZXJjYXNlKCk7CiAgICBwbGFpbihhKSA9PSBwbGFpbihiKQp9CgpmbiBhZGQoZGlyOiAmUGF0aCkgLT4gUmVzdWx0PCgpPiB7CiAgICBmb3IgcCBpbiByZWdpc3RlcmVkKCkgewogICAgICAgIFBhY2thZ2VNYW5hZ2VyOjpuZXcoKT8uUmVtb3ZlUGFja2FnZUFzeW5jKCZwLklkKCk/LkZ1bGxOYW1lKCk/KT8uam9pbigpPzsKICAgIH0KICAgIGxldCBmaWxlID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKCJQaXhlbFBlcmNoLXt9Lm1zaXgiLCBzdGQ6OnByb2Nlc3M6OmlkKCkpKTsKICAgIHN0ZDo6ZnM6OndyaXRlKCZmaWxlLCBQQUNLQUdFKS5tYXBfZXJyKHxlfCBFcnJvcjo6bmV3KEhSRVNVTFQoLTEpLCBlLnRvX3N0cmluZygpKSk/OwogICAgbGV0IHVyaSA9IHxwOiAmUGF0aHwgVXJpOjpDcmVhdGVVcmkoJkhTVFJJTkc6OmZyb20oY3JhdGU6OnRvb2xzOjpsaWJyZTo6YWRkcmVzcyhwKSkpOwogICAgbGV0IGRvbmUgPSAofHwgewogICAgICAgIGxldCBob3cgPSBBZGRQYWNrYWdlT3B0aW9uczo6bmV3KCk/OwogICAgICAgIGhvdy5TZXRFeHRlcm5hbExvY2F0aW9uVXJpKCZ1cmkoZGlyKT8pPzsKICAgICAgICBsZXQgciA9IFBhY2thZ2VNYW5hZ2VyOjpuZXcoKT8uQWRkUGFja2FnZUJ5VXJpQXN5bmMoJnVyaSgmZmlsZSk/LCAmaG93KT8uam9pbigpPzsKICAgICAgICBpZiByLklzUmVnaXN0ZXJlZCgpPyB7IE9rKCgpKSB9IGVsc2UgeyBFcnIoRXJyb3I6Om5ldyhyLkV4dGVuZGVkRXJyb3JDb2RlKCk/LCByLkVycm9yVGV4dCgpPy50b19zdHJpbmdfbG9zc3koKSkpIH0KICAgIH0pKCk7CiAgICBsZXQgXyA9IHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZmaWxlKTsKICAgIGRvbmUKfQoKLy8vIEdpdmVzIHRoZSBleGUgaW4gYGRpcmAgaXRzIGlkZW50aXR5OyBpdCBjb3VudHMgZnJvbSBpdHMgbmV4dCBzdGFydCBvbi4KLy8vIGBhc2tgOiBhbiBhZG1pbmlzdHJhdG9yIG1heSBiZSBhc2tlZCBmb3IuCnB1YiBmbiByZWdpc3RlcihkaXI6ICZQYXRoLCBhc2s6IGJvb2wpIC0+IE91dGNvbWUgewogICAgaWYgY3JhdGU6OnN0b3JlOjpTVE9SRSB8fCByZWdpc3RlcmVkKCkuaXRlcigpLmFueSh8cHwgaXNfY3VycmVudChwLCBkaXIpKSB7CiAgICAgICAgcmV0dXJuIE91dGNvbWU6OkRvbmU7CiAgICB9CiAgICBpZiAhdHJ1c3RlZCgpIHsKICAgICAgICBtYXRjaCBhc2sudGhlbih8fCBhc19hZG1pbihzdXBlcjo6VFJVU1QpKSB7CiAgICAgICAgICAgIFNvbWUoT3V0Y29tZTo6RG9uZSkgPT4ge30KICAgICAgICAgICAgU29tZShvdGhlcikgPT4gcmV0dXJuIG90aGVyLAogICAgICAgICAgICBOb25lID0+IHJldHVybiBPdXRjb21lOjpEZWNsaW5lZCwKICAgICAgICB9CiAgICB9CiAgICBtYXRjaCBhZGQoZGlyKSB7CiAgICAgICAgT2soKCkpID0+IE91dGNvbWU6OkRvbmUsCiAgICAgICAgRXJyKGUpID0+IHsKICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgiaWRlbnRpdHk6IHtlfSIpKTsKICAgICAgICAgICAgT3V0Y29tZTo6RmFpbGVkKGUubWVzc2FnZSgpLnRvX3N0cmluZygpKQogICAgICAgIH0KICAgIH0KfQoKLy8vIEFmdGVyIGFuIHVwZGF0ZTogdGhlIHBhY2thZ2UgYXMgdGhlIG5ldyB2ZXJzaW9uIGhhcyBpdCwgaWYgdGhlcmUgaXMgb25lLgpwdWIgZm4gcmVmcmVzaChkaXI6ICZQYXRoKSB7CiAgICBpZiAhcmVnaXN0ZXJlZCgpLmlzX2VtcHR5KCkgewogICAgICAgIHJlZ2lzdGVyKGRpciwgZmFsc2UpOwogICAgfQp9CgovLy8gVGFrZXMgaXQgYWxsIGJhY2suIFRoZSBjZXJ0aWZpY2F0ZSBzdGF5cyBpZiB0aGUgYWRtaW5pc3RyYXRvciBzYXlzIE5vLgpwdWIgZm4gdW5yZWdpc3RlcigpIHsKICAgIGZvciBwIGluIHJlZ2lzdGVyZWQoKSB7CiAgICAgICAgbGV0IGdvbmUgPSBwLklkKCkuYW5kX3RoZW4ofGl8IGkuRnVsbE5hbWUoKSkuYW5kX3RoZW4ofG58IFBhY2thZ2VNYW5hZ2VyOjpuZXcoKT8uUmVtb3ZlUGFja2FnZUFzeW5jKCZuKT8uam9pbigpKTsKICAgICAgICBpZiBsZXQgRXJyKGUpID0gZ29uZSB7CiAgICAgICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoImlkZW50aXR5OiB7ZX0iKSk7CiAgICAgICAgfQogICAgfQogICAgaWYgdHJ1c3RlZCgpIHsKICAgICAgICBhc19hZG1pbihzdXBlcjo6VU5UUlVTVCk7CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIHRoZV9wYWNrYWdlX2lzX3RoZV9vbmVfaW5fdGhlX21hbmlmZXN0KCkgewogICAgICAgIGxldCBtID0gaW5jbHVkZV9zdHIhKCIuLi8uLi9wYWNrYWdlL2NvbnRlbnQvQXBweE1hbmlmZXN0LnhtbCIpOwogICAgICAgIGxldCAoYSwgYiwgYywgZCkgPSBWRVJTSU9OOwogICAgICAgIGFzc2VydCEobS5jb250YWlucygmZm9ybWF0ISgiTmFtZT1cIntOQU1FfVwiIFB1Ymxpc2hlcj1cIntQVUJMSVNIRVJ9XCIgVmVyc2lvbj1cInthfS57Yn0ue2N9LntkfVwiIikpKTsKICAgICAgICAvLyBUaGUgaW5zdGFsbGVkIGV4ZSdzIG1hbmlmZXN0IG11c3QgbmFtZSB0aGUgc2FtZSBvbmUuCiAgICAgICAgbGV0IGV4ZSA9IGJlbG9uZ2luZyhpbmNsdWRlX2J5dGVzISgiLi4vLi4vcmVzL2FwcC5tYW5pZmVzdCIpLCB0cnVlKS51bndyYXAoKTsKICAgICAgICBhc3NlcnQhKFN0cmluZzo6ZnJvbV91dGY4KGV4ZSkudW53cmFwKCkuY29udGFpbnMoJmZvcm1hdCEoInB1Ymxpc2hlcj1cIntQVUJMSVNIRVJ9XCIgcGFja2FnZU5hbWU9XCJ7TkFNRX1cIiIpKSk7CiAgICAgICAgYXNzZXJ0IShQVUJMSVNIRVIuZW5kc193aXRoKCZ1bnNhZmUgeyBTVUJKRUNULnRvX3N0cmluZygpIH0udW53cmFwKCkpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3Byb2dyYW1fY2hhbmdlc19zaWRlc19hbmRfYmFjaygpIHsKICAgICAgICBsZXQgc2V0dXAgPSBpbmNsdWRlX2J5dGVzISgiLi4vLi4vcmVzL2FwcC5tYW5pZmVzdCIpOwogICAgICAgIGxldCBhcHAgPSBiZWxvbmdpbmcoc2V0dXAsIHRydWUpLnVud3JhcCgpOwogICAgICAgIGFzc2VydF9uZSEoYXBwLCBzZXR1cCk7CiAgICAgICAgYXNzZXJ0X2VxIShiZWxvbmdpbmcoJmFwcCwgdHJ1ZSkudW53cmFwKCksIGFwcCk7CiAgICAgICAgYXNzZXJ0X2VxIShiZWxvbmdpbmcoJmFwcCwgZmFsc2UpLnVud3JhcCgpLCBzZXR1cCk7CiAgICAgICAgYXNzZXJ0IShiZWxvbmdpbmcoYiJzb21ldGhpbmcgZWxzZSIsIHRydWUpLmlzX2VycigpKTsKICAgICAgICBhc3NlcnQhKGJlbG9uZ2luZygmWyZhcHBbLi5dLCAmYXBwWy4uXV0uY29uY2F0KCksIHRydWUpLmlzX2VycigpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBmb2xkZXJzX2FyZV90aGVfc2FtZV93aGF0ZXZlcl90aGVpcl9jYXNlKCkgewogICAgICAgIGFzc2VydCEoc2FtZV9mb2xkZXIociJDOlxBXFBpeGVsUGVyY2hcIiwgciJjOlxhXHBpeGVscGVyY2giKSk7CiAgICAgICAgYXNzZXJ0ISghc2FtZV9mb2xkZXIociJDOlxBXFBpeGVsUGVyY2giLCByIkM6XEEiKSk7CiAgICB9Cn0K
+//! Windows shows an app's notifications only to apps with a *package
+//! identity*. A tiny signed package (package\pixelperch.msix, in this exe)
+//! gives pixelperch.exe one while it stays in its own folder. Windows takes
+//! the package once its certificate is trusted on this PC: the one thing
+//! that asks for an administrator.
+//!
+//! Which package a program belongs to stands in its manifest. Windows ends
+//! every program of a package when that is taken away, so the setup must not
+//! belong to it: as built, the manifest names a package that doesn't exist,
+//! and only the copy that is installed gets the real name.
+
+use crate::i18n::trf;
+use std::path::Path;
+
+use windows::ApplicationModel::Package;
+use windows::Foundation::Uri;
+use windows::Management::Deployment::{AddPackageOptions, PackageManager};
+use windows::Win32::Foundation::{CloseHandle, ERROR_CANCELLED};
+use windows::Win32::Security::Cryptography::{
+    CERT_CONTEXT, CERT_FIND_EXISTING, CERT_FIND_SUBJECT_STR_W, CERT_OPEN_STORE_FLAGS, CERT_STORE_ADD_REPLACE_EXISTING, CERT_STORE_OPEN_EXISTING_FLAG, CERT_STORE_PROV_SYSTEM_W,
+    CERT_STORE_READONLY_FLAG, CERT_SYSTEM_STORE_LOCAL_MACHINE, CertAddEncodedCertificateToStore, CertCloseStore, CertOpenStore, CertCreateCertificateContext, CertDeleteCertificateFromStore,
+    CertDuplicateCertificateContext, CertFindCertificateInStore, CertFreeCertificateContext, HCERTSTORE, PKCS_7_ASN_ENCODING, X509_ASN_ENCODING,
+};
+use windows::Win32::System::Threading::{GetExitCodeProcess, INFINITE, WaitForSingleObject};
+use windows::Win32::UI::Shell::{SEE_MASK_NOCLOSEPROCESS, SHELLEXECUTEINFOW, ShellExecuteExW};
+use windows::core::{Error, HRESULT, HSTRING, PCWSTR, Result, w};
+
+use crate::log;
+
+const PACKAGE: &[u8] = include_bytes!("../../package/pixelperch.msix");
+const CERTIFICATE: &[u8] = include_bytes!("../../package/pixelperch.cer");
+/// As in package\content\AppxManifest.xml.
+const NAME: &str = "PixelPerch.Personal";
+const PUBLISHER: &str = "CN=PixelPerch Dev";
+const VERSION: (u16, u16, u16, u16) = (1, 0, 2, 0);
+/// Part of the certificate's subject.
+const SUBJECT: PCWSTR = w!("PixelPerch Dev");
+
+/// In front of the name in the manifest, and the two ends it can have.
+const NAMED: &[u8] = b"packageName=\"PixelPerch.";
+const APP: &[u8; 8] = b"Personal";
+const SETUP: &[u8; 8] = b"SetupApp";
+
+/// `program` as one of the package (`app`), or as a setup.
+pub fn belonging(program: &[u8], app: bool) -> std::result::Result<Vec<u8>, String> {
+    let name = NAMED.len()..NAMED.len() + APP.len();
+    let is_name = |w: &[u8]| w.starts_with(NAMED) && w.ends_with(b"\"") && (w[name.clone()] == *APP || w[name.clone()] == *SETUP);
+    let places: Vec<usize> = program.windows(name.end + 1).enumerate().filter(|(_, w)| is_name(w)).map(|(i, _)| i + name.start).collect();
+    let &[at] = &places[..] else { return Err(trf("This file isn't whole ({} names)", &[&places.len()])) };
+    let mut out = program.to_vec();
+    out[at..at + APP.len()].copy_from_slice(if app { APP } else { SETUP });
+    Ok(out)
+}
+
+#[derive(Clone, Debug, PartialEq)]
+pub enum Outcome {
+    Done,
+    /// The administrator's question was answered with No.
+    Declined,
+    Failed(String),
+}
+
+struct Store(HCERTSTORE);
+
+impl Store {
+    /// The certificates whose packages this PC takes.
+    fn open(write: bool) -> Result<Store> {
+        let how = CERT_SYSTEM_STORE_LOCAL_MACHINE | CERT_STORE_OPEN_EXISTING_FLAG.0 | if write { 0 } else { CERT_STORE_READONLY_FLAG.0 };
+        let name = w!("TrustedPeople");
+        unsafe { CertOpenStore(CERT_STORE_PROV_SYSTEM_W, Default::default(), None, CERT_OPEN_STORE_FLAGS(how), Some(name.as_ptr().cast())) }.map(Store)
+    }
+
+    fn has_ours(&self) -> bool {
+        unsafe {
+            let ours = CertCreateCertificateContext(X509_ASN_ENCODING, CERTIFICATE);
+            if ours.is_null() {
+                return false;
+            }
+            let found = CertFindCertificateInStore(self.0, X509_ASN_ENCODING | PKCS_7_ASN_ENCODING, 0, CERT_FIND_EXISTING, Some(ours.cast_const().cast()), None);
+            let _ = CertFreeCertificateContext(Some(ours));
+            let there = !found.is_null();
+            if there {
+                let _ = CertFreeCertificateContext(Some(found));
+            }
+            there
+        }
+    }
+
+    /// Takes every certificate of PixelPerch's out (earlier ones too).
+    fn clear(&self) -> Result<()> {
+        unsafe {
+            let mut last: Option<*const CERT_CONTEXT> = None;
+            loop {
+                let found = CertFindCertificateInStore(self.0, X509_ASN_ENCODING | PKCS_7_ASN_ENCODING, 0, CERT_FIND_SUBJECT_STR_W, Some(SUBJECT.as_ptr().cast()), last);
+                if found.is_null() {
+                    return Ok(());
+                }
+                // Deleting frees what it is given; the search goes on from `found`.
+                CertDeleteCertificateFromStore(CertDuplicateCertificateContext(Some(found)))?;
+                last = Some(found);
+            }
+        }
+    }
+}
+
+impl Drop for Store {
+    fn drop(&mut self) {
+        let _ = unsafe { CertCloseStore(Some(self.0), 0) };
+    }
+}
+
+pub fn trusted() -> bool {
+    Store::open(false).is_ok_and(|s| s.has_ours())
+}
+
+/// As an administrator (`--trust`, `--untrust`): only this very certificate,
+/// so nothing else can be slipped in.
+pub fn trust(on: bool) -> Result<()> {
+    let s = Store::open(true)?;
+    s.clear()?;
+    if on { unsafe { CertAddEncodedCertificateToStore(Some(s.0), X509_ASN_ENCODING, CERTIFICATE, CERT_STORE_ADD_REPLACE_EXISTING, None) } } else { Ok(()) }
+}
+
+/// Runs this exe with `arg` as an administrator, and waits for it.
+fn as_admin(arg: &str) -> Outcome {
+    let Ok(exe) = std::env::current_exe() else { return Outcome::Failed("no path".into()) };
+    let (file, args) = (HSTRING::from(exe.as_path()), HSTRING::from(arg));
+    let mut info = SHELLEXECUTEINFOW {
+        cbSize: size_of::<SHELLEXECUTEINFOW>() as u32,
+        fMask: SEE_MASK_NOCLOSEPROCESS,
+        lpVerb: w!("runas"),
+        lpFile: PCWSTR(file.as_ptr()),
+        lpParameters: PCWSTR(args.as_ptr()),
+        ..Default::default()
+    };
+    unsafe {
+        if let Err(e) = ShellExecuteExW(&mut info) {
+            return if e.code() == ERROR_CANCELLED.to_hresult() { Outcome::Declined } else { Outcome::Failed(e.message().to_string()) };
+        }
+        WaitForSingleObject(info.hProcess, INFINITE);
+        let mut code = 1;
+        let _ = GetExitCodeProcess(info.hProcess, &mut code);
+        let _ = CloseHandle(info.hProcess);
+        if code == 0 { Outcome::Done } else { Outcome::Failed(crate::i18n::tr("Windows didn't take the certificate").into()) }
+    }
+}
+
+fn registered() -> Vec<Package> {
+    let all = PackageManager::new().and_then(|m| m.FindPackagesByUserSecurityIdNamePublisher(&HSTRING::new(), &NAME.into(), &PUBLISHER.into()));
+    all.map(|v| v.into_iter().collect()).unwrap_or_default()
+}
+
+/// This package, for the exe in `dir`.
+fn is_current(p: &Package, dir: &Path) -> bool {
+    let version = p.Id().and_then(|i| i.Version()).map(|v| (v.Major, v.Minor, v.Build, v.Revision));
+    let at = p.EffectiveExternalPath().map(|s| s.to_string_lossy());
+    version.is_ok_and(|v| v == VERSION) && at.is_ok_and(|a| same_folder(&a, &dir.to_string_lossy()))
+}
+
+fn same_folder(a: &str, b: &str) -> bool {
+    let plain = |s: &str| s.trim_end_matches('\\').to_lowercase();
+    plain(a) == plain(b)
+}
+
+fn add(dir: &Path) -> Result<()> {
+    for p in registered() {
+        PackageManager::new()?.RemovePackageAsync(&p.Id()?.FullName()?)?.join()?;
+    }
+    let file = std::env::temp_dir().join(format!("PixelPerch-{}.msix", std::process::id()));
+    std::fs::write(&file, PACKAGE).map_err(|e| Error::new(HRESULT(-1), e.to_string()))?;
+    let uri = |p: &Path| Uri::CreateUri(&HSTRING::from(crate::tools::libre::address(p)));
+    let done = (|| {
+        let how = AddPackageOptions::new()?;
+        how.SetExternalLocationUri(&uri(dir)?)?;
+        let r = PackageManager::new()?.AddPackageByUriAsync(&uri(&file)?, &how)?.join()?;
+        if r.IsRegistered()? { Ok(()) } else { Err(Error::new(r.ExtendedErrorCode()?, r.ErrorText()?.to_string_lossy())) }
+    })();
+    let _ = std::fs::remove_file(&file);
+    done
+}
+
+/// Gives the exe in `dir` its identity; it counts from its next start on.
+/// `ask`: an administrator may be asked for.
+pub fn register(dir: &Path, ask: bool) -> Outcome {
+    if crate::store::STORE || registered().iter().any(|p| is_current(p, dir)) {
+        return Outcome::Done;
+    }
+    if !trusted() {
+        match ask.then(|| as_admin(super::TRUST)) {
+            Some(Outcome::Done) => {}
+            Some(other) => return other,
+            None => return Outcome::Declined,
+        }
+    }
+    match add(dir) {
+        Ok(()) => Outcome::Done,
+        Err(e) => {
+            log::debug(&format!("identity: {e}"));
+            Outcome::Failed(e.message().to_string())
+        }
+    }
+}
+
+/// After an update: the package as the new version has it, if there is one.
+pub fn refresh(dir: &Path) {
+    if !registered().is_empty() {
+        register(dir, false);
+    }
+}
+
+/// Takes it all back. The certificate stays if the administrator says No.
+pub fn unregister() {
+    for p in registered() {
+        let gone = p.Id().and_then(|i| i.FullName()).and_then(|n| PackageManager::new()?.RemovePackageAsync(&n)?.join());
+        if let Err(e) = gone {
+            log::debug(&format!("identity: {e}"));
+        }
+    }
+    if trusted() {
+        as_admin(super::UNTRUST);
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_package_is_the_one_in_the_manifest() {
+        let m = include_str!("../../package/content/AppxManifest.xml");
+        let (a, b, c, d) = VERSION;
+        assert!(m.contains(&format!("Name=\"{NAME}\" Publisher=\"{PUBLISHER}\" Version=\"{a}.{b}.{c}.{d}\"")));
+        // The installed exe's manifest must name the same one.
+        let exe = belonging(include_bytes!("../../res/app.manifest"), true).unwrap();
+        assert!(String::from_utf8(exe).unwrap().contains(&format!("publisher=\"{PUBLISHER}\" packageName=\"{NAME}\"")));
+        assert!(PUBLISHER.ends_with(&unsafe { SUBJECT.to_string() }.unwrap()));
+    }
+
+    #[test]
+    fn a_program_changes_sides_and_back() {
+        let setup = include_bytes!("../../res/app.manifest");
+        let app = belonging(setup, true).unwrap();
+        assert_ne!(app, setup);
+        assert_eq!(belonging(&app, true).unwrap(), app);
+        assert_eq!(belonging(&app, false).unwrap(), setup);
+        assert!(belonging(b"something else", true).is_err());
+        assert!(belonging(&[&app[..], &app[..]].concat(), true).is_err());
+    }
+
+    #[test]
+    fn folders_are_the_same_whatever_their_case() {
+        assert!(same_folder(r"C:\A\PixelPerch\", r"c:\a\pixelperch"));
+        assert!(!same_folder(r"C:\A\PixelPerch", r"C:\A"));
+    }
+}

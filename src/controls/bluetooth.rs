@@ -1,1 +1,296 @@
-Ly8hIFRoZSBCbHVldG9vdGggZGV2aWNlIGxpc3Qgc2hvd24gaW5zaWRlIHRoZSBpc2xhbmQ6IHBhaXJlZCBkZXZpY2VzLCB3aGljaAovLyEgYXJlIGNvbm5lY3RlZCwgYW5kIGNvbm5lY3QvZGlzY29ubmVjdCBmb3IgaGVhZHBob25lcyBhbmQgc3BlYWtlcnMuCi8vIQovLyEgVGhlIGxpc3QgY29tZXMgZnJvbSBXaW5kb3dzJyBvd24gcmVjb3JkIG9mIHBhaXJlZCBkZXZpY2VzICh0aGUgY2xhc3NpYwovLyEgQmx1ZXRvb3RoIGNhbGxzKTogaXRzIGRldmljZSBzZWFyY2ggY2FuIHRha2UgaGFsZiBhIG1pbnV0ZSBhZnRlcgovLyEgQmx1ZXRvb3RoIGlzIHR1cm5lZCBvbiwgYW5kIHdhcyBvZnRlbiBsYXRlIHRvIHNheSBhIGRldmljZSBjb25uZWN0ZWQuCi8vIQovLyEgV2luZG93cyBoYXMgbm8gcHVibGljICJjb25uZWN0IHRoaXMgcGFpcmVkIGRldmljZSIgY2FsbC4gRm9yIGF1ZGlvCi8vISBkZXZpY2VzIHRoZSBCbHVldG9vdGggYXVkaW8gZHJpdmVyIHRha2VzIGEgb25lLXNob3QgcmVjb25uZWN0IG9yCi8vISBkaXNjb25uZWN0IHJlcXVlc3Qgb24gaXRzIGtlcm5lbC1zdHJlYW1pbmcgZmlsdGVyLCB3aGljaCBpcyB3aGF0IHRoaXMKLy8hIHVzZXM7IG90aGVyIGRldmljZXMgKG1pY2UsIGtleWJvYXJkcykgY29ubmVjdCBieSB0aGVtc2VsdmVzIHdoZW4gdXNlZC4KCnVzZSB3aW5kb3dzOjpEZXZpY2VzOjpFbnVtZXJhdGlvbjo6e0RldmljZUluZm9ybWF0aW9uLCBEZXZpY2VJbmZvcm1hdGlvbktpbmR9Owp1c2Ugd2luZG93czo6V2luMzI6OkRldmljZXM6OkRldmljZUFuZERyaXZlckluc3RhbGxhdGlvbjo6ewogICAgQ01fR0VUX0RFVklDRV9JTlRFUkZBQ0VfTElTVF9QUkVTRU5ULCBDTV9HZXRfRGV2aWNlX0ludGVyZmFjZV9MaXN0X1NpemVXLCBDTV9HZXRfRGV2aWNlX0ludGVyZmFjZV9MaXN0VywgQ1JfU1VDQ0VTUywKfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpEZXZpY2VzOjpCbHVldG9vdGg6OnsKICAgIEJMVUVUT09USF9ERVZJQ0VfSU5GTywgQkxVRVRPT1RIX0RFVklDRV9TRUFSQ0hfUEFSQU1TLCBCbHVldG9vdGhGaW5kRGV2aWNlQ2xvc2UsIEJsdWV0b290aEZpbmRGaXJzdERldmljZSwgQmx1ZXRvb3RoRmluZE5leHREZXZpY2UsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0Nsb3NlSGFuZGxlLCBHRU5FUklDX1JFQUQsIEdFTkVSSUNfV1JJVEUsIEhBTkRMRX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3RvcmFnZTo6RmlsZVN5c3RlbTo6e0NyZWF0ZUZpbGVXLCBGSUxFX0FUVFJJQlVURV9OT1JNQUwsIEZJTEVfU0hBUkVfUkVBRCwgRklMRV9TSEFSRV9XUklURSwgT1BFTl9FWElTVElOR307CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpJTzo6RGV2aWNlSW9Db250cm9sOwp1c2Ugd2luZG93czo6Y29yZTo6e0dVSUQsIEhTVFJJTkcsIFBDV1NUUn07CgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBzdHJ1Y3QgQnREZXZpY2UgewogICAgLy8vICIwMDoxMToyMjphYTpiYjpjYyIuCiAgICBwdWIgYWRkcmVzczogU3RyaW5nLAogICAgcHViIG5hbWU6IFN0cmluZywKICAgIHB1YiBjb25uZWN0ZWQ6IGJvb2wsCiAgICAvLy8gSGVhZHBob25lcyBvciBhIHNwZWFrZXI6IHRoZXNlIGNhbiBiZSBjb25uZWN0ZWQgZnJvbSB0aGUgbGlzdC4KICAgIHB1YiBhdWRpbzogYm9vbCwKfQoKLy8vIFdoZXRoZXIgYSBrZXJuZWwtc3RyZWFtaW5nIGZpbHRlciBwYXRoIGJlbG9uZ3MgdG8gdGhlIEJsdWV0b290aCBkZXZpY2UKLy8vIHdpdGggYGFkZHJlc3NgIChwYXRocyBjYXJyeSB0aGUgYWRkcmVzcyBhcyAxMiBoZXggZGlnaXRzKS4KcHViIGZuIGFkZHJlc3NfaW5fcGF0aChhZGRyZXNzOiAmc3RyLCBwYXRoOiAmc3RyKSAtPiBib29sIHsKICAgIGxldCBoZXg6IFN0cmluZyA9IGFkZHJlc3MuY2hhcnMoKS5maWx0ZXIofGN8IGMuaXNfYXNjaWlfaGV4ZGlnaXQoKSkuY29sbGVjdDo6PFN0cmluZz4oKS50b19hc2NpaV9sb3dlcmNhc2UoKTsKICAgIGxldCBwYXRoID0gcGF0aC50b19hc2NpaV9sb3dlcmNhc2UoKTsKICAgIGhleC5sZW4oKSA9PSAxMiAmJiAocGF0aC5jb250YWlucygiYnRoZW51bSIpIHx8IHBhdGguY29udGFpbnMoImJ0aGhmZW51bSIpKSAmJiBwYXRoLmNvbnRhaW5zKCZoZXgpCn0KCmNvbnN0IEtTQ0FURUdPUllfQVVESU86IEdVSUQgPSBHVUlEOjpmcm9tX3UxMjgoMHg2OTk0YWQwNF85M2VmXzExZDBfYTNjY18wMGEwYzkyMjMxOTYpOwpjb25zdCBLU1BST1BTRVRJRF9CVF9BVURJTzogR1VJRCA9IEdVSUQ6OmZyb21fdTEyOCgweDdmYTA2YzQwX2I4ZjZfNGM3ZV84NTU2X2U4YzMzYTEyZTU0ZCk7CmNvbnN0IE9ORVNIT1RfUkVDT05ORUNUOiB1MzIgPSAwOwpjb25zdCBPTkVTSE9UX0RJU0NPTk5FQ1Q6IHUzMiA9IDE7CmNvbnN0IEtTUFJPUEVSVFlfVFlQRV9HRVQ6IHUzMiA9IDE7CmNvbnN0IElPQ1RMX0tTX1BST1BFUlRZOiB1MzIgPSAweDAwMkZfMDAwMzsKCiNbcmVwcihDKV0Kc3RydWN0IEtzUHJvcGVydHkgewogICAgc2V0OiBHVUlELAogICAgaWQ6IHUzMiwKICAgIGZsYWdzOiB1MzIsCn0KCi8vLyBLZXJuZWwtc3RyZWFtaW5nIGF1ZGlvIGZpbHRlciBwYXRocyAoaGVhZHBob25lcyBhbmQgc3BlYWtlcnMgYW1vbmcgdGhlbSkuCmZuIGF1ZGlvX2ZpbHRlcnMoKSAtPiBWZWM8U3RyaW5nPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBtdXQgbGVuID0gMHUzMjsKICAgICAgICBpZiBDTV9HZXRfRGV2aWNlX0ludGVyZmFjZV9MaXN0X1NpemVXKCZtdXQgbGVuLCAmS1NDQVRFR09SWV9BVURJTywgUENXU1RSOjpudWxsKCksIENNX0dFVF9ERVZJQ0VfSU5URVJGQUNFX0xJU1RfUFJFU0VOVCkgIT0gQ1JfU1VDQ0VTUyB7CiAgICAgICAgICAgIHJldHVybiBWZWM6Om5ldygpOwogICAgICAgIH0KICAgICAgICBsZXQgbXV0IGJ1ZiA9IHZlYyFbMHUxNjsgbGVuIGFzIHVzaXplXTsKICAgICAgICBpZiBDTV9HZXRfRGV2aWNlX0ludGVyZmFjZV9MaXN0VygmS1NDQVRFR09SWV9BVURJTywgUENXU1RSOjpudWxsKCksICZtdXQgYnVmLCBDTV9HRVRfREVWSUNFX0lOVEVSRkFDRV9MSVNUX1BSRVNFTlQpICE9IENSX1NVQ0NFU1MgewogICAgICAgICAgICByZXR1cm4gVmVjOjpuZXcoKTsKICAgICAgICB9CiAgICAgICAgYnVmLnNwbGl0KHxjfCAqYyA9PSAwKS5maWx0ZXIofHN8ICFzLmlzX2VtcHR5KCkpLm1hcChTdHJpbmc6OmZyb21fdXRmMTZfbG9zc3kpLmNvbGxlY3QoKQogICAgfQp9CgovLy8gQXNzb2NpYXRpb24gZW5kcG9pbnRzIChwYWlyZWQgb3IgbmVhcmJ5IGRldmljZXMpIG1hdGNoaW5nIGBhcXNgLCB3aXRoCi8vLyB0aGUgZXh0cmEgYHByb3BzYCByZWFkLgpwdWIgZm4gYWVwX2ZpbmQoYXFzOiAmc3RyLCBwcm9wczogJlsmc3RyXSkgLT4gVmVjPERldmljZUluZm9ybWF0aW9uPiB7CiAgICBsZXQgcHJvcHM6IFZlYzxIU1RSSU5HPiA9IHByb3BzLml0ZXIoKS5tYXAofHB8IEhTVFJJTkc6OmZyb20oKnApKS5jb2xsZWN0KCk7CiAgICBsZXQgcHJvcHMgPSB3aW5kb3dzOjpGb3VuZGF0aW9uOjpDb2xsZWN0aW9uczo6SUl0ZXJhYmxlOjo8SFNUUklORz46OmZyb20ocHJvcHMpOwogICAgRGV2aWNlSW5mb3JtYXRpb246OkZpbmRBbGxBc3luY1dpdGhLaW5kQXFzRmlsdGVyQW5kQWRkaXRpb25hbFByb3BlcnRpZXMoJkhTVFJJTkc6OmZyb20oYXFzKSwgJnByb3BzLCBEZXZpY2VJbmZvcm1hdGlvbktpbmQ6OkFzc29jaWF0aW9uRW5kcG9pbnQpCiAgICAgICAgLmFuZF90aGVuKHxvcHwgb3Auam9pbigpKQogICAgICAgIC5tYXAofHZ8IHYuaW50b19pdGVyKCkuY29sbGVjdCgpKQogICAgICAgIC51bndyYXBfb3JfZGVmYXVsdCgpCn0KCi8vLyAiYTE6YjI6YzM6ZDQ6ZTU6ZjYiIGZvciBhIGRldmljZSBhZGRyZXNzIGFzIFdpbmRvd3Mga2VlcHMgaXQuCmZuIGFkZHJlc3NfdGV4dChyYXc6IHU2NCkgLT4gU3RyaW5nIHsKICAgICgwLi42KS5yZXYoKS5tYXAofGl8IGZvcm1hdCEoIns6MDJ4fSIsIChyYXcgPj4gKDggKiBpKSkgJiAweEZGKSkuY29sbGVjdDo6PFZlYzxfPj4oKS5qb2luKCI6IikKfQoKZm4gbmFtZV90ZXh0KHJhdzogJlt1MTZdKSAtPiBTdHJpbmcgewogICAgbGV0IGVuZCA9IHJhdy5pdGVyKCkucG9zaXRpb24ofGN8ICpjID09IDApLnVud3JhcF9vcihyYXcubGVuKCkpOwogICAgU3RyaW5nOjpmcm9tX3V0ZjE2X2xvc3N5KCZyYXdbLi5lbmRdKQp9CgovLy8gKGFkZHJlc3MsIG5hbWUsIGNvbm5lY3RlZCkgb2YgZWFjaCBwYWlyZWQgZGV2aWNlLCBmcm9tIFdpbmRvd3MnIHJlY29yZDoKLy8vIG5vIHNlYXJjaCwgc28gaXQgYW5zd2VycyBhdCBvbmNlLgpmbiBwYWlyZWQoKSAtPiBWZWM8KFN0cmluZywgU3RyaW5nLCBib29sKT4gewogICAgbGV0IHBhcmFtcyA9IEJMVUVUT09USF9ERVZJQ0VfU0VBUkNIX1BBUkFNUyB7CiAgICAgICAgZHdTaXplOiBzaXplX29mOjo8QkxVRVRPT1RIX0RFVklDRV9TRUFSQ0hfUEFSQU1TPigpIGFzIHUzMiwKICAgICAgICBmUmV0dXJuQXV0aGVudGljYXRlZDogdHJ1ZS5pbnRvKCksCiAgICAgICAgZlJldHVyblJlbWVtYmVyZWQ6IHRydWUuaW50bygpLAogICAgICAgIGZSZXR1cm5Vbmtub3duOiBmYWxzZS5pbnRvKCksCiAgICAgICAgZlJldHVybkNvbm5lY3RlZDogdHJ1ZS5pbnRvKCksCiAgICAgICAgZklzc3VlSW5xdWlyeTogZmFsc2UuaW50bygpLAogICAgICAgIGNUaW1lb3V0TXVsdGlwbGllcjogMCwKICAgICAgICBoUmFkaW86IEhBTkRMRTo6ZGVmYXVsdCgpLAogICAgfTsKICAgIGxldCBmcmVzaCA9IHx8IEJMVUVUT09USF9ERVZJQ0VfSU5GTyB7IGR3U2l6ZTogc2l6ZV9vZjo6PEJMVUVUT09USF9ERVZJQ0VfSU5GTz4oKSBhcyB1MzIsIC4uRGVmYXVsdDo6ZGVmYXVsdCgpIH07CiAgICBsZXQgbXV0IGluZm8gPSBmcmVzaCgpOwogICAgbGV0IG11dCBvdXQ6IFZlYzwoU3RyaW5nLCBTdHJpbmcsIGJvb2wpPiA9IFZlYzo6bmV3KCk7CiAgICB1bnNhZmUgewogICAgICAgIC8vIE5vbmUgcGFpcmVkLCBvciBubyBCbHVldG9vdGggYXQgYWxsLgogICAgICAgIGxldCBPayhmaW5kKSA9IEJsdWV0b290aEZpbmRGaXJzdERldmljZSgmcGFyYW1zLCAmbXV0IGluZm8pIGVsc2UgeyByZXR1cm4gb3V0IH07CiAgICAgICAgbG9vcCB7CiAgICAgICAgICAgIGlmIGluZm8uZlJlbWVtYmVyZWQuYXNfYm9vbCgpIHx8IGluZm8uZkF1dGhlbnRpY2F0ZWQuYXNfYm9vbCgpIHsKICAgICAgICAgICAgICAgIGxldCBhZGRyZXNzID0gYWRkcmVzc190ZXh0KGluZm8uQWRkcmVzcy5Bbm9ueW1vdXMudWxsTG9uZyk7CiAgICAgICAgICAgICAgICBpZiAhb3V0Lml0ZXIoKS5hbnkofGR8IGQuMCA9PSBhZGRyZXNzKSB7CiAgICAgICAgICAgICAgICAgICAgb3V0LnB1c2goKGFkZHJlc3MsIG5hbWVfdGV4dCgmaW5mby5zek5hbWUpLCBpbmZvLmZDb25uZWN0ZWQuYXNfYm9vbCgpKSk7CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaW5mbyA9IGZyZXNoKCk7CiAgICAgICAgICAgIGlmIEJsdWV0b290aEZpbmROZXh0RGV2aWNlKGZpbmQsICZtdXQgaW5mbykuaXNfZXJyKCkgewogICAgICAgICAgICAgICAgYnJlYWs7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgbGV0IF8gPSBCbHVldG9vdGhGaW5kRGV2aWNlQ2xvc2UoZmluZCk7CiAgICB9CiAgICBvdXQKfQoKLy8vIFRoZSBjb25uZWN0ZWQgcGFpcmVkIGRldmljZSB0aGUgdGlsZSBuYW1lcyAoYWRkcmVzcywgbmFtZSksIGZyb20KLy8vIFdpbmRvd3MnIHJlY29yZDogaXQgYW5zd2VycyBhdCBvbmNlLgpwdWIgZm4gY29ubmVjdGVkKCkgLT4gT3B0aW9uPChTdHJpbmcsIFN0cmluZyk+IHsKICAgIHBpY2tfY29ubmVjdGVkKCZkZXZpY2VzKCkpLm1hcCh8ZHwgKGQuYWRkcmVzcy5jbG9uZSgpLCBkLm5hbWUuY2xvbmUoKSkpCn0KCi8vLyBIZWFkcGhvbmVzIG9yIGEgc3BlYWtlciBiZWZvcmUgYSBtb3VzZSBvciBrZXlib2FyZDogdGhlaXJzIGlzIHRoZQovLy8gYmF0dGVyeSB3b3J0aCBzaG93aW5nLgpwdWIgZm4gcGlja19jb25uZWN0ZWQobGlzdDogJltCdERldmljZV0pIC0+IE9wdGlvbjwmQnREZXZpY2U+IHsKICAgIGxldCBvbiA9IHx8IGxpc3QuaXRlcigpLmZpbHRlcih8ZHwgZC5jb25uZWN0ZWQpOwogICAgb24oKS5maW5kKHxkfCBkLmF1ZGlvKS5vcl9lbHNlKHx8IG9uKCkubmV4dCgpKQp9CgovLy8gV2luZG93cycgZGV2aWNlIHByb3BlcnR5IGZvciB0aGUgYmF0dGVyeSBhIGhhbmRzLWZyZWUgZGV2aWNlIHJlcG9ydHMuCmNvbnN0IEJBVFRFUllfS0VZOiAmc3RyID0gInsxMDRFQTMxOS02RUUyLTQ3MDEtQkQ0Ny04RERCRjQyNUJCRTV9IDIiOwoKLy8vIFRoZSBiYXR0ZXJ5IGEgY29ubmVjdGVkIGRldmljZSByZXBvcnRzIHRvIFdpbmRvd3MgKGVhcmJ1ZHMgYW5kIGhlYWRzZXRzCi8vLyBvZnRlbiBkbywgdGhyb3VnaCBoYW5kcy1mcmVlKTsgTm9uZSB3aGVuIGl0IGRvZXNuJ3QuIEEgZGV2aWNlIHNlYXJjaDoKLy8vIHNsb3csIHNvIG5vdCBvbiB0aGUgY29udHJvbHMnIG93biB0aHJlYWQuCnB1YiBmbiBiYXR0ZXJ5X29mKGFkZHJlc3M6ICZzdHIpIC0+IE9wdGlvbjx1OD4gewogICAgbGV0IHByb3BzID0gd2luZG93czo6Rm91bmRhdGlvbjo6Q29sbGVjdGlvbnM6OklJdGVyYWJsZTo6PEhTVFJJTkc+Ojpmcm9tKHZlYyFbSFNUUklORzo6ZnJvbShCQVRURVJZX0tFWSldKTsKICAgIGxldCBmb3VuZCA9IERldmljZUluZm9ybWF0aW9uOjpGaW5kQWxsQXN5bmNXaXRoS2luZEFxc0ZpbHRlckFuZEFkZGl0aW9uYWxQcm9wZXJ0aWVzKAogICAgICAgICZIU1RSSU5HOjpmcm9tKCJTeXN0ZW0uRGV2aWNlcy5EZXZpY2VJbnN0YW5jZUlkOn48XCJCVEhcIiIpLAogICAgICAgICZwcm9wcywKICAgICAgICBEZXZpY2VJbmZvcm1hdGlvbktpbmQ6OkRldmljZSwKICAgICkKICAgIC5hbmRfdGhlbih8b3B8IG9wLmpvaW4oKSkKICAgIC5vaygpPzsKICAgIGZvdW5kLmludG9faXRlcigpLmZpbHRlcih8ZHwgZC5JZCgpLmlzX29rX2FuZCh8aWR8IGFkZHJlc3NfaW5fcGF0aChhZGRyZXNzLCAmaWQudG9fc3RyaW5nX2xvc3N5KCkpKSkuZmluZF9tYXAofGR8IHsKICAgICAgICBsZXQgdiA9IGQuUHJvcGVydGllcygpLm9rKCk/Lkxvb2t1cCgmSFNUUklORzo6ZnJvbShCQVRURVJZX0tFWSkpLm9rKCk/OwogICAgICAgIGxldCBuID0gd2luZG93czo6Y29yZTo6SW50ZXJmYWNlOjpjYXN0Ojo8d2luZG93czo6Rm91bmRhdGlvbjo6SVByb3BlcnR5VmFsdWU+KCZ2KS5vaygpPy5HZXRVSW50OCgpLm9rKCk/OwogICAgICAgIChuIDw9IDEwMCkudGhlbl9zb21lKG4pCiAgICB9KQp9CgovLy8gV2hhdCB0aGUgQmx1ZXRvb3RoIHRpbGUgc2F5czogdGhlIGNvbm5lY3RlZCBkZXZpY2UgYW5kIGl0cyBiYXR0ZXJ5LCBvcgovLy8ganVzdCAiQmx1ZXRvb3RoIi4KcHViIGZuIHRpbGVfbGFiZWwob246IE9wdGlvbjxib29sPiwgZGV2aWNlOiBPcHRpb248JihTdHJpbmcsIE9wdGlvbjx1OD4pPiwgcGxhaW46ICZzdHIpIC0+IFN0cmluZyB7CiAgICBtYXRjaCBkZXZpY2UuZmlsdGVyKHxffCBvbiA9PSBTb21lKHRydWUpKSB7CiAgICAgICAgU29tZSgobmFtZSwgU29tZShwY3QpKSkgaWYgIW5hbWUuaXNfZW1wdHkoKSA9PiBmb3JtYXQhKCJ7bmFtZX0gXHV7MDBCN30ge3BjdH0lIiksCiAgICAgICAgU29tZSgobmFtZSwgTm9uZSkpIGlmICFuYW1lLmlzX2VtcHR5KCkgPT4gbmFtZS5jbG9uZSgpLAogICAgICAgIF8gPT4gcGxhaW4udG9fc3RyaW5nKCksCiAgICB9Cn0KCi8vLyBQYWlyZWQgY2xhc3NpYyBCbHVldG9vdGggZGV2aWNlcywgY29ubmVjdGVkIGZpcnN0LgpwdWIgZm4gZGV2aWNlcygpIC0+IFZlYzxCdERldmljZT4gewogICAgbGV0IGZpbHRlcnMgPSBhdWRpb19maWx0ZXJzKCk7CiAgICBsZXQgbXV0IGxpc3Q6IFZlYzxCdERldmljZT4gPSBwYWlyZWQoKQogICAgICAgIC5pbnRvX2l0ZXIoKQogICAgICAgIC5tYXAofChhZGRyZXNzLCBuYW1lLCBjb25uZWN0ZWQpfCBCdERldmljZSB7IGF1ZGlvOiBmaWx0ZXJzLml0ZXIoKS5hbnkofGZ8IGFkZHJlc3NfaW5fcGF0aCgmYWRkcmVzcywgZikpLCBjb25uZWN0ZWQsIGFkZHJlc3MsIG5hbWUgfSkKICAgICAgICAuY29sbGVjdCgpOwogICAgbGlzdC5zb3J0X2J5KHxhLCBifCBiLmNvbm5lY3RlZC5jbXAoJmEuY29ubmVjdGVkKS50aGVuX3dpdGgofHwgYS5uYW1lLnRvX2xvd2VyY2FzZSgpLmNtcCgmYi5uYW1lLnRvX2xvd2VyY2FzZSgpKSkpOwogICAgbGlzdAp9CgovLy8gQ29ubmVjdHMgb3IgZGlzY29ubmVjdHMgYSBwYWlyZWQgaGVhZHBob25lIG9yIHNwZWFrZXIuCnB1YiBmbiBzZXRfY29ubmVjdGVkKGFkZHJlc3M6ICZzdHIsIG9uOiBib29sKSAtPiBSZXN1bHQ8KCksIFN0cmluZz4gewogICAgbGV0IHByb3AgPSBLc1Byb3BlcnR5IHsgc2V0OiBLU1BST1BTRVRJRF9CVF9BVURJTywgaWQ6IGlmIG9uIHsgT05FU0hPVF9SRUNPTk5FQ1QgfSBlbHNlIHsgT05FU0hPVF9ESVNDT05ORUNUIH0sIGZsYWdzOiBLU1BST1BFUlRZX1RZUEVfR0VUIH07CiAgICBsZXQgbXV0IGFueSA9IGZhbHNlOwogICAgZm9yIHBhdGggaW4gYXVkaW9fZmlsdGVycygpLml0ZXIoKS5maWx0ZXIofHB8IGFkZHJlc3NfaW5fcGF0aChhZGRyZXNzLCBwKSkgewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBPayhoKSA9IENyZWF0ZUZpbGVXKCZIU1RSSU5HOjpmcm9tKHBhdGguYXNfc3RyKCkpLCAoR0VORVJJQ19SRUFEIHwgR0VORVJJQ19XUklURSkuMCwgRklMRV9TSEFSRV9SRUFEIHwgRklMRV9TSEFSRV9XUklURSwgTm9uZSwgT1BFTl9FWElTVElORywgRklMRV9BVFRSSUJVVEVfTk9STUFMLCBOb25lKQogICAgICAgICAgICBlbHNlIHsKICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICB9OwogICAgICAgICAgICBsZXQgbXV0IHJldHVybmVkID0gMHUzMjsKICAgICAgICAgICAgbGV0IG9rID0gRGV2aWNlSW9Db250cm9sKGgsIElPQ1RMX0tTX1BST1BFUlRZLCBTb21lKCgmcHJvcCBhcyAqY29uc3QgS3NQcm9wZXJ0eSkuY2FzdCgpKSwgc2l6ZV9vZjo6PEtzUHJvcGVydHk+KCkgYXMgdTMyLCBOb25lLCAwLCBTb21lKCZtdXQgcmV0dXJuZWQpLCBOb25lKTsKICAgICAgICAgICAgYW55IHw9IG9rLmlzX29rKCk7CiAgICAgICAgICAgIGxldCBfID0gQ2xvc2VIYW5kbGUoaCk7CiAgICAgICAgfQogICAgfQogICAgaWYgYW55IHsgT2soKCkpIH0gZWxzZSB7IEVycihrISgiVGhhdCBkZXZpY2UgY2FuIG9ubHkgYmUgY29ubmVjdGVkIGZyb20gV2luZG93cycgQmx1ZXRvb3RoIHNldHRpbmdzIikuaW50bygpKSB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIGZpbHRlcl9wYXRoc19tYXRjaF90aGVfZGV2aWNlX2FkZHJlc3MoKSB7CiAgICAgICAgbGV0IHBhdGggPSByIlxcP1xCVEhFTlVNI3swMDAwMTEwYi0wMDAwLTEwMDAtODAwMC0wMDgwNWY5YjM0ZmJ9X0xPQ0FMTUZHJjAwMDIjNyYyYTFiJjAmQTFCMkMzRDRFNUY2X0MwMDAwMDAwMCN7Njk5NGFkMDQtOTNlZi0xMWQwLWEzY2MtMDBhMGM5MjIzMTk2fVx3aHNidHNuayI7CiAgICAgICAgYXNzZXJ0IShhZGRyZXNzX2luX3BhdGgoImExOmIyOmMzOmQ0OmU1OmY2IiwgcGF0aCkpOwogICAgICAgIGFzc2VydCEoIWFkZHJlc3NfaW5fcGF0aCgiMDA6MTE6MjI6MzM6NDQ6NTUiLCBwYXRoKSk7CiAgICAgICAgbGV0IHVzYiA9IHIiXFw/XFVTQiNWSURfMTIzNCZQSURfNTY3OCZNSV8wMCNBMUIyQzNENEU1RjYjezY5OTRhZDA0LTkzZWYtMTFkMC1hM2NjLTAwYTBjOTIyMzE5Nn1cZ2xvYmFsIjsKICAgICAgICBhc3NlcnQhKCFhZGRyZXNzX2luX3BhdGgoImExOmIyOmMzOmQ0OmU1OmY2IiwgdXNiKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9kZXZpY2VfYWRkcmVzc19yZWFkc19hc190ZXh0X3RoYXRfZmluZHNfaXRzX2ZpbHRlcnMoKSB7CiAgICAgICAgbGV0IGEgPSBhZGRyZXNzX3RleHQoMHhBMUIyX0MzRDRfRTVGNik7CiAgICAgICAgYXNzZXJ0X2VxIShhLCAiYTE6YjI6YzM6ZDQ6ZTU6ZjYiKTsKICAgICAgICBsZXQgcGF0aCA9IHIiXFw/XEJUSEVOVU0jezAwMDAxMTBiLTAwMDAtMTAwMC04MDAwLTAwODA1ZjliMzRmYn1fTE9DQUxNRkcmMDAwMiM3JjJhMWImMCZBMUIyQzNENEU1RjZfQzAwMDAwMDAwI3s2OTk0YWQwNC05M2VmLTExZDAtYTNjYy0wMGEwYzkyMjMxOTZ9XHdoc2J0c25rIjsKICAgICAgICBhc3NlcnQhKGFkZHJlc3NfaW5fcGF0aCgmYSwgcGF0aCkpOwogICAgICAgIGFzc2VydF9lcSEoYWRkcmVzc190ZXh0KDB4MDAwMF8wMDAwXzBBMEIpLCAiMDA6MDA6MDA6MDA6MGE6MGIiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICAjW2lnbm9yZSA9ICJyZWFkcyB0aGlzIFBDJ3MgQmx1ZXRvb3RoIl0KICAgIGZuIGxpdmVfY29ubmVjdGVkX2RldmljZV9iYXR0ZXJ5KCkgewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBfID0gd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjpDb0luaXRpYWxpemVFeChOb25lLCB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OkNPSU5JVF9NVUxUSVRIUkVBREVEKTsKICAgICAgICB9CiAgICAgICAgbGV0IGF0ID0gc3RkOjp0aW1lOjpJbnN0YW50Ojpub3coKTsKICAgICAgICBsZXQgZGV2ID0gY29ubmVjdGVkKCk7CiAgICAgICAgLy8gWWVzL25vIG9ubHk6IG5hbWVzIGFyZSB0aGUgdXNlcidzLgogICAgICAgIGxldCBiYXR0ZXJ5ID0gZGV2LmFzX3JlZigpLmFuZF90aGVuKHwoYSwgXyl8IGJhdHRlcnlfb2YoYSkpOwogICAgICAgIHByaW50bG4hKCJjb25uZWN0ZWQ6IHt9LCBiYXR0ZXJ5IGtub3duOiB7fSwge30gbXMiLCBkZXYuaXNfc29tZSgpLCBiYXR0ZXJ5LmlzX3NvbWUoKSwgYXQuZWxhcHNlZCgpLmFzX21pbGxpcygpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfdGlsZV9wcmVmZXJzX2Nvbm5lY3RlZF9oZWFkcGhvbmVzX3RvX2FfbW91c2UoKSB7CiAgICAgICAgbGV0IGRldiA9IHxuYW1lOiAmc3RyLCBjb25uZWN0ZWQsIGF1ZGlvfCBCdERldmljZSB7IGFkZHJlc3M6IFN0cmluZzo6bmV3KCksIG5hbWU6IG5hbWUuaW50bygpLCBjb25uZWN0ZWQsIGF1ZGlvIH07CiAgICAgICAgbGV0IGxpc3QgPSBbZGV2KCJNb3VzZSIsIHRydWUsIGZhbHNlKSwgZGV2KCJCdWRzIiwgdHJ1ZSwgdHJ1ZSksIGRldigiU3BlYWtlciIsIGZhbHNlLCB0cnVlKV07CiAgICAgICAgYXNzZXJ0X2VxIShwaWNrX2Nvbm5lY3RlZCgmbGlzdCkubWFwKHxkfCBkLm5hbWUuYXNfc3RyKCkpLCBTb21lKCJCdWRzIikpOwogICAgICAgIGFzc2VydF9lcSEocGlja19jb25uZWN0ZWQoJmxpc3RbLi4xXSkubWFwKHxkfCBkLm5hbWUuYXNfc3RyKCkpLCBTb21lKCJNb3VzZSIpKTsKICAgICAgICBhc3NlcnRfZXEhKHBpY2tfY29ubmVjdGVkKCZsaXN0WzIuLl0pLCBOb25lKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfdGlsZV9uYW1lc190aGVfY29ubmVjdGVkX2RldmljZV9hbmRfaXRzX2JhdHRlcnkoKSB7CiAgICAgICAgbGV0IGJ1ZHMgPSAoIkJ1ZHMiLnRvX3N0cmluZygpLCBTb21lKDgwKSk7CiAgICAgICAgYXNzZXJ0X2VxISh0aWxlX2xhYmVsKFNvbWUodHJ1ZSksIFNvbWUoJmJ1ZHMpLCAiQmx1ZXRvb3RoIiksICJCdWRzIFx1ezAwQjd9IDgwJSIpOwogICAgICAgIGFzc2VydF9lcSEodGlsZV9sYWJlbChTb21lKHRydWUpLCBTb21lKCYoIkJ1ZHMiLnRvX3N0cmluZygpLCBOb25lKSksICJCbHVldG9vdGgiKSwgIkJ1ZHMiKTsKICAgICAgICBhc3NlcnRfZXEhKHRpbGVfbGFiZWwoU29tZSh0cnVlKSwgTm9uZSwgIkJsdWV0b290aCIpLCAiQmx1ZXRvb3RoIik7CiAgICAgICAgYXNzZXJ0X2VxISh0aWxlX2xhYmVsKFNvbWUoZmFsc2UpLCBTb21lKCZidWRzKSwgIkJsdWV0b290aCIpLCAiQmx1ZXRvb3RoIiwgIm9mZjogbm90aGluZyBpcyBjb25uZWN0ZWQiKTsKICAgICAgICBhc3NlcnRfZXEhKHRpbGVfbGFiZWwoU29tZSh0cnVlKSwgU29tZSgmKFN0cmluZzo6bmV3KCksIE5vbmUpKSwgIkJsdWV0b290aCIpLCAiQmx1ZXRvb3RoIik7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9uYW1lX2VuZHNfYXRfaXRzX2ZpcnN0X251bCgpIHsKICAgICAgICBsZXQgbXV0IHJhdyA9IFswdTE2OyAyNDhdOwogICAgICAgIGZvciAoaSwgYykgaW4gIkJ1ZHMiLmVuY29kZV91dGYxNigpLmVudW1lcmF0ZSgpIHsKICAgICAgICAgICAgcmF3W2ldID0gYzsKICAgICAgICB9CiAgICAgICAgYXNzZXJ0X2VxIShuYW1lX3RleHQoJnJhdyksICJCdWRzIik7CiAgICAgICAgYXNzZXJ0X2VxIShuYW1lX3RleHQoJlswdTE2OyA0XSksICIiKTsKICAgIH0KCiAgICAvLy8gQ291bnRzIG9ubHk6IHRoZSBkZXZpY2VzJyBuYW1lcyBhcmUgdGhlIHVzZXIncy4KICAgICNbdGVzdF0KICAgICNbaWdub3JlID0gInJlYWRzIHRoaXMgUEMncyBwYWlyZWQgZGV2aWNlcyJdCiAgICBmbiBsaXZlX3BhaXJlZF9kZXZpY2VzX2FyZV9saXN0ZWQoKSB7CiAgICAgICAgbGV0IHQgPSBzdGQ6OnRpbWU6Okluc3RhbnQ6Om5vdygpOwogICAgICAgIGxldCBsaXN0ID0gZGV2aWNlcygpOwogICAgICAgIHByaW50bG4hKCJwYWlyZWQ6IHt9LCBjb25uZWN0ZWQ6IHt9LCBhdWRpbzoge30sIHRvb2sge30gbXMiLCBsaXN0LmxlbigpLCBsaXN0Lml0ZXIoKS5maWx0ZXIofGR8IGQuY29ubmVjdGVkKS5jb3VudCgpLCBsaXN0Lml0ZXIoKS5maWx0ZXIofGR8IGQuYXVkaW8pLmNvdW50KCksIHQuZWxhcHNlZCgpLmFzX21pbGxpcygpKTsKICAgICAgICBwcmludGxuISgiQmx1ZXRvb3RoIG9uIChXaW5kb3dzJyBzd2l0Y2gpOiB7Oj99Iiwgc3VwZXI6OnN1cGVyOjpyYWRpb3M6OlJhZGlvczo6bmV3KCkuc3RhdGVzKCkuMSk7CiAgICB9CgogICAgLy8vIEFzIHRoZSBhcHAgYXNrczogb24gYSB0aHJlYWQgb2YgaXRzIG93biwgZnJvbSBhIFVJIHRocmVhZCwgd2l0aCB0aGUKICAgIC8vLyAianVzdCBjb25uZWN0ZWQiIHdhdGNoZXIgcnVubmluZy4gQ291bnRzIG9ubHkuCiAgICAjW3Rlc3RdCiAgICAjW2lnbm9yZSA9ICJyZWFkcyB0aGlzIFBDJ3MgcGFpcmVkIGRldmljZXMiXQogICAgZm4gbGl2ZV9wYWlyZWRfZGV2aWNlc19hcmVfbGlzdGVkX2FzX3RoZV9hcHBfYXNrcygpIHsKICAgICAgICBsZXQgX3F1ZXVlID0gY3JhdGU6OnVpX3RocmVhZCgpLnVud3JhcCgpOwogICAgICAgIGxldCAodHgsIF9yeCkgPSBjcmF0ZTo6ZXZlbnRzOjpFdmVudFNlbmRlcjo6bmV3KHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjpIV05EOjpkZWZhdWx0KCkpOwogICAgICAgIGxldCBfd2F0Y2ggPSBjcmF0ZTo6cG9wdXBzOjpzb3VyY2VzOjpCbHVldG9vdGhXYXRjaDo6bmV3KHR4KS51bndyYXAoKTsKICAgICAgICBmb3Igcm91bmQgaW4gMC4uMyB7CiAgICAgICAgICAgIGxldCAoc2VuZCwgZ290KSA9IHN0ZDo6c3luYzo6bXBzYzo6Y2hhbm5lbCgpOwogICAgICAgICAgICBsZXQgdCA9IHN0ZDo6dGltZTo6SW5zdGFudDo6bm93KCk7CiAgICAgICAgICAgIGNyYXRlOjpuZXQ6OnNwYXduKCJjb250cm9scy1saXN0IiwgbW92ZSB8fCB7CiAgICAgICAgICAgICAgICBsZXQgXyA9IHNlbmQuc2VuZChkZXZpY2VzKCkubGVuKCkpOwogICAgICAgICAgICB9KTsKICAgICAgICAgICAgbGV0IG4gPSBnb3QucmVjdl90aW1lb3V0KHN0ZDo6dGltZTo6RHVyYXRpb246OmZyb21fc2VjcygyMCkpOwogICAgICAgICAgICBwcmludGxuISgicm91bmQge3JvdW5kfToge246P30gYWZ0ZXIge30gbXMiLCB0LmVsYXBzZWQoKS5hc19taWxsaXMoKSk7CiAgICAgICAgfQogICAgfQp9Cg==
+//! The Bluetooth device list shown inside the island: paired devices, which
+//! are connected, and connect/disconnect for headphones and speakers.
+//!
+//! The list comes from Windows' own record of paired devices (the classic
+//! Bluetooth calls): its device search can take half a minute after
+//! Bluetooth is turned on, and was often late to say a device connected.
+//!
+//! Windows has no public "connect this paired device" call. For audio
+//! devices the Bluetooth audio driver takes a one-shot reconnect or
+//! disconnect request on its kernel-streaming filter, which is what this
+//! uses; other devices (mice, keyboards) connect by themselves when used.
+
+use windows::Devices::Enumeration::{DeviceInformation, DeviceInformationKind};
+use windows::Win32::Devices::DeviceAndDriverInstallation::{
+    CM_GET_DEVICE_INTERFACE_LIST_PRESENT, CM_Get_Device_Interface_List_SizeW, CM_Get_Device_Interface_ListW, CR_SUCCESS,
+};
+use windows::Win32::Devices::Bluetooth::{
+    BLUETOOTH_DEVICE_INFO, BLUETOOTH_DEVICE_SEARCH_PARAMS, BluetoothFindDeviceClose, BluetoothFindFirstDevice, BluetoothFindNextDevice,
+};
+use windows::Win32::Foundation::{CloseHandle, GENERIC_READ, GENERIC_WRITE, HANDLE};
+use windows::Win32::Storage::FileSystem::{CreateFileW, FILE_ATTRIBUTE_NORMAL, FILE_SHARE_READ, FILE_SHARE_WRITE, OPEN_EXISTING};
+use windows::Win32::System::IO::DeviceIoControl;
+use windows::core::{GUID, HSTRING, PCWSTR};
+
+#[derive(Clone, Debug, PartialEq)]
+pub struct BtDevice {
+    /// "00:11:22:aa:bb:cc".
+    pub address: String,
+    pub name: String,
+    pub connected: bool,
+    /// Headphones or a speaker: these can be connected from the list.
+    pub audio: bool,
+}
+
+/// Whether a kernel-streaming filter path belongs to the Bluetooth device
+/// with `address` (paths carry the address as 12 hex digits).
+pub fn address_in_path(address: &str, path: &str) -> bool {
+    let hex: String = address.chars().filter(|c| c.is_ascii_hexdigit()).collect::<String>().to_ascii_lowercase();
+    let path = path.to_ascii_lowercase();
+    hex.len() == 12 && (path.contains("bthenum") || path.contains("bthhfenum")) && path.contains(&hex)
+}
+
+const KSCATEGORY_AUDIO: GUID = GUID::from_u128(0x6994ad04_93ef_11d0_a3cc_00a0c9223196);
+const KSPROPSETID_BT_AUDIO: GUID = GUID::from_u128(0x7fa06c40_b8f6_4c7e_8556_e8c33a12e54d);
+const ONESHOT_RECONNECT: u32 = 0;
+const ONESHOT_DISCONNECT: u32 = 1;
+const KSPROPERTY_TYPE_GET: u32 = 1;
+const IOCTL_KS_PROPERTY: u32 = 0x002F_0003;
+
+#[repr(C)]
+struct KsProperty {
+    set: GUID,
+    id: u32,
+    flags: u32,
+}
+
+/// Kernel-streaming audio filter paths (headphones and speakers among them).
+fn audio_filters() -> Vec<String> {
+    unsafe {
+        let mut len = 0u32;
+        if CM_Get_Device_Interface_List_SizeW(&mut len, &KSCATEGORY_AUDIO, PCWSTR::null(), CM_GET_DEVICE_INTERFACE_LIST_PRESENT) != CR_SUCCESS {
+            return Vec::new();
+        }
+        let mut buf = vec![0u16; len as usize];
+        if CM_Get_Device_Interface_ListW(&KSCATEGORY_AUDIO, PCWSTR::null(), &mut buf, CM_GET_DEVICE_INTERFACE_LIST_PRESENT) != CR_SUCCESS {
+            return Vec::new();
+        }
+        buf.split(|c| *c == 0).filter(|s| !s.is_empty()).map(String::from_utf16_lossy).collect()
+    }
+}
+
+/// Association endpoints (paired or nearby devices) matching `aqs`, with
+/// the extra `props` read.
+pub fn aep_find(aqs: &str, props: &[&str]) -> Vec<DeviceInformation> {
+    let props: Vec<HSTRING> = props.iter().map(|p| HSTRING::from(*p)).collect();
+    let props = windows::Foundation::Collections::IIterable::<HSTRING>::from(props);
+    DeviceInformation::FindAllAsyncWithKindAqsFilterAndAdditionalProperties(&HSTRING::from(aqs), &props, DeviceInformationKind::AssociationEndpoint)
+        .and_then(|op| op.join())
+        .map(|v| v.into_iter().collect())
+        .unwrap_or_default()
+}
+
+/// "a1:b2:c3:d4:e5:f6" for a device address as Windows keeps it.
+fn address_text(raw: u64) -> String {
+    (0..6).rev().map(|i| format!("{:02x}", (raw >> (8 * i)) & 0xFF)).collect::<Vec<_>>().join(":")
+}
+
+fn name_text(raw: &[u16]) -> String {
+    let end = raw.iter().position(|c| *c == 0).unwrap_or(raw.len());
+    String::from_utf16_lossy(&raw[..end])
+}
+
+/// (address, name, connected) of each paired device, from Windows' record:
+/// no search, so it answers at once.
+fn paired() -> Vec<(String, String, bool)> {
+    let params = BLUETOOTH_DEVICE_SEARCH_PARAMS {
+        dwSize: size_of::<BLUETOOTH_DEVICE_SEARCH_PARAMS>() as u32,
+        fReturnAuthenticated: true.into(),
+        fReturnRemembered: true.into(),
+        fReturnUnknown: false.into(),
+        fReturnConnected: true.into(),
+        fIssueInquiry: false.into(),
+        cTimeoutMultiplier: 0,
+        hRadio: HANDLE::default(),
+    };
+    let fresh = || BLUETOOTH_DEVICE_INFO { dwSize: size_of::<BLUETOOTH_DEVICE_INFO>() as u32, ..Default::default() };
+    let mut info = fresh();
+    let mut out: Vec<(String, String, bool)> = Vec::new();
+    unsafe {
+        // None paired, or no Bluetooth at all.
+        let Ok(find) = BluetoothFindFirstDevice(&params, &mut info) else { return out };
+        loop {
+            if info.fRemembered.as_bool() || info.fAuthenticated.as_bool() {
+                let address = address_text(info.Address.Anonymous.ullLong);
+                if !out.iter().any(|d| d.0 == address) {
+                    out.push((address, name_text(&info.szName), info.fConnected.as_bool()));
+                }
+            }
+            info = fresh();
+            if BluetoothFindNextDevice(find, &mut info).is_err() {
+                break;
+            }
+        }
+        let _ = BluetoothFindDeviceClose(find);
+    }
+    out
+}
+
+/// The connected paired device the tile names (address, name), from
+/// Windows' record: it answers at once.
+pub fn connected() -> Option<(String, String)> {
+    pick_connected(&devices()).map(|d| (d.address.clone(), d.name.clone()))
+}
+
+/// Headphones or a speaker before a mouse or keyboard: theirs is the
+/// battery worth showing.
+pub fn pick_connected(list: &[BtDevice]) -> Option<&BtDevice> {
+    let on = || list.iter().filter(|d| d.connected);
+    on().find(|d| d.audio).or_else(|| on().next())
+}
+
+/// Windows' device property for the battery a hands-free device reports.
+const BATTERY_KEY: &str = "{104EA319-6EE2-4701-BD47-8DDBF425BBE5} 2";
+
+/// The battery a connected device reports to Windows (earbuds and headsets
+/// often do, through hands-free); None when it doesn't. A device search:
+/// slow, so not on the controls' own thread.
+pub fn battery_of(address: &str) -> Option<u8> {
+    let props = windows::Foundation::Collections::IIterable::<HSTRING>::from(vec![HSTRING::from(BATTERY_KEY)]);
+    let found = DeviceInformation::FindAllAsyncWithKindAqsFilterAndAdditionalProperties(
+        &HSTRING::from("System.Devices.DeviceInstanceId:~<\"BTH\""),
+        &props,
+        DeviceInformationKind::Device,
+    )
+    .and_then(|op| op.join())
+    .ok()?;
+    found.into_iter().filter(|d| d.Id().is_ok_and(|id| address_in_path(address, &id.to_string_lossy()))).find_map(|d| {
+        let v = d.Properties().ok()?.Lookup(&HSTRING::from(BATTERY_KEY)).ok()?;
+        let n = windows::core::Interface::cast::<windows::Foundation::IPropertyValue>(&v).ok()?.GetUInt8().ok()?;
+        (n <= 100).then_some(n)
+    })
+}
+
+/// What the Bluetooth tile says: the connected device and its battery, or
+/// just "Bluetooth".
+pub fn tile_label(on: Option<bool>, device: Option<&(String, Option<u8>)>, plain: &str) -> String {
+    match device.filter(|_| on == Some(true)) {
+        Some((name, Some(pct))) if !name.is_empty() => format!("{name} \u{00B7} {pct}%"),
+        Some((name, None)) if !name.is_empty() => name.clone(),
+        _ => plain.to_string(),
+    }
+}
+
+/// Paired classic Bluetooth devices, connected first.
+pub fn devices() -> Vec<BtDevice> {
+    let filters = audio_filters();
+    let mut list: Vec<BtDevice> = paired()
+        .into_iter()
+        .map(|(address, name, connected)| BtDevice { audio: filters.iter().any(|f| address_in_path(&address, f)), connected, address, name })
+        .collect();
+    list.sort_by(|a, b| b.connected.cmp(&a.connected).then_with(|| a.name.to_lowercase().cmp(&b.name.to_lowercase())));
+    list
+}
+
+/// Connects or disconnects a paired headphone or speaker.
+pub fn set_connected(address: &str, on: bool) -> Result<(), String> {
+    let prop = KsProperty { set: KSPROPSETID_BT_AUDIO, id: if on { ONESHOT_RECONNECT } else { ONESHOT_DISCONNECT }, flags: KSPROPERTY_TYPE_GET };
+    let mut any = false;
+    for path in audio_filters().iter().filter(|p| address_in_path(address, p)) {
+        unsafe {
+            let Ok(h) = CreateFileW(&HSTRING::from(path.as_str()), (GENERIC_READ | GENERIC_WRITE).0, FILE_SHARE_READ | FILE_SHARE_WRITE, None, OPEN_EXISTING, FILE_ATTRIBUTE_NORMAL, None)
+            else {
+                continue;
+            };
+            let mut returned = 0u32;
+            let ok = DeviceIoControl(h, IOCTL_KS_PROPERTY, Some((&prop as *const KsProperty).cast()), size_of::<KsProperty>() as u32, None, 0, Some(&mut returned), None);
+            any |= ok.is_ok();
+            let _ = CloseHandle(h);
+        }
+    }
+    if any { Ok(()) } else { Err(k!("That device can only be connected from Windows' Bluetooth settings").into()) }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn filter_paths_match_the_device_address() {
+        let path = r"\\?\BTHENUM#{0000110b-0000-1000-8000-00805f9b34fb}_LOCALMFG&0002#7&2a1b&0&A1B2C3D4E5F6_C00000000#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\whsbtsnk";
+        assert!(address_in_path("a1:b2:c3:d4:e5:f6", path));
+        assert!(!address_in_path("00:11:22:33:44:55", path));
+        let usb = r"\\?\USB#VID_1234&PID_5678&MI_00#A1B2C3D4E5F6#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\global";
+        assert!(!address_in_path("a1:b2:c3:d4:e5:f6", usb));
+    }
+
+    #[test]
+    fn a_device_address_reads_as_text_that_finds_its_filters() {
+        let a = address_text(0xA1B2_C3D4_E5F6);
+        assert_eq!(a, "a1:b2:c3:d4:e5:f6");
+        let path = r"\\?\BTHENUM#{0000110b-0000-1000-8000-00805f9b34fb}_LOCALMFG&0002#7&2a1b&0&A1B2C3D4E5F6_C00000000#{6994ad04-93ef-11d0-a3cc-00a0c9223196}\whsbtsnk";
+        assert!(address_in_path(&a, path));
+        assert_eq!(address_text(0x0000_0000_0A0B), "00:00:00:00:0a:0b");
+    }
+
+    #[test]
+    #[ignore = "reads this PC's Bluetooth"]
+    fn live_connected_device_battery() {
+        unsafe {
+            let _ = windows::Win32::System::Com::CoInitializeEx(None, windows::Win32::System::Com::COINIT_MULTITHREADED);
+        }
+        let at = std::time::Instant::now();
+        let dev = connected();
+        // Yes/no only: names are the user's.
+        let battery = dev.as_ref().and_then(|(a, _)| battery_of(a));
+        println!("connected: {}, battery known: {}, {} ms", dev.is_some(), battery.is_some(), at.elapsed().as_millis());
+    }
+
+    #[test]
+    fn the_tile_prefers_connected_headphones_to_a_mouse() {
+        let dev = |name: &str, connected, audio| BtDevice { address: String::new(), name: name.into(), connected, audio };
+        let list = [dev("Mouse", true, false), dev("Buds", true, true), dev("Speaker", false, true)];
+        assert_eq!(pick_connected(&list).map(|d| d.name.as_str()), Some("Buds"));
+        assert_eq!(pick_connected(&list[..1]).map(|d| d.name.as_str()), Some("Mouse"));
+        assert_eq!(pick_connected(&list[2..]), None);
+    }
+
+    #[test]
+    fn the_tile_names_the_connected_device_and_its_battery() {
+        let buds = ("Buds".to_string(), Some(80));
+        assert_eq!(tile_label(Some(true), Some(&buds), "Bluetooth"), "Buds \u{00B7} 80%");
+        assert_eq!(tile_label(Some(true), Some(&("Buds".to_string(), None)), "Bluetooth"), "Buds");
+        assert_eq!(tile_label(Some(true), None, "Bluetooth"), "Bluetooth");
+        assert_eq!(tile_label(Some(false), Some(&buds), "Bluetooth"), "Bluetooth", "off: nothing is connected");
+        assert_eq!(tile_label(Some(true), Some(&(String::new(), None)), "Bluetooth"), "Bluetooth");
+    }
+
+    #[test]
+    fn a_name_ends_at_its_first_nul() {
+        let mut raw = [0u16; 248];
+        for (i, c) in "Buds".encode_utf16().enumerate() {
+            raw[i] = c;
+        }
+        assert_eq!(name_text(&raw), "Buds");
+        assert_eq!(name_text(&[0u16; 4]), "");
+    }
+
+    /// Counts only: the devices' names are the user's.
+    #[test]
+    #[ignore = "reads this PC's paired devices"]
+    fn live_paired_devices_are_listed() {
+        let t = std::time::Instant::now();
+        let list = devices();
+        println!("paired: {}, connected: {}, audio: {}, took {} ms", list.len(), list.iter().filter(|d| d.connected).count(), list.iter().filter(|d| d.audio).count(), t.elapsed().as_millis());
+        println!("Bluetooth on (Windows' switch): {:?}", super::super::radios::Radios::new().states().1);
+    }
+
+    /// As the app asks: on a thread of its own, from a UI thread, with the
+    /// "just connected" watcher running. Counts only.
+    #[test]
+    #[ignore = "reads this PC's paired devices"]
+    fn live_paired_devices_are_listed_as_the_app_asks() {
+        let _queue = crate::ui_thread().unwrap();
+        let (tx, _rx) = crate::events::EventSender::new(windows::Win32::Foundation::HWND::default());
+        let _watch = crate::popups::sources::BluetoothWatch::new(tx).unwrap();
+        for round in 0..3 {
+            let (send, got) = std::sync::mpsc::channel();
+            let t = std::time::Instant::now();
+            crate::net::spawn("controls-list", move || {
+                let _ = send.send(devices().len());
+            });
+            let n = got.recv_timeout(std::time::Duration::from_secs(20));
+            println!("round {round}: {n:?} after {} ms", t.elapsed().as_millis());
+        }
+    }
+}

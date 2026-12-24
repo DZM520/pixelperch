@@ -1,1 +1,124 @@
-Ly8hIEZpbGVzIGRyYWdnZWQgb250byB0aGUgb3BlbiBpc2xhbmQ6IGZvciB0aGUgc2hlbGYsIG9yIHRvIGJlIGNvbnZlcnRlZC4KCnVzZSBzdGQ6OnN5bmM6OmF0b21pYzo6e0F0b21pY0Jvb2wsIEF0b21pY0kzMiwgT3JkZXJpbmd9OwoKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjp7SFdORCwgUE9JTlRMfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6SURhdGFPYmplY3Q7CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpPbGU6OntEUk9QRUZGRUNULCBEUk9QRUZGRUNUX0NPUFksIERST1BFRkZFQ1RfTElOSywgRFJPUEVGRkVDVF9OT05FLCBJRHJvcFRhcmdldCwgSURyb3BUYXJnZXRfSW1wbCwgUmVnaXN0ZXJEcmFnRHJvcH07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpTeXN0ZW1TZXJ2aWNlczo6TU9ESUZJRVJLRVlTX0ZMQUdTOwp1c2Ugd2luZG93czo6Y29yZTo6e1JlZiwgUmVzdWx0LCBpbXBsZW1lbnR9OwoKdXNlIHN1cGVyOjpOZXdzOwp1c2UgY3JhdGU6OmNsaXBib2FyZDo6ZHJhZ291dDsKdXNlIGNyYXRlOjpldmVudHM6OntBcHBFdmVudCwgRXZlbnRTZW5kZXJ9Owp1c2UgY3JhdGU6OmxvZzsKdXNlIGNyYXRlOjp0YXNrYmFyOjpkcm9wOjpkcm9wcGVkX2ZpbGVzOwp1c2UgY3JhdGU6OnRvb2xzOwp1c2UgY3JhdGU6OnRvb2xzOjpjb252ZXJ0OjpraW5kX29mOwoKLy8vIFdoaWNoIG9mIHRoZSB0d28gdGFicyB0aGF0IHRha2UgZmlsZXMgdGhlcmUgYXJlLgpzdGF0aWMgU0hFTEY6IEF0b21pY0Jvb2wgPSBBdG9taWNCb29sOjpuZXcoZmFsc2UpOwpzdGF0aWMgVE9PTFM6IEF0b21pY0Jvb2wgPSBBdG9taWNCb29sOjpuZXcoZmFsc2UpOwoKcHViIGZuIHNldF90YWJzKHNoZWxmOiBib29sLCB0b29sczogYm9vbCkgewogICAgU0hFTEYuc3RvcmUoc2hlbGYsIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgIFRPT0xTLnN0b3JlKHRvb2xzLCBPcmRlcmluZzo6UmVsYXhlZCk7Cn0KCiNbaW1wbGVtZW50KElEcm9wVGFyZ2V0KV0Kc3RydWN0IFRhcmdldCB7CiAgICB0eDogRXZlbnRTZW5kZXIsCiAgICAvLy8gV2hhdCBpcyBkcmFnZ2VkIGNhbiBiZSB1c2VkLCBhbmQgY29udmVydGVkLgogICAgZ29vZDogQXRvbWljQm9vbCwKICAgIGNvbnZlcnQ6IEF0b21pY0Jvb2wsCiAgICB4OiBBdG9taWNJMzIsCiAgICB5OiBBdG9taWNJMzIsCn0KCi8vLyBUaGUgZmlsZXMgc3RheSB3aGVyZSB0aGV5IGFyZTogbmV2ZXIgYSBtb3ZlLgpmbiB0YWtlbihhbGxvd2VkOiBEUk9QRUZGRUNUKSAtPiBEUk9QRUZGRUNUIHsKICAgIGlmIGFsbG93ZWQuMCAmIERST1BFRkZFQ1RfQ09QWS4wICE9IDAgeyBEUk9QRUZGRUNUX0NPUFkgfSBlbHNlIHsgRFJPUEVGRkVDVChhbGxvd2VkLjAgJiBEUk9QRUZGRUNUX0xJTksuMCkgfQp9CgppbXBsIFRhcmdldF9JbXBsIHsKICAgIGZuIHNldCgmc2VsZiwgZWZmZWN0OiAqbXV0IERST1BFRkZFQ1QpIHsKICAgICAgICAvLyBTQUZFVFk6IE9MRSBwYXNzZXMgYSB2YWxpZCBlZmZlY3QgZm9yIHRoZSBjYWxsIChjaGVja2VkIGFueXdheSkuCiAgICAgICAgaWYgbGV0IFNvbWUoZSkgPSB1bnNhZmUgeyBlZmZlY3QuYXNfbXV0KCkgfSB7CiAgICAgICAgICAgICplID0gaWYgc2VsZi5nb29kLmxvYWQoT3JkZXJpbmc6OlJlbGF4ZWQpIHsgdGFrZW4oKmUpIH0gZWxzZSB7IERST1BFRkZFQ1RfTk9ORSB9OwogICAgICAgIH0KICAgIH0KCiAgICAvLy8gU2F5cyB3aGVyZSBpdCBpcywgd2hlbiBpdCBoYXMgbW92ZWQgKE9MRSBhc2tzIGFsbCB0aGUgdGltZSkuCiAgICBmbiBvdmVyKCZzZWxmLCBwdDogJlBPSU5UTCwgZmlyc3Q6IGJvb2wpIHsKICAgICAgICBsZXQgeCA9IHNlbGYueC5zd2FwKHB0LngsIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgICAgICBsZXQgeSA9IHNlbGYueS5zd2FwKHB0LnksIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgICAgICBsZXQgbW92ZWQgPSBmaXJzdCB8fCAoeCwgeSkgIT0gKHB0LngsIHB0LnkpOwogICAgICAgIGlmIG1vdmVkICYmIHNlbGYuZ29vZC5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSAmJiBTSEVMRi5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSB7CiAgICAgICAgICAgIHNlbGYudHguc2VuZChBcHBFdmVudDo6U2hlbGYoTmV3czo6T3ZlciB7IHg6IHB0LngsIHk6IHB0LnksIGNvbnZlcnQ6IHNlbGYuY29udmVydC5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSB9KSk7CiAgICAgICAgfQogICAgfQp9CgppbXBsIElEcm9wVGFyZ2V0X0ltcGwgZm9yIFRhcmdldF9JbXBsIHsKICAgIGZuIERyYWdFbnRlcigmc2VsZiwgZGF0YTogUmVmPElEYXRhT2JqZWN0PiwgX2tleXM6IE1PRElGSUVSS0VZU19GTEFHUywgcHQ6ICZQT0lOVEwsIGVmZmVjdDogKm11dCBEUk9QRUZGRUNUKSAtPiBSZXN1bHQ8KCk+IHsKICAgICAgICAvLyBPdXIgb3duIGRyYWdzIChhIGNsaXBib2FyZCBjYXJkLCBhIGZpbGUgb2YgdGhlIHNoZWxmKSBzdGFydCBvdmVyIHRoZSBpc2xhbmQuCiAgICAgICAgbGV0IGZpbGVzID0gaWYgZHJhZ291dDo6cnVubmluZygpIHsgVmVjOjpuZXcoKSB9IGVsc2UgeyBkYXRhLmFzX3JlZigpLm1hcChkcm9wcGVkX2ZpbGVzKS51bndyYXBfb3JfZGVmYXVsdCgpIH07CiAgICAgICAgbGV0IGNvbnZlcnQgPSBUT09MUy5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKSAmJiBmaWxlcy5pdGVyKCkuYW55KHxmfCBraW5kX29mKGYpLmlzX3NvbWUoKSk7CiAgICAgICAgbGV0IHNoZWxmID0gU0hFTEYubG9hZChPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgc2VsZi5jb252ZXJ0LnN0b3JlKGNvbnZlcnQsIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgICAgICBzZWxmLmdvb2Quc3RvcmUoY29udmVydCB8fCAoc2hlbGYgJiYgIWZpbGVzLmlzX2VtcHR5KCkpLCBPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgaWYgY29udmVydCAmJiAhc2hlbGYgewogICAgICAgICAgICBzZWxmLnR4LnNlbmQoQXBwRXZlbnQ6OlRvb2wodG9vbHM6Ok5ld3M6OkRyYWdJbikpOwogICAgICAgIH0KICAgICAgICBzZWxmLm92ZXIocHQsIHRydWUpOwogICAgICAgIHNlbGYuc2V0KGVmZmVjdCk7CiAgICAgICAgT2soKCkpCiAgICB9CgogICAgZm4gRHJhZ092ZXIoJnNlbGYsIF9rZXlzOiBNT0RJRklFUktFWVNfRkxBR1MsIHB0OiAmUE9JTlRMLCBlZmZlY3Q6ICptdXQgRFJPUEVGRkVDVCkgLT4gUmVzdWx0PCgpPiB7CiAgICAgICAgc2VsZi5vdmVyKHB0LCBmYWxzZSk7CiAgICAgICAgc2VsZi5zZXQoZWZmZWN0KTsKICAgICAgICBPaygoKSkKICAgIH0KCiAgICBmbiBEcmFnTGVhdmUoJnNlbGYpIC0+IFJlc3VsdDwoKT4gewogICAgICAgIHNlbGYudHguc2VuZChBcHBFdmVudDo6U2hlbGYoTmV3czo6TGVmdCkpOwogICAgICAgIE9rKCgpKQogICAgfQoKICAgIGZuIERyb3AoJnNlbGYsIGRhdGE6IFJlZjxJRGF0YU9iamVjdD4sIF9rZXlzOiBNT0RJRklFUktFWVNfRkxBR1MsIHB0OiAmUE9JTlRMLCBlZmZlY3Q6ICptdXQgRFJPUEVGRkVDVCkgLT4gUmVzdWx0PCgpPiB7CiAgICAgICAgc2VsZi5zZXQoZWZmZWN0KTsKICAgICAgICBpZiAhc2VsZi5nb29kLmxvYWQoT3JkZXJpbmc6OlJlbGF4ZWQpIHsKICAgICAgICAgICAgcmV0dXJuIE9rKCgpKTsKICAgICAgICB9CiAgICAgICAgbGV0IGZpbGVzID0gZGF0YS5hc19yZWYoKS5tYXAoZHJvcHBlZF9maWxlcykudW53cmFwX29yX2RlZmF1bHQoKTsKICAgICAgICBzZWxmLnR4LnNlbmQoaWYgU0hFTEYubG9hZChPcmRlcmluZzo6UmVsYXhlZCkgewogICAgICAgICAgICBBcHBFdmVudDo6U2hlbGYoTmV3czo6RHJvcHBlZCB7IGZpbGVzLCB4OiBwdC54LCB5OiBwdC55LCBjb252ZXJ0OiBzZWxmLmNvbnZlcnQubG9hZChPcmRlcmluZzo6UmVsYXhlZCkgfSkKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBBcHBFdmVudDo6VG9vbCh0b29sczo6TmV3czo6RmlsZXMoZmlsZXMpKQogICAgICAgIH0pOwogICAgICAgIE9rKCgpKQogICAgfQp9CgovLy8gTGV0cyB0aGUgaXNsYW5kIHRha2UgZmlsZXMuCnB1YiBmbiBhY2NlcHQoaHduZDogSFdORCwgdHg6IEV2ZW50U2VuZGVyKSB7CiAgICBsZXQgKGdvb2QsIGNvbnZlcnQpID0gKEF0b21pY0Jvb2w6Om5ldyhmYWxzZSksIEF0b21pY0Jvb2w6Om5ldyhmYWxzZSkpOwogICAgbGV0IHRhcmdldDogSURyb3BUYXJnZXQgPSBUYXJnZXQgeyB0eCwgZ29vZCwgY29udmVydCwgeDogQXRvbWljSTMyOjpuZXcoMCksIHk6IEF0b21pY0kzMjo6bmV3KDApIH0uaW50bygpOwogICAgaWYgbGV0IEVycihlKSA9IHVuc2FmZSB7IFJlZ2lzdGVyRHJhZ0Ryb3AoaHduZCwgJnRhcmdldCkgfSB7CiAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgiaXNsYW5kOiBubyBkcm9wczoge2V9IikpOwogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKICAgIHVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpPbGU6OkRST1BFRkZFQ1RfTU9WRTsKCiAgICAjW3Rlc3RdCiAgICBmbiBhX2Ryb3BwZWRfZmlsZV9pc19uZXZlcl9tb3ZlZCgpIHsKICAgICAgICBhc3NlcnRfZXEhKHRha2VuKERST1BFRkZFQ1RfQ09QWSB8IERST1BFRkZFQ1RfTU9WRSB8IERST1BFRkZFQ1RfTElOSyksIERST1BFRkZFQ1RfQ09QWSk7CiAgICAgICAgYXNzZXJ0X2VxISh0YWtlbihEUk9QRUZGRUNUX01PVkUgfCBEUk9QRUZGRUNUX0xJTkspLCBEUk9QRUZGRUNUX0xJTkspOwogICAgICAgIGFzc2VydF9lcSEodGFrZW4oRFJPUEVGRkVDVF9NT1ZFKSwgRFJPUEVGRkVDVF9OT05FKTsKICAgIH0KfQo=
+//! Files dragged onto the open island: for the shelf, or to be converted.
+
+use std::sync::atomic::{AtomicBool, AtomicI32, Ordering};
+
+use windows::Win32::Foundation::{HWND, POINTL};
+use windows::Win32::System::Com::IDataObject;
+use windows::Win32::System::Ole::{DROPEFFECT, DROPEFFECT_COPY, DROPEFFECT_LINK, DROPEFFECT_NONE, IDropTarget, IDropTarget_Impl, RegisterDragDrop};
+use windows::Win32::System::SystemServices::MODIFIERKEYS_FLAGS;
+use windows::core::{Ref, Result, implement};
+
+use super::News;
+use crate::clipboard::dragout;
+use crate::events::{AppEvent, EventSender};
+use crate::log;
+use crate::taskbar::drop::dropped_files;
+use crate::tools;
+use crate::tools::convert::kind_of;
+
+/// Which of the two tabs that take files there are.
+static SHELF: AtomicBool = AtomicBool::new(false);
+static TOOLS: AtomicBool = AtomicBool::new(false);
+
+pub fn set_tabs(shelf: bool, tools: bool) {
+    SHELF.store(shelf, Ordering::Relaxed);
+    TOOLS.store(tools, Ordering::Relaxed);
+}
+
+#[implement(IDropTarget)]
+struct Target {
+    tx: EventSender,
+    /// What is dragged can be used, and converted.
+    good: AtomicBool,
+    convert: AtomicBool,
+    x: AtomicI32,
+    y: AtomicI32,
+}
+
+/// The files stay where they are: never a move.
+fn taken(allowed: DROPEFFECT) -> DROPEFFECT {
+    if allowed.0 & DROPEFFECT_COPY.0 != 0 { DROPEFFECT_COPY } else { DROPEFFECT(allowed.0 & DROPEFFECT_LINK.0) }
+}
+
+impl Target_Impl {
+    fn set(&self, effect: *mut DROPEFFECT) {
+        // SAFETY: OLE passes a valid effect for the call (checked anyway).
+        if let Some(e) = unsafe { effect.as_mut() } {
+            *e = if self.good.load(Ordering::Relaxed) { taken(*e) } else { DROPEFFECT_NONE };
+        }
+    }
+
+    /// Says where it is, when it has moved (OLE asks all the time).
+    fn over(&self, pt: &POINTL, first: bool) {
+        let x = self.x.swap(pt.x, Ordering::Relaxed);
+        let y = self.y.swap(pt.y, Ordering::Relaxed);
+        let moved = first || (x, y) != (pt.x, pt.y);
+        if moved && self.good.load(Ordering::Relaxed) && SHELF.load(Ordering::Relaxed) {
+            self.tx.send(AppEvent::Shelf(News::Over { x: pt.x, y: pt.y, convert: self.convert.load(Ordering::Relaxed) }));
+        }
+    }
+}
+
+impl IDropTarget_Impl for Target_Impl {
+    fn DragEnter(&self, data: Ref<IDataObject>, _keys: MODIFIERKEYS_FLAGS, pt: &POINTL, effect: *mut DROPEFFECT) -> Result<()> {
+        // Our own drags (a clipboard card, a file of the shelf) start over the island.
+        let files = if dragout::running() { Vec::new() } else { data.as_ref().map(dropped_files).unwrap_or_default() };
+        let convert = TOOLS.load(Ordering::Relaxed) && files.iter().any(|f| kind_of(f).is_some());
+        let shelf = SHELF.load(Ordering::Relaxed);
+        self.convert.store(convert, Ordering::Relaxed);
+        self.good.store(convert || (shelf && !files.is_empty()), Ordering::Relaxed);
+        if convert && !shelf {
+            self.tx.send(AppEvent::Tool(tools::News::DragIn));
+        }
+        self.over(pt, true);
+        self.set(effect);
+        Ok(())
+    }
+
+    fn DragOver(&self, _keys: MODIFIERKEYS_FLAGS, pt: &POINTL, effect: *mut DROPEFFECT) -> Result<()> {
+        self.over(pt, false);
+        self.set(effect);
+        Ok(())
+    }
+
+    fn DragLeave(&self) -> Result<()> {
+        self.tx.send(AppEvent::Shelf(News::Left));
+        Ok(())
+    }
+
+    fn Drop(&self, data: Ref<IDataObject>, _keys: MODIFIERKEYS_FLAGS, pt: &POINTL, effect: *mut DROPEFFECT) -> Result<()> {
+        self.set(effect);
+        if !self.good.load(Ordering::Relaxed) {
+            return Ok(());
+        }
+        let files = data.as_ref().map(dropped_files).unwrap_or_default();
+        self.tx.send(if SHELF.load(Ordering::Relaxed) {
+            AppEvent::Shelf(News::Dropped { files, x: pt.x, y: pt.y, convert: self.convert.load(Ordering::Relaxed) })
+        } else {
+            AppEvent::Tool(tools::News::Files(files))
+        });
+        Ok(())
+    }
+}
+
+/// Lets the island take files.
+pub fn accept(hwnd: HWND, tx: EventSender) {
+    let (good, convert) = (AtomicBool::new(false), AtomicBool::new(false));
+    let target: IDropTarget = Target { tx, good, convert, x: AtomicI32::new(0), y: AtomicI32::new(0) }.into();
+    if let Err(e) = unsafe { RegisterDragDrop(hwnd, &target) } {
+        log::debug(&format!("island: no drops: {e}"));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use windows::Win32::System::Ole::DROPEFFECT_MOVE;
+
+    #[test]
+    fn a_dropped_file_is_never_moved() {
+        assert_eq!(taken(DROPEFFECT_COPY | DROPEFFECT_MOVE | DROPEFFECT_LINK), DROPEFFECT_COPY);
+        assert_eq!(taken(DROPEFFECT_MOVE | DROPEFFECT_LINK), DROPEFFECT_LINK);
+        assert_eq!(taken(DROPEFFECT_MOVE), DROPEFFECT_NONE);
+    }
+}

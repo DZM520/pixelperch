@@ -1,1 +1,229 @@
-Ly8hIFJlbWluZGVyczoga2VwdCBpbiBgZGF0YVxyZW1pbmRlcnMuanNvbmAsIHNhaWQgb25jZSB3aGVuIHRoZWlyIHRpbWUgY29tZXMKLy8hIChvciBhcyBzb29uIGFzIHRoZSBhcHAgcnVucyBhZ2FpbiBhZnRlciBpdCkuCgp1c2Ugc3RkOjpwYXRoOjpQYXRoQnVmOwp1c2Ugc3RkOjpzeW5jOjphdG9taWM6OntBdG9taWNVNjQsIE9yZGVyaW5nfTsKdXNlIHN0ZDo6dGltZTo6RHVyYXRpb247Cgp1c2Ugc2VyZGU6OntEZXNlcmlhbGl6ZSwgU2VyaWFsaXplfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OlN5c3RlbUluZm9ybWF0aW9uOjpHZXRMb2NhbFRpbWU7Cgp1c2Ugc3VwZXI6OmRhdGVzOjp7RGF5LCBkaXN0YW5jZX07CnVzZSBzdXBlcjo6d29yZHM6OkRBWV9NSU47CnVzZSBjcmF0ZTo6ZXZlbnRzOjp7QXBwRXZlbnQsIEV2ZW50U2VuZGVyfTsKdXNlIGNyYXRlOjp7a2VwdCwgbG9nLCBuZXR9OwoKcHViIGNvbnN0IE1PU1Q6IHVzaXplID0gMjAwOwovLy8gVGhvc2UgdGhhdCB3ZXJlIHNhaWQgc3RheSBpbiB0aGUgY2FsZW5kYXIgdGhpcyBsb25nLgpjb25zdCBLRUVQOiBpNjQgPSA3ICogREFZX01JTjsKLy8vIFRoZSBjbG9jayBpcyBsb29rZWQgYXQgYXQgbGVhc3QgdGhpcyBvZnRlbjogdGhlIFBDIG1heSBoYXZlIHNsZXB0LCBvciB0aGUKLy8vIGNsb2NrIGJlZW4gc2V0Lgpjb25zdCBMT09LOiBEdXJhdGlvbiA9IER1cmF0aW9uOjpmcm9tX3NlY3MoMjApOwoKI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBQYXJ0aWFsRXEsIFNlcmlhbGl6ZSwgRGVzZXJpYWxpemUpXQpwdWIgc3RydWN0IFJlbWluZGVyIHsKICAgIHB1YiB3aGF0OiBTdHJpbmcsCiAgICAvLy8gTWludXRlcyBvZiBsb2NhbCB0aW1lIHNpbmNlIDE5NzAuCiAgICBwdWIgYXQ6IGk2NCwKICAgIC8vLyBUaGUgaXNsYW5kIGhhcyBzYWlkIGl0LCBhbmQgdGhlIHVzZXIgaGFzIHNlZW4gdGhlIENhbGVuZGFyIHRhYiBzaW5jZS4KICAgICNbc2VyZGUoZGVmYXVsdCldCiAgICBwdWIgc2FpZDogYm9vbCwKICAgICNbc2VyZGUoZGVmYXVsdCldCiAgICBwdWIgc2VlbjogYm9vbCwKfQoKaW1wbCBSZW1pbmRlciB7CiAgICBwdWIgZm4gZGF5KCZzZWxmKSAtPiBEYXkgewogICAgICAgIERheTo6ZnJvbV9udW1iZXIoc2VsZi5hdC5kaXZfZXVjbGlkKERBWV9NSU4pKQogICAgfQp9CgovLy8gTm93LCBhcyByZW1pbmRlcnMgY291bnQuCnB1YiBmbiBub3coKSAtPiBpNjQgewogICAgbGV0IHQgPSB1bnNhZmUgeyBHZXRMb2NhbFRpbWUoKSB9OwogICAgRGF5Ojp0b2RheSgpLm51bWJlcigpICogREFZX01JTiArIGk2NDo6ZnJvbSh0LndIb3VyKSAqIDYwICsgaTY0Ojpmcm9tKHQud01pbnV0ZSkKfQoKLy8vIENvdW50cyBjaGFuZ2VzOiBhIHdhaXQgYmVndW4gYmVmb3JlIHRoZSBsYXN0IG9uZSBpcyBvdmVyLgpzdGF0aWMgV0FJVDogQXRvbWljVTY0ID0gQXRvbWljVTY0OjpuZXcoMCk7CgojW2Rlcml2ZShEZWZhdWx0KV0KcHViIHN0cnVjdCBSZW1pbmRlcnMgewogICAgbGlzdDogVmVjPFJlbWluZGVyPiwKICAgIGZpbGU6IE9wdGlvbjxQYXRoQnVmPiwKICAgIHR4OiBPcHRpb248RXZlbnRTZW5kZXI+LAp9CgppbXBsIFJlbWluZGVycyB7CiAgICAvLy8gVGhvc2Uga2VwdCBpbiBgZmlsZWA7IGBSZW1pbmRlckR1ZWAgY29tZXMgd2hlbiBvbmUncyB0aW1lIGhhcyBjb21lLgogICAgcHViIGZuIGxvYWQoZmlsZTogUGF0aEJ1ZiwgdHg6IE9wdGlvbjxFdmVudFNlbmRlcj4pIC0+IFJlbWluZGVycyB7CiAgICAgICAgbGV0IHIgPSBSZW1pbmRlcnMgeyBsaXN0OiB3aXRob3V0X29sZCgma2VwdDo6bG9hZDo6PFZlYzxSZW1pbmRlcj4+KCZmaWxlKSwgbm93KCkpLCBmaWxlOiBTb21lKGZpbGUpLCB0eCB9OwogICAgICAgIHIud2FpdCgpOwogICAgICAgIHIKICAgIH0KCiAgICAvLy8gVGhvc2Ugb2YgYSBkYXksIHRoZSBmaXJzdCBvbmUgZmlyc3QuCiAgICBwdWIgZm4gb24oJnNlbGYsIGQ6IERheSkgLT4gVmVjPCZSZW1pbmRlcj4gewogICAgICAgIHNlbGYubGlzdC5pdGVyKCkuZmlsdGVyKHxyfCByLmRheSgpID09IGQpLmNvbGxlY3QoKQogICAgfQoKICAgIC8vLyBUaGUgbmV4dCBvbmVzIHRvIGNvbWUuCiAgICBwdWIgZm4gbmV4dCgmc2VsZikgLT4gaW1wbCBJdGVyYXRvcjxJdGVtID0gJlJlbWluZGVyPiB7CiAgICAgICAgc2VsZi5saXN0Lml0ZXIoKS5maWx0ZXIofHJ8ICFyLnNhaWQpCiAgICB9CgogICAgLy8vIFNhaWQsIGJ1dCB0aGUgdXNlciBtYXkgbm90IGhhdmUgYmVlbiB0aGVyZS4KICAgIHB1YiBmbiB1bnNlZW4oJnNlbGYpIC0+IGJvb2wgewogICAgICAgIHNlbGYubGlzdC5pdGVyKCkuYW55KHxyfCByLnNhaWQgJiYgIXIuc2VlbikKICAgIH0KCiAgICAvLy8gRmFsc2Ugd2hlbiB0aGVyZSBhcmUgdG9vIG1hbnkgYWxyZWFkeS4KICAgIHB1YiBmbiBhZGQoJm11dCBzZWxmLCB3aGF0OiAmc3RyLCBhdDogaTY0KSAtPiBib29sIHsKICAgICAgICBpZiBzZWxmLmxpc3QubGVuKCkgPj0gTU9TVCB7CiAgICAgICAgICAgIHJldHVybiBmYWxzZTsKICAgICAgICB9CiAgICAgICAgbGV0IG5ldyA9IFJlbWluZGVyIHsgd2hhdDogd2hhdC5pbnRvKCksIGF0LCBzYWlkOiBmYWxzZSwgc2VlbjogZmFsc2UgfTsKICAgICAgICBsZXQgcGxhY2UgPSBzZWxmLmxpc3QucGFydGl0aW9uX3BvaW50KHxyfCByLmF0IDw9IGF0KTsKICAgICAgICBzZWxmLmxpc3QuaW5zZXJ0KHBsYWNlLCBuZXcpOwogICAgICAgIHNlbGYuY2hhbmdlZCgpOwogICAgICAgIHRydWUKICAgIH0KCiAgICBwdWIgZm4gcmVtb3ZlKCZtdXQgc2VsZiwgYXQ6IGk2NCwgd2hhdDogJnN0cikgewogICAgICAgIGlmIGxldCBTb21lKGkpID0gc2VsZi5saXN0Lml0ZXIoKS5wb3NpdGlvbih8cnwgci5hdCA9PSBhdCAmJiByLndoYXQgPT0gd2hhdCkgewogICAgICAgICAgICBzZWxmLmxpc3QucmVtb3ZlKGkpOwogICAgICAgICAgICBzZWxmLmNoYW5nZWQoKTsKICAgICAgICB9CiAgICB9CgogICAgcHViIGZuIHNlZSgmbXV0IHNlbGYpIHsKICAgICAgICBpZiBzZWxmLnVuc2VlbigpIHsKICAgICAgICAgICAgc2VsZi5saXN0Lml0ZXJfbXV0KCkuZmlsdGVyKHxyfCByLnNhaWQpLmZvcl9lYWNoKHxyfCByLnNlZW4gPSB0cnVlKTsKICAgICAgICAgICAgc2VsZi5zYXZlKCk7CiAgICAgICAgfQogICAgfQoKICAgIC8vLyBUaG9zZSB3aG9zZSB0aW1lIGhhcyBjb21lLCBlYWNoIG9ubHkgb25jZS4KICAgIHB1YiBmbiB0YWtlX2R1ZSgmbXV0IHNlbGYsIG5vdzogaTY0KSAtPiBWZWM8UmVtaW5kZXI+IHsKICAgICAgICBsZXQgZHVlOiBWZWM8UmVtaW5kZXI+ID0gc2VsZi5saXN0Lml0ZXIoKS5maWx0ZXIofHJ8ICFyLnNhaWQgJiYgci5hdCA8PSBub3cpLmNsb25lZCgpLmNvbGxlY3QoKTsKICAgICAgICBzZWxmLmxpc3QgPSB3aXRob3V0X29sZCgmc2VsZi5saXN0LCBub3cpOwogICAgICAgIGlmICFkdWUuaXNfZW1wdHkoKSB7CiAgICAgICAgICAgIHNlbGYubGlzdC5pdGVyX211dCgpLmZpbHRlcih8cnwgci5hdCA8PSBub3cpLmZvcl9lYWNoKHxyfCByLnNhaWQgPSB0cnVlKTsKICAgICAgICAgICAgc2VsZi5zYXZlKCk7CiAgICAgICAgfQogICAgICAgIHNlbGYud2FpdCgpOwogICAgICAgIGR1ZQogICAgfQoKICAgIGZuIGNoYW5nZWQoJnNlbGYpIHsKICAgICAgICBzZWxmLnNhdmUoKTsKICAgICAgICBzZWxmLndhaXQoKTsKICAgIH0KCiAgICBmbiBzYXZlKCZzZWxmKSB7CiAgICAgICAgbGV0IFNvbWUoZmlsZSkgPSAmc2VsZi5maWxlIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBpZiBsZXQgRXJyKGUpID0ga2VwdDo6c2F2ZShmaWxlLCAmc2VsZi5saXN0KSB7CiAgICAgICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoImtlZXBpbmcgdGhlIHJlbWluZGVycyBmYWlsZWQ6IHtlfSIpKTsKICAgICAgICB9CiAgICB9CgogICAgLy8vIFdhaXRzIGZvciB0aGUgbmV4dCBvbmUgaW4gdGhlIGJhY2tncm91bmQsIGFuZCBvbmx5IGZvciB0aGF0LgogICAgZm4gd2FpdCgmc2VsZikgewogICAgICAgIGxldCBydW4gPSBXQUlULmZldGNoX2FkZCgxLCBPcmRlcmluZzo6UmVsYXhlZCkgKyAxOwogICAgICAgIGxldCAoU29tZSh0eCksIFNvbWUobmV4dCkpID0gKHNlbGYudHguY2xvbmUoKSwgc2VsZi5uZXh0KCkubmV4dCgpKSBlbHNlIHsgcmV0dXJuIH07CiAgICAgICAgbGV0IGF0ID0gbmV4dC5hdDsKICAgICAgICBuZXQ6OnNwYXduKCJyZW1pbmRlciIsIG1vdmUgfHwgewogICAgICAgICAgICB3aGlsZSBXQUlULmxvYWQoT3JkZXJpbmc6OlJlbGF4ZWQpID09IHJ1biB7CiAgICAgICAgICAgICAgICBsZXQgbGVmdCA9IGF0IC0gbm93KCk7CiAgICAgICAgICAgICAgICBpZiBsZWZ0IDw9IDAgewogICAgICAgICAgICAgICAgICAgIHR4LnNlbmQoQXBwRXZlbnQ6OlJlbWluZGVyRHVlKTsKICAgICAgICAgICAgICAgICAgICByZXR1cm47CiAgICAgICAgICAgICAgICB9CiAgICAgICAgICAgICAgICBsZXQgdCA9IHVuc2FmZSB7IEdldExvY2FsVGltZSgpIH07CiAgICAgICAgICAgICAgICBsZXQgdG9fbWludXRlID0gRHVyYXRpb246OmZyb21fbWlsbGlzKGNyYXRlOjp0YXNrYmFyOjpjbG9jazo6bXNfdG9fbmV4dF9taW51dGUodC53U2Vjb25kLCB0LndNaWxsaXNlY29uZHMpLmludG8oKSk7CiAgICAgICAgICAgICAgICBzdGQ6OnRocmVhZDo6c2xlZXAodG9fbWludXRlLm1pbihMT09LKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9KTsKICAgIH0KfQoKaW1wbCBEcm9wIGZvciBSZW1pbmRlcnMgewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICBpZiBzZWxmLnR4LmlzX3NvbWUoKSB7CiAgICAgICAgICAgIFdBSVQuZmV0Y2hfYWRkKDEsIE9yZGVyaW5nOjpSZWxheGVkKTsKICAgICAgICB9CiAgICB9Cn0KCmZuIHdpdGhvdXRfb2xkKGxpc3Q6ICZbUmVtaW5kZXJdLCBub3c6IGk2NCkgLT4gVmVjPFJlbWluZGVyPiB7CiAgICBsZXQgbXV0IG91dDogVmVjPFJlbWluZGVyPiA9IGxpc3QuaXRlcigpLmZpbHRlcih8cnwgIXIuc2FpZCB8fCByLmF0ID4gbm93IC0gS0VFUCkuY2xvbmVkKCkuY29sbGVjdCgpOwogICAgb3V0LnNvcnRfYnlfa2V5KHxyfCByLmF0KTsKICAgIG91dAp9CgovLy8gIlRvZGF5LCAxODowMCIsICJGcmlkYXkgMTEgRGVjLCAxODowMCIuCnB1YiBmbiB3aGVuX3RleHQoYXQ6IGk2NCwgbm93OiBpNjQpIC0+IFN0cmluZyB7CiAgICBsZXQgKGQsIHRvZGF5KSA9IChEYXk6OmZyb21fbnVtYmVyKGF0LmRpdl9ldWNsaWQoREFZX01JTikpLCBEYXk6OmZyb21fbnVtYmVyKG5vdy5kaXZfZXVjbGlkKERBWV9NSU4pKSk7CiAgICBsZXQgZGF5ID0gbWF0Y2ggZC5udW1iZXIoKSAtIHRvZGF5Lm51bWJlcigpIHsKICAgICAgICAtMS4uPTEgPT4gZGlzdGFuY2UoZCwgdG9kYXkpLAogICAgICAgIF8gPT4gZC50ZXh0KCJkZGRkIGQgTU1NIiksCiAgICB9OwogICAgZm9ybWF0ISgie2RheX0sIHt9IiwgY3JhdGU6OnRhc2tiYXI6OmNsb2NrOjp0aW1lX29mKGF0LnJlbV9ldWNsaWQoREFZX01JTikgYXMgdTE2KSkKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgY29uc3QgTk9XOiBpNjQgPSAyMF83OTQgKiBEQVlfTUlOICsgMTQgKiA2MDsKCiAgICBmbiB3aGF0KGxpc3Q6ICZbUmVtaW5kZXJdKSAtPiBWZWM8JnN0cj4gewogICAgICAgIGxpc3QuaXRlcigpLm1hcCh8cnwgci53aGF0LmFzX3N0cigpKS5jb2xsZWN0KCkKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBlYWNoX2lzX3NhaWRfb25jZV9ldmVuX2FmdGVyX3RoZV9hcHBfd2FzX29mZigpIHsKICAgICAgICBsZXQgZmlsZSA9IGtlcHQ6OnRlc3RfZmlsZSgicmVtaW5kLW9uY2UiKTsKICAgICAgICBsZXQgbXV0IHIgPSBSZW1pbmRlcnM6OmxvYWQoZmlsZS5jbG9uZSgpLCBOb25lKTsKICAgICAgICByLmFkZCgibGF0ZSIsIE5PVyArIDkwKTsKICAgICAgICByLmFkZCgic29vbiIsIE5PVyArIDEwKTsKICAgICAgICByLmFkZCgic2FtZSIsIE5PVyArIDEwKTsKICAgICAgICBhc3NlcnRfZXEhKHdoYXQoJnIubGlzdCksIFsic29vbiIsICJzYW1lIiwgImxhdGUiXSk7CiAgICAgICAgYXNzZXJ0IShyLnRha2VfZHVlKE5PVyArIDkpLmlzX2VtcHR5KCkgJiYgIXIudW5zZWVuKCkpOwogICAgICAgIGRyb3Aocik7CiAgICAgICAgbGV0IG11dCByID0gUmVtaW5kZXJzOjpsb2FkKGZpbGUuY2xvbmUoKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxISh3aGF0KCZyLnRha2VfZHVlKE5PVyArIDYwKSksIFsic29vbiIsICJzYW1lIl0pOwogICAgICAgIGFzc2VydCEoci50YWtlX2R1ZShOT1cgKyA2MCkuaXNfZW1wdHkoKSAmJiByLnVuc2VlbigpKTsKICAgICAgICByLnNlZSgpOwogICAgICAgIGFzc2VydCEoIXIudW5zZWVuKCkpOwogICAgICAgIGFzc2VydF9lcSEoci5uZXh0KCkubWFwKHxyfCByLndoYXQuYXNfc3RyKCkpLmNvbGxlY3Q6OjxWZWM8Xz4+KCksIFsibGF0ZSJdKTsKICAgICAgICBzdGQ6OmZzOjpyZW1vdmVfZmlsZShmaWxlKS51bndyYXAoKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aG9zZV9zYWlkX2dvX2FmdGVyX2Ffd2Vla190aGVfb3RoZXJzX25ldmVyKCkgewogICAgICAgIGxldCBvbGQgPSBSZW1pbmRlciB7IHdoYXQ6ICJvbGQiLmludG8oKSwgYXQ6IE5PVyAtIEtFRVAgLSAxLCBzYWlkOiB0cnVlLCBzZWVuOiB0cnVlIH07CiAgICAgICAgbGV0IG1pc3NlZCA9IFJlbWluZGVyIHsgc2FpZDogZmFsc2UsIHdoYXQ6ICJtaXNzZWQiLmludG8oKSwgLi5vbGQuY2xvbmUoKSB9OwogICAgICAgIGxldCBsYXN0ID0gUmVtaW5kZXIgeyBhdDogTk9XIC0gS0VFUCArIDEsIHdoYXQ6ICJsYXN0Ii5pbnRvKCksIC4ub2xkLmNsb25lKCkgfTsKICAgICAgICBhc3NlcnRfZXEhKHdoYXQoJndpdGhvdXRfb2xkKCZbbGFzdCwgb2xkLCBtaXNzZWRdLCBOT1cpKSwgWyJtaXNzZWQiLCAibGFzdCJdKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBkYXlzX2hhdmVfdGhlaXJfb3duKCkgewogICAgICAgIGxldCBtdXQgciA9IFJlbWluZGVyczo6ZGVmYXVsdCgpOwogICAgICAgIHIuYWRkKCJhIiwgTk9XICsgREFZX01JTik7CiAgICAgICAgci5hZGQoImIiLCBOT1cgKyA1KTsKICAgICAgICBhc3NlcnRfZXEhKHIub24oRGF5Ojpmcm9tX251bWJlcigyMF83OTUpKS5pdGVyKCkubWFwKHxyfCByLndoYXQuYXNfc3RyKCkpLmNvbGxlY3Q6OjxWZWM8Xz4+KCksIFsiYSJdKTsKICAgICAgICByLnJlbW92ZShOT1cgKyBEQVlfTUlOLCAiYSIpOwogICAgICAgIHIucmVtb3ZlKE5PVyArIERBWV9NSU4sICJiIik7CiAgICAgICAgYXNzZXJ0X2VxISh3aGF0KCZyLmxpc3QpLCBbImIiXSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gbmVhcl9kYXlzX2FyZV9jYWxsZWRfc28oKSB7CiAgICAgICAgYXNzZXJ0ISh3aGVuX3RleHQoTk9XICsgNjAsIE5PVykuc3RhcnRzX3dpdGgoIlRvZGF5LCAiKSk7CiAgICAgICAgYXNzZXJ0ISh3aGVuX3RleHQoTk9XICsgREFZX01JTiwgTk9XKS5zdGFydHNfd2l0aCgiVG9tb3Jyb3csICIpKTsKICAgICAgICBhc3NlcnQhKHdoZW5fdGV4dChOT1cgLSBEQVlfTUlOLCBOT1cpLnN0YXJ0c193aXRoKCJZZXN0ZXJkYXksICIpKTsKICAgICAgICBhc3NlcnQhKHdoZW5fdGV4dChOT1cgKyA0ICogREFZX01JTiwgTk9XKS5jb250YWlucygiMTEiKSk7CiAgICB9Cn0K
+//! Reminders: kept in `data\reminders.json`, said once when their time comes
+//! (or as soon as the app runs again after it).
+
+use std::path::PathBuf;
+use std::sync::atomic::{AtomicU64, Ordering};
+use std::time::Duration;
+
+use serde::{Deserialize, Serialize};
+use windows::Win32::System::SystemInformation::GetLocalTime;
+
+use super::dates::{Day, distance};
+use super::words::DAY_MIN;
+use crate::events::{AppEvent, EventSender};
+use crate::{kept, log, net};
+
+pub const MOST: usize = 200;
+/// Those that were said stay in the calendar this long.
+const KEEP: i64 = 7 * DAY_MIN;
+/// The clock is looked at at least this often: the PC may have slept, or the
+/// clock been set.
+const LOOK: Duration = Duration::from_secs(20);
+
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+pub struct Reminder {
+    pub what: String,
+    /// Minutes of local time since 1970.
+    pub at: i64,
+    /// The island has said it, and the user has seen the Calendar tab since.
+    #[serde(default)]
+    pub said: bool,
+    #[serde(default)]
+    pub seen: bool,
+}
+
+impl Reminder {
+    pub fn day(&self) -> Day {
+        Day::from_number(self.at.div_euclid(DAY_MIN))
+    }
+}
+
+/// Now, as reminders count.
+pub fn now() -> i64 {
+    let t = unsafe { GetLocalTime() };
+    Day::today().number() * DAY_MIN + i64::from(t.wHour) * 60 + i64::from(t.wMinute)
+}
+
+/// Counts changes: a wait begun before the last one is over.
+static WAIT: AtomicU64 = AtomicU64::new(0);
+
+#[derive(Default)]
+pub struct Reminders {
+    list: Vec<Reminder>,
+    file: Option<PathBuf>,
+    tx: Option<EventSender>,
+}
+
+impl Reminders {
+    /// Those kept in `file`; `ReminderDue` comes when one's time has come.
+    pub fn load(file: PathBuf, tx: Option<EventSender>) -> Reminders {
+        let r = Reminders { list: without_old(&kept::load::<Vec<Reminder>>(&file), now()), file: Some(file), tx };
+        r.wait();
+        r
+    }
+
+    /// Those of a day, the first one first.
+    pub fn on(&self, d: Day) -> Vec<&Reminder> {
+        self.list.iter().filter(|r| r.day() == d).collect()
+    }
+
+    /// The next ones to come.
+    pub fn next(&self) -> impl Iterator<Item = &Reminder> {
+        self.list.iter().filter(|r| !r.said)
+    }
+
+    /// Said, but the user may not have been there.
+    pub fn unseen(&self) -> bool {
+        self.list.iter().any(|r| r.said && !r.seen)
+    }
+
+    /// False when there are too many already.
+    pub fn add(&mut self, what: &str, at: i64) -> bool {
+        if self.list.len() >= MOST {
+            return false;
+        }
+        let new = Reminder { what: what.into(), at, said: false, seen: false };
+        let place = self.list.partition_point(|r| r.at <= at);
+        self.list.insert(place, new);
+        self.changed();
+        true
+    }
+
+    pub fn remove(&mut self, at: i64, what: &str) {
+        if let Some(i) = self.list.iter().position(|r| r.at == at && r.what == what) {
+            self.list.remove(i);
+            self.changed();
+        }
+    }
+
+    pub fn see(&mut self) {
+        if self.unseen() {
+            self.list.iter_mut().filter(|r| r.said).for_each(|r| r.seen = true);
+            self.save();
+        }
+    }
+
+    /// Those whose time has come, each only once.
+    pub fn take_due(&mut self, now: i64) -> Vec<Reminder> {
+        let due: Vec<Reminder> = self.list.iter().filter(|r| !r.said && r.at <= now).cloned().collect();
+        self.list = without_old(&self.list, now);
+        if !due.is_empty() {
+            self.list.iter_mut().filter(|r| r.at <= now).for_each(|r| r.said = true);
+            self.save();
+        }
+        self.wait();
+        due
+    }
+
+    fn changed(&self) {
+        self.save();
+        self.wait();
+    }
+
+    fn save(&self) {
+        let Some(file) = &self.file else { return };
+        if let Err(e) = kept::save(file, &self.list) {
+            log::debug(&format!("keeping the reminders failed: {e}"));
+        }
+    }
+
+    /// Waits for the next one in the background, and only for that.
+    fn wait(&self) {
+        let run = WAIT.fetch_add(1, Ordering::Relaxed) + 1;
+        let (Some(tx), Some(next)) = (self.tx.clone(), self.next().next()) else { return };
+        let at = next.at;
+        net::spawn("reminder", move || {
+            while WAIT.load(Ordering::Relaxed) == run {
+                let left = at - now();
+                if left <= 0 {
+                    tx.send(AppEvent::ReminderDue);
+                    return;
+                }
+                let t = unsafe { GetLocalTime() };
+                let to_minute = Duration::from_millis(crate::taskbar::clock::ms_to_next_minute(t.wSecond, t.wMilliseconds).into());
+                std::thread::sleep(to_minute.min(LOOK));
+            }
+        });
+    }
+}
+
+impl Drop for Reminders {
+    fn drop(&mut self) {
+        if self.tx.is_some() {
+            WAIT.fetch_add(1, Ordering::Relaxed);
+        }
+    }
+}
+
+fn without_old(list: &[Reminder], now: i64) -> Vec<Reminder> {
+    let mut out: Vec<Reminder> = list.iter().filter(|r| !r.said || r.at > now - KEEP).cloned().collect();
+    out.sort_by_key(|r| r.at);
+    out
+}
+
+/// "Today, 18:00", "Friday 11 Dec, 18:00".
+pub fn when_text(at: i64, now: i64) -> String {
+    let (d, today) = (Day::from_number(at.div_euclid(DAY_MIN)), Day::from_number(now.div_euclid(DAY_MIN)));
+    let day = match d.number() - today.number() {
+        -1..=1 => distance(d, today),
+        _ => d.text("dddd d MMM"),
+    };
+    format!("{day}, {}", crate::taskbar::clock::time_of(at.rem_euclid(DAY_MIN) as u16))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const NOW: i64 = 20_794 * DAY_MIN + 14 * 60;
+
+    fn what(list: &[Reminder]) -> Vec<&str> {
+        list.iter().map(|r| r.what.as_str()).collect()
+    }
+
+    #[test]
+    fn each_is_said_once_even_after_the_app_was_off() {
+        let file = kept::test_file("remind-once");
+        let mut r = Reminders::load(file.clone(), None);
+        r.add("late", NOW + 90);
+        r.add("soon", NOW + 10);
+        r.add("same", NOW + 10);
+        assert_eq!(what(&r.list), ["soon", "same", "late"]);
+        assert!(r.take_due(NOW + 9).is_empty() && !r.unseen());
+        drop(r);
+        let mut r = Reminders::load(file.clone(), None);
+        assert_eq!(what(&r.take_due(NOW + 60)), ["soon", "same"]);
+        assert!(r.take_due(NOW + 60).is_empty() && r.unseen());
+        r.see();
+        assert!(!r.unseen());
+        assert_eq!(r.next().map(|r| r.what.as_str()).collect::<Vec<_>>(), ["late"]);
+        std::fs::remove_file(file).unwrap();
+    }
+
+    #[test]
+    fn those_said_go_after_a_week_the_others_never() {
+        let old = Reminder { what: "old".into(), at: NOW - KEEP - 1, said: true, seen: true };
+        let missed = Reminder { said: false, what: "missed".into(), ..old.clone() };
+        let last = Reminder { at: NOW - KEEP + 1, what: "last".into(), ..old.clone() };
+        assert_eq!(what(&without_old(&[last, old, missed], NOW)), ["missed", "last"]);
+    }
+
+    #[test]
+    fn days_have_their_own() {
+        let mut r = Reminders::default();
+        r.add("a", NOW + DAY_MIN);
+        r.add("b", NOW + 5);
+        assert_eq!(r.on(Day::from_number(20_795)).iter().map(|r| r.what.as_str()).collect::<Vec<_>>(), ["a"]);
+        r.remove(NOW + DAY_MIN, "a");
+        r.remove(NOW + DAY_MIN, "b");
+        assert_eq!(what(&r.list), ["b"]);
+    }
+
+    #[test]
+    fn near_days_are_called_so() {
+        assert!(when_text(NOW + 60, NOW).starts_with("Today, "));
+        assert!(when_text(NOW + DAY_MIN, NOW).starts_with("Tomorrow, "));
+        assert!(when_text(NOW - DAY_MIN, NOW).starts_with("Yesterday, "));
+        assert!(when_text(NOW + 4 * DAY_MIN, NOW).contains("11"));
+    }
+}

@@ -1,1 +1,187 @@
-Ly8hIEtleXMgdGhhdCB3b3JrIGluIGV2ZXJ5IGFwcDogImFsdCtzcGFjZSIgaW4gdGhlIHNldHRpbmdzLCByZWdpc3RlcmVkCi8vISB3aXRoIFdpbmRvd3MgZm9yIHRoZSBpc2xhbmQncyB3aW5kb3cuCgp1c2Ugc3RkOjpmbXQ7Cgp1c2Ugc2VyZGU6OntEZXNlcmlhbGl6ZSwgRGVzZXJpYWxpemVyfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjpIV05EOwp1c2Ugd2luZG93czo6V2luMzI6OlVJOjpJbnB1dDo6S2V5Ym9hcmRBbmRNb3VzZTo6ewogICAgSE9UX0tFWV9NT0RJRklFUlMsIE1PRF9BTFQsIE1PRF9DT05UUk9MLCBNT0RfTk9SRVBFQVQsIE1PRF9TSElGVCwgTU9EX1dJTiwgUmVnaXN0ZXJIb3RLZXksIFVucmVnaXN0ZXJIb3RLZXksIFZLX0YxLCBWS19JTlNFUlQsIFZLX09FTV8zLCBWS19TTkFQU0hPVCwKICAgIFZLX1NQQUNFLAp9OwoKLy8vIFdoYXQgYSBrZXkgZG9lczsgaXRzIG51bWJlciB3aXRoIFdpbmRvd3MuCiNbZGVyaXZlKENsb25lLCBDb3B5LCBQYXJ0aWFsRXEsIEVxLCBEZWJ1ZyldCnB1YiBlbnVtIEpvYiB7CiAgICBTZWFyY2ggPSAxLAogICAgU2NyZWVuc2hvdCA9IDIsCn0KCnB1YiBjb25zdCBKT0JTOiBbSm9iOyAyXSA9IFtKb2I6OlNlYXJjaCwgSm9iOjpTY3JlZW5zaG90XTsKCmltcGwgSm9iIHsKICAgIHB1YiBmbiBmcm9tX2lkKGlkOiB1c2l6ZSkgLT4gT3B0aW9uPEpvYj4gewogICAgICAgIEpPQlMuaW50b19pdGVyKCkuZmluZCh8anwgKmogYXMgdXNpemUgPT0gaWQpCiAgICB9Cn0KCi8vLyBBIGtleSB3aXRoIGF0IGxlYXN0IG9uZSBvZiBDdHJsLCBBbHQsIFNoaWZ0IGFuZCBXaW47IG9yIG5vbmUgYXQgYWxsLgojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcsIERlZmF1bHQpXQpwdWIgc3RydWN0IEhvdGtleShPcHRpb248KHUzMiwgdTE2KT4pOwoKY29uc3QgTU9EUzogWygmc3RyLCBIT1RfS0VZX01PRElGSUVSUyk7IDRdID0gWygiY3RybCIsIE1PRF9DT05UUk9MKSwgKCJhbHQiLCBNT0RfQUxUKSwgKCJzaGlmdCIsIE1PRF9TSElGVCksICgid2luIiwgTU9EX1dJTildOwoKZm4ga2V5X2NvZGUobmFtZTogJnN0cikgLT4gT3B0aW9uPHUxNj4gewogICAgbWF0Y2ggbmFtZSB7CiAgICAgICAgInNwYWNlIiA9PiByZXR1cm4gU29tZShWS19TUEFDRS4wKSwKICAgICAgICAicHJpbnRzY3JlZW4iID0+IHJldHVybiBTb21lKFZLX1NOQVBTSE9ULjApLAogICAgICAgICJpbnNlcnQiID0+IHJldHVybiBTb21lKFZLX0lOU0VSVC4wKSwKICAgICAgICAiYCIgPT4gcmV0dXJuIFNvbWUoVktfT0VNXzMuMCksCiAgICAgICAgXyA9PiB7fQogICAgfQogICAgaWYgbGV0IFNvbWUobikgPSBuYW1lLnN0cmlwX3ByZWZpeCgnZicpLmFuZF90aGVuKHxufCBuLnBhcnNlOjo8dTE2PigpLm9rKCkpIHsKICAgICAgICByZXR1cm4gKDEuLj0yNCkuY29udGFpbnMoJm4pLnRoZW4ofHwgVktfRjEuMCArIG4gLSAxKTsKICAgIH0KICAgIGxldCBvbmUgPSBuYW1lLmFzX2J5dGVzKCk7CiAgICAob25lLmxlbigpID09IDEgJiYgb25lWzBdLmlzX2FzY2lpX2FscGhhbnVtZXJpYygpKS50aGVuKHx8IHUxNjo6ZnJvbShvbmVbMF0udG9fYXNjaWlfdXBwZXJjYXNlKCkpKQp9CgpmbiBrZXlfbmFtZSh2azogdTE2KSAtPiBTdHJpbmcgewogICAgbWF0Y2ggdmsgewogICAgICAgIGsgaWYgayA9PSBWS19TUEFDRS4wID0+ICJTcGFjZSIuaW50bygpLAogICAgICAgIGsgaWYgayA9PSBWS19TTkFQU0hPVC4wID0+ICJQcmludCBTY3JlZW4iLmludG8oKSwKICAgICAgICBrIGlmIGsgPT0gVktfSU5TRVJULjAgPT4gIkluc2VydCIuaW50bygpLAogICAgICAgIGsgaWYgayA9PSBWS19PRU1fMy4wID0+ICJgIi5pbnRvKCksCiAgICAgICAgayBpZiAoVktfRjEuMC4uVktfRjEuMCArIDI0KS5jb250YWlucygmaykgPT4gZm9ybWF0ISgiRnt9IiwgayAtIFZLX0YxLjAgKyAxKSwKICAgICAgICBrID0+IGNoYXI6OmZyb20oayBhcyB1OCkudG9fc3RyaW5nKCksCiAgICB9Cn0KCmltcGwgSG90a2V5IHsKICAgIC8vLyBgImN0cmwrc2hpZnQreCJgLCBvciBgIm9mZiJgLiBBIGxldHRlciBhbG9uZSAob3Igd2l0aCBTaGlmdCBvbmx5KQogICAgLy8vIHdvdWxkIGJlIGxvc3QgZm9yIHR5cGluZywgc28gaXQgaXMgcmVmdXNlZC4KICAgIHB1YiBmbiBwYXJzZShzOiAmc3RyKSAtPiBPcHRpb248SG90a2V5PiB7CiAgICAgICAgbGV0IHMgPSBzLnRyaW0oKS50b19hc2NpaV9sb3dlcmNhc2UoKTsKICAgICAgICBpZiBzID09ICJvZmYiIHsKICAgICAgICAgICAgcmV0dXJuIFNvbWUoSG90a2V5KE5vbmUpKTsKICAgICAgICB9CiAgICAgICAgbGV0IG11dCBwYXJ0czogVmVjPCZzdHI+ID0gcy5zcGxpdCgnKycpLm1hcChzdHI6OnRyaW0pLmNvbGxlY3QoKTsKICAgICAgICBsZXQgdmsgPSBrZXlfY29kZShwYXJ0cy5wb3AoKT8pPzsKICAgICAgICBsZXQgbXV0IG1vZHMgPSAwOwogICAgICAgIGZvciBwIGluIHBhcnRzIHsKICAgICAgICAgICAgbW9kcyB8PSBNT0RTLml0ZXIoKS5maW5kKHwobiwgXyl8ICpuID09IHApPy4xLjA7CiAgICAgICAgfQogICAgICAgIChtb2RzICYgIU1PRF9TSElGVC4wICE9IDApLnRoZW5fc29tZShIb3RrZXkoU29tZSgobW9kcywgdmspKSkpCiAgICB9CgogICAgLy8vIEFzIHdyaXR0ZW4gaW4gdGhlIHNldHRpbmdzIGZpbGUuCiAgICBwdWIgZm4gaXMoJnNlbGYsIHM6ICZzdHIpIC0+IGJvb2wgewogICAgICAgIEhvdGtleTo6cGFyc2UocykgPT0gU29tZSgqc2VsZikKICAgIH0KfQoKLy8vICJBbHQrU3BhY2UiLCBhcyBwZW9wbGUgd3JpdGUgaXQuCmltcGwgZm10OjpEaXNwbGF5IGZvciBIb3RrZXkgewogICAgZm4gZm10KCZzZWxmLCBmOiAmbXV0IGZtdDo6Rm9ybWF0dGVyPCdfPikgLT4gZm10OjpSZXN1bHQgewogICAgICAgIGxldCBTb21lKChtb2RzLCB2aykpID0gc2VsZi4wIGVsc2UgeyByZXR1cm4gZi53cml0ZV9zdHIoIk9mZiIpIH07CiAgICAgICAgZm9yIChuYW1lLCBtKSBpbiBNT0RTIHsKICAgICAgICAgICAgaWYgbW9kcyAmIG0uMCAhPSAwIHsKICAgICAgICAgICAgICAgIHdyaXRlIShmLCAie317fSsiLCBuYW1lWy4uMV0udG9fdXBwZXJjYXNlKCksICZuYW1lWzEuLl0pPzsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgICAgICBmLndyaXRlX3N0cigma2V5X25hbWUodmspKQogICAgfQp9CgppbXBsPCdkZT4gRGVzZXJpYWxpemU8J2RlPiBmb3IgSG90a2V5IHsKICAgIGZuIGRlc2VyaWFsaXplPEQ6IERlc2VyaWFsaXplcjwnZGU+PihkOiBEKSAtPiBSZXN1bHQ8U2VsZiwgRDo6RXJyb3I+IHsKICAgICAgICBsZXQgcyA9IFN0cmluZzo6ZGVzZXJpYWxpemUoZCk/OwogICAgICAgIEhvdGtleTo6cGFyc2UoJnMpLm9rX29yX2Vsc2UofHwgc2VyZGU6OmRlOjpFcnJvcjo6Y3VzdG9tKGZvcm1hdCEoInVua25vd24ga2V5cyB7czo/fSwgZXhwZWN0ZWQgc29tZXRoaW5nIGxpa2UgXCJhbHQrc3BhY2VcIiBvciBcIm9mZlwiIikpKQogICAgfQp9CgovLy8gVGhlIGtleXMgcmVnaXN0ZXJlZCBub3csIG9uZSBwZXIgam9iLgojW2Rlcml2ZShEZWZhdWx0KV0KcHViIHN0cnVjdCBIb3RrZXlzKFtIb3RrZXk7IEpPQlMubGVuKCldKTsKCmltcGwgSG90a2V5cyB7CiAgICAvLy8gUmVnaXN0ZXJzIGBrZXlgIGZvciBgam9iYCBpbiBwbGFjZSBvZiBpdHMgb2xkIG9uZTsgZmFsc2Ugd2hlbgogICAgLy8vIGFub3RoZXIgcHJvZ3JhbSBoYXMgaXQuCiAgICBwdWIgZm4gc2V0KCZtdXQgc2VsZiwgaHduZDogSFdORCwgam9iOiBKb2IsIGtleTogSG90a2V5KSAtPiBib29sIHsKICAgICAgICBsZXQgc2xvdCA9ICZtdXQgc2VsZi4wW2pvYiBhcyB1c2l6ZSAtIDFdOwogICAgICAgIGlmICpzbG90ID09IGtleSB7CiAgICAgICAgICAgIHJldHVybiB0cnVlOwogICAgICAgIH0KICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBpZiBzbG90LjAuaXNfc29tZSgpIHsKICAgICAgICAgICAgICAgIGxldCBfID0gVW5yZWdpc3RlckhvdEtleShTb21lKGh3bmQpLCBqb2IgYXMgaTMyKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBsZXQgb3VycyA9IG1hdGNoIGtleS4wIHsKICAgICAgICAgICAgICAgIFNvbWUoKG1vZHMsIHZrKSkgPT4gUmVnaXN0ZXJIb3RLZXkoU29tZShod25kKSwgam9iIGFzIGkzMiwgSE9UX0tFWV9NT0RJRklFUlMobW9kcykgfCBNT0RfTk9SRVBFQVQsIHUzMjo6ZnJvbSh2aykpLmlzX29rKCksCiAgICAgICAgICAgICAgICBOb25lID0+IHRydWUsCiAgICAgICAgICAgIH07CiAgICAgICAgICAgIC8vIFJlZnVzZWQ6IHRoZSBuZXh0IGNhbGwgdHJpZXMgYWdhaW4uCiAgICAgICAgICAgICpzbG90ID0gaWYgb3VycyB7IGtleSB9IGVsc2UgeyBIb3RrZXk6OmRlZmF1bHQoKSB9OwogICAgICAgICAgICBvdXJzCiAgICAgICAgfQogICAgfQp9CgovLy8gS2V5cyBhbm90aGVyIHByb2dyYW0gaGFkLCBhbmQgaG93IG9mdGVuIHRoZXkgd2VyZSBhc2tlZCBmb3IuCiNbZGVyaXZlKERlZmF1bHQpXQpwdWIgc3RydWN0IFJlZnVzZWQoVmVjPChIb3RrZXksIHUzMik+KTsKCmltcGwgUmVmdXNlZCB7CiAgICAvLy8gVGhlIGtleXMgcmVmdXNlZCB0aGlzIHRpbWUuIEdpdmVzIHRob3NlIHRvIHRlbGwgdGhlIHVzZXIgYWJvdXQ6IHRoZQogICAgLy8vIHNlY29uZCB0aW1lIG9ubHksIGFzIGEgY29weSBvZiBvdXJzIG1heSBqdXN0IGJlIGNsb3NpbmcuCiAgICBwdWIgZm4gbm90ZSgmbXV0IHNlbGYsIG5vdzogJltIb3RrZXldKSAtPiBWZWM8SG90a2V5PiB7CiAgICAgICAgbGV0IHRpbWVzID0gfGs6ICZIb3RrZXl8IHNlbGYuMC5pdGVyKCkuZmluZCh8KG8sIF8pfCBvID09IGspLm1hcF9vcigxLCB8KF8sIG4pfCBuICsgMSk7CiAgICAgICAgc2VsZi4wID0gbm93Lml0ZXIoKS5tYXAofGt8ICgqaywgdGltZXMoaykpKS5jb2xsZWN0KCk7CiAgICAgICAgc2VsZi4wLml0ZXIoKS5maWx0ZXIofChfLCBuKXwgKm4gPT0gMikubWFwKHwoaywgXyl8ICprKS5jb2xsZWN0KCkKICAgIH0KCiAgICAvLy8gV2hlbiB0byBhc2sgYWdhaW4gKG1zKS4KICAgIHB1YiBmbiB3YWl0KCZzZWxmKSAtPiBPcHRpb248dTMyPiB7CiAgICAgICAgbGV0IGxlYXN0ID0gc2VsZi4wLml0ZXIoKS5tYXAofChfLCBuKXwgKm4pLm1pbigpPzsKICAgICAgICBTb21lKGlmIGxlYXN0ID09IDEgeyAzXzAwMCB9IGVsc2UgeyAzMF8wMDAgfSkKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gYV9yZWZ1c2VkX2tleV9pc19hc2tlZF9mb3JfYWdhaW5fYW5kX3RvbGRfb25jZSgpIHsKICAgICAgICBsZXQga2V5ID0gSG90a2V5OjpwYXJzZSgiYWx0K3NwYWNlIikudW53cmFwKCk7CiAgICAgICAgbGV0IG11dCByID0gUmVmdXNlZDo6ZGVmYXVsdCgpOwogICAgICAgIGFzc2VydCEoci5ub3RlKCZba2V5XSkuaXNfZW1wdHkoKSAmJiByLndhaXQoKSA9PSBTb21lKDNfMDAwKSk7CiAgICAgICAgYXNzZXJ0X2VxIShyLm5vdGUoJltrZXldKSwgW2tleV0pOwogICAgICAgIGFzc2VydCEoci5ub3RlKCZba2V5XSkuaXNfZW1wdHkoKSAmJiByLndhaXQoKSA9PSBTb21lKDMwXzAwMCkpOwogICAgICAgIGFzc2VydCEoci5ub3RlKCZbXSkuaXNfZW1wdHkoKSAmJiByLndhaXQoKS5pc19ub25lKCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGtleXNfYXJlX3JlYWRfYXNfcGVvcGxlX3dyaXRlX3RoZW0oKSB7CiAgICAgICAgYXNzZXJ0X2VxIShIb3RrZXk6OnBhcnNlKCJhbHQrc3BhY2UiKS51bndyYXAoKS50b19zdHJpbmcoKSwgIkFsdCtTcGFjZSIpOwogICAgICAgIGFzc2VydF9lcSEoSG90a2V5OjpwYXJzZSgiIEN0cmwgKyBTaGlmdCArIHggIikudW53cmFwKCkudG9fc3RyaW5nKCksICJDdHJsK1NoaWZ0K1giKTsKICAgICAgICBhc3NlcnRfZXEhKEhvdGtleTo6cGFyc2UoImN0cmwrcHJpbnRzY3JlZW4iKS51bndyYXAoKS50b19zdHJpbmcoKSwgIkN0cmwrUHJpbnQgU2NyZWVuIik7CiAgICAgICAgYXNzZXJ0X2VxIShIb3RrZXk6OnBhcnNlKCJ3aW4rZjEyIikudW53cmFwKCkudG9fc3RyaW5nKCksICJXaW4rRjEyIik7CiAgICAgICAgYXNzZXJ0X2VxIShIb3RrZXk6OnBhcnNlKCJvZmYiKS51bndyYXAoKSwgSG90a2V5OjpkZWZhdWx0KCkpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGtleXNfbmVlZGVkX2Zvcl90eXBpbmdfYXJlX3JlZnVzZWQoKSB7CiAgICAgICAgZm9yIHMgaW4gWyJhIiwgInNwYWNlIiwgInNoaWZ0K2EiLCAiY3RybCsiLCAiY3RybCtub25zZW5zZSIsICJmb28rYSIsICIiLCAiYWx0K2YyNSJdIHsKICAgICAgICAgICAgYXNzZXJ0X2VxIShIb3RrZXk6OnBhcnNlKHMpLCBOb25lLCAie3M6P30iKTsKICAgICAgICB9CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gam9ic19jb21lX2JhY2tfZnJvbV90aGVpcl9udW1iZXJzKCkgewogICAgICAgIGZvciBqIGluIEpPQlMgewogICAgICAgICAgICBhc3NlcnRfZXEhKEpvYjo6ZnJvbV9pZChqIGFzIHVzaXplKSwgU29tZShqKSk7CiAgICAgICAgfQogICAgICAgIGFzc2VydF9lcSEoSm9iOjpmcm9tX2lkKDApLCBOb25lKTsKICAgIH0KfQo=
+//! Keys that work in every app: "alt+space" in the settings, registered
+//! with Windows for the island's window.
+
+use std::fmt;
+
+use serde::{Deserialize, Deserializer};
+use windows::Win32::Foundation::HWND;
+use windows::Win32::UI::Input::KeyboardAndMouse::{
+    HOT_KEY_MODIFIERS, MOD_ALT, MOD_CONTROL, MOD_NOREPEAT, MOD_SHIFT, MOD_WIN, RegisterHotKey, UnregisterHotKey, VK_F1, VK_INSERT, VK_OEM_3, VK_SNAPSHOT,
+    VK_SPACE,
+};
+
+/// What a key does; its number with Windows.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Job {
+    Search = 1,
+    Screenshot = 2,
+}
+
+pub const JOBS: [Job; 2] = [Job::Search, Job::Screenshot];
+
+impl Job {
+    pub fn from_id(id: usize) -> Option<Job> {
+        JOBS.into_iter().find(|j| *j as usize == id)
+    }
+}
+
+/// A key with at least one of Ctrl, Alt, Shift and Win; or none at all.
+#[derive(Clone, Copy, PartialEq, Eq, Debug, Default)]
+pub struct Hotkey(Option<(u32, u16)>);
+
+const MODS: [(&str, HOT_KEY_MODIFIERS); 4] = [("ctrl", MOD_CONTROL), ("alt", MOD_ALT), ("shift", MOD_SHIFT), ("win", MOD_WIN)];
+
+fn key_code(name: &str) -> Option<u16> {
+    match name {
+        "space" => return Some(VK_SPACE.0),
+        "printscreen" => return Some(VK_SNAPSHOT.0),
+        "insert" => return Some(VK_INSERT.0),
+        "`" => return Some(VK_OEM_3.0),
+        _ => {}
+    }
+    if let Some(n) = name.strip_prefix('f').and_then(|n| n.parse::<u16>().ok()) {
+        return (1..=24).contains(&n).then(|| VK_F1.0 + n - 1);
+    }
+    let one = name.as_bytes();
+    (one.len() == 1 && one[0].is_ascii_alphanumeric()).then(|| u16::from(one[0].to_ascii_uppercase()))
+}
+
+fn key_name(vk: u16) -> String {
+    match vk {
+        k if k == VK_SPACE.0 => "Space".into(),
+        k if k == VK_SNAPSHOT.0 => "Print Screen".into(),
+        k if k == VK_INSERT.0 => "Insert".into(),
+        k if k == VK_OEM_3.0 => "`".into(),
+        k if (VK_F1.0..VK_F1.0 + 24).contains(&k) => format!("F{}", k - VK_F1.0 + 1),
+        k => char::from(k as u8).to_string(),
+    }
+}
+
+impl Hotkey {
+    /// `"ctrl+shift+x"`, or `"off"`. A letter alone (or with Shift only)
+    /// would be lost for typing, so it is refused.
+    pub fn parse(s: &str) -> Option<Hotkey> {
+        let s = s.trim().to_ascii_lowercase();
+        if s == "off" {
+            return Some(Hotkey(None));
+        }
+        let mut parts: Vec<&str> = s.split('+').map(str::trim).collect();
+        let vk = key_code(parts.pop()?)?;
+        let mut mods = 0;
+        for p in parts {
+            mods |= MODS.iter().find(|(n, _)| *n == p)?.1.0;
+        }
+        (mods & !MOD_SHIFT.0 != 0).then_some(Hotkey(Some((mods, vk))))
+    }
+
+    /// As written in the settings file.
+    pub fn is(&self, s: &str) -> bool {
+        Hotkey::parse(s) == Some(*self)
+    }
+}
+
+/// "Alt+Space", as people write it.
+impl fmt::Display for Hotkey {
+    fn fmt(&self, f: &mut fmt::Formatter<'_>) -> fmt::Result {
+        let Some((mods, vk)) = self.0 else { return f.write_str("Off") };
+        for (name, m) in MODS {
+            if mods & m.0 != 0 {
+                write!(f, "{}{}+", name[..1].to_uppercase(), &name[1..])?;
+            }
+        }
+        f.write_str(&key_name(vk))
+    }
+}
+
+impl<'de> Deserialize<'de> for Hotkey {
+    fn deserialize<D: Deserializer<'de>>(d: D) -> Result<Self, D::Error> {
+        let s = String::deserialize(d)?;
+        Hotkey::parse(&s).ok_or_else(|| serde::de::Error::custom(format!("unknown keys {s:?}, expected something like \"alt+space\" or \"off\"")))
+    }
+}
+
+/// The keys registered now, one per job.
+#[derive(Default)]
+pub struct Hotkeys([Hotkey; JOBS.len()]);
+
+impl Hotkeys {
+    /// Registers `key` for `job` in place of its old one; false when
+    /// another program has it.
+    pub fn set(&mut self, hwnd: HWND, job: Job, key: Hotkey) -> bool {
+        let slot = &mut self.0[job as usize - 1];
+        if *slot == key {
+            return true;
+        }
+        unsafe {
+            if slot.0.is_some() {
+                let _ = UnregisterHotKey(Some(hwnd), job as i32);
+            }
+            let ours = match key.0 {
+                Some((mods, vk)) => RegisterHotKey(Some(hwnd), job as i32, HOT_KEY_MODIFIERS(mods) | MOD_NOREPEAT, u32::from(vk)).is_ok(),
+                None => true,
+            };
+            // Refused: the next call tries again.
+            *slot = if ours { key } else { Hotkey::default() };
+            ours
+        }
+    }
+}
+
+/// Keys another program had, and how often they were asked for.
+#[derive(Default)]
+pub struct Refused(Vec<(Hotkey, u32)>);
+
+impl Refused {
+    /// The keys refused this time. Gives those to tell the user about: the
+    /// second time only, as a copy of ours may just be closing.
+    pub fn note(&mut self, now: &[Hotkey]) -> Vec<Hotkey> {
+        let times = |k: &Hotkey| self.0.iter().find(|(o, _)| o == k).map_or(1, |(_, n)| n + 1);
+        self.0 = now.iter().map(|k| (*k, times(k))).collect();
+        self.0.iter().filter(|(_, n)| *n == 2).map(|(k, _)| *k).collect()
+    }
+
+    /// When to ask again (ms).
+    pub fn wait(&self) -> Option<u32> {
+        let least = self.0.iter().map(|(_, n)| *n).min()?;
+        Some(if least == 1 { 3_000 } else { 30_000 })
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn a_refused_key_is_asked_for_again_and_told_once() {
+        let key = Hotkey::parse("alt+space").unwrap();
+        let mut r = Refused::default();
+        assert!(r.note(&[key]).is_empty() && r.wait() == Some(3_000));
+        assert_eq!(r.note(&[key]), [key]);
+        assert!(r.note(&[key]).is_empty() && r.wait() == Some(30_000));
+        assert!(r.note(&[]).is_empty() && r.wait().is_none());
+    }
+
+    #[test]
+    fn keys_are_read_as_people_write_them() {
+        assert_eq!(Hotkey::parse("alt+space").unwrap().to_string(), "Alt+Space");
+        assert_eq!(Hotkey::parse(" Ctrl + Shift + x ").unwrap().to_string(), "Ctrl+Shift+X");
+        assert_eq!(Hotkey::parse("ctrl+printscreen").unwrap().to_string(), "Ctrl+Print Screen");
+        assert_eq!(Hotkey::parse("win+f12").unwrap().to_string(), "Win+F12");
+        assert_eq!(Hotkey::parse("off").unwrap(), Hotkey::default());
+    }
+
+    #[test]
+    fn keys_needed_for_typing_are_refused() {
+        for s in ["a", "space", "shift+a", "ctrl+", "ctrl+nonsense", "foo+a", "", "alt+f25"] {
+            assert_eq!(Hotkey::parse(s), None, "{s:?}");
+        }
+    }
+
+    #[test]
+    fn jobs_come_back_from_their_numbers() {
+        for j in JOBS {
+            assert_eq!(Job::from_id(j as usize), Some(j));
+        }
+        assert_eq!(Job::from_id(0), None);
+    }
+}

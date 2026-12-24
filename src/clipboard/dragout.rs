@@ -1,1 +1,157 @@
-Ly8hIERyYWdnaW5nIGEgY2xpcGJvYXJkIGl0ZW0gb3IgYSBmaWxlIG9mIHRoZSBzaGVsZiBvdXQgaW50byBhbm90aGVyIGFwcAovLyEgKEV4cGxvcmVyLCBQYWludCwgY2hhdCkuCi8vISBBIHNoZWxsIGRhdGEgb2JqZWN0IGNhcnJpZXMgdGhlIGZvcm1hdHM7IHdlIG9ubHkgc3VwcGx5IHRoZSBkcm9wIHNvdXJjZS4KCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0RSQUdEUk9QX1NfQ0FOQ0VMLCBEUkFHRFJPUF9TX0RST1AsIERSQUdEUk9QX1NfVVNFREVGQVVMVENVUlNPUlMsIEhHTE9CQUx9Owp1c2Ugd2luZG93czo6V2luMzI6OlN5c3RlbTo6Q29tOjp7RFZBU1BFQ1RfQ09OVEVOVCwgRk9STUFURVRDLCBJRGF0YU9iamVjdCwgU1RHTUVESVVNLCBTVEdNRURJVU1fMCwgVFlNRURfSEdMT0JBTH07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpNZW1vcnk6OntHTUVNX01PVkVBQkxFLCBHbG9iYWxBbGxvYywgR2xvYmFsTG9jaywgR2xvYmFsVW5sb2NrfTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06Ok9sZTo6ewogICAgQ0ZfSERST1AsIENGX1VOSUNPREVURVhULCBEUk9QRUZGRUNULCBEUk9QRUZGRUNUX0NPUFksIERST1BFRkZFQ1RfTU9WRSwgRG9EcmFnRHJvcCwgSURyb3BTb3VyY2UsIElEcm9wU291cmNlX0ltcGwsCn07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpTeXN0ZW1TZXJ2aWNlczo6e01LX0xCVVRUT04sIE1PRElGSUVSS0VZU19GTEFHU307CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpEYXRhRXhjaGFuZ2U6OlJlZ2lzdGVyQ2xpcGJvYXJkRm9ybWF0VzsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6U2hlbGw6OntDRlNUUl9QUkVGRVJSRUREUk9QRUZGRUNULCBTSENyZWF0ZURhdGFPYmplY3R9Owp1c2Ugd2luZG93czo6V2luMzI6OkZvdW5kYXRpb246OlNfT0s7CnVzZSB3aW5kb3dzOjpjb3JlOjp7Qk9PTCwgSFJFU1VMVCwgUmVzdWx0LCBpbXBsZW1lbnR9OwoKdXNlIHN0ZDo6c3luYzo6YXRvbWljOjp7QXRvbWljQm9vbCwgT3JkZXJpbmd9OwoKLy8vIE1vdmVkIHdoZXJlIHRoYXQgaXMgcG9zc2libGU7IGEgY2hhdCBvciBhIHdlYiBwYWdlIHN0aWxsIGdldHMgaXRzIGNvcHkuCnB1YiBjb25zdCBNT1ZFOiBEUk9QRUZGRUNUID0gRFJPUEVGRkVDVChEUk9QRUZGRUNUX0NPUFkuMCB8IERST1BFRkZFQ1RfTU9WRS4wKTsKCnN0YXRpYyBSVU5OSU5HOiBBdG9taWNCb29sID0gQXRvbWljQm9vbDo6bmV3KGZhbHNlKTsKCi8vLyBXaGV0aGVyIHRoZSBkcmFnIGdvaW5nIG9uIGlzIG9uZSBvZiBvdXJzLgpwdWIgZm4gcnVubmluZygpIC0+IGJvb2wgewogICAgUlVOTklORy5sb2FkKE9yZGVyaW5nOjpSZWxheGVkKQp9Cgp1c2Ugc3VwZXI6OndhdGNoOjpkcm9wZmlsZXNfYnl0ZXM7CgovLy8gV2hhdCBhbiBpdGVtIG9mZmVycyB3aGlsZSBkcmFnZ2VkLgpwdWIgZW51bSBEcmFnUGF5bG9hZDwnYT4gewogICAgVGV4dCgmJ2Egc3RyKSwKICAgIC8vLyBGaWxlcyBhbmQgc2F2ZWQgcGljdHVyZXMgKGFzIHRoZWlyIFBORyBwYXRoKS4KICAgIEZpbGVzKCYnYSBbU3RyaW5nXSksCn0KCiNbaW1wbGVtZW50KElEcm9wU291cmNlKV0Kc3RydWN0IFNvdXJjZTsKCmltcGwgSURyb3BTb3VyY2VfSW1wbCBmb3IgU291cmNlX0ltcGwgewogICAgZm4gUXVlcnlDb250aW51ZURyYWcoJnNlbGYsIGVzY2FwZTogQk9PTCwga2V5czogTU9ESUZJRVJLRVlTX0ZMQUdTKSAtPiBIUkVTVUxUIHsKICAgICAgICBpZiBlc2NhcGUuYXNfYm9vbCgpIHsKICAgICAgICAgICAgRFJBR0RST1BfU19DQU5DRUwKICAgICAgICB9IGVsc2UgaWYga2V5cy4wICYgTUtfTEJVVFRPTi4wID09IDAgewogICAgICAgICAgICBEUkFHRFJPUF9TX0RST1AKICAgICAgICB9IGVsc2UgewogICAgICAgICAgICBTX09LCiAgICAgICAgfQogICAgfQoKICAgIGZuIEdpdmVGZWVkYmFjaygmc2VsZiwgX2VmZmVjdDogRFJPUEVGRkVDVCkgLT4gSFJFU1VMVCB7CiAgICAgICAgRFJBR0RST1BfU19VU0VERUZBVUxUQ1VSU09SUwogICAgfQp9CgpmbiBnbG9iYWwoZGF0YTogJlt1OF0pIC0+IFJlc3VsdDxIR0xPQkFMPiB7CiAgICB1bnNhZmUgewogICAgICAgIGxldCBnID0gR2xvYmFsQWxsb2MoR01FTV9NT1ZFQUJMRSwgZGF0YS5sZW4oKS5tYXgoMSkpPzsKICAgICAgICBsZXQgcCA9IEdsb2JhbExvY2soZykgYXMgKm11dCB1ODsKICAgICAgICBpZiAhcC5pc19udWxsKCkgewogICAgICAgICAgICBzdGQ6OnB0cjo6Y29weV9ub25vdmVybGFwcGluZyhkYXRhLmFzX3B0cigpLCBwLCBkYXRhLmxlbigpKTsKICAgICAgICAgICAgbGV0IF8gPSBHbG9iYWxVbmxvY2soZyk7CiAgICAgICAgfQogICAgICAgIE9rKGcpCiAgICB9Cn0KCmZuIHB1dChvYmo6ICZJRGF0YU9iamVjdCwgZm9ybWF0OiB1MTYsIGRhdGE6ICZbdThdKSAtPiBSZXN1bHQ8KCk+IHsKICAgIGxldCBmbXQgPSBGT1JNQVRFVEMgewogICAgICAgIGNmRm9ybWF0OiBmb3JtYXQsCiAgICAgICAgcHRkOiBzdGQ6OnB0cjo6bnVsbF9tdXQoKSwKICAgICAgICBkd0FzcGVjdDogRFZBU1BFQ1RfQ09OVEVOVC4wLAogICAgICAgIGxpbmRleDogLTEsCiAgICAgICAgdHltZWQ6IFRZTUVEX0hHTE9CQUwuMCBhcyB1MzIsCiAgICB9OwogICAgbGV0IG1lZGl1bSA9IFNUR01FRElVTSB7CiAgICAgICAgdHltZWQ6IFRZTUVEX0hHTE9CQUwuMCBhcyB1MzIsCiAgICAgICAgdTogU1RHTUVESVVNXzAgeyBoR2xvYmFsOiBnbG9iYWwoZGF0YSk/IH0sCiAgICAgICAgcFVua0ZvclJlbGVhc2U6IHN0ZDo6bWVtOjpNYW51YWxseURyb3A6Om5ldyhOb25lKSwKICAgIH07CiAgICAvLyBmUmVsZWFzZSA9IHRydWU6IHRoZSBkYXRhIG9iamVjdCBub3cgb3ducyB0aGUgbWVtb3J5LgogICAgdW5zYWZlIHsgb2JqLlNldERhdGEoJmZtdCwgJm1lZGl1bSwgdHJ1ZSkgfQp9CgovLy8gV2hhdCB0aGUgcGxhY2UgaXQgaXMgZHJvcHBlZCBvbiBnZXRzLgpmbiBkYXRhKHA6IERyYWdQYXlsb2FkLCBhbGxvd2VkOiBEUk9QRUZGRUNUKSAtPiBSZXN1bHQ8SURhdGFPYmplY3Q+IHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IG9iajogSURhdGFPYmplY3QgPSBTSENyZWF0ZURhdGFPYmplY3QoTm9uZSwgTm9uZSwgTm9uZSk/OwogICAgICAgIG1hdGNoIHAgewogICAgICAgICAgICBEcmFnUGF5bG9hZDo6VGV4dCh0KSA9PiB7CiAgICAgICAgICAgICAgICBsZXQgd2lkZTogVmVjPHU4PiA9IHQuZW5jb2RlX3V0ZjE2KCkuY2hhaW4oWzBdKS5mbGF0X21hcCh8dXwgdS50b19sZV9ieXRlcygpKS5jb2xsZWN0KCk7CiAgICAgICAgICAgICAgICBwdXQoJm9iaiwgQ0ZfVU5JQ09ERVRFWFQuMCwgJndpZGUpPzsKICAgICAgICAgICAgfQogICAgICAgICAgICBEcmFnUGF5bG9hZDo6RmlsZXMoZikgPT4gcHV0KCZvYmosIENGX0hEUk9QLjAsICZkcm9wZmlsZXNfYnl0ZXMoZikpPywKICAgICAgICB9CiAgICAgICAgLy8gRXhwbG9yZXIgY29waWVzIHRvIGFub3RoZXIgZHJpdmUgdW5sZXNzIGl0IGlzIHRvbGQuCiAgICAgICAgbGV0IHdhbnQgPSBpZiBhbGxvd2VkLjAgJiBEUk9QRUZGRUNUX01PVkUuMCAhPSAwIHsgRFJPUEVGRkVDVF9NT1ZFIH0gZWxzZSB7IERST1BFRkZFQ1RfQ09QWSB9OwogICAgICAgIHB1dCgmb2JqLCBSZWdpc3RlckNsaXBib2FyZEZvcm1hdFcoQ0ZTVFJfUFJFRkVSUkVERFJPUEVGRkVDVCkgYXMgdTE2LCAmd2FudC4wLnRvX2xlX2J5dGVzKCkpPzsKICAgICAgICBPayhvYmopCiAgICB9Cn0KCi8vLyBSdW5zIHRoZSBkcmFnIChhIG1vZGFsIGxvb3AgdW50aWwgdGhlIGRyb3Agb3IgRXNjKS4gUmV0dXJucyBvbmNlIGRvbmUsCi8vLyB3aXRoIHdoYXQgd2FzIGRvbmUgb2YgdGhlIGBhbGxvd2VkYDogYE5vbmVgIGZvciBFc2MsIG5vIGVmZmVjdCB3aGVuIGl0IHdhcwovLy8gcmVmdXNlZCwgYW5kIGFsc28gd2hlbiBXaW5kb3dzIG1vdmVzIGZpbGVzIGJ5IGl0c2VsZi4KcHViIGZuIGRyYWcocDogRHJhZ1BheWxvYWQsIGFsbG93ZWQ6IERST1BFRkZFQ1QpIC0+IFJlc3VsdDxPcHRpb248RFJPUEVGRkVDVD4+IHsKICAgIHVuc2FmZSB7CiAgICAgICAgbGV0IG9iaiA9IGRhdGEocCwgYWxsb3dlZCk/OwogICAgICAgIGxldCBzb3VyY2U6IElEcm9wU291cmNlID0gU291cmNlLmludG8oKTsKICAgICAgICBsZXQgbXV0IGVmZmVjdCA9IERST1BFRkZFQ1QoMCk7CiAgICAgICAgUlVOTklORy5zdG9yZSh0cnVlLCBPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgbGV0IGRvbmUgPSBEb0RyYWdEcm9wKCZvYmosICZzb3VyY2UsIGFsbG93ZWQsICZtdXQgZWZmZWN0KTsKICAgICAgICBSVU5OSU5HLnN0b3JlKGZhbHNlLCBPcmRlcmluZzo6UmVsYXhlZCk7CiAgICAgICAgZG9uZS5vaygpPzsKICAgICAgICBPaygoZG9uZSA9PSBEUkFHRFJPUF9TX0RST1ApLnRoZW5fc29tZShlZmZlY3QpKQogICAgfQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKICAgIHVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6UE9JTlRMOwogICAgdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6e0NPSU5JVF9BUEFSVE1FTlRUSFJFQURFRCwgQ29Jbml0aWFsaXplRXh9OwogICAgdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06Ok9sZTo6SURyb3BUYXJnZXQ7CiAgICB1c2Ugd2luZG93czo6V2luMzI6OlVJOjpTaGVsbDo6e0JISURfU0ZVSU9iamVjdCwgSVNoZWxsSXRlbSwgU0hDcmVhdGVJdGVtRnJvbVBhcnNpbmdOYW1lfTsKICAgIHVzZSB3aW5kb3dzOjpjb3JlOjpIU1RSSU5HOwoKICAgIC8vLyBMaXZlIGNoZWNrIChydW4gd2l0aCAtLWlnbm9yZWQsIGBEUk9QX1RPYCA9IGEgZm9sZGVyIHRvIHRyeSk6IHdoYXQKICAgIC8vLyBFeHBsb3JlciBkb2VzIHdpdGggYSBmaWxlIG9mIG91cnMsIGRyb3BwZWQgb24gYSBmb2xkZXIuCiAgICAjW3Rlc3RdCiAgICAjW2lnbm9yZV0KICAgIGZuIGxpdmVfZXhwbG9yZXJfY29waWVzX29yX21vdmVzX2FzX2Nob3NlbigpIHsKICAgICAgICBsZXQgdG8gPSBzdGQ6OnBhdGg6OlBhdGhCdWY6OmZyb20oc3RkOjplbnY6OnZhcigiRFJPUF9UTyIpLnVud3JhcCgpKTsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgXyA9IENvSW5pdGlhbGl6ZUV4KE5vbmUsIENPSU5JVF9BUEFSVE1FTlRUSFJFQURFRCk7CiAgICAgICAgICAgIGxldCBmb2xkZXI6IElTaGVsbEl0ZW0gPSBTSENyZWF0ZUl0ZW1Gcm9tUGFyc2luZ05hbWUoJkhTVFJJTkc6OmZyb20odG8uYXNfcGF0aCgpKSwgTm9uZSkudW53cmFwKCk7CiAgICAgICAgICAgIGZvciAoYWxsb3dlZCwgc3RheXMpIGluIFsoRFJPUEVGRkVDVF9DT1BZLCB0cnVlKSwgKE1PVkUsIGZhbHNlKV0gewogICAgICAgICAgICAgICAgbGV0IGZpbGUgPSBjcmF0ZTo6a2VwdDo6dGVzdF9maWxlKGlmIHN0YXlzIHsgImRyYWctY29weSIgfSBlbHNlIHsgImRyYWctbW92ZSIgfSk7CiAgICAgICAgICAgICAgICBzdGQ6OmZzOjp3cml0ZSgmZmlsZSwgInRlc3QiKS51bndyYXAoKTsKICAgICAgICAgICAgICAgIGxldCB0aGVyZSA9IHRvLmpvaW4oZmlsZS5maWxlX25hbWUoKS51bndyYXAoKSk7CiAgICAgICAgICAgICAgICBsZXQgb2JqID0gZGF0YShEcmFnUGF5bG9hZDo6RmlsZXMoJltmaWxlLnRvX3N0cmluZ19sb3NzeSgpLmludG9fb3duZWQoKV0pLCBhbGxvd2VkKS51bndyYXAoKTsKICAgICAgICAgICAgICAgIGxldCB0YXJnZXQ6IElEcm9wVGFyZ2V0ID0gZm9sZGVyLkJpbmRUb0hhbmRsZXIoTm9uZSwgJkJISURfU0ZVSU9iamVjdCkudW53cmFwKCk7CiAgICAgICAgICAgICAgICBsZXQgKGF0LCBtdXQgZWZmZWN0KSA9IChQT0lOVEw6OmRlZmF1bHQoKSwgYWxsb3dlZCk7CiAgICAgICAgICAgICAgICB0YXJnZXQuRHJhZ0VudGVyKCZvYmosIE1LX0xCVVRUT04sIGF0LCAmbXV0IGVmZmVjdCkudW53cmFwKCk7CiAgICAgICAgICAgICAgICBwcmludGxuISgib2ZmZXJlZCB7fSwgc2hvd24ge30iLCBhbGxvd2VkLjAsIGVmZmVjdC4wKTsKICAgICAgICAgICAgICAgIGVmZmVjdCA9IGFsbG93ZWQ7CiAgICAgICAgICAgICAgICB0YXJnZXQuRHJvcCgmb2JqLCBNS19MQlVUVE9OLCBhdCwgJm11dCBlZmZlY3QpLnVud3JhcCgpOwogICAgICAgICAgICAgICAgc3RkOjp0aHJlYWQ6OnNsZWVwKHN0ZDo6dGltZTo6RHVyYXRpb246OmZyb21fc2VjcygyKSk7CiAgICAgICAgICAgICAgICBwcmludGxuISgiYXJyaXZlZCB7fSwgb3JpZ2luYWwgdGhlcmUge30sIGVmZmVjdCB7fSIsIHRoZXJlLmV4aXN0cygpLCBmaWxlLmV4aXN0cygpLCBlZmZlY3QuMCk7CiAgICAgICAgICAgICAgICBsZXQgKGFycml2ZWQsIGxlZnQpID0gKHRoZXJlLmV4aXN0cygpLCBmaWxlLmV4aXN0cygpKTsKICAgICAgICAgICAgICAgIGxldCBfID0gKHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZ0aGVyZSksIHN0ZDo6ZnM6OnJlbW92ZV9maWxlKCZmaWxlKSk7CiAgICAgICAgICAgICAgICBhc3NlcnRfZXEhKChhcnJpdmVkLCBsZWZ0KSwgKHRydWUsIHN0YXlzKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0K
+//! Dragging a clipboard item or a file of the shelf out into another app
+//! (Explorer, Paint, chat).
+//! A shell data object carries the formats; we only supply the drop source.
+
+use windows::Win32::Foundation::{DRAGDROP_S_CANCEL, DRAGDROP_S_DROP, DRAGDROP_S_USEDEFAULTCURSORS, HGLOBAL};
+use windows::Win32::System::Com::{DVASPECT_CONTENT, FORMATETC, IDataObject, STGMEDIUM, STGMEDIUM_0, TYMED_HGLOBAL};
+use windows::Win32::System::Memory::{GMEM_MOVEABLE, GlobalAlloc, GlobalLock, GlobalUnlock};
+use windows::Win32::System::Ole::{
+    CF_HDROP, CF_UNICODETEXT, DROPEFFECT, DROPEFFECT_COPY, DROPEFFECT_MOVE, DoDragDrop, IDropSource, IDropSource_Impl,
+};
+use windows::Win32::System::SystemServices::{MK_LBUTTON, MODIFIERKEYS_FLAGS};
+use windows::Win32::System::DataExchange::RegisterClipboardFormatW;
+use windows::Win32::UI::Shell::{CFSTR_PREFERREDDROPEFFECT, SHCreateDataObject};
+use windows::Win32::Foundation::S_OK;
+use windows::core::{BOOL, HRESULT, Result, implement};
+
+use std::sync::atomic::{AtomicBool, Ordering};
+
+/// Moved where that is possible; a chat or a web page still gets its copy.
+pub const MOVE: DROPEFFECT = DROPEFFECT(DROPEFFECT_COPY.0 | DROPEFFECT_MOVE.0);
+
+static RUNNING: AtomicBool = AtomicBool::new(false);
+
+/// Whether the drag going on is one of ours.
+pub fn running() -> bool {
+    RUNNING.load(Ordering::Relaxed)
+}
+
+use super::watch::dropfiles_bytes;
+
+/// What an item offers while dragged.
+pub enum DragPayload<'a> {
+    Text(&'a str),
+    /// Files and saved pictures (as their PNG path).
+    Files(&'a [String]),
+}
+
+#[implement(IDropSource)]
+struct Source;
+
+impl IDropSource_Impl for Source_Impl {
+    fn QueryContinueDrag(&self, escape: BOOL, keys: MODIFIERKEYS_FLAGS) -> HRESULT {
+        if escape.as_bool() {
+            DRAGDROP_S_CANCEL
+        } else if keys.0 & MK_LBUTTON.0 == 0 {
+            DRAGDROP_S_DROP
+        } else {
+            S_OK
+        }
+    }
+
+    fn GiveFeedback(&self, _effect: DROPEFFECT) -> HRESULT {
+        DRAGDROP_S_USEDEFAULTCURSORS
+    }
+}
+
+fn global(data: &[u8]) -> Result<HGLOBAL> {
+    unsafe {
+        let g = GlobalAlloc(GMEM_MOVEABLE, data.len().max(1))?;
+        let p = GlobalLock(g) as *mut u8;
+        if !p.is_null() {
+            std::ptr::copy_nonoverlapping(data.as_ptr(), p, data.len());
+            let _ = GlobalUnlock(g);
+        }
+        Ok(g)
+    }
+}
+
+fn put(obj: &IDataObject, format: u16, data: &[u8]) -> Result<()> {
+    let fmt = FORMATETC {
+        cfFormat: format,
+        ptd: std::ptr::null_mut(),
+        dwAspect: DVASPECT_CONTENT.0,
+        lindex: -1,
+        tymed: TYMED_HGLOBAL.0 as u32,
+    };
+    let medium = STGMEDIUM {
+        tymed: TYMED_HGLOBAL.0 as u32,
+        u: STGMEDIUM_0 { hGlobal: global(data)? },
+        pUnkForRelease: std::mem::ManuallyDrop::new(None),
+    };
+    // fRelease = true: the data object now owns the memory.
+    unsafe { obj.SetData(&fmt, &medium, true) }
+}
+
+/// What the place it is dropped on gets.
+fn data(p: DragPayload, allowed: DROPEFFECT) -> Result<IDataObject> {
+    unsafe {
+        let obj: IDataObject = SHCreateDataObject(None, None, None)?;
+        match p {
+            DragPayload::Text(t) => {
+                let wide: Vec<u8> = t.encode_utf16().chain([0]).flat_map(|u| u.to_le_bytes()).collect();
+                put(&obj, CF_UNICODETEXT.0, &wide)?;
+            }
+            DragPayload::Files(f) => put(&obj, CF_HDROP.0, &dropfiles_bytes(f))?,
+        }
+        // Explorer copies to another drive unless it is told.
+        let want = if allowed.0 & DROPEFFECT_MOVE.0 != 0 { DROPEFFECT_MOVE } else { DROPEFFECT_COPY };
+        put(&obj, RegisterClipboardFormatW(CFSTR_PREFERREDDROPEFFECT) as u16, &want.0.to_le_bytes())?;
+        Ok(obj)
+    }
+}
+
+/// Runs the drag (a modal loop until the drop or Esc). Returns once done,
+/// with what was done of the `allowed`: `None` for Esc, no effect when it was
+/// refused, and also when Windows moves files by itself.
+pub fn drag(p: DragPayload, allowed: DROPEFFECT) -> Result<Option<DROPEFFECT>> {
+    unsafe {
+        let obj = data(p, allowed)?;
+        let source: IDropSource = Source.into();
+        let mut effect = DROPEFFECT(0);
+        RUNNING.store(true, Ordering::Relaxed);
+        let done = DoDragDrop(&obj, &source, allowed, &mut effect);
+        RUNNING.store(false, Ordering::Relaxed);
+        done.ok()?;
+        Ok((done == DRAGDROP_S_DROP).then_some(effect))
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+    use windows::Win32::Foundation::POINTL;
+    use windows::Win32::System::Com::{COINIT_APARTMENTTHREADED, CoInitializeEx};
+    use windows::Win32::System::Ole::IDropTarget;
+    use windows::Win32::UI::Shell::{BHID_SFUIObject, IShellItem, SHCreateItemFromParsingName};
+    use windows::core::HSTRING;
+
+    /// Live check (run with --ignored, `DROP_TO` = a folder to try): what
+    /// Explorer does with a file of ours, dropped on a folder.
+    #[test]
+    #[ignore]
+    fn live_explorer_copies_or_moves_as_chosen() {
+        let to = std::path::PathBuf::from(std::env::var("DROP_TO").unwrap());
+        unsafe {
+            let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
+            let folder: IShellItem = SHCreateItemFromParsingName(&HSTRING::from(to.as_path()), None).unwrap();
+            for (allowed, stays) in [(DROPEFFECT_COPY, true), (MOVE, false)] {
+                let file = crate::kept::test_file(if stays { "drag-copy" } else { "drag-move" });
+                std::fs::write(&file, "test").unwrap();
+                let there = to.join(file.file_name().unwrap());
+                let obj = data(DragPayload::Files(&[file.to_string_lossy().into_owned()]), allowed).unwrap();
+                let target: IDropTarget = folder.BindToHandler(None, &BHID_SFUIObject).unwrap();
+                let (at, mut effect) = (POINTL::default(), allowed);
+                target.DragEnter(&obj, MK_LBUTTON, at, &mut effect).unwrap();
+                println!("offered {}, shown {}", allowed.0, effect.0);
+                effect = allowed;
+                target.Drop(&obj, MK_LBUTTON, at, &mut effect).unwrap();
+                std::thread::sleep(std::time::Duration::from_secs(2));
+                println!("arrived {}, original there {}, effect {}", there.exists(), file.exists(), effect.0);
+                let (arrived, left) = (there.exists(), file.exists());
+                let _ = (std::fs::remove_file(&there), std::fs::remove_file(&file));
+                assert_eq!((arrived, left), (true, stays));
+            }
+        }
+    }
+}

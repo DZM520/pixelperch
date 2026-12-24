@@ -1,1 +1,5 @@
-IyBBZ2VudHMKCkV2ZXJ5dGhpbmcgYSBjb2RpbmcgYWdlbnQgbmVlZHMgdG8ga25vdyBhYm91dCB0aGlzIHByb2plY3QgaXMgaW4KW0NMQVVERS5tZF0oQ0xBVURFLm1kKTogY29tbWFuZHMsIGFyY2hpdGVjdHVyZSwgcmVsZWFzZXMsIGRlY2lzaW9ucywgcGl0ZmFsbHMuClJlYWQgaXQgYmVmb3JlIGNoYW5naW5nIGFueXRoaW5nLgo=
+# Agents
+
+Everything a coding agent needs to know about this project is in
+[CLAUDE.md](CLAUDE.md): commands, architecture, releases, decisions, pitfalls.
+Read it before changing anything.

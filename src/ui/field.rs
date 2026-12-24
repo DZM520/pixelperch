@@ -1,1 +1,214 @@
-Ly8hIEEgb25lLWxpbmUgdGV4dCBmaWVsZCBpbiB0aGUgaXNsYW5kOiB3aGF0IGlzIHR5cGVkLCBhbmQgdGhlIGtleWJvYXJkLAovLyEgd2hpY2ggaXQgdGFrZXMgd2hlbiBjbGlja2VkIGFuZCBoYW5kcyBiYWNrIHdoZW4gZG9uZS4KCnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6SFdORDsKdXNlIHdpbmRvd3M6OldpbjMyOjpVSTo6V2luZG93c0FuZE1lc3NhZ2luZzo6e0dldEZvcmVncm91bmRXaW5kb3csIFNldEZvcmVncm91bmRXaW5kb3d9OwoKdXNlIGNyYXRlOjpsYXlvdXQ6OlJlY3RGOwp1c2UgY3JhdGU6OnVpOjpwYWludGVyOjp7UGFpbnRlciwgVGV4dFN0eWxlfTsKCnB1YiBjb25zdCBNQVhfVEVYVDogdXNpemUgPSA2NDsKLy8vIFdoYXQgV2luZG93cyB0eXBlcyBmb3IgQ3RybCtBLgpjb25zdCBDVFJMX0E6IGNoYXIgPSAnXHV7MX0nOwpjb25zdCBDQVJFVF9IOiBmMzIgPSAxNC4wOwoKLy8vIFRoZSBrZXlib2FyZCB3aGlsZSBzb21ldGhpbmcgaW4gdGhlIGlzbGFuZCBpcyB0eXBlZCBpbnRvLgojW2Rlcml2ZShEZWZhdWx0KV0KcHViIHN0cnVjdCBLZXlib2FyZCB7CiAgICBhY3RpdmU6IGJvb2wsCiAgICAvLy8gVGhlIHdpbmRvdyB0aGF0IGhhZCB0aGUga2V5Ym9hcmQgYmVmb3JlLCBhbmQgdGhlIGlzbGFuZCdzIG93bi4KICAgIHByZXY6IE9wdGlvbjxpc2l6ZT4sCiAgICBvd246IGlzaXplLAp9CgppbXBsIEtleWJvYXJkIHsKICAgIHB1YiBmbiBhY3RpdmUoJnNlbGYpIC0+IGJvb2wgewogICAgICAgIHNlbGYuYWN0aXZlCiAgICB9CgogICAgLy8vIFRha2VzIHRoZSBrZXlib2FyZCBmb3IgdGhlIGlzbGFuZCdzIHdpbmRvdy4KICAgIHB1YiBmbiBmb2N1cygmbXV0IHNlbGYsIGh3bmQ6IEhXTkQpIHsKICAgICAgICBpZiBzZWxmLmhhc19rZXlib2FyZCgpIHsKICAgICAgICAgICAgcmV0dXJuOwogICAgICAgIH0KICAgICAgICBzZWxmLmFjdGl2ZSA9IHRydWU7CiAgICAgICAgc2VsZi5vd24gPSBod25kLjAgYXMgaXNpemU7CiAgICAgICAgbGV0IHByZXYgPSB1bnNhZmUgeyBHZXRGb3JlZ3JvdW5kV2luZG93KCkgfTsKICAgICAgICBpZiBwcmV2ICE9IGh3bmQgewogICAgICAgICAgICBzZWxmLnByZXYgPSBTb21lKHByZXYuMCBhcyBpc2l6ZSk7CiAgICAgICAgfQogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBfID0gU2V0Rm9yZWdyb3VuZFdpbmRvdyhod25kKTsKICAgICAgICB9CiAgICB9CgogICAgLy8vIFdoZXRoZXIgd2hhdCBpcyB0eXBlZCBjb21lcyBoZXJlOiB0aGUgdXNlciBtYXkgaGF2ZSBjbGlja2VkIGludG8KICAgIC8vLyBhbm90aGVyIHdpbmRvdyBzaW5jZS4KICAgIHB1YiBmbiBoYXNfa2V5Ym9hcmQoJnNlbGYpIC0+IGJvb2wgewogICAgICAgIHNlbGYuYWN0aXZlICYmIHVuc2FmZSB7IEdldEZvcmVncm91bmRXaW5kb3coKSB9LjAgYXMgaXNpemUgPT0gc2VsZi5vd24KICAgIH0KCiAgICAvLy8gRG9uZSwgd2l0aCB0aGUga2V5Ym9hcmQgYWJvdXQgdG8gZ28gZWxzZXdoZXJlIGJ5IGl0c2VsZi4KICAgIHB1YiBmbiBsZXRfZ28oJm11dCBzZWxmKSB7CiAgICAgICAgc2VsZi5hY3RpdmUgPSBmYWxzZTsKICAgICAgICBzZWxmLnByZXYgPSBOb25lOwogICAgfQoKICAgIC8vLyBHaXZlcyB0aGUga2V5Ym9hcmQgYmFjayB0byB0aGUgd2luZG93IHRoYXQgaGFkIGl0LCB1bmxlc3MgdGhlIHVzZXIKICAgIC8vLyBoYXMgYWxyZWFkeSBtb3ZlZCBvbiB0byBhbm90aGVyLgogICAgcHViIGZuIHJlbGVhc2UoJm11dCBzZWxmKSB7CiAgICAgICAgbGV0IG91cnMgPSBzZWxmLmhhc19rZXlib2FyZCgpOwogICAgICAgIHNlbGYuYWN0aXZlID0gZmFsc2U7CiAgICAgICAgaWYgbGV0IFNvbWUoaCkgPSBzZWxmLnByZXYudGFrZSgpLmZpbHRlcih8X3wgb3VycykgewogICAgICAgICAgICB1bnNhZmUgewogICAgICAgICAgICAgICAgbGV0IF8gPSBTZXRGb3JlZ3JvdW5kV2luZG93KEhXTkQoaCBhcyAqbXV0IF8pKTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0KCn0KCiNbZGVyaXZlKERlZmF1bHQpXQpwdWIgc3RydWN0IEZpZWxkIHsKICAgIHB1YiB0ZXh0OiBTdHJpbmcsCiAgICBrZXlzOiBLZXlib2FyZCwKICAgIC8vLyBDdHJsK0EgY2hvc2UgYWxsIG9mIGl0OiB0aGUgbmV4dCBrZXkgcmVwbGFjZXMgaXQgKCMzOSkuCiAgICBzZWxlY3RlZDogYm9vbCwKfQoKaW1wbCBGaWVsZCB7CiAgICAvLy8gQmVpbmcgdHlwZWQgaW50bywgZm9yIGEgcGljdHVyZTogd2l0aG91dCBhIHdpbmRvdy4KICAgICNbY2ZnKHRlc3QpXQogICAgcHViIGZuIHR5cGVkKHRleHQ6ICZzdHIpIC0+IEZpZWxkIHsKICAgICAgICBGaWVsZCB7IHRleHQ6IHRleHQuaW50bygpLCBrZXlzOiBLZXlib2FyZCB7IGFjdGl2ZTogdHJ1ZSwgLi5LZXlib2FyZDo6ZGVmYXVsdCgpIH0sIHNlbGVjdGVkOiBmYWxzZSB9CiAgICB9CgogICAgcHViIGZuIGFjdGl2ZSgmc2VsZikgLT4gYm9vbCB7CiAgICAgICAgc2VsZi5rZXlzLmFjdGl2ZSgpCiAgICB9CgogICAgcHViIGZuIGZvY3VzKCZtdXQgc2VsZiwgaHduZDogSFdORCkgewogICAgICAgIHNlbGYua2V5cy5mb2N1cyhod25kKTsKICAgIH0KCiAgICBwdWIgZm4gaGFzX2tleWJvYXJkKCZzZWxmKSAtPiBib29sIHsKICAgICAgICBzZWxmLmtleXMuaGFzX2tleWJvYXJkKCkKICAgIH0KCiAgICBwdWIgZm4gbGV0X2dvKCZtdXQgc2VsZikgewogICAgICAgIHNlbGYua2V5cy5sZXRfZ28oKTsKICAgIH0KCiAgICBwdWIgZm4gcmVsZWFzZSgmbXV0IHNlbGYpIHsKICAgICAgICBzZWxmLmtleXMucmVsZWFzZSgpOwogICAgfQoKICAgIHB1YiBmbiB0eXBlX2NoYXIoJm11dCBzZWxmLCBjOiBjaGFyKSB7CiAgICAgICAgaWYgYyA9PSBDVFJMX0EgewogICAgICAgICAgICBzZWxmLnNlbGVjdGVkID0gIXNlbGYudGV4dC5pc19lbXB0eSgpOwogICAgICAgICAgICByZXR1cm47CiAgICAgICAgfQogICAgICAgIGxldCB3YXMgPSBzdGQ6Om1lbTo6dGFrZSgmbXV0IHNlbGYuc2VsZWN0ZWQpOwogICAgICAgIHNlbGYudGV4dCA9IG1hdGNoIGMgewogICAgICAgICAgICAvLyBCYWNrc3BhY2Ugb3IgYSB0eXBlZCBrZXkgdGFrZXMgdGhlIGNob3NlbiB0ZXh0IGF3YXkuCiAgICAgICAgICAgICdcdXs4fScgaWYgd2FzID0+IFN0cmluZzo6bmV3KCksCiAgICAgICAgICAgIGMgaWYgd2FzICYmICFjLmlzX2NvbnRyb2woKSA9PiBlZGl0ZWQoIiIsIGMpLAogICAgICAgICAgICBjID0+IGVkaXRlZCgmc2VsZi50ZXh0LCBjKSwKICAgICAgICB9OwogICAgfQoKICAgIC8vLyBXaGV0aGVyIEN0cmwrQSBjaG9zZSBhbGwgb2YgdGhlIHRleHQuCiAgICBwdWIgZm4gYWxsX3NlbGVjdGVkKCZzZWxmKSAtPiBib29sIHsKICAgICAgICBzZWxmLnNlbGVjdGVkICYmICFzZWxmLnRleHQuaXNfZW1wdHkoKQogICAgfQoKICAgIC8vLyBUaGUgdGV4dCAob3IgYGhpbnRgIHdoaWxlIGVtcHR5IGFuZCB1bnVzZWQpIGluIGByYCwgd2l0aCBhIGNhcmV0LgogICAgcHViIGZuIGRyYXcoJnNlbGYsIHA6ICZtdXQgUGFpbnRlciwgcjogUmVjdEYsIGhpbnQ6ICZzdHIsIHNpemU6IGYzMikgewogICAgICAgIGxldCBoaW50aW5nID0gc2VsZi50ZXh0LmlzX2VtcHR5KCkgJiYgIXNlbGYuYWN0aXZlKCk7CiAgICAgICAgbGV0ICh0ZXh0LCBjb2xvcikgPSBpZiBoaW50aW5nIHsgKGhpbnQsIHAudGhlbWUuc3VidGV4dCkgfSBlbHNlIHsgKHNlbGYudGV4dC5hc19zdHIoKSwgcC50aGVtZS50ZXh0KSB9OwogICAgICAgIGxldCBzdCA9IFRleHRTdHlsZSB7IHNpemUsIGNvbG9yLCAuLlRleHRTdHlsZTo6ZGVmYXVsdCgpIH07CiAgICAgICAgbGV0IHR3ID0gcC50ZXh0X3dpZHRoKHRleHQsICZzdCkuY2VpbCgpOwogICAgICAgIC8vIFRvbyBsb25nIHdoaWxlIHR5cGluZzogaXRzIGVuZCBzaG93cywgd2hlcmUgdGhlIHR5cGluZyBpcy4KICAgICAgICBsZXQgb3ZlciA9IGlmIHNlbGYuYWN0aXZlKCkgeyAodHcgKyAzLjAgLSByLncpLm1heCgwLjApIH0gZWxzZSB7IDAuMCB9OwogICAgICAgIGlmIHNlbGYuYWN0aXZlKCkgJiYgc2VsZi5hbGxfc2VsZWN0ZWQoKSB7CiAgICAgICAgICAgIC8vIENob3NlbiB3aXRoIEN0cmwrQTogbWFya2VkIGJlaGluZCwgYXMgV2luZG93cycgZmllbGRzIGRvLgogICAgICAgICAgICBsZXQgYSA9IHAudGhlbWUuYWNjZW50OwogICAgICAgICAgICBsZXQgbWFyayA9IFJlY3RGIHsgeDogci54IC0gMi4wLCB5OiByLnkgKyAoci5oIC0gQ0FSRVRfSCAtIDQuMCkgLyAyLjAsIHc6ICh0dyArIDQuMCkubWluKHIudyArIDIuMCksIGg6IENBUkVUX0ggKyA0LjAgfTsKICAgICAgICAgICAgcC5yb3VuZF9yZWN0KG1hcmssIDMuMCwgY3JhdGU6OmNvbmZpZzo6UmdiYShhLjAsIGEuMSwgYS4yLCAweDcwKSk7CiAgICAgICAgfQogICAgICAgIGlmIG92ZXIgPiAwLjAgewogICAgICAgICAgICBwLnB1c2hfY2xpcChyKTsKICAgICAgICAgICAgcC50ZXh0KHRleHQsIFJlY3RGIHsgeDogci54IC0gb3ZlciwgdzogdHcgKyAyLjAsIC4uciB9LCAmc3QpOwogICAgICAgICAgICBwLnBvcF9jbGlwKCk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcC50ZXh0KHRleHQsIHIsICZzdCk7CiAgICAgICAgfQogICAgICAgIGlmIHNlbGYuYWN0aXZlKCkgewogICAgICAgICAgICAvLyBBIGRyYXduIGNhcmV0LCBjZW50cmVkIGluIHRoZSBib3ggKGEgdHlwZWQgInwiIHNpdHMgbG93KS4KICAgICAgICAgICAgbGV0IHggPSBjYXJldF94KHIueCwgci53LCB0dyk7CiAgICAgICAgICAgIGxldCBjYXJldCA9IFJlY3RGIHsgeCwgeTogci55ICsgKHIuaCAtIENBUkVUX0gpIC8gMi4wLCB3OiAxLjUsIGg6IENBUkVUX0ggfTsKICAgICAgICAgICAgbGV0IGMgPSBwLnRoZW1lLnRleHQ7CiAgICAgICAgICAgIHAucm91bmRfcmVjdChjYXJldCwgMC43NSwgYyk7CiAgICAgICAgfQogICAgfQp9CgovLy8gYHRleHRgIGFmdGVyIHR5cGluZyBgY2AgKEJhY2tzcGFjZSBkZWxldGVzLCBFc2MgY2xlYXJzOyBvdGhlciBjb250cm9sCi8vLyBjaGFyYWN0ZXJzIGFyZSBpZ25vcmVkKS4gQXQgbW9zdCBgTUFYX1RFWFRgIGNoYXJhY3RlcnMuCmZuIGVkaXRlZCh0ZXh0OiAmc3RyLCBjOiBjaGFyKSAtPiBTdHJpbmcgewogICAgbWF0Y2ggYyB7CiAgICAgICAgJ1x1ezh9JyA9PiB7CiAgICAgICAgICAgIGxldCBtdXQgcyA9IHRleHQudG9fc3RyaW5nKCk7CiAgICAgICAgICAgIHMucG9wKCk7CiAgICAgICAgICAgIHMKICAgICAgICB9CiAgICAgICAgJ1x1ezFifScgPT4gU3RyaW5nOjpuZXcoKSwKICAgICAgICBjIGlmIGMuaXNfY29udHJvbCgpIHx8IHRleHQuY2hhcnMoKS5jb3VudCgpID49IE1BWF9URVhUID0+IHRleHQudG9fc3RyaW5nKCksCiAgICAgICAgYyA9PiBmb3JtYXQhKCJ7dGV4dH17Y30iKSwKICAgIH0KfQoKLy8vIFdoZXJlIHRoZSBjYXJldCBnb2VzOiBqdXN0IGFmdGVyIHRoZSB0eXBlZCB0ZXh0LCBuZXZlciBwYXN0IHRoZSBmaWVsZCdzIGVuZC4KZm4gY2FyZXRfeChmaWVsZF94OiBmMzIsIGZpZWxkX3c6IGYzMiwgdGV4dF93OiBmMzIpIC0+IGYzMiB7CiAgICBmaWVsZF94ICsgdGV4dF93Lm1pbihmaWVsZF93IC0gMi4wKSArIDEuMAp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiBjYXJldF9zaXRzX2FmdGVyX3RoZV90ZXh0X2FuZF9uZXZlcl9wYXN0X3RoZV9maWVsZCgpIHsKICAgICAgICBhc3NlcnRfZXEhKGNhcmV0X3goMTAwLjAsIDgwLjAsIDAuMCksIDEwMS4wKTsKICAgICAgICBhc3NlcnRfZXEhKGNhcmV0X3goMTAwLjAsIDgwLjAsIDMwLjApLCAxMzEuMCk7CiAgICAgICAgYXNzZXJ0X2VxIShjYXJldF94KDEwMC4wLCA4MC4wLCA1MDAuMCksIDE3OS4wKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0eXBpbmdfZWRpdHNfdGhlX3RleHQoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShlZGl0ZWQoImFiIiwgJ2MnKSwgImFiYyIpOwogICAgICAgIGFzc2VydF9lcSEoZWRpdGVkKCJhYmMiLCAnXHV7OH0nKSwgImFiIik7CiAgICAgICAgYXNzZXJ0X2VxIShlZGl0ZWQoIiIsICdcdXs4fScpLCAiIik7CiAgICAgICAgYXNzZXJ0X2VxIShlZGl0ZWQoImFiYyIsICdcdXsxYn0nKSwgIiIpOwogICAgICAgIGFzc2VydF9lcSEoZWRpdGVkKCJhYiIsICdccicpLCAiYWIiKTsKICAgICAgICBhc3NlcnRfZXEhKGVkaXRlZCgiYWIiLCAnw6knKSwgImFiw6kiKTsKICAgICAgICBsZXQgbG9uZyA9ICJ4Ii5yZXBlYXQoTUFYX1RFWFQpOwogICAgICAgIGFzc2VydF9lcSEoZWRpdGVkKCZsb25nLCAneScpLCBsb25nKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBjdHJsX2Ffc2VsZWN0c19ldmVyeXRoaW5nX2FuZF90aGVfbmV4dF9rZXlfcmVwbGFjZXNfaXQoKSB7CiAgICAgICAgbGV0IG11dCBmID0gRmllbGQ6OnR5cGVkKCJjaHJvbWUiKTsKICAgICAgICBmLnR5cGVfY2hhcihDVFJMX0EpOwogICAgICAgIGFzc2VydCEoZi5hbGxfc2VsZWN0ZWQoKSAmJiBmLnRleHQgPT0gImNocm9tZSIpOwogICAgICAgIGYudHlwZV9jaGFyKCd4Jyk7CiAgICAgICAgYXNzZXJ0ISghZi5hbGxfc2VsZWN0ZWQoKSk7CiAgICAgICAgYXNzZXJ0X2VxIShmLnRleHQsICJ4Iik7CiAgICAgICAgZi50eXBlX2NoYXIoQ1RSTF9BKTsKICAgICAgICBmLnR5cGVfY2hhcignXHV7OH0nKTsKICAgICAgICBhc3NlcnRfZXEhKGYudGV4dCwgIiIsICJCYWNrc3BhY2UgY2xlYXJzIHdoYXQgaXMgc2VsZWN0ZWQiKTsKICAgICAgICAvLyBOb3RoaW5nIHRvIHNlbGVjdCBpbiBhbiBlbXB0eSBmaWVsZC4KICAgICAgICBmLnR5cGVfY2hhcihDVFJMX0EpOwogICAgICAgIGFzc2VydCEoIWYuYWxsX3NlbGVjdGVkKCkpOwogICAgfQp9Cg==
+//! A one-line text field in the island: what is typed, and the keyboard,
+//! which it takes when clicked and hands back when done.
+
+use windows::Win32::Foundation::HWND;
+use windows::Win32::UI::WindowsAndMessaging::{GetForegroundWindow, SetForegroundWindow};
+
+use crate::layout::RectF;
+use crate::ui::painter::{Painter, TextStyle};
+
+pub const MAX_TEXT: usize = 64;
+/// What Windows types for Ctrl+A.
+const CTRL_A: char = '\u{1}';
+const CARET_H: f32 = 14.0;
+
+/// The keyboard while something in the island is typed into.
+#[derive(Default)]
+pub struct Keyboard {
+    active: bool,
+    /// The window that had the keyboard before, and the island's own.
+    prev: Option<isize>,
+    own: isize,
+}
+
+impl Keyboard {
+    pub fn active(&self) -> bool {
+        self.active
+    }
+
+    /// Takes the keyboard for the island's window.
+    pub fn focus(&mut self, hwnd: HWND) {
+        if self.has_keyboard() {
+            return;
+        }
+        self.active = true;
+        self.own = hwnd.0 as isize;
+        let prev = unsafe { GetForegroundWindow() };
+        if prev != hwnd {
+            self.prev = Some(prev.0 as isize);
+        }
+        unsafe {
+            let _ = SetForegroundWindow(hwnd);
+        }
+    }
+
+    /// Whether what is typed comes here: the user may have clicked into
+    /// another window since.
+    pub fn has_keyboard(&self) -> bool {
+        self.active && unsafe { GetForegroundWindow() }.0 as isize == self.own
+    }
+
+    /// Done, with the keyboard about to go elsewhere by itself.
+    pub fn let_go(&mut self) {
+        self.active = false;
+        self.prev = None;
+    }
+
+    /// Gives the keyboard back to the window that had it, unless the user
+    /// has already moved on to another.
+    pub fn release(&mut self) {
+        let ours = self.has_keyboard();
+        self.active = false;
+        if let Some(h) = self.prev.take().filter(|_| ours) {
+            unsafe {
+                let _ = SetForegroundWindow(HWND(h as *mut _));
+            }
+        }
+    }
+
+}
+
+#[derive(Default)]
+pub struct Field {
+    pub text: String,
+    keys: Keyboard,
+    /// Ctrl+A chose all of it: the next key replaces it (#39).
+    selected: bool,
+}
+
+impl Field {
+    /// Being typed into, for a picture: without a window.
+    #[cfg(test)]
+    pub fn typed(text: &str) -> Field {
+        Field { text: text.into(), keys: Keyboard { active: true, ..Keyboard::default() }, selected: false }
+    }
+
+    pub fn active(&self) -> bool {
+        self.keys.active()
+    }
+
+    pub fn focus(&mut self, hwnd: HWND) {
+        self.keys.focus(hwnd);
+    }
+
+    pub fn has_keyboard(&self) -> bool {
+        self.keys.has_keyboard()
+    }
+
+    pub fn let_go(&mut self) {
+        self.keys.let_go();
+    }
+
+    pub fn release(&mut self) {
+        self.keys.release();
+    }
+
+    pub fn type_char(&mut self, c: char) {
+        if c == CTRL_A {
+            self.selected = !self.text.is_empty();
+            return;
+        }
+        let was = std::mem::take(&mut self.selected);
+        self.text = match c {
+            // Backspace or a typed key takes the chosen text away.
+            '\u{8}' if was => String::new(),
+            c if was && !c.is_control() => edited("", c),
+            c => edited(&self.text, c),
+        };
+    }
+
+    /// Whether Ctrl+A chose all of the text.
+    pub fn all_selected(&self) -> bool {
+        self.selected && !self.text.is_empty()
+    }
+
+    /// The text (or `hint` while empty and unused) in `r`, with a caret.
+    pub fn draw(&self, p: &mut Painter, r: RectF, hint: &str, size: f32) {
+        let hinting = self.text.is_empty() && !self.active();
+        let (text, color) = if hinting { (hint, p.theme.subtext) } else { (self.text.as_str(), p.theme.text) };
+        let st = TextStyle { size, color, ..TextStyle::default() };
+        let tw = p.text_width(text, &st).ceil();
+        // Too long while typing: its end shows, where the typing is.
+        let over = if self.active() { (tw + 3.0 - r.w).max(0.0) } else { 0.0 };
+        if self.active() && self.all_selected() {
+            // Chosen with Ctrl+A: marked behind, as Windows' fields do.
+            let a = p.theme.accent;
+            let mark = RectF { x: r.x - 2.0, y: r.y + (r.h - CARET_H - 4.0) / 2.0, w: (tw + 4.0).min(r.w + 2.0), h: CARET_H + 4.0 };
+            p.round_rect(mark, 3.0, crate::config::Rgba(a.0, a.1, a.2, 0x70));
+        }
+        if over > 0.0 {
+            p.push_clip(r);
+            p.text(text, RectF { x: r.x - over, w: tw + 2.0, ..r }, &st);
+            p.pop_clip();
+        } else {
+            p.text(text, r, &st);
+        }
+        if self.active() {
+            // A drawn caret, centred in the box (a typed "|" sits low).
+            let x = caret_x(r.x, r.w, tw);
+            let caret = RectF { x, y: r.y + (r.h - CARET_H) / 2.0, w: 1.5, h: CARET_H };
+            let c = p.theme.text;
+            p.round_rect(caret, 0.75, c);
+        }
+    }
+}
+
+/// `text` after typing `c` (Backspace deletes, Esc clears; other control
+/// characters are ignored). At most `MAX_TEXT` characters.
+fn edited(text: &str, c: char) -> String {
+    match c {
+        '\u{8}' => {
+            let mut s = text.to_string();
+            s.pop();
+            s
+        }
+        '\u{1b}' => String::new(),
+        c if c.is_control() || text.chars().count() >= MAX_TEXT => text.to_string(),
+        c => format!("{text}{c}"),
+    }
+}
+
+/// Where the caret goes: just after the typed text, never past the field's end.
+fn caret_x(field_x: f32, field_w: f32, text_w: f32) -> f32 {
+    field_x + text_w.min(field_w - 2.0) + 1.0
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn caret_sits_after_the_text_and_never_past_the_field() {
+        assert_eq!(caret_x(100.0, 80.0, 0.0), 101.0);
+        assert_eq!(caret_x(100.0, 80.0, 30.0), 131.0);
+        assert_eq!(caret_x(100.0, 80.0, 500.0), 179.0);
+    }
+
+    #[test]
+    fn typing_edits_the_text() {
+        assert_eq!(edited("ab", 'c'), "abc");
+        assert_eq!(edited("abc", '\u{8}'), "ab");
+        assert_eq!(edited("", '\u{8}'), "");
+        assert_eq!(edited("abc", '\u{1b}'), "");
+        assert_eq!(edited("ab", '\r'), "ab");
+        assert_eq!(edited("ab", 'é'), "abé");
+        let long = "x".repeat(MAX_TEXT);
+        assert_eq!(edited(&long, 'y'), long);
+    }
+
+    #[test]
+    fn ctrl_a_selects_everything_and_the_next_key_replaces_it() {
+        let mut f = Field::typed("chrome");
+        f.type_char(CTRL_A);
+        assert!(f.all_selected() && f.text == "chrome");
+        f.type_char('x');
+        assert!(!f.all_selected());
+        assert_eq!(f.text, "x");
+        f.type_char(CTRL_A);
+        f.type_char('\u{8}');
+        assert_eq!(f.text, "", "Backspace clears what is selected");
+        // Nothing to select in an empty field.
+        f.type_char(CTRL_A);
+        assert!(!f.all_selected());
+    }
+}

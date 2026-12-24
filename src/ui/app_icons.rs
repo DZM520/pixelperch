@@ -1,1 +1,98 @@
-Ly8hIEFwcHMnIHBpY3R1cmVzIGJ5IHRoZWlyIEFwcFVzZXJNb2RlbElELCBmb3Igbm90aWZpY2F0aW9ucyAoIzI0KTogcmVhZCBvbgovLyEgYSB0aHJlYWQgb2YgdGhlaXIgb3duIGFuZCBrZXB0IHdoaWxlIFBpeGVsUGVyY2ggcnVucy4gVW50aWwgb25lIGlzIHJlYWR5LAovLyEgb3Igd2hlbiBhbiBhcHAgaGFzIG5vbmUsIGNhbGxlcnMgZHJhdyB0aGVpciB1c3VhbCBnbHlwaC4KCnVzZSBzdGQ6OmNlbGw6OlJlZkNlbGw7CnVzZSBzdGQ6OmNvbGxlY3Rpb25zOjpIYXNoTWFwOwp1c2Ugc3RkOjpzeW5jOjptcHNjOjp7U2VuZGVyLCBjaGFubmVsfTsKCnVzZSB3aW5kb3dzOjpXaW4zMjo6R3JhcGhpY3M6OkRpcmVjdDJEOjpJRDJEMUJpdG1hcDE7CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OntDT0lOSVRfQVBBUlRNRU5UVEhSRUFERUQsIENvSW5pdGlhbGl6ZUV4fTsKCnVzZSBjcmF0ZTo6ZXZlbnRzOjp7QXBwRXZlbnQsIEV2ZW50U2VuZGVyfTsKdXNlIGNyYXRlOjpsb2c7CnVzZSBjcmF0ZTo6cmVuZGVyOjpkZXZpY2U6OlJlbmRlckRldmljZTsKdXNlIGNyYXRlOjpyZW5kZXI6OmltYWdlOjp1cGxvYWRfcGJncmE7CnVzZSBjcmF0ZTo6dGFza2Jhcjo6aWNvbnM6Omljb25fcGl4ZWxzOwp1c2UgY3JhdGU6OnRhc2tiYXI6OnBpbnM6OnZhbGlkX2FwcF9pZDsKCi8vLyBQaWN0dXJlcyBhcmUgcmVhZCBhdCB0aGlzIHNpemUgKHB4KSBhbmQgZHJhd24gc21hbGxlci4KY29uc3QgUFg6IGkzMiA9IDY0OwoKdGhyZWFkX2xvY2FsISB7CiAgICAvLy8gTm9uZTogYXNrZWQgZm9yLCBvciB0aGUgYXBwIGhhcyBubyBwaWN0dXJlLgogICAgc3RhdGljIElDT05TOiBSZWZDZWxsPEhhc2hNYXA8U3RyaW5nLCBPcHRpb248SUQyRDFCaXRtYXAxPj4+ID0gUmVmQ2VsbDo6bmV3KEhhc2hNYXA6Om5ldygpKTsKICAgIHN0YXRpYyBBU0s6IFJlZkNlbGw8T3B0aW9uPFNlbmRlcjxTdHJpbmc+Pj4gPSBjb25zdCB7IFJlZkNlbGw6Om5ldyhOb25lKSB9Owp9CgovLy8gV2hlcmUgV2luZG93cyBrZWVwcyB0aGUgcGljdHVyZSBvZiB0aGUgYXBwIGBhdW1pZGA7IGEgYHNoZWxsOmAgZW50cnkgb3IKLy8vIGEgcHJvZ3JhbSdzIGZ1bGwgcGF0aCAodGhlIEFJIHRhYidzIGFwcHMpIGlzIHRoYXQgcGxhY2UgYWxyZWFkeS4KcHViIGZuIGljb25fc291cmNlKGF1bWlkOiAmc3RyKSAtPiBPcHRpb248U3RyaW5nPiB7CiAgICBsZXQgYiA9IGF1bWlkLmFzX2J5dGVzKCk7CiAgICBsZXQgcGF0aCA9IGIubGVuKCkgPiAzICYmIGJbMF0uaXNfYXNjaWlfYWxwaGFiZXRpYygpICYmICZhdW1pZFsxLi4zXSA9PSAiOlxcIjsKICAgIGlmIGF1bWlkLnN0YXJ0c193aXRoKCJzaGVsbDoiKSB8fCBwYXRoIHsKICAgICAgICByZXR1cm4gU29tZShhdW1pZC50b19zdHJpbmcoKSk7CiAgICB9CiAgICB2YWxpZF9hcHBfaWQoYXVtaWQpLnRoZW4ofHwgZm9ybWF0ISgic2hlbGw6QXBwc0ZvbGRlclxce2F1bWlkfSIpKQp9CgovLy8gU3RhcnRzIHRoZSByZWFkaW5nIHRocmVhZCwgb25jZTsgaXRzIGFuc3dlcnMgY29tZSBhcyBgQXBwRXZlbnQ6OkFwcEljb25gLgpwdWIgZm4gc3RhcnQodHg6IEV2ZW50U2VuZGVyKSB7CiAgICBpZiBBU0sud2l0aF9ib3Jyb3coT3B0aW9uOjppc19zb21lKSB7CiAgICAgICAgcmV0dXJuOwogICAgfQogICAgbGV0IChhc2ssIGFza2VkKSA9IGNoYW5uZWw6OjxTdHJpbmc+KCk7CiAgICBsZXQgc3Bhd25lZCA9IHN0ZDo6dGhyZWFkOjpCdWlsZGVyOjpuZXcoKS5uYW1lKCJhcHAtaWNvbnMiLmludG8oKSkuc3Bhd24obW92ZSB8fCB7CiAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgbGV0IF8gPSBDb0luaXRpYWxpemVFeChOb25lLCBDT0lOSVRfQVBBUlRNRU5UVEhSRUFERUQpOwogICAgICAgIH0KICAgICAgICB3aGlsZSBsZXQgT2soYXVtaWQpID0gYXNrZWQucmVjdigpIHsKICAgICAgICAgICAgbGV0IFNvbWUoc291cmNlKSA9IGljb25fc291cmNlKCZhdW1pZCkgZWxzZSB7IGNvbnRpbnVlIH07CiAgICAgICAgICAgIGlmIGxldCBPaygodywgaCwgcGl4ZWxzKSkgPSBpY29uX3BpeGVscygmc291cmNlLCBQWCkgewogICAgICAgICAgICAgICAgdHguc2VuZChBcHBFdmVudDo6QXBwSWNvbiB7IGF1bWlkLCBzaXplOiAodywgaCksIHBpeGVscyB9KTsKICAgICAgICAgICAgfQogICAgICAgIH0KICAgIH0pOwogICAgbWF0Y2ggc3Bhd25lZCB7CiAgICAgICAgT2soXykgPT4gQVNLLndpdGhfYm9ycm93X211dCh8YXwgKmEgPSBTb21lKGFzaykpLAogICAgICAgIEVycihlKSA9PiBsb2c6OmRlYnVnKCZmb3JtYXQhKCJhcHAgaWNvbiB0aHJlYWQgZmFpbGVkOiB7ZX0iKSksCiAgICB9Cn0KCi8vLyBUaGUgcGljdHVyZSBvZiBgYXVtaWRgIGlmIGl0IGlzIHJlYWR5OyB0aGUgZmlyc3QgdGltZSwgaXQgaXMgYXNrZWQgZm9yLgpwdWIgZm4gZ2V0KGF1bWlkOiAmc3RyKSAtPiBPcHRpb248SUQyRDFCaXRtYXAxPiB7CiAgICBJQ09OUy53aXRoX2JvcnJvd19tdXQofGljb25zfCB7CiAgICAgICAgaWYgbGV0IFNvbWUoZm91bmQpID0gaWNvbnMuZ2V0KGF1bWlkKSB7CiAgICAgICAgICAgIHJldHVybiBmb3VuZC5jbG9uZSgpOwogICAgICAgIH0KICAgICAgICBpY29ucy5pbnNlcnQoYXVtaWQudG9fc3RyaW5nKCksIE5vbmUpOwogICAgICAgIEFTSy53aXRoX2JvcnJvdyh8YXwgYS5hc19yZWYoKS5tYXAofGF8IGEuc2VuZChhdW1pZC50b19zdHJpbmcoKSkpKTsKICAgICAgICBOb25lCiAgICB9KQp9CgovLy8gQSBwaWN0dXJlIHJlYWQgb24gdGhlIHRocmVhZCwgbWFkZSByZWFkeSB0byBkcmF3LgpwdWIgZm4gYWRkKGRldjogJlJlbmRlckRldmljZSwgYXVtaWQ6IFN0cmluZywgc2l6ZTogKHUzMiwgdTMyKSwgcGl4ZWxzOiAmW3U4XSkgewogICAgbWF0Y2ggdXBsb2FkX3BiZ3JhKGRldiwgc2l6ZS4wLCBzaXplLjEsIHBpeGVscykgewogICAgICAgIE9rKGJtcCkgPT4gSUNPTlMud2l0aF9ib3Jyb3dfbXV0KHxpY29uc3wgaWNvbnMuaW5zZXJ0KGF1bWlkLCBTb21lKGJtcCkpKSwKICAgICAgICBFcnIoZSkgPT4gewogICAgICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJhcHAgaWNvbiBmYWlsZWQ6IHtlfSIpKTsKICAgICAgICAgICAgTm9uZQogICAgICAgIH0KICAgIH07Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgICNbdGVzdF0KICAgIGZuIGFuX2FwcF9pc19mb3VuZF9pbl93aW5kb3dzX2FwcHNfZm9sZGVyX2FuZF9vZGRfaWRzX2FyZV9ub3RfYXNrZWRfZm9yKCkgewogICAgICAgIGFzc2VydF9lcSEoaWNvbl9zb3VyY2UoIk1pY3Jvc29mdC5XaW5kb3dzQ2FsY3VsYXRvcl84d2VreWIzZDhiYndlIUFwcCIpLmFzX2RlcmVmKCksIFNvbWUoInNoZWxsOkFwcHNGb2xkZXJcXE1pY3Jvc29mdC5XaW5kb3dzQ2FsY3VsYXRvcl84d2VreWIzZDhiYndlIUFwcCIpKTsKICAgICAgICBhc3NlcnRfZXEhKGljb25fc291cmNlKCIiKSwgTm9uZSk7CiAgICAgICAgYXNzZXJ0X2VxIShpY29uX3NvdXJjZSgiIHBhZGRlZCAiKSwgTm9uZSk7CiAgICAgICAgLy8gVGhlIEFJIHRhYidzIG93biBhcHBzIG5hbWUgdGhlaXIgcGxhY2UgaW4gZnVsbC4KICAgICAgICBhc3NlcnRfZXEhKGljb25fc291cmNlKHIiQzpcQXBwc1xKYW4uZXhlIikuYXNfZGVyZWYoKSwgU29tZShyIkM6XEFwcHNcSmFuLmV4ZSIpKTsKICAgICAgICBhc3NlcnRfZXEhKGljb25fc291cmNlKHIic2hlbGw6QXBwc0ZvbGRlclxDbGF1ZGVfcHpzOHN4cmp4ZmpqYyFDbGF1ZGUiKS5hc19kZXJlZigpLCBTb21lKHIic2hlbGw6QXBwc0ZvbGRlclxDbGF1ZGVfcHpzOHN4cmp4ZmpqYyFDbGF1ZGUiKSk7CiAgICB9Cn0K
+//! Apps' pictures by their AppUserModelID, for notifications (#24): read on
+//! a thread of their own and kept while PixelPerch runs. Until one is ready,
+//! or when an app has none, callers draw their usual glyph.
+
+use std::cell::RefCell;
+use std::collections::HashMap;
+use std::sync::mpsc::{Sender, channel};
+
+use windows::Win32::Graphics::Direct2D::ID2D1Bitmap1;
+use windows::Win32::System::Com::{COINIT_APARTMENTTHREADED, CoInitializeEx};
+
+use crate::events::{AppEvent, EventSender};
+use crate::log;
+use crate::render::device::RenderDevice;
+use crate::render::image::upload_pbgra;
+use crate::taskbar::icons::icon_pixels;
+use crate::taskbar::pins::valid_app_id;
+
+/// Pictures are read at this size (px) and drawn smaller.
+const PX: i32 = 64;
+
+thread_local! {
+    /// None: asked for, or the app has no picture.
+    static ICONS: RefCell<HashMap<String, Option<ID2D1Bitmap1>>> = RefCell::new(HashMap::new());
+    static ASK: RefCell<Option<Sender<String>>> = const { RefCell::new(None) };
+}
+
+/// Where Windows keeps the picture of the app `aumid`; a `shell:` entry or
+/// a program's full path (the AI tab's apps) is that place already.
+pub fn icon_source(aumid: &str) -> Option<String> {
+    let b = aumid.as_bytes();
+    let path = b.len() > 3 && b[0].is_ascii_alphabetic() && &aumid[1..3] == ":\\";
+    if aumid.starts_with("shell:") || path {
+        return Some(aumid.to_string());
+    }
+    valid_app_id(aumid).then(|| format!("shell:AppsFolder\\{aumid}"))
+}
+
+/// Starts the reading thread, once; its answers come as `AppEvent::AppIcon`.
+pub fn start(tx: EventSender) {
+    if ASK.with_borrow(Option::is_some) {
+        return;
+    }
+    let (ask, asked) = channel::<String>();
+    let spawned = std::thread::Builder::new().name("app-icons".into()).spawn(move || {
+        unsafe {
+            let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
+        }
+        while let Ok(aumid) = asked.recv() {
+            let Some(source) = icon_source(&aumid) else { continue };
+            if let Ok((w, h, pixels)) = icon_pixels(&source, PX) {
+                tx.send(AppEvent::AppIcon { aumid, size: (w, h), pixels });
+            }
+        }
+    });
+    match spawned {
+        Ok(_) => ASK.with_borrow_mut(|a| *a = Some(ask)),
+        Err(e) => log::debug(&format!("app icon thread failed: {e}")),
+    }
+}
+
+/// The picture of `aumid` if it is ready; the first time, it is asked for.
+pub fn get(aumid: &str) -> Option<ID2D1Bitmap1> {
+    ICONS.with_borrow_mut(|icons| {
+        if let Some(found) = icons.get(aumid) {
+            return found.clone();
+        }
+        icons.insert(aumid.to_string(), None);
+        ASK.with_borrow(|a| a.as_ref().map(|a| a.send(aumid.to_string())));
+        None
+    })
+}
+
+/// A picture read on the thread, made ready to draw.
+pub fn add(dev: &RenderDevice, aumid: String, size: (u32, u32), pixels: &[u8]) {
+    match upload_pbgra(dev, size.0, size.1, pixels) {
+        Ok(bmp) => ICONS.with_borrow_mut(|icons| icons.insert(aumid, Some(bmp))),
+        Err(e) => {
+            log::debug(&format!("app icon failed: {e}"));
+            None
+        }
+    };
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn an_app_is_found_in_windows_apps_folder_and_odd_ids_are_not_asked_for() {
+        assert_eq!(icon_source("Microsoft.WindowsCalculator_8wekyb3d8bbwe!App").as_deref(), Some("shell:AppsFolder\\Microsoft.WindowsCalculator_8wekyb3d8bbwe!App"));
+        assert_eq!(icon_source(""), None);
+        assert_eq!(icon_source(" padded "), None);
+        // The AI tab's own apps name their place in full.
+        assert_eq!(icon_source(r"C:\Apps\Jan.exe").as_deref(), Some(r"C:\Apps\Jan.exe"));
+        assert_eq!(icon_source(r"shell:AppsFolder\Claude_pzs8sxrjxfjjc!Claude").as_deref(), Some(r"shell:AppsFolder\Claude_pzs8sxrjxfjjc!Claude"));
+    }
+}

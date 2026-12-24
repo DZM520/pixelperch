@@ -1,1 +1,457 @@
-Ly8hIE1lZGlhIHNlc3Npb25zIGZyb20gV2luZG93cycgbWVkaWEgY29udHJvbHMgKEdTTVRDKTogZXZlcnkgYXBwIHRoYXQgc2hvd3MKLy8hIHVwIGluIHRoZSBXaW5kb3dzIHZvbHVtZSBmbHlvdXQg4oCUIGJyb3dzZXIgdGFicywgU3BvdGlmeSwgbWVkaWEgcGxheWVycy4KLy8hCi8vISBBbGwgV2luUlQgd29yayBoYXBwZW5zIG9uIHRocmVhZHBvb2wvTVRBIHRocmVhZHM7IHRoZSBVSSB0aHJlYWQgb25seSBnZXRzCi8vISBgQXBwRXZlbnQ6Ok1lZGlhYCBzbmFwc2hvdHMgYW5kIGNhbGxzIGBhY3RgIGZvciBidXR0b25zIChub24tYmxvY2tpbmcpLgoKdXNlIHN0ZDo6c3luYzo6e0FyYywgTXV0ZXgsIFdlYWt9OwoKdXNlIHdpbmRvd3M6OkZvdW5kYXRpb246OlR5cGVkRXZlbnRIYW5kbGVyOwp1c2Ugd2luZG93czo6TWVkaWE6OkNvbnRyb2w6OnsKICAgIEdsb2JhbFN5c3RlbU1lZGlhVHJhbnNwb3J0Q29udHJvbHNTZXNzaW9uIGFzIFNlc3Npb24sCiAgICBHbG9iYWxTeXN0ZW1NZWRpYVRyYW5zcG9ydENvbnRyb2xzU2Vzc2lvbk1hbmFnZXIgYXMgTWFuYWdlciwKICAgIEdsb2JhbFN5c3RlbU1lZGlhVHJhbnNwb3J0Q29udHJvbHNTZXNzaW9uUGxheWJhY2tTdGF0dXMgYXMgU3RhdHVzLAp9Owp1c2Ugd2luZG93czo6U3RvcmFnZTo6U3RyZWFtczo6RGF0YVJlYWRlcjsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6e0NPSU5JVF9NVUxUSVRIUkVBREVELCBDb0luaXRpYWxpemVFeH07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpTeXN0ZW1JbmZvcm1hdGlvbjo6e0dldFN5c3RlbVRpbWVBc0ZpbGVUaW1lLCBHZXRUaWNrQ291bnQ2NH07CnVzZSB3aW5kb3dzOjpjb3JlOjpSZXN1bHQ7Cgp1c2Ugc3VwZXI6OnRpbWVsaW5lOjp7QVJUX1JFVFJJRVMsIFNlc3Npb25TdGF0ZSwgYXJ0X3JldHJ5X2R1ZSwgY2hvb3NlX2FydCwgcGlja19zZXNzaW9uLCBwcmVmZXJ9Owp1c2Ugc3VwZXI6OntNZWRpYVNuYXBzaG90LCBNdXNpY0FjdGlvbn07CnVzZSBjcmF0ZTo6ZXZlbnRzOjp7QXBwRXZlbnQsIEV2ZW50U2VuZGVyfTsKdXNlIGNyYXRlOjpsb2c7CgovLy8gVGhlIHBsYXllciB0aGUgaXNsYW5kIGZvbGxvd3MgKGBtdXNpYy5wbGF5ZXJgLCAjMjcpOyAiIiA9IHRoZSB1c3VhbCBydWxlLgpzdGF0aWMgUExBWUVSOiBNdXRleDxTdHJpbmc+ID0gTXV0ZXg6Om5ldyhTdHJpbmc6Om5ldygpKTsKLy8vIEV2ZXJ5IHBsYXllciB0aGF0IGhhZCBhIHNlc3Npb24gc2luY2UgUGl4ZWxQZXJjaCBzdGFydGVkLCBmb3IgU2V0dGluZ3MuCnN0YXRpYyBTRUVOOiBNdXRleDxWZWM8U3RyaW5nPj4gPSBNdXRleDo6bmV3KFZlYzo6bmV3KCkpOwovLy8gVGhlIHJ1bm5pbmcgc2VydmljZSwgc28gYSBuZXcgY2hvaWNlIHNob3dzIGF0IG9uY2UuCnN0YXRpYyBMSVZFOiBNdXRleDxPcHRpb248V2VhazxTaGFyZWQ+Pj4gPSBNdXRleDo6bmV3KE5vbmUpOwoKLy8vIEZvbGxvd3MgYHBsYXllcmAgZnJvbSBub3cgb24gKCIiID0gdGhlIG9uZSBwbGF5aW5nKS4KcHViIGZuIHNldF9wbGF5ZXIocGxheWVyOiAmc3RyKSB7CiAgICBsZXQgY2hhbmdlZCA9IFBMQVlFUi5sb2NrKCkuaXNfb2tfYW5kKHxtdXQgcHwgewogICAgICAgIGxldCBjaGFuZ2VkID0gKnAgIT0gcGxheWVyOwogICAgICAgICpwID0gcGxheWVyLnRvX3N0cmluZygpOwogICAgICAgIGNoYW5nZWQKICAgIH0pOwogICAgbGV0IGxpdmUgPSBMSVZFLmxvY2soKS5vaygpLmFuZF90aGVuKHxsfCBsLmNsb25lKCkpOwogICAgaWYgbGV0ICh0cnVlLCBTb21lKHdlYWspKSA9IChjaGFuZ2VkLCBsaXZlKSB7CiAgICAgICAgbGV0IHNwYXduZWQgPSBzdGQ6OnRocmVhZDo6QnVpbGRlcjo6bmV3KCkubmFtZSgibXVzaWMtcGljayIuaW50bygpKS5zcGF3bihtb3ZlIHx8IHsKICAgICAgICAgICAgdW5zYWZlIHsKICAgICAgICAgICAgICAgIGxldCBfID0gQ29Jbml0aWFsaXplRXgoTm9uZSwgQ09JTklUX01VTFRJVEhSRUFERUQpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlZnJlc2goJndlYWspOwogICAgICAgIH0pOwogICAgICAgIGlmIGxldCBFcnIoZSkgPSBzcGF3bmVkIHsKICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgibXVzaWM6IHtlfSIpKTsKICAgICAgICB9CiAgICB9Cn0KCi8vLyBUaGUgcGxheWVycyBzZWVuIHdpdGggbXVzaWMgc2luY2UgUGl4ZWxQZXJjaCBzdGFydGVkLCBvbGRlc3QgZmlyc3QuCnB1YiBmbiBwbGF5ZXJzX3NlZW4oKSAtPiBWZWM8U3RyaW5nPiB7CiAgICBTRUVOLmxvY2soKS5tYXAofHN8IHMuY2xvbmUoKSkudW53cmFwX29yX2RlZmF1bHQoKQp9CgovLy8gTGFyZ2VzdCB0aHVtYm5haWwgd2UgcmVhZCAoYnl0ZXMpOyBhcnQgaXMgc21hbGwsIHRoaXMgZ3VhcmRzIG9kZCBzb3VyY2VzLgpjb25zdCBNQVhfQVJUX0JZVEVTOiB1MzIgPSA0ICogMTAyNCAqIDEwMjQ7CmNvbnN0IFRJQ0tTX1BFUl9NUzogaTY0ID0gMTBfMDAwOwoKc3RydWN0IFRyYWNrZWQgewogICAgc2Vzc2lvbjogU2Vzc2lvbiwKICAgIGlkOiBTdHJpbmcsCiAgICBwbGF5aW5nOiBib29sLAogICAgbGFzdF9hY3RpdmVfbXM6IHU2NCwKICAgIHRva2VuczogW2k2NDsgM10sCn0KCiNbZGVyaXZlKERlZmF1bHQpXQpzdHJ1Y3QgU3RhdGUgewogICAgbWFuYWdlcjogT3B0aW9uPE1hbmFnZXI+LAogICAgc2Vzc2lvbnM6IFZlYzxUcmFja2VkPiwKICAgIC8vLyBUaGUgdHJhY2sgdGhlIHBpY3R1cmUgaXMgZm9yLgogICAgYXJ0X2tleTogT3B0aW9uPChTdHJpbmcsIFN0cmluZyk+LAogICAgYXJ0OiBPcHRpb248QXJjPFZlYzx1OD4+PiwKICAgIC8vLyBUaGUgbGFzdCB0cmFjaydzIHBpY3R1cmU6IGEgYnJvd3NlciBnaXZlcyBpdCBhIGxpdHRsZSBsb25nZXIuCiAgICBhcnRfYmVmb3JlOiBPcHRpb248QXJjPFZlYzx1OD4+PiwKICAgIC8vLyBMYXRlLWFydCBsb29rdXBzIG1hZGUgZm9yIHRoaXMgdHJhY2ssIGFuZCB3aGV0aGVyIG9uZSBpcyBvbiBpdHMgd2F5LgogICAgYXJ0X3RyaWVzOiB1OCwKICAgIGFydF9wZW5kaW5nOiBib29sLAogICAgbGFzdF9zZW50OiBPcHRpb248T3B0aW9uPE1lZGlhU25hcHNob3Q+PiwKfQoKLy8vIFdhaXQgYmV0d2VlbiBsb29rcyBmb3IgYXJ0IHRoYXQgYXJyaXZlcyBhZnRlciB0aGUgdGl0bGUuCmNvbnN0IEFSVF9SRVRSWV9NUzogdTY0ID0gNzAwOwoKLy8vIFRoZSBzZXNzaW9uIGJ1dHRvbnMgYWN0IG9uLCBrZXB0IGFwYXJ0IHNvIHRoZSBVSSBuZXZlciB3YWl0cyBvbiBgU3RhdGVgLgojW2Rlcml2ZShEZWZhdWx0KV0Kc3RydWN0IFNob3duIHsKICAgIHNlc3Npb246IE9wdGlvbjxTZXNzaW9uPiwKICAgIHN0YXJ0X3RpY2tzOiBpNjQsCiAgICBkdXJhdGlvbl9tczogdTY0LAp9CgpzdHJ1Y3QgU2hhcmVkIHsKICAgIHR4OiBFdmVudFNlbmRlciwKICAgIHN0YXRlOiBNdXRleDxTdGF0ZT4sCiAgICBzaG93bjogTXV0ZXg8U2hvd24+LAp9CgpwdWIgc3RydWN0IE11c2ljU2VydmljZSB7CiAgICBzaGFyZWQ6IEFyYzxTaGFyZWQ+LAp9CgpmbiBub3dfbXMoKSAtPiB1NjQgewogICAgdW5zYWZlIHsgR2V0VGlja0NvdW50NjQoKSB9Cn0KCi8vLyBDb252ZXJ0cyBhIFdpblJUIERhdGVUaW1lICgxMDAgbnMgc2luY2UgMTYwMSwgc2FtZSBhcyBGSUxFVElNRSkgdG8gdGljayBtcy4KZm4gZGF0ZXRpbWVfdG9fdGlja19tcyh1bml2ZXJzYWw6IGk2NCkgLT4gdTY0IHsKICAgIGxldCBmdCA9IHVuc2FmZSB7IEdldFN5c3RlbVRpbWVBc0ZpbGVUaW1lKCkgfTsKICAgIGxldCBub3dfZnQgPSAoKGZ0LmR3SGlnaERhdGVUaW1lIGFzIGk2NCkgPDwgMzIpIHwgZnQuZHdMb3dEYXRlVGltZSBhcyBpNjQ7CiAgICBsZXQgbm93ID0gbm93X21zKCk7CiAgICBpZiB1bml2ZXJzYWwgPD0gMCB8fCB1bml2ZXJzYWwgPiBub3dfZnQgewogICAgICAgIHJldHVybiBub3c7CiAgICB9CiAgICBub3cuc2F0dXJhdGluZ19zdWIoKChub3dfZnQgLSB1bml2ZXJzYWwpIC8gVElDS1NfUEVSX01TKSBhcyB1NjQpCn0KCmltcGwgTXVzaWNTZXJ2aWNlIHsKICAgIHB1YiBmbiBzdGFydCh0eDogRXZlbnRTZW5kZXIpIC0+IFNlbGYgewogICAgICAgIGxldCBzaGFyZWQgPSBBcmM6Om5ldyhTaGFyZWQgeyB0eCwgc3RhdGU6IE11dGV4OjpuZXcoU3RhdGU6OmRlZmF1bHQoKSksIHNob3duOiBNdXRleDo6bmV3KFNob3duOjpkZWZhdWx0KCkpIH0pOwogICAgICAgIGxldCB3ZWFrID0gQXJjOjpkb3duZ3JhZGUoJnNoYXJlZCk7CiAgICAgICAgaWYgbGV0IE9rKG11dCBsaXZlKSA9IExJVkUubG9jaygpIHsKICAgICAgICAgICAgKmxpdmUgPSBTb21lKHdlYWsuY2xvbmUoKSk7CiAgICAgICAgfQogICAgICAgIGxldCBzcGF3bmVkID0gc3RkOjp0aHJlYWQ6OkJ1aWxkZXI6Om5ldygpLm5hbWUoIm11c2ljIi5pbnRvKCkpLnNwYXduKG1vdmUgfHwgewogICAgICAgICAgICB1bnNhZmUgewogICAgICAgICAgICAgICAgbGV0IF8gPSBDb0luaXRpYWxpemVFeChOb25lLCBDT0lOSVRfTVVMVElUSFJFQURFRCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgbGV0IEVycihlKSA9IGluaXQoJndlYWspIHsKICAgICAgICAgICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoIm1lZGlhIHNlc3Npb25zIHVuYXZhaWxhYmxlOiB7ZX0iKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9KTsKICAgICAgICBpZiBsZXQgRXJyKGUpID0gc3Bhd25lZCB7CiAgICAgICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoIm11c2ljIHRocmVhZCBmYWlsZWQ6IHtlfSIpKTsKICAgICAgICB9CiAgICAgICAgTXVzaWNTZXJ2aWNlIHsgc2hhcmVkIH0KICAgIH0KCiAgICAvLy8gU2VuZHMgYSBidXR0b24gcHJlc3MgdG8gdGhlIHNob3duIHNlc3Npb24uIE5ldmVyIGJsb2NrcyB0aGUgY2FsbGVyLgogICAgcHViIGZuIGFjdCgmc2VsZiwgYTogTXVzaWNBY3Rpb24pIHsKICAgICAgICBsZXQgT2soc2hvd24pID0gc2VsZi5zaGFyZWQuc2hvd24ubG9jaygpIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBsZXQgU29tZShzKSA9ICZzaG93bi5zZXNzaW9uIGVsc2UgeyByZXR1cm4gfTsKICAgICAgICBsZXQgciA9IG1hdGNoIGEgewogICAgICAgICAgICBNdXNpY0FjdGlvbjo6UGxheVBhdXNlID0+IHMuVHJ5VG9nZ2xlUGxheVBhdXNlQXN5bmMoKS5tYXAoZHJvcCksCiAgICAgICAgICAgIE11c2ljQWN0aW9uOjpOZXh0ID0+IHMuVHJ5U2tpcE5leHRBc3luYygpLm1hcChkcm9wKSwKICAgICAgICAgICAgTXVzaWNBY3Rpb246OlByZXYgPT4gcy5UcnlTa2lwUHJldmlvdXNBc3luYygpLm1hcChkcm9wKSwKICAgICAgICAgICAgTXVzaWNBY3Rpb246OlNlZWsoZikgPT4gewogICAgICAgICAgICAgICAgbGV0IG1zID0gKGYuY2xhbXAoMC4wLCAxLjApIGFzIGY2NCAqIHNob3duLmR1cmF0aW9uX21zIGFzIGY2NCkgYXMgaTY0OwogICAgICAgICAgICAgICAgcy5UcnlDaGFuZ2VQbGF5YmFja1Bvc2l0aW9uQXN5bmMoc2hvd24uc3RhcnRfdGlja3MgKyBtcyAqIFRJQ0tTX1BFUl9NUykubWFwKGRyb3ApCiAgICAgICAgICAgIH0KICAgICAgICB9OwogICAgICAgIGlmIGxldCBFcnIoZSkgPSByIHsKICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgibWVkaWEgYWN0aW9uIGZhaWxlZDoge2V9IikpOwogICAgICAgIH0KICAgIH0KfQoKaW1wbCBEcm9wIGZvciBNdXNpY1NlcnZpY2UgewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICBpZiBsZXQgT2sobXV0IHN0KSA9IHNlbGYuc2hhcmVkLnN0YXRlLmxvY2soKSB7CiAgICAgICAgICAgIGZvciB0IGluIHN0LnNlc3Npb25zLmRyYWluKC4uKSB7CiAgICAgICAgICAgICAgICB1bnN1YnNjcmliZSgmdCk7CiAgICAgICAgICAgIH0KICAgICAgICAgICAgaWYgbGV0IFNvbWUobSkgPSBzdC5tYW5hZ2VyLnRha2UoKSB7CiAgICAgICAgICAgICAgICBkcm9wKG0pOwogICAgICAgICAgICB9CiAgICAgICAgfQogICAgfQp9CgpmbiBpbml0KHdlYWs6ICZXZWFrPFNoYXJlZD4pIC0+IFJlc3VsdDwoKT4gewogICAgbGV0IG1hbmFnZXIgPSBNYW5hZ2VyOjpSZXF1ZXN0QXN5bmMoKT8uam9pbigpPzsKICAgIGxldCB3ID0gd2Vhay5jbG9uZSgpOwogICAgbWFuYWdlci5TZXNzaW9uc0NoYW5nZWQoJlR5cGVkRXZlbnRIYW5kbGVyOjpuZXcobW92ZSB8XywgX3wgewogICAgICAgIHJlZnJlc2goJncpOwogICAgICAgIE9rKCgpKQogICAgfSkpPzsKICAgIGxldCB3ID0gd2Vhay5jbG9uZSgpOwogICAgbWFuYWdlci5DdXJyZW50U2Vzc2lvbkNoYW5nZWQoJlR5cGVkRXZlbnRIYW5kbGVyOjpuZXcobW92ZSB8XywgX3wgewogICAgICAgIHJlZnJlc2goJncpOwogICAgICAgIE9rKCgpKQogICAgfSkpPzsKICAgIGlmIGxldCBTb21lKHNoYXJlZCkgPSB3ZWFrLnVwZ3JhZGUoKSB7CiAgICAgICAgaWYgbGV0IE9rKG11dCBzdCkgPSBzaGFyZWQuc3RhdGUubG9jaygpIHsKICAgICAgICAgICAgc3QubWFuYWdlciA9IFNvbWUobWFuYWdlcik7CiAgICAgICAgfQogICAgfQogICAgcmVmcmVzaCh3ZWFrKTsKICAgIE9rKCgpKQp9CgpmbiBzdWJzY3JpYmUoc2Vzc2lvbjogJlNlc3Npb24sIHdlYWs6ICZXZWFrPFNoYXJlZD4pIC0+IFtpNjQ7IDNdIHsKICAgIGxldCBtayA9IHx8IHsKICAgICAgICBsZXQgdyA9IHdlYWsuY2xvbmUoKTsKICAgICAgICBtb3ZlIHx8IHJlZnJlc2goJncpCiAgICB9OwogICAgbGV0IGEgPSBtaygpOwogICAgbGV0IGIgPSBtaygpOwogICAgbGV0IGMgPSBtaygpOwogICAgWwogICAgICAgIHNlc3Npb24uTWVkaWFQcm9wZXJ0aWVzQ2hhbmdlZCgmVHlwZWRFdmVudEhhbmRsZXI6Om5ldyhtb3ZlIHxfLCBffCB7CiAgICAgICAgICAgIGEoKTsKICAgICAgICAgICAgT2soKCkpCiAgICAgICAgfSkpLAogICAgICAgIHNlc3Npb24uUGxheWJhY2tJbmZvQ2hhbmdlZCgmVHlwZWRFdmVudEhhbmRsZXI6Om5ldyhtb3ZlIHxfLCBffCB7CiAgICAgICAgICAgIGIoKTsKICAgICAgICAgICAgT2soKCkpCiAgICAgICAgfSkpLAogICAgICAgIHNlc3Npb24uVGltZWxpbmVQcm9wZXJ0aWVzQ2hhbmdlZCgmVHlwZWRFdmVudEhhbmRsZXI6Om5ldyhtb3ZlIHxfLCBffCB7CiAgICAgICAgICAgIGMoKTsKICAgICAgICAgICAgT2soKCkpCiAgICAgICAgfSkpLAogICAgXQogICAgLm1hcCh8cnwgci51bndyYXBfb3IoMCkpCn0KCmZuIHVuc3Vic2NyaWJlKHQ6ICZUcmFja2VkKSB7CiAgICBsZXQgW2EsIGIsIGNdID0gdC50b2tlbnM7CiAgICBsZXQgXyA9IHQuc2Vzc2lvbi5SZW1vdmVNZWRpYVByb3BlcnRpZXNDaGFuZ2VkKGEpOwogICAgbGV0IF8gPSB0LnNlc3Npb24uUmVtb3ZlUGxheWJhY2tJbmZvQ2hhbmdlZChiKTsKICAgIGxldCBfID0gdC5zZXNzaW9uLlJlbW92ZVRpbWVsaW5lUHJvcGVydGllc0NoYW5nZWQoYyk7Cn0KCmZuIGlzX3BsYXlpbmcoczogJlNlc3Npb24pIC0+IGJvb2wgewogICAgcy5HZXRQbGF5YmFja0luZm8oKS5hbmRfdGhlbih8cHwgcC5QbGF5YmFja1N0YXR1cygpKS5tYXAofHN0fCBzdCA9PSBTdGF0dXM6OlBsYXlpbmcpLnVud3JhcF9vcihmYWxzZSkKfQoKLy8vIFJlLXJlYWRzIGFsbCBzZXNzaW9ucywgcGlja3Mgb25lLCBhbmQgc2VuZHMgYSBzbmFwc2hvdCBpZiBhbnl0aGluZyBjaGFuZ2VkLgpmbiByZWZyZXNoKHdlYWs6ICZXZWFrPFNoYXJlZD4pIHsKICAgIGxldCBTb21lKHNoYXJlZCkgPSB3ZWFrLnVwZ3JhZGUoKSBlbHNlIHsgcmV0dXJuIH07CiAgICBsZXQgT2sobXV0IHN0KSA9IHNoYXJlZC5zdGF0ZS5sb2NrKCkgZWxzZSB7IHJldHVybiB9OwogICAgbGV0IFNvbWUobWFuYWdlcikgPSBzdC5tYW5hZ2VyLmNsb25lKCkgZWxzZSB7IHJldHVybiB9OwogICAgbGV0IG5vdyA9IG5vd19tcygpOwoKICAgIC8vIFN5bmMgdGhlIHRyYWNrZWQgbGlzdCB3aXRoIHRoZSBtYW5hZ2VyJ3Mgc2Vzc2lvbnMuCiAgICBsZXQgbGlzdDogVmVjPFNlc3Npb24+ID0gbWFuYWdlci5HZXRTZXNzaW9ucygpLm1hcCh8dnwgdi5pbnRvX2l0ZXIoKS5jb2xsZWN0KCkpLnVud3JhcF9vcl9kZWZhdWx0KCk7CiAgICBsZXQgbXV0IGtlcHQgPSBWZWM6OndpdGhfY2FwYWNpdHkobGlzdC5sZW4oKSk7CiAgICBsZXQgbXV0IG9sZCA9IHN0ZDo6bWVtOjp0YWtlKCZtdXQgc3Quc2Vzc2lvbnMpOwogICAgZm9yIHMgaW4gbGlzdCB7CiAgICAgICAgbGV0IHQgPSBtYXRjaCBvbGQuaXRlcigpLnBvc2l0aW9uKHx0fCB0LnNlc3Npb24gPT0gcykgewogICAgICAgICAgICBTb21lKGkpID0+IG9sZC5zd2FwX3JlbW92ZShpKSwKICAgICAgICAgICAgTm9uZSA9PiBUcmFja2VkIHsKICAgICAgICAgICAgICAgIGlkOiBzLlNvdXJjZUFwcFVzZXJNb2RlbElkKCkubWFwKHxofCBoLnRvX3N0cmluZ19sb3NzeSgpKS51bndyYXBfb3JfZGVmYXVsdCgpLAogICAgICAgICAgICAgICAgdG9rZW5zOiBzdWJzY3JpYmUoJnMsIHdlYWspLAogICAgICAgICAgICAgICAgc2Vzc2lvbjogcywKICAgICAgICAgICAgICAgIHBsYXlpbmc6IGZhbHNlLAogICAgICAgICAgICAgICAgbGFzdF9hY3RpdmVfbXM6IG5vdywKICAgICAgICAgICAgfSwKICAgICAgICB9OwogICAgICAgIGtlcHQucHVzaCh0KTsKICAgIH0KICAgIGZvciBnb25lIGluICZvbGQgewogICAgICAgIHVuc3Vic2NyaWJlKGdvbmUpOwogICAgfQogICAgZm9yIHQgaW4gJm11dCBrZXB0IHsKICAgICAgICBsZXQgcGxheWluZyA9IGlzX3BsYXlpbmcoJnQuc2Vzc2lvbik7CiAgICAgICAgaWYgcGxheWluZyAmJiAhdC5wbGF5aW5nIHsKICAgICAgICAgICAgdC5sYXN0X2FjdGl2ZV9tcyA9IG5vdzsKICAgICAgICB9CiAgICAgICAgdC5wbGF5aW5nID0gcGxheWluZzsKICAgIH0KICAgIHN0LnNlc3Npb25zID0ga2VwdDsKICAgIGlmIGxldCBPayhtdXQgc2VlbikgPSBTRUVOLmxvY2soKSB7CiAgICAgICAgZm9yIHQgaW4gJnN0LnNlc3Npb25zIHsKICAgICAgICAgICAgaWYgIXQuaWQuaXNfZW1wdHkoKSAmJiAhc2Vlbi5pdGVyKCkuYW55KHxzfCBzLmVxX2lnbm9yZV9hc2NpaV9jYXNlKCZ0LmlkKSkgewogICAgICAgICAgICAgICAgc2Vlbi5wdXNoKHQuaWQuY2xvbmUoKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9CgogICAgbGV0IGN1cnJlbnQgPSBtYW5hZ2VyLkdldEN1cnJlbnRTZXNzaW9uKCkub2soKS5hbmRfdGhlbih8c3wgc3Quc2Vzc2lvbnMuaXRlcigpLnBvc2l0aW9uKHx0fCB0LnNlc3Npb24gPT0gcykpOwogICAgbGV0IGN1cnJlbnRfaWQgPSBjdXJyZW50Lm1hcCh8aXwgc3Quc2Vzc2lvbnNbaV0uaWQuY2xvbmUoKSk7CiAgICBsZXQgc3RhdGVzOiBWZWM8U2Vzc2lvblN0YXRlPiA9IHN0CiAgICAgICAgLnNlc3Npb25zCiAgICAgICAgLml0ZXIoKQogICAgICAgIC5tYXAofHR8IFNlc3Npb25TdGF0ZSB7IGlkOiB0LmlkLmNsb25lKCksIHBsYXlpbmc6IHQucGxheWluZywgbGFzdF9hY3RpdmVfbXM6IHQubGFzdF9hY3RpdmVfbXMgfSkKICAgICAgICAuY29sbGVjdCgpOwogICAgLy8gUHJlZmVyIGV4YWN0bHkgV2luZG93cycgY3VycmVudCBzZXNzaW9uIG9iamVjdCB3aGVuIGlkcyByZXBlYXQgKGJyb3dzZXIgdGFicykuCiAgICBsZXQgcGxheWVyID0gUExBWUVSLmxvY2soKS5tYXAofHB8IHAuY2xvbmUoKSkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgIGxldCBwaWNrID0gcHJlZmVyKCZzdGF0ZXMsICZwbGF5ZXIpLm9yX2Vsc2UofHwgewogICAgICAgIHBpY2tfc2Vzc2lvbigmc3RhdGVzLCBjdXJyZW50X2lkLmFzX2RlcmVmKCkpLm1hcCh8aXwgaWYgIXN0YXRlc1tpXS5wbGF5aW5nICYmIGN1cnJlbnQuaXNfc29tZSgpIHsgY3VycmVudC51bndyYXBfb3IoaSkgfSBlbHNlIHsgaSB9KQogICAgfSk7CgogICAgbGV0IHNuYXAgPSBwaWNrLmFuZF90aGVuKHxpfCBzbmFwc2hvdCgmbXV0IHN0LCBpKSk7CiAgICBpZiBsZXQgT2sobXV0IHNob3duKSA9IHNoYXJlZC5zaG93bi5sb2NrKCkgewogICAgICAgICpzaG93biA9IG1hdGNoICgmc25hcCwgcGljaykgewogICAgICAgICAgICAoU29tZShzKSwgU29tZShpKSkgPT4gU2hvd24gewogICAgICAgICAgICAgICAgc2Vzc2lvbjogU29tZShzdC5zZXNzaW9uc1tpXS5zZXNzaW9uLmNsb25lKCkpLAogICAgICAgICAgICAgICAgc3RhcnRfdGlja3M6IHN0LnNlc3Npb25zW2ldCiAgICAgICAgICAgICAgICAgICAgLnNlc3Npb24KICAgICAgICAgICAgICAgICAgICAuR2V0VGltZWxpbmVQcm9wZXJ0aWVzKCkKICAgICAgICAgICAgICAgICAgICAuYW5kX3RoZW4ofHR8IHQuU3RhcnRUaW1lKCkpCiAgICAgICAgICAgICAgICAgICAgLm1hcCh8dHwgdC5kdXJhdGlvbikKICAgICAgICAgICAgICAgICAgICAudW53cmFwX29yKDApLAogICAgICAgICAgICAgICAgZHVyYXRpb25fbXM6IHMuZHVyYXRpb25fbXMsCiAgICAgICAgICAgIH0sCiAgICAgICAgICAgIF8gPT4gU2hvd246OmRlZmF1bHQoKSwKICAgICAgICB9OwogICAgfQogICAgbGV0IHJldHJ5ID0gc25hcC5pc19zb21lKCkgJiYgd2FudHNfYXJ0X3JldHJ5KCZtdXQgc3QpOwogICAgbGV0IGNoYW5nZWQgPSBzdC5sYXN0X3NlbnQuYXNfcmVmKCkgIT0gU29tZSgmc25hcCk7CiAgICBpZiBjaGFuZ2VkIHsKICAgICAgICBzdC5sYXN0X3NlbnQgPSBTb21lKHNuYXAuY2xvbmUoKSk7CiAgICB9CiAgICBkcm9wKHN0KTsKICAgIGlmIGNoYW5nZWQgewogICAgICAgIHNoYXJlZC50eC5zZW5kKEFwcEV2ZW50OjpNZWRpYShzbmFwKSk7CiAgICB9CiAgICBpZiByZXRyeSB7CiAgICAgICAgbGV0IHcgPSB3ZWFrLmNsb25lKCk7CiAgICAgICAgbGV0IHNwYXduZWQgPSBzdGQ6OnRocmVhZDo6QnVpbGRlcjo6bmV3KCkubmFtZSgibXVzaWMtYXJ0Ii5pbnRvKCkpLnNwYXduKG1vdmUgfHwgewogICAgICAgICAgICBzdGQ6OnRocmVhZDo6c2xlZXAoc3RkOjp0aW1lOjpEdXJhdGlvbjo6ZnJvbV9taWxsaXMoQVJUX1JFVFJZX01TKSk7CiAgICAgICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgICAgICBsZXQgXyA9IENvSW5pdGlhbGl6ZUV4KE5vbmUsIENPSU5JVF9NVUxUSVRIUkVBREVEKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBsZXQgU29tZShzaGFyZWQpID0gdy51cGdyYWRlKCkKICAgICAgICAgICAgICAgICYmIGxldCBPayhtdXQgc3QpID0gc2hhcmVkLnN0YXRlLmxvY2soKQogICAgICAgICAgICB7CiAgICAgICAgICAgICAgICBzdC5hcnRfcGVuZGluZyA9IGZhbHNlOwogICAgICAgICAgICB9CiAgICAgICAgICAgIHJlZnJlc2goJncpOwogICAgICAgIH0pOwogICAgICAgIGlmIGxldCBFcnIoZSkgPSBzcGF3bmVkIHsKICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgiYXJ0IHJldHJ5IHRocmVhZCBmYWlsZWQ6IHtlfSIpKTsKICAgICAgICAgICAgaWYgbGV0IE9rKG11dCBzdCkgPSBzaGFyZWQuc3RhdGUubG9jaygpIHsKICAgICAgICAgICAgICAgIHN0LmFydF9wZW5kaW5nID0gZmFsc2U7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9Cn0KCi8vLyBDb3VudHMgYSBsYXRlLWFydCBsb29rdXAgZm9yIHRoZSBzaG93biB0cmFjaywgb25lIGF0IGEgdGltZS4KZm4gd2FudHNfYXJ0X3JldHJ5KHN0OiAmbXV0IFN0YXRlKSAtPiBib29sIHsKICAgIGxldCBkdWUgPSAhc3QuYXJ0X3BlbmRpbmcgJiYgYXJ0X3JldHJ5X2R1ZShzdC5hcnRfdHJpZXMpOwogICAgaWYgZHVlIHsKICAgICAgICBzdC5hcnRfdHJpZXMgKz0gMTsKICAgICAgICBzdC5hcnRfcGVuZGluZyA9IHRydWU7CiAgICB9CiAgICBkdWUKfQoKLy8vIEFwcGxlIE11c2ljIGZvciBXaW5kb3dzIHB1dHMgIkFydGlzdCDigJQgQWxidW0iIGluIHRoZSBhcnRpc3QgYW5kIGxlYXZlcwovLy8gdGhlIGFsYnVtIGVtcHR5LCB3aGljaCBoaWRlcyB0aGUgc29uZyBmcm9tIHRoZSBseXJpY3Mgc2VhcmNoLiBPbmx5IHNwYWNlZAovLy8gZW0gb3IgZW4gZGFzaGVzIHNwbGl0IGl0LCBzbyBhIG5hbWUgbGlrZSAiQUMtREMiIHN0YXlzIHdob2xlLgpjb25zdCBBUFBMRV9NVVNJQ19JRDogJnN0ciA9ICJhcHBsZW11c2ljIjsKY29uc3QgQVBQTEVfU0VQQVJBVE9SUzogWyZzdHI7IDJdID0gWyIgXHV7MjAxNH0gIiwgIiBcdXsyMDEzfSAiXTsKCi8vLyBUaGUgYXJ0aXN0IGFuZCBhbGJ1bSwgdG9sZCBhcGFydCB3aGVuIHRoZSBhcHAgcmFuIHRoZW0gdG9nZXRoZXIuCmZuIGFydGlzdF9hbmRfYWxidW0oYXBwX2lkOiAmc3RyLCBhcnRpc3Q6ICZzdHIsIGFsYnVtOiAmc3RyKSAtPiAoU3RyaW5nLCBTdHJpbmcpIHsKICAgIGxldCB3aG9sZSA9IChhcnRpc3QudG9fc3RyaW5nKCksIGFsYnVtLnRvX3N0cmluZygpKTsKICAgIGlmICFhbGJ1bS5pc19lbXB0eSgpIHx8ICFhcHBfaWQudG9fYXNjaWlfbG93ZXJjYXNlKCkuY29udGFpbnMoQVBQTEVfTVVTSUNfSUQpIHsKICAgICAgICByZXR1cm4gd2hvbGU7CiAgICB9CiAgICBBUFBMRV9TRVBBUkFUT1JTCiAgICAgICAgLml0ZXIoKQogICAgICAgIC5maW5kX21hcCh8c2VwfCBhcnRpc3Quc3BsaXRfb25jZShzZXApKQogICAgICAgIC5tYXAofChhLCBiKXwgKGEudHJpbSgpLnRvX3N0cmluZygpLCBiLnRyaW0oKS50b19zdHJpbmcoKSkpCiAgICAgICAgLmZpbHRlcih8KGEsIF8pfCAhYS5pc19lbXB0eSgpKQogICAgICAgIC51bndyYXBfb3Iod2hvbGUpCn0KCmZuIHNuYXBzaG90KHN0OiAmbXV0IFN0YXRlLCBpOiB1c2l6ZSkgLT4gT3B0aW9uPE1lZGlhU25hcHNob3Q+IHsKICAgIGxldCB0ID0gJnN0LnNlc3Npb25zW2ldOwogICAgbGV0IHByb3BzID0gdC5zZXNzaW9uLlRyeUdldE1lZGlhUHJvcGVydGllc0FzeW5jKCkub2soKT8uam9pbigpLm9rKCk/OwogICAgbGV0IHRpdGxlID0gcHJvcHMuVGl0bGUoKS5tYXAofGh8IGgudG9fc3RyaW5nX2xvc3N5KCkpLnVud3JhcF9vcl9kZWZhdWx0KCk7CiAgICBsZXQgYXJ0aXN0ID0gcHJvcHMuQXJ0aXN0KCkubWFwKHxofCBoLnRvX3N0cmluZ19sb3NzeSgpKS51bndyYXBfb3JfZGVmYXVsdCgpOwogICAgbGV0IGFsYnVtID0gcHJvcHMuQWxidW1UaXRsZSgpLm1hcCh8aHwgaC50b19zdHJpbmdfbG9zc3koKSkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgIGxldCAoYXJ0aXN0LCBhbGJ1bSkgPSBhcnRpc3RfYW5kX2FsYnVtKCZ0LmlkLCAmYXJ0aXN0LCAmYWxidW0pOwogICAgbGV0IGluZm8gPSB0LnNlc3Npb24uR2V0UGxheWJhY2tJbmZvKCkub2soKTsKICAgIGxldCByYXRlID0gaW5mby5hc19yZWYoKS5hbmRfdGhlbih8cHwgcC5QbGF5YmFja1JhdGUoKS5vaygpKS5hbmRfdGhlbih8cnwgci5WYWx1ZSgpLm9rKCkpLnVud3JhcF9vcigxLjApOwogICAgbGV0IChwb3NpdGlvbl9tcywgZHVyYXRpb25fbXMsIHVwZGF0ZWRfYXRfbXMpID0gbWF0Y2ggdC5zZXNzaW9uLkdldFRpbWVsaW5lUHJvcGVydGllcygpIHsKICAgICAgICBPayh0bCkgPT4gewogICAgICAgICAgICBsZXQgc3RhcnQgPSB0bC5TdGFydFRpbWUoKS5tYXAofGR8IGQuZHVyYXRpb24pLnVud3JhcF9vcigwKTsKICAgICAgICAgICAgbGV0IGVuZCA9IHRsLkVuZFRpbWUoKS5tYXAofGR8IGQuZHVyYXRpb24pLnVud3JhcF9vcigwKTsKICAgICAgICAgICAgbGV0IHBvcyA9IHRsLlBvc2l0aW9uKCkubWFwKHxkfCBkLmR1cmF0aW9uKS51bndyYXBfb3IoMCk7CiAgICAgICAgICAgIGxldCB1cGQgPSB0bC5MYXN0VXBkYXRlZFRpbWUoKS5tYXAofGR8IGQudW5pdmVyc2FsX3RpbWUpLnVud3JhcF9vcigwKTsKICAgICAgICAgICAgKAogICAgICAgICAgICAgICAgKChwb3MgLSBzdGFydCkubWF4KDApIC8gVElDS1NfUEVSX01TKSBhcyB1NjQsCiAgICAgICAgICAgICAgICAoKGVuZCAtIHN0YXJ0KS5tYXgoMCkgLyBUSUNLU19QRVJfTVMpIGFzIHU2NCwKICAgICAgICAgICAgICAgIGRhdGV0aW1lX3RvX3RpY2tfbXModXBkKSwKICAgICAgICAgICAgKQogICAgICAgIH0KICAgICAgICBFcnIoXykgPT4gKDAsIDAsIG5vd19tcygpKSwKICAgIH07CiAgICBsZXQgcGxheWluZyA9IHQucGxheWluZzsKICAgIGxldCBhcHBfaWQgPSB0LmlkLmNsb25lKCk7CgogICAgbGV0IGtleSA9ICh0aXRsZS5jbG9uZSgpLCBhcnRpc3QuY2xvbmUoKSk7CiAgICBpZiBzdC5hcnRfa2V5LmFzX3JlZigpICE9IFNvbWUoJmtleSkgewogICAgICAgIHN0LmFydF9iZWZvcmUgPSBzdC5hcnQudGFrZSgpLm9yKHN0LmFydF9iZWZvcmUudGFrZSgpKTsKICAgICAgICBzdC5hcnRfa2V5ID0gU29tZShrZXkpOwogICAgICAgIHN0LmFydF90cmllcyA9IDA7CiAgICB9CiAgICAvLyBBcHBzIG9mdGVuIHNlbmQgdGhlIHRpdGxlIGZpcnN0IGFuZCB0aGUgdGh1bWJuYWlsIGEgbW9tZW50IGxhdGVyLCBzbwogICAgLy8gaXQgaXMgcmVhZCBhZ2FpbiB1bnRpbCB0aGUgbGFzdCBsYXRlIGxvb2suCiAgICBpZiBzdC5hcnRfdHJpZXMgPD0gQVJUX1JFVFJJRVMgewogICAgICAgIGxldCBzZXR0bGVkID0gc3QuYXJ0X3RyaWVzID09IEFSVF9SRVRSSUVTICYmICFzdC5hcnRfcGVuZGluZzsKICAgICAgICBsZXQgcmVhZCA9IHJlYWRfdGh1bWJuYWlsKCZwcm9wcykubWFwKEFyYzo6bmV3KTsKICAgICAgICBzdC5hcnQgPSBjaG9vc2VfYXJ0KHJlYWQsIHN0LmFydC50YWtlKCksIHN0LmFydF9iZWZvcmUuYXNfcmVmKCksIHNldHRsZWQpOwogICAgICAgIGlmIHNldHRsZWQgewogICAgICAgICAgICBzdC5hcnRfdHJpZXMgKz0gMTsKICAgICAgICB9CiAgICB9CiAgICBTb21lKE1lZGlhU25hcHNob3QgewogICAgICAgIGFwcF9pZCwKICAgICAgICB0aXRsZSwKICAgICAgICBhcnRpc3QsCiAgICAgICAgYWxidW0sCiAgICAgICAgcGxheWluZywKICAgICAgICBwb3NpdGlvbl9tcywKICAgICAgICBkdXJhdGlvbl9tcywKICAgICAgICB1cGRhdGVkX2F0X21zLAogICAgICAgIHJhdGUsCiAgICAgICAgYXJ0OiBzdC5hcnQuY2xvbmUoKSwKICAgIH0pCn0KCmZuIHJlYWRfdGh1bWJuYWlsKHByb3BzOiAmd2luZG93czo6TWVkaWE6OkNvbnRyb2w6Okdsb2JhbFN5c3RlbU1lZGlhVHJhbnNwb3J0Q29udHJvbHNTZXNzaW9uTWVkaWFQcm9wZXJ0aWVzKSAtPiBPcHRpb248VmVjPHU4Pj4gewogICAgbGV0IHN0cmVhbSA9IHByb3BzLlRodW1ibmFpbCgpLm9rKCk/Lk9wZW5SZWFkQXN5bmMoKS5vaygpPy5qb2luKCkub2soKT87CiAgICBsZXQgc2l6ZSA9IHN0cmVhbS5TaXplKCkub2soKT87CiAgICBpZiBzaXplID09IDAgfHwgc2l6ZSA+IE1BWF9BUlRfQllURVMgYXMgdTY0IHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIGxldCByZWFkZXIgPSBEYXRhUmVhZGVyOjpDcmVhdGVEYXRhUmVhZGVyKCZzdHJlYW0uR2V0SW5wdXRTdHJlYW1BdCgwKS5vaygpPykub2soKT87CiAgICBsZXQgbiA9IHJlYWRlci5Mb2FkQXN5bmMoc2l6ZSBhcyB1MzIpLm9rKCk/LmpvaW4oKS5vaygpPzsKICAgIGxldCBtdXQgYnVmID0gdmVjIVswdTg7IG4gYXMgdXNpemVdOwogICAgcmVhZGVyLlJlYWRCeXRlcygmbXV0IGJ1Zikub2soKT87CiAgICBTb21lKGJ1ZikKfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgY29uc3QgQVBQTEU6ICZzdHIgPSAiQXBwbGVJbmMuQXBwbGVNdXNpY1dpbl9uenlqNWN4NDB0dHFhIUFwcCI7CgogICAgI1t0ZXN0XQogICAgZm4gYXBwbGVfbXVzaWNfYXJ0aXN0X2FuZF9hbGJ1bV9hcmVfdG9sZF9hcGFydCgpIHsKICAgICAgICAvLyBBcHBsZSBNdXNpYyBmb3IgV2luZG93cyBzZW5kcyAiQXJ0aXN0IOKAlCBBbGJ1bSIgYXMgdGhlIGFydGlzdCBhbmQKICAgICAgICAvLyBsZWF2ZXMgdGhlIGFsYnVtIGVtcHR5LgogICAgICAgIGxldCBnb3QgPSBhcnRpc3RfYW5kX2FsYnVtKEFQUExFLCAiUXVlZW4gXHV7MjAxNH0gQSBOaWdodCBhdCB0aGUgT3BlcmEiLCAiIik7CiAgICAgICAgYXNzZXJ0X2VxIShnb3QsICgiUXVlZW4iLnRvX3N0cmluZygpLCAiQSBOaWdodCBhdCB0aGUgT3BlcmEiLnRvX3N0cmluZygpKSk7CiAgICAgICAgbGV0IGdvdCA9IGFydGlzdF9hbmRfYWxidW0oQVBQTEUsICJRdWVlbiBcdXsyMDEzfSBKYXp6IiwgIiIpOwogICAgICAgIGFzc2VydF9lcSEoZ290LCAoIlF1ZWVuIi50b19zdHJpbmcoKSwgIkphenoiLnRvX3N0cmluZygpKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gb3RoZXJfYXJ0aXN0c19hbmRfYXBwc19hcmVfbGVmdF9hc190aGV5X2FyZSgpIHsKICAgICAgICBsZXQga2VlcCA9IHxpZDogJnN0ciwgYTogJnN0ciwgYjogJnN0cnwgYXJ0aXN0X2FuZF9hbGJ1bShpZCwgYSwgYikgPT0gKGEudG9fc3RyaW5nKCksIGIudG9fc3RyaW5nKCkpOwogICAgICAgIGFzc2VydCEoa2VlcChBUFBMRSwgIkFDLURDIiwgIiIpKTsKICAgICAgICBhc3NlcnQhKGtlZXAoQVBQTEUsICJRdWVlbiBcdXsyMDE0fSBMaXZlIiwgIkxpdmUgS2lsbGVycyIpKTsKICAgICAgICBhc3NlcnQhKGtlZXAoIlNwb3RpZnkuZXhlIiwgIlF1ZWVuIFx1ezIwMTR9IEphenoiLCAiIikpOwogICAgfQp9Cg==
+//! Media sessions from Windows' media controls (GSMTC): every app that shows
+//! up in the Windows volume flyout — browser tabs, Spotify, media players.
+//!
+//! All WinRT work happens on threadpool/MTA threads; the UI thread only gets
+//! `AppEvent::Media` snapshots and calls `act` for buttons (non-blocking).
+
+use std::sync::{Arc, Mutex, Weak};
+
+use windows::Foundation::TypedEventHandler;
+use windows::Media::Control::{
+    GlobalSystemMediaTransportControlsSession as Session,
+    GlobalSystemMediaTransportControlsSessionManager as Manager,
+    GlobalSystemMediaTransportControlsSessionPlaybackStatus as Status,
+};
+use windows::Storage::Streams::DataReader;
+use windows::Win32::System::Com::{COINIT_MULTITHREADED, CoInitializeEx};
+use windows::Win32::System::SystemInformation::{GetSystemTimeAsFileTime, GetTickCount64};
+use windows::core::Result;
+
+use super::timeline::{ART_RETRIES, SessionState, art_retry_due, choose_art, pick_session, prefer};
+use super::{MediaSnapshot, MusicAction};
+use crate::events::{AppEvent, EventSender};
+use crate::log;
+
+/// The player the island follows (`music.player`, #27); "" = the usual rule.
+static PLAYER: Mutex<String> = Mutex::new(String::new());
+/// Every player that had a session since PixelPerch started, for Settings.
+static SEEN: Mutex<Vec<String>> = Mutex::new(Vec::new());
+/// The running service, so a new choice shows at once.
+static LIVE: Mutex<Option<Weak<Shared>>> = Mutex::new(None);
+
+/// Follows `player` from now on ("" = the one playing).
+pub fn set_player(player: &str) {
+    let changed = PLAYER.lock().is_ok_and(|mut p| {
+        let changed = *p != player;
+        *p = player.to_string();
+        changed
+    });
+    let live = LIVE.lock().ok().and_then(|l| l.clone());
+    if let (true, Some(weak)) = (changed, live) {
+        let spawned = std::thread::Builder::new().name("music-pick".into()).spawn(move || {
+            unsafe {
+                let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+            }
+            refresh(&weak);
+        });
+        if let Err(e) = spawned {
+            log::debug(&format!("music: {e}"));
+        }
+    }
+}
+
+/// The players seen with music since PixelPerch started, oldest first.
+pub fn players_seen() -> Vec<String> {
+    SEEN.lock().map(|s| s.clone()).unwrap_or_default()
+}
+
+/// Largest thumbnail we read (bytes); art is small, this guards odd sources.
+const MAX_ART_BYTES: u32 = 4 * 1024 * 1024;
+const TICKS_PER_MS: i64 = 10_000;
+
+struct Tracked {
+    session: Session,
+    id: String,
+    playing: bool,
+    last_active_ms: u64,
+    tokens: [i64; 3],
+}
+
+#[derive(Default)]
+struct State {
+    manager: Option<Manager>,
+    sessions: Vec<Tracked>,
+    /// The track the picture is for.
+    art_key: Option<(String, String)>,
+    art: Option<Arc<Vec<u8>>>,
+    /// The last track's picture: a browser gives it a little longer.
+    art_before: Option<Arc<Vec<u8>>>,
+    /// Late-art lookups made for this track, and whether one is on its way.
+    art_tries: u8,
+    art_pending: bool,
+    last_sent: Option<Option<MediaSnapshot>>,
+}
+
+/// Wait between looks for art that arrives after the title.
+const ART_RETRY_MS: u64 = 700;
+
+/// The session buttons act on, kept apart so the UI never waits on `State`.
+#[derive(Default)]
+struct Shown {
+    session: Option<Session>,
+    start_ticks: i64,
+    duration_ms: u64,
+}
+
+struct Shared {
+    tx: EventSender,
+    state: Mutex<State>,
+    shown: Mutex<Shown>,
+}
+
+pub struct MusicService {
+    shared: Arc<Shared>,
+}
+
+fn now_ms() -> u64 {
+    unsafe { GetTickCount64() }
+}
+
+/// Converts a WinRT DateTime (100 ns since 1601, same as FILETIME) to tick ms.
+fn datetime_to_tick_ms(universal: i64) -> u64 {
+    let ft = unsafe { GetSystemTimeAsFileTime() };
+    let now_ft = ((ft.dwHighDateTime as i64) << 32) | ft.dwLowDateTime as i64;
+    let now = now_ms();
+    if universal <= 0 || universal > now_ft {
+        return now;
+    }
+    now.saturating_sub(((now_ft - universal) / TICKS_PER_MS) as u64)
+}
+
+impl MusicService {
+    pub fn start(tx: EventSender) -> Self {
+        let shared = Arc::new(Shared { tx, state: Mutex::new(State::default()), shown: Mutex::new(Shown::default()) });
+        let weak = Arc::downgrade(&shared);
+        if let Ok(mut live) = LIVE.lock() {
+            *live = Some(weak.clone());
+        }
+        let spawned = std::thread::Builder::new().name("music".into()).spawn(move || {
+            unsafe {
+                let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+            }
+            if let Err(e) = init(&weak) {
+                log::debug(&format!("media sessions unavailable: {e}"));
+            }
+        });
+        if let Err(e) = spawned {
+            log::debug(&format!("music thread failed: {e}"));
+        }
+        MusicService { shared }
+    }
+
+    /// Sends a button press to the shown session. Never blocks the caller.
+    pub fn act(&self, a: MusicAction) {
+        let Ok(shown) = self.shared.shown.lock() else { return };
+        let Some(s) = &shown.session else { return };
+        let r = match a {
+            MusicAction::PlayPause => s.TryTogglePlayPauseAsync().map(drop),
+            MusicAction::Next => s.TrySkipNextAsync().map(drop),
+            MusicAction::Prev => s.TrySkipPreviousAsync().map(drop),
+            MusicAction::Seek(f) => {
+                let ms = (f.clamp(0.0, 1.0) as f64 * shown.duration_ms as f64) as i64;
+                s.TryChangePlaybackPositionAsync(shown.start_ticks + ms * TICKS_PER_MS).map(drop)
+            }
+        };
+        if let Err(e) = r {
+            log::debug(&format!("media action failed: {e}"));
+        }
+    }
+}
+
+impl Drop for MusicService {
+    fn drop(&mut self) {
+        if let Ok(mut st) = self.shared.state.lock() {
+            for t in st.sessions.drain(..) {
+                unsubscribe(&t);
+            }
+            if let Some(m) = st.manager.take() {
+                drop(m);
+            }
+        }
+    }
+}
+
+fn init(weak: &Weak<Shared>) -> Result<()> {
+    let manager = Manager::RequestAsync()?.join()?;
+    let w = weak.clone();
+    manager.SessionsChanged(&TypedEventHandler::new(move |_, _| {
+        refresh(&w);
+        Ok(())
+    }))?;
+    let w = weak.clone();
+    manager.CurrentSessionChanged(&TypedEventHandler::new(move |_, _| {
+        refresh(&w);
+        Ok(())
+    }))?;
+    if let Some(shared) = weak.upgrade() {
+        if let Ok(mut st) = shared.state.lock() {
+            st.manager = Some(manager);
+        }
+    }
+    refresh(weak);
+    Ok(())
+}
+
+fn subscribe(session: &Session, weak: &Weak<Shared>) -> [i64; 3] {
+    let mk = || {
+        let w = weak.clone();
+        move || refresh(&w)
+    };
+    let a = mk();
+    let b = mk();
+    let c = mk();
+    [
+        session.MediaPropertiesChanged(&TypedEventHandler::new(move |_, _| {
+            a();
+            Ok(())
+        })),
+        session.PlaybackInfoChanged(&TypedEventHandler::new(move |_, _| {
+            b();
+            Ok(())
+        })),
+        session.TimelinePropertiesChanged(&TypedEventHandler::new(move |_, _| {
+            c();
+            Ok(())
+        })),
+    ]
+    .map(|r| r.unwrap_or(0))
+}
+
+fn unsubscribe(t: &Tracked) {
+    let [a, b, c] = t.tokens;
+    let _ = t.session.RemoveMediaPropertiesChanged(a);
+    let _ = t.session.RemovePlaybackInfoChanged(b);
+    let _ = t.session.RemoveTimelinePropertiesChanged(c);
+}
+
+fn is_playing(s: &Session) -> bool {
+    s.GetPlaybackInfo().and_then(|p| p.PlaybackStatus()).map(|st| st == Status::Playing).unwrap_or(false)
+}
+
+/// Re-reads all sessions, picks one, and sends a snapshot if anything changed.
+fn refresh(weak: &Weak<Shared>) {
+    let Some(shared) = weak.upgrade() else { return };
+    let Ok(mut st) = shared.state.lock() else { return };
+    let Some(manager) = st.manager.clone() else { return };
+    let now = now_ms();
+
+    // Sync the tracked list with the manager's sessions.
+    let list: Vec<Session> = manager.GetSessions().map(|v| v.into_iter().collect()).unwrap_or_default();
+    let mut kept = Vec::with_capacity(list.len());
+    let mut old = std::mem::take(&mut st.sessions);
+    for s in list {
+        let t = match old.iter().position(|t| t.session == s) {
+            Some(i) => old.swap_remove(i),
+            None => Tracked {
+                id: s.SourceAppUserModelId().map(|h| h.to_string_lossy()).unwrap_or_default(),
+                tokens: subscribe(&s, weak),
+                session: s,
+                playing: false,
+                last_active_ms: now,
+            },
+        };
+        kept.push(t);
+    }
+    for gone in &old {
+        unsubscribe(gone);
+    }
+    for t in &mut kept {
+        let playing = is_playing(&t.session);
+        if playing && !t.playing {
+            t.last_active_ms = now;
+        }
+        t.playing = playing;
+    }
+    st.sessions = kept;
+    if let Ok(mut seen) = SEEN.lock() {
+        for t in &st.sessions {
+            if !t.id.is_empty() && !seen.iter().any(|s| s.eq_ignore_ascii_case(&t.id)) {
+                seen.push(t.id.clone());
+            }
+        }
+    }
+
+    let current = manager.GetCurrentSession().ok().and_then(|s| st.sessions.iter().position(|t| t.session == s));
+    let current_id = current.map(|i| st.sessions[i].id.clone());
+    let states: Vec<SessionState> = st
+        .sessions
+        .iter()
+        .map(|t| SessionState { id: t.id.clone(), playing: t.playing, last_active_ms: t.last_active_ms })
+        .collect();
+    // Prefer exactly Windows' current session object when ids repeat (browser tabs).
+    let player = PLAYER.lock().map(|p| p.clone()).unwrap_or_default();
+    let pick = prefer(&states, &player).or_else(|| {
+        pick_session(&states, current_id.as_deref()).map(|i| if !states[i].playing && current.is_some() { current.unwrap_or(i) } else { i })
+    });
+
+    let snap = pick.and_then(|i| snapshot(&mut st, i));
+    if let Ok(mut shown) = shared.shown.lock() {
+        *shown = match (&snap, pick) {
+            (Some(s), Some(i)) => Shown {
+                session: Some(st.sessions[i].session.clone()),
+                start_ticks: st.sessions[i]
+                    .session
+                    .GetTimelineProperties()
+                    .and_then(|t| t.StartTime())
+                    .map(|t| t.duration)
+                    .unwrap_or(0),
+                duration_ms: s.duration_ms,
+            },
+            _ => Shown::default(),
+        };
+    }
+    let retry = snap.is_some() && wants_art_retry(&mut st);
+    let changed = st.last_sent.as_ref() != Some(&snap);
+    if changed {
+        st.last_sent = Some(snap.clone());
+    }
+    drop(st);
+    if changed {
+        shared.tx.send(AppEvent::Media(snap));
+    }
+    if retry {
+        let w = weak.clone();
+        let spawned = std::thread::Builder::new().name("music-art".into()).spawn(move || {
+            std::thread::sleep(std::time::Duration::from_millis(ART_RETRY_MS));
+            unsafe {
+                let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+            }
+            if let Some(shared) = w.upgrade()
+                && let Ok(mut st) = shared.state.lock()
+            {
+                st.art_pending = false;
+            }
+            refresh(&w);
+        });
+        if let Err(e) = spawned {
+            log::debug(&format!("art retry thread failed: {e}"));
+            if let Ok(mut st) = shared.state.lock() {
+                st.art_pending = false;
+            }
+        }
+    }
+}
+
+/// Counts a late-art lookup for the shown track, one at a time.
+fn wants_art_retry(st: &mut State) -> bool {
+    let due = !st.art_pending && art_retry_due(st.art_tries);
+    if due {
+        st.art_tries += 1;
+        st.art_pending = true;
+    }
+    due
+}
+
+/// Apple Music for Windows puts "Artist — Album" in the artist and leaves
+/// the album empty, which hides the song from the lyrics search. Only spaced
+/// em or en dashes split it, so a name like "AC-DC" stays whole.
+const APPLE_MUSIC_ID: &str = "applemusic";
+const APPLE_SEPARATORS: [&str; 2] = [" \u{2014} ", " \u{2013} "];
+
+/// The artist and album, told apart when the app ran them together.
+fn artist_and_album(app_id: &str, artist: &str, album: &str) -> (String, String) {
+    let whole = (artist.to_string(), album.to_string());
+    if !album.is_empty() || !app_id.to_ascii_lowercase().contains(APPLE_MUSIC_ID) {
+        return whole;
+    }
+    APPLE_SEPARATORS
+        .iter()
+        .find_map(|sep| artist.split_once(sep))
+        .map(|(a, b)| (a.trim().to_string(), b.trim().to_string()))
+        .filter(|(a, _)| !a.is_empty())
+        .unwrap_or(whole)
+}
+
+fn snapshot(st: &mut State, i: usize) -> Option<MediaSnapshot> {
+    let t = &st.sessions[i];
+    let props = t.session.TryGetMediaPropertiesAsync().ok()?.join().ok()?;
+    let title = props.Title().map(|h| h.to_string_lossy()).unwrap_or_default();
+    let artist = props.Artist().map(|h| h.to_string_lossy()).unwrap_or_default();
+    let album = props.AlbumTitle().map(|h| h.to_string_lossy()).unwrap_or_default();
+    let (artist, album) = artist_and_album(&t.id, &artist, &album);
+    let info = t.session.GetPlaybackInfo().ok();
+    let rate = info.as_ref().and_then(|p| p.PlaybackRate().ok()).and_then(|r| r.Value().ok()).unwrap_or(1.0);
+    let (position_ms, duration_ms, updated_at_ms) = match t.session.GetTimelineProperties() {
+        Ok(tl) => {
+            let start = tl.StartTime().map(|d| d.duration).unwrap_or(0);
+            let end = tl.EndTime().map(|d| d.duration).unwrap_or(0);
+            let pos = tl.Position().map(|d| d.duration).unwrap_or(0);
+            let upd = tl.LastUpdatedTime().map(|d| d.universal_time).unwrap_or(0);
+            (
+                ((pos - start).max(0) / TICKS_PER_MS) as u64,
+                ((end - start).max(0) / TICKS_PER_MS) as u64,
+                datetime_to_tick_ms(upd),
+            )
+        }
+        Err(_) => (0, 0, now_ms()),
+    };
+    let playing = t.playing;
+    let app_id = t.id.clone();
+
+    let key = (title.clone(), artist.clone());
+    if st.art_key.as_ref() != Some(&key) {
+        st.art_before = st.art.take().or(st.art_before.take());
+        st.art_key = Some(key);
+        st.art_tries = 0;
+    }
+    // Apps often send the title first and the thumbnail a moment later, so
+    // it is read again until the last late look.
+    if st.art_tries <= ART_RETRIES {
+        let settled = st.art_tries == ART_RETRIES && !st.art_pending;
+        let read = read_thumbnail(&props).map(Arc::new);
+        st.art = choose_art(read, st.art.take(), st.art_before.as_ref(), settled);
+        if settled {
+            st.art_tries += 1;
+        }
+    }
+    Some(MediaSnapshot {
+        app_id,
+        title,
+        artist,
+        album,
+        playing,
+        position_ms,
+        duration_ms,
+        updated_at_ms,
+        rate,
+        art: st.art.clone(),
+    })
+}
+
+fn read_thumbnail(props: &windows::Media::Control::GlobalSystemMediaTransportControlsSessionMediaProperties) -> Option<Vec<u8>> {
+    let stream = props.Thumbnail().ok()?.OpenReadAsync().ok()?.join().ok()?;
+    let size = stream.Size().ok()?;
+    if size == 0 || size > MAX_ART_BYTES as u64 {
+        return None;
+    }
+    let reader = DataReader::CreateDataReader(&stream.GetInputStreamAt(0).ok()?).ok()?;
+    let n = reader.LoadAsync(size as u32).ok()?.join().ok()?;
+    let mut buf = vec![0u8; n as usize];
+    reader.ReadBytes(&mut buf).ok()?;
+    Some(buf)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    const APPLE: &str = "AppleInc.AppleMusicWin_nzyj5cx40ttqa!App";
+
+    #[test]
+    fn apple_music_artist_and_album_are_told_apart() {
+        // Apple Music for Windows sends "Artist — Album" as the artist and
+        // leaves the album empty.
+        let got = artist_and_album(APPLE, "Queen \u{2014} A Night at the Opera", "");
+        assert_eq!(got, ("Queen".to_string(), "A Night at the Opera".to_string()));
+        let got = artist_and_album(APPLE, "Queen \u{2013} Jazz", "");
+        assert_eq!(got, ("Queen".to_string(), "Jazz".to_string()));
+    }
+
+    #[test]
+    fn other_artists_and_apps_are_left_as_they_are() {
+        let keep = |id: &str, a: &str, b: &str| artist_and_album(id, a, b) == (a.to_string(), b.to_string());
+        assert!(keep(APPLE, "AC-DC", ""));
+        assert!(keep(APPLE, "Queen \u{2014} Live", "Live Killers"));
+        assert!(keep("Spotify.exe", "Queen \u{2014} Jazz", ""));
+    }
+}

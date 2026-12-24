@@ -1,1 +1,260 @@
-Ly8hIFRoZSBXaS1GaSBuZXR3b3JrIGxpc3Qgc2hvd24gaW5zaWRlIHRoZSBpc2xhbmQsIHRocm91Z2ggV2luZG93cycgbmF0aXZlCi8vISBXaS1GaSBBUEk6IHNjYW4sIGpvaW4gYSBuZXR3b3JrIFdpbmRvd3MgaGFzIGEgc2F2ZWQgcHJvZmlsZSBmb3IsIGRpc2Nvbm5lY3QuCi8vISBUaGUgZmlyc3QgbGlzdCBtYXkgd2FpdCBmb3IgdGhlIHVzZXI6IFdpbmRvd3MgYXNrcyB0aGVtIGZvciBwZXJtaXNzaW9uLgoKdXNlIGNyYXRlOjppMThuOjp0cmY7CnVzZSB3aW5kb3dzOjpXaW4zMjo6Rm91bmRhdGlvbjo6e0VSUk9SX0FDQ0VTU19ERU5JRUQsIEhBTkRMRX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6TmV0d29ya01hbmFnZW1lbnQ6OldpRmk6OnsKICAgIERPVDExX0JTU19UWVBFLCBXTEFOX0FWQUlMQUJMRV9ORVRXT1JLLCBXTEFOX0FWQUlMQUJMRV9ORVRXT1JLX0NPTk5FQ1RFRCwgV0xBTl9BVkFJTEFCTEVfTkVUV09SS19IQVNfUFJPRklMRSwgV0xBTl9BVkFJTEFCTEVfTkVUV09SS19MSVNULAogICAgV0xBTl9DT05ORUNUSU9OX0FUVFJJQlVURVMsIFdMQU5fQ09OTkVDVElPTl9QQVJBTUVURVJTLCBXTEFOX0lOVEVSRkFDRV9JTkZPX0xJU1QsIFdMQU5fSU5URVJGQUNFX1NUQVRFLCBXTEFOX0lOVEZfT1BDT0RFLCBXbGFuQ2xvc2VIYW5kbGUsCiAgICBXbGFuQ29ubmVjdCwgV2xhbkRpc2Nvbm5lY3QsIFdsYW5FbnVtSW50ZXJmYWNlcywgV2xhbkZyZWVNZW1vcnksIFdsYW5HZXRBdmFpbGFibGVOZXR3b3JrTGlzdCwgV2xhbk9wZW5IYW5kbGUsIFdsYW5RdWVyeUludGVyZmFjZSwgV2xhblNjYW4sCiAgICB3bGFuX2Nvbm5lY3Rpb25fbW9kZV9wcm9maWxlLCB3bGFuX2ludGVyZmFjZV9zdGF0ZV9jb25uZWN0ZWQsIHdsYW5faW50Zl9vcGNvZGVfY3VycmVudF9jb25uZWN0aW9uLCB3bGFuX2ludGZfb3Bjb2RlX2ludGVyZmFjZV9zdGF0ZSwKfTsKdXNlIHdpbmRvd3M6OmNvcmU6OntHVUlELCBQQ1dTVFJ9OwoKLy8vIE9uZSByb3cuIEEgc2VjdXJlZCBhbmQgYW4gb3BlbiBuZXR3b3JrIHdpdGggdGhlIHNhbWUgbmFtZSBhcmUgdHdvIHJvd3MsCi8vLyBzbyBhIGxvb2stYWxpa2Ugb3BlbiBuZXR3b3JrIGNhbid0IHN0YW5kIGluIGZvciBhIHNlY3VyZWQgb25lLgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBzdHJ1Y3QgV2lmaU5ldCB7CiAgICBwdWIgc3NpZDogU3RyaW5nLAogICAgLy8vIDAuLj00LCBsaWtlIFdpbmRvd3MnIHNpZ25hbCBpY29uLgogICAgcHViIGJhcnM6IHU4LAogICAgcHViIHNlY3VyZTogYm9vbCwKICAgIHB1YiBjb25uZWN0ZWQ6IGJvb2wsCn0KCi8vLyBIaWRkZW4gbmV0d29ya3MgZHJvcHBlZCwgb25lIHJvdyBwZXIgbmFtZSBhbmQgc2VjdXJpdHkgKGNvbm5lY3RlZCwgZWxzZQovLy8gc3Ryb25nZXN0KSwgY29ubmVjdGVkIGZpcnN0LCB0aGVuIGJ5IHNpZ25hbCwgdGhlbiBieSBuYW1lLgpwdWIgZm4gdGlkeV9uZXR3b3JrcyhuZXRzOiBWZWM8V2lmaU5ldD4pIC0+IFZlYzxXaWZpTmV0PiB7CiAgICBsZXQgbXV0IG91dDogVmVjPFdpZmlOZXQ+ID0gVmVjOjpuZXcoKTsKICAgIGZvciBuIGluIG5ldHMuaW50b19pdGVyKCkuZmlsdGVyKHxufCAhbi5zc2lkLmlzX2VtcHR5KCkpIHsKICAgICAgICBtYXRjaCBvdXQuaXRlcl9tdXQoKS5maW5kKHxvfCBvLnNzaWQgPT0gbi5zc2lkICYmIG8uc2VjdXJlID09IG4uc2VjdXJlKSB7CiAgICAgICAgICAgIFNvbWUobykgaWYgKG4uY29ubmVjdGVkLCBuLmJhcnMpID4gKG8uY29ubmVjdGVkLCBvLmJhcnMpID0+ICpvID0gbiwKICAgICAgICAgICAgU29tZShfKSA9PiB7fQogICAgICAgICAgICBOb25lID0+IG91dC5wdXNoKG4pLAogICAgICAgIH0KICAgIH0KICAgIG91dC5zb3J0X2J5KHxhLCBifCBiLmNvbm5lY3RlZC5jbXAoJmEuY29ubmVjdGVkKS50aGVuKGIuYmFycy5jbXAoJmEuYmFycykpLnRoZW5fd2l0aCh8fCBhLnNzaWQudG9fbG93ZXJjYXNlKCkuY21wKCZiLnNzaWQudG9fbG93ZXJjYXNlKCkpKSk7CiAgICBvdXQKfQoKLy8vIFdpbmRvd3MnIDAuLj0xMDAgc2lnbmFsIHF1YWxpdHkgYXMgaXRzIGZvdXIgc2lnbmFsIGJhcnMuCnB1YiBmbiBiYXJzX29mKHF1YWxpdHk6IHUzMikgLT4gdTggewogICAgbWF0Y2ggcXVhbGl0eSB7CiAgICAgICAgMCA9PiAwLAogICAgICAgIDEuLj0yNSA9PiAxLAogICAgICAgIDI2Li49NTAgPT4gMiwKICAgICAgICA1MS4uPTc1ID0+IDMsCiAgICAgICAgXyA9PiA0LAogICAgfQp9CgovLy8gQW4gU1NJRCBpcyB1cCB0byAzMiByYXcgYnl0ZXM7IG9ubHkgYGxlbmAgb2YgdGhlbSBhcmUgdGhlIG5hbWUuCnB1YiBmbiBzc2lkX3RleHQobGVuOiB1MzIsIHJhdzogJlt1ODsgMzJdKSAtPiBTdHJpbmcgewogICAgbGV0IG4gPSB1c2l6ZTo6dHJ5X2Zyb20obGVuKS51bndyYXBfb3IodXNpemU6Ok1BWCkubWluKHJhdy5sZW4oKSk7CiAgICBTdHJpbmc6OmZyb21fdXRmOF9sb3NzeSgmcmF3Wy4ubl0pLmludG9fb3duZWQoKQp9CgovLy8gVGhlIGVycm9yIGBjb25uZWN0YCBnaXZlcyB3aGVuIFdpbmRvd3MgaGFzIG5vIHNhdmVkIHBhc3N3b3JkIGZvciBpdC4KcHViIGNvbnN0IE5FRURTX1BBU1NXT1JEOiAmc3RyID0gayEoIk5lZWRzIGEgcGFzc3dvcmQ6IG9wZW5pbmcgV2luZG93cycgV2ktRmkgbGlzdCIpOwovLy8gV2luZG93cyBoaWRlcyBuZWFyYnkgbmV0d29ya3MgZnJvbSBhcHBzIHdoaWxlIGxvY2F0aW9uIGlzIG9mZi4KcHViIGNvbnN0IExPQ0FUSU9OX09GRjogJnN0ciA9IGshKCJUdXJuIG9uIGxvY2F0aW9uIGZvciBkZXNrdG9wIGFwcHMgdG8gc2VlIG5ldHdvcmtzIik7Cgpjb25zdCBDTElFTlRfVkVSU0lPTjogdTMyID0gMjsKCi8vLyBBIG5ldHdvcmsgYXMgV2luZG93cyBsaXN0cyBpdDogdGhlIHJvdywgcGx1cyB3aGF0IGpvaW5pbmcgaXQgbmVlZHMuCnN0cnVjdCBTZWVuIHsKICAgIG5ldDogV2lmaU5ldCwKICAgIC8vLyBUaGUgc2F2ZWQgcHJvZmlsZSdzIG5hbWUsIG51bGwtdGVybWluYXRlZC4KICAgIHByb2ZpbGU6IE9wdGlvbjxWZWM8dTE2Pj4sCiAgICBic3M6IERPVDExX0JTU19UWVBFLAp9CgpmbiBzZWVuX2Zyb20objogJldMQU5fQVZBSUxBQkxFX05FVFdPUkspIC0+IFNlZW4gewogICAgbGV0IG5hbWUgPSAmbi5zdHJQcm9maWxlTmFtZTsKICAgIGxldCBsZW4gPSBuYW1lLml0ZXIoKS5wb3NpdGlvbih8Y3wgKmMgPT0gMCkudW53cmFwX29yKG5hbWUubGVuKCkpOwogICAgbGV0IHByb2ZpbGUgPSAobi5kd0ZsYWdzICYgV0xBTl9BVkFJTEFCTEVfTkVUV09SS19IQVNfUFJPRklMRSAhPSAwICYmIGxlbiA+IDApLnRoZW4ofHwgewogICAgICAgIGxldCBtdXQgdiA9IG5hbWVbLi5sZW5dLnRvX3ZlYygpOwogICAgICAgIHYucHVzaCgwKTsKICAgICAgICB2CiAgICB9KTsKICAgIFNlZW4gewogICAgICAgIG5ldDogV2lmaU5ldCB7CiAgICAgICAgICAgIHNzaWQ6IHNzaWRfdGV4dChuLmRvdDExU3NpZC51U1NJRExlbmd0aCwgJm4uZG90MTFTc2lkLnVjU1NJRCksCiAgICAgICAgICAgIGJhcnM6IGJhcnNfb2Yobi53bGFuU2lnbmFsUXVhbGl0eSksCiAgICAgICAgICAgIHNlY3VyZTogbi5iU2VjdXJpdHlFbmFibGVkLmFzX2Jvb2woKSwKICAgICAgICAgICAgY29ubmVjdGVkOiBuLmR3RmxhZ3MgJiBXTEFOX0FWQUlMQUJMRV9ORVRXT1JLX0NPTk5FQ1RFRCAhPSAwLAogICAgICAgIH0sCiAgICAgICAgcHJvZmlsZSwKICAgICAgICBic3M6IG4uZG90MTFCc3NUeXBlLAogICAgfQp9CgpwdWIgc3RydWN0IFdpZmkgewogICAgaGFuZGxlOiBIQU5ETEUsCiAgICBpZmFjZTogR1VJRCwKfQoKLy8gU0FGRVRZOiB0aGUgaGFuZGxlIHN0YW5kcyBmb3IgYSBjb25uZWN0aW9uIHRvIFdpbmRvd3MnIFdpLUZpIHNlcnZpY2UsIHdob3NlCi8vIGZ1bmN0aW9ucyBtYXkgYmUgY2FsbGVkIGZyb20gYW55IHRocmVhZDsgbm90aGluZyBlbHNlIGluIGhlcmUgY2hhbmdlcy4KdW5zYWZlIGltcGwgU2VuZCBmb3IgV2lmaSB7fQp1bnNhZmUgaW1wbCBTeW5jIGZvciBXaWZpIHt9CgppbXBsIERyb3AgZm9yIFdpZmkgewogICAgZm4gZHJvcCgmbXV0IHNlbGYpIHsKICAgICAgICB1bnNhZmUgeyBXbGFuQ2xvc2VIYW5kbGUoc2VsZi5oYW5kbGUsIE5vbmUpIH07CiAgICB9Cn0KCmltcGwgV2lmaSB7CiAgICAvLy8gTm9uZSB3aGVuIHRoZXJlJ3Mgbm8gV2ktRmkgYWRhcHRlci4KICAgIHB1YiBmbiBvcGVuKCkgLT4gT3B0aW9uPFdpZmk+IHsKICAgICAgICBsZXQgKG11dCB2ZXJzaW9uLCBtdXQgaGFuZGxlKSA9ICgwdTMyLCBIQU5ETEU6OmRlZmF1bHQoKSk7CiAgICAgICAgaWYgdW5zYWZlIHsgV2xhbk9wZW5IYW5kbGUoQ0xJRU5UX1ZFUlNJT04sIE5vbmUsICZtdXQgdmVyc2lvbiwgJm11dCBoYW5kbGUpIH0gIT0gMCB7CiAgICAgICAgICAgIHJldHVybiBOb25lOwogICAgICAgIH0KICAgICAgICBsZXQgbXV0IHcgPSBXaWZpIHsgaGFuZGxlLCBpZmFjZTogR1VJRDo6emVyb2VkKCkgfTsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgbXV0IGxpc3Q6ICptdXQgV0xBTl9JTlRFUkZBQ0VfSU5GT19MSVNUID0gc3RkOjpwdHI6Om51bGxfbXV0KCk7CiAgICAgICAgICAgIGlmIFdsYW5FbnVtSW50ZXJmYWNlcyhoYW5kbGUsIE5vbmUsICZtdXQgbGlzdCkgIT0gMCB8fCBsaXN0LmlzX251bGwoKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICAgICAgfQogICAgICAgICAgICBsZXQgZmlyc3QgPSAoKCpsaXN0KS5kd051bWJlck9mSXRlbXMgPiAwKS50aGVuKHx8ICgqbGlzdCkuSW50ZXJmYWNlSW5mb1swXS5JbnRlcmZhY2VHdWlkKTsKICAgICAgICAgICAgV2xhbkZyZWVNZW1vcnkobGlzdC5jYXN0KCkpOwogICAgICAgICAgICB3LmlmYWNlID0gZmlyc3Q/OwogICAgICAgIH0KICAgICAgICBTb21lKHcpCiAgICB9CgogICAgLy8vIFN0YXJ0cyBhIHNjYW47IFdpbmRvd3MgZmlsbHMgaW4gdGhlIHJlc3VsdHMgb3ZlciB0aGUgbmV4dCBmZXcgc2Vjb25kcy4KICAgIHB1YiBmbiBzY2FuKCZzZWxmKSB7CiAgICAgICAgdW5zYWZlIHsgV2xhblNjYW4oc2VsZi5oYW5kbGUsICZzZWxmLmlmYWNlLCBOb25lLCBOb25lLCBOb25lKSB9OwogICAgfQoKICAgIGZuIHNlZW4oJnNlbGYpIC0+IFJlc3VsdDxWZWM8U2Vlbj4sIFN0cmluZz4gewogICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgIGxldCBtdXQgbGlzdDogKm11dCBXTEFOX0FWQUlMQUJMRV9ORVRXT1JLX0xJU1QgPSBzdGQ6OnB0cjo6bnVsbF9tdXQoKTsKICAgICAgICAgICAgbGV0IHIgPSBXbGFuR2V0QXZhaWxhYmxlTmV0d29ya0xpc3Qoc2VsZi5oYW5kbGUsICZzZWxmLmlmYWNlLCAwLCBOb25lLCAmbXV0IGxpc3QpOwogICAgICAgICAgICBpZiByID09IEVSUk9SX0FDQ0VTU19ERU5JRUQuMCB7CiAgICAgICAgICAgICAgICByZXR1cm4gRXJyKExPQ0FUSU9OX09GRi5pbnRvKCkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGlmIHIgIT0gMCB8fCBsaXN0LmlzX251bGwoKSB7CiAgICAgICAgICAgICAgICByZXR1cm4gRXJyKGshKCJXaW5kb3dzIGNvdWxkbid0IGxpc3QgV2ktRmkgbmV0d29ya3MiKS5pbnRvKCkpOwogICAgICAgICAgICB9CiAgICAgICAgICAgIGxldCBmaXJzdCA9IHN0ZDo6cHRyOjphZGRyX29mISgoKmxpc3QpLk5ldHdvcmspLmNhc3Q6OjxXTEFOX0FWQUlMQUJMRV9ORVRXT1JLPigpOwogICAgICAgICAgICBsZXQgaXRlbXMgPSBzdGQ6OnNsaWNlOjpmcm9tX3Jhd19wYXJ0cyhmaXJzdCwgKCpsaXN0KS5kd051bWJlck9mSXRlbXMgYXMgdXNpemUpOwogICAgICAgICAgICBsZXQgb3V0ID0gaXRlbXMuaXRlcigpLm1hcChzZWVuX2Zyb20pLmNvbGxlY3QoKTsKICAgICAgICAgICAgV2xhbkZyZWVNZW1vcnkobGlzdC5jYXN0KCkpOwogICAgICAgICAgICBPayhvdXQpCiAgICAgICAgfQogICAgfQoKICAgIHB1YiBmbiBuZXR3b3Jrcygmc2VsZikgLT4gUmVzdWx0PFZlYzxXaWZpTmV0PiwgU3RyaW5nPiB7CiAgICAgICAgT2sodGlkeV9uZXR3b3JrcyhzZWxmLnNlZW4oKT8uaW50b19pdGVyKCkubWFwKHxzfCBzLm5ldCkuY29sbGVjdCgpKSkKICAgIH0KCiAgICAvLy8gSm9pbnMgdGhlIHJvdydzIG5ldHdvcmsgdGhyb3VnaCBpdHMgc2F2ZWQgcHJvZmlsZSBvbmx5LiBUaGUgcHJvZmlsZQogICAgLy8vIGNhcnJpZXMgdGhlIG5ldHdvcmsncyBzZWN1cml0eSwgc28gV2luZG93cyB3b24ndCBqb2luIGEgbG9vay1hbGlrZQogICAgLy8vIHdpdGggdGhlIHNhbWUgbmFtZS4gV2l0aG91dCBvbmUgdGhlIGNhbGxlciBvcGVucyBXaW5kb3dzJyBvd24gbGlzdC4KICAgIHB1YiBmbiBjb25uZWN0KCZzZWxmLCB3YW50OiAmV2lmaU5ldCkgLT4gUmVzdWx0PCgpLCBTdHJpbmc+IHsKICAgICAgICBsZXQgc2VlbiA9IHNlbGYuc2VlbigpPzsKICAgICAgICBsZXQgbXV0IHNhbWUgPSBzZWVuLml0ZXIoKS5maWx0ZXIofHN8IHMubmV0LnNzaWQgPT0gd2FudC5zc2lkICYmIHMubmV0LnNlY3VyZSA9PSB3YW50LnNlY3VyZSkucGVla2FibGUoKTsKICAgICAgICBpZiBzYW1lLnBlZWsoKS5pc19ub25lKCkgewogICAgICAgICAgICByZXR1cm4gRXJyKHRyZigie30gaXMgb3V0IG9mIHJhbmdlIiwgJlsmd2FudC5zc2lkXSkpOwogICAgICAgIH0KICAgICAgICBsZXQgU29tZSgocywgcHJvZmlsZSkpID0gc2FtZS5maW5kX21hcCh8c3wgcy5wcm9maWxlLmFzX3JlZigpLm1hcCh8cHwgKHMsIHApKSkgZWxzZSB7CiAgICAgICAgICAgIHJldHVybiBFcnIoTkVFRFNfUEFTU1dPUkQuaW50bygpKTsKICAgICAgICB9OwogICAgICAgIGxldCBwYXJhbXMgPSBXTEFOX0NPTk5FQ1RJT05fUEFSQU1FVEVSUyB7CiAgICAgICAgICAgIHdsYW5Db25uZWN0aW9uTW9kZTogd2xhbl9jb25uZWN0aW9uX21vZGVfcHJvZmlsZSwKICAgICAgICAgICAgc3RyUHJvZmlsZTogUENXU1RSKHByb2ZpbGUuYXNfcHRyKCkpLAogICAgICAgICAgICBwRG90MTFTc2lkOiBzdGQ6OnB0cjo6bnVsbF9tdXQoKSwKICAgICAgICAgICAgcERlc2lyZWRCc3NpZExpc3Q6IHN0ZDo6cHRyOjpudWxsX211dCgpLAogICAgICAgICAgICBkb3QxMUJzc1R5cGU6IHMuYnNzLAogICAgICAgICAgICBkd0ZsYWdzOiAwLAogICAgICAgIH07CiAgICAgICAgbWF0Y2ggdW5zYWZlIHsgV2xhbkNvbm5lY3Qoc2VsZi5oYW5kbGUsICZzZWxmLmlmYWNlLCAmcGFyYW1zLCBOb25lKSB9IHsKICAgICAgICAgICAgMCA9PiBPaygoKSksCiAgICAgICAgICAgIF8gPT4gRXJyKHRyZigiV2luZG93cyBjb3VsZG4ndCBqb2luIHt9IiwgJlsmd2FudC5zc2lkXSkpLAogICAgICAgIH0KICAgIH0KCiAgICBwdWIgZm4gZGlzY29ubmVjdCgmc2VsZikgewogICAgICAgIHVuc2FmZSB7IFdsYW5EaXNjb25uZWN0KHNlbGYuaGFuZGxlLCAmc2VsZi5pZmFjZSwgTm9uZSkgfTsKICAgIH0KCiAgICAvLy8gV2hldGhlciB0aGUgYWRhcHRlciBpcyBvbiBhIG5ldHdvcmsgbm93LiBBc2tlZCBvZiB0aGUgYWRhcHRlciBpdHNlbGYsCiAgICAvLy8gc28gaXQgYW5zd2VycyB3aXRoIFdpLUZpIHN3aXRjaGVkIG9mZiAoYXMgIm5vIikgYW5kIHdpdGggTG9jYXRpb24gb2ZmLAogICAgLy8vIHdoZW4gV2luZG93cyB3b24ndCBsaXN0IG5ldHdvcmtzLiBVbnJlYWRhYmxlIGNvdW50cyBhcyBvbiBub25lLgogICAgcHViIGZuIGpvaW5lZCgmc2VsZikgLT4gYm9vbCB7CiAgICAgICAgc2VsZi5xdWVyeSh3bGFuX2ludGZfb3Bjb2RlX2ludGVyZmFjZV9zdGF0ZSwgfHB8IHVuc2FmZSB7ICpwLmNhc3Q6OjxXTEFOX0lOVEVSRkFDRV9TVEFURT4oKSB9KSA9PSBTb21lKHdsYW5faW50ZXJmYWNlX3N0YXRlX2Nvbm5lY3RlZCkKICAgIH0KCiAgICAvLy8gVGhlIG5hbWUgb2YgdGhlIG5ldHdvcmsgaXQgaXMgb247IE5vbmUgd2hlbiBXaW5kb3dzIHdvbid0IHNheQogICAgLy8vIChMb2NhdGlvbiBvZmYgZm9yIGFwcHMpIG9yIGl0IGlzIG9uIG5vbmUuCiAgICBwdWIgZm4gam9pbmVkX25hbWUoJnNlbGYpIC0+IE9wdGlvbjxTdHJpbmc+IHsKICAgICAgICBzZWxmLnF1ZXJ5KHdsYW5faW50Zl9vcGNvZGVfY3VycmVudF9jb25uZWN0aW9uLCB8cHwgewogICAgICAgICAgICBsZXQgc3NpZCA9IHVuc2FmZSB7ICYoKnAuY2FzdDo6PFdMQU5fQ09OTkVDVElPTl9BVFRSSUJVVEVTPigpKS53bGFuQXNzb2NpYXRpb25BdHRyaWJ1dGVzLmRvdDExU3NpZCB9OwogICAgICAgICAgICBzc2lkX3RleHQoc3NpZC51U1NJRExlbmd0aCwgJnNzaWQudWNTU0lEKQogICAgICAgIH0pCiAgICAgICAgLmZpbHRlcih8c3wgIXMuaXNfZW1wdHkoKSkKICAgIH0KCiAgICAvLy8gT25lIGFuc3dlciBhYm91dCB0aGUgYWRhcHRlciwgcmVhZCBieSBgcmVhZGAgYmVmb3JlIFdpbmRvd3MnIGNvcHkgaXMgZnJlZWQuCiAgICBmbiBxdWVyeTxUPigmc2VsZiwgd2hhdDogV0xBTl9JTlRGX09QQ09ERSwgcmVhZDogaW1wbCBGbk9uY2UoKmNvbnN0IGNvcmU6OmZmaTo6Y192b2lkKSAtPiBUKSAtPiBPcHRpb248VD4gewogICAgICAgIGxldCAobXV0IHNpemUsIG11dCBkYXRhKSA9ICgwdTMyLCBzdGQ6OnB0cjo6bnVsbF9tdXQoKSk7CiAgICAgICAgbGV0IHIgPSB1bnNhZmUgeyBXbGFuUXVlcnlJbnRlcmZhY2Uoc2VsZi5oYW5kbGUsICZzZWxmLmlmYWNlLCB3aGF0LCBOb25lLCAmbXV0IHNpemUsICZtdXQgZGF0YSwgTm9uZSkgfTsKICAgICAgICBpZiByICE9IDAgfHwgZGF0YS5pc19udWxsKCkgewogICAgICAgICAgICByZXR1cm4gTm9uZTsKICAgICAgICB9CiAgICAgICAgbGV0IG91dCA9IHJlYWQoZGF0YS5jYXN0X2NvbnN0KCkpOwogICAgICAgIHVuc2FmZSB7IFdsYW5GcmVlTWVtb3J5KGRhdGEpIH07CiAgICAgICAgU29tZShvdXQpCiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIG5ldChzc2lkOiAmc3RyLCBiYXJzOiB1OCwgY29ubmVjdGVkOiBib29sKSAtPiBXaWZpTmV0IHsKICAgICAgICBXaWZpTmV0IHsgc3NpZDogc3NpZC5pbnRvKCksIGJhcnMsIHNlY3VyZTogdHJ1ZSwgY29ubmVjdGVkIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBzaWduYWxfcXVhbGl0eV9tYXBzX3RvX3dpbmRvd3NfZm91cl9iYXJzKCkgewogICAgICAgIGFzc2VydF9lcSEoYmFyc19vZigwKSwgMCk7CiAgICAgICAgYXNzZXJ0X2VxIShiYXJzX29mKDEwKSwgMSk7CiAgICAgICAgYXNzZXJ0X2VxIShiYXJzX29mKDUwKSwgMik7CiAgICAgICAgYXNzZXJ0X2VxIShiYXJzX29mKDcwKSwgMyk7CiAgICAgICAgYXNzZXJ0X2VxIShiYXJzX29mKDEwMCksIDQpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHNzaWRfcmVhZHNfb25seV9pdHNfbGVuZ3RoX2FuZF9uZXZlcl9wYXN0XzMyX2J5dGVzKCkgewogICAgICAgIGxldCBtdXQgcmF3ID0gW2IneCc7IDMyXTsKICAgICAgICByYXdbLi40XS5jb3B5X2Zyb21fc2xpY2UoYiJIb21lIik7CiAgICAgICAgYXNzZXJ0X2VxIShzc2lkX3RleHQoNCwgJnJhdyksICJIb21lIik7CiAgICAgICAgYXNzZXJ0X2VxIShzc2lkX3RleHQoOTksICZyYXcpLmxlbigpLCAzMik7CiAgICAgICAgYXNzZXJ0X2VxIShzc2lkX3RleHQoMCwgJnJhdyksICIiKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBuZXR3b3Jrc19hcmVfZGVkdXBlZF9hbmRfdGhlX2Nvbm5lY3RlZF9vbmVfY29tZXNfZmlyc3QoKSB7CiAgICAgICAgbGV0IGdvdCA9IHRpZHlfbmV0d29ya3ModmVjIVsKICAgICAgICAgICAgbmV0KCJDYWZlIiwgMiwgZmFsc2UpLAogICAgICAgICAgICBuZXQoIiIsIDQsIGZhbHNlKSwKICAgICAgICAgICAgbmV0KCJIb21lIiwgMSwgdHJ1ZSksCiAgICAgICAgICAgIG5ldCgiQ2FmZSIsIDQsIGZhbHNlKSwKICAgICAgICAgICAgbmV0KCJBdHRpYyIsIDQsIGZhbHNlKSwKICAgICAgICBdKTsKICAgICAgICBhc3NlcnRfZXEhKGdvdCwgW25ldCgiSG9tZSIsIDEsIHRydWUpLCBuZXQoIkF0dGljIiwgNCwgZmFsc2UpLCBuZXQoIkNhZmUiLCA0LCBmYWxzZSldKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhbl9vcGVuX25ldHdvcmtfdXNpbmdfYV9zZWN1cmVkX25ldHdvcmtzX25hbWVfZ2V0c19pdHNfb3duX3JvdygpIHsKICAgICAgICBsZXQgb3BlbiA9IFdpZmlOZXQgeyBzZWN1cmU6IGZhbHNlLCAuLm5ldCgiSG9tZSIsIDQsIGZhbHNlKSB9OwogICAgICAgIGxldCBnb3QgPSB0aWR5X25ldHdvcmtzKHZlYyFbbmV0KCJIb21lIiwgMiwgZmFsc2UpLCBvcGVuLmNsb25lKCldKTsKICAgICAgICBhc3NlcnRfZXEhKGdvdCwgW29wZW4sIG5ldCgiSG9tZSIsIDIsIGZhbHNlKV0pOwogICAgfQp9Cg==
+//! The Wi-Fi network list shown inside the island, through Windows' native
+//! Wi-Fi API: scan, join a network Windows has a saved profile for, disconnect.
+//! The first list may wait for the user: Windows asks them for permission.
+
+use crate::i18n::trf;
+use windows::Win32::Foundation::{ERROR_ACCESS_DENIED, HANDLE};
+use windows::Win32::NetworkManagement::WiFi::{
+    DOT11_BSS_TYPE, WLAN_AVAILABLE_NETWORK, WLAN_AVAILABLE_NETWORK_CONNECTED, WLAN_AVAILABLE_NETWORK_HAS_PROFILE, WLAN_AVAILABLE_NETWORK_LIST,
+    WLAN_CONNECTION_ATTRIBUTES, WLAN_CONNECTION_PARAMETERS, WLAN_INTERFACE_INFO_LIST, WLAN_INTERFACE_STATE, WLAN_INTF_OPCODE, WlanCloseHandle,
+    WlanConnect, WlanDisconnect, WlanEnumInterfaces, WlanFreeMemory, WlanGetAvailableNetworkList, WlanOpenHandle, WlanQueryInterface, WlanScan,
+    wlan_connection_mode_profile, wlan_interface_state_connected, wlan_intf_opcode_current_connection, wlan_intf_opcode_interface_state,
+};
+use windows::core::{GUID, PCWSTR};
+
+/// One row. A secured and an open network with the same name are two rows,
+/// so a look-alike open network can't stand in for a secured one.
+#[derive(Clone, Debug, PartialEq)]
+pub struct WifiNet {
+    pub ssid: String,
+    /// 0..=4, like Windows' signal icon.
+    pub bars: u8,
+    pub secure: bool,
+    pub connected: bool,
+}
+
+/// Hidden networks dropped, one row per name and security (connected, else
+/// strongest), connected first, then by signal, then by name.
+pub fn tidy_networks(nets: Vec<WifiNet>) -> Vec<WifiNet> {
+    let mut out: Vec<WifiNet> = Vec::new();
+    for n in nets.into_iter().filter(|n| !n.ssid.is_empty()) {
+        match out.iter_mut().find(|o| o.ssid == n.ssid && o.secure == n.secure) {
+            Some(o) if (n.connected, n.bars) > (o.connected, o.bars) => *o = n,
+            Some(_) => {}
+            None => out.push(n),
+        }
+    }
+    out.sort_by(|a, b| b.connected.cmp(&a.connected).then(b.bars.cmp(&a.bars)).then_with(|| a.ssid.to_lowercase().cmp(&b.ssid.to_lowercase())));
+    out
+}
+
+/// Windows' 0..=100 signal quality as its four signal bars.
+pub fn bars_of(quality: u32) -> u8 {
+    match quality {
+        0 => 0,
+        1..=25 => 1,
+        26..=50 => 2,
+        51..=75 => 3,
+        _ => 4,
+    }
+}
+
+/// An SSID is up to 32 raw bytes; only `len` of them are the name.
+pub fn ssid_text(len: u32, raw: &[u8; 32]) -> String {
+    let n = usize::try_from(len).unwrap_or(usize::MAX).min(raw.len());
+    String::from_utf8_lossy(&raw[..n]).into_owned()
+}
+
+/// The error `connect` gives when Windows has no saved password for it.
+pub const NEEDS_PASSWORD: &str = k!("Needs a password: opening Windows' Wi-Fi list");
+/// Windows hides nearby networks from apps while location is off.
+pub const LOCATION_OFF: &str = k!("Turn on location for desktop apps to see networks");
+
+const CLIENT_VERSION: u32 = 2;
+
+/// A network as Windows lists it: the row, plus what joining it needs.
+struct Seen {
+    net: WifiNet,
+    /// The saved profile's name, null-terminated.
+    profile: Option<Vec<u16>>,
+    bss: DOT11_BSS_TYPE,
+}
+
+fn seen_from(n: &WLAN_AVAILABLE_NETWORK) -> Seen {
+    let name = &n.strProfileName;
+    let len = name.iter().position(|c| *c == 0).unwrap_or(name.len());
+    let profile = (n.dwFlags & WLAN_AVAILABLE_NETWORK_HAS_PROFILE != 0 && len > 0).then(|| {
+        let mut v = name[..len].to_vec();
+        v.push(0);
+        v
+    });
+    Seen {
+        net: WifiNet {
+            ssid: ssid_text(n.dot11Ssid.uSSIDLength, &n.dot11Ssid.ucSSID),
+            bars: bars_of(n.wlanSignalQuality),
+            secure: n.bSecurityEnabled.as_bool(),
+            connected: n.dwFlags & WLAN_AVAILABLE_NETWORK_CONNECTED != 0,
+        },
+        profile,
+        bss: n.dot11BssType,
+    }
+}
+
+pub struct Wifi {
+    handle: HANDLE,
+    iface: GUID,
+}
+
+// SAFETY: the handle stands for a connection to Windows' Wi-Fi service, whose
+// functions may be called from any thread; nothing else in here changes.
+unsafe impl Send for Wifi {}
+unsafe impl Sync for Wifi {}
+
+impl Drop for Wifi {
+    fn drop(&mut self) {
+        unsafe { WlanCloseHandle(self.handle, None) };
+    }
+}
+
+impl Wifi {
+    /// None when there's no Wi-Fi adapter.
+    pub fn open() -> Option<Wifi> {
+        let (mut version, mut handle) = (0u32, HANDLE::default());
+        if unsafe { WlanOpenHandle(CLIENT_VERSION, None, &mut version, &mut handle) } != 0 {
+            return None;
+        }
+        let mut w = Wifi { handle, iface: GUID::zeroed() };
+        unsafe {
+            let mut list: *mut WLAN_INTERFACE_INFO_LIST = std::ptr::null_mut();
+            if WlanEnumInterfaces(handle, None, &mut list) != 0 || list.is_null() {
+                return None;
+            }
+            let first = ((*list).dwNumberOfItems > 0).then(|| (*list).InterfaceInfo[0].InterfaceGuid);
+            WlanFreeMemory(list.cast());
+            w.iface = first?;
+        }
+        Some(w)
+    }
+
+    /// Starts a scan; Windows fills in the results over the next few seconds.
+    pub fn scan(&self) {
+        unsafe { WlanScan(self.handle, &self.iface, None, None, None) };
+    }
+
+    fn seen(&self) -> Result<Vec<Seen>, String> {
+        unsafe {
+            let mut list: *mut WLAN_AVAILABLE_NETWORK_LIST = std::ptr::null_mut();
+            let r = WlanGetAvailableNetworkList(self.handle, &self.iface, 0, None, &mut list);
+            if r == ERROR_ACCESS_DENIED.0 {
+                return Err(LOCATION_OFF.into());
+            }
+            if r != 0 || list.is_null() {
+                return Err(k!("Windows couldn't list Wi-Fi networks").into());
+            }
+            let first = std::ptr::addr_of!((*list).Network).cast::<WLAN_AVAILABLE_NETWORK>();
+            let items = std::slice::from_raw_parts(first, (*list).dwNumberOfItems as usize);
+            let out = items.iter().map(seen_from).collect();
+            WlanFreeMemory(list.cast());
+            Ok(out)
+        }
+    }
+
+    pub fn networks(&self) -> Result<Vec<WifiNet>, String> {
+        Ok(tidy_networks(self.seen()?.into_iter().map(|s| s.net).collect()))
+    }
+
+    /// Joins the row's network through its saved profile only. The profile
+    /// carries the network's security, so Windows won't join a look-alike
+    /// with the same name. Without one the caller opens Windows' own list.
+    pub fn connect(&self, want: &WifiNet) -> Result<(), String> {
+        let seen = self.seen()?;
+        let mut same = seen.iter().filter(|s| s.net.ssid == want.ssid && s.net.secure == want.secure).peekable();
+        if same.peek().is_none() {
+            return Err(trf("{} is out of range", &[&want.ssid]));
+        }
+        let Some((s, profile)) = same.find_map(|s| s.profile.as_ref().map(|p| (s, p))) else {
+            return Err(NEEDS_PASSWORD.into());
+        };
+        let params = WLAN_CONNECTION_PARAMETERS {
+            wlanConnectionMode: wlan_connection_mode_profile,
+            strProfile: PCWSTR(profile.as_ptr()),
+            pDot11Ssid: std::ptr::null_mut(),
+            pDesiredBssidList: std::ptr::null_mut(),
+            dot11BssType: s.bss,
+            dwFlags: 0,
+        };
+        match unsafe { WlanConnect(self.handle, &self.iface, &params, None) } {
+            0 => Ok(()),
+            _ => Err(trf("Windows couldn't join {}", &[&want.ssid])),
+        }
+    }
+
+    pub fn disconnect(&self) {
+        unsafe { WlanDisconnect(self.handle, &self.iface, None) };
+    }
+
+    /// Whether the adapter is on a network now. Asked of the adapter itself,
+    /// so it answers with Wi-Fi switched off (as "no") and with Location off,
+    /// when Windows won't list networks. Unreadable counts as on none.
+    pub fn joined(&self) -> bool {
+        self.query(wlan_intf_opcode_interface_state, |p| unsafe { *p.cast::<WLAN_INTERFACE_STATE>() }) == Some(wlan_interface_state_connected)
+    }
+
+    /// The name of the network it is on; None when Windows won't say
+    /// (Location off for apps) or it is on none.
+    pub fn joined_name(&self) -> Option<String> {
+        self.query(wlan_intf_opcode_current_connection, |p| {
+            let ssid = unsafe { &(*p.cast::<WLAN_CONNECTION_ATTRIBUTES>()).wlanAssociationAttributes.dot11Ssid };
+            ssid_text(ssid.uSSIDLength, &ssid.ucSSID)
+        })
+        .filter(|s| !s.is_empty())
+    }
+
+    /// One answer about the adapter, read by `read` before Windows' copy is freed.
+    fn query<T>(&self, what: WLAN_INTF_OPCODE, read: impl FnOnce(*const core::ffi::c_void) -> T) -> Option<T> {
+        let (mut size, mut data) = (0u32, std::ptr::null_mut());
+        let r = unsafe { WlanQueryInterface(self.handle, &self.iface, what, None, &mut size, &mut data, None) };
+        if r != 0 || data.is_null() {
+            return None;
+        }
+        let out = read(data.cast_const());
+        unsafe { WlanFreeMemory(data) };
+        Some(out)
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn net(ssid: &str, bars: u8, connected: bool) -> WifiNet {
+        WifiNet { ssid: ssid.into(), bars, secure: true, connected }
+    }
+
+    #[test]
+    fn signal_quality_maps_to_windows_four_bars() {
+        assert_eq!(bars_of(0), 0);
+        assert_eq!(bars_of(10), 1);
+        assert_eq!(bars_of(50), 2);
+        assert_eq!(bars_of(70), 3);
+        assert_eq!(bars_of(100), 4);
+    }
+
+    #[test]
+    fn ssid_reads_only_its_length_and_never_past_32_bytes() {
+        let mut raw = [b'x'; 32];
+        raw[..4].copy_from_slice(b"Home");
+        assert_eq!(ssid_text(4, &raw), "Home");
+        assert_eq!(ssid_text(99, &raw).len(), 32);
+        assert_eq!(ssid_text(0, &raw), "");
+    }
+
+    #[test]
+    fn networks_are_deduped_and_the_connected_one_comes_first() {
+        let got = tidy_networks(vec![
+            net("Cafe", 2, false),
+            net("", 4, false),
+            net("Home", 1, true),
+            net("Cafe", 4, false),
+            net("Attic", 4, false),
+        ]);
+        assert_eq!(got, [net("Home", 1, true), net("Attic", 4, false), net("Cafe", 4, false)]);
+    }
+
+    #[test]
+    fn an_open_network_using_a_secured_networks_name_gets_its_own_row() {
+        let open = WifiNet { secure: false, ..net("Home", 4, false) };
+        let got = tidy_networks(vec![net("Home", 2, false), open.clone()]);
+        assert_eq!(got, [open, net("Home", 2, false)]);
+    }
+}

@@ -1,1 +1,23 @@
-IyBEZXNjcmliZXMgYSBzZXR1cCBmaWxlIGZvciB0aGUgYXBwJ3MgdXBkYXRlciwgc2lnbmVkIHdpdGggdGhlIHVwZGF0ZSBrZXkKIyAoc2VlIG1ha2Uta2V5cy5wczEpLiBUaGUgYXBwIHJlZnVzZXMgYW55dGhpbmcgdGhhdCBkb2Vzbid0IG1hdGNoLgpwYXJhbSgKICAgIFtQYXJhbWV0ZXIoTWFuZGF0b3J5KV1bc3RyaW5nXSRGaWxlLAogICAgW1BhcmFtZXRlcihNYW5kYXRvcnkpXVtzdHJpbmddJFZlcnNpb24sCiAgICBbUGFyYW1ldGVyKE1hbmRhdG9yeSldW3N0cmluZ10kT3V0LAogICAgW3N0cmluZ10kS2V5cwopCiRFcnJvckFjdGlvblByZWZlcmVuY2UgPSAnU3RvcCcKaWYgKC1ub3QgJEtleXMpIHsgJEtleXMgPSBKb2luLVBhdGggKFNwbGl0LVBhdGggKFNwbGl0LVBhdGggJFBTU2NyaXB0Um9vdCkpICdQaXhlbFBlcmNoLUtleXMnIH0KJHNpemUgPSAoR2V0LUl0ZW0gJEZpbGUpLkxlbmd0aAokaGFzaCA9IChHZXQtRmlsZUhhc2ggJEZpbGUgLUFsZ29yaXRobSBTSEEyNTYpLkhhc2guVG9Mb3dlcigpCiRibG9iID0gW0NvbnZlcnRdOjpGcm9tQmFzZTY0U3RyaW5nKFtJTy5GaWxlXTo6UmVhZEFsbFRleHQoKEpvaW4tUGF0aCAkS2V5cyAndXBkYXRlLWtleS50eHQnKSkpCiRrZXkgPSBbU2VjdXJpdHkuQ3J5cHRvZ3JhcGh5LkNuZ0tleV06OkltcG9ydCgkYmxvYiwgW1NlY3VyaXR5LkNyeXB0b2dyYXBoeS5DbmdLZXlCbG9iRm9ybWF0XTo6RWNjUHJpdmF0ZUJsb2IpCiMgV2l0aCBhbm90aGVyIGtleSwgZXZlcnkgaW5zdGFsbGVkIGNvcHkgd291bGQgcmVmdXNlIHRoZSB1cGRhdGUuCiRwdWJsaWMgPSAoJGtleS5FeHBvcnQoW1NlY3VyaXR5LkNyeXB0b2dyYXBoeS5DbmdLZXlCbG9iRm9ybWF0XTo6RWNjUHVibGljQmxvYilbOC4uNzFdIHwgRm9yRWFjaC1PYmplY3QgeyAkXy5Ub1N0cmluZygneDInKSB9KSAtam9pbiAnJwppZiAoJHB1YmxpYyAtbmUgW0lPLkZpbGVdOjpSZWFkQWxsVGV4dCgoSm9pbi1QYXRoIChTcGxpdC1QYXRoICRQU1NjcmlwdFJvb3QpICdyZXNcdXBkYXRlLWtleS50eHQnKSkuVHJpbSgpKSB7IHRocm93ICJUaGUga2V5IGluICRLZXlzIGlzbid0IHRoZSBvbmUgaW4gcmVzXHVwZGF0ZS1rZXkudHh0IiB9CiRlY2RzYSA9IE5ldy1PYmplY3QgU2VjdXJpdHkuQ3J5cHRvZ3JhcGh5LkVDRHNhQ25nKCRrZXkpCiRlY2RzYS5IYXNoQWxnb3JpdGhtID0gW1NlY3VyaXR5LkNyeXB0b2dyYXBoeS5DbmdBbGdvcml0aG1dOjpTaGEyNTYKIyBUaGUgc2FtZSB3b3JkcyBhcyBgc2lnbmVkX3RleHRgIGluIHNyYy91cGRhdGUvb2ZmZXIucnMuCiR0ZXh0ID0gW1RleHQuRW5jb2RpbmddOjpVVEY4LkdldEJ5dGVzKCJQaXhlbFBlcmNoIHVwZGF0ZWBuJFZlcnNpb25gbiRzaXplYG4kaGFzaCIpCiRzaWduYXR1cmUgPSAoJGVjZHNhLlNpZ25EYXRhKCR0ZXh0KSB8IEZvckVhY2gtT2JqZWN0IHsgJF8uVG9TdHJpbmcoJ3gyJykgfSkgLWpvaW4gJycKW0lPLkZpbGVdOjpXcml0ZUFsbFRleHQoJE91dCwgIntgInZlcnNpb25gIjpgIiRWZXJzaW9uYCIsYCJzaXplYCI6JHNpemUsYCJzaGEyNTZgIjpgIiRoYXNoYCIsYCJzaWduYXR1cmVgIjpgIiRzaWduYXR1cmVgIn1gbiIpCg==
+# Describes a setup file for the app's updater, signed with the update key
+# (see make-keys.ps1). The app refuses anything that doesn't match.
+param(
+    [Parameter(Mandatory)][string]$File,
+    [Parameter(Mandatory)][string]$Version,
+    [Parameter(Mandatory)][string]$Out,
+    [string]$Keys
+)
+$ErrorActionPreference = 'Stop'
+if (-not $Keys) { $Keys = Join-Path (Split-Path (Split-Path $PSScriptRoot)) 'PixelPerch-Keys' }
+$size = (Get-Item $File).Length
+$hash = (Get-FileHash $File -Algorithm SHA256).Hash.ToLower()
+$blob = [Convert]::FromBase64String([IO.File]::ReadAllText((Join-Path $Keys 'update-key.txt')))
+$key = [Security.Cryptography.CngKey]::Import($blob, [Security.Cryptography.CngKeyBlobFormat]::EccPrivateBlob)
+# With another key, every installed copy would refuse the update.
+$public = ($key.Export([Security.Cryptography.CngKeyBlobFormat]::EccPublicBlob)[8..71] | ForEach-Object { $_.ToString('x2') }) -join ''
+if ($public -ne [IO.File]::ReadAllText((Join-Path (Split-Path $PSScriptRoot) 'res\update-key.txt')).Trim()) { throw "The key in $Keys isn't the one in res\update-key.txt" }
+$ecdsa = New-Object Security.Cryptography.ECDsaCng($key)
+$ecdsa.HashAlgorithm = [Security.Cryptography.CngAlgorithm]::Sha256
+# The same words as `signed_text` in src/update/offer.rs.
+$text = [Text.Encoding]::UTF8.GetBytes("PixelPerch update`n$Version`n$size`n$hash")
+$signature = ($ecdsa.SignData($text) | ForEach-Object { $_.ToString('x2') }) -join ''
+[IO.File]::WriteAllText($Out, "{`"version`":`"$Version`",`"size`":$size,`"sha256`":`"$hash`",`"signature`":`"$signature`"}`n")

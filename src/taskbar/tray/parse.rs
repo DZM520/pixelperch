@@ -1,1 +1,239 @@
-Ly8hIFdoYXQgYFNoZWxsX05vdGlmeUljb25gIHNlbmRzIHRoZSB0YXNrYmFyLCBhcyBpdCBhcnJpdmVzIGluDQovLyEgYFdNX0NPUFlEQVRBYDogYSBzaWduYXR1cmUsIHRoZSBvcGVyYXRpb24sIHRoZW4gYSBgTk9USUZZSUNPTkRBVEFXYCBpbg0KLy8hIGl0cyAzMi1iaXQgbGF5b3V0IChoYW5kbGVzIGFyZSAzMiBiaXRzIHdpZGUgd2hhdGV2ZXIgdGhlIGFwcCdzIGJpdG5lc3MpLg0KDQpwdWIgY29uc3QgVFJBWV9TSUdOQVRVUkU6IHUzMiA9IDB4MzQ3NV8zNDIzOw0KDQpwdWIgY29uc3QgTklNX0FERDogdTMyID0gMDsNCnB1YiBjb25zdCBOSU1fTU9ESUZZOiB1MzIgPSAxOw0KcHViIGNvbnN0IE5JTV9ERUxFVEU6IHUzMiA9IDI7DQpwdWIgY29uc3QgTklNX1NFVEZPQ1VTOiB1MzIgPSAzOw0KcHViIGNvbnN0IE5JTV9TRVRWRVJTSU9OOiB1MzIgPSA0Ow0KDQpwdWIgY29uc3QgTklGX01FU1NBR0U6IHUzMiA9IDB4MTsNCnB1YiBjb25zdCBOSUZfSUNPTjogdTMyID0gMHgyOw0KcHViIGNvbnN0IE5JRl9USVA6IHUzMiA9IDB4NDsNCnB1YiBjb25zdCBOSUZfU1RBVEU6IHUzMiA9IDB4ODsNCnB1YiBjb25zdCBOSUZfR1VJRDogdTMyID0gMHgyMDsNCg0KcHViIGNvbnN0IE5JU19ISURERU46IHUzMiA9IDB4MTsNCg0KLy8vIE9uZSBgU2hlbGxfTm90aWZ5SWNvbmAgY2FsbC4NCiNbZGVyaXZlKENsb25lLCBEZWJ1ZywgRGVmYXVsdCwgUGFydGlhbEVxKV0NCnB1YiBzdHJ1Y3QgVHJheU1zZyB7DQogICAgcHViIG9wOiB1MzIsDQogICAgcHViIGZsYWdzOiB1MzIsDQogICAgcHViIGh3bmQ6IHUzMiwNCiAgICBwdWIgdWlkOiB1MzIsDQogICAgcHViIGNhbGxiYWNrOiB1MzIsDQogICAgcHViIGljb246IHUzMiwNCiAgICBwdWIgdGlwOiBTdHJpbmcsDQogICAgcHViIHN0YXRlOiB1MzIsDQogICAgcHViIHN0YXRlX21hc2s6IHUzMiwNCiAgICBwdWIgdmVyc2lvbjogdTMyLA0KICAgIHB1YiBndWlkOiBPcHRpb248dTEyOD4sDQp9DQoNCi8vLyBXaGljaCBpY29uIGEgbWVzc2FnZSBpcyBhYm91dDogaXRzIEdVSUQgd2hlbiBpdCBoYXMgb25lLCBlbHNlIGl0cw0KLy8vIHdpbmRvdyBhbmQgaWQuDQojW2Rlcml2ZShDbG9uZSwgQ29weSwgRGVidWcsIFBhcnRpYWxFcSwgRXEsIEhhc2gpXQ0KcHViIGVudW0gVHJheUlkIHsNCiAgICBHdWlkKHUxMjgpLA0KICAgIFdpbmRvdyh1MzIsIHUzMiksDQp9DQoNCmltcGwgVHJheU1zZyB7DQogICAgcHViIGZuIGlkKCZzZWxmKSAtPiBUcmF5SWQgew0KICAgICAgICBtYXRjaCBzZWxmLmd1aWQgew0KICAgICAgICAgICAgU29tZShnKSA9PiBUcmF5SWQ6Okd1aWQoZyksDQogICAgICAgICAgICBOb25lID0+IFRyYXlJZDo6V2luZG93KHNlbGYuaHduZCwgc2VsZi51aWQpLA0KICAgICAgICB9DQogICAgfQ0KfQ0KDQovLy8gUGFyc2VzIGEgYGR3RGF0YSA9PSAxYCBwYXlsb2FkOyBgTm9uZWAgd2hlbiBpdCBpcyB0b28gc2hvcnQgb3Igbm90DQovLy8gc2lnbmVkIGFzIG9uZS4NCnB1YiBmbiBwYXJzZV90cmF5KGJ5dGVzOiAmW3U4XSkgLT4gT3B0aW9uPFRyYXlNc2c+IHsNCiAgICBpZiBieXRlcy5sZW4oKSA8IEhFQURFUiArIE9GRl9USVAgfHwgdTMyX2F0KGJ5dGVzLCAwKT8gIT0gVFJBWV9TSUdOQVRVUkUgew0KICAgICAgICByZXR1cm4gTm9uZTsNCiAgICB9DQogICAgbGV0IG9wID0gdTMyX2F0KGJ5dGVzLCA0KT87DQogICAgbGV0IGJsb2NrID0gJmJ5dGVzW0hFQURFUi4uXTsNCiAgICAvLyBPbmx5IHdoYXQgYm90aCB0aGUgYXBwJ3Mgc2l6ZSBhbmQgdGhlIHBheWxvYWQgY292ZXIuDQogICAgbGV0IHNpemUgPSAodTMyX2F0KGJsb2NrLCAwKT8gYXMgdXNpemUpLm1pbihibG9jay5sZW4oKSk7DQogICAgbGV0IG5pZCA9ICZibG9ja1suLnNpemVdOw0KICAgIGxldCBmaWVsZCA9IHxvZmY6IHVzaXplfCB1MzJfYXQobmlkLCBvZmYpLnVud3JhcF9vcigwKTsNCiAgICBsZXQgZmxhZ3MgPSBmaWVsZChPRkZfRkxBR1MpOw0KICAgIGxldCBndWlkID0gaWYgZmxhZ3MgJiBOSUZfR1VJRCAhPSAwIHsgdTEyOF9hdChuaWQsIE9GRl9HVUlEKSB9IGVsc2UgeyBOb25lIH07DQogICAgU29tZShUcmF5TXNnIHsNCiAgICAgICAgb3AsDQogICAgICAgIGZsYWdzLA0KICAgICAgICBod25kOiBmaWVsZChPRkZfSFdORCksDQogICAgICAgIHVpZDogZmllbGQoT0ZGX1VJRCksDQogICAgICAgIGNhbGxiYWNrOiBmaWVsZChPRkZfQ0FMTEJBQ0spLA0KICAgICAgICBpY29uOiBmaWVsZChPRkZfSUNPTiksDQogICAgICAgIHRpcDogdGV4dF9hdChuaWQsIE9GRl9USVAsIFRJUF9DSEFSUyksDQogICAgICAgIHN0YXRlOiBmaWVsZChPRkZfU1RBVEUpLA0KICAgICAgICBzdGF0ZV9tYXNrOiBmaWVsZChPRkZfU1RBVEVfTUFTSyksDQogICAgICAgIHZlcnNpb246IGZpZWxkKE9GRl9WRVJTSU9OKSwNCiAgICAgICAgZ3VpZCwNCiAgICB9KQ0KfQ0KDQovLy8gUGFyc2VzIGEgYGR3RGF0YSA9PSAzYCBwYXlsb2FkIChhbiBhcHAgYXNraW5nIHdoZXJlIGl0cyBpY29uIGlzKToNCi8vLyAod2hhdCBpdCBhc2tzIGZvciwgd2hpY2ggaWNvbikuDQpwdWIgZm4gcGFyc2VfaWNvbl9xdWVyeShieXRlczogJlt1OF0pIC0+IE9wdGlvbjwodTMyLCBUcmF5SWQpPiB7DQogICAgLy8gW21hZ2ljXVttZXNzYWdlXVtzaXplXVtwYWRkaW5nXVt3aW5kb3ddW2lkXVtHVUlEXQ0KICAgIGxldCBtc2cgPSB1MzJfYXQoYnl0ZXMsIDQpPzsNCiAgICBsZXQgKGh3bmQsIHVpZCkgPSAodTMyX2F0KGJ5dGVzLCAxNik/LCB1MzJfYXQoYnl0ZXMsIDIwKT8pOw0KICAgIGxldCBpZCA9IG1hdGNoIHUxMjhfYXQoYnl0ZXMsIDI0KSB7DQogICAgICAgIFNvbWUoZykgaWYgZyAhPSAwID0+IFRyYXlJZDo6R3VpZChnKSwNCiAgICAgICAgXyA9PiBUcmF5SWQ6OldpbmRvdyhod25kLCB1aWQpLA0KICAgIH07DQogICAgU29tZSgobXNnLCBpZCkpDQp9DQoNCi8vLyBUaGUgcGF5bG9hZCBgcGFyc2VfaWNvbl9xdWVyeWAgcmVhZHMsIGFza2luZyBgd2hhdGAgb2Ygb25lIHdpbmRvdydzIGljb24uDQpwdWIgZm4gaWNvbl9xdWVyeSh3aGF0OiB1MzIsIGh3bmQ6IHUzMiwgdWlkOiB1MzIpIC0+IFZlYzx1OD4gew0KICAgIC8vIFRoZSBzaXplIGlzIE5PVElGWUlDT05JREVOVElGSUVSJ3MgaW4gMzItYml0IGZvcm07IG5vIEdVSUQuDQogICAgbGV0IGhlYWQgPSBbVFJBWV9TSUdOQVRVUkUsIHdoYXQsIDMyLCAwLCBod25kLCB1aWQsIDAsIDAsIDAsIDBdOw0KICAgIGhlYWQuaXRlcigpLmZsYXRfbWFwKHx2fCB2LnRvX2xlX2J5dGVzKCkpLmNvbGxlY3QoKQ0KfQ0KDQovLy8gYFtzaWduYXR1cmVdW29wXWAgYmVmb3JlIHRoZSBpY29uIGRhdGEuDQpjb25zdCBIRUFERVI6IHVzaXplID0gODsNCmNvbnN0IE9GRl9IV05EOiB1c2l6ZSA9IDQ7DQpjb25zdCBPRkZfVUlEOiB1c2l6ZSA9IDg7DQpjb25zdCBPRkZfRkxBR1M6IHVzaXplID0gMTI7DQpjb25zdCBPRkZfQ0FMTEJBQ0s6IHVzaXplID0gMTY7DQpjb25zdCBPRkZfSUNPTjogdXNpemUgPSAyMDsNCmNvbnN0IE9GRl9USVA6IHVzaXplID0gMjQ7DQpjb25zdCBUSVBfQ0hBUlM6IHVzaXplID0gMTI4Ow0KY29uc3QgT0ZGX1NUQVRFOiB1c2l6ZSA9IDI4MDsNCmNvbnN0IE9GRl9TVEFURV9NQVNLOiB1c2l6ZSA9IDI4NDsNCmNvbnN0IE9GRl9WRVJTSU9OOiB1c2l6ZSA9IDgwMDsNCmNvbnN0IE9GRl9HVUlEOiB1c2l6ZSA9IDkzNjsNCg0KZm4gdTMyX2F0KGI6ICZbdThdLCBvZmY6IHVzaXplKSAtPiBPcHRpb248dTMyPiB7DQogICAgU29tZSh1MzI6OmZyb21fbGVfYnl0ZXMoYi5nZXQob2ZmLi5vZmYgKyA0KT8udHJ5X2ludG8oKS5vaygpPykpDQp9DQoNCmZuIHUxMjhfYXQoYjogJlt1OF0sIG9mZjogdXNpemUpIC0+IE9wdGlvbjx1MTI4PiB7DQogICAgU29tZSh1MTI4Ojpmcm9tX2xlX2J5dGVzKGIuZ2V0KG9mZi4ub2ZmICsgMTYpPy50cnlfaW50bygpLm9rKCk/KSkNCn0NCg0KLy8vIFVURi0xNiB0ZXh0IG9mIGF0IG1vc3QgYG1heGAgY2hhcmFjdGVycywgdXAgdG8gaXRzIHRlcm1pbmF0b3Igb3IgdGhlDQovLy8gZW5kIG9mIGBiYC4NCmZuIHRleHRfYXQoYjogJlt1OF0sIG9mZjogdXNpemUsIG1heDogdXNpemUpIC0+IFN0cmluZyB7DQogICAgbGV0IHVuaXRzOiBWZWM8dTE2PiA9IGINCiAgICAgICAgLmdldChvZmYuLikNCiAgICAgICAgLnVud3JhcF9vcl9kZWZhdWx0KCkNCiAgICAgICAgLmNodW5rc19leGFjdCgyKQ0KICAgICAgICAudGFrZShtYXgpDQogICAgICAgIC5tYXAofGN8IHUxNjo6ZnJvbV9sZV9ieXRlcyhbY1swXSwgY1sxXV0pKQ0KICAgICAgICAudGFrZV93aGlsZSh8JnV8IHUgIT0gMCkNCiAgICAgICAgLmNvbGxlY3QoKTsNCiAgICBTdHJpbmc6OmZyb21fdXRmMTZfbG9zc3koJnVuaXRzKQ0KfQ0KDQojW2NmZyh0ZXN0KV0NCnB1YihjcmF0ZSkgbW9kIHRlc3RzIHsNCiAgICB1c2Ugc3VwZXI6Oio7DQoNCiAgICAvLy8gQSBwYXlsb2FkIGFzIGBTaGVsbF9Ob3RpZnlJY29uYCBzZW5kcyBpdCwgY3V0IHRvIGA4ICsgY2Jfc2l6ZWAuDQogICAgI1thbGxvdyhjbGlwcHk6OnRvb19tYW55X2FyZ3VtZW50cyldDQogICAgcHViKGNyYXRlKSBmbiBuaWQoDQogICAgICAgIG9wOiB1MzIsDQogICAgICAgIGNiX3NpemU6IHUzMiwNCiAgICAgICAgZmxhZ3M6IHUzMiwNCiAgICAgICAgaHduZDogdTMyLA0KICAgICAgICB1aWQ6IHUzMiwNCiAgICAgICAgY2I6IHUzMiwNCiAgICAgICAgaWNvbjogdTMyLA0KICAgICAgICB0aXA6ICZzdHIsDQogICAgICAgIHN0YXRlOiB1MzIsDQogICAgICAgIG1hc2s6IHUzMiwNCiAgICAgICAgdmVyc2lvbjogdTMyLA0KICAgICAgICBndWlkOiBPcHRpb248dTEyOD4sDQogICAgKSAtPiBWZWM8dTg+IHsNCiAgICAgICAgbGV0IG11dCBiID0gdmVjIVswdTg7IDggKyA5NTZdOw0KICAgICAgICBsZXQgcHV0ID0gfGI6ICZtdXQgVmVjPHU4Piwgb2ZmOiB1c2l6ZSwgdjogdTMyfCBiWzggKyBvZmYuLjggKyBvZmYgKyA0XS5jb3B5X2Zyb21fc2xpY2UoJnYudG9fbGVfYnl0ZXMoKSk7DQogICAgICAgIGJbMC4uNF0uY29weV9mcm9tX3NsaWNlKCZUUkFZX1NJR05BVFVSRS50b19sZV9ieXRlcygpKTsNCiAgICAgICAgYls0Li44XS5jb3B5X2Zyb21fc2xpY2UoJm9wLnRvX2xlX2J5dGVzKCkpOw0KICAgICAgICBwdXQoJm11dCBiLCAwLCBjYl9zaXplKTsNCiAgICAgICAgcHV0KCZtdXQgYiwgNCwgaHduZCk7DQogICAgICAgIHB1dCgmbXV0IGIsIDgsIHVpZCk7DQogICAgICAgIHB1dCgmbXV0IGIsIDEyLCBmbGFncyB8IGlmIGd1aWQuaXNfc29tZSgpIHsgTklGX0dVSUQgfSBlbHNlIHsgMCB9KTsNCiAgICAgICAgcHV0KCZtdXQgYiwgMTYsIGNiKTsNCiAgICAgICAgcHV0KCZtdXQgYiwgMjAsIGljb24pOw0KICAgICAgICBmb3IgKGksIHUpIGluIHRpcC5lbmNvZGVfdXRmMTYoKS50YWtlKDEyNykuZW51bWVyYXRlKCkgew0KICAgICAgICAgICAgYls4ICsgMjQgKyBpICogMi4uOCArIDI2ICsgaSAqIDJdLmNvcHlfZnJvbV9zbGljZSgmdS50b19sZV9ieXRlcygpKTsNCiAgICAgICAgfQ0KICAgICAgICBwdXQoJm11dCBiLCAyODAsIHN0YXRlKTsNCiAgICAgICAgcHV0KCZtdXQgYiwgMjg0LCBtYXNrKTsNCiAgICAgICAgcHV0KCZtdXQgYiwgODAwLCB2ZXJzaW9uKTsNCiAgICAgICAgaWYgbGV0IFNvbWUoZykgPSBndWlkIHsNCiAgICAgICAgICAgIGJbOCArIDkzNi4uOCArIDk1Ml0uY29weV9mcm9tX3NsaWNlKCZnLnRvX2xlX2J5dGVzKCkpOw0KICAgICAgICB9DQogICAgICAgIGIudHJ1bmNhdGUoOCArIGNiX3NpemUgYXMgdXNpemUpOw0KICAgICAgICBiDQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGFuX2ljb25fcXVlcnlfcmVhZHNfYmFjaygpIHsNCiAgICAgICAgbGV0IHEgPSBpY29uX3F1ZXJ5KDIsIDB4RkZGRl8wMDAxLCA3KTsNCiAgICAgICAgYXNzZXJ0X2VxISgocS5sZW4oKSwgcGFyc2VfaWNvbl9xdWVyeSgmcSkpLCAoNDAsIFNvbWUoKDIsIFRyYXlJZDo6V2luZG93KDB4RkZGRl8wMDAxLCA3KSkpKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHBhcnNlX3JlYWRzX2FuX2FkZF93aXRoX3RpcF9pY29uX2FuZF9jYWxsYmFjaygpIHsNCiAgICAgICAgbGV0IG0gPSBwYXJzZV90cmF5KCZuaWQoMCwgOTU2LCAxIHwgMiB8IDQsIDB4MTIzNCwgNywgMHg4MDAxLCAweDk5LCAiSGkiLCAwLCAwLCAwLCBOb25lKSkudW53cmFwKCk7DQogICAgICAgIGFzc2VydF9lcSEoKG0ub3AsIG0uaHduZCwgbS51aWQsIG0uY2FsbGJhY2ssIG0uaWNvbiwgbS50aXAuYXNfc3RyKCksIG0uZ3VpZCksICgwLCAweDEyMzQsIDcsIDB4ODAwMSwgMHg5OSwgIkhpIiwgTm9uZSkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwYXJzZV9hY2NlcHRzX3YxX3NpemVkX2RhdGEoKSB7DQogICAgICAgIGxldCBtID0gcGFyc2VfdHJheSgmbmlkKDAsIDE1MiwgNCwgMSwgMiwgMCwgMCwgIk9sZCBhcHAgdGlwIiwgMSwgMSwgNCwgU29tZSg1KSkpLnVud3JhcCgpOw0KICAgICAgICBhc3NlcnRfZXEhKChtLnRpcC5hc19zdHIoKSwgbS5zdGF0ZSwgbS52ZXJzaW9uLCBtLmd1aWQpLCAoIk9sZCBhcHAgdGlwIiwgMCwgMCwgTm9uZSkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwYXJzZV9yZWplY3RzX2Ffd3Jvbmdfc2lnbmF0dXJlKCkgew0KICAgICAgICBsZXQgbXV0IGIgPSBuaWQoMCwgOTU2LCAwLCAxLCAxLCAwLCAwLCAiIiwgMCwgMCwgMCwgTm9uZSk7DQogICAgICAgIGJbMF0gPSAwOw0KICAgICAgICBhc3NlcnQhKHBhcnNlX3RyYXkoJmIpLmlzX25vbmUoKSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHBhcnNlX3JlamVjdHNfYV9wYXlsb2FkX3Rvb19zaG9ydF9mb3JfdGhlX2ljb24oKSB7DQogICAgICAgIGxldCBiID0gbmlkKDAsIDk1NiwgMCwgMSwgMSwgMCwgMCwgIiIsIDAsIDAsIDAsIE5vbmUpOw0KICAgICAgICBhc3NlcnQhKHBhcnNlX3RyYXkoJmJbLi44ICsgMjNdKS5pc19ub25lKCkpOw0KICAgICAgICBhc3NlcnQhKHBhcnNlX3RyYXkoJmJbLi44ICsgMjRdKS5pc19zb21lKCkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwYXJzZV9yZWFkc19hX2d1aWRfb25seV91bmRlcl9pdHNfZmxhZygpIHsNCiAgICAgICAgbGV0IG0gPSBwYXJzZV90cmF5KCZuaWQoMSwgOTU2LCAwLCAxLCAxLCAwLCAwLCAiIiwgMCwgMCwgMCwgU29tZSgweEFCQ0QpKSkudW53cmFwKCk7DQogICAgICAgIGFzc2VydF9lcSEoKG0uZ3VpZCwgbS5pZCgpKSwgKFNvbWUoMHhBQkNEKSwgVHJheUlkOjpHdWlkKDB4QUJDRCkpKTsNCiAgICAgICAgbGV0IG11dCBiID0gbmlkKDEsIDk1NiwgMCwgMSwgMSwgMCwgMCwgIiIsIDAsIDAsIDAsIFNvbWUoMHhBQkNEKSk7DQogICAgICAgIGJbOCArIDEyXSAmPSAhKE5JRl9HVUlEIGFzIHU4KTsNCiAgICAgICAgYXNzZXJ0X2VxIShwYXJzZV90cmF5KCZiKS51bndyYXAoKS5pZCgpLCBUcmF5SWQ6OldpbmRvdygxLCAxKSk7DQogICAgfQ0KDQogICAgZm4gcXVlcnkobXNnOiB1MzIsIGh3bmQ6IHUzMiwgdWlkOiB1MzIsIGd1aWQ6IHUxMjgpIC0+IFZlYzx1OD4gew0KICAgICAgICBsZXQgbXV0IGIgPSBWZWM6Om5ldygpOw0KICAgICAgICAvLyBBcyBXaW5kb3dzIDExIHNlbmRzIGl0OiA0IGJ5dGVzIG9mIHBhZGRpbmcgYmVmb3JlIHRoZSB3aW5kb3cuDQogICAgICAgIGZvciB2IGluIFtUUkFZX1NJR05BVFVSRSwgbXNnLCAzMiwgMCwgaHduZCwgdWlkXSB7DQogICAgICAgICAgICBiLmV4dGVuZF9mcm9tX3NsaWNlKCZ2LnRvX2xlX2J5dGVzKCkpOw0KICAgICAgICB9DQogICAgICAgIGIuZXh0ZW5kX2Zyb21fc2xpY2UoJmd1aWQudG9fbGVfYnl0ZXMoKSk7DQogICAgICAgIGINCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gaWNvbl9xdWVyeV9yZWFkc19tZXNzYWdlX2FuZF9pZGVudGl0eSgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShwYXJzZV9pY29uX3F1ZXJ5KCZxdWVyeSgyLCA1LCA2LCAwKSksIFNvbWUoKDIsIFRyYXlJZDo6V2luZG93KDUsIDYpKSkpOw0KICAgICAgICBhc3NlcnRfZXEhKHBhcnNlX2ljb25fcXVlcnkoJnF1ZXJ5KDEsIDUsIDYsIDkpKSwgU29tZSgoMSwgVHJheUlkOjpHdWlkKDkpKSkpOw0KICAgICAgICBhc3NlcnRfZXEhKHBhcnNlX2ljb25fcXVlcnkoJnF1ZXJ5KDEsIDUsIDYsIDkpWy4uMjBdKSwgTm9uZSk7DQogICAgfQ0KfQ0K
+//! What `Shell_NotifyIcon` sends the taskbar, as it arrives in
+//! `WM_COPYDATA`: a signature, the operation, then a `NOTIFYICONDATAW` in
+//! its 32-bit layout (handles are 32 bits wide whatever the app's bitness).
+
+pub const TRAY_SIGNATURE: u32 = 0x3475_3423;
+
+pub const NIM_ADD: u32 = 0;
+pub const NIM_MODIFY: u32 = 1;
+pub const NIM_DELETE: u32 = 2;
+pub const NIM_SETFOCUS: u32 = 3;
+pub const NIM_SETVERSION: u32 = 4;
+
+pub const NIF_MESSAGE: u32 = 0x1;
+pub const NIF_ICON: u32 = 0x2;
+pub const NIF_TIP: u32 = 0x4;
+pub const NIF_STATE: u32 = 0x8;
+pub const NIF_GUID: u32 = 0x20;
+
+pub const NIS_HIDDEN: u32 = 0x1;
+
+/// One `Shell_NotifyIcon` call.
+#[derive(Clone, Debug, Default, PartialEq)]
+pub struct TrayMsg {
+    pub op: u32,
+    pub flags: u32,
+    pub hwnd: u32,
+    pub uid: u32,
+    pub callback: u32,
+    pub icon: u32,
+    pub tip: String,
+    pub state: u32,
+    pub state_mask: u32,
+    pub version: u32,
+    pub guid: Option<u128>,
+}
+
+/// Which icon a message is about: its GUID when it has one, else its
+/// window and id.
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
+pub enum TrayId {
+    Guid(u128),
+    Window(u32, u32),
+}
+
+impl TrayMsg {
+    pub fn id(&self) -> TrayId {
+        match self.guid {
+            Some(g) => TrayId::Guid(g),
+            None => TrayId::Window(self.hwnd, self.uid),
+        }
+    }
+}
+
+/// Parses a `dwData == 1` payload; `None` when it is too short or not
+/// signed as one.
+pub fn parse_tray(bytes: &[u8]) -> Option<TrayMsg> {
+    if bytes.len() < HEADER + OFF_TIP || u32_at(bytes, 0)? != TRAY_SIGNATURE {
+        return None;
+    }
+    let op = u32_at(bytes, 4)?;
+    let block = &bytes[HEADER..];
+    // Only what both the app's size and the payload cover.
+    let size = (u32_at(block, 0)? as usize).min(block.len());
+    let nid = &block[..size];
+    let field = |off: usize| u32_at(nid, off).unwrap_or(0);
+    let flags = field(OFF_FLAGS);
+    let guid = if flags & NIF_GUID != 0 { u128_at(nid, OFF_GUID) } else { None };
+    Some(TrayMsg {
+        op,
+        flags,
+        hwnd: field(OFF_HWND),
+        uid: field(OFF_UID),
+        callback: field(OFF_CALLBACK),
+        icon: field(OFF_ICON),
+        tip: text_at(nid, OFF_TIP, TIP_CHARS),
+        state: field(OFF_STATE),
+        state_mask: field(OFF_STATE_MASK),
+        version: field(OFF_VERSION),
+        guid,
+    })
+}
+
+/// Parses a `dwData == 3` payload (an app asking where its icon is):
+/// (what it asks for, which icon).
+pub fn parse_icon_query(bytes: &[u8]) -> Option<(u32, TrayId)> {
+    // [magic][message][size][padding][window][id][GUID]
+    let msg = u32_at(bytes, 4)?;
+    let (hwnd, uid) = (u32_at(bytes, 16)?, u32_at(bytes, 20)?);
+    let id = match u128_at(bytes, 24) {
+        Some(g) if g != 0 => TrayId::Guid(g),
+        _ => TrayId::Window(hwnd, uid),
+    };
+    Some((msg, id))
+}
+
+/// The payload `parse_icon_query` reads, asking `what` of one window's icon.
+pub fn icon_query(what: u32, hwnd: u32, uid: u32) -> Vec<u8> {
+    // The size is NOTIFYICONIDENTIFIER's in 32-bit form; no GUID.
+    let head = [TRAY_SIGNATURE, what, 32, 0, hwnd, uid, 0, 0, 0, 0];
+    head.iter().flat_map(|v| v.to_le_bytes()).collect()
+}
+
+/// `[signature][op]` before the icon data.
+const HEADER: usize = 8;
+const OFF_HWND: usize = 4;
+const OFF_UID: usize = 8;
+const OFF_FLAGS: usize = 12;
+const OFF_CALLBACK: usize = 16;
+const OFF_ICON: usize = 20;
+const OFF_TIP: usize = 24;
+const TIP_CHARS: usize = 128;
+const OFF_STATE: usize = 280;
+const OFF_STATE_MASK: usize = 284;
+const OFF_VERSION: usize = 800;
+const OFF_GUID: usize = 936;
+
+fn u32_at(b: &[u8], off: usize) -> Option<u32> {
+    Some(u32::from_le_bytes(b.get(off..off + 4)?.try_into().ok()?))
+}
+
+fn u128_at(b: &[u8], off: usize) -> Option<u128> {
+    Some(u128::from_le_bytes(b.get(off..off + 16)?.try_into().ok()?))
+}
+
+/// UTF-16 text of at most `max` characters, up to its terminator or the
+/// end of `b`.
+fn text_at(b: &[u8], off: usize, max: usize) -> String {
+    let units: Vec<u16> = b
+        .get(off..)
+        .unwrap_or_default()
+        .chunks_exact(2)
+        .take(max)
+        .map(|c| u16::from_le_bytes([c[0], c[1]]))
+        .take_while(|&u| u != 0)
+        .collect();
+    String::from_utf16_lossy(&units)
+}
+
+#[cfg(test)]
+pub(crate) mod tests {
+    use super::*;
+
+    /// A payload as `Shell_NotifyIcon` sends it, cut to `8 + cb_size`.
+    #[allow(clippy::too_many_arguments)]
+    pub(crate) fn nid(
+        op: u32,
+        cb_size: u32,
+        flags: u32,
+        hwnd: u32,
+        uid: u32,
+        cb: u32,
+        icon: u32,
+        tip: &str,
+        state: u32,
+        mask: u32,
+        version: u32,
+        guid: Option<u128>,
+    ) -> Vec<u8> {
+        let mut b = vec![0u8; 8 + 956];
+        let put = |b: &mut Vec<u8>, off: usize, v: u32| b[8 + off..8 + off + 4].copy_from_slice(&v.to_le_bytes());
+        b[0..4].copy_from_slice(&TRAY_SIGNATURE.to_le_bytes());
+        b[4..8].copy_from_slice(&op.to_le_bytes());
+        put(&mut b, 0, cb_size);
+        put(&mut b, 4, hwnd);
+        put(&mut b, 8, uid);
+        put(&mut b, 12, flags | if guid.is_some() { NIF_GUID } else { 0 });
+        put(&mut b, 16, cb);
+        put(&mut b, 20, icon);
+        for (i, u) in tip.encode_utf16().take(127).enumerate() {
+            b[8 + 24 + i * 2..8 + 26 + i * 2].copy_from_slice(&u.to_le_bytes());
+        }
+        put(&mut b, 280, state);
+        put(&mut b, 284, mask);
+        put(&mut b, 800, version);
+        if let Some(g) = guid {
+            b[8 + 936..8 + 952].copy_from_slice(&g.to_le_bytes());
+        }
+        b.truncate(8 + cb_size as usize);
+        b
+    }
+
+    #[test]
+    fn an_icon_query_reads_back() {
+        let q = icon_query(2, 0xFFFF_0001, 7);
+        assert_eq!((q.len(), parse_icon_query(&q)), (40, Some((2, TrayId::Window(0xFFFF_0001, 7)))));
+    }
+
+    #[test]
+    fn parse_reads_an_add_with_tip_icon_and_callback() {
+        let m = parse_tray(&nid(0, 956, 1 | 2 | 4, 0x1234, 7, 0x8001, 0x99, "Hi", 0, 0, 0, None)).unwrap();
+        assert_eq!((m.op, m.hwnd, m.uid, m.callback, m.icon, m.tip.as_str(), m.guid), (0, 0x1234, 7, 0x8001, 0x99, "Hi", None));
+    }
+
+    #[test]
+    fn parse_accepts_v1_sized_data() {
+        let m = parse_tray(&nid(0, 152, 4, 1, 2, 0, 0, "Old app tip", 1, 1, 4, Some(5))).unwrap();
+        assert_eq!((m.tip.as_str(), m.state, m.version, m.guid), ("Old app tip", 0, 0, None));
+    }
+
+    #[test]
+    fn parse_rejects_a_wrong_signature() {
+        let mut b = nid(0, 956, 0, 1, 1, 0, 0, "", 0, 0, 0, None);
+        b[0] = 0;
+        assert!(parse_tray(&b).is_none());
+    }
+
+    #[test]
+    fn parse_rejects_a_payload_too_short_for_the_icon() {
+        let b = nid(0, 956, 0, 1, 1, 0, 0, "", 0, 0, 0, None);
+        assert!(parse_tray(&b[..8 + 23]).is_none());
+        assert!(parse_tray(&b[..8 + 24]).is_some());
+    }
+
+    #[test]
+    fn parse_reads_a_guid_only_under_its_flag() {
+        let m = parse_tray(&nid(1, 956, 0, 1, 1, 0, 0, "", 0, 0, 0, Some(0xABCD))).unwrap();
+        assert_eq!((m.guid, m.id()), (Some(0xABCD), TrayId::Guid(0xABCD)));
+        let mut b = nid(1, 956, 0, 1, 1, 0, 0, "", 0, 0, 0, Some(0xABCD));
+        b[8 + 12] &= !(NIF_GUID as u8);
+        assert_eq!(parse_tray(&b).unwrap().id(), TrayId::Window(1, 1));
+    }
+
+    fn query(msg: u32, hwnd: u32, uid: u32, guid: u128) -> Vec<u8> {
+        let mut b = Vec::new();
+        // As Windows 11 sends it: 4 bytes of padding before the window.
+        for v in [TRAY_SIGNATURE, msg, 32, 0, hwnd, uid] {
+            b.extend_from_slice(&v.to_le_bytes());
+        }
+        b.extend_from_slice(&guid.to_le_bytes());
+        b
+    }
+
+    #[test]
+    fn icon_query_reads_message_and_identity() {
+        assert_eq!(parse_icon_query(&query(2, 5, 6, 0)), Some((2, TrayId::Window(5, 6))));
+        assert_eq!(parse_icon_query(&query(1, 5, 6, 9)), Some((1, TrayId::Guid(9))));
+        assert_eq!(parse_icon_query(&query(1, 5, 6, 9)[..20]), None);
+    }
+}

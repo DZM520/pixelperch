@@ -1,1 +1,390 @@
-Ly8hIENsaXBib2FyZCBoaXN0b3J5OiBuZXdlc3QgZmlyc3QsIHBpbm5lZCBpdGVtcyBrZXB0LCB1bnBpbm5lZCBjYXBwZWQsDQovLyEgc2F2ZWQgYXMgSlNPTiBpbiB0aGUgZGF0YSBmb2xkZXIgKGF0b21pYyB0ZW1wLXRoZW4tcmVuYW1lKS4NCg0KdXNlIHN0ZDo6aW87DQp1c2Ugc3RkOjpwYXRoOjpQYXRoOw0KDQp1c2Ugc2VyZGU6OntEZXNlcmlhbGl6ZSwgU2VyaWFsaXplfTsNCg0KdXNlIGNyYXRlOjprZXB0Ow0KDQpwdWIgY29uc3QgTUFYX1RFWFRfQllURVM6IHVzaXplID0gMSA8PCAyMDsNCnB1YiBjb25zdCBNQVhfSU1BR0VfQllURVM6IHVzaXplID0gMjUgPDwgMjA7DQpwdWIgY29uc3QgTUFYX0lNQUdFX0RJUl9CWVRFUzogdTY0ID0gMjAwIDw8IDIwOw0KLy8vIEFsbCBrZXB0IHRleHQgdG9nZXRoZXI7IGtlZXBzIHRoZSBoaXN0b3J5IGZpbGUgc21hbGwuDQpwdWIgY29uc3QgTUFYX1RPVEFMX1RFWFRfQllURVM6IHVzaXplID0gMjAgPDwgMjA7DQoNCiNbZGVyaXZlKENsb25lLCBDb3B5LCBEZWJ1ZywgUGFydGlhbEVxLCBFcSwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldDQpwdWIgZW51bSBDbGlwS2luZCB7DQogICAgVGV4dCwNCiAgICBMaW5rLA0KICAgIEltYWdlLA0KICAgIEZpbGVzLA0KfQ0KDQojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldDQpwdWIgc3RydWN0IENsaXBJdGVtIHsNCiAgICBwdWIgaWQ6IHU2NCwNCiAgICBwdWIga2luZDogQ2xpcEtpbmQsDQogICAgcHViIHRleHQ6IE9wdGlvbjxTdHJpbmc+LA0KICAgIHB1YiBmaWxlczogVmVjPFN0cmluZz4sDQogICAgcHViIGltYWdlX2ZpbGU6IE9wdGlvbjxTdHJpbmc+LA0KICAgIHB1YiBwaW5uZWQ6IGJvb2wsDQogICAgcHViIGF0X21zOiBpNjQsDQogICAgLy8vIENvcGllZCBmcm9tIGEgcGFzc3dvcmQgbWFuYWdlciBvciBhbiBhcHAgdGhhdCBhc2tlZCB0byBzdGF5IG91dCBvZg0KICAgIC8vLyBoaXN0b3J5OiBzaG93biBtYXNrZWQsIGtlcHQgZW5jcnlwdGVkIG9uIGRpc2ssIG5ldmVyIHNlYXJjaGVkLg0KICAgICNbc2VyZGUoZGVmYXVsdCldDQogICAgcHViIHByaXZhdGU6IGJvb2wsDQogICAgLy8vIFRoZSBwcm9ncmFtIGl0IHdhcyBjb3BpZWQgZnJvbSAoZmlsZSBuYW1lKSwgd2hlbiBrbm93bi4NCiAgICAjW3NlcmRlKGRlZmF1bHQpXQ0KICAgIHB1YiBhcHA6IE9wdGlvbjxTdHJpbmc+LA0KfQ0KDQojW2Rlcml2ZShEZWJ1ZywgRGVmYXVsdCldDQpwdWIgc3RydWN0IENsaXBTdG9yZSB7DQogICAgLy8vIE5ld2VzdCBmaXJzdC4NCiAgICBwdWIgaXRlbXM6IFZlYzxDbGlwSXRlbT4sDQogICAgbWF4X3VucGlubmVkOiB1c2l6ZSwNCn0NCg0KaW1wbCBDbGlwU3RvcmUgew0KICAgIHB1YiBmbiBuZXcobWF4X3VucGlubmVkOiB1c2l6ZSkgLT4gU2VsZiB7DQogICAgICAgIENsaXBTdG9yZSB7IGl0ZW1zOiBWZWM6Om5ldygpLCBtYXhfdW5waW5uZWQgfQ0KICAgIH0NCg0KICAgIC8vLyBBZGRzIGBpdGVtYCBhcyB0aGUgbmV3ZXN0LiBDb3B5aW5nIHRoZSBzYW1lIHRoaW5nIGFnYWluIGJ1bXBzIHRoZQ0KICAgIC8vLyBuZXdlc3QgaXRlbSBpbnN0ZWFkIG9mIGR1cGxpY2F0aW5nIGl0LiBSZXR1cm5zIGltYWdlIGZpbGVzIHRoYXQNCiAgICAvLy8gcHJ1bmluZyBkcm9wcGVkLCBmb3IgdGhlIGNhbGxlciB0byBkZWxldGUuDQogICAgcHViIGZuIGFkZCgmbXV0IHNlbGYsIGl0ZW06IENsaXBJdGVtKSAtPiBWZWM8U3RyaW5nPiB7DQogICAgICAgIGlmIGxldCBTb21lKHRvcCkgPSBzZWxmLml0ZW1zLmZpcnN0X211dCgpIHsNCiAgICAgICAgICAgIGlmIHNhbWVfY29udGVudCh0b3AsICZpdGVtKSB7DQogICAgICAgICAgICAgICAgdG9wLmF0X21zID0gaXRlbS5hdF9tczsNCiAgICAgICAgICAgICAgICByZXR1cm4gVmVjOjpuZXcoKTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgfQ0KICAgICAgICBzZWxmLml0ZW1zLmluc2VydCgwLCBpdGVtKTsNCiAgICAgICAgc2VsZi5wcnVuZSgpDQogICAgfQ0KDQogICAgZm4gcHJ1bmUoJm11dCBzZWxmKSAtPiBWZWM8U3RyaW5nPiB7DQogICAgICAgIGxldCBtdXQgdW5waW5uZWQgPSAwOw0KICAgICAgICBsZXQgbXV0IGRyb3BwZWQgPSBWZWM6Om5ldygpOw0KICAgICAgICBzZWxmLml0ZW1zLnJldGFpbih8aXwgew0KICAgICAgICAgICAgaWYgaS5waW5uZWQgew0KICAgICAgICAgICAgICAgIHJldHVybiB0cnVlOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgdW5waW5uZWQgKz0gMTsNCiAgICAgICAgICAgIGlmIHVucGlubmVkIDw9IHNlbGYubWF4X3VucGlubmVkIHsNCiAgICAgICAgICAgICAgICByZXR1cm4gdHJ1ZTsNCiAgICAgICAgICAgIH0NCiAgICAgICAgICAgIGRyb3BwZWQuZXh0ZW5kKGkuaW1hZ2VfZmlsZS5jbG9uZSgpKTsNCiAgICAgICAgICAgIGZhbHNlDQogICAgICAgIH0pOw0KICAgICAgICBzZWxmLmNhcF90ZXh0KCk7DQogICAgICAgIGRyb3BwZWQNCiAgICB9DQoNCiAgICAvLy8gRHJvcHMgdGhlIG9sZGVzdCB1bnBpbm5lZCB0ZXh0IGl0ZW1zIHVudGlsIGFsbCB0ZXh0IGZpdHMgdGhlIGJ1ZGdldC4NCiAgICBmbiBjYXBfdGV4dCgmbXV0IHNlbGYpIHsNCiAgICAgICAgbGV0IGxlbiA9IHxpOiAmQ2xpcEl0ZW18IGkudGV4dC5hc19yZWYoKS5tYXBfb3IoMCwgfHR8IHQubGVuKCkpOw0KICAgICAgICBsZXQgbXV0IHRvdGFsOiB1c2l6ZSA9IHNlbGYuaXRlbXMuaXRlcigpLm1hcChsZW4pLnN1bSgpOw0KICAgICAgICB3aGlsZSB0b3RhbCA+IE1BWF9UT1RBTF9URVhUX0JZVEVTIHsNCiAgICAgICAgICAgIGxldCBTb21lKGF0KSA9IHNlbGYuaXRlbXMuaXRlcigpLnNraXAoMSkucnBvc2l0aW9uKHxpfCAhaS5waW5uZWQgJiYgbGVuKGkpID4gMCkubWFwKHxwfCBwICsgMSkgZWxzZSB7IGJyZWFrIH07DQogICAgICAgICAgICB0b3RhbCAtPSBsZW4oJnNlbGYuaXRlbXNbYXRdKTsNCiAgICAgICAgICAgIHNlbGYuaXRlbXMucmVtb3ZlKGF0KTsNCiAgICAgICAgfQ0KICAgIH0NCg0KICAgIC8vLyBDaGFuZ2VzIHRoZSBjYXAgb24gdW5waW5uZWQgaXRlbXM7IHJldHVybnMgcHJ1bmVkIGltYWdlIGZpbGVzLg0KICAgIHB1YiBmbiBzZXRfbWF4KCZtdXQgc2VsZiwgbWF4X3VucGlubmVkOiB1c2l6ZSkgLT4gVmVjPFN0cmluZz4gew0KICAgICAgICBzZWxmLm1heF91bnBpbm5lZCA9IG1heF91bnBpbm5lZDsNCiAgICAgICAgc2VsZi5wcnVuZSgpDQogICAgfQ0KDQogICAgcHViIGZuIHBpbigmbXV0IHNlbGYsIGlkOiB1NjQsIG9uOiBib29sKSB7DQogICAgICAgIGlmIGxldCBTb21lKGkpID0gc2VsZi5pdGVtcy5pdGVyX211dCgpLmZpbmQofGl8IGkuaWQgPT0gaWQpIHsNCiAgICAgICAgICAgIGkucGlubmVkID0gb247DQogICAgICAgIH0NCiAgICB9DQoNCiAgICAvLy8gUmVtb3ZlcyBhbiBpdGVtOyByZXR1cm5zIGl0cyBpbWFnZSBmaWxlLCBpZiBhbnksIGZvciBkZWxldGlvbi4NCiAgICBwdWIgZm4gcmVtb3ZlKCZtdXQgc2VsZiwgaWQ6IHU2NCkgLT4gT3B0aW9uPFN0cmluZz4gew0KICAgICAgICBsZXQgYXQgPSBzZWxmLml0ZW1zLml0ZXIoKS5wb3NpdGlvbih8aXwgaS5pZCA9PSBpZCk/Ow0KICAgICAgICBzZWxmLml0ZW1zLnJlbW92ZShhdCkuaW1hZ2VfZmlsZQ0KICAgIH0NCg0KICAgIHB1YiBmbiBjbGVhcl91bnBpbm5lZCgmbXV0IHNlbGYpIC0+IFZlYzxTdHJpbmc+IHsNCiAgICAgICAgbGV0IG11dCBkcm9wcGVkID0gVmVjOjpuZXcoKTsNCiAgICAgICAgc2VsZi5pdGVtcy5yZXRhaW4ofGl8IHsNCiAgICAgICAgICAgIGlmICFpLnBpbm5lZCB7DQogICAgICAgICAgICAgICAgZHJvcHBlZC5leHRlbmQoaS5pbWFnZV9maWxlLmNsb25lKCkpOw0KICAgICAgICAgICAgfQ0KICAgICAgICAgICAgaS5waW5uZWQNCiAgICAgICAgfSk7DQogICAgICAgIGRyb3BwZWQNCiAgICB9DQoNCiAgICAvLy8gSXRlbXMgd2hvc2UgdGV4dCBvciBmaWxlIG5hbWVzIGNvbnRhaW4gYHFgIChhbnkgY2FzZSksIGluIGB0YWJgLg0KICAgIHB1YiBmbiBzZWFyY2goJnNlbGYsIHE6ICZzdHIsIHRhYjogT3B0aW9uPENsaXBLaW5kPikgLT4gVmVjPCZDbGlwSXRlbT4gew0KICAgICAgICBsZXQgcSA9IHEudHJpbSgpLnRvX2xvd2VyY2FzZSgpOw0KICAgICAgICBzZWxmLml0ZW1zDQogICAgICAgICAgICAuaXRlcigpDQogICAgICAgICAgICAuZmlsdGVyKHxpfCB0YWIuaXNfbm9uZV9vcih8dHwgaS5raW5kID09IHQpKQ0KICAgICAgICAgICAgLmZpbHRlcih8aXwgew0KICAgICAgICAgICAgICAgIHEuaXNfZW1wdHkoKQ0KICAgICAgICAgICAgICAgICAgICB8fCAhaS5wcml2YXRlICYmIGkudGV4dC5hc19yZWYoKS5pc19zb21lX2FuZCh8dHwgdC50b19sb3dlcmNhc2UoKS5jb250YWlucygmcSkpDQogICAgICAgICAgICAgICAgICAgIHx8IGkuZmlsZXMuaXRlcigpLmFueSh8ZnwgZi50b19sb3dlcmNhc2UoKS5jb250YWlucygmcSkpDQogICAgICAgICAgICB9KQ0KICAgICAgICAgICAgLmNvbGxlY3QoKQ0KICAgIH0NCg0KICAgIC8vLyBXcml0ZXMgYDxwYXRoPi50bXBgLCB0aGVuIHJlbmFtZXMgaXQgb3ZlciBgcGF0aGAuDQogICAgLy8vIFByaXZhdGUgdGV4dCBpcyBzZWFsZWQgKERQQVBJKSBmaXJzdDsgaWYgc2VhbGluZyBmYWlscyB0aGUgdGV4dCBpcw0KICAgIC8vLyBsZWZ0IG91dCByYXRoZXIgdGhhbiB3cml0dGVuIGluIHRoZSBjbGVhci4NCiAgICBwdWIgZm4gc2F2ZSgmc2VsZiwgcGF0aDogJlBhdGgpIC0+IGlvOjpSZXN1bHQ8KCk+IHsNCiAgICAgICAgbGV0IGl0ZW1zOiBWZWM8Q2xpcEl0ZW0+ID0gc2VsZg0KICAgICAgICAgICAgLml0ZW1zDQogICAgICAgICAgICAuaXRlcigpDQogICAgICAgICAgICAubWFwKHxpfCBtYXRjaCAoJmkudGV4dCwgaS5wcml2YXRlKSB7DQogICAgICAgICAgICAgICAgKFNvbWUodCksIHRydWUpID0+IENsaXBJdGVtIHsgdGV4dDogc3VwZXI6OnNlY3JldDo6c2VhbCh0KSwgLi5pLmNsb25lKCkgfSwNCiAgICAgICAgICAgICAgICBfID0+IGkuY2xvbmUoKSwNCiAgICAgICAgICAgIH0pDQogICAgICAgICAgICAuY29sbGVjdCgpOw0KICAgICAgICBsZXQganNvbiA9IHNlcmRlX2pzb246OnRvX3ZlYygmaXRlbXMpLm1hcF9lcnIoaW86OkVycm9yOjpvdGhlcik/Ow0KICAgICAgICBrZXB0Ojp3cml0ZShwYXRoLCBqc29uKQ0KICAgIH0NCg0KICAgIC8vLyBBIG1pc3Npbmcgb3IgdW5yZWFkYWJsZSBmaWxlIGdpdmVzIGFuIGVtcHR5IGhpc3RvcnkuDQogICAgcHViIGZuIGxvYWQocGF0aDogJlBhdGgsIG1heDogdXNpemUpIC0+IENsaXBTdG9yZSB7DQogICAgICAgIGxldCBpdGVtcyA9IGtlcHQ6OnJlYWQocGF0aCkNCiAgICAgICAgICAgIC5vaygpDQogICAgICAgICAgICAuYW5kX3RoZW4ofGJ8IHNlcmRlX2pzb246OmZyb21fc2xpY2U6OjxWZWM8Q2xpcEl0ZW0+PigmYikub2soKSkNCiAgICAgICAgICAgIC51bndyYXBfb3JfZGVmYXVsdCgpDQogICAgICAgICAgICAuaW50b19pdGVyKCkNCiAgICAgICAgICAgIC5maWx0ZXJfbWFwKHxpfCBtYXRjaCAoJmkudGV4dCwgaS5wcml2YXRlKSB7DQogICAgICAgICAgICAgICAgLy8gVW5yZWFkYWJsZSBzZWFsZWQgdGV4dCAoYW5vdGhlciBhY2NvdW50KSBpcyBkcm9wcGVkLg0KICAgICAgICAgICAgICAgIChTb21lKHQpLCB0cnVlKSA9PiBzdXBlcjo6c2VjcmV0Ojp1bnNlYWwodCkubWFwKHx0fCBDbGlwSXRlbSB7IHRleHQ6IFNvbWUodCksIC4uaSB9KSwNCiAgICAgICAgICAgICAgICBfID0+IFNvbWUoaSksDQogICAgICAgICAgICB9KQ0KICAgICAgICAgICAgLmNvbGxlY3QoKTsNCiAgICAgICAgbGV0IG11dCBzID0gQ2xpcFN0b3JlIHsgaXRlbXMsIG1heF91bnBpbm5lZDogbWF4IH07DQogICAgICAgIHMucHJ1bmUoKTsNCiAgICAgICAgcw0KICAgIH0NCn0NCg0KZm4gc2FtZV9jb250ZW50KGE6ICZDbGlwSXRlbSwgYjogJkNsaXBJdGVtKSAtPiBib29sIHsNCiAgICBhLmtpbmQgPT0gYi5raW5kICYmIGEudGV4dCA9PSBiLnRleHQgJiYgYS5maWxlcyA9PSBiLmZpbGVzICYmIGEua2luZCAhPSBDbGlwS2luZDo6SW1hZ2UNCn0NCg0KLy8vIGBMaW5rYCBmb3IgYSBsb25lIGh0dHAocykgVVJMLCBvdGhlcndpc2UgYFRleHRgLg0KcHViIGZuIGNsYXNzaWZ5X3RleHQoczogJnN0cikgLT4gQ2xpcEtpbmQgew0KICAgIGxldCB0ID0gcy50cmltKCk7DQogICAgbGV0IHVybCA9ICh0LnN0YXJ0c193aXRoKCJodHRwczovLyIpIHx8IHQuc3RhcnRzX3dpdGgoImh0dHA6Ly8iKSkgJiYgIXQuY29udGFpbnMoY2hhcjo6aXNfd2hpdGVzcGFjZSk7DQogICAgaWYgdXJsIHsgQ2xpcEtpbmQ6OkxpbmsgfSBlbHNlIHsgQ2xpcEtpbmQ6OlRleHQgfQ0KfQ0KDQpwdWIgZm4gYWNjZXB0X3RleHQoczogJnN0cikgLT4gYm9vbCB7DQogICAgIXMudHJpbSgpLmlzX2VtcHR5KCkgJiYgcy5sZW4oKSA8PSBNQVhfVEVYVF9CWVRFUw0KfQ0KDQovLy8gSW1hZ2UgZmlsZXMgdG8gZGVsZXRlLCBvbGRlc3QgdW5waW5uZWQgZmlyc3QsIHVudGlsIHRoZSByZXN0IGZpdCBgY2FwYC4NCi8vLyBFYWNoIGVudHJ5IGlzIChmaWxlLCBieXRlcywgcGlubmVkLCBjb3BpZWQgYXQpLg0KcHViIGZuIHBydW5lX2ltYWdlcyhzaXplczogJlsoU3RyaW5nLCB1NjQsIGJvb2wsIGk2NCldLCBjYXA6IHU2NCkgLT4gVmVjPFN0cmluZz4gew0KICAgIGxldCBtdXQgdG90YWw6IHU2NCA9IHNpemVzLml0ZXIoKS5tYXAofHN8IHMuMSkuc3VtKCk7DQogICAgbGV0IG11dCBvbGQ6IFZlYzxfPiA9IHNpemVzLml0ZXIoKS5maWx0ZXIofHN8ICFzLjIpLmNvbGxlY3QoKTsNCiAgICBvbGQuc29ydF9ieV9rZXkofHN8IHMuMyk7DQogICAgbGV0IG11dCBvdXQgPSBWZWM6Om5ldygpOw0KICAgIGZvciAoZmlsZSwgYnl0ZXMsIF8sIF8pIGluIG9sZCB7DQogICAgICAgIGlmIHRvdGFsIDw9IGNhcCB7DQogICAgICAgICAgICBicmVhazsNCiAgICAgICAgfQ0KICAgICAgICB0b3RhbCAtPSBieXRlczsNCiAgICAgICAgb3V0LnB1c2goZmlsZS5jbG9uZSgpKTsNCiAgICB9DQogICAgb3V0DQp9DQoNCiNbY2ZnKHRlc3QpXQ0KbW9kIHRlc3RzIHsNCiAgICB1c2Ugc3VwZXI6Oio7DQoNCiAgICBmbiB0ZXh0KGlkOiB1NjQsIHM6ICZzdHIpIC0+IENsaXBJdGVtIHsNCiAgICAgICAgQ2xpcEl0ZW0geyBpZCwga2luZDogY2xhc3NpZnlfdGV4dChzKSwgdGV4dDogU29tZShzLmludG8oKSksIGZpbGVzOiB2ZWMhW10sIGltYWdlX2ZpbGU6IE5vbmUsIHBpbm5lZDogZmFsc2UsIGF0X21zOiBpZCBhcyBpNjQsIHByaXZhdGU6IGZhbHNlICwgYXBwOiBOb25lfQ0KICAgIH0NCg0KICAgIGZuIGltYWdlKGlkOiB1NjQsIGZpbGU6ICZzdHIpIC0+IENsaXBJdGVtIHsNCiAgICAgICAgQ2xpcEl0ZW0geyBpZCwga2luZDogQ2xpcEtpbmQ6OkltYWdlLCB0ZXh0OiBOb25lLCBmaWxlczogdmVjIVtdLCBpbWFnZV9maWxlOiBTb21lKGZpbGUuaW50bygpKSwgcGlubmVkOiBmYWxzZSwgYXRfbXM6IGlkIGFzIGk2NCwgcHJpdmF0ZTogZmFsc2UgLCBhcHA6IE5vbmV9DQogICAgfQ0KDQogICAgZm4gc2VjcmV0KGlkOiB1NjQsIHM6ICZzdHIpIC0+IENsaXBJdGVtIHsNCiAgICAgICAgQ2xpcEl0ZW0geyBwcml2YXRlOiB0cnVlLCAuLnRleHQoaWQsIHMpIH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gcHJpdmF0ZV90ZXh0X2lzX25ldmVyX3NhdmVkX2FzX3BsYWluX3RleHQoKSB7DQogICAgICAgIGxldCBkID0gdGVtcF9kaXIoInByaXZhdGUiKTsNCiAgICAgICAgbGV0IHBhdGggPSBkLmpvaW4oImNsaXBib2FyZC5qc29uIik7DQogICAgICAgIGxldCBtdXQgcyA9IENsaXBTdG9yZTo6bmV3KDEwKTsNCiAgICAgICAgcy5hZGQoc2VjcmV0KDEsICJodW50ZXIyLXNlY3JldCIpKTsNCiAgICAgICAgcy5zYXZlKCZwYXRoKS51bndyYXAoKTsNCiAgICAgICAgbGV0IHJhdyA9IFN0cmluZzo6ZnJvbV91dGY4X2xvc3N5KCZzdGQ6OmZzOjpyZWFkKCZwYXRoKS51bndyYXAoKSkuaW50b19vd25lZCgpOw0KICAgICAgICBhc3NlcnQhKCFyYXcuY29udGFpbnMoImh1bnRlcjIiKSwgIntyYXd9Iik7DQogICAgICAgIGxldCBiYWNrID0gQ2xpcFN0b3JlOjpsb2FkKCZwYXRoLCAxMCk7DQogICAgICAgIGFzc2VydF9lcSEoYmFjay5pdGVtc1swXS50ZXh0LmFzX2RlcmVmKCksIFNvbWUoImh1bnRlcjItc2VjcmV0IikpOw0KICAgICAgICBhc3NlcnQhKGJhY2suaXRlbXNbMF0ucHJpdmF0ZSk7DQogICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJmQpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBzZWFyY2hfbmV2ZXJfbWF0Y2hlc19wcml2YXRlX3RleHQoKSB7DQogICAgICAgIGxldCBtdXQgcyA9IENsaXBTdG9yZTo6bmV3KDEwKTsNCiAgICAgICAgcy5hZGQoc2VjcmV0KDEsICJodW50ZXIyIikpOw0KICAgICAgICBhc3NlcnQhKHMuc2VhcmNoKCJodW50ZXIiLCBOb25lKS5pc19lbXB0eSgpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLnNlYXJjaCgiIiwgTm9uZSkubGVuKCksIDEsICJzdGlsbCBsaXN0ZWQiKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gdG90YWxfdGV4dF9pc19jYXBwZWRfb2xkZXN0X3VucGlubmVkX2ZpcnN0KCkgew0KICAgICAgICBsZXQgbXV0IHMgPSBDbGlwU3RvcmU6Om5ldygxMDApOw0KICAgICAgICBsZXQgYmlnID0gImEiLnJlcGVhdChNQVhfVEVYVF9CWVRFUyk7DQogICAgICAgIGxldCBuID0gKE1BWF9UT1RBTF9URVhUX0JZVEVTIC8gTUFYX1RFWFRfQllURVMpICsgMzsNCiAgICAgICAgcy5hZGQodGV4dCgwLCAmZm9ybWF0ISgicGlubmVke2JpZ30iKSkpOw0KICAgICAgICBzLnBpbigwLCB0cnVlKTsNCiAgICAgICAgZm9yIGkgaW4gMS4uPW4gew0KICAgICAgICAgICAgcy5hZGQodGV4dChpIGFzIHU2NCwgJmZvcm1hdCEoIntpfXtiaWd9IikpKTsNCiAgICAgICAgfQ0KICAgICAgICBsZXQgdG90YWw6IHVzaXplID0gcy5pdGVtcy5pdGVyKCkuZmlsdGVyX21hcCh8aXwgaS50ZXh0LmFzX3JlZigpKS5tYXAofHR8IHQubGVuKCkpLnN1bSgpOw0KICAgICAgICBhc3NlcnQhKHRvdGFsIDw9IE1BWF9UT1RBTF9URVhUX0JZVEVTICsgTUFYX1RFWFRfQllURVMgKyA4LCAie3RvdGFsfSIpOw0KICAgICAgICBhc3NlcnQhKHMuaXRlbXMuaXRlcigpLmFueSh8aXwgaS5pZCA9PSAwKSwgInBpbm5lZCBrZXB0Iik7DQogICAgICAgIGFzc2VydCEoIXMuaXRlbXMuaXRlcigpLmFueSh8aXwgaS5pZCA9PSAxKSwgIm9sZGVzdCB1bnBpbm5lZCBkcm9wcGVkIik7DQogICAgICAgIGFzc2VydCEocy5pdGVtcy5pdGVyKCkuYW55KHxpfCBpLmlkID09IG4gYXMgdTY0KSwgIm5ld2VzdCBrZXB0Iik7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGxvd2VyaW5nX3RoZV9jYXBfcHJ1bmVzX2FuZF9yZXR1cm5zX2ltYWdlcygpIHsNCiAgICAgICAgbGV0IG11dCBzID0gQ2xpcFN0b3JlOjpuZXcoNSk7DQogICAgICAgIHMuYWRkKGltYWdlKDEsICJhLnBuZyIpKTsNCiAgICAgICAgcy5hZGQodGV4dCgyLCAiYiIpKTsNCiAgICAgICAgcy5hZGQodGV4dCgzLCAiYyIpKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLnNldF9tYXgoMiksIHZlYyFbImEucG5nIi50b19zdHJpbmcoKV0pOw0KICAgICAgICBhc3NlcnRfZXEhKHMuaXRlbXMubGVuKCksIDIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBhZGRfZGVkdXBlc19hZ2FpbnN0X25ld2VzdCgpIHsNCiAgICAgICAgbGV0IG11dCBzID0gQ2xpcFN0b3JlOjpuZXcoMTApOw0KICAgICAgICBzLmFkZCh0ZXh0KDEsICJhIikpOw0KICAgICAgICBzLmFkZCh0ZXh0KDIsICJiIikpOw0KICAgICAgICBzLmFkZCh0ZXh0KDMsICJiIikpOw0KICAgICAgICBhc3NlcnRfZXEhKHMuaXRlbXMubGVuKCksIDIpOw0KICAgICAgICBhc3NlcnRfZXEhKHMuaXRlbXNbMF0udGV4dC5hc19kZXJlZigpLCBTb21lKCJiIikpOw0KICAgICAgICBhc3NlcnRfZXEhKHMuaXRlbXNbMF0uYXRfbXMsIDMsICJidW1wZWQgdG8gdGhlIG5ld2VzdCB0aW1lIik7DQogICAgICAgIHMuYWRkKHRleHQoNCwgImEiKSk7DQogICAgICAgIGFzc2VydF9lcSEocy5pdGVtcy5sZW4oKSwgMywgIm9ubHkgdGhlIG5ld2VzdCBpdGVtIGlzIGNvbXBhcmVkIik7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHBydW5lX2tlZXBzX3Bpbm5lZF9hbmRfY2Fwc191bnBpbm5lZF9hdF9tYXgoKSB7DQogICAgICAgIGxldCBtdXQgcyA9IENsaXBTdG9yZTo6bmV3KDMpOw0KICAgICAgICBzLmFkZCh0ZXh0KDEsICJvbmUiKSk7DQogICAgICAgIHMucGluKDEsIHRydWUpOw0KICAgICAgICBmb3IgKGksIHQpIGluIFsidHdvIiwgInRocmVlIiwgImZvdXIiLCAiZml2ZSJdLml0ZXIoKS5lbnVtZXJhdGUoKSB7DQogICAgICAgICAgICBzLmFkZCh0ZXh0KGkgYXMgdTY0ICsgMiwgdCkpOw0KICAgICAgICB9DQogICAgICAgIGFzc2VydF9lcSEocy5pdGVtcy5sZW4oKSwgNCk7DQogICAgICAgIGFzc2VydCEocy5pdGVtcy5pdGVyKCkuYW55KHxpfCBpLmlkID09IDEgJiYgaS5waW5uZWQpKTsNCiAgICAgICAgYXNzZXJ0ISghcy5pdGVtcy5pdGVyKCkuYW55KHxpfCBpLmlkID09IDIpLCAib2xkZXN0IHVucGlubmVkIHBydW5lZCIpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwcnVuZWRfaW1hZ2VzX2FyZV9yZXR1cm5lZF9mb3JfZGVsZXRpb24oKSB7DQogICAgICAgIGxldCBtdXQgcyA9IENsaXBTdG9yZTo6bmV3KDEpOw0KICAgICAgICBzLmFkZChpbWFnZSgxLCAiYS5wbmciKSk7DQogICAgICAgIGFzc2VydF9lcSEocy5hZGQodGV4dCgyLCAieCIpKSwgdmVjIVsiYS5wbmciLnRvX3N0cmluZygpXSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIHJlbW92ZV9hbmRfY2xlYXJfcmV0dXJuX2ltYWdlX2ZpbGVzKCkgew0KICAgICAgICBsZXQgbXV0IHMgPSBDbGlwU3RvcmU6Om5ldygxMCk7DQogICAgICAgIHMuYWRkKGltYWdlKDEsICJhLnBuZyIpKTsNCiAgICAgICAgcy5hZGQoaW1hZ2UoMiwgImIucG5nIikpOw0KICAgICAgICBzLmFkZCh0ZXh0KDMsICJrZWVwIikpOw0KICAgICAgICBzLnBpbigzLCB0cnVlKTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLnJlbW92ZSgxKSwgU29tZSgiYS5wbmciLmludG8oKSkpOw0KICAgICAgICBhc3NlcnRfZXEhKHMuY2xlYXJfdW5waW5uZWQoKSwgdmVjIVsiYi5wbmciLnRvX3N0cmluZygpXSk7DQogICAgICAgIGFzc2VydF9lcSEocy5pdGVtcy5sZW4oKSwgMSk7DQogICAgfQ0KDQogICAgI1t0ZXN0XQ0KICAgIGZuIGNsYXNzaWZ5X2xpbmtfdnNfdGV4dCgpIHsNCiAgICAgICAgYXNzZXJ0X2VxIShjbGFzc2lmeV90ZXh0KCJodHRwczovL3gueS96IiksIENsaXBLaW5kOjpMaW5rKTsNCiAgICAgICAgYXNzZXJ0X2VxIShjbGFzc2lmeV90ZXh0KCIgIGh0dHA6Ly94LnkgICIpLCBDbGlwS2luZDo6TGluayk7DQogICAgICAgIGFzc2VydF9lcSEoY2xhc3NpZnlfdGV4dCgic2VlIGh0dHBzOi8veC55IiksIENsaXBLaW5kOjpUZXh0KTsNCiAgICAgICAgYXNzZXJ0X2VxIShjbGFzc2lmeV90ZXh0KCJmdHA6Ly94LnkiKSwgQ2xpcEtpbmQ6OlRleHQpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiByZWplY3RzX3RleHRfb3Zlcl8xbWliKCkgew0KICAgICAgICBhc3NlcnQhKGFjY2VwdF90ZXh0KCJoaSIpKTsNCiAgICAgICAgYXNzZXJ0ISghYWNjZXB0X3RleHQoIiIpKTsNCiAgICAgICAgYXNzZXJ0ISghYWNjZXB0X3RleHQoIiBcblx0ICIpKTsNCiAgICAgICAgYXNzZXJ0ISghYWNjZXB0X3RleHQoJiJhIi5yZXBlYXQoTUFYX1RFWFRfQllURVMgKyAxKSkpOw0KICAgICAgICBhc3NlcnQhKGFjY2VwdF90ZXh0KCYiYSIucmVwZWF0KE1BWF9URVhUX0JZVEVTKSkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBzZWFyY2hfaXNfY2FzZV9pbnNlbnNpdGl2ZV9hbmRfZmlsdGVyc190YWIoKSB7DQogICAgICAgIGxldCBtdXQgcyA9IENsaXBTdG9yZTo6bmV3KDEwKTsNCiAgICAgICAgcy5hZGQodGV4dCgxLCAiSGVsbG8gV29ybGQiKSk7DQogICAgICAgIHMuYWRkKHRleHQoMiwgImh0dHBzOi8vaGVsbG8uZXhhbXBsZSIpKTsNCiAgICAgICAgcy5hZGQoQ2xpcEl0ZW0geyBpZDogMywga2luZDogQ2xpcEtpbmQ6OkZpbGVzLCB0ZXh0OiBOb25lLCBmaWxlczogdmVjIVtyIkM6XHhcSEVMTE8udHh0Ii5pbnRvKCldLCBpbWFnZV9maWxlOiBOb25lLCBwaW5uZWQ6IGZhbHNlLCBhdF9tczogMywgcHJpdmF0ZTogZmFsc2UgLCBhcHA6IE5vbmV9KTsNCiAgICAgICAgYXNzZXJ0X2VxIShzLnNlYXJjaCgiaGVsbG8iLCBOb25lKS5sZW4oKSwgMyk7DQogICAgICAgIGxldCBsaW5rcyA9IHMuc2VhcmNoKCJIRUxMTyIsIFNvbWUoQ2xpcEtpbmQ6OkxpbmspKTsNCiAgICAgICAgYXNzZXJ0X2VxIShsaW5rcy5sZW4oKSwgMSk7DQogICAgICAgIGFzc2VydF9lcSEobGlua3NbMF0uaWQsIDIpOw0KICAgICAgICBhc3NlcnRfZXEhKHMuc2VhcmNoKCIiLCBTb21lKENsaXBLaW5kOjpUZXh0KSkubGVuKCksIDEpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBwcnVuZV9pbWFnZXNfcmVtb3Zlc19vbGRlc3RfdW5waW5uZWRfdW50aWxfdW5kZXJfY2FwKCkgew0KICAgICAgICBsZXQgc2l6ZXMgPSB2ZWMhWw0KICAgICAgICAgICAgKCJvbGQucG5nIi50b19zdHJpbmcoKSwgNTAsIGZhbHNlLCAxKSwNCiAgICAgICAgICAgICgicGlubmVkLnBuZyIudG9fc3RyaW5nKCksIDUwLCB0cnVlLCAwKSwNCiAgICAgICAgICAgICgibWlkLnBuZyIudG9fc3RyaW5nKCksIDUwLCBmYWxzZSwgMiksDQogICAgICAgICAgICAoIm5ldy5wbmciLnRvX3N0cmluZygpLCA1MCwgZmFsc2UsIDMpLA0KICAgICAgICBdOw0KICAgICAgICBhc3NlcnRfZXEhKHBydW5lX2ltYWdlcygmc2l6ZXMsIDEyMCksIHZlYyFbIm9sZC5wbmciLnRvX3N0cmluZygpLCAibWlkLnBuZyIudG9fc3RyaW5nKCldKTsNCiAgICAgICAgYXNzZXJ0IShwcnVuZV9pbWFnZXMoJnNpemVzLCA1MDApLmlzX2VtcHR5KCkpOw0KICAgIH0NCg0KICAgIGZuIHRlbXBfZGlyKG5hbWU6ICZzdHIpIC0+IHN0ZDo6cGF0aDo6UGF0aEJ1ZiB7DQogICAgICAgIGxldCBkID0gc3RkOjplbnY6OnRlbXBfZGlyKCkuam9pbihmb3JtYXQhKCJucC1jbGlwLXtuYW1lfS17fSIsIHN0ZDo6cHJvY2Vzczo6aWQoKSkpOw0KICAgICAgICBsZXQgXyA9IHN0ZDo6ZnM6OmNyZWF0ZV9kaXJfYWxsKCZkKTsNCiAgICAgICAgZA0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBzYXZlX2lzX2F0b21pY190ZW1wX3RoZW5fcmVuYW1lKCkgew0KICAgICAgICBsZXQgZCA9IHRlbXBfZGlyKCJzYXZlIik7DQogICAgICAgIGxldCBwYXRoID0gZC5qb2luKCJjbGlwYm9hcmQuanNvbiIpOw0KICAgICAgICBsZXQgbXV0IHMgPSBDbGlwU3RvcmU6Om5ldygxMCk7DQogICAgICAgIHMuYWRkKHRleHQoMSwgImEiKSk7DQogICAgICAgIHMuYWRkKGltYWdlKDIsICJiLnBuZyIpKTsNCiAgICAgICAgcy5zYXZlKCZwYXRoKS51bndyYXAoKTsNCiAgICAgICAgYXNzZXJ0ISghZC5qb2luKCJjbGlwYm9hcmQuanNvbi50bXAiKS5leGlzdHMoKSk7DQogICAgICAgIGxldCBiYWNrID0gQ2xpcFN0b3JlOjpsb2FkKCZwYXRoLCAxMCk7DQogICAgICAgIGFzc2VydF9lcSEoYmFjay5pdGVtcywgcy5pdGVtcyk7DQogICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJmQpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBjb3JydXB0X2ZpbGVfbG9hZHNfZW1wdHkoKSB7DQogICAgICAgIGxldCBkID0gdGVtcF9kaXIoImNvcnJ1cHQiKTsNCiAgICAgICAgbGV0IHBhdGggPSBkLmpvaW4oImNsaXBib2FyZC5qc29uIik7DQogICAgICAgIHN0ZDo6ZnM6OndyaXRlKCZwYXRoLCAie25vdCBqc29uIikudW53cmFwKCk7DQogICAgICAgIGFzc2VydCEoQ2xpcFN0b3JlOjpsb2FkKCZwYXRoLCAxMCkuaXRlbXMuaXNfZW1wdHkoKSk7DQogICAgICAgIGFzc2VydCEoQ2xpcFN0b3JlOjpsb2FkKCZkLmpvaW4oIm1pc3NpbmcuanNvbiIpLCAxMCkuaXRlbXMuaXNfZW1wdHkoKSk7DQogICAgICAgIGxldCBfID0gc3RkOjpmczo6cmVtb3ZlX2Rpcl9hbGwoJmQpOw0KICAgIH0NCn0NCg==
+//! Clipboard history: newest first, pinned items kept, unpinned capped,
+//! saved as JSON in the data folder (atomic temp-then-rename).
+
+use std::io;
+use std::path::Path;
+
+use serde::{Deserialize, Serialize};
+
+use crate::kept;
+
+pub const MAX_TEXT_BYTES: usize = 1 << 20;
+pub const MAX_IMAGE_BYTES: usize = 25 << 20;
+pub const MAX_IMAGE_DIR_BYTES: u64 = 200 << 20;
+/// All kept text together; keeps the history file small.
+pub const MAX_TOTAL_TEXT_BYTES: usize = 20 << 20;
+
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub enum ClipKind {
+    Text,
+    Link,
+    Image,
+    Files,
+}
+
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+pub struct ClipItem {
+    pub id: u64,
+    pub kind: ClipKind,
+    pub text: Option<String>,
+    pub files: Vec<String>,
+    pub image_file: Option<String>,
+    pub pinned: bool,
+    pub at_ms: i64,
+    /// Copied from a password manager or an app that asked to stay out of
+    /// history: shown masked, kept encrypted on disk, never searched.
+    #[serde(default)]
+    pub private: bool,
+    /// The program it was copied from (file name), when known.
+    #[serde(default)]
+    pub app: Option<String>,
+}
+
+#[derive(Debug, Default)]
+pub struct ClipStore {
+    /// Newest first.
+    pub items: Vec<ClipItem>,
+    max_unpinned: usize,
+}
+
+impl ClipStore {
+    pub fn new(max_unpinned: usize) -> Self {
+        ClipStore { items: Vec::new(), max_unpinned }
+    }
+
+    /// Adds `item` as the newest. Copying the same thing again bumps the
+    /// newest item instead of duplicating it. Returns image files that
+    /// pruning dropped, for the caller to delete.
+    pub fn add(&mut self, item: ClipItem) -> Vec<String> {
+        if let Some(top) = self.items.first_mut() {
+            if same_content(top, &item) {
+                top.at_ms = item.at_ms;
+                return Vec::new();
+            }
+        }
+        self.items.insert(0, item);
+        self.prune()
+    }
+
+    fn prune(&mut self) -> Vec<String> {
+        let mut unpinned = 0;
+        let mut dropped = Vec::new();
+        self.items.retain(|i| {
+            if i.pinned {
+                return true;
+            }
+            unpinned += 1;
+            if unpinned <= self.max_unpinned {
+                return true;
+            }
+            dropped.extend(i.image_file.clone());
+            false
+        });
+        self.cap_text();
+        dropped
+    }
+
+    /// Drops the oldest unpinned text items until all text fits the budget.
+    fn cap_text(&mut self) {
+        let len = |i: &ClipItem| i.text.as_ref().map_or(0, |t| t.len());
+        let mut total: usize = self.items.iter().map(len).sum();
+        while total > MAX_TOTAL_TEXT_BYTES {
+            let Some(at) = self.items.iter().skip(1).rposition(|i| !i.pinned && len(i) > 0).map(|p| p + 1) else { break };
+            total -= len(&self.items[at]);
+            self.items.remove(at);
+        }
+    }
+
+    /// Changes the cap on unpinned items; returns pruned image files.
+    pub fn set_max(&mut self, max_unpinned: usize) -> Vec<String> {
+        self.max_unpinned = max_unpinned;
+        self.prune()
+    }
+
+    pub fn pin(&mut self, id: u64, on: bool) {
+        if let Some(i) = self.items.iter_mut().find(|i| i.id == id) {
+            i.pinned = on;
+        }
+    }
+
+    /// Removes an item; returns its image file, if any, for deletion.
+    pub fn remove(&mut self, id: u64) -> Option<String> {
+        let at = self.items.iter().position(|i| i.id == id)?;
+        self.items.remove(at).image_file
+    }
+
+    pub fn clear_unpinned(&mut self) -> Vec<String> {
+        let mut dropped = Vec::new();
+        self.items.retain(|i| {
+            if !i.pinned {
+                dropped.extend(i.image_file.clone());
+            }
+            i.pinned
+        });
+        dropped
+    }
+
+    /// Items whose text or file names contain `q` (any case), in `tab`.
+    pub fn search(&self, q: &str, tab: Option<ClipKind>) -> Vec<&ClipItem> {
+        let q = q.trim().to_lowercase();
+        self.items
+            .iter()
+            .filter(|i| tab.is_none_or(|t| i.kind == t))
+            .filter(|i| {
+                q.is_empty()
+                    || !i.private && i.text.as_ref().is_some_and(|t| t.to_lowercase().contains(&q))
+                    || i.files.iter().any(|f| f.to_lowercase().contains(&q))
+            })
+            .collect()
+    }
+
+    /// Writes `<path>.tmp`, then renames it over `path`.
+    /// Private text is sealed (DPAPI) first; if sealing fails the text is
+    /// left out rather than written in the clear.
+    pub fn save(&self, path: &Path) -> io::Result<()> {
+        let items: Vec<ClipItem> = self
+            .items
+            .iter()
+            .map(|i| match (&i.text, i.private) {
+                (Some(t), true) => ClipItem { text: super::secret::seal(t), ..i.clone() },
+                _ => i.clone(),
+            })
+            .collect();
+        let json = serde_json::to_vec(&items).map_err(io::Error::other)?;
+        kept::write(path, json)
+    }
+
+    /// A missing or unreadable file gives an empty history.
+    pub fn load(path: &Path, max: usize) -> ClipStore {
+        let items = kept::read(path)
+            .ok()
+            .and_then(|b| serde_json::from_slice::<Vec<ClipItem>>(&b).ok())
+            .unwrap_or_default()
+            .into_iter()
+            .filter_map(|i| match (&i.text, i.private) {
+                // Unreadable sealed text (another account) is dropped.
+                (Some(t), true) => super::secret::unseal(t).map(|t| ClipItem { text: Some(t), ..i }),
+                _ => Some(i),
+            })
+            .collect();
+        let mut s = ClipStore { items, max_unpinned: max };
+        s.prune();
+        s
+    }
+}
+
+fn same_content(a: &ClipItem, b: &ClipItem) -> bool {
+    a.kind == b.kind && a.text == b.text && a.files == b.files && a.kind != ClipKind::Image
+}
+
+/// `Link` for a lone http(s) URL, otherwise `Text`.
+pub fn classify_text(s: &str) -> ClipKind {
+    let t = s.trim();
+    let url = (t.starts_with("https://") || t.starts_with("http://")) && !t.contains(char::is_whitespace);
+    if url { ClipKind::Link } else { ClipKind::Text }
+}
+
+pub fn accept_text(s: &str) -> bool {
+    !s.trim().is_empty() && s.len() <= MAX_TEXT_BYTES
+}
+
+/// Image files to delete, oldest unpinned first, until the rest fit `cap`.
+/// Each entry is (file, bytes, pinned, copied at).
+pub fn prune_images(sizes: &[(String, u64, bool, i64)], cap: u64) -> Vec<String> {
+    let mut total: u64 = sizes.iter().map(|s| s.1).sum();
+    let mut old: Vec<_> = sizes.iter().filter(|s| !s.2).collect();
+    old.sort_by_key(|s| s.3);
+    let mut out = Vec::new();
+    for (file, bytes, _, _) in old {
+        if total <= cap {
+            break;
+        }
+        total -= bytes;
+        out.push(file.clone());
+    }
+    out
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn text(id: u64, s: &str) -> ClipItem {
+        ClipItem { id, kind: classify_text(s), text: Some(s.into()), files: vec![], image_file: None, pinned: false, at_ms: id as i64, private: false , app: None}
+    }
+
+    fn image(id: u64, file: &str) -> ClipItem {
+        ClipItem { id, kind: ClipKind::Image, text: None, files: vec![], image_file: Some(file.into()), pinned: false, at_ms: id as i64, private: false , app: None}
+    }
+
+    fn secret(id: u64, s: &str) -> ClipItem {
+        ClipItem { private: true, ..text(id, s) }
+    }
+
+    #[test]
+    fn private_text_is_never_saved_as_plain_text() {
+        let d = temp_dir("private");
+        let path = d.join("clipboard.json");
+        let mut s = ClipStore::new(10);
+        s.add(secret(1, "hunter2-secret"));
+        s.save(&path).unwrap();
+        let raw = String::from_utf8_lossy(&std::fs::read(&path).unwrap()).into_owned();
+        assert!(!raw.contains("hunter2"), "{raw}");
+        let back = ClipStore::load(&path, 10);
+        assert_eq!(back.items[0].text.as_deref(), Some("hunter2-secret"));
+        assert!(back.items[0].private);
+        let _ = std::fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn search_never_matches_private_text() {
+        let mut s = ClipStore::new(10);
+        s.add(secret(1, "hunter2"));
+        assert!(s.search("hunter", None).is_empty());
+        assert_eq!(s.search("", None).len(), 1, "still listed");
+    }
+
+    #[test]
+    fn total_text_is_capped_oldest_unpinned_first() {
+        let mut s = ClipStore::new(100);
+        let big = "a".repeat(MAX_TEXT_BYTES);
+        let n = (MAX_TOTAL_TEXT_BYTES / MAX_TEXT_BYTES) + 3;
+        s.add(text(0, &format!("pinned{big}")));
+        s.pin(0, true);
+        for i in 1..=n {
+            s.add(text(i as u64, &format!("{i}{big}")));
+        }
+        let total: usize = s.items.iter().filter_map(|i| i.text.as_ref()).map(|t| t.len()).sum();
+        assert!(total <= MAX_TOTAL_TEXT_BYTES + MAX_TEXT_BYTES + 8, "{total}");
+        assert!(s.items.iter().any(|i| i.id == 0), "pinned kept");
+        assert!(!s.items.iter().any(|i| i.id == 1), "oldest unpinned dropped");
+        assert!(s.items.iter().any(|i| i.id == n as u64), "newest kept");
+    }
+
+    #[test]
+    fn lowering_the_cap_prunes_and_returns_images() {
+        let mut s = ClipStore::new(5);
+        s.add(image(1, "a.png"));
+        s.add(text(2, "b"));
+        s.add(text(3, "c"));
+        assert_eq!(s.set_max(2), vec!["a.png".to_string()]);
+        assert_eq!(s.items.len(), 2);
+    }
+
+    #[test]
+    fn add_dedupes_against_newest() {
+        let mut s = ClipStore::new(10);
+        s.add(text(1, "a"));
+        s.add(text(2, "b"));
+        s.add(text(3, "b"));
+        assert_eq!(s.items.len(), 2);
+        assert_eq!(s.items[0].text.as_deref(), Some("b"));
+        assert_eq!(s.items[0].at_ms, 3, "bumped to the newest time");
+        s.add(text(4, "a"));
+        assert_eq!(s.items.len(), 3, "only the newest item is compared");
+    }
+
+    #[test]
+    fn prune_keeps_pinned_and_caps_unpinned_at_max() {
+        let mut s = ClipStore::new(3);
+        s.add(text(1, "one"));
+        s.pin(1, true);
+        for (i, t) in ["two", "three", "four", "five"].iter().enumerate() {
+            s.add(text(i as u64 + 2, t));
+        }
+        assert_eq!(s.items.len(), 4);
+        assert!(s.items.iter().any(|i| i.id == 1 && i.pinned));
+        assert!(!s.items.iter().any(|i| i.id == 2), "oldest unpinned pruned");
+    }
+
+    #[test]
+    fn pruned_images_are_returned_for_deletion() {
+        let mut s = ClipStore::new(1);
+        s.add(image(1, "a.png"));
+        assert_eq!(s.add(text(2, "x")), vec!["a.png".to_string()]);
+    }
+
+    #[test]
+    fn remove_and_clear_return_image_files() {
+        let mut s = ClipStore::new(10);
+        s.add(image(1, "a.png"));
+        s.add(image(2, "b.png"));
+        s.add(text(3, "keep"));
+        s.pin(3, true);
+        assert_eq!(s.remove(1), Some("a.png".into()));
+        assert_eq!(s.clear_unpinned(), vec!["b.png".to_string()]);
+        assert_eq!(s.items.len(), 1);
+    }
+
+    #[test]
+    fn classify_link_vs_text() {
+        assert_eq!(classify_text("https://x.y/z"), ClipKind::Link);
+        assert_eq!(classify_text("  http://x.y  "), ClipKind::Link);
+        assert_eq!(classify_text("see https://x.y"), ClipKind::Text);
+        assert_eq!(classify_text("ftp://x.y"), ClipKind::Text);
+    }
+
+    #[test]
+    fn rejects_text_over_1mib() {
+        assert!(accept_text("hi"));
+        assert!(!accept_text(""));
+        assert!(!accept_text(" \n\t "));
+        assert!(!accept_text(&"a".repeat(MAX_TEXT_BYTES + 1)));
+        assert!(accept_text(&"a".repeat(MAX_TEXT_BYTES)));
+    }
+
+    #[test]
+    fn search_is_case_insensitive_and_filters_tab() {
+        let mut s = ClipStore::new(10);
+        s.add(text(1, "Hello World"));
+        s.add(text(2, "https://hello.example"));
+        s.add(ClipItem { id: 3, kind: ClipKind::Files, text: None, files: vec![r"C:\x\HELLO.txt".into()], image_file: None, pinned: false, at_ms: 3, private: false , app: None});
+        assert_eq!(s.search("hello", None).len(), 3);
+        let links = s.search("HELLO", Some(ClipKind::Link));
+        assert_eq!(links.len(), 1);
+        assert_eq!(links[0].id, 2);
+        assert_eq!(s.search("", Some(ClipKind::Text)).len(), 1);
+    }
+
+    #[test]
+    fn prune_images_removes_oldest_unpinned_until_under_cap() {
+        let sizes = vec![
+            ("old.png".to_string(), 50, false, 1),
+            ("pinned.png".to_string(), 50, true, 0),
+            ("mid.png".to_string(), 50, false, 2),
+            ("new.png".to_string(), 50, false, 3),
+        ];
+        assert_eq!(prune_images(&sizes, 120), vec!["old.png".to_string(), "mid.png".to_string()]);
+        assert!(prune_images(&sizes, 500).is_empty());
+    }
+
+    fn temp_dir(name: &str) -> std::path::PathBuf {
+        let d = std::env::temp_dir().join(format!("np-clip-{name}-{}", std::process::id()));
+        let _ = std::fs::create_dir_all(&d);
+        d
+    }
+
+    #[test]
+    fn save_is_atomic_temp_then_rename() {
+        let d = temp_dir("save");
+        let path = d.join("clipboard.json");
+        let mut s = ClipStore::new(10);
+        s.add(text(1, "a"));
+        s.add(image(2, "b.png"));
+        s.save(&path).unwrap();
+        assert!(!d.join("clipboard.json.tmp").exists());
+        let back = ClipStore::load(&path, 10);
+        assert_eq!(back.items, s.items);
+        let _ = std::fs::remove_dir_all(&d);
+    }
+
+    #[test]
+    fn corrupt_file_loads_empty() {
+        let d = temp_dir("corrupt");
+        let path = d.join("clipboard.json");
+        std::fs::write(&path, "{not json").unwrap();
+        assert!(ClipStore::load(&path, 10).items.is_empty());
+        assert!(ClipStore::load(&d.join("missing.json"), 10).items.is_empty());
+        let _ = std::fs::remove_dir_all(&d);
+    }
+}

@@ -1,1 +1,107 @@
-Ly8hIEljb25zIGdyb3dpbmcgdW5kZXIgdGhlIHBvaW50ZXIsIHRoZSBuZWFyZXN0IG1vc3QuCgovLy8gSG93IG11Y2ggbGFyZ2VyIHRoZSBpY29uIHJpZ2h0IHVuZGVyIHRoZSBwb2ludGVyIGdldHMuCnB1YiBjb25zdCBHUk9XVEg6IGYzMiA9IDAuMzU7Ci8vLyBIb3cgZmFyIHRoZSBlZmZlY3QgcmVhY2hlcywgaW4gYnV0dG9ucy4KY29uc3QgUkVBQ0g6IGYzMiA9IDIuMDsKLy8vIE9uZSBmcmFtZSwgYW5kIGhvdyBtdWNoIHRoZSBlZmZlY3QgY29tZXMgb3IgZ29lcyBpbiBpdC4KcHViIGNvbnN0IEZSQU1FX01TOiB1MzIgPSAxNTsKY29uc3QgU1RFUDogZjMyID0gMC4xMjU7Ci8vLyBIb3cgbXVjaCB0aGlja2VyIHRoZSBkb2NrIGdldHMgd2l0aCB0aGUgZWZmZWN0IGZ1bGx5IGluIChESVApLCBzbyB0aGUKLy8vIGxhcmdlc3QgaWNvbiBrZWVwcyBpdHMgcm9vbS4KY29uc3QgU1dFTEw6IGYzMiA9IDEwLjA7CgovLy8gVGhlIGVmZmVjdCBvbiBvbmUgZG9jazogdGhlIHBvaW50ZXIncyBwbGFjZSBhbG9uZyBpdCAoRElQKSwgYW5kIGhvdyBmYXIKLy8vIHRoZSBlZmZlY3QgaGFzIGNvbWUgaW4gKDAgdG8gMSkuCiNbZGVyaXZlKENsb25lLCBDb3B5LCBEZWJ1ZywgRGVmYXVsdCwgUGFydGlhbEVxKV0KcHViIHN0cnVjdCBMZW5zIHsKICAgIHB1YiBhdDogZjMyLAogICAgcHViIHN0cmVuZ3RoOiBmMzIsCiAgICBwdWIgb246IGJvb2wsCn0KCmltcGwgTGVucyB7CiAgICAvLy8gSG93IGxhcmdlIHRoZSBpY29uIGNlbnRyZWQgYXQgYGNlbnRyZWAgaXMsIGJ1dHRvbnMgYmVpbmcgYGNlbGxgIGxvbmcuCiAgICBwdWIgZm4gc2NhbGUoJnNlbGYsIGNlbnRyZTogZjMyLCBjZWxsOiBmMzIpIC0+IGYzMiB7CiAgICAgICAgbGV0IGQgPSAoKGNlbnRyZSAtIHNlbGYuYXQpIC8gY2VsbCkuYWJzKCkgLyBSRUFDSDsKICAgICAgICBpZiBkID49IDEuMCB8fCBzZWxmLnN0cmVuZ3RoIDw9IDAuMCB7CiAgICAgICAgICAgIHJldHVybiAxLjA7CiAgICAgICAgfQogICAgICAgIGxldCBuZWFyID0gKGQgKiBzdGQ6OmYzMjo6Y29uc3RzOjpGUkFDX1BJXzIpLmNvcygpOwogICAgICAgIDEuMCArIEdST1dUSCAqIHNlbGYuZWFzZWQoKSAqIG5lYXIgKiBuZWFyCiAgICB9CgogICAgLy8vIFN0YXJ0cyBhbmQgZW5kcyBnZW50bHkuCiAgICBmbiBlYXNlZCgmc2VsZikgLT4gZjMyIHsKICAgICAgICBzZWxmLnN0cmVuZ3RoICogc2VsZi5zdHJlbmd0aCAqICgzLjAgLSAyLjAgKiBzZWxmLnN0cmVuZ3RoKQogICAgfQoKICAgIC8vLyBIb3cgbXVjaCB0aGlja2VyIHRoZSBkb2NrIGlzIG5vdyAoRElQKS4KICAgIHB1YiBmbiBzd2VsbCgmc2VsZikgLT4gZjMyIHsKICAgICAgICBTV0VMTCAqIHNlbGYuZWFzZWQoKQogICAgfQoKICAgIC8vLyBUaGUgZWZmZWN0IGZ1bGx5IGluLCByaWdodCBhdCBgY2VudHJlYC4KICAgIHB1YiBmbiBmdWxsKGNlbnRyZTogZjMyKSAtPiBMZW5zIHsKICAgICAgICBMZW5zIHsgYXQ6IGNlbnRyZSwgc3RyZW5ndGg6IDEuMCwgb246IHRydWUgfQogICAgfQoKICAgIC8vLyBOZWl0aGVyIGluIG5vciBjb21pbmcuCiAgICBwdWIgZm4gYXRfcmVzdCgmc2VsZikgLT4gYm9vbCB7CiAgICAgICAgIXNlbGYub24gJiYgc2VsZi5zdHJlbmd0aCA8PSAwLjAKICAgIH0KCiAgICAvLy8gVGhlIG5leHQgZnJhbWU7IGBOb25lYCB3aGVuIHRoZSBlZmZlY3QgaXMgZnVsbHkgaW4gb3Igb3V0LiBBIGBwYWNlYAogICAgLy8vIG92ZXIgMSB0YWtlcyBsb25nZXIgKHNlZSBgQmFyU3BlZWRgKS4KICAgIHB1YiBmbiBzdGVwKHNlbGYsIHBhY2U6IGYzMikgLT4gT3B0aW9uPExlbnM+IHsKICAgICAgICBsZXQgdG8gPSBpZiBzZWxmLm9uIHsgMS4wIH0gZWxzZSB7IDAuMCB9OwogICAgICAgIGxldCBieSA9IFNURVAgLyBwYWNlLm1heCgwLjEpOwogICAgICAgIGxldCBzdHJlbmd0aCA9IGlmIHNlbGYub24geyAoc2VsZi5zdHJlbmd0aCArIGJ5KS5taW4oMS4wKSB9IGVsc2UgeyAoc2VsZi5zdHJlbmd0aCAtIGJ5KS5tYXgoMC4wKSB9OwogICAgICAgIChzZWxmLnN0cmVuZ3RoICE9IHRvKS50aGVuX3NvbWUoTGVucyB7IHN0cmVuZ3RoLCAuLnNlbGYgfSkKICAgIH0KfQoKI1tjZmcodGVzdCldCm1vZCB0ZXN0cyB7CiAgICB1c2Ugc3VwZXI6Oio7CgogICAgI1t0ZXN0XQogICAgZm4gdGhlX2ljb25fdW5kZXJfdGhlX3BvaW50ZXJfZ3Jvd3NfbW9zdF9hbmRfZmFyX29uZXNfbm90X2F0X2FsbCgpIHsKICAgICAgICBsZXQgbCA9IExlbnMgeyBhdDogMTAwLjAsIHN0cmVuZ3RoOiAxLjAsIG9uOiB0cnVlIH07CiAgICAgICAgYXNzZXJ0ISgobC5zY2FsZSgxMDAuMCwgMzYuMCkgLSAoMS4wICsgR1JPV1RIKSkuYWJzKCkgPCAxZS01KTsKICAgICAgICBsZXQgKG5lYXIsIG5leHQpID0gKGwuc2NhbGUoMTM2LjAsIDM2LjApLCBsLnNjYWxlKDE2MC4wLCAzNi4wKSk7CiAgICAgICAgYXNzZXJ0IShuZWFyID4gbmV4dCAmJiBuZXh0ID4gMS4wKTsKICAgICAgICBhc3NlcnRfZXEhKGwuc2NhbGUoMjAwLjAsIDM2LjApLCAxLjApOwogICAgICAgIGFzc2VydF9lcSEoTGVucyB7IHN0cmVuZ3RoOiAwLjAsIC4ubCB9LnNjYWxlKDEwMC4wLCAzNi4wKSwgMS4wKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfZG9ja19zd2VsbHNfd2l0aF9pdHNfaWNvbnMoKSB7CiAgICAgICAgYXNzZXJ0X2VxIShMZW5zOjpkZWZhdWx0KCkuc3dlbGwoKSwgMC4wKTsKICAgICAgICBhc3NlcnRfZXEhKExlbnM6OmZ1bGwoMC4wKS5zd2VsbCgpLCBTV0VMTCk7CiAgICAgICAgbGV0IGhhbGYgPSBMZW5zIHsgc3RyZW5ndGg6IDAuNSwgLi5MZW5zOjpmdWxsKDAuMCkgfTsKICAgICAgICBhc3NlcnQhKChoYWxmLnN3ZWxsKCkgLSBTV0VMTCAvIDIuMCkuYWJzKCkgPCAxZS00KTsKICAgICAgICBhc3NlcnQhKExlbnM6OmRlZmF1bHQoKS5hdF9yZXN0KCkgJiYgIWhhbGYuYXRfcmVzdCgpKTsKICAgIH0KCiAgICBmbiBydW4obXV0IGw6IExlbnMsIHBhY2U6IGYzMikgLT4gKGYzMiwgaTMyKSB7CiAgICAgICAgbGV0IG11dCBuID0gMDsKICAgICAgICB3aGlsZSBsZXQgU29tZShuZXh0KSA9IGwuc3RlcChwYWNlKSB7CiAgICAgICAgICAgIChsLCBuKSA9IChuZXh0LCBuICsgMSk7CiAgICAgICAgfQogICAgICAgIChsLnN0cmVuZ3RoLCBuKQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGl0X2NvbWVzX2FuZF9nb2VzX2luX3N0ZXBzX2FuZF90aGVuX3Jlc3RzKCkgewogICAgICAgIGFzc2VydF9lcSEocnVuKExlbnMgeyBhdDogMC4wLCBzdHJlbmd0aDogMC4wLCBvbjogdHJ1ZSB9LCAxLjApLCAoMS4wLCA4KSk7CiAgICAgICAgYXNzZXJ0X2VxIShydW4oTGVucyB7IGF0OiAwLjAsIHN0cmVuZ3RoOiAxLjAsIG9uOiBmYWxzZSB9LCAxLjApLCAoMC4wLCA4KSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9jYWxtX2RvY2tfem9vbXNfaW5fbW9yZV9zdGVwc19hbmRfYV9xdWlja19vbmVfaW5fZmV3ZXIoKSB7CiAgICAgICAgbGV0IHN0ZXBzID0gfHBhY2V8IHJ1bihMZW5zIHsgYXQ6IDAuMCwgc3RyZW5ndGg6IDAuMCwgb246IHRydWUgfSwgcGFjZSk7CiAgICAgICAgYXNzZXJ0X2VxIShzdGVwcygxLjUpLjAsIDEuMCk7CiAgICAgICAgYXNzZXJ0IShzdGVwcygxLjUpLjEgPiA4ICYmIHN0ZXBzKDAuNikuMSA8IDgsICJ7Oj99IHs6P30iLCBzdGVwcygxLjUpLCBzdGVwcygwLjYpKTsKICAgIH0KfQo=
+//! Icons growing under the pointer, the nearest most.
+
+/// How much larger the icon right under the pointer gets.
+pub const GROWTH: f32 = 0.35;
+/// How far the effect reaches, in buttons.
+const REACH: f32 = 2.0;
+/// One frame, and how much the effect comes or goes in it.
+pub const FRAME_MS: u32 = 15;
+const STEP: f32 = 0.125;
+/// How much thicker the dock gets with the effect fully in (DIP), so the
+/// largest icon keeps its room.
+const SWELL: f32 = 10.0;
+
+/// The effect on one dock: the pointer's place along it (DIP), and how far
+/// the effect has come in (0 to 1).
+#[derive(Clone, Copy, Debug, Default, PartialEq)]
+pub struct Lens {
+    pub at: f32,
+    pub strength: f32,
+    pub on: bool,
+}
+
+impl Lens {
+    /// How large the icon centred at `centre` is, buttons being `cell` long.
+    pub fn scale(&self, centre: f32, cell: f32) -> f32 {
+        let d = ((centre - self.at) / cell).abs() / REACH;
+        if d >= 1.0 || self.strength <= 0.0 {
+            return 1.0;
+        }
+        let near = (d * std::f32::consts::FRAC_PI_2).cos();
+        1.0 + GROWTH * self.eased() * near * near
+    }
+
+    /// Starts and ends gently.
+    fn eased(&self) -> f32 {
+        self.strength * self.strength * (3.0 - 2.0 * self.strength)
+    }
+
+    /// How much thicker the dock is now (DIP).
+    pub fn swell(&self) -> f32 {
+        SWELL * self.eased()
+    }
+
+    /// The effect fully in, right at `centre`.
+    pub fn full(centre: f32) -> Lens {
+        Lens { at: centre, strength: 1.0, on: true }
+    }
+
+    /// Neither in nor coming.
+    pub fn at_rest(&self) -> bool {
+        !self.on && self.strength <= 0.0
+    }
+
+    /// The next frame; `None` when the effect is fully in or out. A `pace`
+    /// over 1 takes longer (see `BarSpeed`).
+    pub fn step(self, pace: f32) -> Option<Lens> {
+        let to = if self.on { 1.0 } else { 0.0 };
+        let by = STEP / pace.max(0.1);
+        let strength = if self.on { (self.strength + by).min(1.0) } else { (self.strength - by).max(0.0) };
+        (self.strength != to).then_some(Lens { strength, ..self })
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn the_icon_under_the_pointer_grows_most_and_far_ones_not_at_all() {
+        let l = Lens { at: 100.0, strength: 1.0, on: true };
+        assert!((l.scale(100.0, 36.0) - (1.0 + GROWTH)).abs() < 1e-5);
+        let (near, next) = (l.scale(136.0, 36.0), l.scale(160.0, 36.0));
+        assert!(near > next && next > 1.0);
+        assert_eq!(l.scale(200.0, 36.0), 1.0);
+        assert_eq!(Lens { strength: 0.0, ..l }.scale(100.0, 36.0), 1.0);
+    }
+
+    #[test]
+    fn the_dock_swells_with_its_icons() {
+        assert_eq!(Lens::default().swell(), 0.0);
+        assert_eq!(Lens::full(0.0).swell(), SWELL);
+        let half = Lens { strength: 0.5, ..Lens::full(0.0) };
+        assert!((half.swell() - SWELL / 2.0).abs() < 1e-4);
+        assert!(Lens::default().at_rest() && !half.at_rest());
+    }
+
+    fn run(mut l: Lens, pace: f32) -> (f32, i32) {
+        let mut n = 0;
+        while let Some(next) = l.step(pace) {
+            (l, n) = (next, n + 1);
+        }
+        (l.strength, n)
+    }
+
+    #[test]
+    fn it_comes_and_goes_in_steps_and_then_rests() {
+        assert_eq!(run(Lens { at: 0.0, strength: 0.0, on: true }, 1.0), (1.0, 8));
+        assert_eq!(run(Lens { at: 0.0, strength: 1.0, on: false }, 1.0), (0.0, 8));
+    }
+
+    #[test]
+    fn a_calm_dock_zooms_in_more_steps_and_a_quick_one_in_fewer() {
+        let steps = |pace| run(Lens { at: 0.0, strength: 0.0, on: true }, pace);
+        assert_eq!(steps(1.5).0, 1.0);
+        assert!(steps(1.5).1 > 8 && steps(0.6).1 < 8, "{:?} {:?}", steps(1.5), steps(0.6));
+    }
+}

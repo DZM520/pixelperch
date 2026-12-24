@@ -1,1 +1,168 @@
-IyBXaGF0IHRvIGZpbGwgaW4gYXQgdGhlIE1pY3Jvc29mdCBTdG9yZQoKSW4gUGFydG5lciBDZW50ZXIsIG9uIFBpeGVsUGVyY2gncyBwYWdlLCBjbGljayAqKlN0YXJ0IHN1Ym1pc3Npb24qKi4gVGhlIHBhZ2UKbmFtZXMgYXJlIHRoZSBvbmVzIHRoZXJlLiBDb3B5IHRoZSB0ZXh0cyBhcyB0aGV5IGFyZS4KCiMjIFByaWNpbmcgYW5kIGF2YWlsYWJpbGl0eQoKTGVhdmUgZXZlcnl0aGluZyBhcyBpdCBpcy4gKipCYXNlIHByaWNlKio6IEZyZWUuCgojIyBQcm9wZXJ0aWVzCgotICoqQ2F0ZWdvcnkqKjogUGVyc29uYWxpemF0aW9uLiBObyBzdWJjYXRlZ29yeSBpcyBuZWVkZWQuCi0gKipTZWNvbmQgY2F0ZWdvcnkqKjogUHJvZHVjdGl2aXR5Ci0gKipQZXJzb25hbCBpbmZvcm1hdGlvbioqOiBZZXMKLSAqKlByaXZhY3kgcG9saWN5Kio6IGh0dHBzOi8vZ2l0aHViLmNvbS9Sb3ZlcjEyMTgvUGl4ZWxQZXJjaC9ibG9iL21haW4vUFJJVkFDWS5tZAotICoqV2Vic2l0ZSoqOiBodHRwczovL2dpdGh1Yi5jb20vUm92ZXIxMjE4L1BpeGVsUGVyY2gKLSAqKlN1cHBvcnQgY29udGFjdCoqOiBodHRwczovL2dpdGh1Yi5jb20vUm92ZXIxMjE4L1BpeGVsUGVyY2gvaXNzdWVzCi0gKipQcm9kdWN0IGRlY2xhcmF0aW9ucyoqOiB1bnRpY2sgIldpbmRvd3MgY2FuIGluY2x1ZGUgdGhpcyBwcm9kdWN0J3MgZGF0YSBpbgogIGF1dG9tYXRpYyBiYWNrdXBzIHRvIE9uZURyaXZlIi4gVGhlIGNsaXBib2FyZCBoaXN0b3J5IGJlbG9uZ3Mgb24gdGhlIFBDIG9ubHkuCiAgTGVhdmUgdGhlIG90aGVycyBhcyB0aGV5IGFyZS4KCiMjIEFnZSByYXRpbmdzCgpJdCBpcyBhbiBhcHAsIG5vdCBhIGdhbWUuIEFuc3dlciB0cnV0aGZ1bGx5OyB0aGVzZSBhcmUgdGhlIGZhY3RzOgoKLSBubyB2aW9sZW5jZSwgc2V4LCBkcnVncywgZ2FtYmxpbmcgb3IgYmFkIGxhbmd1YWdlCi0gbm8gY2hhdCBvciBzaGFyaW5nIGJldHdlZW4gdXNlcnMsIG5vIHB1cmNoYXNlcwotIGl0IGRvZXNuJ3QgZmluZCBvdXQgb3Igc2hhcmUgd2hlcmUgdGhlIHVzZXIgaXM6IHRoZSB3ZWF0aGVyIGlzIGZvciBhIHBsYWNlCiAgdGhleSB0eXBlLiBXaW5kb3dzIG9ubHkgYXNrcyBhYm91dCBsb2NhdGlvbiBiZWNhdXNlIGl0IGNvdW50cyB0aGUgbGlzdCBvZgogIFdpLUZpIG5ldHdvcmtzIGFzIHRoYXQKLSBpdCBzaG93cyBwaWN0dXJlcyBmcm9tIHRoZSBpbnRlcm5ldCAod2FsbHBhcGVycykgYW5kIG9wZW5zIHdlYnNpdGVzIGluIHRoZQogIHVzZXIncyBicm93c2VyLCBidXQgaXNuJ3QgYSBicm93c2VyCgojIyBQYWNrYWdlcwoKVXBsb2FkIGBkaXN0XFBpeGVsUGVyY2gtU3RvcmUtPHZlcnNpb24+Lm1zaXhgLiBEZXZpY2UgZmFtaWx5OiBvbmx5IFdpbmRvd3MgMTAvMTEKRGVza3RvcC4KCiMjIFN0b3JlIGxpc3Rpbmc6IEVuZ2xpc2ggKFVuaXRlZCBTdGF0ZXMpCgojIyMgRGVzY3JpcHRpb24KCmBgYHRleHQKUGl4ZWxQZXJjaCBwdXRzIGEgc21hbGwgcGlsbCBhdCB0aGUgdG9wIG9mIHlvdXIgc2NyZWVuLiBQb2ludCBhdCBpdCwgYW5kIGl0IG9wZW5zIGludG8gYW4gaXNsYW5kIHdpdGggdGhlIHRoaW5ncyB5b3UgdXNlIGFsbCBkYXkuIE1vdmUgYXdheSwgYW5kIGl0IGlzIHNtYWxsIGFnYWluLgoKV0hBVCBJUyBJTiBUSEUgSVNMQU5ECuKAoiBNdXNpYzogd2hhdGV2ZXIgcGxheXMgb24geW91ciBQQywgd2l0aCBhIHNlZWsgYmFyLCB2b2x1bWUgYW5kLCBpZiB5b3UgbGlrZSwgc3luY2VkIGx5cmljcwrigKIgU2VhcmNoOiBhcHBzLCBzZXR0aW5ncyBhbmQgZmlsZXMsIHdpdGggQWx0K1NwYWNlCuKAoiBDYWxlbmRhciBhbmQgcmVtaW5kZXJzOiB3cml0ZSAiY2FsbCBtdW0gNnBtIiBhbmQgdGhlIGlzbGFuZCB0ZWxscyB5b3UgdGhlbgrigKIgQ2xpcGJvYXJkIGhpc3Rvcnk6IHBhc3RlLCBwaW4sIHNlYXJjaCBvciBkcmFnIG91dCB3aGF0IHlvdSBjb3BpZWQK4oCiIFF1aWNrIENvbnRyb2xzOiB2b2x1bWUsIGJyaWdodG5lc3MsIFdpLUZpLCBCbHVldG9vdGggYW5kIG1vcmUK4oCiIEZpbGUgc2hlbGY6IGRyb3AgZmlsZXMgb24gdGhlIGlzbGFuZCwgZ28gdG8gYW5vdGhlciBmb2xkZXIsIGFuZCBkcmFnIHRoZW0gb3V0IGFnYWluCuKAoiBUb29sczogc2NyZWVuc2hvdHMsIGFuZCBwaWN0dXJlcywgc291bmQsIHZpZGVvIGFuZCBkb2N1bWVudHMgaW50byBvdGhlciBmb3JtYXRzCuKAoiBXaWRnZXRzOiB3ZWF0aGVyLCB5b3VyIGRyaXZlcyBhbmQgYSB0aW1lcgrigKIgV2FsbHBhcGVyczogcGljayBvbmUsIG9yIGdldCBhIG5ldyBvbmUgZXZlcnkgZGF5CuKAoiBOb3Rlcywgc2NyZWVuIHRpbWUsIG5vdGlmaWNhdGlvbnMsIGEgc21hbGwgdGFzayBtYW5hZ2VyLCBhbmQgbGlua3MgdG8gQUkgYXNzaXN0YW50cwoKRXZlcnkgdGFiIGNhbiBiZSBzd2l0Y2hlZCBvZmYuIFZvbHVtZSwgYnJpZ2h0bmVzcywgQ2FwcyBMb2NrIGFuZCBuZXcgbm90aWZpY2F0aW9ucyBzaG93IGluIHRoZSBpc2xhbmQgZm9yIGEgbW9tZW50LgoKQSBET0NLLCBJRiBZT1UgV0FOVCBPTkUKUGl4ZWxQZXJjaCBhbHNvIGhhcyBhIGdsYXNzIGRvY2sgdGhhdCB5b3UgY2FuIHVzZSBpbiBwbGFjZSBvZiB0aGUgV2luZG93cyB0YXNrYmFyLiBJdCBpcyBvZmYgdW50aWwgeW91IHN3aXRjaCBpdCBvbiBpbiBTZXR0aW5ncywgVGFza2Jhci4gV2hpbGUgaXQgaXMgb24sIHRoZSBXaW5kb3dzIHRhc2tiYXIgaXMgaGlkZGVuOyBzd2l0Y2ggdGhlIGRvY2sgb2ZmIGFuZCBpdCBpcyBiYWNrLgoKUFJFVklFVyBGSUxFUwpTZWxlY3QgYSBmaWxlIGluIEZpbGUgRXhwbG9yZXIgYW5kIHByZXNzIFNwYWNlIHRvIGxvb2sgYXQgaXQuCgpQUklWQVRFCk5vIGFjY291bnQsIG5vIGFkcywgbm8gdHJhY2tpbmcuIFlvdXIgY2xpcGJvYXJkLCBub3RlcyBhbmQgc2NyZWVuIHRpbWUgc3RheSBvbiB5b3VyIFBDLCBhbmQgdGhlaXIgdGV4dCBpcyBlbmNyeXB0ZWQgZm9yIHlvdXIgV2luZG93cyBhY2NvdW50LiBOb3RpZmljYXRpb25zIGFyZSBvbmx5IHNob3duLCBuZXZlciBzYXZlZDsgc3dpdGNoIHRoZSB0YWIgb2ZmIGFuZCB0aGV5IGFyZW4ndCByZWFkLiBUaGUgY29kZSBpcyBvcGVuIGZvciBldmVyeW9uZSB0byByZWFkLgoKR09PRCBUTyBLTk9XCuKAoiBGb3IgV2luZG93cyAxMQrigKIgQ29udmVydGluZyBkb2N1bWVudHMgbmVlZHMgTWljcm9zb2Z0IE9mZmljZSBvciBMaWJyZU9mZmljZSBvbiB0aGUgUEM7IHBpY3R1cmVzLCBzb3VuZCBhbmQgdmlkZW8gbmVlZCBub3RoaW5nCuKAoiBXZWF0aGVyLCB3YWxscGFwZXJzIGFuZCBseXJpY3MgbmVlZCB0aGUgaW50ZXJuZXQK4oCiIFBpeGVsUGVyY2ggaXNuJ3QgbWFkZSBieSBvciBjb25uZWN0ZWQgd2l0aCBNaWNyb3NvZnQKYGBgCgojIyMgU2hvcnQgZGVzY3JpcHRpb24KCmBgYHRleHQKQSBzbWFsbCBwaWxsIGF0IHRoZSB0b3Agb2YgeW91ciBzY3JlZW4gdGhhdCBvcGVucyBpbnRvIG11c2ljLCBzZWFyY2gsIHJlbWluZGVycywgY2xpcGJvYXJkIGhpc3RvcnksIHF1aWNrIGNvbnRyb2xzIGFuZCBtb3JlLiBXaXRoIGFuIG9wdGlvbmFsIGdsYXNzIGRvY2suIE5vIGFjY291bnQsIG5vIGFkcywgbm8gdHJhY2tpbmcuCmBgYAoKIyMjIFdoYXQncyBuZXcgaW4gdGhpcyB2ZXJzaW9uCgpMZWF2ZSBpdCBlbXB0eSB0aGUgZmlyc3QgdGltZS4KCiMjIyBQcm9kdWN0IGZlYXR1cmVzIChvbmUgcGVyIGJveCkKCmBgYHRleHQKTXVzaWMgY29udHJvbHMgd2l0aCBzZWVrIGJhciBhbmQgb3B0aW9uYWwgbHlyaWNzClNlYXJjaCBmb3IgYXBwcywgc2V0dGluZ3MgYW5kIGZpbGVzCkNhbGVuZGFyIHdpdGggcmVtaW5kZXJzIGluIHBsYWluIHdvcmRzCkNsaXBib2FyZCBoaXN0b3J5IHdpdGggcGlucyBhbmQgc2VhcmNoClF1aWNrIENvbnRyb2xzIGZvciBzb3VuZCwgYnJpZ2h0bmVzcywgV2ktRmkgYW5kIEJsdWV0b290aApGaWxlIHNoZWxmIHRvIGNhcnJ5IGZpbGVzIGJldHdlZW4gZm9sZGVycwpTY3JlZW5zaG90cyBhbmQgZmlsZSBjb252ZXJzaW9uCldlYXRoZXIsIGRyaXZlcyBhbmQgdGltZXIKU2NyZWVuIHRpbWUgdGhhdCBzdGF5cyBvbiB5b3VyIFBDCk9wdGlvbmFsIGdsYXNzIGRvY2sKRmlsZSBwcmV2aWV3IHdpdGggdGhlIFNwYWNlIGtleQpgYGAKCiMjIyBTY3JlZW5zaG90cyAoRGVza3RvcCkKCkFsbCBlaWdodCBmcm9tIGBkaXN0XHN0b3JlLXBpY3R1cmVzYCwgaW4gb3JkZXIuIENhcHRpb25zOgoKMS4gYE11c2ljIGluIHRoZSBpc2xhbmQsIGFuZCB0aGUgb3B0aW9uYWwgZG9jayBiZWxvd2AKMi4gYFNlYXJjaCwgYW5kIHdoYXQgeW91IG9wZW5lZCBsYXN0YAozLiBgUXVpY2sgQ29udHJvbHNgCjQuIGBDYWxlbmRhciBhbmQgcmVtaW5kZXJzYAo1LiBgQ2xpcGJvYXJkIGhpc3RvcnlgCjYuIGBXZWF0aGVyLCBkcml2ZXMgYW5kIGEgdGltZXJgCjcuIGBTY3JlZW5zaG90cyBhbmQgY29udmVydGluZyBmaWxlc2AKOC4gYFNjcmVlbiB0aW1lYAoKTG9nb3MgYW5kIHRyYWlsZXJzOiBsZWF2ZSB0aGVtIGVtcHR5LiBUaGUgU3RvcmUgdGFrZXMgdGhlIGxvZ28gZnJvbSB0aGUgcGFja2FnZS4KCiMjIyBTZWFyY2ggdGVybXMgKG9uZSBwZXIgYm94KQoKYGBgdGV4dAppc2xhbmQKbm90Y2gKZG9jawp0YXNrYmFyCmNsaXBib2FyZCBoaXN0b3J5Cm11c2ljIHdpZGdldApxdWljayBzZWFyY2gKYGBgCgojIyMgQ29weXJpZ2h0CgpgYGB0ZXh0CsKpIDIwMjYgUm92ZXIxMjE4LiBNSVQgbGljZW5jZS4KYGBgCgojIyBTdWJtaXNzaW9uIG9wdGlvbnMKCiMjIyBOb3RlcyBmb3IgY2VydGlmaWNhdGlvbgoKYGBgdGV4dApObyBhY2NvdW50IG9yIHNpZ24taW4gaXMgbmVlZGVkLgoKU3RhcnRpbmc6IGFmdGVyIGxhdW5jaCB0aGVyZSBpcyBhIHNtYWxsIHBpbGwgYXQgdGhlIHRvcCBjZW50cmUgb2YgdGhlIHNjcmVlbiwgYW5kIGFuIGljb24gaW4gdGhlIG5vdGlmaWNhdGlvbiBhcmVhLiBQb2ludCBhdCB0aGUgcGlsbCB0byBvcGVuIHRoZSBpc2xhbmQuIFJpZ2h0LWNsaWNrIHRoZSBpY29uIGZvciBTZXR0aW5ncyBhbmQgUXVpdC4KCk5vdGlmaWNhdGlvbnM6IHRoZSBOb3RpZmljYXRpb25zIHRhYiBzaG93cyB0aGUgb25lcyBXaW5kb3dzIGhvbGRzLiBXaW5kb3dzIG1heSBhc2sgZm9yIGFjY2Vzcy4gSWYgaXQgaXMgcmVmdXNlZCwgZXZlcnl0aGluZyBlbHNlIHN0aWxsIHdvcmtzLiBTd2l0Y2hpbmcgdGhlIHRhYiBvZmYgaW4gU2V0dGluZ3MsIFRhYnMsIGVuZHMgdGhlIHJlYWRpbmcuCgpEb2NrOiBPRkYgYnkgZGVmYXVsdC4gVG8gdGVzdCBpdCwgb3BlbiBTZXR0aW5ncywgVGFza2JhciwgYW5kIHN3aXRjaCBpdCBvbi4gVGhlIFdpbmRvd3MgdGFza2JhciBpcyBoaWRkZW4gd2hpbGUgdGhlIGRvY2sgaXMgb24uIFRvIGdldCBpdCBiYWNrLCBzd2l0Y2ggdGhlIGRvY2sgb2ZmIHRoZXJlLCBvciByaWdodC1jbGljayB0aGUgaWNvbiBpbiB0aGUgbm90aWZpY2F0aW9uIGFyZWEsIG9yIHF1aXQgb3IgdW5pbnN0YWxsIHRoZSBhcHAuIEEgc21hbGwgaGVscGVyIHByb2Nlc3Mgb2YgdGhlIGFwcCBhbHNvIGJyaW5ncyB0aGUgdGFza2JhciBiYWNrIGlmIHRoZSBhcHAgZW5kcyB1bmV4cGVjdGVkbHkuIE5vIFdpbmRvd3MgZmlsZXMgYXJlIGNoYW5nZWQuCgpRdWljayBDb250cm9sczogZWFjaCB0aWxlIGNoYW5nZXMgdGhlIFdpbmRvd3Mgc3dpdGNoIG9mIHRoZSBzYW1lIG5hbWUsIG9ubHkgd2hlbiB0aGUgdXNlciBjbGlja3MgaXQsIGFuZCB0aGUgc2FtZSB3YXkgYmFjayB3aXRoIHRoZSBuZXh0IGNsaWNrLiBUaGUgZmlyc3QgdGltZSB0aGUgV2ktRmkgbGlzdCBpcyBvcGVuZWQsIFdpbmRvd3MgbWF5IGFzayBmb3IgYWNjZXNzIHRvIGxvY2F0aW9uLCBiZWNhdXNlIGl0IGNvdW50cyB0aGUgbmFtZXMgb2YgbmVhcmJ5IG5ldHdvcmtzIGFzIHRoYXQuIFRoZSBhcHAgb25seSBzaG93cyB0aGUgbGlzdDsgaXQgbmV2ZXIgd29ya3Mgb3V0LCBzYXZlcyBvciBzZW5kcyBhIGxvY2F0aW9uIGZyb20gaXQuIFRoZSB3ZWF0aGVyIGlzIGZvciBhIHBsYWNlIHRoZSB1c2VyIHR5cGVzLiBJZiBhY2Nlc3MgaXMgcmVmdXNlZCwgZXZlcnl0aGluZyBlbHNlIHN0aWxsIHdvcmtzLgoKU3RhcnRpbmcgd2l0aCBXaW5kb3dzOiB1c2VzIHRoZSBzdGFydHVwVGFzayBpbiB0aGUgbWFuaWZlc3QuIEl0IGNhbiBiZSBzd2l0Y2hlZCBvZmYgaW4gdGhlIGFwcCdzIFNldHRpbmdzLCBHZW5lcmFsLCBhbmQgaW4gV2luZG93cyBTZXR0aW5ncywgQXBwcywgU3RhcnR1cC4KCkZpbGVzOiBldmVyeXRoaW5nIGlzIGtlcHQgaW4gdGhlIHBhY2thZ2UncyBvd24gbG9jYWwgZm9sZGVyIGFuZCBnb2VzIGF3YXkgd2l0aCB0aGUgYXBwLiBVcGRhdGVzIGNvbWUgb25seSBmcm9tIHRoZSBTdG9yZS4KCktleWJvYXJkOiBBbHQrU3BhY2Ugb3BlbnMgc2VhcmNoLCBDdHJsK1ByaW50IFNjcmVlbiB0YWtlcyBhIHNjcmVlbnNob3Q7IGJvdGggY2FuIGJlIGNoYW5nZWQgb3Igc3dpdGNoZWQgb2ZmIGluIFNldHRpbmdzLiBTcGFjZSBvbiBhIHNlbGVjdGVkIGZpbGUgaW4gRmlsZSBFeHBsb3JlciBzaG93cyBhIHByZXZpZXcuCmBgYAoKIyMjIFJlc3RyaWN0ZWQgY2FwYWJpbGl0aWVzOiBydW5GdWxsVHJ1c3QKCmBgYHRleHQKUGl4ZWxQZXJjaCBpcyBhIFdpbjMyIGRlc2t0b3AgYXBwIHdyaXR0ZW4gaW4gUnVzdCBhbmQgcGFja2FnZWQgYXMgTVNJWCwgc28gaXQgbmVlZHMgZnVsbCB0cnVzdCB0byBydW4gYXQgYWxsLiBJdCB1c2VzIGl0IHRvIGRyYXcgYW4gYWx3YXlzLW9uLXRvcCB3aW5kb3cgYXQgdGhlIHRvcCBvZiB0aGUgc2NyZWVuLCBmb3IgZ2xvYmFsIGhvdGtleXMsIHRoZSBjbGlwYm9hcmQgaGlzdG9yeSwgc3RhcnRpbmcgdGhlIHVzZXIncyBhcHBzIGZyb20gc2VhcmNoLCB2b2x1bWUgYW5kIGJyaWdodG5lc3MsIGNvbnZlcnRpbmcgZmlsZXMgdGhlIHVzZXIgcGlja3MsIGFuZCB0aGUgb3B0aW9uYWwgZG9jayB3aXRoIGxpdmUgd2luZG93IHByZXZpZXdzLiBJdCBuZXZlciBhc2tzIGZvciBhZG1pbmlzdHJhdG9yIHJpZ2h0cy4KYGBgCgojIyBBZnRlcndhcmRzCgpDbGljayAqKlN1Ym1pdCBmb3IgY2VydGlmaWNhdGlvbioqLiBNaWNyb3NvZnQgYW5zd2VycyBieSBtYWlsLCBhcyBhIHJ1bGUgd2l0aGluIGEKZmV3IGRheXMuIElmIHRoZXkgb2JqZWN0IHRvIHRoZSBkb2NrLCB0aGUgaXNsYW5kIGNhbiBnbyBpbiB3aXRob3V0Cml0LiBJZiB0aGV5IG9iamVjdCB0byBhIHRpbGUgaW4gUXVpY2sgQ29udHJvbHMsIHRoYXQgb25lIGNhbiBvcGVuIFdpbmRvd3MnClNldHRpbmdzIGluc3RlYWQuCg==
+# What to fill in at the Microsoft Store
+
+In Partner Center, on PixelPerch's page, click **Start submission**. The page
+names are the ones there. Copy the texts as they are.
+
+## Pricing and availability
+
+Leave everything as it is. **Base price**: Free.
+
+## Properties
+
+- **Category**: Personalization. No subcategory is needed.
+- **Second category**: Productivity
+- **Personal information**: Yes
+- **Privacy policy**: https://github.com/Rover1218/PixelPerch/blob/main/PRIVACY.md
+- **Website**: https://github.com/Rover1218/PixelPerch
+- **Support contact**: https://github.com/Rover1218/PixelPerch/issues
+- **Product declarations**: untick "Windows can include this product's data in
+  automatic backups to OneDrive". The clipboard history belongs on the PC only.
+  Leave the others as they are.
+
+## Age ratings
+
+It is an app, not a game. Answer truthfully; these are the facts:
+
+- no violence, sex, drugs, gambling or bad language
+- no chat or sharing between users, no purchases
+- it doesn't find out or share where the user is: the weather is for a place
+  they type. Windows only asks about location because it counts the list of
+  Wi-Fi networks as that
+- it shows pictures from the internet (wallpapers) and opens websites in the
+  user's browser, but isn't a browser
+
+## Packages
+
+Upload `dist\PixelPerch-Store-<version>.msix`. Device family: only Windows 10/11
+Desktop.
+
+## Store listing: English (United States)
+
+### Description
+
+```text
+PixelPerch puts a small pill at the top of your screen. Point at it, and it opens into an island with the things you use all day. Move away, and it is small again.
+
+WHAT IS IN THE ISLAND
+• Music: whatever plays on your PC, with a seek bar, volume and, if you like, synced lyrics
+• Search: apps, settings and files, with Alt+Space
+• Calendar and reminders: write "call mum 6pm" and the island tells you then
+• Clipboard history: paste, pin, search or drag out what you copied
+• Quick Controls: volume, brightness, Wi-Fi, Bluetooth and more
+• File shelf: drop files on the island, go to another folder, and drag them out again
+• Tools: screenshots, and pictures, sound, video and documents into other formats
+• Widgets: weather, your drives and a timer
+• Wallpapers: pick one, or get a new one every day
+• Notes, screen time, notifications, a small task manager, and links to AI assistants
+
+Every tab can be switched off. Volume, brightness, Caps Lock and new notifications show in the island for a moment.
+
+A DOCK, IF YOU WANT ONE
+PixelPerch also has a glass dock that you can use in place of the Windows taskbar. It is off until you switch it on in Settings, Taskbar. While it is on, the Windows taskbar is hidden; switch the dock off and it is back.
+
+PREVIEW FILES
+Select a file in File Explorer and press Space to look at it.
+
+PRIVATE
+No account, no ads, no tracking. Your clipboard, notes and screen time stay on your PC, and their text is encrypted for your Windows account. Notifications are only shown, never saved; switch the tab off and they aren't read. The code is open for everyone to read.
+
+GOOD TO KNOW
+• For Windows 11
+• Converting documents needs Microsoft Office or LibreOffice on the PC; pictures, sound and video need nothing
+• Weather, wallpapers and lyrics need the internet
+• PixelPerch isn't made by or connected with Microsoft
+```
+
+### Short description
+
+```text
+A small pill at the top of your screen that opens into music, search, reminders, clipboard history, quick controls and more. With an optional glass dock. No account, no ads, no tracking.
+```
+
+### What's new in this version
+
+Leave it empty the first time.
+
+### Product features (one per box)
+
+```text
+Music controls with seek bar and optional lyrics
+Search for apps, settings and files
+Calendar with reminders in plain words
+Clipboard history with pins and search
+Quick Controls for sound, brightness, Wi-Fi and Bluetooth
+File shelf to carry files between folders
+Screenshots and file conversion
+Weather, drives and timer
+Screen time that stays on your PC
+Optional glass dock
+File preview with the Space key
+```
+
+### Screenshots (Desktop)
+
+All eight from `dist\store-pictures`, in order. Captions:
+
+1. `Music in the island, and the optional dock below`
+2. `Search, and what you opened last`
+3. `Quick Controls`
+4. `Calendar and reminders`
+5. `Clipboard history`
+6. `Weather, drives and a timer`
+7. `Screenshots and converting files`
+8. `Screen time`
+
+Logos and trailers: leave them empty. The Store takes the logo from the package.
+
+### Search terms (one per box)
+
+```text
+island
+notch
+dock
+taskbar
+clipboard history
+music widget
+quick search
+```
+
+### Copyright
+
+```text
+© 2026 Rover1218. MIT licence.
+```
+
+## Submission options
+
+### Notes for certification
+
+```text
+No account or sign-in is needed.
+
+Starting: after launch there is a small pill at the top centre of the screen, and an icon in the notification area. Point at the pill to open the island. Right-click the icon for Settings and Quit.
+
+Notifications: the Notifications tab shows the ones Windows holds. Windows may ask for access. If it is refused, everything else still works. Switching the tab off in Settings, Tabs, ends the reading.
+
+Dock: OFF by default. To test it, open Settings, Taskbar, and switch it on. The Windows taskbar is hidden while the dock is on. To get it back, switch the dock off there, or right-click the icon in the notification area, or quit or uninstall the app. A small helper process of the app also brings the taskbar back if the app ends unexpectedly. No Windows files are changed.
+
+Quick Controls: each tile changes the Windows switch of the same name, only when the user clicks it, and the same way back with the next click. The first time the Wi-Fi list is opened, Windows may ask for access to location, because it counts the names of nearby networks as that. The app only shows the list; it never works out, saves or sends a location from it. The weather is for a place the user types. If access is refused, everything else still works.
+
+Starting with Windows: uses the startupTask in the manifest. It can be switched off in the app's Settings, General, and in Windows Settings, Apps, Startup.
+
+Files: everything is kept in the package's own local folder and goes away with the app. Updates come only from the Store.
+
+Keyboard: Alt+Space opens search, Ctrl+Print Screen takes a screenshot; both can be changed or switched off in Settings. Space on a selected file in File Explorer shows a preview.
+```
+
+### Restricted capabilities: runFullTrust
+
+```text
+PixelPerch is a Win32 desktop app written in Rust and packaged as MSIX, so it needs full trust to run at all. It uses it to draw an always-on-top window at the top of the screen, for global hotkeys, the clipboard history, starting the user's apps from search, volume and brightness, converting files the user picks, and the optional dock with live window previews. It never asks for administrator rights.
+```
+
+## Afterwards
+
+Click **Submit for certification**. Microsoft answers by mail, as a rule within a
+few days. If they object to the dock, the island can go in without
+it. If they object to a tile in Quick Controls, that one can open Windows'
+Settings instead.

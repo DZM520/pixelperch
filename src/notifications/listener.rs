@@ -1,1 +1,238 @@
-Ly8hIFJlYWRzIHRoZSBub3RpZmljYXRpb25zIFdpbmRvd3MgaG9sZHMgKG5lZWRzIHBhY2thZ2UgaWRlbnRpdHk6IHNlZQovLyEgc2V0dXAvaWRlbnRpdHkucnMpLiBSdW5zIG9uIGl0cyBvd24gdGhyZWFkOyB0aGUgVUkgZ2V0cyB0aGUKLy8hIGZ1bGwgbGlzdCBhcyBgQXBwRXZlbnQ6Ok5vdGlmaWNhdGlvbnNgIHdoZW5ldmVyIGl0IGNoYW5nZXMuCgp1c2Ugc3RkOjpjb2xsZWN0aW9uczo6aGFzaF9tYXA6OkRlZmF1bHRIYXNoZXI7CnVzZSBzdGQ6Omhhc2g6OntIYXNoLCBIYXNoZXJ9Owp1c2Ugc3RkOjpzeW5jOjptcHNjOjp7UmVjZWl2ZXIsIFJlY3ZUaW1lb3V0RXJyb3IsIFNlbmRlciwgY2hhbm5lbH07CnVzZSBzdGQ6OnRpbWU6OkR1cmF0aW9uOwoKdXNlIHdpbmRvd3M6OkZvdW5kYXRpb246OlR5cGVkRXZlbnRIYW5kbGVyOwp1c2Ugd2luZG93czo6VUk6Ok5vdGlmaWNhdGlvbnM6Ok1hbmFnZW1lbnQ6OntVc2VyTm90aWZpY2F0aW9uTGlzdGVuZXIsIFVzZXJOb3RpZmljYXRpb25MaXN0ZW5lckFjY2Vzc1N0YXR1c307CnVzZSB3aW5kb3dzOjpVSTo6Tm90aWZpY2F0aW9uczo6e0tub3duTm90aWZpY2F0aW9uQmluZGluZ3MsIE5vdGlmaWNhdGlvbktpbmRzLCBVc2VyTm90aWZpY2F0aW9ufTsKdXNlIHdpbmRvd3M6OldpbjMyOjpGb3VuZGF0aW9uOjpFUlJPUl9JTlNVRkZJQ0lFTlRfQlVGRkVSOwp1c2Ugd2luZG93czo6V2luMzI6OlN0b3JhZ2U6OlBhY2thZ2luZzo6QXBweDo6R2V0Q3VycmVudFBhY2thZ2VGdWxsTmFtZTsKdXNlIHdpbmRvd3M6OldpbjMyOjpTeXN0ZW06OkNvbTo6e0NPSU5JVF9NVUxUSVRIUkVBREVELCBDb0luaXRpYWxpemVFeH07Cgp1c2Ugc3VwZXI6OnN0b3JlOjpOb3RpZkl0ZW07CnVzZSBjcmF0ZTo6ZXZlbnRzOjp7QXBwRXZlbnQsIEV2ZW50U2VuZGVyfTsKdXNlIGNyYXRlOjpsb2c7CgovLy8gRmFsbGJhY2sgcG9sbCBwZXJpb2Qgd2hlbiBXaW5kb3dzIHdvbid0IHNlbmQgY2hhbmdlIGV2ZW50cyB0byB0aGlzIGFwcC4KY29uc3QgUE9MTF9NUzogdTY0ID0gMzAwMDsKLy8vIDEwMCBucyB0aWNrcyBiZXR3ZWVuIDE2MDEtMDEtMDEgYW5kIDE5NzAtMDEtMDEuCmNvbnN0IEVQT0NIX0RJRkZfVElDS1M6IGk2NCA9IDExNl80NDRfNzM2XzAwMF8wMDBfMDAwOwoKLy8vIFdoZXRoZXIgdGhpcyBwcm9jZXNzIHJ1bnMgd2l0aCBhIHBhY2thZ2UgaWRlbnRpdHkgKHRoZSBzcGFyc2UgcGFja2FnZSkuCnB1YiBmbiBoYXNfcGFja2FnZV9pZGVudGl0eSgpIC0+IGJvb2wgewogICAgbGV0IG11dCBsZW4gPSAwdTMyOwogICAgdW5zYWZlIHsgR2V0Q3VycmVudFBhY2thZ2VGdWxsTmFtZSgmbXV0IGxlbiwgTm9uZSkgPT0gRVJST1JfSU5TVUZGSUNJRU5UX0JVRkZFUiB9Cn0KCi8vLyBBIFdpblJUIGBEYXRlVGltZWAgKDEwMCBucyBzaW5jZSAxNjAxKSBhcyBVbml4IG1pbGxpc2Vjb25kcy4KcHViIGZuIHdpbnJ0X3RpbWVfdG9fdW5peF9tcyh1bml2ZXJzYWw6IGk2NCkgLT4gaTY0IHsKICAgICh1bml2ZXJzYWwgLSBFUE9DSF9ESUZGX1RJQ0tTKSAvIDEwXzAwMAp9CgovLy8gQSB0b2FzdCdzIHRleHQgbGluZXMgYXMgKHRpdGxlLCBib2R5KTogdGhlIGZpcnN0IGxpbmUsIHRoZW4gdGhlIHJlc3QuCnB1YiBmbiBzcGxpdF90ZXh0KGxpbmVzOiAmW1N0cmluZ10pIC0+IChTdHJpbmcsIFN0cmluZykgewogICAgbGV0IG11dCBpdCA9IGxpbmVzLml0ZXIoKS5tYXAofGx8IGwudHJpbSgpKS5maWx0ZXIofGx8ICFsLmlzX2VtcHR5KCkpOwogICAgbGV0IHRpdGxlID0gaXQubmV4dCgpLnVud3JhcF9vcl9kZWZhdWx0KCkudG9fc3RyaW5nKCk7CiAgICBsZXQgYm9keSA9IGl0LmNvbGxlY3Q6OjxWZWM8Xz4+KCkuam9pbigiXG4iKTsKICAgICh0aXRsZSwgYm9keSkKfQoKZW51bSBDbWQgewogICAgLy8vIElzbGFuZCB2aXNpYmxlIGFuZCBub3QgcGF1c2VkIChwb2xsKSBvciBub3QgKHNsZWVwKS4KICAgIEFjdGl2ZShib29sKSwKICAgIFJlZnJlc2gsCiAgICBEaXNtaXNzKHUzMiksCiAgICBEaXNtaXNzQWxsLAogICAgLy8vIFRoZSB0YWIgd2FzIHN3aXRjaGVkIG9mZi4gV2luZG93cycgY2hhbmdlIGV2ZW50cyBob2xkIGEgc2VuZGVyIHRvbywgc28KICAgIC8vLyB0aGUgY2hhbm5lbCBkb2Vzbid0IGVuZCBieSBpdHNlbGYuCiAgICBTdG9wLAp9CgovLy8gSGFuZGxlIHRvIHRoZSBsaXN0ZW5lciB0aHJlYWQ7IGRyb3BwaW5nIGl0IHN0b3BzIHRoZSB0aHJlYWQuCnB1YiBzdHJ1Y3QgTGlzdGVuZXIgewogICAgY21kOiBTZW5kZXI8Q21kPiwKfQoKaW1wbCBMaXN0ZW5lciB7CiAgICBwdWIgZm4gc3RhcnQodHg6IEV2ZW50U2VuZGVyKSAtPiBMaXN0ZW5lciB7CiAgICAgICAgbGV0IChjbWQsIHJ4KSA9IGNoYW5uZWwoKTsKICAgICAgICBsZXQgcmVmcmVzaCA9IGNtZC5jbG9uZSgpOwogICAgICAgIGxldCBzcGF3bmVkID0gc3RkOjp0aHJlYWQ6OkJ1aWxkZXI6Om5ldygpLm5hbWUoIm5vdGlmaWNhdGlvbnMiLmludG8oKSkuc3Bhd24obW92ZSB8fCB7CiAgICAgICAgICAgIHVuc2FmZSB7CiAgICAgICAgICAgICAgICBsZXQgXyA9IENvSW5pdGlhbGl6ZUV4KE5vbmUsIENPSU5JVF9NVUxUSVRIUkVBREVEKTsKICAgICAgICAgICAgfQogICAgICAgICAgICBpZiBsZXQgRXJyKGUpID0gcnVuKCZ0eCwgJnJ4LCByZWZyZXNoKSB7CiAgICAgICAgICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJub3RpZmljYXRpb25zIGxpc3RlbmVyIHN0b3BwZWQ6IHtlfSIpKTsKICAgICAgICAgICAgfQogICAgICAgIH0pOwogICAgICAgIGlmIGxldCBFcnIoZSkgPSBzcGF3bmVkIHsKICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgibm90aWZpY2F0aW9ucyB0aHJlYWQgZmFpbGVkIHRvIHN0YXJ0OiB7ZX0iKSk7CiAgICAgICAgfQogICAgICAgIExpc3RlbmVyIHsgY21kIH0KICAgIH0KCiAgICBwdWIgZm4gc2V0X2FjdGl2ZSgmc2VsZiwgb246IGJvb2wpIHsKICAgICAgICBsZXQgXyA9IHNlbGYuY21kLnNlbmQoQ21kOjpBY3RpdmUob24pKTsKICAgIH0KCiAgICBwdWIgZm4gZGlzbWlzcygmc2VsZiwgaWQ6IHUzMikgewogICAgICAgIGxldCBfID0gc2VsZi5jbWQuc2VuZChDbWQ6OkRpc21pc3MoaWQpKTsKICAgIH0KCiAgICBwdWIgZm4gZGlzbWlzc19hbGwoJnNlbGYpIHsKICAgICAgICBsZXQgXyA9IHNlbGYuY21kLnNlbmQoQ21kOjpEaXNtaXNzQWxsKTsKICAgIH0KfQoKaW1wbCBEcm9wIGZvciBMaXN0ZW5lciB7CiAgICBmbiBkcm9wKCZtdXQgc2VsZikgewogICAgICAgIGxldCBfID0gc2VsZi5jbWQuc2VuZChDbWQ6OlN0b3ApOwogICAgfQp9CgpmbiBydW4odHg6ICZFdmVudFNlbmRlciwgcng6ICZSZWNlaXZlcjxDbWQ+LCByZWZyZXNoOiBTZW5kZXI8Q21kPikgLT4gd2luZG93czo6Y29yZTo6UmVzdWx0PCgpPiB7CiAgICBsZXQgbCA9IFVzZXJOb3RpZmljYXRpb25MaXN0ZW5lcjo6Q3VycmVudCgpPzsKICAgIGxldCBzdGF0dXMgPSBsLlJlcXVlc3RBY2Nlc3NBc3luYygpPy5qb2luKCk/OwogICAgaWYgc3RhdHVzICE9IFVzZXJOb3RpZmljYXRpb25MaXN0ZW5lckFjY2Vzc1N0YXR1czo6QWxsb3dlZCB7CiAgICAgICAgdHguc2VuZChBcHBFdmVudDo6Tm90aWZpY2F0aW9uQWNjZXNzKGZhbHNlKSk7CiAgICAgICAgcmV0dXJuIE9rKCgpKTsKICAgIH0KICAgIHR4LnNlbmQoQXBwRXZlbnQ6Ok5vdGlmaWNhdGlvbkFjY2Vzcyh0cnVlKSk7CiAgICAvLyBDaGFuZ2UgZXZlbnRzIGFyZSB0aGUgY2hlYXAgcGF0aDsgbWFueSBkZXNrdG9wIGFwcHMgZG9uJ3QgZ2V0IHRoZW0sCiAgICAvLyBzbyBmYWxsIGJhY2sgdG8gcG9sbGluZyB3aGlsZSB0aGUgaXNsYW5kIGlzIG9uIHNjcmVlbi4KICAgIGxldCBoYW5kbGVyID0gVHlwZWRFdmVudEhhbmRsZXI6Om5ldyhtb3ZlIHxfLCBffCB7CiAgICAgICAgbGV0IF8gPSByZWZyZXNoLnNlbmQoQ21kOjpSZWZyZXNoKTsKICAgICAgICBPaygoKSkKICAgIH0pOwogICAgbGV0IGV2ZW50cyA9IGwuTm90aWZpY2F0aW9uQ2hhbmdlZCgmaGFuZGxlcikub2soKTsKICAgIHNlcnZlKCZsLCB0eCwgcngsIGV2ZW50cy5pc19zb21lKCkpOwogICAgaWYgbGV0IFNvbWUodG9rZW4pID0gZXZlbnRzIHsKICAgICAgICBsZXQgXyA9IGwuUmVtb3ZlTm90aWZpY2F0aW9uQ2hhbmdlZCh0b2tlbik7CiAgICB9CiAgICBPaygoKSkKfQoKLy8vIEtlZXBzIHRoZSBVSSdzIGxpc3QgdXAgdG8gZGF0ZSB1bnRpbCB0aGUgaGFuZGxlIGlzIGRyb3BwZWQuCmZuIHNlcnZlKGw6ICZVc2VyTm90aWZpY2F0aW9uTGlzdGVuZXIsIHR4OiAmRXZlbnRTZW5kZXIsIHJ4OiAmUmVjZWl2ZXI8Q21kPiwgZXZlbnRzOiBib29sKSB7CiAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJub3RpZmljYXRpb25zOiBjaGFuZ2UgZXZlbnRzIHt9IiwgaWYgZXZlbnRzIHsgIm9uIiB9IGVsc2UgeyAib2ZmLCBwb2xsaW5nIiB9KSk7CiAgICBsZXQgbXV0IGFjdGl2ZSA9IHRydWU7CiAgICBsZXQgbXV0IGxhc3QgPSAwdTY0OwogICAgbGV0IG11dCBzZW5kID0gfGw6ICZVc2VyTm90aWZpY2F0aW9uTGlzdGVuZXJ8IG1hdGNoIHJlYWRfYWxsKGwpIHsKICAgICAgICBPayhpdGVtcykgPT4gewogICAgICAgICAgICBsZXQgaCA9IGRpZ2VzdCgmaXRlbXMpOwogICAgICAgICAgICBpZiBoICE9IGxhc3QgewogICAgICAgICAgICAgICAgbGFzdCA9IGg7CiAgICAgICAgICAgICAgICB0eC5zZW5kKEFwcEV2ZW50OjpOb3RpZmljYXRpb25zKGl0ZW1zKSk7CiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICAgICAgRXJyKGUpID0+IGxvZzo6ZGVidWcoJmZvcm1hdCEoIm5vdGlmaWNhdGlvbnMgcmVhZCBmYWlsZWQ6IHtlfSIpKSwKICAgIH07CiAgICBzZW5kKGwpOwogICAgd2hpbGUgbGV0IFNvbWUoY21kKSA9IG5leHQocngsIChhY3RpdmUgJiYgIWV2ZW50cykudGhlbl9zb21lKER1cmF0aW9uOjpmcm9tX21pbGxpcyhQT0xMX01TKSkpIHsKICAgICAgICBtYXRjaCBjbWQgewogICAgICAgICAgICBDbWQ6OkFjdGl2ZShvbikgPT4gewogICAgICAgICAgICAgICAgYWN0aXZlID0gb247CiAgICAgICAgICAgICAgICBpZiAhb24gewogICAgICAgICAgICAgICAgICAgIGNvbnRpbnVlOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIENtZDo6RGlzbWlzcyhpZCkgPT4gewogICAgICAgICAgICAgICAgaWYgbGV0IEVycihlKSA9IGwuUmVtb3ZlTm90aWZpY2F0aW9uKGlkKSB7CiAgICAgICAgICAgICAgICAgICAgbG9nOjpkZWJ1ZygmZm9ybWF0ISgiZGlzbWlzcyBmYWlsZWQ6IHtlfSIpKTsKICAgICAgICAgICAgICAgIH0KICAgICAgICAgICAgfQogICAgICAgICAgICBDbWQ6OkRpc21pc3NBbGwgPT4gewogICAgICAgICAgICAgICAgaWYgbGV0IEVycihlKSA9IGwuQ2xlYXJOb3RpZmljYXRpb25zKCkgewogICAgICAgICAgICAgICAgICAgIGxvZzo6ZGVidWcoJmZvcm1hdCEoImRpc21pc3MgYWxsIGZhaWxlZDoge2V9IikpOwogICAgICAgICAgICAgICAgfQogICAgICAgICAgICB9CiAgICAgICAgICAgIENtZDo6UmVmcmVzaCB8IENtZDo6U3RvcCA9PiB7fQogICAgICAgIH0KICAgICAgICBzZW5kKGwpOwogICAgfQp9CgovLy8gV2hhdCB0byBkbyBuZXh0OiBsb29rIGFnYWluIHdoZW4gYHdhaXRgIGlzIG92ZXIsIG9yIG5vdGhpbmcgbW9yZS4KZm4gbmV4dChyeDogJlJlY2VpdmVyPENtZD4sIHdhaXQ6IE9wdGlvbjxEdXJhdGlvbj4pIC0+IE9wdGlvbjxDbWQ+IHsKICAgIGxldCBnb3QgPSBtYXRjaCB3YWl0IHsKICAgICAgICBTb21lKHcpID0+IHJ4LnJlY3ZfdGltZW91dCh3KSwKICAgICAgICBOb25lID0+IHJ4LnJlY3YoKS5tYXBfZXJyKHxffCBSZWN2VGltZW91dEVycm9yOjpEaXNjb25uZWN0ZWQpLAogICAgfTsKICAgIG1hdGNoIGdvdCB7CiAgICAgICAgT2soQ21kOjpTdG9wKSB8IEVycihSZWN2VGltZW91dEVycm9yOjpEaXNjb25uZWN0ZWQpID0+IE5vbmUsCiAgICAgICAgT2soYykgPT4gU29tZShjKSwKICAgICAgICBFcnIoUmVjdlRpbWVvdXRFcnJvcjo6VGltZW91dCkgPT4gU29tZShDbWQ6OlJlZnJlc2gpLAogICAgfQp9CgpmbiByZWFkX2FsbChsOiAmVXNlck5vdGlmaWNhdGlvbkxpc3RlbmVyKSAtPiB3aW5kb3dzOjpjb3JlOjpSZXN1bHQ8VmVjPE5vdGlmSXRlbT4+IHsKICAgIGxldCBsaXN0ID0gbC5HZXROb3RpZmljYXRpb25zQXN5bmMoTm90aWZpY2F0aW9uS2luZHM6OlRvYXN0KT8uam9pbigpPzsKICAgIGxldCBtdXQgb3V0ID0gVmVjOjpuZXcoKTsKICAgIGZvciBuIGluIGxpc3QgewogICAgICAgIG1hdGNoIHRvX2l0ZW0oJm4pIHsKICAgICAgICAgICAgT2soaSkgPT4gb3V0LnB1c2goaSksCiAgICAgICAgICAgIEVycihlKSA9PiBsb2c6OmRlYnVnKCZmb3JtYXQhKCJub3RpZmljYXRpb24gc2tpcHBlZDoge2V9IikpLAogICAgICAgIH0KICAgIH0KICAgIE9rKG91dCkKfQoKZm4gdG9faXRlbShuOiAmVXNlck5vdGlmaWNhdGlvbikgLT4gd2luZG93czo6Y29yZTo6UmVzdWx0PE5vdGlmSXRlbT4gewogICAgbGV0IGluZm8gPSBuLkFwcEluZm8oKT87CiAgICBsZXQgYXBwID0gaW5mby5EaXNwbGF5SW5mbygpLmFuZF90aGVuKHxkfCBkLkRpc3BsYXlOYW1lKCkpLm1hcCh8c3wgcy50b19zdHJpbmdfbG9zc3koKSkudW53cmFwX29yX2RlZmF1bHQoKTsKICAgIGxldCBhdW1pZCA9IGluZm8uQXBwVXNlck1vZGVsSWQoKS5tYXAofHN8IHMudG9fc3RyaW5nX2xvc3N5KCkpLnVud3JhcF9vcl9kZWZhdWx0KCk7CiAgICBsZXQgbGluZXM6IFZlYzxTdHJpbmc+ID0gbgogICAgICAgIC5Ob3RpZmljYXRpb24oKT8KICAgICAgICAuVmlzdWFsKCk/CiAgICAgICAgLkdldEJpbmRpbmcoJktub3duTm90aWZpY2F0aW9uQmluZGluZ3M6OlRvYXN0R2VuZXJpYygpPykKICAgICAgICAuYW5kX3RoZW4ofGJ8IGIuR2V0VGV4dEVsZW1lbnRzKCkpCiAgICAgICAgLm1hcCh8ZWxzfCBlbHMuaW50b19pdGVyKCkuZmlsdGVyX21hcCh8dHwgdC5UZXh0KCkub2soKSkubWFwKHxzfCBzLnRvX3N0cmluZ19sb3NzeSgpKS5jb2xsZWN0KCkpCiAgICAgICAgLnVud3JhcF9vcl9kZWZhdWx0KCk7CiAgICBsZXQgKHRpdGxlLCBib2R5KSA9IHNwbGl0X3RleHQoJmxpbmVzKTsKICAgIGxldCBhdF9tcyA9IHdpbnJ0X3RpbWVfdG9fdW5peF9tcyhuLkNyZWF0aW9uVGltZSgpPy51bml2ZXJzYWxfdGltZSk7CiAgICBPayhOb3RpZkl0ZW0geyBpZDogbi5JZCgpPywgYXVtaWQsIGFwcCwgdGl0bGUsIGJvZHksIGF0X21zIH0pCn0KCmZuIGRpZ2VzdChpdGVtczogJltOb3RpZkl0ZW1dKSAtPiB1NjQgewogICAgbGV0IG11dCBoID0gRGVmYXVsdEhhc2hlcjo6bmV3KCk7CiAgICBmb3IgaSBpbiBpdGVtcyB7CiAgICAgICAgKGkuaWQsICZpLnRpdGxlLCAmaS5ib2R5KS5oYXNoKCZtdXQgaCk7CiAgICB9CiAgICBoLmZpbmlzaCgpLm1heCgxKQp9CgojW2NmZyh0ZXN0KV0KbW9kIHRlc3RzIHsKICAgIHVzZSBzdXBlcjo6KjsKCiAgICAjW3Rlc3RdCiAgICBmbiB3aW5ydF90aW1lX2NvbnZlcnRzX3RvX3VuaXhfbXMoKSB7CiAgICAgICAgYXNzZXJ0X2VxISh3aW5ydF90aW1lX3RvX3VuaXhfbXMoRVBPQ0hfRElGRl9USUNLUyksIDApOwogICAgICAgIGFzc2VydF9lcSEod2lucnRfdGltZV90b191bml4X21zKEVQT0NIX0RJRkZfVElDS1MgKyAxNV8wMDApLCAxKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiByZWFkaW5nX2VuZHNfd2l0aF90aGVfaGFuZGxlX2FsdGhvdWdoX3dpbmRvd3Nfc3RpbGxfaG9sZHNfYV9zZW5kZXIoKSB7CiAgICAgICAgbGV0IChjbWQsIHJ4KSA9IGNoYW5uZWwoKTsKICAgICAgICBsZXQgd2luZG93cyA9IGNtZC5jbG9uZSgpOwogICAgICAgIGxldCBsID0gTGlzdGVuZXIgeyBjbWQgfTsKICAgICAgICBsLmRpc21pc3MoNyk7CiAgICAgICAgZHJvcChsKTsKICAgICAgICBsZXQgc29vbiA9IFNvbWUoRHVyYXRpb246OmZyb21fbWlsbGlzKDEpKTsKICAgICAgICBhc3NlcnQhKG1hdGNoZXMhKG5leHQoJnJ4LCBzb29uKSwgU29tZShDbWQ6OkRpc21pc3MoNykpKSk7CiAgICAgICAgYXNzZXJ0IShuZXh0KCZyeCwgc29vbikuaXNfbm9uZSgpKTsKICAgICAgICBkcm9wKHdpbmRvd3MpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGZpcnN0X3RleHRfbGluZV9pc190aGVfdGl0bGVfcmVzdF9pc19ib2R5KCkgewogICAgICAgIGxldCBsID0gWyIgIEFubmEgIi50b19zdHJpbmcoKSwgIiIuaW50bygpLCAiTHVuY2g/Ii5pbnRvKCksICJBdCAxIi5pbnRvKCldOwogICAgICAgIGFzc2VydF9lcSEoc3BsaXRfdGV4dCgmbCksICgiQW5uYSIuaW50bygpLCAiTHVuY2g/XG5BdCAxIi5pbnRvKCkpKTsKICAgICAgICBhc3NlcnRfZXEhKHNwbGl0X3RleHQoJltdKSwgKFN0cmluZzo6bmV3KCksIFN0cmluZzo6bmV3KCkpKTsKICAgIH0KfQo=
+//! Reads the notifications Windows holds (needs package identity: see
+//! setup/identity.rs). Runs on its own thread; the UI gets the
+//! full list as `AppEvent::Notifications` whenever it changes.
+
+use std::collections::hash_map::DefaultHasher;
+use std::hash::{Hash, Hasher};
+use std::sync::mpsc::{Receiver, RecvTimeoutError, Sender, channel};
+use std::time::Duration;
+
+use windows::Foundation::TypedEventHandler;
+use windows::UI::Notifications::Management::{UserNotificationListener, UserNotificationListenerAccessStatus};
+use windows::UI::Notifications::{KnownNotificationBindings, NotificationKinds, UserNotification};
+use windows::Win32::Foundation::ERROR_INSUFFICIENT_BUFFER;
+use windows::Win32::Storage::Packaging::Appx::GetCurrentPackageFullName;
+use windows::Win32::System::Com::{COINIT_MULTITHREADED, CoInitializeEx};
+
+use super::store::NotifItem;
+use crate::events::{AppEvent, EventSender};
+use crate::log;
+
+/// Fallback poll period when Windows won't send change events to this app.
+const POLL_MS: u64 = 3000;
+/// 100 ns ticks between 1601-01-01 and 1970-01-01.
+const EPOCH_DIFF_TICKS: i64 = 116_444_736_000_000_000;
+
+/// Whether this process runs with a package identity (the sparse package).
+pub fn has_package_identity() -> bool {
+    let mut len = 0u32;
+    unsafe { GetCurrentPackageFullName(&mut len, None) == ERROR_INSUFFICIENT_BUFFER }
+}
+
+/// A WinRT `DateTime` (100 ns since 1601) as Unix milliseconds.
+pub fn winrt_time_to_unix_ms(universal: i64) -> i64 {
+    (universal - EPOCH_DIFF_TICKS) / 10_000
+}
+
+/// A toast's text lines as (title, body): the first line, then the rest.
+pub fn split_text(lines: &[String]) -> (String, String) {
+    let mut it = lines.iter().map(|l| l.trim()).filter(|l| !l.is_empty());
+    let title = it.next().unwrap_or_default().to_string();
+    let body = it.collect::<Vec<_>>().join("\n");
+    (title, body)
+}
+
+enum Cmd {
+    /// Island visible and not paused (poll) or not (sleep).
+    Active(bool),
+    Refresh,
+    Dismiss(u32),
+    DismissAll,
+    /// The tab was switched off. Windows' change events hold a sender too, so
+    /// the channel doesn't end by itself.
+    Stop,
+}
+
+/// Handle to the listener thread; dropping it stops the thread.
+pub struct Listener {
+    cmd: Sender<Cmd>,
+}
+
+impl Listener {
+    pub fn start(tx: EventSender) -> Listener {
+        let (cmd, rx) = channel();
+        let refresh = cmd.clone();
+        let spawned = std::thread::Builder::new().name("notifications".into()).spawn(move || {
+            unsafe {
+                let _ = CoInitializeEx(None, COINIT_MULTITHREADED);
+            }
+            if let Err(e) = run(&tx, &rx, refresh) {
+                log::debug(&format!("notifications listener stopped: {e}"));
+            }
+        });
+        if let Err(e) = spawned {
+            log::debug(&format!("notifications thread failed to start: {e}"));
+        }
+        Listener { cmd }
+    }
+
+    pub fn set_active(&self, on: bool) {
+        let _ = self.cmd.send(Cmd::Active(on));
+    }
+
+    pub fn dismiss(&self, id: u32) {
+        let _ = self.cmd.send(Cmd::Dismiss(id));
+    }
+
+    pub fn dismiss_all(&self) {
+        let _ = self.cmd.send(Cmd::DismissAll);
+    }
+}
+
+impl Drop for Listener {
+    fn drop(&mut self) {
+        let _ = self.cmd.send(Cmd::Stop);
+    }
+}
+
+fn run(tx: &EventSender, rx: &Receiver<Cmd>, refresh: Sender<Cmd>) -> windows::core::Result<()> {
+    let l = UserNotificationListener::Current()?;
+    let status = l.RequestAccessAsync()?.join()?;
+    if status != UserNotificationListenerAccessStatus::Allowed {
+        tx.send(AppEvent::NotificationAccess(false));
+        return Ok(());
+    }
+    tx.send(AppEvent::NotificationAccess(true));
+    // Change events are the cheap path; many desktop apps don't get them,
+    // so fall back to polling while the island is on screen.
+    let handler = TypedEventHandler::new(move |_, _| {
+        let _ = refresh.send(Cmd::Refresh);
+        Ok(())
+    });
+    let events = l.NotificationChanged(&handler).ok();
+    serve(&l, tx, rx, events.is_some());
+    if let Some(token) = events {
+        let _ = l.RemoveNotificationChanged(token);
+    }
+    Ok(())
+}
+
+/// Keeps the UI's list up to date until the handle is dropped.
+fn serve(l: &UserNotificationListener, tx: &EventSender, rx: &Receiver<Cmd>, events: bool) {
+    log::debug(&format!("notifications: change events {}", if events { "on" } else { "off, polling" }));
+    let mut active = true;
+    let mut last = 0u64;
+    let mut send = |l: &UserNotificationListener| match read_all(l) {
+        Ok(items) => {
+            let h = digest(&items);
+            if h != last {
+                last = h;
+                tx.send(AppEvent::Notifications(items));
+            }
+        }
+        Err(e) => log::debug(&format!("notifications read failed: {e}")),
+    };
+    send(l);
+    while let Some(cmd) = next(rx, (active && !events).then_some(Duration::from_millis(POLL_MS))) {
+        match cmd {
+            Cmd::Active(on) => {
+                active = on;
+                if !on {
+                    continue;
+                }
+            }
+            Cmd::Dismiss(id) => {
+                if let Err(e) = l.RemoveNotification(id) {
+                    log::debug(&format!("dismiss failed: {e}"));
+                }
+            }
+            Cmd::DismissAll => {
+                if let Err(e) = l.ClearNotifications() {
+                    log::debug(&format!("dismiss all failed: {e}"));
+                }
+            }
+            Cmd::Refresh | Cmd::Stop => {}
+        }
+        send(l);
+    }
+}
+
+/// What to do next: look again when `wait` is over, or nothing more.
+fn next(rx: &Receiver<Cmd>, wait: Option<Duration>) -> Option<Cmd> {
+    let got = match wait {
+        Some(w) => rx.recv_timeout(w),
+        None => rx.recv().map_err(|_| RecvTimeoutError::Disconnected),
+    };
+    match got {
+        Ok(Cmd::Stop) | Err(RecvTimeoutError::Disconnected) => None,
+        Ok(c) => Some(c),
+        Err(RecvTimeoutError::Timeout) => Some(Cmd::Refresh),
+    }
+}
+
+fn read_all(l: &UserNotificationListener) -> windows::core::Result<Vec<NotifItem>> {
+    let list = l.GetNotificationsAsync(NotificationKinds::Toast)?.join()?;
+    let mut out = Vec::new();
+    for n in list {
+        match to_item(&n) {
+            Ok(i) => out.push(i),
+            Err(e) => log::debug(&format!("notification skipped: {e}")),
+        }
+    }
+    Ok(out)
+}
+
+fn to_item(n: &UserNotification) -> windows::core::Result<NotifItem> {
+    let info = n.AppInfo()?;
+    let app = info.DisplayInfo().and_then(|d| d.DisplayName()).map(|s| s.to_string_lossy()).unwrap_or_default();
+    let aumid = info.AppUserModelId().map(|s| s.to_string_lossy()).unwrap_or_default();
+    let lines: Vec<String> = n
+        .Notification()?
+        .Visual()?
+        .GetBinding(&KnownNotificationBindings::ToastGeneric()?)
+        .and_then(|b| b.GetTextElements())
+        .map(|els| els.into_iter().filter_map(|t| t.Text().ok()).map(|s| s.to_string_lossy()).collect())
+        .unwrap_or_default();
+    let (title, body) = split_text(&lines);
+    let at_ms = winrt_time_to_unix_ms(n.CreationTime()?.universal_time);
+    Ok(NotifItem { id: n.Id()?, aumid, app, title, body, at_ms })
+}
+
+fn digest(items: &[NotifItem]) -> u64 {
+    let mut h = DefaultHasher::new();
+    for i in items {
+        (i.id, &i.title, &i.body).hash(&mut h);
+    }
+    h.finish().max(1)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn winrt_time_converts_to_unix_ms() {
+        assert_eq!(winrt_time_to_unix_ms(EPOCH_DIFF_TICKS), 0);
+        assert_eq!(winrt_time_to_unix_ms(EPOCH_DIFF_TICKS + 15_000), 1);
+    }
+
+    #[test]
+    fn reading_ends_with_the_handle_although_windows_still_holds_a_sender() {
+        let (cmd, rx) = channel();
+        let windows = cmd.clone();
+        let l = Listener { cmd };
+        l.dismiss(7);
+        drop(l);
+        let soon = Some(Duration::from_millis(1));
+        assert!(matches!(next(&rx, soon), Some(Cmd::Dismiss(7))));
+        assert!(next(&rx, soon).is_none());
+        drop(windows);
+    }
+
+    #[test]
+    fn first_text_line_is_the_title_rest_is_body() {
+        let l = ["  Anna ".to_string(), "".into(), "Lunch?".into(), "At 1".into()];
+        assert_eq!(split_text(&l), ("Anna".into(), "Lunch?\nAt 1".into()));
+        assert_eq!(split_text(&[]), (String::new(), String::new()));
+    }
+}

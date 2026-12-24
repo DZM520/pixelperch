@@ -1,1 +1,281 @@
-Ly8hIFRoZSBBSSB0YWI6IHRoZSB3ZWxsLWtub3duIGFzc2lzdGFudHMgYSBjbGljayBhd2F5LCBhbmQgdGhlIHVzZXIncyBvd24KLy8hICgjMjcpLCBhcHBzIG9uIHRoaXMgUEMgb3Igd2Vic2l0ZXMuIEEgdGlsZSBvbmx5IG9wZW5zIHRoZSBwYWdlIG9yIHN0YXJ0cwovLyEgdGhlIGFwcDsgUGl4ZWxQZXJjaCBpdHNlbGYgc2VuZHMgdGhlbSBub3RoaW5nLgoKcHViIG1vZCBwYW5lbDsKCnVzZSBjcmF0ZTo6Y29uZmlnOjp7QWlBcHAsIEFpQ2ZnfTsKdXNlIGNyYXRlOjpzZXR0aW5nczo6ZWRpdDo6dG9tbF9zdHJpbmc7CnVzZSBjcmF0ZTo6dGFza2Jhcjo6cGluczo6dmFsaWRfYXBwX2lkOwp1c2UgY3JhdGU6OnVpOjpicmFuZDo6QnJhbmQ7CgpwdWIgc3RydWN0IExpbmsgewogICAgLy8vIEhvdyBgYWkuaGlkZGVuYCBuYW1lcyBpdC4KICAgIHB1YiBpZDogJidzdGF0aWMgc3RyLAogICAgcHViIG5hbWU6ICYnc3RhdGljIHN0ciwKICAgIHB1YiB1cmw6ICYnc3RhdGljIHN0ciwKICAgIHB1YiBicmFuZDogQnJhbmQsCn0KCmNvbnN0IGZuIGxpbmsoaWQ6ICYnc3RhdGljIHN0ciwgbmFtZTogJidzdGF0aWMgc3RyLCBicmFuZDogQnJhbmQsIHVybDogJidzdGF0aWMgc3RyKSAtPiBMaW5rIHsKICAgIExpbmsgeyBpZCwgbmFtZSwgdXJsLCBicmFuZCB9Cn0KCnB1YiBjb25zdCBMSU5LUzogW0xpbms7IDE0XSA9IFsKICAgIGxpbmsoImNoYXRncHQiLCAiQ2hhdEdQVCIsIEJyYW5kOjpDaGF0R3B0LCAiaHR0cHM6Ly9jaGF0Z3B0LmNvbS8iKSwKICAgIGxpbmsoImNsYXVkZSIsICJDbGF1ZGUiLCBCcmFuZDo6Q2xhdWRlLCAiaHR0cHM6Ly9jbGF1ZGUuYWkvIiksCiAgICBsaW5rKCJnZW1pbmkiLCAiR2VtaW5pIiwgQnJhbmQ6OkdlbWluaSwgImh0dHBzOi8vZ2VtaW5pLmdvb2dsZS5jb20vIiksCiAgICBsaW5rKCJwZXJwbGV4aXR5IiwgIlBlcnBsZXhpdHkiLCBCcmFuZDo6UGVycGxleGl0eSwgImh0dHBzOi8vd3d3LnBlcnBsZXhpdHkuYWkvIiksCiAgICBsaW5rKCJjb3BpbG90IiwgIkNvcGlsb3QiLCBCcmFuZDo6Q29waWxvdCwgImh0dHBzOi8vY29waWxvdC5taWNyb3NvZnQuY29tLyIpLAogICAgbGluaygiZ3JvayIsICJHcm9rIiwgQnJhbmQ6Okdyb2ssICJodHRwczovL2dyb2suY29tLyIpLAogICAgbGluaygiZGVlcHNlZWsiLCAiRGVlcFNlZWsiLCBCcmFuZDo6RGVlcFNlZWssICJodHRwczovL2NoYXQuZGVlcHNlZWsuY29tLyIpLAogICAgbGluaygibWV0YSIsICJNZXRhIEFJIiwgQnJhbmQ6Ok1ldGFBaSwgImh0dHBzOi8vd3d3Lm1ldGEuYWkvIiksCiAgICBsaW5rKCJtaXN0cmFsIiwgIk1pc3RyYWwiLCBCcmFuZDo6TWlzdHJhbCwgImh0dHBzOi8vY2hhdC5taXN0cmFsLmFpLyIpLAogICAgbGluaygicXdlbiIsICJRd2VuIiwgQnJhbmQ6OlF3ZW4sICJodHRwczovL2NoYXQucXdlbi5haS8iKSwKICAgIGxpbmsoImtpbWkiLCAiS2ltaSIsIEJyYW5kOjpLaW1pLCAiaHR0cHM6Ly93d3cua2ltaS5jb20vIiksCiAgICBsaW5rKCJub3RlYm9va2xtIiwgIk5vdGVib29rTE0iLCBCcmFuZDo6Tm90ZWJvb2tMbSwgImh0dHBzOi8vbm90ZWJvb2tsbS5nb29nbGUuY29tLyIpLAogICAgbGluaygicG9lIiwgIlBvZSIsIEJyYW5kOjpQb2UsICJodHRwczovL3BvZS5jb20vIiksCiAgICBsaW5rKCJodWdnaW5nY2hhdCIsICJIdWdnaW5nQ2hhdCIsIEJyYW5kOjpIdWdnaW5nRmFjZSwgImh0dHBzOi8vaHVnZ2luZ2ZhY2UuY28vY2hhdC8iKSwKXTsKCi8vLyBUaGUgbW9zdCB0aWxlcyB0aGUgdGFiIGhhcyByb29tIGZvcjogdGhyZWUgcm93cyBvZiBzZXZlbi4KcHViIGNvbnN0IE1BWF9USUxFUzogdXNpemUgPSAyMTsKCi8vLyBUaGUgbG9uZ2VzdCBuYW1lIGFuIGFkZGVkIHRpbGUga2VlcHMuCmNvbnN0IE1BWF9OQU1FOiB1c2l6ZSA9IDI0OwoKLy8vIFdoYXQgYSB0aWxlIHNob3dzIGFib3ZlIGl0cyBuYW1lLgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBlbnVtIEZhY2UgewogICAgQnJhbmQoQnJhbmQpLAogICAgLy8vIFRoZSBhcHAncyBvd24gaWNvbiwgcmVhZCBmcm9tIHRoaXMuCiAgICBBcHAoU3RyaW5nKSwKICAgIC8vLyBBIHdlYnNpdGUgdGhlIHVzZXIgYWRkZWQuCiAgICBTaXRlLAp9CgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSldCnB1YiBzdHJ1Y3QgVGlsZSB7CiAgICBwdWIgbmFtZTogU3RyaW5nLAogICAgcHViIHRhcmdldDogU3RyaW5nLAogICAgcHViIGZhY2U6IEZhY2UsCn0KCi8vLyBUaGUgdGlsZXMgdGhlIEFJIHRhYiBzaG93czogdGhlIGJ1aWx0LWluIG9uZXMgbm90IGhpZGRlbiwgdGhlbiB0aGUKLy8vIHVzZXIncyBvd24gdGhhdCBjYW4gYmUgb3BlbmVkLCBhcyBtYW55IGFzIHRoZXJlIGlzIHJvb20gZm9yLgpwdWIgZm4gdGlsZXMoY2ZnOiAmQWlDZmcpIC0+IFZlYzxUaWxlPiB7CiAgICBsZXQgYnVpbHQgPSBMSU5LUwogICAgICAgIC5pdGVyKCkKICAgICAgICAuZmlsdGVyKHxsfCAhaXNfaGlkZGVuKGNmZywgbC5pZCkpCiAgICAgICAgLm1hcCh8bHwgVGlsZSB7IG5hbWU6IGwubmFtZS5pbnRvKCksIHRhcmdldDogbC51cmwuaW50bygpLCBmYWNlOiBGYWNlOjpCcmFuZChsLmJyYW5kKSB9KTsKICAgIGxldCBvd24gPSBjZmcuYXBwcy5pdGVyKCkuZmlsdGVyKHxhfCBvcGVucygmYS50YXJnZXQpKS5tYXAofGF8IFRpbGUgewogICAgICAgIG5hbWU6IGEubmFtZS5jaGFycygpLnRha2UoTUFYX05BTUUpLmNvbGxlY3QoKSwKICAgICAgICB0YXJnZXQ6IGEudGFyZ2V0LmNsb25lKCksCiAgICAgICAgZmFjZTogaWYgaXNfc2l0ZSgmYS50YXJnZXQpIHsgRmFjZTo6U2l0ZSB9IGVsc2UgeyBGYWNlOjpBcHAoYS50YXJnZXQuY2xvbmUoKSkgfSwKICAgIH0pOwogICAgYnVpbHQuY2hhaW4ob3duKS50YWtlKE1BWF9USUxFUykuY29sbGVjdCgpCn0KCnB1YiBmbiBpc19oaWRkZW4oY2ZnOiAmQWlDZmcsIGlkOiAmc3RyKSAtPiBib29sIHsKICAgIGNmZy5oaWRkZW4uaXRlcigpLmFueSh8aHwgaCA9PSBpZCkKfQoKLy8vIFdoZXRoZXIgdGhlIHRhYiBoYXMgcm9vbSBmb3Igb25lIG1vcmUuCnB1YiBmbiBoYXNfcm9vbShjZmc6ICZBaUNmZykgLT4gYm9vbCB7CiAgICB0aWxlcyhjZmcpLmxlbigpIDwgTUFYX1RJTEVTCn0KCnB1YiBmbiBpc19zaXRlKHRhcmdldDogJnN0cikgLT4gYm9vbCB7CiAgICBsZXQgdCA9IHRhcmdldC50b19hc2NpaV9sb3dlcmNhc2UoKTsKICAgICh0LnN0YXJ0c193aXRoKCJodHRwczovLyIpIHx8IHQuc3RhcnRzX3dpdGgoImh0dHA6Ly8iKSkgJiYgc2l0ZV9ob3N0KHRhcmdldCkuaXNfc29tZSgpCn0KCi8vLyBXaGV0aGVyIGB0YXJnZXRgIGlzIHNvbWV0aGluZyBhIHRpbGUgbWF5IG9wZW46IGEgd2ViIHBhZ2UsIGEgU3RhcnQgYXBwCi8vLyBvciBhIHByb2dyYW0gZmlsZS4gQW55dGhpbmcgZWxzZSBpbiB0aGUgY29uZmlnIGlzIGxlZnQgb3V0LgpwdWIgZm4gb3BlbnModGFyZ2V0OiAmc3RyKSAtPiBib29sIHsKICAgIGlmIGlzX3NpdGUodGFyZ2V0KSB7CiAgICAgICAgcmV0dXJuIHRydWU7CiAgICB9CiAgICBpZiBsZXQgU29tZShpZCkgPSB0YXJnZXQuc3RyaXBfcHJlZml4KEFQUFNfRk9MREVSKSB7CiAgICAgICAgcmV0dXJuIHZhbGlkX2FwcF9pZChpZCk7CiAgICB9CiAgICBpc19wcm9ncmFtX3BhdGgodGFyZ2V0KQp9Cgpjb25zdCBBUFBTX0ZPTERFUjogJnN0ciA9IHIic2hlbGw6QXBwc0ZvbGRlclwiOwoKLy8vIEEgZnVsbCBwYXRoIChgQzpc4oCmYCkgdG8gYSBwcm9ncmFtIG9yIGEgc2hvcnRjdXQuCmZuIGlzX3Byb2dyYW1fcGF0aCh0OiAmc3RyKSAtPiBib29sIHsKICAgIGxldCBiID0gdC5hc19ieXRlcygpOwogICAgbGV0IGxvd2VyID0gdC50b19hc2NpaV9sb3dlcmNhc2UoKTsKICAgIGIubGVuKCkgPiAzICYmIGJbMF0uaXNfYXNjaWlfYWxwaGFiZXRpYygpICYmICZ0WzEuLjNdID09ICI6XFwiICYmIChsb3dlci5lbmRzX3dpdGgoIi5leGUiKSB8fCBsb3dlci5lbmRzX3dpdGgoIi5sbmsiKSkgJiYgIXQuY29udGFpbnMoJyInKQp9CgovLy8gVGhlIGhvc3Qgb2YgYW4gYGh0dHAocyk6Ly9gIGxpbmssIHdoZW4gaXQgbG9va3MgbGlrZSBvbmUuCmZuIHNpdGVfaG9zdCh1cmw6ICZzdHIpIC0+IE9wdGlvbjwmc3RyPiB7CiAgICBsZXQgcmVzdCA9IHVybC5zcGxpdF9vbmNlKCI6Ly8iKT8uMTsKICAgIGxldCBob3N0ID0gcmVzdC5zcGxpdChbJy8nLCAnPycsICcjJ10pLm5leHQoKT87CiAgICBsZXQgaG9zdCA9IGhvc3QucnNwbGl0KCdAJykubmV4dCgpPy5zcGxpdCgnOicpLm5leHQoKT87CiAgICBsZXQgb2sgPSBob3N0LmNvbnRhaW5zKCcuJykgJiYgIWhvc3Quc3RhcnRzX3dpdGgoJy4nKSAmJiBob3N0LmNoYXJzKCkuYWxsKHxjfCBjLmlzX2FzY2lpX2FscGhhbnVtZXJpYygpIHx8IGMgPT0gJy4nIHx8IGMgPT0gJy0nKTsKICAgIG9rLnRoZW5fc29tZShob3N0KQp9CgovLy8gQSBzaXRlJ3MgbmFtZSBmcm9tIGl0cyBob3N0OiAiY2hhdC5taXN0cmFsLmFpIiBpcyAiTWlzdHJhbCIuCmZuIHNpdGVfbmFtZShob3N0OiAmc3RyKSAtPiBTdHJpbmcgewogICAgbGV0IGxhYmVsczogVmVjPCZzdHI+ID0gaG9zdC5zcGxpdCgnLicpLmNvbGxlY3QoKTsKICAgIGxldCBtYWluID0gbGFiZWxzLmxlbigpLmNoZWNrZWRfc3ViKDIpLm1hcF9vcihsYWJlbHNbMF0sIHxpfCBsYWJlbHNbaV0pOwogICAgbGV0IG11dCBjID0gbWFpbi5jaGFycygpOwogICAgYy5uZXh0KCkubWFwKHxmfCBmLnRvX3VwcGVyY2FzZSgpLmNoYWluKGMpLmNvbGxlY3QoKSkudW53cmFwX29yX2RlZmF1bHQoKQp9CgovLy8gV2hhdCAiUGFzdGUgbGluayIgYWRkczogYSB3ZWIgcGFnZSdzIGxpbmssIG9yIHRoZSBwYXRoIG9mIGEgcHJvZ3JhbSBvcgovLy8gc2hvcnRjdXQgb24gdGhpcyBQQyAoRXhwbG9yZXIncyAiQ29weSBhcyBwYXRoIiBwdXRzIHF1b3RlcyBhcm91bmQgaXQpLgpwdWIgZm4gZnJvbV9wYXN0ZSh0ZXh0OiAmc3RyKSAtPiBPcHRpb248QWlBcHA+IHsKICAgIGxldCB0ID0gdGV4dC50cmltKCkudHJpbV9tYXRjaGVzKCciJykudHJpbSgpOwogICAgaWYgdC5jb250YWlucyhbJ1xyJywgJ1xuJ10pIHsKICAgICAgICByZXR1cm4gTm9uZTsKICAgIH0KICAgIGlmIGlzX3NpdGUodCkgewogICAgICAgIHJldHVybiBTb21lKEFpQXBwIHsgbmFtZTogc2l0ZV9uYW1lKHNpdGVfaG9zdCh0KT8pLCB0YXJnZXQ6IHQudG9fc3RyaW5nKCkgfSk7CiAgICB9CiAgICBpZiAhaXNfcHJvZ3JhbV9wYXRoKHQpIHx8ICFzdGQ6OnBhdGg6OlBhdGg6Om5ldyh0KS5pc19maWxlKCkgewogICAgICAgIHJldHVybiBOb25lOwogICAgfQogICAgbGV0IG5hbWUgPSBzdGQ6OnBhdGg6OlBhdGg6Om5ldyh0KS5maWxlX3N0ZW0oKT8udG9fc3RyaW5nX2xvc3N5KCkuY2hhcnMoKS50YWtlKE1BWF9OQU1FKS5jb2xsZWN0KCk7CiAgICBTb21lKEFpQXBwIHsgbmFtZSwgdGFyZ2V0OiB0LnRvX3N0cmluZygpIH0pCn0KCi8vLyBOYW1lcyB0aGF0IHRlbGwgYW4gQUkgYXNzaXN0YW50IGFtb25nIHRoZSBhcHBzIG9uIHRoaXMgUEMsIGFzIHdob2xlIHdvcmRzLgpjb25zdCBBU1NJU1RBTlRTOiBbJnN0cjsgMjJdID0gWwogICAgImNoYXRncHQiLCAiY2xhdWRlIiwgImNvcGlsb3QiLCAiZ2VtaW5pIiwgInBlcnBsZXhpdHkiLCAiZGVlcHNlZWsiLCAiZ3JvayIsICJtaXN0cmFsIiwgImxlIGNoYXQiLCAicXdlbiIsICJraW1pIiwgInBvZSIsCiAgICAibG0gc3R1ZGlvIiwgIm9sbGFtYSIsICJqYW4iLCAibXN0eSIsICJvcGVuY29kZSIsICJncHQ0YWxsIiwgImFueXRoaW5nbGxtIiwgImNoYXRib3giLCAiY2hlcnJ5IHN0dWRpbyIsICJtZXRhIGFpIiwKXTsKCnB1YiBmbiBsb29rc19saWtlX2Fzc2lzdGFudChuYW1lOiAmc3RyKSAtPiBib29sIHsKICAgIGxldCBuID0gbmFtZS50b19sb3dlcmNhc2UoKTsKICAgIGxldCBlZGdlID0gfGM6IE9wdGlvbjxjaGFyPnwgYy5pc19ub25lX29yKHxjfCAhYy5pc19hbHBoYW51bWVyaWMoKSk7CiAgICBBU1NJU1RBTlRTLml0ZXIoKS5hbnkofHd8IHsKICAgICAgICBuLm1hdGNoX2luZGljZXModykuYW55KHwoaSwgXyl8IGVkZ2UoblsuLmldLmNoYXJzKCkubmV4dF9iYWNrKCkpICYmIGVkZ2UobltpICsgdy5sZW4oKS4uXS5jaGFycygpLm5leHQoKSkpCiAgICB9KQp9CgovLy8gVGhlIGFzc2lzdGFudHMgYW1vbmcgdGhlIGFwcHMgKG5hbWUsIEFwcFVzZXJNb2RlbElEKSBXaW5kb3dzIGxpc3RzIHRoYXQKLy8vIHRoZSB0YWIgZG9lc24ndCBoYXZlIHlldCwgYnkgbmFtZS4KcHViIGZuIGZvdW5kKGFwcHM6ICZbKFN0cmluZywgU3RyaW5nKV0sIGNmZzogJkFpQ2ZnKSAtPiBWZWM8QWlBcHA+IHsKICAgIGxldCBtdXQgb3V0OiBWZWM8QWlBcHA+ID0gYXBwcwogICAgICAgIC5pdGVyKCkKICAgICAgICAuZmlsdGVyKHwobmFtZSwgaWQpfCBsb29rc19saWtlX2Fzc2lzdGFudChuYW1lKSAmJiB2YWxpZF9hcHBfaWQoaWQpKQogICAgICAgIC5tYXAofChuYW1lLCBpZCl8IEFpQXBwIHsgbmFtZTogbmFtZS5jaGFycygpLnRha2UoTUFYX05BTUUpLmNvbGxlY3QoKSwgdGFyZ2V0OiBmb3JtYXQhKCJ7QVBQU19GT0xERVJ9e2lkfSIpIH0pCiAgICAgICAgLmZpbHRlcih8YXwgIWNmZy5hcHBzLml0ZXIoKS5hbnkofGJ8IGIudGFyZ2V0LmVxX2lnbm9yZV9hc2NpaV9jYXNlKCZhLnRhcmdldCkpKQogICAgICAgIC5jb2xsZWN0KCk7CiAgICBvdXQuc29ydF9ieV9rZXkofGF8IGEubmFtZS50b19sb3dlcmNhc2UoKSk7CiAgICBvdXQuZGVkdXBfYnkofGEsIGJ8IGEubmFtZS5lcV9pZ25vcmVfYXNjaWlfY2FzZSgmYi5uYW1lKSk7CiAgICBvdXQKfQoKLy8vIGBhaS5hcHBzYCBhcyBhIG9uZS1saW5lIFRPTUwgYXJyYXkgb2YgdGFibGVzLgpwdWIgZm4gYXBwc190b21sKGxpc3Q6ICZbQWlBcHBdKSAtPiBTdHJpbmcgewogICAgbGV0IGl0ZW1zOiBWZWM8U3RyaW5nPiA9IGxpc3QuaXRlcigpLm1hcCh8YXwgZm9ybWF0ISgie3sgbmFtZSA9IHt9LCB0YXJnZXQgPSB7fSB9fSIsIHRvbWxfc3RyaW5nKCZhLm5hbWUpLCB0b21sX3N0cmluZygmYS50YXJnZXQpKSkuY29sbGVjdCgpOwogICAgZm9ybWF0ISgiW3t9XSIsIGl0ZW1zLmpvaW4oIiwgIikpCn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIGFwcChuYW1lOiAmc3RyLCB0YXJnZXQ6ICZzdHIpIC0+IEFpQXBwIHsKICAgICAgICBBaUFwcCB7IG5hbWU6IG5hbWUuaW50bygpLCB0YXJnZXQ6IHRhcmdldC5pbnRvKCkgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGJ5X2RlZmF1bHRfdGhlX3RhYl9zaG93c190aGVfZm91cnRlZW5fYXNzaXN0YW50c19pbl9vcmRlcigpIHsKICAgICAgICBsZXQgdCA9IHRpbGVzKCZBaUNmZzo6ZGVmYXVsdCgpKTsKICAgICAgICBhc3NlcnRfZXEhKHQubGVuKCksIExJTktTLmxlbigpKTsKICAgICAgICBhc3NlcnRfZXEhKHRbMF0ubmFtZSwgIkNoYXRHUFQiKTsKICAgICAgICBhc3NlcnQhKHQuaXRlcigpLmFsbCh8dHwgbWF0Y2hlcyEodC5mYWNlLCBGYWNlOjpCcmFuZChfKSkpKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBoaWRkZW5fb25lc19nb19hbmRfYWRkZWRfb25lc19jb21lX2FmdGVyX3RoZV9yZXN0KCkgewogICAgICAgIGxldCBjZmcgPSBBaUNmZyB7CiAgICAgICAgICAgIGhpZGRlbjogdmVjIVsicG9lIi5pbnRvKCksICJncm9rIi5pbnRvKCldLAogICAgICAgICAgICBhcHBzOiB2ZWMhW2FwcCgiQ2xhdWRlIiwgciJzaGVsbDpBcHBzRm9sZGVyXENsYXVkZV9wenM4c3hyanhmampjIUNsYXVkZSIpLCBhcHAoIlBoaW5kIiwgImh0dHBzOi8vd3d3LnBoaW5kLmNvbS8iKV0sCiAgICAgICAgfTsKICAgICAgICBsZXQgdCA9IHRpbGVzKCZjZmcpOwogICAgICAgIGFzc2VydF9lcSEodC5sZW4oKSwgMTQpOwogICAgICAgIGFzc2VydCEoIXQuaXRlcigpLmFueSh8dHwgdC5uYW1lID09ICJQb2UiIHx8IHQubmFtZSA9PSAiR3JvayIpKTsKICAgICAgICBhc3NlcnRfZXEhKHRbMTJdLmZhY2UsIEZhY2U6OkFwcChyInNoZWxsOkFwcHNGb2xkZXJcQ2xhdWRlX3B6czhzeHJqeGZqamMhQ2xhdWRlIi5pbnRvKCkpKTsKICAgICAgICBhc3NlcnRfZXEhKHRbMTNdLmZhY2UsIEZhY2U6OlNpdGUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIHRhcmdldHNfdGhhdF9hcmVfbm90X2FfcGFnZV9hbl9hcHBfb3JfYV9wcm9ncmFtX2FyZV9sZWZ0X291dCgpIHsKICAgICAgICBmb3IgYmFkIGluIFsiamF2YXNjcmlwdDphbGVydCgxKSIsICJmaWxlOi8vL0M6L3guZXhlIiwgImNtZCAvYyBkZWwiLCByIkM6XHguYmF0IiwgImh0dHBzOi8vIiwgIm5vdGVwYWQuZXhlIiwgciMiQzpcYSIuZXhlIiNdIHsKICAgICAgICAgICAgYXNzZXJ0ISghb3BlbnMoYmFkKSwgIntiYWR9Iik7CiAgICAgICAgfQogICAgICAgIGZvciBnb29kIGluIFsiaHR0cHM6Ly9jbGF1ZGUuYWkvIiwgImh0dHA6Ly9sb2NhbGhvc3QudGVzdDo4MDgwL3giLCByInNoZWxsOkFwcHNGb2xkZXJcTWljcm9zb2Z0LkNvcGlsb3RfOHdla3liM2Q4YmJ3ZSFBcHAiLCByIkM6XEFwcHNcTE0gU3R1ZGlvXExNIFN0dWRpby5leGUiLCByIkQ6XHhcSmFuLmxuayJdIHsKICAgICAgICAgICAgYXNzZXJ0IShvcGVucyhnb29kKSwgIntnb29kfSIpOwogICAgICAgIH0KICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiB0aGVfdGFiX25ldmVyX2hhc19tb3JlX3RpbGVzX3RoYW5faXRfaGFzX3Jvb21fZm9yKCkgewogICAgICAgIGxldCBjZmcgPSBBaUNmZyB7IGhpZGRlbjogdmVjIVtdLCBhcHBzOiAoMC4uMjApLm1hcCh8aXwgYXBwKCZmb3JtYXQhKCJTe2l9IiksICZmb3JtYXQhKCJodHRwczovL3N7aX0uZXhhbXBsZS5jb20vIikpKS5jb2xsZWN0KCkgfTsKICAgICAgICBhc3NlcnRfZXEhKHRpbGVzKCZjZmcpLmxlbigpLCBNQVhfVElMRVMpOwogICAgICAgIGFzc2VydCEoIWhhc19yb29tKCZjZmcpKTsKICAgICAgICBhc3NlcnQhKGhhc19yb29tKCZBaUNmZzo6ZGVmYXVsdCgpKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYV9wYXN0ZWRfbGlua19pc19uYW1lZF9hZnRlcl9pdHNfc2l0ZSgpIHsKICAgICAgICBhc3NlcnRfZXEhKGZyb21fcGFzdGUoIiAgaHR0cHM6Ly9jaGF0Lm1pc3RyYWwuYWkvY2hhdCBcbiIpLCBTb21lKGFwcCgiTWlzdHJhbCIsICJodHRwczovL2NoYXQubWlzdHJhbC5haS9jaGF0IikpKTsKICAgICAgICBhc3NlcnRfZXEhKGZyb21fcGFzdGUoImh0dHBzOi8vd3d3LnBoaW5kLmNvbSIpLm1hcCh8YXwgYS5uYW1lKSwgU29tZSgiUGhpbmQiLmludG8oKSkpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9wYXN0ZSgiaHR0cHM6Ly9jbGF1ZGUuYWkvbmV3IikubWFwKHxhfCBhLm5hbWUpLCBTb21lKCJDbGF1ZGUiLmludG8oKSkpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9wYXN0ZSgianVzdCBzb21lIHdvcmRzIiksIE5vbmUpOwogICAgICAgIGFzc2VydF9lcSEoZnJvbV9wYXN0ZSgiamF2YXNjcmlwdDphbGVydCgxKSIpLCBOb25lKTsKICAgICAgICBhc3NlcnRfZXEhKGZyb21fcGFzdGUoImh0dHBzOi8vYS5jb20vXG5odHRwczovL2IuY29tLyIpLCBOb25lKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBhX3Bhc3RlZF9wcm9ncmFtX3BhdGhfaXNfa2VwdF9vbmx5X3doZW5fdGhlX2ZpbGVfaXNfdGhlcmUoKSB7CiAgICAgICAgbGV0IGV4ZSA9IHN0ZDo6ZW52OjpjdXJyZW50X2V4ZSgpLnVud3JhcCgpLnRvX3N0cmluZ19sb3NzeSgpLnRvX3N0cmluZygpOwogICAgICAgIGxldCBnb3QgPSBmcm9tX3Bhc3RlKCZmb3JtYXQhKCJcIntleGV9XCIiKSkuZXhwZWN0KCJ0aGlzIHRlc3QncyBvd24gcHJvZ3JhbSIpOwogICAgICAgIGFzc2VydF9lcSEoZ290LnRhcmdldCwgZXhlKTsKICAgICAgICBhc3NlcnQhKCFnb3QubmFtZS5pc19lbXB0eSgpKTsKICAgICAgICBhc3NlcnRfZXEhKGZyb21fcGFzdGUociJDOlxub3doZXJlXG5vbmUuZXhlIiksIE5vbmUpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGFzc2lzdGFudHNfYXJlX3RvbGRfYnlfd2hvbGVfd29yZHNfaW5fdGhlaXJfbmFtZXMoKSB7CiAgICAgICAgZm9yIHllcyBpbiBbIkNsYXVkZSIsICJDaGF0R1BUIiwgIkxNIFN0dWRpbyIsICJKYW4iLCAiUGVycGxleGl0eSAtIEFzayBBbnl0aGluZyIsICJNaWNyb3NvZnQgQ29waWxvdCJdIHsKICAgICAgICAgICAgYXNzZXJ0IShsb29rc19saWtlX2Fzc2lzdGFudCh5ZXMpLCAie3llc30iKTsKICAgICAgICB9CiAgICAgICAgZm9yIG5vIGluIFsiTWljcm9zb2Z0IEVkZ2UiLCAiSmFuaXRvciIsICJOb3RlcGFkIiwgIlBvZXRyeSIsICJDYWxjdWxhdG9yIl0gewogICAgICAgICAgICBhc3NlcnQhKCFsb29rc19saWtlX2Fzc2lzdGFudChubyksICJ7bm99Iik7CiAgICAgICAgfQogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGZvdW5kX2xpc3RzX2Fzc2lzdGFudHNfbm90X2FkZGVkX3lldF9vbmNlX2VhY2goKSB7CiAgICAgICAgbGV0IGFwcHMgPSB2ZWMhWwogICAgICAgICAgICAoIk5vdGVwYWQiLnRvX3N0cmluZygpLCAiTWljcm9zb2Z0LldpbmRvd3NOb3RlcGFkXzh3ZWt5YjNkOGJid2UhQXBwIi50b19zdHJpbmcoKSksCiAgICAgICAgICAgICgiQ2xhdWRlIi50b19zdHJpbmcoKSwgIkNsYXVkZV9wenM4c3hyanhmampjIUNsYXVkZSIudG9fc3RyaW5nKCkpLAogICAgICAgICAgICAoIkNoYXRHUFQiLnRvX3N0cmluZygpLCAiT3BlbkFJLkNoYXRHUFQtRGVza3RvcF8ycDJucXNkMGM3NmcwIUNoYXRHUFQiLnRvX3N0cmluZygpKSwKICAgICAgICAgICAgKCJDaGF0R1BUIi50b19zdHJpbmcoKSwgIk9wZW5BSS5DaGF0R1BUX290aGVyIUFwcCIudG9fc3RyaW5nKCkpLAogICAgICAgIF07CiAgICAgICAgbGV0IGNmZyA9IEFpQ2ZnIHsgaGlkZGVuOiB2ZWMhW10sIGFwcHM6IHZlYyFbYXBwKCJDbGF1ZGUiLCByInNoZWxsOkFwcHNGb2xkZXJcQ2xhdWRlX3B6czhzeHJqeGZqamMhQ2xhdWRlIildIH07CiAgICAgICAgbGV0IGYgPSBmb3VuZCgmYXBwcywgJmNmZyk7CiAgICAgICAgYXNzZXJ0X2VxIShmLmxlbigpLCAxKTsKICAgICAgICBhc3NlcnRfZXEhKGZbMF0ubmFtZSwgIkNoYXRHUFQiKTsKICAgICAgICBhc3NlcnQhKGZbMF0udGFyZ2V0LnN0YXJ0c193aXRoKEFQUFNfRk9MREVSKSk7CiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gYWRkZWRfb25lc19hcmVfd3JpdHRlbl9zb190aGVfY29uZmlnX3JlYWRzX3RoZW1fYmFjaygpIHsKICAgICAgICBsZXQgbGlzdCA9IHZlYyFbYXBwKCJTYXkgXCJoaVwiIiwgciJDOlxBcHBzXHguZXhlIiksIGFwcCgiUGhpbmQiLCAiaHR0cHM6Ly93d3cucGhpbmQuY29tLyIpXTsKICAgICAgICBsZXQgdGV4dCA9IGNyYXRlOjpzZXR0aW5nczo6ZWRpdDo6c2V0X3ZhbHVlKCIiLCAiYWkiLCAiYXBwcyIsICZhcHBzX3RvbWwoJmxpc3QpKTsKICAgICAgICBsZXQgY2ZnID0gY3JhdGU6OmNvbmZpZzo6cGFyc2UoJnRleHQpLmV4cGVjdCgicGFyc2VzIik7CiAgICAgICAgYXNzZXJ0X2VxIShjZmcuYWkuYXBwcywgbGlzdCk7CiAgICAgICAgYXNzZXJ0X2VxIShhcHBzX3RvbWwoJltdKSwgIltdIik7CiAgICB9Cn0K
+//! The AI tab: the well-known assistants a click away, and the user's own
+//! (#27), apps on this PC or websites. A tile only opens the page or starts
+//! the app; PixelPerch itself sends them nothing.
+
+pub mod panel;
+
+use crate::config::{AiApp, AiCfg};
+use crate::settings::edit::toml_string;
+use crate::taskbar::pins::valid_app_id;
+use crate::ui::brand::Brand;
+
+pub struct Link {
+    /// How `ai.hidden` names it.
+    pub id: &'static str,
+    pub name: &'static str,
+    pub url: &'static str,
+    pub brand: Brand,
+}
+
+const fn link(id: &'static str, name: &'static str, brand: Brand, url: &'static str) -> Link {
+    Link { id, name, url, brand }
+}
+
+pub const LINKS: [Link; 14] = [
+    link("chatgpt", "ChatGPT", Brand::ChatGpt, "https://chatgpt.com/"),
+    link("claude", "Claude", Brand::Claude, "https://claude.ai/"),
+    link("gemini", "Gemini", Brand::Gemini, "https://gemini.google.com/"),
+    link("perplexity", "Perplexity", Brand::Perplexity, "https://www.perplexity.ai/"),
+    link("copilot", "Copilot", Brand::Copilot, "https://copilot.microsoft.com/"),
+    link("grok", "Grok", Brand::Grok, "https://grok.com/"),
+    link("deepseek", "DeepSeek", Brand::DeepSeek, "https://chat.deepseek.com/"),
+    link("meta", "Meta AI", Brand::MetaAi, "https://www.meta.ai/"),
+    link("mistral", "Mistral", Brand::Mistral, "https://chat.mistral.ai/"),
+    link("qwen", "Qwen", Brand::Qwen, "https://chat.qwen.ai/"),
+    link("kimi", "Kimi", Brand::Kimi, "https://www.kimi.com/"),
+    link("notebooklm", "NotebookLM", Brand::NotebookLm, "https://notebooklm.google.com/"),
+    link("poe", "Poe", Brand::Poe, "https://poe.com/"),
+    link("huggingchat", "HuggingChat", Brand::HuggingFace, "https://huggingface.co/chat/"),
+];
+
+/// The most tiles the tab has room for: three rows of seven.
+pub const MAX_TILES: usize = 21;
+
+/// The longest name an added tile keeps.
+const MAX_NAME: usize = 24;
+
+/// What a tile shows above its name.
+#[derive(Clone, Debug, PartialEq)]
+pub enum Face {
+    Brand(Brand),
+    /// The app's own icon, read from this.
+    App(String),
+    /// A website the user added.
+    Site,
+}
+
+#[derive(Clone, Debug, PartialEq)]
+pub struct Tile {
+    pub name: String,
+    pub target: String,
+    pub face: Face,
+}
+
+/// The tiles the AI tab shows: the built-in ones not hidden, then the
+/// user's own that can be opened, as many as there is room for.
+pub fn tiles(cfg: &AiCfg) -> Vec<Tile> {
+    let built = LINKS
+        .iter()
+        .filter(|l| !is_hidden(cfg, l.id))
+        .map(|l| Tile { name: l.name.into(), target: l.url.into(), face: Face::Brand(l.brand) });
+    let own = cfg.apps.iter().filter(|a| opens(&a.target)).map(|a| Tile {
+        name: a.name.chars().take(MAX_NAME).collect(),
+        target: a.target.clone(),
+        face: if is_site(&a.target) { Face::Site } else { Face::App(a.target.clone()) },
+    });
+    built.chain(own).take(MAX_TILES).collect()
+}
+
+pub fn is_hidden(cfg: &AiCfg, id: &str) -> bool {
+    cfg.hidden.iter().any(|h| h == id)
+}
+
+/// Whether the tab has room for one more.
+pub fn has_room(cfg: &AiCfg) -> bool {
+    tiles(cfg).len() < MAX_TILES
+}
+
+pub fn is_site(target: &str) -> bool {
+    let t = target.to_ascii_lowercase();
+    (t.starts_with("https://") || t.starts_with("http://")) && site_host(target).is_some()
+}
+
+/// Whether `target` is something a tile may open: a web page, a Start app
+/// or a program file. Anything else in the config is left out.
+pub fn opens(target: &str) -> bool {
+    if is_site(target) {
+        return true;
+    }
+    if let Some(id) = target.strip_prefix(APPS_FOLDER) {
+        return valid_app_id(id);
+    }
+    is_program_path(target)
+}
+
+const APPS_FOLDER: &str = r"shell:AppsFolder\";
+
+/// A full path (`C:\…`) to a program or a shortcut.
+fn is_program_path(t: &str) -> bool {
+    let b = t.as_bytes();
+    let lower = t.to_ascii_lowercase();
+    b.len() > 3 && b[0].is_ascii_alphabetic() && &t[1..3] == ":\\" && (lower.ends_with(".exe") || lower.ends_with(".lnk")) && !t.contains('"')
+}
+
+/// The host of an `http(s)://` link, when it looks like one.
+fn site_host(url: &str) -> Option<&str> {
+    let rest = url.split_once("://")?.1;
+    let host = rest.split(['/', '?', '#']).next()?;
+    let host = host.rsplit('@').next()?.split(':').next()?;
+    let ok = host.contains('.') && !host.starts_with('.') && host.chars().all(|c| c.is_ascii_alphanumeric() || c == '.' || c == '-');
+    ok.then_some(host)
+}
+
+/// A site's name from its host: "chat.mistral.ai" is "Mistral".
+fn site_name(host: &str) -> String {
+    let labels: Vec<&str> = host.split('.').collect();
+    let main = labels.len().checked_sub(2).map_or(labels[0], |i| labels[i]);
+    let mut c = main.chars();
+    c.next().map(|f| f.to_uppercase().chain(c).collect()).unwrap_or_default()
+}
+
+/// What "Paste link" adds: a web page's link, or the path of a program or
+/// shortcut on this PC (Explorer's "Copy as path" puts quotes around it).
+pub fn from_paste(text: &str) -> Option<AiApp> {
+    let t = text.trim().trim_matches('"').trim();
+    if t.contains(['\r', '\n']) {
+        return None;
+    }
+    if is_site(t) {
+        return Some(AiApp { name: site_name(site_host(t)?), target: t.to_string() });
+    }
+    if !is_program_path(t) || !std::path::Path::new(t).is_file() {
+        return None;
+    }
+    let name = std::path::Path::new(t).file_stem()?.to_string_lossy().chars().take(MAX_NAME).collect();
+    Some(AiApp { name, target: t.to_string() })
+}
+
+/// Names that tell an AI assistant among the apps on this PC, as whole words.
+const ASSISTANTS: [&str; 22] = [
+    "chatgpt", "claude", "copilot", "gemini", "perplexity", "deepseek", "grok", "mistral", "le chat", "qwen", "kimi", "poe",
+    "lm studio", "ollama", "jan", "msty", "opencode", "gpt4all", "anythingllm", "chatbox", "cherry studio", "meta ai",
+];
+
+pub fn looks_like_assistant(name: &str) -> bool {
+    let n = name.to_lowercase();
+    let edge = |c: Option<char>| c.is_none_or(|c| !c.is_alphanumeric());
+    ASSISTANTS.iter().any(|w| {
+        n.match_indices(w).any(|(i, _)| edge(n[..i].chars().next_back()) && edge(n[i + w.len()..].chars().next()))
+    })
+}
+
+/// The assistants among the apps (name, AppUserModelID) Windows lists that
+/// the tab doesn't have yet, by name.
+pub fn found(apps: &[(String, String)], cfg: &AiCfg) -> Vec<AiApp> {
+    let mut out: Vec<AiApp> = apps
+        .iter()
+        .filter(|(name, id)| looks_like_assistant(name) && valid_app_id(id))
+        .map(|(name, id)| AiApp { name: name.chars().take(MAX_NAME).collect(), target: format!("{APPS_FOLDER}{id}") })
+        .filter(|a| !cfg.apps.iter().any(|b| b.target.eq_ignore_ascii_case(&a.target)))
+        .collect();
+    out.sort_by_key(|a| a.name.to_lowercase());
+    out.dedup_by(|a, b| a.name.eq_ignore_ascii_case(&b.name));
+    out
+}
+
+/// `ai.apps` as a one-line TOML array of tables.
+pub fn apps_toml(list: &[AiApp]) -> String {
+    let items: Vec<String> = list.iter().map(|a| format!("{{ name = {}, target = {} }}", toml_string(&a.name), toml_string(&a.target))).collect();
+    format!("[{}]", items.join(", "))
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn app(name: &str, target: &str) -> AiApp {
+        AiApp { name: name.into(), target: target.into() }
+    }
+
+    #[test]
+    fn by_default_the_tab_shows_the_fourteen_assistants_in_order() {
+        let t = tiles(&AiCfg::default());
+        assert_eq!(t.len(), LINKS.len());
+        assert_eq!(t[0].name, "ChatGPT");
+        assert!(t.iter().all(|t| matches!(t.face, Face::Brand(_))));
+    }
+
+    #[test]
+    fn hidden_ones_go_and_added_ones_come_after_the_rest() {
+        let cfg = AiCfg {
+            hidden: vec!["poe".into(), "grok".into()],
+            apps: vec![app("Claude", r"shell:AppsFolder\Claude_pzs8sxrjxfjjc!Claude"), app("Phind", "https://www.phind.com/")],
+        };
+        let t = tiles(&cfg);
+        assert_eq!(t.len(), 14);
+        assert!(!t.iter().any(|t| t.name == "Poe" || t.name == "Grok"));
+        assert_eq!(t[12].face, Face::App(r"shell:AppsFolder\Claude_pzs8sxrjxfjjc!Claude".into()));
+        assert_eq!(t[13].face, Face::Site);
+    }
+
+    #[test]
+    fn targets_that_are_not_a_page_an_app_or_a_program_are_left_out() {
+        for bad in ["javascript:alert(1)", "file:///C:/x.exe", "cmd /c del", r"C:\x.bat", "https://", "notepad.exe", r#"C:\a".exe"#] {
+            assert!(!opens(bad), "{bad}");
+        }
+        for good in ["https://claude.ai/", "http://localhost.test:8080/x", r"shell:AppsFolder\Microsoft.Copilot_8wekyb3d8bbwe!App", r"C:\Apps\LM Studio\LM Studio.exe", r"D:\x\Jan.lnk"] {
+            assert!(opens(good), "{good}");
+        }
+    }
+
+    #[test]
+    fn the_tab_never_has_more_tiles_than_it_has_room_for() {
+        let cfg = AiCfg { hidden: vec![], apps: (0..20).map(|i| app(&format!("S{i}"), &format!("https://s{i}.example.com/"))).collect() };
+        assert_eq!(tiles(&cfg).len(), MAX_TILES);
+        assert!(!has_room(&cfg));
+        assert!(has_room(&AiCfg::default()));
+    }
+
+    #[test]
+    fn a_pasted_link_is_named_after_its_site() {
+        assert_eq!(from_paste("  https://chat.mistral.ai/chat \n"), Some(app("Mistral", "https://chat.mistral.ai/chat")));
+        assert_eq!(from_paste("https://www.phind.com").map(|a| a.name), Some("Phind".into()));
+        assert_eq!(from_paste("https://claude.ai/new").map(|a| a.name), Some("Claude".into()));
+        assert_eq!(from_paste("just some words"), None);
+        assert_eq!(from_paste("javascript:alert(1)"), None);
+        assert_eq!(from_paste("https://a.com/\nhttps://b.com/"), None);
+    }
+
+    #[test]
+    fn a_pasted_program_path_is_kept_only_when_the_file_is_there() {
+        let exe = std::env::current_exe().unwrap().to_string_lossy().to_string();
+        let got = from_paste(&format!("\"{exe}\"")).expect("this test's own program");
+        assert_eq!(got.target, exe);
+        assert!(!got.name.is_empty());
+        assert_eq!(from_paste(r"C:\nowhere\none.exe"), None);
+    }
+
+    #[test]
+    fn assistants_are_told_by_whole_words_in_their_names() {
+        for yes in ["Claude", "ChatGPT", "LM Studio", "Jan", "Perplexity - Ask Anything", "Microsoft Copilot"] {
+            assert!(looks_like_assistant(yes), "{yes}");
+        }
+        for no in ["Microsoft Edge", "Janitor", "Notepad", "Poetry", "Calculator"] {
+            assert!(!looks_like_assistant(no), "{no}");
+        }
+    }
+
+    #[test]
+    fn found_lists_assistants_not_added_yet_once_each() {
+        let apps = vec![
+            ("Notepad".to_string(), "Microsoft.WindowsNotepad_8wekyb3d8bbwe!App".to_string()),
+            ("Claude".to_string(), "Claude_pzs8sxrjxfjjc!Claude".to_string()),
+            ("ChatGPT".to_string(), "OpenAI.ChatGPT-Desktop_2p2nqsd0c76g0!ChatGPT".to_string()),
+            ("ChatGPT".to_string(), "OpenAI.ChatGPT_other!App".to_string()),
+        ];
+        let cfg = AiCfg { hidden: vec![], apps: vec![app("Claude", r"shell:AppsFolder\Claude_pzs8sxrjxfjjc!Claude")] };
+        let f = found(&apps, &cfg);
+        assert_eq!(f.len(), 1);
+        assert_eq!(f[0].name, "ChatGPT");
+        assert!(f[0].target.starts_with(APPS_FOLDER));
+    }
+
+    #[test]
+    fn added_ones_are_written_so_the_config_reads_them_back() {
+        let list = vec![app("Say \"hi\"", r"C:\Apps\x.exe"), app("Phind", "https://www.phind.com/")];
+        let text = crate::settings::edit::set_value("", "ai", "apps", &apps_toml(&list));
+        let cfg = crate::config::parse(&text).expect("parses");
+        assert_eq!(cfg.ai.apps, list);
+        assert_eq!(apps_toml(&[]), "[]");
+    }
+}

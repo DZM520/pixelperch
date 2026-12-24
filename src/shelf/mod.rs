@@ -1,1 +1,162 @@
-Ly8hIFRoZSBGaWxlIHNoZWxmOiBmaWxlcyBkcm9wcGVkIG9uIHRoZSBpc2xhbmQgd2FpdCBoZXJlIHVudGlsIHRoZXkgYXJlCi8vISBkcmFnZ2VkIG91dCBhZ2Fpbi4gT25seSB3aGVyZSB0aGV5IGFyZSBpcyBrZXB0IChgZGF0YVxzaGVsZi5qc29uYCk7IHRoZQovLyEgZmlsZXMgdGhlbXNlbHZlcyBzdGF5IHdoZXJlIHRoZXkgd2VyZS4KCnB1YiBtb2QgZHJvcDsKcHViIG1vZCBwYW5lbDsKCnVzZSBzdGQ6OmlvOjpFcnJvcktpbmQ7CnVzZSBzdGQ6OnBhdGg6OlBhdGg7CnVzZSBzdGQ6OnRpbWU6OkR1cmF0aW9uOwoKdXNlIHNlcmRlOjp7RGVzZXJpYWxpemUsIFNlcmlhbGl6ZX07CnVzZSB3aW5kb3dzOjpXaW4zMjo6U3lzdGVtOjpDb206OntDT0lOSVRfQVBBUlRNRU5UVEhSRUFERUQsIENvSW5pdGlhbGl6ZUV4fTsKCnVzZSBjcmF0ZTo6ZXZlbnRzOjp7QXBwRXZlbnQsIEV2ZW50U2VuZGVyfTsKdXNlIGNyYXRlOjpsb2c7CnVzZSBjcmF0ZTo6dGFza2Jhcjo6aWNvbnM6OntpY29uX3BpeGVscywgdGh1bWJuYWlsX3BpeGVsc307CgpwdWIgY29uc3QgTU9TVDogdXNpemUgPSA2MDsKLy8vIFBpY3R1cmVzIGFyZSBrZXB0IGF0IHRoaXMgc2l6ZSAocHgpIGFuZCBkcmF3biBzbWFsbGVyLgpjb25zdCBQSUNUVVJFX1BYOiBpMzIgPSAxMTI7CgojW2Rlcml2ZShDbG9uZSwgRGVidWcsIFBhcnRpYWxFcSwgU2VyaWFsaXplLCBEZXNlcmlhbGl6ZSldCnB1YiBzdHJ1Y3QgSXRlbSB7CiAgICBwdWIgcGF0aDogU3RyaW5nLAogICAgLy8vIEl0IHdhcyBkcmFnZ2VkIG91dDogd2hlbiBpdCBpcyBnb25lLCBpdCB3YXMgbW92ZWQuCiAgICAjW3NlcmRlKGRlZmF1bHQpXQogICAgcHViIG91dDogYm9vbCwKfQoKaW1wbCBJdGVtIHsKICAgIHB1YiBmbiBuYW1lKCZzZWxmKSAtPiBTdHJpbmcgewogICAgICAgIC8vIEEgd2hvbGUgZHJpdmUgaGFzIG5vIG5hbWUgb2YgaXRzIG93bi4KICAgICAgICBQYXRoOjpuZXcoJnNlbGYucGF0aCkuZmlsZV9uYW1lKCkubWFwX29yX2Vsc2UofHwgc2VsZi5wYXRoLmNsb25lKCksIHxufCBuLnRvX3N0cmluZ19sb3NzeSgpLmludG9fb3duZWQoKSkKICAgIH0KfQoKLy8vIFdoYXQgaXMga2VwdC4KI1tkZXJpdmUoQ2xvbmUsIERlYnVnLCBEZWZhdWx0LCBQYXJ0aWFsRXEsIFNlcmlhbGl6ZSwgRGVzZXJpYWxpemUpXQojW3NlcmRlKGRlZmF1bHQpXQpwdWIgc3RydWN0IFNoZWxmIHsKICAgIHB1YiBpdGVtczogVmVjPEl0ZW0+LAogICAgLy8vIERyYWdnZWQgb3V0LCBmaWxlcyBhcmUgbW92ZWQgYXMgd2l0aCBjdXQgYW5kIHBhc3RlOyBvdGhlcndpc2UgdGhleSBhcmUKICAgIC8vLyBjb3BpZWQsIGFuZCBzdGF5IGhlcmUgZm9yIHRoZSBuZXh0IHBsYWNlLgogICAgcHViIG1vdmVzOiBib29sLAp9CgovLy8gTmV3cyBmcm9tIGEgZHJhZyBvdmVyIHRoZSBpc2xhbmQsIGFuZCBmcm9tIHRoZSBiYWNrZ3JvdW5kLgojW2Rlcml2ZShEZWJ1ZyldCnB1YiBlbnVtIE5ld3MgewogICAgLy8vIEZpbGVzIGFyZSBvdmVyIHRoZSBpc2xhbmQsIGF0IGEgcG9pbnQgb2YgdGhlIHNjcmVlbi4gYGNvbnZlcnRgOiBzb21lCiAgICAvLy8gb2YgdGhlbSBjYW4gYmUgY29udmVydGVkLgogICAgT3ZlciB7IHg6IGkzMiwgeTogaTMyLCBjb252ZXJ0OiBib29sIH0sCiAgICBMZWZ0LAogICAgRHJvcHBlZCB7IGZpbGVzOiBWZWM8U3RyaW5nPiwgeDogaTMyLCB5OiBpMzIsIGNvbnZlcnQ6IGJvb2wgfSwKICAgIC8vLyBUaG9zZSBsb29rZWQgZm9yLCBhbmQgd2hldGhlciB0aGV5IGFyZSBzdGlsbCB0aGVyZS4KICAgIExvb2tlZChWZWM8KFN0cmluZywgYm9vbCk+KSwKICAgIFBpY3R1cmUgeyBvZjogU3RyaW5nLCBzaXplOiAodTMyLCB1MzIpLCBwaXhlbHM6IFZlYzx1OD4gfSwKfQoKcHViIGZuIHNhbWUoYTogJnN0ciwgYjogJnN0cikgLT4gYm9vbCB7CiAgICBhLnRvX2xvd2VyY2FzZSgpID09IGIudG9fbG93ZXJjYXNlKCkKfQoKLy8vIFRoZSBsaXN0IHdpdGggYGZpbGVzYCBhdCBpdHMgZW5kLCB3aXRob3V0IGRvdWJsZXM7IGZhbHNlOiBub3QgYWxsIGZpdC4KcHViIGZuIHdpdGgobGlzdDogJltJdGVtXSwgZmlsZXM6ICZbU3RyaW5nXSkgLT4gKFZlYzxJdGVtPiwgYm9vbCkgewogICAgbGV0IG11dCBvdXQgPSBsaXN0LnRvX3ZlYygpOwogICAgZm9yIGYgaW4gZmlsZXMgewogICAgICAgIC8vIERyb3BwZWQgYWdhaW46IGl0IGlzIHdhbnRlZCBhZ2Fpbi4KICAgICAgICBpZiBsZXQgU29tZShpKSA9IG91dC5pdGVyX211dCgpLmZpbmQofGl8IHNhbWUoJmkucGF0aCwgZikpIHsKICAgICAgICAgICAgaS5vdXQgPSBmYWxzZTsKICAgICAgICB9IGVsc2UgaWYgb3V0LmxlbigpIDwgTU9TVCB7CiAgICAgICAgICAgIG91dC5wdXNoKEl0ZW0geyBwYXRoOiBmLmNsb25lKCksIG91dDogZmFsc2UgfSk7CiAgICAgICAgfSBlbHNlIHsKICAgICAgICAgICAgcmV0dXJuIChvdXQsIGZhbHNlKTsKICAgICAgICB9CiAgICB9CiAgICAob3V0LCB0cnVlKQp9CgovLy8gVGhvc2UgdGhhdCB3ZXJlIGRyYWdnZWQgb3V0IGFuZCBhcmVuJ3QgdGhlcmUgYW55IG1vcmUgd2VyZSBtb3ZlZC4KcHViIGZuIHdpdGhvdXRfbW92ZWQobGlzdDogJltJdGVtXSwgbG9va2VkOiAmWyhTdHJpbmcsIGJvb2wpXSkgLT4gVmVjPEl0ZW0+IHsKICAgIGxldCBnb25lID0gfGk6ICZJdGVtfCBsb29rZWQuaXRlcigpLmFueSh8KHAsIHRoZXJlKXwgIXRoZXJlICYmIHNhbWUocCwgJmkucGF0aCkpOwogICAgbGlzdC5pdGVyKCkuZmlsdGVyKHxpfCAhKGkub3V0ICYmIGdvbmUoaSkpKS5jbG9uZWQoKS5jb2xsZWN0KCkKfQoKZm4gaXNfdGhlcmUocGF0aDogJnN0cikgLT4gYm9vbCB7CiAgICAhbWF0Y2hlcyEoc3RkOjpmczo6c3ltbGlua19tZXRhZGF0YShwYXRoKSwgRXJyKGUpIGlmIGUua2luZCgpID09IEVycm9yS2luZDo6Tm90Rm91bmQpCn0KCi8vLyBMb29rcyBpbiB0aGUgYmFja2dyb3VuZCAoYWZ0ZXIgYHdhaXRgKSB3aGV0aGVyIGZpbGVzIGFyZSBzdGlsbCB0aGVyZSwgYW5kCi8vLyBmb3IgcGljdHVyZXMgb2YgdGhvc2UgaW4gYGJhcmVgLgpmbiBsb29rKGFsbDogVmVjPFN0cmluZz4sIGJhcmU6IFZlYzxTdHJpbmc+LCB3YWl0OiBEdXJhdGlvbiwgdHg6IEV2ZW50U2VuZGVyKSB7CiAgICBsZXQgc3Bhd25lZCA9IHN0ZDo6dGhyZWFkOjpCdWlsZGVyOjpuZXcoKS5uYW1lKCJzaGVsZiIuaW50bygpKS5zcGF3bihtb3ZlIHx8IHsKICAgICAgICB1bnNhZmUgewogICAgICAgICAgICBsZXQgXyA9IENvSW5pdGlhbGl6ZUV4KE5vbmUsIENPSU5JVF9BUEFSVE1FTlRUSFJFQURFRCk7CiAgICAgICAgfQogICAgICAgIHN0ZDo6dGhyZWFkOjpzbGVlcCh3YWl0KTsKICAgICAgICBsZXQgbG9va2VkID0gYWxsLmludG9faXRlcigpLm1hcCh8cHwgKGlzX3RoZXJlKCZwKSwgcCkpLm1hcCh8KHRoZXJlLCBwKXwgKHAsIHRoZXJlKSkuY29sbGVjdCgpOwogICAgICAgIHR4LnNlbmQoQXBwRXZlbnQ6OlNoZWxmKE5ld3M6Okxvb2tlZChsb29rZWQpKSk7CiAgICAgICAgZm9yIG9mIGluIGJhcmUgewogICAgICAgICAgICBtYXRjaCB0aHVtYm5haWxfcGl4ZWxzKCZvZiwgUElDVFVSRV9QWCkub3JfZWxzZSh8X3wgaWNvbl9waXhlbHMoJm9mLCBQSUNUVVJFX1BYKSkgewogICAgICAgICAgICAgICAgT2soKHcsIGgsIHBpeGVscykpID0+IHR4LnNlbmQoQXBwRXZlbnQ6OlNoZWxmKE5ld3M6OlBpY3R1cmUgeyBvZiwgc2l6ZTogKHcsIGgpLCBwaXhlbHMgfSkpLAogICAgICAgICAgICAgICAgRXJyKGUpID0+IGxvZzo6ZGVidWcoJmZvcm1hdCEoInNoZWxmOiBubyBwaWN0dXJlOiB7ZX0iKSksCiAgICAgICAgICAgIH0KICAgICAgICB9CiAgICB9KTsKICAgIGlmIGxldCBFcnIoZSkgPSBzcGF3bmVkIHsKICAgICAgICBsb2c6OmRlYnVnKCZmb3JtYXQhKCJzaGVsZiB0aHJlYWQgZmFpbGVkOiB7ZX0iKSk7CiAgICB9Cn0KCiNbY2ZnKHRlc3QpXQptb2QgdGVzdHMgewogICAgdXNlIHN1cGVyOjoqOwoKICAgIGZuIHModjogJlsmc3RyXSkgLT4gVmVjPFN0cmluZz4gewogICAgICAgIHYuaXRlcigpLm1hcCh8eHwgeC50b19zdHJpbmcoKSkuY29sbGVjdCgpCiAgICB9CgogICAgZm4gcGF0aHMobDogJltJdGVtXSkgLT4gVmVjPCZzdHI+IHsKICAgICAgICBsLml0ZXIoKS5tYXAofGl8IGkucGF0aC5hc19zdHIoKSkuY29sbGVjdCgpCiAgICB9CgogICAgI1t0ZXN0XQogICAgZm4gZmlsZXNfYXJlX3RoZXJlX29uY2VfYW5kX25vdF9tb3JlX3RoYW5fZml0KCkgewogICAgICAgIGxldCAoYSwgYWxsKSA9IHdpdGgoJltdLCAmcygmWyJEOi9hLnR4dCIsICJEOi9iLnR4dCIsICJkOi9BLlRYVCJdKSk7CiAgICAgICAgYXNzZXJ0X2VxISgocGF0aHMoJmEpLCBhbGwpLCAodmVjIVsiRDovYS50eHQiLCAiRDovYi50eHQiXSwgdHJ1ZSkpOwogICAgICAgIGxldCBtYW55OiBWZWM8U3RyaW5nPiA9ICgwLi5NT1NUICsgMSkubWFwKHxpfCBmb3JtYXQhKCJ7aX0iKSkuY29sbGVjdCgpOwogICAgICAgIGxldCAoYiwgYWxsKSA9IHdpdGgoJltdLCAmbWFueSk7CiAgICAgICAgYXNzZXJ0X2VxISgoYi5sZW4oKSwgYWxsKSwgKE1PU1QsIGZhbHNlKSk7CiAgICAgICAgLy8gT25lIHRoYXQgaXMgdGhlcmUgYWxyZWFkeSBzdGlsbCBjb3VudHMgYXMgdGFrZW4uCiAgICAgICAgYXNzZXJ0ISh3aXRoKCZiLCAmcygmWyIzIl0pKS4xKTsKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBvbmx5X3Rob3NlX2RyYWdnZWRfb3V0X2xlYXZlX3doZW5fdGhleV9hcmVfZ29uZSgpIHsKICAgICAgICBsZXQgaXRlbSA9IHxwOiAmc3RyLCBvdXR8IEl0ZW0geyBwYXRoOiBwLmludG8oKSwgb3V0IH07CiAgICAgICAgbGV0IGxpc3QgPSBbaXRlbSgibW92ZWQiLCB0cnVlKSwgaXRlbSgiY29waWVkIiwgdHJ1ZSksIGl0ZW0oIm9uIGEgc3RpY2siLCBmYWxzZSldOwogICAgICAgIGxldCBsb29rZWQgPSBbKCJtb3ZlZCIudG9fc3RyaW5nKCksIGZhbHNlKSwgKCJjb3BpZWQiLmludG8oKSwgdHJ1ZSksICgib24gYSBzdGljayIuaW50bygpLCBmYWxzZSldOwogICAgICAgIGFzc2VydF9lcSEocGF0aHMoJndpdGhvdXRfbW92ZWQoJmxpc3QsICZsb29rZWQpKSwgWyJjb3BpZWQiLCAib24gYSBzdGljayJdKTsKICAgICAgICAvLyBEcm9wcGVkIG9uIHRoZSBzaGVsZiBhZ2FpbiBiZWZvcmUgaXQgd2FzIGxvb2tlZCBmb3IuCiAgICAgICAgbGV0IChhZ2FpbiwgXykgPSB3aXRoKCZsaXN0LCAmcygmWyJtb3ZlZCJdKSk7CiAgICAgICAgYXNzZXJ0X2VxISh3aXRob3V0X21vdmVkKCZhZ2FpbiwgJmxvb2tlZCkubGVuKCksIDMpOwogICAgfQoKICAgICNbdGVzdF0KICAgIGZuIGZpbGVzX2FyZV9mb3VuZF9vcl9ub3QoKSB7CiAgICAgICAgYXNzZXJ0IShpc190aGVyZSgmc3RkOjplbnY6OnRlbXBfZGlyKCkudG9fc3RyaW5nX2xvc3N5KCkpKTsKICAgICAgICBhc3NlcnQhKCFpc190aGVyZSgma2VwdF9uYW1lKCkpKTsKICAgIH0KCiAgICBmbiBrZXB0X25hbWUoKSAtPiBTdHJpbmcgewogICAgICAgIGNyYXRlOjprZXB0Ojp0ZXN0X2ZpbGUoInNoZWxmLW5vbmUiKS50b19zdHJpbmdfbG9zc3koKS5pbnRvX293bmVkKCkKICAgIH0KCiAgICAjW3Rlc3RdCiAgICBmbiBuYW1lc19hcmVfdGhlX2xhc3RfcGFydCgpIHsKICAgICAgICBsZXQgbmFtZSA9IHxwOiAmc3RyfCBJdGVtIHsgcGF0aDogcC5pbnRvKCksIG91dDogZmFsc2UgfS5uYW1lKCk7CiAgICAgICAgYXNzZXJ0X2VxISgobmFtZSgiRDoveC9ob2xpZGF5LnBuZyIpLmFzX3N0cigpLCBuYW1lKCJEOi8iKS5hc19zdHIoKSksICgiaG9saWRheS5wbmciLCAiRDovIikpOwogICAgfQp9Cg==
+//! The File shelf: files dropped on the island wait here until they are
+//! dragged out again. Only where they are is kept (`data\shelf.json`); the
+//! files themselves stay where they were.
+
+pub mod drop;
+pub mod panel;
+
+use std::io::ErrorKind;
+use std::path::Path;
+use std::time::Duration;
+
+use serde::{Deserialize, Serialize};
+use windows::Win32::System::Com::{COINIT_APARTMENTTHREADED, CoInitializeEx};
+
+use crate::events::{AppEvent, EventSender};
+use crate::log;
+use crate::taskbar::icons::{icon_pixels, thumbnail_pixels};
+
+pub const MOST: usize = 60;
+/// Pictures are kept at this size (px) and drawn smaller.
+const PICTURE_PX: i32 = 112;
+
+#[derive(Clone, Debug, PartialEq, Serialize, Deserialize)]
+pub struct Item {
+    pub path: String,
+    /// It was dragged out: when it is gone, it was moved.
+    #[serde(default)]
+    pub out: bool,
+}
+
+impl Item {
+    pub fn name(&self) -> String {
+        // A whole drive has no name of its own.
+        Path::new(&self.path).file_name().map_or_else(|| self.path.clone(), |n| n.to_string_lossy().into_owned())
+    }
+}
+
+/// What is kept.
+#[derive(Clone, Debug, Default, PartialEq, Serialize, Deserialize)]
+#[serde(default)]
+pub struct Shelf {
+    pub items: Vec<Item>,
+    /// Dragged out, files are moved as with cut and paste; otherwise they are
+    /// copied, and stay here for the next place.
+    pub moves: bool,
+}
+
+/// News from a drag over the island, and from the background.
+#[derive(Debug)]
+pub enum News {
+    /// Files are over the island, at a point of the screen. `convert`: some
+    /// of them can be converted.
+    Over { x: i32, y: i32, convert: bool },
+    Left,
+    Dropped { files: Vec<String>, x: i32, y: i32, convert: bool },
+    /// Those looked for, and whether they are still there.
+    Looked(Vec<(String, bool)>),
+    Picture { of: String, size: (u32, u32), pixels: Vec<u8> },
+}
+
+pub fn same(a: &str, b: &str) -> bool {
+    a.to_lowercase() == b.to_lowercase()
+}
+
+/// The list with `files` at its end, without doubles; false: not all fit.
+pub fn with(list: &[Item], files: &[String]) -> (Vec<Item>, bool) {
+    let mut out = list.to_vec();
+    for f in files {
+        // Dropped again: it is wanted again.
+        if let Some(i) = out.iter_mut().find(|i| same(&i.path, f)) {
+            i.out = false;
+        } else if out.len() < MOST {
+            out.push(Item { path: f.clone(), out: false });
+        } else {
+            return (out, false);
+        }
+    }
+    (out, true)
+}
+
+/// Those that were dragged out and aren't there any more were moved.
+pub fn without_moved(list: &[Item], looked: &[(String, bool)]) -> Vec<Item> {
+    let gone = |i: &Item| looked.iter().any(|(p, there)| !there && same(p, &i.path));
+    list.iter().filter(|i| !(i.out && gone(i))).cloned().collect()
+}
+
+fn is_there(path: &str) -> bool {
+    !matches!(std::fs::symlink_metadata(path), Err(e) if e.kind() == ErrorKind::NotFound)
+}
+
+/// Looks in the background (after `wait`) whether files are still there, and
+/// for pictures of those in `bare`.
+fn look(all: Vec<String>, bare: Vec<String>, wait: Duration, tx: EventSender) {
+    let spawned = std::thread::Builder::new().name("shelf".into()).spawn(move || {
+        unsafe {
+            let _ = CoInitializeEx(None, COINIT_APARTMENTTHREADED);
+        }
+        std::thread::sleep(wait);
+        let looked = all.into_iter().map(|p| (is_there(&p), p)).map(|(there, p)| (p, there)).collect();
+        tx.send(AppEvent::Shelf(News::Looked(looked)));
+        for of in bare {
+            match thumbnail_pixels(&of, PICTURE_PX).or_else(|_| icon_pixels(&of, PICTURE_PX)) {
+                Ok((w, h, pixels)) => tx.send(AppEvent::Shelf(News::Picture { of, size: (w, h), pixels })),
+                Err(e) => log::debug(&format!("shelf: no picture: {e}")),
+            }
+        }
+    });
+    if let Err(e) = spawned {
+        log::debug(&format!("shelf thread failed: {e}"));
+    }
+}
+
+#[cfg(test)]
+mod tests {
+    use super::*;
+
+    fn s(v: &[&str]) -> Vec<String> {
+        v.iter().map(|x| x.to_string()).collect()
+    }
+
+    fn paths(l: &[Item]) -> Vec<&str> {
+        l.iter().map(|i| i.path.as_str()).collect()
+    }
+
+    #[test]
+    fn files_are_there_once_and_not_more_than_fit() {
+        let (a, all) = with(&[], &s(&["D:/a.txt", "D:/b.txt", "d:/A.TXT"]));
+        assert_eq!((paths(&a), all), (vec!["D:/a.txt", "D:/b.txt"], true));
+        let many: Vec<String> = (0..MOST + 1).map(|i| format!("{i}")).collect();
+        let (b, all) = with(&[], &many);
+        assert_eq!((b.len(), all), (MOST, false));
+        // One that is there already still counts as taken.
+        assert!(with(&b, &s(&["3"])).1);
+    }
+
+    #[test]
+    fn only_those_dragged_out_leave_when_they_are_gone() {
+        let item = |p: &str, out| Item { path: p.into(), out };
+        let list = [item("moved", true), item("copied", true), item("on a stick", false)];
+        let looked = [("moved".to_string(), false), ("copied".into(), true), ("on a stick".into(), false)];
+        assert_eq!(paths(&without_moved(&list, &looked)), ["copied", "on a stick"]);
+        // Dropped on the shelf again before it was looked for.
+        let (again, _) = with(&list, &s(&["moved"]));
+        assert_eq!(without_moved(&again, &looked).len(), 3);
+    }
+
+    #[test]
+    fn files_are_found_or_not() {
+        assert!(is_there(&std::env::temp_dir().to_string_lossy()));
+        assert!(!is_there(&kept_name()));
+    }
+
+    fn kept_name() -> String {
+        crate::kept::test_file("shelf-none").to_string_lossy().into_owned()
+    }
+
+    #[test]
+    fn names_are_the_last_part() {
+        let name = |p: &str| Item { path: p.into(), out: false }.name();
+        assert_eq!((name("D:/x/holiday.png").as_str(), name("D:/").as_str()), ("holiday.png", "D:/"));
+    }
+}

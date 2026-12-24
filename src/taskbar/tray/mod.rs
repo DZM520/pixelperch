@@ -1,1 +1,140 @@
-Ly8hIFRoZSBub3RpZmljYXRpb24gYXJlYTogaWNvbnMgYXBwcyBhZGQgd2l0aCBgU2hlbGxfTm90aWZ5SWNvbmAuIEFwcHMNCi8vISBzZW5kIHRoZW0gdG8gdGhlIGZpcnN0IGBTaGVsbF9UcmF5V25kYCB3aW5kb3c7IHdoaWxlIG91ciB0YXNrYmFyIHJ1bnMNCi8vISB0aGF0IGlzIG91cnMsIGFuZCBldmVyeSBtZXNzYWdlIGlzIHBhc3NlZCBvbiB0byBXaW5kb3dzJyBvd24uDQoNCnB1YiBtb2QgY2xpY2s7DQpwdWIgbW9kIGhlbGQ7DQpwdWIgbW9kIGhvc3Q7DQpwdWIgbW9kIHBhcnNlOw0KcHViIG1vZCBzZXR0aW5nczsNCnB1YiBtb2Qgc3RvcmU7DQoNCi8vLyBBIDMyLWJpdCBoYW5kbGUgZnJvbSBhIHRyYXkgbWVzc2FnZSBhcyBhIHJlYWwgb25lIChoYW5kbGVzIGFyZQ0KLy8vIHNpZ24tZXh0ZW5kZWQpLg0KcHViIGZuIHdpZGVfaGFuZGxlKHY6IHUzMikgLT4gaXNpemUgew0KICAgIHYgYXMgaTMyIGFzIGlzaXplDQp9DQoNCi8vLyBXaW5kb3dzJyBvd24gc2lnbnMsIHNlbnQgYXMgdHJheSBpY29ucyBidXQgbmV2ZXIgbGlzdGVkIHdpdGggdGhlIGFwcHMuDQojW2Rlcml2ZShDbG9uZSwgQ29weSwgUGFydGlhbEVxLCBFcSwgRGVidWcpXQ0KcHViIGVudW0gU2lnbiB7DQogICAgLy8vIFZvbHVtZSwgbmV0d29yayBhbmQgYmF0dGVyeSAodGhlIG5vdGNoIGhhcyB0aGVtKSwgYW5kIE1lZXQgTm93Lg0KICAgIFJlcGxhY2VkLA0KICAgIC8vLyAiTWljcm9waG9uZSBpbiB1c2UiIGFuZCAibG9jYXRpb24gaW4gdXNlIjogYWx3YXlzIGluIHNpZ2h0LCBvbiB0aGUNCiAgICAvLy8gYmFyIGl0c2VsZiwgd2hpbGUgc29tZXRoaW5nIGxpc3RlbnMuDQogICAgUHJpdmFjeSwNCn0NCg0KLy8gezc4MjBhZU5OLTIzZTMtNDIyOS04MmMxLWU0MWNiNjdkNWI5Y306IE5OIHNheXMgd2hpY2ggc2lnbiBpdCBpcy4NCmNvbnN0IEZBTUlMWTogdTEyOCA9IDB4OWM1Yl83ZGI2XzFjZTRfYzE4Ml80MjI5XzIzZTM7DQpjb25zdCBNSUM6IHUzMiA9IDB4NzgyMF9hZTgyOw0KY29uc3QgTE9DQVRJT046IHUzMiA9IDB4NzgyMF9hZTc3Ow0KDQpwdWIgY29uc3QgTUlDX1NFVFRJTkdTOiAmc3RyID0gIm1zLXNldHRpbmdzOnNvdW5kLWRlZmF1bHRpbnB1dHByb3BlcnRpZXMiOw0KDQovLy8gIk1pY3JvcGhvbmUgaW4gdXNlIi4NCnB1YiBmbiBpc19taWNfc2lnbihpZDogcGFyc2U6OlRyYXlJZCkgLT4gYm9vbCB7DQogICAgbWF0Y2hlcyEoaWQsIHBhcnNlOjpUcmF5SWQ6Okd1aWQoZykgaWYgZyA+PiAzMiA9PSBGQU1JTFkgJiYgZyBhcyB1MzIgPT0gTUlDKQ0KfQ0KDQovLy8gVGhlIHNldHRpbmdzIHBhZ2UgYSBjbGljayBvbiBvbmUgb2YgV2luZG93cycgc2lnbnMgb3BlbnM6IHRoZXkgYmVsb25nIHRvDQovLy8gRXhwbG9yZXIncyBvd24gYmFyLCBzbyBhIGNsaWNrIHBhc3NlZCBvbiB0byB0aGVtIGRvZXMgbm90aGluZy4NCnB1YiBmbiBzaWduX3BhZ2UoaWQ6IHBhcnNlOjpUcmF5SWQpIC0+IE9wdGlvbjwmJ3N0YXRpYyBzdHI+IHsNCiAgICAod2luZG93c19zaWduKGlkKSA9PSBTb21lKFNpZ246OlByaXZhY3kpKS50aGVuKHx8IGlmIGlzX21pY19zaWduKGlkKSB7IE1JQ19TRVRUSU5HUyB9IGVsc2UgeyAibXMtc2V0dGluZ3M6cHJpdmFjeS1sb2NhdGlvbiIgfSkNCn0NCg0KLy8vIFdoaWNoIG9mIFdpbmRvd3MnIG93biBzaWducyBhbiBpY29uIGlzLCBpZiBhbnkuDQpwdWIgZm4gd2luZG93c19zaWduKGlkOiBwYXJzZTo6VHJheUlkKSAtPiBPcHRpb248U2lnbj4gew0KICAgIGxldCBwYXJzZTo6VHJheUlkOjpHdWlkKGcpID0gaWQgZWxzZSB7IHJldHVybiBOb25lIH07DQogICAgaWYgZyA+PiAzMiAhPSBGQU1JTFkgew0KICAgICAgICByZXR1cm4gTm9uZTsNCiAgICB9DQogICAgbWF0Y2ggZyBhcyB1MzIgew0KICAgICAgICAweDc4MjBfYWU3MyB8IDB4NzgyMF9hZTc0IHwgMHg3ODIwX2FlNzUgfCAweDc4MjBfYWU4MyA9PiBTb21lKFNpZ246OlJlcGxhY2VkKSwNCiAgICAgICAgTE9DQVRJT04gfCBNSUMgPT4gU29tZShTaWduOjpQcml2YWN5KSwNCiAgICAgICAgXyA9PiBOb25lLA0KICAgIH0NCn0NCg0KLy8vIFdoYXQgYW4gaWNvbiBpcyBrbm93biBieSBpbiB0aGUgb3JkZXIgdGhlIHBlcnNvbiBkcmFnZ2VkIHRoZSBpY29ucyBpbnRvOg0KLy8vIGl0cyBHVUlELCBvciBlbHNlIGl0cyBwcm9ncmFtIGFuZCBudW1iZXIgKGl0cyB3aW5kb3cgY2hhbmdlcyBlYWNoIHRpbWUNCi8vLyB0aGUgYXBwIHN0YXJ0cykuDQpwdWIgZm4gb3JkZXJfa2V5PEk+KGljb246ICZzdG9yZTo6VHJheUljb248ST4pIC0+IFN0cmluZyB7DQogICAgbWF0Y2ggaWNvbi5pZCB7DQogICAgICAgIHBhcnNlOjpUcmF5SWQ6Okd1aWQoZykgPT4gZm9ybWF0ISgie3t7ZzowMzJ4fX19IiksDQogICAgICAgIHBhcnNlOjpUcmF5SWQ6OldpbmRvdyguLikgPT4gZm9ybWF0ISgie318e30iLCBpY29uLmV4ZS50b19sb3dlcmNhc2UoKSwgaWNvbi51aWQpLA0KICAgIH0NCn0NCg0KLy8vIGBpY29uc2AgaW4gdGhlIGRyYWdnZWQgYG9yZGVyYDsgaWNvbnMgbm90IGluIGl0IGZvbGxvdywgYXMgdGhleSBjYW1lLg0KcHViIGZuIGluX29yZGVyPEk+KGljb25zOiBWZWM8c3RvcmU6OlRyYXlJY29uPEk+Piwgb3JkZXI6ICZbU3RyaW5nXSkgLT4gVmVjPHN0b3JlOjpUcmF5SWNvbjxJPj4gew0KICAgIGxldCBtdXQga2V5ZWQ6IFZlYzwodXNpemUsIHN0b3JlOjpUcmF5SWNvbjxJPik+ID0gaWNvbnMuaW50b19pdGVyKCkubWFwKHxpfCAob3JkZXIuaXRlcigpLnBvc2l0aW9uKHxrfCAqayA9PSBvcmRlcl9rZXkoJmkpKS51bndyYXBfb3IodXNpemU6Ok1BWCksIGkpKS5jb2xsZWN0KCk7DQogICAga2V5ZWQuc29ydF9ieV9rZXkofChhdCwgXyl8ICphdCk7DQogICAga2V5ZWQuaW50b19pdGVyKCkubWFwKHwoXywgaSl8IGkpLmNvbGxlY3QoKQ0KfQ0KDQovLy8gVGhlIGljb25zIG9uIHRoZSBiYXIgYW5kIHRob3NlIHVuZGVyICJeIiwgZWFjaCBpbiB0aGUgb3JkZXIgYXBwcyBhZGRlZA0KLy8vIHRoZW0uIEhpZGRlbiBpY29ucyBzaG93IG5vd2hlcmUsIG5vciBkbyBzaWducyB0aGUgbm90Y2ggcmVwbGFjZXMuDQpwdWIgZm4gc3BsaXRfaWNvbnM8STogQ2xvbmU+KGljb25zOiAmW3N0b3JlOjpUcmF5SWNvbjxJPl0sIHByb21vdGVkOiBpbXBsIEZuKCZzdG9yZTo6VHJheUljb248ST4pIC0+IGJvb2wpIC0+IChWZWM8c3RvcmU6OlRyYXlJY29uPEk+PiwgVmVjPHN0b3JlOjpUcmF5SWNvbjxJPj4pIHsNCiAgICBsZXQgdmlzaWJsZSA9IGljb25zLml0ZXIoKS5maWx0ZXIofHR8ICF0LmhpZGRlbiAmJiB3aW5kb3dzX3NpZ24odC5pZCkgIT0gU29tZShTaWduOjpSZXBsYWNlZCkpOw0KICAgIGxldCAoc2hvd24sIG1vcmUpOiAoVmVjPF8+LCBWZWM8Xz4pID0gdmlzaWJsZS5jbG9uZWQoKS5wYXJ0aXRpb24ofHR8IHdpbmRvd3Nfc2lnbih0LmlkKSA9PSBTb21lKFNpZ246OlByaXZhY3kpIHx8IHByb21vdGVkKHQpKTsNCiAgICAoc2hvd24sIG1vcmUpDQp9DQoNCiNbY2ZnKHRlc3QpXQ0KbW9kIHRlc3RzIHsNCiAgICB1c2Ugc3VwZXI6OnBhcnNlOjpUcmF5SWQ7DQogICAgdXNlIHN1cGVyOjpzdG9yZTo6VHJheUljb247DQogICAgdXNlIHN1cGVyOjoqOw0KDQogICAgZm4gaWNvbih1aWQ6IHUzMiwgaGlkZGVuOiBib29sKSAtPiBUcmF5SWNvbjx1OD4gew0KICAgICAgICBUcmF5SWNvbiB7IGlkOiBUcmF5SWQ6OldpbmRvdygxLCB1aWQpLCBod25kOiAxLCB1aWQsIGNhbGxiYWNrOiAwLCBpY29uOiBOb25lLCB0aXA6IFN0cmluZzo6bmV3KCksIGhpZGRlbiwgdmVyc2lvbjogMCwgZXhlOiBTdHJpbmc6Om5ldygpIH0NCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gYW5faWNvbl9pc19rbm93bl9ieV9pdHNfZ3VpZF9vcl9pdHNfcHJvZ3JhbV9hbmRfbnVtYmVyKCkgew0KICAgICAgICBsZXQgYnlfYXBwID0gVHJheUljb24geyBleGU6ICJDOlxcQXBwc1xcQ2hhdC5FWEUiLmludG8oKSwgLi5pY29uKDcsIGZhbHNlKSB9Ow0KICAgICAgICBhc3NlcnRfZXEhKG9yZGVyX2tleSgmYnlfYXBwKSwgImM6XFxhcHBzXFxjaGF0LmV4ZXw3Iik7DQogICAgICAgIC8vIFRoZSB3aW5kb3cgY2hhbmdlcyBlYWNoIHRpbWUgdGhlIGFwcCBzdGFydHM7IHRoZSBrZXkgZG9lc24ndC4NCiAgICAgICAgYXNzZXJ0X2VxIShvcmRlcl9rZXkoJlRyYXlJY29uIHsgaWQ6IFRyYXlJZDo6V2luZG93KDk5LCA3KSwgLi5ieV9hcHAuY2xvbmUoKSB9KSwgb3JkZXJfa2V5KCZieV9hcHApKTsNCiAgICAgICAgbGV0IGJ5X2d1aWQgPSBUcmF5SWNvbiB7IGlkOiBUcmF5SWQ6Okd1aWQoMHhBQiksIC4uYnlfYXBwIH07DQogICAgICAgIGFzc2VydF9lcSEob3JkZXJfa2V5KCZieV9ndWlkKSwgInswMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDAwMDBhYn0iKTsNCiAgICB9DQoNCiAgICAjW3Rlc3RdDQogICAgZm4gaWNvbnNfa2VlcF90aGVfb3JkZXJfdGhleV93ZXJlX2RyYWdnZWRfaW50b19hbmRfbmV3X29uZXNfY29tZV9sYXN0KCkgew0KICAgICAgICBsZXQgbmFtZWQgPSB8dWlkOiB1MzJ8IFRyYXlJY29uIHsgZXhlOiBmb3JtYXQhKCJ7dWlkfS5leGUiKSwgLi5pY29uKHVpZCwgZmFsc2UpIH07DQogICAgICAgIGxldCBpY29ucyA9IHZlYyFbbmFtZWQoMSksIG5hbWVkKDIpLCBuYW1lZCgzKSwgbmFtZWQoNCldOw0KICAgICAgICBsZXQgb3JkZXIgPSBbIjMuZXhlfDMiLnRvX3N0cmluZygpLCAiZ29uZS5leGV8OSIuaW50bygpLCAiMS5leGV8MSIuaW50bygpXTsNCiAgICAgICAgbGV0IHVpZHM6IFZlYzx1MzI+ID0gaW5fb3JkZXIoaWNvbnMsICZvcmRlcikuaXRlcigpLm1hcCh8aXwgaS51aWQpLmNvbGxlY3QoKTsNCiAgICAgICAgYXNzZXJ0X2VxISh1aWRzLCBbMywgMSwgMiwgNF0pOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBtaWNfaW5fdXNlX3N0YXlzX2luX3NpZ2h0X2FuZF9zaWduc190aGVfbm90Y2hfaGFzX2dvKCkgew0KICAgICAgICBsZXQgc2lnbiA9IHxuOiAmc3RyfCBUcmF5SWNvbiB7IGlkOiBUcmF5SWQ6Okd1aWQoc2V0dGluZ3M6Omd1aWRfZnJvbV90ZXh0KCZmb3JtYXQhKCJ7ezc4MjBhZXtufS0yM2UzLTQyMjktODJjMS1lNDFjYjY3ZDViOWN9fSIpKS51bndyYXAoKSksIC4uaWNvbigxLCBmYWxzZSkgfTsNCiAgICAgICAgbGV0IHNwbGl0ID0gfHQ6IFRyYXlJY29uPHU4Pnwgew0KICAgICAgICAgICAgbGV0IChzaG93biwgbW9yZSkgPSBzcGxpdF9pY29ucygmW3RdLCB8X3wgZmFsc2UpOw0KICAgICAgICAgICAgKHNob3duLmxlbigpLCBtb3JlLmxlbigpKQ0KICAgICAgICB9Ow0KICAgICAgICAvLyBNaWNyb3Bob25lIGFuZCBsb2NhdGlvbiBpbiB1c2U6IG9uIHRoZSBiYXIsIHdoYXRldmVyIHRoZSBzZXR0aW5ncyBzYXkuDQogICAgICAgIGFzc2VydF9lcSEoKHNwbGl0KHNpZ24oIjgyIikpLCBzcGxpdChzaWduKCI3NyIpKSksICgoMSwgMCksICgxLCAwKSkpOw0KICAgICAgICAvLyBWb2x1bWUsIG5ldHdvcmsgYW5kIGJhdHRlcnk6IHRoZSBub3RjaCBoYXMgdGhlbS4NCiAgICAgICAgYXNzZXJ0X2VxISgoc3BsaXQoc2lnbigiNzMiKSksIHNwbGl0KHNpZ24oIjc0IikpLCBzcGxpdChzaWduKCI3NSIpKSksICgoMCwgMCksICgwLCAwKSwgKDAsIDApKSk7DQogICAgICAgIC8vIEEgY2xpY2sgb24gdGhlbSBvcGVucyB0aGVpciBzZXR0aW5nczsgb3RoZXJzJyBjbGlja3MgYXJlIHRoZWlyIG93bi4NCiAgICAgICAgYXNzZXJ0X2VxIShzaWduX3BhZ2Uoc2lnbigiODIiKS5pZCksIFNvbWUoTUlDX1NFVFRJTkdTKSk7DQogICAgICAgIGFzc2VydF9lcSEoc2lnbl9wYWdlKHNpZ24oIjc3IikuaWQpLCBTb21lKCJtcy1zZXR0aW5nczpwcml2YWN5LWxvY2F0aW9uIikpOw0KICAgICAgICBhc3NlcnRfZXEhKChzaWduX3BhZ2Uoc2lnbigiNzgiKS5pZCksIHNpZ25fcGFnZShpY29uKDEsIGZhbHNlKS5pZCkpLCAoTm9uZSwgTm9uZSkpOw0KICAgICAgICBhc3NlcnQhKGlzX21pY19zaWduKHNpZ24oIjgyIikuaWQpICYmICFpc19taWNfc2lnbihzaWduKCI3NyIpLmlkKSk7DQogICAgICAgIC8vICJTYWZlbHkgcmVtb3ZlIGhhcmR3YXJlIiBhbmQgV2luZG93cyBTZWN1cml0eSBhcmUgb3JkaW5hcnkgaWNvbnMuDQogICAgICAgIGFzc2VydF9lcSEoKHNwbGl0KHNpZ24oIjc4IikpLCBzcGxpdChzaWduKCI3NiIpKSksICgoMCwgMSksICgwLCAxKSkpOw0KICAgIH0NCg0KICAgICNbdGVzdF0NCiAgICBmbiBoaWRkZW5faWNvbnNfc2hvd19ub3doZXJlX2FuZF9wcm9tb3RlZF9vbmVzX3NpdF9vbl90aGVfYmFyKCkgew0KICAgICAgICBsZXQgYWxsID0gW2ljb24oMSwgZmFsc2UpLCBpY29uKDIsIHRydWUpLCBpY29uKDMsIGZhbHNlKSwgaWNvbig0LCBmYWxzZSldOw0KICAgICAgICBsZXQgKHNob3duLCBtb3JlKSA9IHNwbGl0X2ljb25zKCZhbGwsIHx0fCB0LnVpZCA9PSAxIHx8IHQudWlkID09IDQgfHwgdC51aWQgPT0gMik7DQogICAgICAgIGFzc2VydF9lcSEoc2hvd24uaXRlcigpLm1hcCh8dHwgdC51aWQpLmNvbGxlY3Q6OjxWZWM8Xz4+KCksIHZlYyFbMSwgNF0pOw0KICAgICAgICBhc3NlcnRfZXEhKG1vcmUuaXRlcigpLm1hcCh8dHwgdC51aWQpLmNvbGxlY3Q6OjxWZWM8Xz4+KCksIHZlYyFbM10pOw0KICAgIH0NCn0NCg==
+//! The notification area: icons apps add with `Shell_NotifyIcon`. Apps
+//! send them to the first `Shell_TrayWnd` window; while our taskbar runs
+//! that is ours, and every message is passed on to Windows' own.
+
+pub mod click;
+pub mod held;
+pub mod host;
+pub mod parse;
+pub mod settings;
+pub mod store;
+
+/// A 32-bit handle from a tray message as a real one (handles are
+/// sign-extended).
+pub fn wide_handle(v: u32) -> isize {
+    v as i32 as isize
+}
+
+/// Windows' own signs, sent as tray icons but never listed with the apps.
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum Sign {
+    /// Volume, network and battery (the notch has them), and Meet Now.
+    Replaced,
+    /// "Microphone in use" and "location in use": always in sight, on the
+    /// bar itself, while something listens.
+    Privacy,
+}
+
+// {7820aeNN-23e3-4229-82c1-e41cb67d5b9c}: NN says which sign it is.
+const FAMILY: u128 = 0x9c5b_7db6_1ce4_c182_4229_23e3;
+const MIC: u32 = 0x7820_ae82;
+const LOCATION: u32 = 0x7820_ae77;
+
+pub const MIC_SETTINGS: &str = "ms-settings:sound-defaultinputproperties";
+
+/// "Microphone in use".
+pub fn is_mic_sign(id: parse::TrayId) -> bool {
+    matches!(id, parse::TrayId::Guid(g) if g >> 32 == FAMILY && g as u32 == MIC)
+}
+
+/// The settings page a click on one of Windows' signs opens: they belong to
+/// Explorer's own bar, so a click passed on to them does nothing.
+pub fn sign_page(id: parse::TrayId) -> Option<&'static str> {
+    (windows_sign(id) == Some(Sign::Privacy)).then(|| if is_mic_sign(id) { MIC_SETTINGS } else { "ms-settings:privacy-location" })
+}
+
+/// Which of Windows' own signs an icon is, if any.
+pub fn windows_sign(id: parse::TrayId) -> Option<Sign> {
+    let parse::TrayId::Guid(g) = id else { return None };
+    if g >> 32 != FAMILY {
+        return None;
+    }
+    match g as u32 {
+        0x7820_ae73 | 0x7820_ae74 | 0x7820_ae75 | 0x7820_ae83 => Some(Sign::Replaced),
+        LOCATION | MIC => Some(Sign::Privacy),
+        _ => None,
+    }
+}
+
+/// What an icon is known by in the order the person dragged the icons into:
+/// its GUID, or else its program and number (its window changes each time
+/// the app starts).
+pub fn order_key<I>(icon: &store::TrayIcon<I>) -> String {
+    match icon.id {
+        parse::TrayId::Guid(g) => format!("{{{g:032x}}}"),
+        parse::TrayId::Window(..) => format!("{}|{}", icon.exe.to_lowercase(), icon.uid),
+    }
+}
+
+/// `icons` in the dragged `order`; icons not in it follow, as they came.
+pub fn in_order<I>(icons: Vec<store::TrayIcon<I>>, order: &[String]) -> Vec<store::TrayIcon<I>> {
+    let mut keyed: Vec<(usize, store::TrayIcon<I>)> = icons.into_iter().map(|i| (order.iter().position(|k| *k == order_key(&i)).unwrap_or(usize::MAX), i)).collect();
+    keyed.sort_by_key(|(at, _)| *at);
+    keyed.into_iter().map(|(_, i)| i).collect()
+}
+
+/// The icons on the bar and those under "^", each in the order apps added
+/// them. Hidden icons show nowhere, nor do signs the notch replaces.
+pub fn split_icons<I: Clone>(icons: &[store::TrayIcon<I>], promoted: impl Fn(&store::TrayIcon<I>) -> bool) -> (Vec<store::TrayIcon<I>>, Vec<store::TrayIcon<I>>) {
+    let visible = icons.iter().filter(|t| !t.hidden && windows_sign(t.id) != Some(Sign::Replaced));
+    let (shown, more): (Vec<_>, Vec<_>) = visible.cloned().partition(|t| windows_sign(t.id) == Some(Sign::Privacy) || promoted(t));
+    (shown, more)
+}
+
+#[cfg(test)]
+mod tests {
+    use super::parse::TrayId;
+    use super::store::TrayIcon;
+    use super::*;
+
+    fn icon(uid: u32, hidden: bool) -> TrayIcon<u8> {
+        TrayIcon { id: TrayId::Window(1, uid), hwnd: 1, uid, callback: 0, icon: None, tip: String::new(), hidden, version: 0, exe: String::new() }
+    }
+
+    #[test]
+    fn an_icon_is_known_by_its_guid_or_its_program_and_number() {
+        let by_app = TrayIcon { exe: "C:\\Apps\\Chat.EXE".into(), ..icon(7, false) };
+        assert_eq!(order_key(&by_app), "c:\\apps\\chat.exe|7");
+        // The window changes each time the app starts; the key doesn't.
+        assert_eq!(order_key(&TrayIcon { id: TrayId::Window(99, 7), ..by_app.clone() }), order_key(&by_app));
+        let by_guid = TrayIcon { id: TrayId::Guid(0xAB), ..by_app };
+        assert_eq!(order_key(&by_guid), "{000000000000000000000000000000ab}");
+    }
+
+    #[test]
+    fn icons_keep_the_order_they_were_dragged_into_and_new_ones_come_last() {
+        let named = |uid: u32| TrayIcon { exe: format!("{uid}.exe"), ..icon(uid, false) };
+        let icons = vec![named(1), named(2), named(3), named(4)];
+        let order = ["3.exe|3".to_string(), "gone.exe|9".into(), "1.exe|1".into()];
+        let uids: Vec<u32> = in_order(icons, &order).iter().map(|i| i.uid).collect();
+        assert_eq!(uids, [3, 1, 2, 4]);
+    }
+
+    #[test]
+    fn mic_in_use_stays_in_sight_and_signs_the_notch_has_go() {
+        let sign = |n: &str| TrayIcon { id: TrayId::Guid(settings::guid_from_text(&format!("{{7820ae{n}-23e3-4229-82c1-e41cb67d5b9c}}")).unwrap()), ..icon(1, false) };
+        let split = |t: TrayIcon<u8>| {
+            let (shown, more) = split_icons(&[t], |_| false);
+            (shown.len(), more.len())
+        };
+        // Microphone and location in use: on the bar, whatever the settings say.
+        assert_eq!((split(sign("82")), split(sign("77"))), ((1, 0), (1, 0)));
+        // Volume, network and battery: the notch has them.
+        assert_eq!((split(sign("73")), split(sign("74")), split(sign("75"))), ((0, 0), (0, 0), (0, 0)));
+        // A click on them opens their settings; others' clicks are their own.
+        assert_eq!(sign_page(sign("82").id), Some(MIC_SETTINGS));
+        assert_eq!(sign_page(sign("77").id), Some("ms-settings:privacy-location"));
+        assert_eq!((sign_page(sign("78").id), sign_page(icon(1, false).id)), (None, None));
+        assert!(is_mic_sign(sign("82").id) && !is_mic_sign(sign("77").id));
+        // "Safely remove hardware" and Windows Security are ordinary icons.
+        assert_eq!((split(sign("78")), split(sign("76"))), ((0, 1), (0, 1)));
+    }
+
+    #[test]
+    fn hidden_icons_show_nowhere_and_promoted_ones_sit_on_the_bar() {
+        let all = [icon(1, false), icon(2, true), icon(3, false), icon(4, false)];
+        let (shown, more) = split_icons(&all, |t| t.uid == 1 || t.uid == 4 || t.uid == 2);
+        assert_eq!(shown.iter().map(|t| t.uid).collect::<Vec<_>>(), vec![1, 4]);
+        assert_eq!(more.iter().map(|t| t.uid).collect::<Vec<_>>(), vec![3]);
+    }
+}
