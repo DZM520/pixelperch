@@ -20,6 +20,7 @@ concurrency:
 jobs:
   windows:
     runs-on: windows-latest
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
@@ -43,10 +44,11 @@ jobs:
           open(p, "wb").write(b.replace(old, new))
       - name: Test
         shell: pwsh
-        continue-on-error: true
         run: |
           cargo test --release --locked *> "$env:GITHUB_WORKSPACE\test.log"
+          $code = $LASTEXITCODE
           Get-Content "$env:GITHUB_WORKSPACE\test.log" -Tail 150
+          exit $code
       - name: Report failed build
         if: failure()
         shell: pwsh

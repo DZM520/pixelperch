@@ -20,8 +20,10 @@ use crate::store::STORE;
 use crate::window::tray::TrayCommand;
 use offer::{Found, Offer};
 
-pub const PAGE: &str = "https://github.com/Rover1218/PixelPerch";
-/// Where people can support the project with a coffee or a monthly amount.
+pub const PAGE: &str = "https://github.com/huuohuo/pixelperch";
+/// Latest release page for this custom build (updates are installed by hand).
+pub const RELEASES: &str = "https://github.com/huuohuo/pixelperch/releases/latest";
+/// Where people can support the original project with a coffee or a monthly amount.
 pub const SPONSOR: &str = "https://github.com/sponsors/Rover1218";
 /// Where the newest release keeps its files. Set while building to try
 /// updates without GitHub.
@@ -88,9 +90,12 @@ pub fn status() -> Status {
     STATUS.with_borrow(Clone::clone)
 }
 
-/// The user wants to know now.
+/// The user wants to know now. On this patched build automatic updates are
+/// off, so the button opens this repository's Releases page instead.
 pub fn check_now() {
     if PATCHED {
+        #[cfg(not(test))]
+        crate::controls::system::open(RELEASES);
         STATUS.set(Status::Patched);
         return;
     }
