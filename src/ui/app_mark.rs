@@ -6,9 +6,8 @@
 
 use std::sync::OnceLock;
 
-use windows::Win32::Foundation::HICON;
 use windows::Win32::System::LibraryLoader::GetModuleHandleW;
-use windows::Win32::UI::WindowsAndMessaging::{DestroyIcon, IMAGE_ICON, LR_DEFAULTCOLOR, LoadImageW};
+use windows::Win32::UI::WindowsAndMessaging::{DestroyIcon, HICON, IMAGE_ICON, LR_DEFAULTCOLOR, LoadImageW};
 use windows::core::PCWSTR;
 
 use crate::config::Rgba;
