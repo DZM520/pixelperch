@@ -1,4 +1,5 @@
-//! The Settings window: every config option as a switch, choice or slider.
+//! The Settings window: every config option as a switch, choice or slider,
+//! plus the WeChat support card over it.
 
 pub mod apps;
 pub mod calendars;
