@@ -20,10 +20,12 @@ use crate::events::WM_APP_QUIT;
 use crate::log;
 use crate::window::overlay::CLASS_NAME;
 
-pub const EXE: &str = "lumenperch.exe";
-const NEW: &str = "lumenperch.new";
+/// The embedded package manifest (package/pixelperch.msix) names this
+/// executable; Windows only gives that name the app's notification identity.
+pub const EXE: &str = "pixelperch.exe";
+const NEW: &str = "pixelperch.new";
 /// What an update took the place of.
-const OLD: &str = "lumenperch.old";
+const OLD: &str = "pixelperch.old";
 const NAME: &str = "LumenPerch";
 /// How Windows' list of apps knows it.
 const APPS_KEY: PCWSTR = w!(r"Software\Microsoft\Windows\CurrentVersion\Uninstall\LumenPerch");

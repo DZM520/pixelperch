@@ -66,13 +66,13 @@ try {
         $box = Join-Path $dist 'portable'
         Remove-Item -Recurse -Force $box -ErrorAction SilentlyContinue
         New-Item -ItemType Directory -Force "$box\LumenPerch" | Out-Null
-        # Named as the app, not as a setup (see src\setup\identity.rs): else
-        # Windows never gives it notifications (#253).
+        # Keep the executable name the embedded package manifest expects
+        # (pixelperch.exe), or Windows won't give it notifications (#253).
         $latin = [Text.Encoding]::GetEncoding(28591)
         $program = $latin.GetString([IO.File]::ReadAllBytes((Join-Path $root $kind.Exe)))
         $asSetup = 'packageName="PixelPerch.SetupApp"'
         if ([regex]::Matches($program, [regex]::Escape($asSetup)).Count -ne 1) { throw 'The program names its package more or less than once' }
-        [IO.File]::WriteAllBytes("$box\LumenPerch\lumenperch.exe", $latin.GetBytes($program.Replace($asSetup, 'packageName="PixelPerch.Personal"')))
+        [IO.File]::WriteAllBytes("$box\LumenPerch\pixelperch.exe", $latin.GetBytes($program.Replace($asSetup, 'packageName="PixelPerch.Personal"')))
         Compress-Archive -Path "$box\LumenPerch" -DestinationPath $zip -Force
         Remove-Item -Recurse -Force $box
         $setup, $zip, $offer
