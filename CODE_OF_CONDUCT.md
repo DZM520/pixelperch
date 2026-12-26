@@ -9,8 +9,8 @@ identity.
 - Be kind, patient and helpful, especially with people who are new.
 - Assume good intent. Many people here write in their second language.
 - Talk about the work, not the person. Disagreeing is fine; being rude is not.
-- Accept that the maintainer decides what goes into PixelPerch, and that "not
-  now" or "not for this app" is an answer too.
+- Accept that the maintainer decides what goes into this repository, and that
+  "not now" or "not for this app" is an answer too.
 
 ## Not accepted
 
@@ -22,16 +22,16 @@ identity.
 
 ## What happens
 
-The maintainer may edit or delete comments, lock or close issues and
-discussions, and block people from the project who don't follow this code.
-Usually a friendly reminder comes first.
+The maintainer may edit or delete comments, lock or close issues, and block
+people from the project who don't follow this code. Usually a friendly reminder
+comes first.
 
 ## Reporting
 
 If someone makes you uncomfortable, use **Report content** in the **...** menu
 of their comment. For anything serious or private, you can also open a
-[private report](https://github.com/Rover1218/PixelPerch/security/advisories/new)
+[private report](https://github.com/huuohuo/pixelperch/security/advisories/new)
 and say it's about conduct. Reports are kept private.
 
-This code applies in the issues, pull requests, discussions and anywhere else
-in this project.
+This code applies in the issues, pull requests and anywhere else in this
+project.
