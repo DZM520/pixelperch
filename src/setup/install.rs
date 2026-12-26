@@ -7,13 +7,16 @@ use std::path::{Path, PathBuf};
 use std::process::Command;
 use std::time::{Duration, Instant};
 
-use windows::Win32::Foundation::{CloseHandle, HWND, LPARAM, WAIT_OBJECT_0, WPARAM};
-use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, CoCreateInstance, CoTaskMemFree, IPersistFile};
+use windows::Win32::Foundation::{CloseHandle, HWND, LPARAM, PROPERTYKEY, WAIT_OBJECT_0, WPARAM};
+use windows::Win32::System::Com::StructuredStorage::PROPVARIANT;
+use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, CoCreateInstance, CoTaskMemAlloc, CoTaskMemFree, IPersistFile};
 use windows::Win32::System::Registry::{HKEY_CURRENT_USER, REG_DWORD, REG_SZ, RRF_RT_REG_SZ, RegDeleteTreeW, RegGetValueW, RegSetKeyValueW};
 use windows::Win32::System::Threading::{OpenProcess, PROCESS_SYNCHRONIZE, PROCESS_TERMINATE, TerminateProcess, WaitForSingleObject};
+use windows::Win32::System::Variant::VT_LPWSTR;
+use windows::Win32::UI::Shell::PropertiesSystem::IPropertyStore;
 use windows::Win32::UI::Shell::{FOLDERID_LocalAppData, FOLDERID_Programs, IShellLinkW, IsUserAnAdmin, KF_FLAG_DEFAULT, SHGetKnownFolderPath, ShellLink};
 use windows::Win32::UI::WindowsAndMessaging::{FindWindowW, GetWindowThreadProcessId, PostMessageW};
-use windows::core::{GUID, HSTRING, Interface, PCWSTR, w};
+use windows::core::{GUID, HSTRING, Interface, PCWSTR, PWSTR, w};
 
 use super::identity::{self, Outcome};
 use crate::events::WM_APP_QUIT;
@@ -204,6 +207,8 @@ pub fn update(dir: &Path) -> Result<(), String> {
         // Copies that were only unpacked aren't in Windows' list.
         if installed().is_some_and(|d| d == dir) {
             let _ = list(dir, program.len()).inspect_err(|e| log::debug(&format!("setup: {e}")));
+            // Keep the taskbar button's icon and package id in step after an update too.
+            let _ = shortcut(dir).inspect_err(|e| log::debug(&format!("setup: shortcut: {e}")));
         }
         identity::refresh(dir);
         Ok(())
@@ -253,15 +258,40 @@ fn shortcut_file() -> Option<PathBuf> {
     known(&FOLDERID_Programs).map(|d| d.join("LumenPerch.lnk"))
 }
 
+/// The app's package identity names this id; Windows' taskbar looks its icon
+/// up through the Start menu shortcut that has the same AppUserModelID.
+const APP_USER_MODEL_ID: &str = "PixelPerch.Personal_m4v0krknvcxs2!PixelPerch";
+const PKEY_APP_USER_MODEL_ID: PROPERTYKEY = PROPERTYKEY { fmtid: GUID::from_u128(0x9f4c2855_9f79_4b39_a8d0_e1d42de1d5f3), pid: 5 };
+
 /// In the Start menu. The app has no window to show, so it opens Settings.
 fn shortcut(dir: &Path) -> windows::core::Result<()> {
     let Some(file) = shortcut_file() else { return Ok(()) };
     unsafe {
         let link: IShellLinkW = CoCreateInstance(&ShellLink, None, CLSCTX_INPROC_SERVER)?;
-        link.SetPath(&HSTRING::from(dir.join(EXE).as_path()))?;
+        let exe = dir.join(EXE);
+        link.SetPath(&HSTRING::from(exe.as_path()))?;
         link.SetArguments(w!("--settings"))?;
         link.SetWorkingDirectory(&HSTRING::from(dir))?;
         link.SetDescription(&HSTRING::from(tr("Dynamic Island and dock")))?;
+        // Without an explicit icon Windows falls back to a blank page when
+        // the taskbar resolves the app through its package id.
+        link.SetIconLocation(&HSTRING::from(exe.as_path()), 0)?;
+        // Windows groups the settings window under its package AppUserModelID;
+        // matching it here is what gives the taskbar button our icon and name.
+        let store: IPropertyStore = link.cast()?;
+        let wide: Vec<u16> = APP_USER_MODEL_ID.encode_utf16().chain(std::iter::once(0)).collect();
+        let mem = CoTaskMemAlloc(wide.len() * size_of::<u16>());
+        if mem.is_null() {
+            return Err(windows::core::Error::from(windows::Win32::Foundation::E_OUTOFMEMORY));
+        }
+        std::ptr::copy_nonoverlapping(wide.as_ptr(), mem.cast::<u16>(), wide.len());
+        let mut prop = PROPVARIANT::default();
+        prop.Anonymous.Anonymous.vt = VT_LPWSTR;
+        prop.Anonymous.Anonymous.Anonymous.pwszVal = PWSTR(mem.cast());
+        let set = store.SetValue(&PKEY_APP_USER_MODEL_ID, &prop);
+        CoTaskMemFree(Some(mem.cast()));
+        set?;
+        store.Commit()?;
         link.cast::<IPersistFile>()?.Save(&HSTRING::from(file.as_path()), true)
     }
 }
