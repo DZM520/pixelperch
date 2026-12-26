@@ -2,6 +2,8 @@
 
 Automated coverage runs in `.github/workflows/ci.yml` and `.github/workflows/build.yml`:
 `cargo clippy --all-targets --locked -- -D warnings` plus `cargo test --release --locked`.
+The pre-existing 1.4.0 Clippy lints (Rust 1.101) are listed as crate-level
+`allow`s at the top of `src/main.rs`; any other warning fails the gate.
 The items below are the things unit tests cannot prove on their own (kept in
 sync with `CLAUDE.md` → “Not proven yet”). Tick them on real hardware before
 announcing a release.

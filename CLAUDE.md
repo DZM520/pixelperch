@@ -25,6 +25,8 @@ powershell -ExecutionPolicy Bypass -File scripts\store.ps1      # the Microsoft 
   `.github/workflows/ci.yml`. The toolchain is pinned in `rust-toolchain.toml`
   (1.101.0) with Clippy and rustfmt. No `cargo fmt --check` gate: the codebase
   predates rustfmt's default style and a whole-repo reformat is not intended.
+  Clippy runs with `-D warnings`; pre-existing 1.4.0 lints under Rust 1.101 are
+  allowed as a baseline at the top of `src/main.rs` — do not add new allows.
 - `scripts\release.ps1` keeps its `-Publish` switch only to fail loudly; do not
   add a second publishing path.
 
