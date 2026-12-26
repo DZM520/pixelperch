@@ -85,8 +85,17 @@
 - 配置：`data\config.toml`（含 `offset_x` / `offset_y` 等外观与位置设置）。
 - 其他数据：`data\clipboard\`（剪贴板历史）、`data\wallpapers\`（壁纸缓存）、`data\screentime.json`（屏幕使用时间）、`data\ddc-skip.txt`（显示器 DDC 跳过记录）。
 - 备份：退出程序后复制整个 `data\` 目录；换机或覆盖升级时放回 exe 同级目录。
-- 网络：歌词（LRCLIB / 网易云音乐 / 酷狗音乐 / QQ 音乐）、天气（Open-Meteo 地理编码与预报）、日历订阅（Google / Outlook / Todoist 的 iCal 链接）、壁纸（必应 / Wallhaven 等）按功能访问；无账号体系，不收集使用数据。
-- 自动更新已关闭；需要升级时从 Releases 下载新版 `pixelperch.exe` 覆盖即可。
+- 网络：歌词（LRCLIB / 网易云音乐 / 酷狗音乐 / QQ 音乐）、天气（Open-Meteo 地理编码与预报）、日历订阅（Google / Outlook / Todoist 的 iCal 链接）、壁纸（必应 / Wallhaven 等）按功能访问；无账号体系，不收集使用数据。完整说明见 [PRIVACY.md](PRIVACY.md)。
+- 自动更新已关闭；需要升级时从 Releases 下载新版 `pixelperch.exe` 覆盖，或点设置页的「检查更新」打开 Releases 页面。
+
+## 常见问题
+
+- **Windows 提示「已保护你的电脑」**：安装包未签名属正常现象，点「更多信息」→「仍要运行」；开启 Smart App Control 的系统可能直接拦截。
+- **音乐面板没有歌词**：先确认 Windows 的媒体控制里能看到这首歌（播放器需支持系统媒体控制）；LRCLIB、网易云、酷狗、QQ 音乐都没匹配到时会显示空状态，可检查歌名 / 歌手和网络后重试。
+- **天气找不到地点**：自定义版已加入中文区县 / 地名逐级兜底；仍失败时换用城市名或「市 + 区」再搜一次，并确认网络可用。
+- **怎么升级**：自动更新已关闭；先退出旧版，从 Releases 下载最新 `pixelperch.exe` 覆盖，`data\` 目录和配置不动。
+- **换电脑 / 备份配置**：退出程序后复制整个 `data\` 目录；新机放回 exe 同级目录即可。
+- **支持 Windows 10 / ARM64 吗**：本仓库基于官方 1.3.0，仅构建 Windows 11 x64；需要 Win10 / ARM64 请使用上游 1.4.0（不含本仓库自定义改动）。
 
 ## 本地构建与发布
 
@@ -105,7 +114,7 @@ target\release\pixelperch.exe
 
 - 构建后需要把 `pixelperch.exe` 内嵌清单里的 `packageName="PixelPerch.SetupApp"` 等长替换为 `packageName="PixelPerch.Personal"`（用于通知权限包身份）；`.github\workflows\build.yml` 会自动完成这一步。
 - `res/pixelperch.ico` 是构建时嵌入的唯一图标源；`res/app.rc` 通过资源 ID 1 引用，`build.rs` 负责打包资源。
-- 推送到 `main` 会触发 GitHub Actions：构建 → 替换包身份 → 运行测试 → 发布 `build-N` Release；测试日志随 Release 一并上传为 `test.log`。仅改文档不会触发构建。
+- 推送到 `main` 会触发 GitHub Actions：构建 → 替换包身份 → 运行测试（测试失败不出包）→ 发布 `build-N` Release；测试日志随 Release 一并上传为 `test.log`。仅改文档不会触发构建。
 
 ## 目录结构
 
@@ -124,7 +133,7 @@ pixelperch\
 
 | 版本 | 主要变化 |
 | --- | --- |
-| build-21+ | 源码迁入本仓库，Actions 从 `main` 直接构建（当前 build-27） |
+| build-21+ | 源码迁入本仓库，Actions 从 `main` 直接构建（当前 build-29） |
 | build-20 | 内置自定义图标（`res/pixelperch.ico`） |
 | build-15~19 | 关闭官方更新器、中文日期三段布局、合并官方 1.3.0 与卡顿修复 |
 | build-8~13 | 灵动岛拖动与复原、收起态拖动隔离、QQ 音乐歌词、天气兜底、全应用卡顿修复 |
