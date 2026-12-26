@@ -1,23 +1,27 @@
 name: Build PixelPerch
+
 on:
   push:
     branches: [main]
+    paths-ignore:
+      - '**.md'
+      - 'docs/**'
+      - '.gitattributes'
+      - '.gitignore'
   workflow_dispatch:
+
 permissions:
   contents: write
+
+concurrency:
+  group: pixelperch-build
+  cancel-in-progress: false
+
 jobs:
   windows:
     runs-on: windows-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Refresh Linguist stats once
-        if: github.run_number == 26
-        shell: bash
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git commit --allow-empty -m "chore: refresh GitHub Linguist stats"
-          git push origin HEAD:main
       - uses: dtolnay/rust-toolchain@stable
       - uses: Swatinem/rust-cache@v2
       - name: Build
@@ -59,4 +63,6 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           $tag = "build-${{ github.run_number }}"
-          gh release create $tag "target/release/pixelperch.exe#pixelperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes "PixelPerch 1.3.0 + custom patches: source now lives in this repository and is built directly from main. Includes merged official 1.3.0 features and fixes (opacity slider, Windows accent colour, hidden idle mode, smooth list scrolling + thin scrollbar + draggable thumb, hover highlight, drive cards, dock jump lists, more file previews, tray icons on every screen, pinned browser profiles, and 1.3.0 dock/island/settings fixes) on top of draggable island with saved offsets, Reset position in Settings and restore icon on expanded island, three lyric sources in parallel + QQ Music lyrics + pill lyrics, Chinese place fallback weather, smooth animation pacing / cached text layouts / smooth settings scrolling, official updater disabled so custom build and config are kept, Chinese idle island with month-day left, weekday middle and time right in four even gaps, and custom app icon embedded from res/pixelperch.ico."
+          $hash = (Get-FileHash target/release/pixelperch.exe -Algorithm SHA256).Hash.ToLower()
+          $notes = "PixelPerch 1.3.0 自定义增强版（$tag），由 main 源码自动构建。`n`n包含：官方 1.3.0 功能与修复、多源歌词（含 QQ 音乐）、灵动岛拖动与还原位置、中文三段日期、天气地点兜底、流畅度优化、自定义图标。`n`nSHA-256: $hash"
+          gh release create $tag "target/release/pixelperch.exe#pixelperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes $notes
