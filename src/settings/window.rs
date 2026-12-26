@@ -116,7 +116,7 @@ enum Hit {
     ForgetBackup,
     Project,
     Support,
-    Channel,
+    Releases,
     CheckUpdate,
     InstallUpdate,
     /// Puts the island back at the top centre.
@@ -769,7 +769,7 @@ view: View { pages: pages(), page: 0, cfg: read_config(), scroll: 0.0, scroll_to
             Hit::ForgetBackup => backup::forget(),
             Hit::Project => shell_open(crate::update::PAGE),
             Hit::Support => shell_open(crate::update::SPONSOR),
-            Hit::Channel => shell_open(crate::update::CHANNEL),
+            Hit::Releases => shell_open(crate::update::RELEASES),
             Hit::CheckUpdate => crate::update::check_now(),
             Hit::InstallUpdate => crate::update::ask_install(),
             Hit::ResetPosition => self.write_all("island", &[("offset_x", "0.0"), ("offset_y", "0.0")]),
@@ -1255,15 +1255,13 @@ fn nav_item(p: &mut Painter, r: RectF, look: Look, on: bool, colour: Rgba, glyph
     p.text(name, RectF { x: r.x + 44.0, w: r.w - 50.0, ..r }, &st);
 }
 
-/// The app's name over "Settings", beside its little notch.
+/// The app's custom icon beside its name over "Settings".
 fn draw_brand(p: &mut Painter) {
-    let accent = p.theme.accent;
-    p.round_rect(RectF { x: 20.0, y: 32.0, w: 26.0, h: 10.0 }, 5.0, Rgba(0, 0, 0, 0xFF));
-    p.circle(41.0, 37.0, 2.0, accent);
+    crate::ui::app_mark::draw(p, RectF { x: 20.0, y: 23.0, w: 30.0, h: 30.0 }, 7.5);
     let title = TextStyle { size: 14.0, weight: 600, color: WHITE, ..TextStyle::default() };
-    p.text("LumenPerch", RectF { x: 56.0, y: 22.0, w: 160.0, h: 20.0 }, &title);
+    p.text("LumenPerch", RectF { x: 58.0, y: 22.0, w: 160.0, h: 20.0 }, &title);
     let sub = TextStyle { size: 12.0, color: faint(0xA8), ..TextStyle::default() };
-    p.text(tr("Settings"), RectF { x: 56.0, y: 41.0, w: 160.0, h: 16.0 }, &sub);
+    p.text(tr("Settings"), RectF { x: 58.0, y: 41.0, w: 160.0, h: 16.0 }, &sub);
 }
 
 /// The page's title, large as Windows' Settings has it, with its one line under it.
@@ -1456,7 +1454,7 @@ const BUTTON_ROW: f32 = 40.0;
 /// The buttons under the version.
 fn update_buttons(status: &Status) -> [(&'static str, Hit); 4] {
     let (_, label, hit) = update_words(status);
-    [(label, hit), (tr("Project page"), Hit::Project), ("YouTube", Hit::Channel), (tr("Support LumenPerch"), Hit::Support)]
+    [(label, hit), (tr("Project page"), Hit::Project), ("Releases", Hit::Releases), (tr("Support LumenPerch"), Hit::Support)]
 }
 
 /// Which line each button goes on in a card `w` wide. The widths are
@@ -1673,7 +1671,7 @@ let mut v = View { pages, page, cfg: Config::default(), scroll: 0.0, scroll_to: 
 
     #[test]
     fn buttons_that_dont_fit_go_on_the_next_line() {
-        let labels = ["Check for updates", "Project page", "YouTube", "Support LumenPerch"];
+        let labels = ["Check for updates", "Project page", "Releases", "Support LumenPerch"];
         assert_eq!(button_rows(&labels, 900.0), [0, 0, 0, 0]);
         assert_eq!(button_rows(&labels, 460.0), [0, 0, 0, 1]);
         assert_eq!(button_rows(&labels, 10.0), [0, 1, 2, 3], "one a line at worst, never an empty line");

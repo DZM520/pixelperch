@@ -23,15 +23,13 @@ use offer::{Found, Offer};
 pub const PAGE: &str = "https://github.com/huuohuo/lumenperch";
 /// Latest release page for this custom build (updates are installed by hand).
 pub const RELEASES: &str = "https://github.com/huuohuo/lumenperch/releases/latest";
-/// The videos about LumenPerch.
-pub const CHANNEL: &str = "https://www.youtube.com/@Rover_Op";
-/// Where people can support the original project with a coffee or a monthly amount.
-pub const SPONSOR: &str = "https://github.com/sponsors/Rover1218";
+/// Where people can support LumenPerch with a coffee or a monthly amount.
+pub const SPONSOR: &str = "https://github.com/sponsors/huuohuo";
 /// Where the newest release keeps its files. Set while building to try
 /// updates without GitHub.
 const FEED: &str = match option_env!("LUMENPERCH_FEED") {
     Some(f) => f,
-    None => "https://github.com/Rover1218/PixelPerch/releases/latest/download/",
+    None => "https://github.com/huuohuo/lumenperch/releases/latest/download/",
 };
 /// The build stamped into the binary by CI (`build-N` from GitHub Actions).
 /// Local builds have no number and only check by hand without nagging.
