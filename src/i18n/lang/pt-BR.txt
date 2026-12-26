@@ -52,6 +52,7 @@ Ctrl+Shift+Space	Ctrl+Shift+Espaço
 Device Manager	Gerenciador de Dispositivos
 Disk Management	Gerenciamento de Disco
 Environment variables	Variáveis de ambiente
+Full date	Data completa
 Group Policy	Política de Grupo
 Hover	Passar o ponteiro
 Local Security Policy	Política de Segurança Local
@@ -444,6 +445,7 @@ Settings error	Erro nas configurações
 Shape	Forma
 Show Windows taskbar	Mostrar barra de tarefas do Windows
 Show Windows' taskbar	Mostrar a barra de tarefas do Windows
+Show date	Mostrar data
 Show desktop	Mostrar área de trabalho
 Show hidden icons	Mostrar ícones ocultos
 Show it	Mostrar

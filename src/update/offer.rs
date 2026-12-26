@@ -43,7 +43,7 @@ pub struct Offer {
 
 // Keep the upstream signing domain: existing release signatures sign "PixelPerch update".
 fn signed_text(r: &Raw) -> String {
-    format!("PixelPerch update\n{}\n{}\n{}", r.version, r.size, r.sha256)
+    format!("{}\n{}\n{}\n{}", crate::compat::UPDATE_SIGN_DOMAIN, r.version, r.size, r.sha256)
 }
 
 fn unhex(s: &str) -> Option<Vec<u8>> {

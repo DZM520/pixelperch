@@ -52,6 +52,7 @@ Ctrl+Shift+Space	Ctrl+Maj+Espace
 Device Manager	Gestionnaire de périphériques
 Disk Management	Gestion des disques
 Environment variables	Variables d’environnement
+Full date	Date complète
 Group Policy	Stratégie de groupe
 Hover	Survoler
 Local Security Policy	Stratégie de sécurité locale
@@ -444,6 +445,7 @@ Settings error	Erreur de paramètres
 Shape	Forme
 Show Windows taskbar	Afficher la barre des tâches Windows
 Show Windows' taskbar	Afficher la barre des tâches Windows
+Show date	Afficher la date
 Show desktop	Afficher le Bureau
 Show hidden icons	Afficher les icônes cachées
 Show it	Afficher

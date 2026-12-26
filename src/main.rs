@@ -15,6 +15,7 @@ mod controls;
 mod notes;
 mod notifications;
 mod config;
+mod compat;
 mod events;
 mod kept;
 mod launch;

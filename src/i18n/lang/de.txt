@@ -52,6 +52,7 @@ Ctrl+Shift+Space	Strg+Umschalt+Leertaste
 Device Manager	Geräte-Manager
 Disk Management	Datenträgerverwaltung
 Environment variables	Umgebungsvariablen
+Full date	Volles Datum
 Group Policy	Gruppenrichtlinie
 Hover	Darüberfahren
 Local Security Policy	Lokale Sicherheitsrichtlinie
@@ -444,6 +445,7 @@ Settings error	Einstellungsfehler
 Shape	Form
 Show Windows taskbar	Windows-Taskleiste anzeigen
 Show Windows' taskbar	Windows-Taskleiste anzeigen
+Show date	Datum anzeigen
 Show desktop	Desktop anzeigen
 Show hidden icons	Ausgeblendete Symbole anzeigen
 Show it	Anzeigen

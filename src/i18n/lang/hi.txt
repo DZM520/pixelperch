@@ -52,6 +52,7 @@ Ctrl+Shift+Space	Ctrl+Shift+Space
 Device Manager	डिवाइस मैनेजर
 Disk Management	डिस्क प्रबंधन
 Environment variables	एनवायरनमेंट वैरिएबल
+Full date	पूर्ण तिथि
 Group Policy	समूह नीति
 Hover	होवर
 Local Security Policy	स्थानीय सुरक्षा नीति
@@ -444,6 +445,7 @@ Settings error	सेटिंग्स त्रुटि
 Shape	आकृति
 Show Windows taskbar	Windows टास्कबार दिखाएँ
 Show Windows' taskbar	Windows का टास्कबार दिखाएँ
+Show date	तिथि दिखाएँ
 Show desktop	डेस्कटॉप दिखाएँ
 Show hidden icons	छिपे हुए आइकन दिखाएँ
 Show it	फ़ोल्डर में दिखाएँ

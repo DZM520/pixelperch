@@ -51,6 +51,7 @@ Ctrl+Shift+Space	Ctrl+Shift+Space
 Device Manager	Trình quản lý thiết bị
 Disk Management	Quản lý ổ đĩa
 Environment variables	Biến môi trường
+Full date	Ngày đầy đủ
 Group Policy	Chính sách nhóm
 Hover	Di chuột
 Local Security Policy	Chính sách bảo mật cục bộ
@@ -446,6 +447,7 @@ Settings error	Lỗi cài đặt
 Shape	Hình dạng
 Show Windows taskbar	Hiện thanh tác vụ Windows
 Show Windows' taskbar	Hiện thanh tác vụ của Windows
+Show date	Hiển thị ngày
 Show desktop	Hiện màn hình nền
 Show hidden icons	Hiện biểu tượng ẩn
 Show it	Hiện nó

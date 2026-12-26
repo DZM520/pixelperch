@@ -29,7 +29,7 @@
 | --- | --- | --- |
 | 安装版 | [LumenPerch-Setup.exe](https://github.com/huuohuo/lumenperch/releases/latest/download/LumenPerch-Setup.exe) | 双击安装，自动注册通知身份与开机启动 |
 | 便携版 | [LumenPerch-portable-x64.zip](https://github.com/huuohuo/lumenperch/releases/latest/download/LumenPerch-portable-x64.zip) | 解压即用，配置与记录保存在程序目录 `data\` |
-| 下载页 | <https://huuohuo.github.io/lumenperch/> | 自动读取最新 Release 与校验文件 |
+| 下载页 | <https://huuohuo.github.io/lumenperch/> | 优先读取 `version.json` 静态清单，失败时回退 GitHub API |
 | 全部版本 | <https://github.com/huuohuo/lumenperch/releases> | 含历史构建与 `SHA256SUMS.txt` |
 
 - 安装包未做代码签名：Windows 若提示「已保护你的电脑」，点「更多信息 → 仍要运行」；也可以从源码自行构建。
@@ -40,18 +40,18 @@
 
 | 方向 | 内容 |
 | --- | --- |
-| 灵动岛 | 收起态「月日 / 周几 / 时间」三段均分；拖动位置自动保存；展开页复原图标与设置页「还原初始位置」 |
+| 灵动岛 | 收起态「日期 / 周几 / 时间」三段均分；日期可在设置中关闭，或选星期、月日、Windows 短日期、完整日期 4 种格式；拖动位置自动保存；展开页复原图标与设置页「还原初始位置」 |
 | 媒体与歌词 | 跟随系统媒体控制；LRCLIB、网易云、酷狗、QQ 音乐四源并行；展开页逐字进度高亮；收起胶囊可选显示歌词与时钟 |
 | 桌面工具 | 搜索、剪贴板、日历 / 待办、文件架、截图与格式转换、任务管理器、屏幕使用时间、壁纸、天气、磁盘、快捷控制 |
 | 小组件 | 天气中文区县 / 地名搜索兜底；磁盘卡片；计时器支持预设分钟与自定义分钟输入 |
 | 玻璃 Dock | 窗口预览、托盘图标、中键关闭该应用全部窗口；多屏全屏时自动鼠标穿透（上游 1.4.0） |
-| 更新提醒 | 定时查询本仓库最新 `build-N` 与当前构建号比较，发现新版本弹窗提示并打开下载页，不自动覆盖 |
+| 更新提醒 | 每 6 小时读取随 Release 同步的 `version.json` 静态清单（失败回退 GitHub API），与当前 `build-N` 比较，发现新版本弹窗提示并打开下载页，不自动覆盖 |
 | 流畅度 | 1ms 定时器精度、DirectWrite 文本缓存、设置页滚轮缓动、歌词按需重绘、列表平滑滚动与细滚动条 |
 | 上游 1.4.0 | 合入 Windows 10 / ARM64 适配、内存回收、新播放器兼容与一批交互修复（本仓库 Release 目前提供 Windows x64 构建） |
 
 ## 内存与功耗
 
-实测环境：Windows 11 x64、Intel Core i7-13700HX（16 核 24 线程）、连续运行约 3.7 小时，采用 20 秒静置采样。实际数值会随主题、打开的面板与媒体播放状态浮动。
+实测环境：Windows 11 x64、Intel Core i7-13700HX（16 核 24 线程）、连续运行约 3.7 小时，采用 20 秒静置采样。实际数值会随主题、打开的面板与媒体播放状态浮动。`docs/footprint.md` 保留 2026-12-06 的旧采样（1.4.0 之前），仅作历史对照，不并入当前口径。
 
 | 指标 | 实测数据 | 说明 |
 | --- | --- | --- |
@@ -92,7 +92,10 @@ cargo build --release --locked
 cargo test  --release --locked
 ```
 
-推送 `main` 后由 GitHub Actions 自动测试、打包 `LumenPerch-Setup.exe` 与 `LumenPerch-portable-x64.zip`、生成 `SHA256SUMS.txt` 并发布 `build-<run>` Release；下载页由 `docs/` 目录经 GitHub Pages 发布。
+- 工具链版本固定在 `rust-toolchain.toml`（1.101.0），CI 带 Clippy 与测试门禁；`.github/workflows/ci.yml` 在 PR 与手动触发时运行检查。
+- 推送 `main` 后 `.github/workflows/build.yml` 只跑 Clippy、测试、打包并上传构建产物（artifact），**不会自动发 Release**。
+- 需要发布时，在 `main` 上手动触发 `Build LumenPerch`，将 `publish` 设为 `true`：生成 `build-<run>` Release（`LumenPerch-Setup.exe`、`LumenPerch-portable-x64.zip`、`SHA256SUMS.txt`、`version.json`），并把同一份 `version.json` 同步到 `docs/version.json` 供下载页读取。`scripts/release.ps1 -Publish` 已禁用，避免 `v*` Release 覆盖 `build-N`。
+- 发布前请按 `docs/TESTING.md` 过一遍人工验证项；PixelPerch 兼容身份见 `docs/compat.md`。
 
 ## 致谢与许可
 

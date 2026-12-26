@@ -53,6 +53,7 @@ Ctrl+Shift+Space	Ctrl+Shift+Space
 Device Manager	Aygıt Yöneticisi
 Disk Management	Disk Yönetimi
 Environment variables	Ortam değişkenleri
+Full date	Tam tarih
 Group Policy	Grup İlkesi
 Hover	Üzerine gelme
 Local Security Policy	Yerel Güvenlik İlkesi
@@ -464,6 +465,7 @@ Settings error	Ayar hatası
 Shape	Şekil
 Show Windows taskbar	Windows görev çubuğunu göster
 Show Windows' taskbar	Windows görev çubuğunu göster
+Show date	Tarihi göster
 Show desktop	Masaüstünü göster
 Show hidden icons	Gizli simgeleri göster
 Show it	Göster

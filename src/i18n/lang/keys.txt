@@ -183,6 +183,7 @@ Found {} events in {} ✓
 Frequent
 From the section you switch "Daily" on for in the Wallpapers tab
 From the top
+Full date
 Full over maximised windows
 Full width
 GPU
@@ -513,6 +514,7 @@ Settings, notes, tasks and reminders in one file
 Shape
 Show Windows taskbar
 Show Windows' taskbar
+Show date
 Show desktop
 Show hidden icons
 Show it

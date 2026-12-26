@@ -52,6 +52,7 @@ Ctrl+Shift+Space	Ctrl+Shift+Space
 Device Manager	장치 관리자
 Disk Management	디스크 관리
 Environment variables	환경 변수
+Full date	전체 날짜
 Group Policy	그룹 정책
 Hover	마우스 올리기
 Local Security Policy	로컬 보안 정책
@@ -444,6 +445,7 @@ Settings error	설정 오류
 Shape	모양
 Show Windows taskbar	Windows 작업 표시줄 표시
 Show Windows' taskbar	Windows 작업 표시줄 표시
+Show date	날짜 표시
 Show desktop	바탕 화면 보기
 Show hidden icons	숨겨진 아이콘 표시
 Show it	폴더에서 보기
