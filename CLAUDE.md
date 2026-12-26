@@ -541,7 +541,7 @@ Since then, work follows GitHub issues: each fix is its own commit naming the
 issue, the issue is closed with "coming in the next update", and releases
 gather several days of fixes.
 
-Latest release: `build-49` (2026-12-26) for this fork; upstream 1.3.0 was the
+Latest release: `build-53` (2026-12-27) for this fork; upstream 1.3.0 was the
 most stable release before it, about 2.9 MB instead of 5.2. New in 1.3.0, and where it is:
 
 - **Opacity** (`[island] opacity`, 20 to 100): `Theme::with_opacity`. One the
