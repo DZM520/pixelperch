@@ -164,7 +164,7 @@ impl NotifPanel {
         let known: HashSet<u32> = self.store.items.iter().map(|i| i.id).collect();
         let fresh = new_popups(&known, items, &ctx.cfg.notifications.muted_apps, self.primed, &|i| banners.contains(&i.id));
         if ctx.cfg.popups.notifications {
-            self.popups.extend(fresh.iter().map(|i| PopupKind::Notification { app: i.app.clone(), title: i.title.clone(), aumid: i.aumid.clone() }));
+            self.popups.extend(fresh.iter().map(|i| PopupKind::Notification { app: i.app.clone(), title: i.title.clone(), body: i.body.clone(), aumid: i.aumid.clone() }));
         }
         self.unread = unread_after(self.unread, fresh.len(), self.is_open);
         let ids: HashSet<u32> = items.iter().map(|i| i.id).collect();
@@ -182,7 +182,7 @@ impl NotifPanel {
             // Checked and opened as a shell item, never as an
             // explorer.exe command line.
             if !i.aumid.is_empty() {
-                crate::taskbar::pins::launch_app(&i.aumid);
+                crate::search::running::go_to(&i.aumid, &i.app);
             }
         }
         self.dismiss(id);
@@ -283,7 +283,7 @@ impl Panel for NotifPanel {
         self.cards.clear();
         match self.access {
             Access::NoIdentity => {
-                self.draw_message(p, RectF { h: area.h - 40.0, ..area }, tr("Notifications need your permission"), tr("Windows asks once; PixelPerch then restarts"));
+                self.draw_message(p, RectF { h: area.h - 40.0, ..area }, tr("Notifications need your permission"), tr("Windows asks once; LumenPerch then restarts"));
                 let accent = p.theme.accent;
                 let ink = Rgba(0x10, 0x10, 0x12, 0xFF);
                 let st = TextStyle { size: 12.5, weight: 700, color: ink, align: Align::Center, ..TextStyle::default() };
@@ -310,7 +310,7 @@ impl Panel for NotifPanel {
             return self.draw_message(p, list, tr("You're all caught up"), tr("New notifications from your apps show up here"));
         }
         self.scroll = self.scroll.clamp(0.0, (list_height(&groups) - list.h).max(0.0));
-        crate::ui::scroll::report(list, self.scroll, list_height(&groups), false);
+        crate::ui::scroll::report(list, self.scroll, list_height(&groups), false, WHEEL_STEP);
         let now = now_unix_ms();
         let theme = p.theme.clone();
         p.push_clip(list);
@@ -352,7 +352,7 @@ impl Panel for NotifPanel {
                 let tx = ctx.tx.clone();
                 crate::net::spawn("identity", move || {
                     let exe = std::env::current_exe().unwrap_or_default();
-                    tx.send(AppEvent::Identity(identity::register(exe.parent().unwrap_or(&exe), true)));
+                    tx.send(AppEvent::Identity(identity::set_up(&exe)));
                 });
             }
             NotifAction::DismissAll => {

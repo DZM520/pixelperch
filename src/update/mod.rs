@@ -20,19 +20,33 @@ use crate::store::STORE;
 use crate::window::tray::TrayCommand;
 use offer::{Found, Offer};
 
-pub const PAGE: &str = "https://github.com/huuohuo/pixelperch";
+pub const PAGE: &str = "https://github.com/huuohuo/lumenperch";
 /// Latest release page for this custom build (updates are installed by hand).
-pub const RELEASES: &str = "https://github.com/huuohuo/pixelperch/releases/latest";
+pub const RELEASES: &str = "https://github.com/huuohuo/lumenperch/releases/latest";
+/// The videos about LumenPerch.
+pub const CHANNEL: &str = "https://www.youtube.com/@Rover_Op";
 /// Where people can support the original project with a coffee or a monthly amount.
 pub const SPONSOR: &str = "https://github.com/sponsors/Rover1218";
 /// Where the newest release keeps its files. Set while building to try
 /// updates without GitHub.
-const FEED: &str = match option_env!("PIXELPERCH_FEED") {
+const FEED: &str = match option_env!("LUMENPERCH_FEED") {
     Some(f) => f,
     None => "https://github.com/Rover1218/PixelPerch/releases/latest/download/",
 };
-const SETUP: &str = "PixelPerch-Setup.exe";
-const EVERY: Duration = Duration::from_secs(10 * 60);
+/// The build stamped into the binary by CI (`build-N` from GitHub Actions).
+/// Local builds have no number and only check by hand without nagging.
+const BUILD: &str = match option_env!("LUMENPERCH_BUILD") {
+    Some(s) => s,
+    None => "",
+};
+/// This patched fork's newest release, queried without authentication.
+const OWN_RELEASES: &str = "https://api.github.com/repos/huuohuo/lumenperch/releases/latest";
+/// The patched build asks at most every six hours, and on demand.
+const MANUAL_EVERY: Duration = Duration::from_secs(6 * 60 * 60);
+/// Each kind of PC fetches its own; x64's names are the ones there always were.
+const SETUP: &str = if cfg!(target_arch = "aarch64") { "LumenPerch-Setup-arm64.exe" } else { "LumenPerch-Setup.exe" };
+const OFFER: &str = if cfg!(target_arch = "aarch64") { "update-arm64.json" } else { "update.json" };
+const EVERY: Duration = Duration::from_secs(60 * 60);
 /// After signing in, the network takes a moment.
 const FIRST: Duration = Duration::from_secs(20);
 /// This build carries local changes the official setup doesn't know about
@@ -50,6 +64,8 @@ pub enum Status {
     Latest,
     /// Locally patched build: the official updater is off.
     Patched,
+    /// A newer `build-N` release exists on this fork; the user installs it by hand.
+    Newer(String),
     /// Fetched; it can be put in place.
     Ready(Offer),
     Trouble,
@@ -68,11 +84,24 @@ fn folder() -> PathBuf {
 
 /// UI thread: starts looking, or only when asked to (`by_itself` off).
 pub fn sync(by_itself: bool, tx: &EventSender) {
-    if STORE || PATCHED {
+    // The Store's copy needs it too, to start again after a restore.
+    TO_APP.set(Some(tx.clone()));
+    if STORE {
         STATUS.set(Status::Patched);
         return;
     }
-    TO_APP.set(Some(tx.clone()));
+    if PATCHED {
+        THREAD.with_borrow_mut(|t| {
+            if t.is_some() {
+                return;
+            }
+            let (ask, asked) = channel();
+            let tx = tx.clone();
+            net::spawn("update", move || run_manual(&tx, &asked, by_itself));
+            *t = Some((by_itself, ask));
+        });
+        return;
+    }
     THREAD.with_borrow_mut(|t| {
         if t.as_ref().is_some_and(|(b, _)| *b == by_itself) {
             return;
@@ -94,9 +123,15 @@ pub fn status() -> Status {
 /// off, so the button opens this repository's Releases page instead.
 pub fn check_now() {
     if PATCHED {
-        #[cfg(not(test))]
-        crate::controls::system::open(RELEASES);
-        STATUS.set(Status::Patched);
+        if matches!(status(), Status::Newer(_)) {
+            #[cfg(not(test))]
+            crate::controls::system::open(RELEASES);
+            return;
+        }
+        let sent = THREAD.with_borrow(|t| t.as_ref().is_some_and(|(_, ask)| ask.send(()).is_ok()));
+        if sent {
+            STATUS.set(Status::Looking);
+        }
         return;
     }
     if STORE {
@@ -110,9 +145,18 @@ pub fn check_now() {
 
 /// From the Settings window: the app is to do it.
 pub fn ask_install() {
+    ask(TrayCommand::Update);
+}
+
+/// The same for starting again (a backup is put in place then).
+pub fn ask_restart() {
+    ask(TrayCommand::Restart);
+}
+
+fn ask(what: TrayCommand) {
     TO_APP.with_borrow(|t| {
         if let Some(tx) = t {
-            tx.send(AppEvent::Run(TrayCommand::Update));
+            tx.send(AppEvent::Run(what));
         }
     });
 }
@@ -120,7 +164,7 @@ pub fn ask_install() {
 /// News from the thread. True: an update has just become ready.
 pub fn note(now: Status) -> bool {
     let was = STATUS.replace(now.clone());
-    matches!(now, Status::Ready(_)) && was != now
+    matches!(now, Status::Ready(_) | Status::Newer(_)) && was != now
 }
 
 /// What to say after looking: a fetched update stays there without a network.
@@ -151,6 +195,47 @@ fn run(tx: &EventSender, asked: &Receiver<()>, by_itself: bool) {
     }
 }
 
+/// The build number in a tag (`build-34` -> 34).
+fn build_number(tag: &str) -> Option<u32> {
+    tag.rsplit(['-', '/', ' ']).find_map(|part| part.parse::<u32>().ok())
+}
+
+/// Whether `tag` names a newer CI build than `current`.
+fn newer_build(tag: &str, current: &str) -> bool {
+    match (build_number(tag), build_number(current)) {
+        (Some(latest), Some(here)) => latest > here,
+        _ => false,
+    }
+}
+
+/// The patched fork has no auto-install: it only asks GitHub for the latest
+/// build tag and lets the user know when there is something newer.
+fn check_patched() -> Result<Status, String> {
+    let net = Net::new().map_err(|e| e.to_string())?;
+    let json = net.json(OWN_RELEASES).map_err(|e| e.to_string())?.ok_or("no release to be found")?;
+    let tag = json.get("tag_name").and_then(|v| v.as_str()).unwrap_or("").trim();
+    if tag.is_empty() {
+        return Err("the release has no tag".into());
+    }
+    Ok(if newer_build(tag, BUILD) { Status::Newer(tag.to_string()) } else { Status::Latest })
+}
+
+fn run_manual(tx: &EventSender, asked: &Receiver<()>, by_itself: bool) {
+    let mut wait = FIRST;
+    loop {
+        let next = if by_itself { asked.recv_timeout(wait) } else { asked.recv().map_err(|_| RecvTimeoutError::Disconnected) };
+        if next == Err(RecvTimeoutError::Disconnected) {
+            return;
+        }
+        wait = MANUAL_EVERY;
+        let now = check_patched().unwrap_or_else(|e| {
+            log::debug(&format!("update check: {e}"));
+            Status::Trouble
+        });
+        tx.send(AppEvent::Update(now));
+    }
+}
+
 /// The setup that lies there, if it is still the one of `offer`.
 fn fetched(offer: &Offer) -> Option<Vec<u8>> {
     std::fs::read(folder().join(SETUP)).ok().filter(|f| offer.matches(f))
@@ -159,7 +244,7 @@ fn fetched(offer: &Offer) -> Option<Vec<u8>> {
 /// Looks at the newest release, and fetches its setup if it is newer.
 fn look(ready: &Option<Offer>) -> Result<Status, String> {
     let net = Net::new().map_err(|e| e.to_string())?;
-    let json = net.json(&format!("{FEED}update.json")).map_err(|e| e.to_string())?.ok_or("no release to be found")?;
+    let json = net.json(&format!("{FEED}{OFFER}")).map_err(|e| e.to_string())?.ok_or("no release to be found")?;
     let offer = match offer::read(json, offer::current()) {
         Found::Latest => return Ok(Status::Latest),
         Found::Refused => return Err("the release isn't signed by the project".into()),
@@ -266,8 +351,21 @@ mod tests {
     fn an_update_is_news_once() {
         let o = offer();
         assert!(!note(Status::Latest));
+        assert!(note(Status::Newer("build-99".into())));
+        assert!(!note(Status::Newer("build-99".into())));
         assert!(note(Status::Ready(o.clone())));
         assert!(!note(Status::Ready(o)));
+    }
+
+    #[test]
+    fn build_tags_compare_by_number() {
+        assert_eq!(build_number("build-34"), Some(34));
+        assert_eq!(build_number("release"), None);
+        assert!(newer_build("build-34", "build-33"));
+        assert!(!newer_build("build-33", "build-33"));
+        assert!(!newer_build("build-32", "build-33"));
+        // A local build without a number never nags.
+        assert!(!newer_build("build-34", ""));
     }
 
     #[test]

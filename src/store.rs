@@ -15,7 +15,7 @@ use crate::log;
 
 pub const STORE: bool = cfg!(feature = "store");
 
-/// As in package/store/AppxManifest.xml.
+/// As in package/store/AppxManifest.xml (kept under the upstream identity).
 const TASK: &str = "PixelPerch";
 
 /// Where this copy keeps its files: a folder Windows made for it, and takes

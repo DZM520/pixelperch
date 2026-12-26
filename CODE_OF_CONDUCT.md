@@ -1,6 +1,6 @@
 # Code of conduct
 
-PixelPerch is made by people in their own time, for people all over the world.
+LumenPerch is made by people in their own time, for people all over the world.
 Everyone is welcome here, whatever their experience, language, background or
 identity.
 
@@ -30,7 +30,7 @@ comes first.
 
 If someone makes you uncomfortable, use **Report content** in the **...** menu
 of their comment. For anything serious or private, you can also open a
-[private report](https://github.com/huuohuo/pixelperch/security/advisories/new)
+[private report](https://github.com/huuohuo/lumenperch/security/advisories/new)
 and say it's about conduct. Reports are kept private.
 
 This code applies in the issues, pull requests and anywhere else in this

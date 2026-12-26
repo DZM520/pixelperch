@@ -1,10 +1,10 @@
-# PixelPerch translations: Tiếng Việt (Vietnamese) (vi)
+# LumenPerch translations: Tiếng Việt (Vietnamese) (vi)
 #
 # One entry per line: the English text, exactly as in keys.txt, then ONE TAB, then the translation.
 # Keep every {} : a number or a name goes there. You may move it within the sentence,
 # or write {0}, {1}... to put the values in another order.
 # Lines starting with # are comments. Text with no line here shows in English.
-# Don't translate PixelPerch, Windows, or names of other products.
+# Don't translate LumenPerch, Windows, or names of other products.
 +{} background	+{} chạy nền
 +{} more	+{} nữa
 0 min	0 phút
@@ -22,6 +22,7 @@ All	Tất cả
 All apps	Tất cả ứng dụng
 All day	Cả ngày
 Allow it in Windows Settings › Privacy & security › Notifications	Cho phép trong Cài đặt Windows › Quyền riêng tư & bảo mật › Thông báo
+Alt+`	Alt+`
 Alt+Space	Alt+Space
 Always	Luôn luôn
 Animation speed	Tốc độ hoạt ảnh
@@ -45,6 +46,21 @@ Bluetooth is off	Bluetooth đang tắt
 Bottom	Dưới
 Brightness	Độ sáng
 Built-in screen	Màn hình tích hợp
+Click	Nhấp
+Ctrl+Shift+Space	Ctrl+Shift+Space
+Device Manager	Trình quản lý thiết bị
+Disk Management	Quản lý ổ đĩa
+Environment variables	Biến môi trường
+Group Policy	Chính sách nhóm
+Hover	Di chuột
+Local Security Policy	Chính sách bảo mật cục bộ
+Network connections	Kết nối mạng
+Open island	Mở đảo
+Open island key	Phím mở đảo
+Opens or closes the island from any app	Mở hoặc đóng đảo từ bất kỳ ứng dụng nào
+Point at the closed island, or click it	Di chuột vào đảo đã đóng hoặc nhấp vào đó
+Power plans	Gói nguồn điện
+Programs and Features	Chương trình và tính năng
 Screen {}	Màn hình {}
 Brightness can't be changed on this screen	Không thể đổi độ sáng trên màn hình này
 Busy	Bận
@@ -81,6 +97,7 @@ Close all windows	Đóng tất cả cửa sổ
 Close window	Đóng cửa sổ
 Closed corners	Góc khi đóng
 Closed height	Chiều cao khi đóng
+Clock size	Kích thước đồng hồ
 Closed width	Chiều rộng khi đóng
 Closing…	Đang đóng…
 Cloudy	Nhiều mây
@@ -114,6 +131,8 @@ Data & about	Dữ liệu và thông tin ứng dụng
 Data folder	Thư mục dữ liệu
 Data usage	Mức sử dụng dữ liệu
 Date and time	Ngày & giờ
+Date on the island's clock	Ngày trên đồng hồ của island
+Day and month	Ngày và tháng
 Default apps	Ứng dụng mặc định
 Delete it?	Xóa mục này?
 Delete settings and history too	Xóa cả cài đặt và lịch sử
@@ -266,6 +285,7 @@ Music	Nhạc
 Muted	Đã tắt tiếng
 Muted apps	Ứng dụng bị tắt tiếng
 NET	MẠNG
+NPU	NPU
 Narrator	Trình tường thuật
 Nature	Thiên nhiên
 Nearby sharing	Chia sẻ lân cận
@@ -301,6 +321,8 @@ Not converted: {}	Chưa chuyển đổi: {}
 Not converted: {} and {} more	Chưa chuyển đổi: {} và {} tệp khác
 Not read yet	Chưa đọc
 Not set up	Chưa thiết lập
+Not saved. LumenPerch can't write to its folder: {}	Chưa lưu. LumenPerch không thể ghi vào thư mục của nó: {}
+Not saved. There is a mistake in config.toml.	Chưa lưu. Có lỗi trong config.toml.
 Not supported on this Windows build	Không được hỗ trợ trên bản dựng Windows này
 Not there now	Hiện không còn ở đó
 Notch	Notch
@@ -326,18 +348,19 @@ Office couldn't be started	Không thể khởi động Office
 Office couldn't convert that file	Office không thể chuyển đổi tệp đó
 Office took too long	Office mất quá nhiều thời gian
 On	Bật
-On GitHub, every 10 minutes; they are installed when you say so	Kiểm tra trên GitHub mỗi 10 phút. Chỉ cài đặt khi bạn đồng ý
+On GitHub, every hour; they are installed when you say so	Kiểm tra trên GitHub mỗi giờ. Chỉ cài đặt khi bạn đồng ý
 On the island, 10 minutes before each one starts	Trên island, 10 phút trước khi mỗi sự kiện bắt đầu
 On the left, under “Settings for my calendars”, pick a calendar.	Ở bên trái, dưới “Cài đặt cho lịch của tôi” (“Settings for my calendars”), hãy chọn một lịch.
 One moment	Chờ một chút
 Only icons on the buttons	Chỉ biểu tượng trên các nút
-Only read: PixelPerch never changes your calendar.	Chỉ đọc: PixelPerch không bao giờ thay đổi lịch của bạn.
+Only open apps	Chỉ ứng dụng đang mở
+Only read: LumenPerch never changes your calendar.	Chỉ đọc: LumenPerch không bao giờ thay đổi lịch của bạn.
 Only that screen's	Chỉ của màn hình đó
 Opacity	Độ mờ đục
 Open	Mở
 Open Google Calendar's settings with the button below.	Mở cài đặt Google Calendar bằng nút bên dưới.
 Open Outlook's shared calendar settings with the button below.	Mở cài đặt lịch chia sẻ của Outlook bằng nút bên dưới.
-Open PixelPerch when you sign in	Mở PixelPerch khi bạn đăng nhập
+Open LumenPerch when you sign in	Mở LumenPerch khi bạn đăng nhập
 Open Todoist's integration settings with the button below.	Mở cài đặt tích hợp của Todoist bằng nút bên dưới.
 Open after hovering	Mở sau khi di chuột
 Open config file	Mở tệp cấu hình
@@ -361,16 +384,16 @@ Photos	Ảnh
 Pick an area or a window, from any app	Chọn một vùng hoặc cửa sổ, từ bất kỳ ứng dụng nào
 Pin to taskbar	Ghim vào thanh tác vụ
 Pinned items are always kept	Các mục đã ghim luôn được giữ lại
-PixelPerch Settings	Cài đặt PixelPerch
-PixelPerch Setup	Trình cài đặt PixelPerch
-PixelPerch is removed	PixelPerch đã được gỡ
-PixelPerch is running	PixelPerch đang chạy
-PixelPerch is still in use: {}	PixelPerch vẫn đang được sử dụng: {}
-PixelPerch is still running and couldn't be closed: {}	PixelPerch vẫn đang chạy và không thể đóng: {}
-PixelPerch isn't in that folder any more	PixelPerch không còn ở trong thư mục đó nữa
-PixelPerch needs Windows 11.	PixelPerch cần Windows 11.
-PixelPerch's controls on the island, or Windows' quick settings	Các điều khiển của PixelPerch trên island, hoặc cài đặt nhanh của Windows
-PixelPerch's own dock	Dock riêng của PixelPerch
+LumenPerch Settings	Cài đặt LumenPerch
+LumenPerch Setup	Trình cài đặt LumenPerch
+LumenPerch is removed	LumenPerch đã được gỡ
+LumenPerch is running	LumenPerch đang chạy
+LumenPerch is still in use: {}	LumenPerch vẫn đang được sử dụng: {}
+LumenPerch is still running and couldn't be closed: {}	LumenPerch vẫn đang chạy và không thể đóng: {}
+LumenPerch isn't in that folder any more	LumenPerch không còn ở trong thư mục đó nữa
+LumenPerch needs Windows 11, or Windows 10 version 2004 or later.	LumenPerch cần Windows 11, hoặc Windows 10 phiên bản 2004 trở lên.
+LumenPerch's controls on the island, or Windows' quick settings	Các điều khiển của LumenPerch trên island, hoặc cài đặt nhanh của Windows
+LumenPerch's own dock	Dock riêng của LumenPerch
 Popup time	Thời gian hiện popup
 Popups	Popup
 Power and battery	Nguồn & pin
@@ -391,8 +414,8 @@ Recovery	Khôi phục
 Reminder	Lời nhắc
 Remote Desktop	Máy tính từ xa
 Remove	Gỡ
-Remove PixelPerch	Gỡ PixelPerch
-Remove PixelPerch from this PC?	Gỡ PixelPerch khỏi máy này?
+Remove LumenPerch	Gỡ LumenPerch
+Remove LumenPerch from this PC?	Gỡ LumenPerch khỏi máy này?
 Removing. Windows may ask for your permission…	Đang gỡ. Windows có thể xin phép bạn…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	Đặt con trỏ lên island ở đầu màn hình để mở nó. Nó chạy cùng Windows; điều đó và mọi thứ khác đều nằm trong Cài đặt của nó.
 Restart	Khởi động lại
@@ -430,6 +453,7 @@ Show notch	Hiện notch
 Show notifications	Hiện thông báo
 Show tray icon	Hiện biểu tượng khay hệ thống
 Showers	Mưa rào
+Shown beside the time; Windows means your short date	Hiện cạnh giờ; Windows là dạng ngày ngắn của bạn
 Shows when it's muted or in use; a click opens its settings	Hiện khi micrô bị tắt tiếng hoặc đang được dùng. Nhấp để mở cài đặt micrô
 Shrink to a thin line so it never covers tabs	Thu nhỏ thành đường mỏng để không bao giờ che các tab
 Side	Cạnh
@@ -439,6 +463,7 @@ Snow	Tuyết
 Solid when closed	Không trong suốt khi đóng
 Some files are still in use: {}	Một số tệp vẫn đang được sử dụng: {}
 Sound	Âm thanh
+Sound devices	Thiết bị âm thanh
 Sound output	Đầu ra âm thanh
 Space	Vũ trụ
 Space between an island dock and the screen edge	Khoảng cách giữa dock dạng island và cạnh màn hình
@@ -454,6 +479,7 @@ Stopped; the rest wasn't converted	Đã dừng; phần còn lại chưa được
 Storage	Lưu trữ
 Sunset	Hoàng hôn
 Synced lyrics	Lời bài hát đồng bộ
+System properties	Thuộc tính hệ thống
 Tabs	Tab
 Task Manager	Trình quản lý tác vụ
 Task Manager order	Thứ tự Trình quản lý tác vụ
@@ -507,7 +533,7 @@ This file can't be made into that format	Không thể chuyển tệp này sang �
 This file can't be read: {}	Không đọc được tệp này: {}
 This file couldn't be converted	Không thể chuyển đổi tệp này
 This file isn't whole ({} names)	Tệp này không đầy đủ ({} tên)
-This is PixelPerch {}	Đây là PixelPerch {}
+This is LumenPerch {}	Đây là LumenPerch {}
 This is the newest	Bạn đang dùng phiên bản mới nhất
 This needs Microsoft Office or LibreOffice	Cần có Microsoft Office hoặc LibreOffice
 Thunderstorm	Dông
@@ -546,7 +572,7 @@ Updated	Đã cập nhật
 Updates	Cập nhật
 Updates are off for this custom build	Bản tùy chỉnh này đã tắt cập nhật
 Updates come from the Microsoft Store	Bản cập nhật đến từ Microsoft Store
-Use PixelPerch's taskbar	Dùng thanh tác vụ của PixelPerch
+Use LumenPerch's taskbar	Dùng thanh tác vụ của LumenPerch
 VPN	VPN
 Version {}	Phiên bản {}
 Violet	Tím
@@ -563,7 +589,7 @@ What the closed island shows	Những gì island hiển thị khi đóng
 What you copy, kept for later	Những gì bạn sao chép, được lưu để dùng sau
 Whatever you start shows up here	Bất cứ thứ gì bạn khởi chạy sẽ hiện ở đây
 When nothing is playing	Khi không phát gì
-Where PixelPerch goes	Nơi PixelPerch xuất hiện
+Where LumenPerch goes	Nơi LumenPerch xuất hiện
 Where things are kept, and the version	Nơi lưu dữ liệu và phiên bản
 Which monitor shows the island	Màn hình nào hiển thị island
 Which tabs the open island has, and their keys	Các tab của island khi mở và phím tắt của chúng
@@ -576,7 +602,7 @@ Windows Security	Bảo mật Windows
 Windows Update	Windows Update
 Windows accent colour	Màu nhấn của Windows
 Windows asks for your permission once	Windows chỉ xin phép bạn một lần
-Windows asks once; PixelPerch then restarts	Windows hỏi một lần; sau đó PixelPerch khởi động lại
+Windows asks once; LumenPerch then restarts	Windows hỏi một lần; sau đó LumenPerch khởi động lại
 Windows behind don't show through; music colours still do	Ẩn các cửa sổ phía sau nhưng vẫn giữ màu theo nhạc
 Windows can't read that picture	Windows không đọc được ảnh đó
 Windows couldn't join {}	Windows không thể kết nối với {}
@@ -587,6 +613,7 @@ Windows didn't change the mobile hotspot	Windows không thay đổi điểm phá
 Windows didn't take the certificate	Windows không chấp nhận chứng chỉ
 Windows didn't take the picture	Windows không nhận ảnh
 Windows didn't turn {} on	Windows không bật {}
+Windows features	Tính năng Windows
 Windows go under the dock	Cửa sổ nằm dưới dock
 Windows has no support for this file's format	Windows không hỗ trợ định dạng của tệp này
 Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.	Windows chưa tìm thấy thiết bị Bluetooth của bạn. Nếu trang Bluetooth của Windows cũng cứ tìm mãi, Windows có thể dò tìm sự cố.
@@ -594,6 +621,7 @@ Windows kept {} on	Windows vẫn giữ {} đang bật
 Windows notifications in the island	Thông báo Windows trong island
 Windows refused the change	Windows từ chối thay đổi
 Windows refused the change ({})	Windows từ chối thay đổi ({})
+Windows tool	Công cụ Windows
 Windows' folder wasn't found	Không tìm thấy thư mục của Windows
 Windows' picture support is missing	Thiếu hỗ trợ ảnh của Windows
 Windows' search isn't running, so files are left out	Tìm kiếm của Windows không chạy nên các tệp bị bỏ qua
@@ -629,7 +657,7 @@ under 1 min	dưới 1 phút
 {} h {} min	{} giờ {} phút
 {} is out of range	{} nằm ngoài phạm vi
 {} is ready	{} đã sẵn sàng
-{} is taken by another app. Pick other keys in Settings, Tabs.	{} đang được ứng dụng khác sử dụng. Hãy chọn phím khác trong Cài đặt, Tab.
+{} is taken by another app. Pick other keys in Settings.	{} đang được ứng dụng khác sử dụng. Hãy chọn phím khác trong Cài đặt.
 {} min	{} phút
 {} more, scroll here	{} mục nữa, cuộn ở đây
 {} on the shelf	{} trên ngăn tệp
@@ -694,18 +722,20 @@ Looking for apps on this PC…	Đang tìm ứng dụng trên máy này…
 No AI apps found on this PC.	Không tìm thấy ứng dụng AI nào trên máy này.
 Nothing to do	Không có việc gì
 Or copy a website's link or a program's path, then press Paste link.	Hoặc sao chép liên kết trang web hay đường dẫn chương trình, rồi nhấn Dán liên kết.
+Other screen	Màn hình khác
 Player to follow	Trình phát ưu tiên
 The AI tab is full: hide one to add another.	Thẻ AI đã đầy: ẩn bớt một mục để thêm mục khác.
 The clipboard has no link or program path.	Bộ nhớ tạm không có liên kết hay đường dẫn chương trình.
 The one playing	Ứng dụng đang phát nhạc
 Website	Trang web
+Weekday	Thứ
 When several apps have music, the island shows this one	Khi nhiều ứng dụng cùng phát nhạc, island sẽ hiển thị thông tin từ ứng dụng này
 Which assistants the AI tab shows	Thẻ AI hiện những trợ lý nào
 Pop up when Windows' banners are off	Vẫn bật lên khi biểu ngữ của Windows đã tắt
 Turn off an app's banners in Windows to see it only here	Tắt biểu ngữ của một ứng dụng trong Windows để chỉ thấy nó ở đây
 Search on the dock	Tìm kiếm trên thanh dock
 Opens Windows' search	Mở tìm kiếm của Windows
-Support PixelPerch	Ủng hộ PixelPerch
+Support LumenPerch	Ủng hộ LumenPerch
 Start on the dock	Start trên dock
 Off: the Windows key still opens Start	Tắt: phím Windows vẫn mở Start
 Todo	Việc cần làm
@@ -719,6 +749,33 @@ Frequent	Thường dùng
 Pinned	Đã ghim
 Tray icons	Biểu tượng khay hệ thống
 Hidden	Ẩn
+Centred	Căn giữa
+From the top	Từ trên xuống
+Icons on a side dock	Biểu tượng trên dock cạnh
+Start at the top and add below, or centred along the side	Bắt đầu từ trên và thêm xuống dưới, hoặc căn giữa dọc theo cạnh
+Player doesn't report progress	Trình phát không báo cáo tiến độ
+Lyrics on closed island	Lời bài hát trên đảo đóng
+Show the current line on the closed island while playing	Hiển thị dòng hiện tại trên đảo đóng khi đang phát
+Always show clock in fullscreen	Luôn hiển thị đồng hồ khi toàn màn hình
+Keeps the clock pill visible even when a fullscreen app is open	Giữ viên thuốc đồng hồ luôn hiển thị ngay cả khi mở ứng dụng toàn màn hình
+IME mode	Chế độ IME
+Whether a Chinese, Japanese or Korean keyboard types its own letters or English	Bàn phím tiếng Trung, Nhật hoặc Hàn đang gõ chữ của nó hay tiếng Anh
+Which one?	Nơi nào?
+Backup	Bản sao lưu
+Settings, notes, tasks and reminders in one file	Cài đặt, ghi chú, tác vụ và lời nhắc trong một tệp
+Export	Xuất
+Restore	Khôi phục
+Restore and restart	Khôi phục và khởi động lại
+Saved. Anyone who has the file can read the notes in it.	Đã lưu. Ai có tệp này cũng đọc được ghi chú bên trong.
+This replaces your settings, notes, tasks and reminders.	Thao tác này thay thế cài đặt, ghi chú, tác vụ và lời nhắc của bạn.
+The backup couldn't be saved.	Không thể lưu bản sao lưu.
+This is no LumenPerch backup, or it is damaged.	Đây không phải bản sao lưu của LumenPerch, hoặc tệp đã hỏng.
+The backup couldn't be restored. Nothing was changed.	Không thể khôi phục bản sao lưu. Chưa có gì thay đổi.
 Drag the closed island to move it; the button puts it back at the top centre	Kéo đảo đã thu gọn để di chuyển; nút sẽ đưa nó về giữa phía trên
 Island position	Vị trí đảo
 Reset position	Đặt lại vị trí
+New version available	New version available
+Open download page	Open download page
+{} is available	{} is available
+{}: open the download page to get it	{}: open the download page to get it
+Minutes	Minutes

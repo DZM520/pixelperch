@@ -20,6 +20,7 @@ pub enum TrayCommand {
     Quit,
     /// Turn our taskbar off and give Windows' back.
     ShowWindowsTaskbar,
+    UseLumenPerchTaskbar,
     /// Put the fetched update in place.
     Update,
 }
@@ -30,6 +31,7 @@ const ID_RESTART: u32 = 3;
 const ID_QUIT: u32 = 4;
 const ID_SHOW_TASKBAR: u32 = 5;
 const ID_UPDATE: u32 = 6;
+const ID_USE_LUMENPERCH: u32 = 7;
 /// A separator line in `menu_items`.
 const SEPARATOR: u32 = 0;
 
@@ -41,6 +43,8 @@ pub fn menu_items(paused: bool, taskbar: bool, update: bool) -> Vec<(u32, &'stat
     items.extend([(ID_SETTINGS, tr("Settings")), (ID_PAUSE, if paused { tr("Show notch") } else { tr("Pause notch") })]);
     if taskbar {
         items.push((ID_SHOW_TASKBAR, tr("Show Windows taskbar")));
+    } else {
+        items.push((ID_USE_LUMENPERCH, tr("Use LumenPerch's taskbar")));
     }
     items.extend([(SEPARATOR, ""), (ID_RESTART, tr("Restart")), (ID_QUIT, tr("Quit"))]);
     items
@@ -91,7 +95,7 @@ impl Tray {
             if let Ok(inst) = GetModuleHandleW(None) {
                 nid.hIcon = LoadIconW(Some(inst.into()), PCWSTR(1 as _)).unwrap_or_default();
             }
-            let tip: Vec<u16> = "PixelPerch".encode_utf16().collect();
+            let tip: Vec<u16> = "LumenPerch".encode_utf16().collect();
             nid.szTip[..tip.len()].copy_from_slice(&tip);
             let _ = Shell_NotifyIconW(NIM_ADD, &nid);
         }
@@ -142,6 +146,7 @@ impl Tray {
                 ID_RESTART => Some(TrayCommand::Restart),
                 ID_QUIT => Some(TrayCommand::Quit),
                 ID_SHOW_TASKBAR => Some(TrayCommand::ShowWindowsTaskbar),
+                ID_USE_LUMENPERCH => Some(TrayCommand::UseLumenPerchTaskbar),
                 ID_UPDATE => Some(TrayCommand::Update),
                 _ => None,
             }
@@ -194,7 +199,14 @@ mod tests {
     }
 
     #[test]
-    fn app_menu_offers_show_windows_taskbar_only_with_the_bar_on() {
+    fn app_menu_offers_only_the_other_taskbar() {
+        for update in [true, false] {
+            for enabled in [true, false] {
+                let entries = menu_items(false, enabled, update);
+                let actions: Vec<_> = entries.iter().filter(|(id, _)| matches!(*id, ID_SHOW_TASKBAR | ID_USE_LUMENPERCH)).copied().collect();
+                assert_eq!(actions, [if enabled { (ID_SHOW_TASKBAR, "Show Windows taskbar") } else { (ID_USE_LUMENPERCH, "Use LumenPerch's taskbar") }]);
+            }
+        }
         assert!(menu_items(false, true, false).iter().any(|(_, s)| *s == "Show Windows taskbar"));
         assert!(!menu_items(false, false, false).iter().any(|(_, s)| *s == "Show Windows taskbar"));
         assert!(menu_items(true, false, false).iter().any(|(_, s)| *s == "Show notch"));

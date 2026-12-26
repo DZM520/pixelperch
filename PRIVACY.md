@@ -1,9 +1,9 @@
 # Privacy
 
-This page covers PixelPerch's custom enhanced build in this repository, based on
+This page covers LumenPerch's custom enhanced build in this repository, based on
 Rover1218/PixelPerch 1.3.0.
 
-**In short:** PixelPerch has no account, no advertising and no tracking. Neither
+**In short:** LumenPerch has no account, no advertising and no tracking. Neither
 the original author Rover1218 nor this custom build's maintainer receives any
 information about you. What the app keeps stays on your PC.
 
@@ -49,5 +49,5 @@ privacy rules apply. Nothing is sold or given to anyone else.
 
 ## Questions
 
-[Open an issue](https://github.com/huuohuo/pixelperch/issues). Don't put anything
+[Open an issue](https://github.com/huuohuo/lumenperch/issues). Don't put anything
 private in it: everyone can read it.

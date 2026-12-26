@@ -640,7 +640,7 @@ mod tests {
             let at = RectI { left: 40, top: 200, right: 40 + W, bottom: 200 + H };
             let ex = WS_EX_TOOLWINDOW | WS_EX_TOPMOST | WS_EX_NOACTIVATE | WS_EX_TRANSPARENT | WS_EX_NOREDIRECTIONBITMAP;
             let hwnd =
-                unsafe { CreateWindowExW(ex, w!("Static"), w!("PixelPerch test"), WS_POPUP, at.left, at.top, W, H, None, None, None, None).unwrap() };
+                unsafe { CreateWindowExW(ex, w!("Static"), w!("LumenPerch test"), WS_POPUP, at.left, at.top, W, H, None, None, None, None).unwrap() };
             let mut v = IslandVisual::new(&dev, hwnd).unwrap();
             v.resize_content(&dev, W as f32, H as f32).unwrap();
             unsafe {
@@ -656,6 +656,48 @@ mod tests {
                 let _ = DestroyWindow(self.hwnd);
             }
         }
+    }
+
+    /// Where the memory goes that scrolling takes. Run:
+    /// cargo test live_memory_of_scrolling -- --ignored --nocapture
+    #[test]
+    #[ignore = "measures memory, for a minute"]
+    fn live_memory_of_scrolling() {
+        use crate::render::device::tests::memory;
+        use crate::ui::painter::{TextCache, TextStyle, draw_on};
+        println!("at first: {}", memory());
+        let (stage, mut v) = Stage::new();
+        println!("device: {}", memory());
+        v.resize_content(&stage.dev, 1400.0, 620.0).unwrap();
+        let (cache, theme) = (TextCache::default(), Theme::default());
+        let draw = |from: usize, n: usize, what: u32| {
+            for f in from..from + n {
+                draw_on(v.content_surface(), &stage.dev.dwrite, &cache, &theme, 2.0, |p| {
+                    for k in 0..14 {
+                        let y = k as f32 * 22.0 - (f % 97) as f32 * 0.37;
+                        let r = RectF { x: 10.0, y, w: 600.0, h: 20.0 };
+                        if what & 1 != 0 {
+                            p.round_rect(r, 6.0, Rgba(60, 60, 60, 255));
+                        }
+                        if what & 2 != 0 {
+                            p.text(&format!("A line of a list, number {}", k + f / 40), r, &TextStyle { size: 12.5, ..TextStyle::default() });
+                        }
+                    }
+                })
+                .unwrap();
+                wait(4);
+            }
+        };
+        for (what, name) in [(0, "nothing"), (1, "boxes"), (2, "text"), (3, "both")] {
+            for part in 0..3 {
+                draw(part * 400, 400, what);
+                println!("{name}, {} frames: {}", (part + 1) * 400, memory());
+            }
+        }
+        stage.dev.rest();
+        println!("rested: {}", memory());
+        wait(3000);
+        println!("3 s later: {}", memory());
     }
 
     fn solid(c: Rgba) -> Theme {
@@ -792,7 +834,7 @@ mod tests {
     #[ignore = "moves the pointer onto the running app's island"]
     fn live_the_running_island_opens_where_it_is() {
         use windows::Win32::Foundation::{POINT, RECT};
-        let hwnd = unsafe { FindWindowW(crate::window::overlay::CLASS_NAME, None) }.expect("PixelPerch is running");
+        let hwnd = unsafe { FindWindowW(crate::window::overlay::CLASS_NAME, None) }.expect("LumenPerch is running");
         let mut r = RECT::default();
         unsafe { GetWindowRect(hwnd, &mut r).unwrap() };
         let at = RectI { left: r.left - 40, top: r.top, right: r.right + 40, bottom: r.top + 70 };

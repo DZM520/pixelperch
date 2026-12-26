@@ -1,4 +1,4 @@
-//! Setting PixelPerch up on a PC. There is one program: released as
+//! Setting LumenPerch up on a PC. There is one program: released as
 //! PixelPerch-Setup.exe it opens a window that puts a copy of itself where
 //! the user wants it; that copy is the app, and can update and remove itself.
 
@@ -95,9 +95,9 @@ mod tests {
     #[cfg_attr(feature = "store", ignore = "the Store sets it up")]
     fn the_download_installs_and_the_copy_is_the_app() {
         assert_eq!(asked(r"C:\D\PixelPerch-Setup.exe", &[]), Some(Job::Install));
-        assert_eq!(asked(r"C:\D\pixelperch-setup (2).exe", &[]), Some(Job::Install));
-        assert_eq!(asked(r"C:\Setup\pixelperch.exe", &[]), None);
-        assert_eq!(asked(r"C:\P\pixelperch.exe", &["--settings"]), None);
+        assert_eq!(asked(r"C:\D\lumenperch-setup (2).exe", &[]), Some(Job::Install));
+        assert_eq!(asked(r"C:\Setup\lumenperch.exe", &[]), None);
+        assert_eq!(asked(r"C:\P\lumenperch.exe", &["--settings"]), None);
     }
 
     #[test]

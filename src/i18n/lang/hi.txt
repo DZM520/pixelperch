@@ -1,10 +1,10 @@
-# PixelPerch translations: हिन्दी (Hindi) (hi)
+# LumenPerch translations: हिन्दी (Hindi) (hi)
 #
 # One entry per line: the English text, exactly as in keys.txt, then ONE TAB, then the translation.
 # Keep every {} : a number or a name goes there. You may move it within the sentence,
 # or write {0}, {1}... to put the values in another order.
 # Lines starting with # are comments. Text with no line here shows in English.
-# Don't translate PixelPerch, Windows, or names of other products.
+# Don't translate LumenPerch, Windows, or names of other products.
 +{} background	+{} बैकग्राउंड
 +{} more	+{} और
 0 min	0 मिनट
@@ -23,6 +23,7 @@ All	सभी
 All apps	सभी ऐप्स
 All day	पूरे दिन
 Allow it in Windows Settings › Privacy & security › Notifications	इसे Windows सेटिंग्स › गोपनीयता और सुरक्षा › सूचनाएँ में अनुमति दें
+Alt+`	Alt+`
 Alt+Space	Alt+Space
 Always	हमेशा
 Animation speed	एनिमेशन गति
@@ -46,6 +47,21 @@ Bluetooth is off	Bluetooth बंद है
 Bottom	नीचे
 Brightness	चमक
 Built-in screen	बिल्ट-इन स्क्रीन
+Click	क्लिक करें
+Ctrl+Shift+Space	Ctrl+Shift+Space
+Device Manager	डिवाइस मैनेजर
+Disk Management	डिस्क प्रबंधन
+Environment variables	एनवायरनमेंट वैरिएबल
+Group Policy	समूह नीति
+Hover	होवर
+Local Security Policy	स्थानीय सुरक्षा नीति
+Network connections	नेटवर्क कनेक्शन
+Open island	आइलैंड खोलें
+Open island key	आइलैंड खोलने की कुंजी
+Opens or closes the island from any app	किसी भी ऐप से आइलैंड को खोलता या बंद करता है
+Point at the closed island, or click it	बंद आइलैंड पर पॉइंट करें, या उस पर क्लिक करें
+Power plans	पावर प्लान
+Programs and Features	प्रोग्राम और सुविधाएँ
 Screen {}	स्क्रीन {}
 Brightness can't be changed on this screen	इस स्क्रीन पर चमक नहीं बदली जा सकती
 Busy	व्यस्त
@@ -81,6 +97,7 @@ Close all windows	सभी विंडो बंद करें
 Close window	विंडो बंद करें
 Closed corners	बंद होने पर कोने
 Closed height	बंद होने पर ऊँचाई
+Clock size	घड़ी का आकार
 Closed width	बंद होने पर चौड़ाई
 Closing…	बंद हो रहा है…
 Cloudy	बादल
@@ -114,6 +131,8 @@ Data & about	डेटा और परिचय
 Data folder	डेटा फ़ोल्डर
 Data usage	डेटा उपयोग
 Date and time	दिनांक और समय
+Date on the island's clock	आइलैंड की घड़ी पर तारीख
+Day and month	दिन और महीना
 Default apps	डिफ़ॉल्ट ऐप्स
 Delete it?	हटाएँ?
 Delete settings and history too	सेटिंग्स और इतिहास भी हटाएँ
@@ -264,6 +283,7 @@ Music	संगीत
 Muted	म्यूट
 Muted apps	म्यूट किए गए ऐप्स
 NET	नेटवर्क
+NPU	NPU
 Narrator	कथावाचक
 Nature	प्रकृति
 Nearby sharing	आस-पास साझाकरण
@@ -299,6 +319,8 @@ Not converted: {}	कन्वर्ट नहीं हुआ: {}
 Not converted: {} and {} more	कन्वर्ट नहीं हुए: {} और {} अन्य
 Not read yet	अभी पढ़ा नहीं गया
 Not set up	सेट अप नहीं है
+Not saved. LumenPerch can't write to its folder: {}	सहेजा नहीं गया। LumenPerch अपने फ़ोल्डर में नहीं लिख सकता: {}
+Not saved. There is a mistake in config.toml.	सहेजा नहीं गया। config.toml में गलती है।
 Not supported on this Windows build	इस Windows बिल्ड पर समर्थित नहीं
 Not there now	अब यहाँ नहीं है
 Notch	नॉच
@@ -324,18 +346,19 @@ Office couldn't be started	Office प्रारंभ नहीं हो स�
 Office couldn't convert that file	Office वह फ़ाइल कन्वर्ट नहीं कर सका
 Office took too long	Office ने बहुत समय लिया
 On	चालू
-On GitHub, every 10 minutes; they are installed when you say so	GitHub पर, हर 10 मिनट में; आपके कहने पर इंस्टॉल होते हैं
+On GitHub, every hour; they are installed when you say so	GitHub पर, हर घंटे; आपके कहने पर इंस्टॉल होते हैं
 On the island, 10 minutes before each one starts	आइलैंड पर, हर इवेंट शुरू होने से 10 मिनट पहले
 On the left, under “Settings for my calendars”, pick a calendar.	बाईं ओर, “Settings for my calendars” के नीचे एक कैलेंडर चुनें।
 One moment	एक क्षण
 Only icons on the buttons	बटनों पर केवल आइकन
-Only read: PixelPerch never changes your calendar.	केवल पढ़ता है: PixelPerch आपका कैलेंडर कभी नहीं बदलता।
+Only open apps	केवल खुले ऐप
+Only read: LumenPerch never changes your calendar.	केवल पढ़ता है: LumenPerch आपका कैलेंडर कभी नहीं बदलता।
 Only that screen's	केवल उस स्क्रीन के
 Opacity	अपारदर्शिता
 Open	खोलें
 Open Google Calendar's settings with the button below.	नीचे दिए बटन से Google Calendar की सेटिंग्स खोलें।
 Open Outlook's shared calendar settings with the button below.	नीचे दिए बटन से Outlook की साझा कैलेंडर सेटिंग्स खोलें।
-Open PixelPerch when you sign in	साइन इन करने पर PixelPerch खोलें
+Open LumenPerch when you sign in	साइन इन करने पर LumenPerch खोलें
 Open Todoist's integration settings with the button below.	नीचे दिए बटन से Todoist की इंटीग्रेशन सेटिंग्स खोलें।
 Open after hovering	होवर करने के बाद खोलें
 Open config file	कॉन्फ़िग फ़ाइल खोलें
@@ -359,16 +382,16 @@ Photos	फ़ोटो
 Pick an area or a window, from any app	किसी भी ऐप से क्षेत्र या विंडो चुनें
 Pin to taskbar	टास्कबार पर पिन करें
 Pinned items are always kept	पिन किए गए आइटम हमेशा रखे जाते हैं
-PixelPerch Settings	PixelPerch सेटिंग्स
-PixelPerch Setup	PixelPerch सेटअप
-PixelPerch is removed	PixelPerch हटा दिया गया
-PixelPerch is running	PixelPerch चल रहा है
-PixelPerch is still in use: {}	PixelPerch अभी भी उपयोग में है: {}
-PixelPerch is still running and couldn't be closed: {}	PixelPerch अभी भी चल रहा है और बंद नहीं हो सका: {}
-PixelPerch isn't in that folder any more	PixelPerch अब उस फ़ोल्डर में नहीं है
-PixelPerch needs Windows 11.	PixelPerch के लिए Windows 11 चाहिए।
-PixelPerch's controls on the island, or Windows' quick settings	आइलैंड पर PixelPerch के नियंत्रण या Windows की त्वरित सेटिंग्स
-PixelPerch's own dock	PixelPerch का अपना डॉक
+LumenPerch Settings	LumenPerch सेटिंग्स
+LumenPerch Setup	LumenPerch सेटअप
+LumenPerch is removed	LumenPerch हटा दिया गया
+LumenPerch is running	LumenPerch चल रहा है
+LumenPerch is still in use: {}	LumenPerch अभी भी उपयोग में है: {}
+LumenPerch is still running and couldn't be closed: {}	LumenPerch अभी भी चल रहा है और बंद नहीं हो सका: {}
+LumenPerch isn't in that folder any more	LumenPerch अब उस फ़ोल्डर में नहीं है
+LumenPerch needs Windows 11, or Windows 10 version 2004 or later.	LumenPerch के लिए Windows 11, या Windows 10 संस्करण 2004 या बाद का चाहिए।
+LumenPerch's controls on the island, or Windows' quick settings	आइलैंड पर LumenPerch के नियंत्रण या Windows की त्वरित सेटिंग्स
+LumenPerch's own dock	LumenPerch का अपना डॉक
 Popup time	पॉपअप समय
 Popups	पॉपअप
 Power and battery	पावर और बैटरी
@@ -389,8 +412,8 @@ Recovery	पुनर्प्राप्ति
 Reminder	रिमाइंडर
 Remote Desktop	रिमोट डेस्कटॉप
 Remove	हटाएँ
-Remove PixelPerch	PixelPerch हटाएँ
-Remove PixelPerch from this PC?	इस PC से PixelPerch हटाएँ?
+Remove LumenPerch	LumenPerch हटाएँ
+Remove LumenPerch from this PC?	इस PC से LumenPerch हटाएँ?
 Removing. Windows may ask for your permission…	हटाया जा रहा है। Windows आपकी अनुमति माँग सकता है…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	इसे खोलने के लिए स्क्रीन के ऊपर आइलैंड पर पॉइंटर रखें। यह Windows के साथ शुरू होता है; यह और बाकी सब इसकी सेटिंग्स में है।
 Restart	पुनः प्रारंभ करें
@@ -428,6 +451,7 @@ Show notch	नॉच दिखाएँ
 Show notifications	सूचनाएँ दिखाएँ
 Show tray icon	ट्रे आइकन दिखाएँ
 Showers	बौछारें
+Shown beside the time; Windows means your short date	समय के पास दिखती है; Windows यानी आपकी छोटी तारीख
 Shows when it's muted or in use; a click opens its settings	माइक्रोफ़ोन म्यूट या इस्तेमाल में होने पर दिखता है। इसकी सेटिंग्स खोलने के लिए क्लिक करें
 Shrink to a thin line so it never covers tabs	पतली लाइन में सिमट जाए ताकि टैब कभी न ढकें
 Side	किनारा
@@ -437,6 +461,7 @@ Snow	बर्फ़
 Solid when closed	बंद होने पर ठोस
 Some files are still in use: {}	कुछ फ़ाइलें अभी भी उपयोग में हैं: {}
 Sound	ध्वनि
+Sound devices	साउंड डिवाइस
 Sound output	ध्वनि आउटपुट
 Space	अंतरिक्ष
 Space between an island dock and the screen edge	आइलैंड डॉक और स्क्रीन के किनारे के बीच की दूरी
@@ -452,6 +477,7 @@ Stopped; the rest wasn't converted	रोका गया; बाकी कन�
 Storage	संग्रहण
 Sunset	सूर्यास्त
 Synced lyrics	सिंक किए गए बोल
+System properties	सिस्टम गुण
 Tabs	टैब
 Task Manager	कार्य प्रबंधक
 Task Manager order	कार्य प्रबंधक क्रम
@@ -501,7 +527,7 @@ This file can't be made into that format	यह फ़ाइल उस फ़ॉ
 This file can't be read: {}	यह फ़ाइल पढ़ी नहीं जा सकती: {}
 This file couldn't be converted	यह फ़ाइल कन्वर्ट नहीं हो सकी
 This file isn't whole ({} names)	यह फ़ाइल पूरी नहीं है ({} नाम)
-This is PixelPerch {}	यह PixelPerch {} है
+This is LumenPerch {}	यह LumenPerch {} है
 This is the newest	यह नवीनतम है
 This needs Microsoft Office or LibreOffice	इसके लिए Microsoft Office या LibreOffice चाहिए
 Thunderstorm	आँधी-तूफ़ान
@@ -540,7 +566,7 @@ Updated	अपडेट हो गया
 Updates	अपडेट
 Updates are off for this custom build	इस कस्टम बिल्ड में अपडेट बंद हैं
 Updates come from the Microsoft Store	अपडेट Microsoft Store से आते हैं
-Use PixelPerch's taskbar	PixelPerch का टास्कबार उपयोग करें
+Use LumenPerch's taskbar	LumenPerch का टास्कबार उपयोग करें
 VPN	VPN
 Version {}	संस्करण {}
 Violet	बैंगनी
@@ -556,7 +582,7 @@ What the closed island shows	बंद आइलैंड क्या दिख
 What you copy, kept for later	आप जो कॉपी करते हैं, वह बाद के लिए रखा जाता है
 Whatever you start shows up here	आप जो भी चलाएँगे, वह यहाँ दिखेगा
 When nothing is playing	जब कुछ नहीं चल रहा हो
-Where PixelPerch goes	PixelPerch कहाँ इंस्टॉल हो
+Where LumenPerch goes	LumenPerch कहाँ इंस्टॉल हो
 Where things are kept, and the version	चीज़ें कहाँ रखी हैं, और संस्करण
 Which monitor shows the island	आइलैंड किस मॉनिटर पर दिखे
 Which tabs the open island has, and their keys	खुले आइलैंड में कौन-से टैब हों, और उनकी कुंजियाँ
@@ -569,7 +595,7 @@ Windows Security	Windows सुरक्षा
 Windows Update	Windows अपडेट
 Windows accent colour	Windows का एक्सेंट रंग
 Windows asks for your permission once	Windows एक बार आपकी अनुमति माँगता है
-Windows asks once; PixelPerch then restarts	Windows एक बार पूछता है; फिर PixelPerch पुनः प्रारंभ होता है
+Windows asks once; LumenPerch then restarts	Windows एक बार पूछता है; फिर LumenPerch पुनः प्रारंभ होता है
 Windows behind don't show through; music colours still do	पीछे की विंडो नहीं झलकतीं; संगीत के रंग फिर भी दिखते हैं
 Windows can't read that picture	Windows वह चित्र नहीं पढ़ सकता
 Windows couldn't join {}	Windows {} से कनेक्ट नहीं हो सका
@@ -580,12 +606,14 @@ Windows didn't change the mobile hotspot	Windows ने मोबाइल ह�
 Windows didn't take the certificate	Windows ने प्रमाणपत्र स्वीकार नहीं किया
 Windows didn't take the picture	Windows ने चित्र स्वीकार नहीं किया
 Windows didn't turn {} on	Windows ने {} चालू नहीं किया
+Windows features	Windows सुविधाएँ
 Windows has no support for this file's format	Windows इस फ़ाइल के फ़ॉर्मेट का समर्थन नहीं करता
 Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.	Windows को आपके Bluetooth डिवाइस नहीं मिले। अगर उसका अपना Bluetooth पेज भी खोजता रहता है, तो Windows समस्या का पता लगा सकता है।
 Windows kept {} on	Windows ने {} चालू रखा
 Windows notifications in the island	आइलैंड में Windows सूचनाएँ
 Windows refused the change	Windows ने बदलाव अस्वीकार किया
 Windows refused the change ({})	Windows ने बदलाव अस्वीकार किया ({})
+Windows tool	Windows टूल
 Windows' folder wasn't found	Windows का फ़ोल्डर नहीं मिला
 Windows' picture support is missing	Windows में चित्र समर्थन नहीं है
 Windows' search isn't running, so files are left out	Windows खोज नहीं चल रही, इसलिए फ़ाइलें छोड़ दी गई हैं
@@ -619,7 +647,7 @@ under 1 min	1 मिनट से कम
 {} h {} min	{} घं. {} मिनट
 {} is out of range	{} रेंज से बाहर है
 {} is ready	{} तैयार है
-{} is taken by another app. Pick other keys in Settings, Tabs.	{} किसी दूसरे ऐप द्वारा उपयोग में है। सेटिंग्स, टैब में दूसरी कुंजियाँ चुनें।
+{} is taken by another app. Pick other keys in Settings.	{} किसी दूसरे ऐप द्वारा उपयोग में है। सेटिंग्स में दूसरी कुंजियाँ चुनें।
 {} min	{} मिनट
 {} more, scroll here	{} और, यहाँ स्क्रॉल करें
 {} on the shelf	शेल्फ़ पर {}
@@ -696,16 +724,18 @@ Looking for apps on this PC…	इस पीसी पर ऐप खोजे �
 No AI apps found on this PC.	इस पीसी पर कोई AI ऐप नहीं मिला।
 Nothing to do	कोई कार्य नहीं
 Or copy a website's link or a program's path, then press Paste link.	या किसी वेबसाइट का लिंक या किसी प्रोग्राम का पाथ कॉपी करें, फिर लिंक पेस्ट करें दबाएँ।
+Other screen	दूसरी स्क्रीन
 Player to follow	पसंदीदा प्लेयर
 The AI tab is full: hide one to add another.	AI टैब भरा हुआ है। नया असिस्टेंट जोड़ने के लिए पहले किसी असिस्टेंट को छिपाएँ।
 The clipboard has no link or program path.	क्लिपबोर्ड में कोई लिंक या प्रोग्राम पाथ नहीं है।
 The one playing	सक्रिय प्लेयर
 Website	वेबसाइट
+Weekday	वार
 When several apps have music, the island shows this one	कई ऐप में संगीत चलने पर आइलैंड में चुना हुआ प्लेयर दिखता है
 Which assistants the AI tab shows	AI टैब कौन से असिस्टेंट दिखाता है
 Pop up when Windows' banners are off	Windows के बैनर बंद होने पर भी सूचनाएँ दिखाएँ
 Turn off an app's banners in Windows to see it only here	सूचनाएँ सिर्फ़ आइलैंड पर देखने के लिए Windows में उस ऐप के बैनर बंद करें
-Support PixelPerch	PixelPerch का समर्थन करें
+Support LumenPerch	LumenPerch का समर्थन करें
 Start on the dock	डॉक पर Start
 Off: the Windows key still opens Start	बंद: Windows कुंजी से Start अब भी खुलता है
 Todo	कार्य सूची
@@ -719,6 +749,33 @@ Frequent	बार-बार
 Pinned	पिन किए गए
 Tray icons	ट्रे आइकन
 Hidden	छिपा हुआ
+Centred	केंद्रित
+From the top	ऊपर से
+Icons on a side dock	किनारे के डॉक पर आइकन
+Start at the top and add below, or centred along the side	ऊपर से शुरू करें और नीचे जोड़ें, या किनारे के साथ केंद्र में रखें
+Player doesn't report progress	प्लेयर प्रगति की जानकारी नहीं देता
+Lyrics on closed island	बंद आइलैंड पर लिरिक्स
+Show the current line on the closed island while playing	प्ले करते समय बंद आइलैंड पर वर्तमान लाइन दिखाएं
+Always show clock in fullscreen	फ़ुलस्क्रीन में घड़ी हमेशा दिखाएँ
+Keeps the clock pill visible even when a fullscreen app is open	फ़ुलस्क्रीन ऐप खुले होने पर भी घड़ी पिल दिखाई देती रहती है
+IME mode	IME मोड
+Whether a Chinese, Japanese or Korean keyboard types its own letters or English	चीनी, जापानी या कोरियाई कीबोर्ड अपने अक्षर लिख रहा है या अंग्रेज़ी
+Which one?	इनमें से कौन-सा?
+Backup	बैकअप
+Settings, notes, tasks and reminders in one file	सेटिंग्स, नोट्स, कार्य और रिमाइंडर एक ही फ़ाइल में
+Export	निर्यात करें
+Restore	पुनर्स्थापित करें
+Restore and restart	पुनर्स्थापित करके पुनः प्रारंभ करें
+Saved. Anyone who has the file can read the notes in it.	सहेजा गया। जिसके पास यह फ़ाइल है, वह इसके नोट्स पढ़ सकता है।
+This replaces your settings, notes, tasks and reminders.	यह आपकी सेटिंग्स, नोट्स, कार्य और रिमाइंडर को बदल देगा।
+The backup couldn't be saved.	बैकअप सहेजा नहीं जा सका।
+This is no LumenPerch backup, or it is damaged.	यह LumenPerch का बैकअप नहीं है, या यह खराब है।
+The backup couldn't be restored. Nothing was changed.	बैकअप पुनर्स्थापित नहीं हो सका। कुछ भी नहीं बदला गया।
 Drag the closed island to move it; the button puts it back at the top centre	बंद आइलैंड को खींचकर स्थान बदलें; बटन उसे वापस ऊपर मध्य में रखता है
 Island position	आइलैंड की स्थिति
 Reset position	स्थिति रीसेट करें
+New version available	New version available
+Open download page	Open download page
+{} is available	{} is available
+{}: open the download page to get it	{}: open the download page to get it
+Minutes	Minutes

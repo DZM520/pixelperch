@@ -1,10 +1,10 @@
-# PixelPerch translations: 日本語 (Japanese) (ja)
+# LumenPerch translations: 日本語 (Japanese) (ja)
 #
 # One entry per line: the English text, exactly as in keys.txt, then ONE TAB, then the translation.
 # Keep every {} : a number or a name goes there. You may move it within the sentence,
 # or write {0}, {1}... to put the values in another order.
 # Lines starting with # are comments. Text with no line here shows in English.
-# Don't translate PixelPerch, Windows, or names of other products.
+# Don't translate LumenPerch, Windows, or names of other products.
 +{} background	+{} バックグラウンド
 +{} more	+{} 件
 0 min	0 分
@@ -23,6 +23,7 @@ All	すべて
 All apps	すべてのアプリ
 All day	終日
 Allow it in Windows Settings › Privacy & security › Notifications	Windows の設定 › プライバシーとセキュリティ › 通知 で許可してください
+Alt+`	Alt+`
 Alt+Space	Alt+Space
 Always	常に
 Animation speed	アニメーションの速度
@@ -46,6 +47,21 @@ Bluetooth is off	Bluetooth はオフです
 Bottom	下
 Brightness	明るさ
 Built-in screen	内蔵ディスプレイ
+Click	クリック
+Ctrl+Shift+Space	Ctrl+Shift+Space
+Device Manager	デバイス マネージャー
+Disk Management	ディスクの管理
+Environment variables	環境変数
+Group Policy	グループ ポリシー
+Hover	ホバー
+Local Security Policy	ローカル セキュリティ ポリシー
+Network connections	ネットワーク接続
+Open island	アイランドを開く
+Open island key	アイランドを開くキー
+Opens or closes the island from any app	どのアプリからでもアイランドを開閉します
+Point at the closed island, or click it	閉じているアイランドにカーソルを合わせるか、クリックしてください
+Power plans	電源プラン
+Programs and Features	プログラムと機能
 Screen {}	ディスプレイ {}
 Brightness can't be changed on this screen	この画面では明るさを変更できません
 Busy	予定あり
@@ -81,6 +97,7 @@ Close all windows	すべてのウィンドウを閉じる
 Close window	ウィンドウを閉じる
 Closed corners	閉じたときの角
 Closed height	閉じたときの高さ
+Clock size	時計のサイズ
 Closed width	閉じたときの幅
 Closing…	閉じています…
 Cloudy	くもり
@@ -114,6 +131,8 @@ Data & about	データと情報
 Data folder	データ フォルダー
 Data usage	データ使用状況
 Date and time	日付と時刻
+Date on the island's clock	アイランドの時計の日付
+Day and month	日と月
 Default apps	既定のアプリ
 Delete it?	削除しますか？
 Delete settings and history too	設定と履歴も削除する
@@ -264,6 +283,7 @@ Music	音楽
 Muted	ミュート
 Muted apps	ミュートしたアプリ
 NET	ネット
+NPU	NPU
 Narrator	ナレーター
 Nature	自然
 Nearby sharing	近距離共有
@@ -299,6 +319,8 @@ Not converted: {}	変換できませんでした：{}
 Not converted: {} and {} more	変換できませんでした：{} ほか {} 件
 Not read yet	まだ読み込まれていません
 Not set up	未設定
+Not saved. LumenPerch can't write to its folder: {}	保存できませんでした。LumenPerch のフォルダーに書き込めません: {}
+Not saved. There is a mistake in config.toml.	保存できませんでした。config.toml に誤りがあります。
 Not supported on this Windows build	この Windows ビルドではサポートされていません
 Not there now	元の場所にありません
 Notch	ノッチ
@@ -324,18 +346,19 @@ Office couldn't be started	Office を起動できませんでした
 Office couldn't convert that file	Office でそのファイルを変換できませんでした
 Office took too long	Office の処理に時間がかかりすぎました
 On	オン
-On GitHub, every 10 minutes; they are installed when you say so	GitHub で 10 分ごとに確認。インストールは指示したときだけ
+On GitHub, every hour; they are installed when you say so	GitHub で 1 時間ごとに確認。インストールは指示したときだけ
 On the island, 10 minutes before each one starts	各予定の 10 分前にアイランドに表示
 On the left, under “Settings for my calendars”, pick a calendar.	左側の「マイカレンダーの設定」でカレンダーを選びます。
 One moment	お待ちください
 Only icons on the buttons	ボタンにはアイコンのみ
-Only read: PixelPerch never changes your calendar.	読み取りのみ：PixelPerch がカレンダーを変更することはありません。
+Only open apps	開いているアプリのみ
+Only read: LumenPerch never changes your calendar.	読み取りのみ：LumenPerch がカレンダーを変更することはありません。
 Only that screen's	その画面のアプリのみ
 Opacity	不透明度
 Open	開く
 Open Google Calendar's settings with the button below.	下のボタンで Google カレンダーの設定を開きます。
 Open Outlook's shared calendar settings with the button below.	下のボタンで Outlook の共有カレンダーの設定を開きます。
-Open PixelPerch when you sign in	サインイン時に PixelPerch を開く
+Open LumenPerch when you sign in	サインイン時に LumenPerch を開く
 Open Todoist's integration settings with the button below.	下のボタンで Todoist の連携設定を開きます。
 Open after hovering	ホバーしてから開くまで
 Open config file	構成ファイルを開く
@@ -359,16 +382,16 @@ Photos	写真
 Pick an area or a window, from any app	どのアプリからでも範囲やウィンドウを選択
 Pin to taskbar	タスクバーにピン留めする
 Pinned items are always kept	ピン留めした項目は常に保持されます
-PixelPerch Settings	PixelPerch の設定
-PixelPerch Setup	PixelPerch セットアップ
-PixelPerch is removed	PixelPerch を削除しました
-PixelPerch is running	PixelPerch は実行中です
-PixelPerch is still in use: {}	PixelPerch はまだ使用中です：{}
-PixelPerch is still running and couldn't be closed: {}	PixelPerch はまだ実行中で、閉じられませんでした：{}
-PixelPerch isn't in that folder any more	PixelPerch はそのフォルダーにありません
-PixelPerch needs Windows 11.	PixelPerch には Windows 11 が必要です。
-PixelPerch's controls on the island, or Windows' quick settings	アイランドの PixelPerch コントロール、または Windows のクイック設定
-PixelPerch's own dock	PixelPerch 独自のドック
+LumenPerch Settings	LumenPerch の設定
+LumenPerch Setup	LumenPerch セットアップ
+LumenPerch is removed	LumenPerch を削除しました
+LumenPerch is running	LumenPerch は実行中です
+LumenPerch is still in use: {}	LumenPerch はまだ使用中です：{}
+LumenPerch is still running and couldn't be closed: {}	LumenPerch はまだ実行中で、閉じられませんでした：{}
+LumenPerch isn't in that folder any more	LumenPerch はそのフォルダーにありません
+LumenPerch needs Windows 11, or Windows 10 version 2004 or later.	LumenPerch には Windows 11、または Windows 10 バージョン 2004 以降が必要です。
+LumenPerch's controls on the island, or Windows' quick settings	アイランドの LumenPerch コントロール、または Windows のクイック設定
+LumenPerch's own dock	LumenPerch 独自のドック
 Popup time	ポップアップの表示時間
 Popups	ポップアップ
 Power and battery	電源とバッテリー
@@ -389,8 +412,8 @@ Recovery	回復
 Reminder	リマインダー
 Remote Desktop	リモート デスクトップ
 Remove	削除
-Remove PixelPerch	PixelPerch を削除
-Remove PixelPerch from this PC?	この PC から PixelPerch を削除しますか？
+Remove LumenPerch	LumenPerch を削除
+Remove LumenPerch from this PC?	この PC から LumenPerch を削除しますか？
 Removing. Windows may ask for your permission…	削除しています。Windows から許可を求められる場合があります…
 Rest the pointer on the island at the top of the screen to open it. It starts with Windows; that and everything else is in its Settings.	画面上部のアイランドにポインターを置くと開きます。Windows と一緒に起動します。これを含むすべての項目は設定にあります。
 Restart	再起動
@@ -428,6 +451,7 @@ Show notch	ノッチを表示
 Show notifications	通知を表示
 Show tray icon	トレイアイコンを表示
 Showers	にわか雨
+Shown beside the time; Windows means your short date	時刻の横に表示。Windows は短い日付の形式です
 Shows when it's muted or in use; a click opens its settings	マイクのミュート中や使用中に表示し、クリックでマイクの設定を開きます
 Shrink to a thin line so it never covers tabs	細い線に縮めて、タブを隠さないようにします
 Side	位置
@@ -437,6 +461,7 @@ Snow	雪
 Solid when closed	閉じたときは不透明
 Some files are still in use: {}	一部のファイルはまだ使用中です：{}
 Sound	サウンド
+Sound devices	サウンド デバイス
 Sound output	サウンド出力
 Space	宇宙
 Space between an island dock and the screen edge	アイランド型ドックと画面端の間隔
@@ -452,6 +477,7 @@ Stopped; the rest wasn't converted	停止しました。残りは変換されて
 Storage	ストレージ
 Sunset	サンセット
 Synced lyrics	同期歌詞
+System properties	システムのプロパティ
 Tabs	タブ
 Task Manager	タスク マネージャー
 Task Manager order	タスク マネージャーの並び順
@@ -501,7 +527,7 @@ This file can't be made into that format	このファイルはその形式に変
 This file can't be read: {}	このファイルを読み取れません：{}
 This file couldn't be converted	このファイルを変換できませんでした
 This file isn't whole ({} names)	このファイルは不完全です（名前 {} 個）
-This is PixelPerch {}	PixelPerch {} です
+This is LumenPerch {}	LumenPerch {} です
 This is the newest	最新バージョンです
 This needs Microsoft Office or LibreOffice	Microsoft Office または LibreOffice が必要です
 Thunderstorm	雷雨
@@ -540,7 +566,7 @@ Updated	更新しました
 Updates	更新
 Updates are off for this custom build	このカスタムビルドでは更新が無効になっています
 Updates come from the Microsoft Store	更新は Microsoft Store から配信されます
-Use PixelPerch's taskbar	PixelPerch のタスクバーを使う
+Use LumenPerch's taskbar	LumenPerch のタスクバーを使う
 VPN	VPN
 Version {}	バージョン {}
 Violet	バイオレット
@@ -556,7 +582,7 @@ What the closed island shows	閉じたアイランドに表示するもの
 What you copy, kept for later	コピーした内容を後で使えるよう保持
 Whatever you start shows up here	起動したものがここに表示されます
 When nothing is playing	何も再生していないとき
-Where PixelPerch goes	PixelPerch のインストール先
+Where LumenPerch goes	LumenPerch のインストール先
 Where things are kept, and the version	データの保存場所とバージョン
 Which monitor shows the island	アイランドを表示するモニター
 Which tabs the open island has, and their keys	開いたアイランドのタブとそのキー
@@ -569,7 +595,7 @@ Windows Security	Windows セキュリティ
 Windows Update	Windows Update
 Windows accent colour	Windows のアクセントカラー
 Windows asks for your permission once	Windows から一度だけ許可を求められます
-Windows asks once; PixelPerch then restarts	Windows で一度確認された後、PixelPerch が再起動します
+Windows asks once; LumenPerch then restarts	Windows で一度確認された後、LumenPerch が再起動します
 Windows behind don't show through; music colours still do	背後のウィンドウは透けません。音楽の色は表示されます
 Windows can't read that picture	Windows でその画像を読み取れません
 Windows couldn't join {}	Windows は {} に接続できませんでした
@@ -580,12 +606,14 @@ Windows didn't change the mobile hotspot	Windows でモバイル ホットスポ
 Windows didn't take the certificate	Windows に証明書が受け入れられませんでした
 Windows didn't take the picture	Windows に画像が受け入れられませんでした
 Windows didn't turn {} on	Windows で {} をオンにできませんでした
+Windows features	Windows の機能
 Windows has no support for this file's format	Windows はこのファイル形式をサポートしていません
 Windows hasn't found your Bluetooth devices. If its own Bluetooth page keeps searching too, Windows can look for the problem.	Windows で Bluetooth デバイスが見つかりません。Windows の Bluetooth ページでも検索が続く場合は、Windows で問題を調べることができます。
 Windows kept {} on	Windows で {} がオンのままです
 Windows notifications in the island	アイランドに Windows の通知
 Windows refused the change	Windows に変更を拒否されました
 Windows refused the change ({})	Windows に変更を拒否されました（{}）
+Windows tool	Windows ツール
 Windows' folder wasn't found	Windows フォルダーが見つかりません
 Windows' picture support is missing	Windows の画像サポートがありません
 Windows' search isn't running, so files are left out	Windows Search が実行されていないため、ファイルは含まれません
@@ -619,7 +647,7 @@ under 1 min	1 分未満
 {} h {} min	{} 時間 {} 分
 {} is out of range	{} は範囲外です
 {} is ready	{} の準備ができました
-{} is taken by another app. Pick other keys in Settings, Tabs.	{} は別のアプリで使われています。[設定] の [タブ] で別のキーを選んでください。
+{} is taken by another app. Pick other keys in Settings.	{} は別のアプリで使われています。[設定] で別のキーを選んでください。
 {} min	{} 分
 {} more, scroll here	あと {} 件、ここでスクロール
 {} on the shelf	シェルフに {} 件
@@ -696,16 +724,18 @@ Looking for apps on this PC…	この PC のアプリを探しています…
 No AI apps found on this PC.	この PC に AI アプリは見つかりませんでした。
 Nothing to do	やることはありません
 Or copy a website's link or a program's path, then press Paste link.	または Web サイトのリンクかプログラムのパスをコピーして「リンクを貼り付け」を押してください。
+Other screen	別の画面
 Player to follow	優先するプレーヤー
 The AI tab is full: hide one to add another.	AI タブがいっぱいです。追加するには、別のアシスタントを非表示にしてください。
 The clipboard has no link or program path.	クリップボードにリンクやプログラムのパスがありません。
 The one playing	再生中のアプリ
 Website	Web サイト
+Weekday	曜日
 When several apps have music, the island shows this one	複数のアプリで音楽を再生しているときに、アイランドに表示するプレーヤーを選びます
 Which assistants the AI tab shows	AI タブに表示するアシスタント
 Pop up when Windows' banners are off	Windows の通知バナーがオフでもポップアップを表示
 Turn off an app's banners in Windows to see it only here	通知をアイランドだけに表示するには、Windows でそのアプリの通知バナーをオフにします
-Support PixelPerch	PixelPerch を支援
+Support LumenPerch	LumenPerch を支援
 Start on the dock	ドックにスタート
 Off: the Windows key still opens Start	オフ: Windows キーでスタートは引き続き開きます
 Todo	ToDo
@@ -719,6 +749,33 @@ Frequent	よく使う
 Pinned	ピン留め済み
 Tray icons	トレイアイコン
 Hidden	非表示
+Centred	中央
+From the top	上から
+Icons on a side dock	サイドのDockのアイコン
+Start at the top and add below, or centred along the side	上から並べて下に追加、またはサイドに沿って中央に配置
+Player doesn't report progress	プレーヤーが再生位置を報告していません
+Lyrics on closed island	閉じたアイランドに歌詞を表示
+Show the current line on the closed island while playing	再生中に現在の行を閉じたアイランドに表示します
+Always show clock in fullscreen	全画面でも時計を常に表示
+Keeps the clock pill visible even when a fullscreen app is open	全画面アプリ使用中も時計ピルを表示したままにします
+IME mode	IME モード
+Whether a Chinese, Japanese or Korean keyboard types its own letters or English	中国語、日本語、韓国語のキーボードが母語の文字と英字のどちらを入力するか
+Which one?	どの場所ですか？
+Backup	バックアップ
+Settings, notes, tasks and reminders in one file	設定、メモ、タスク、リマインダーを 1 つのファイルに
+Export	エクスポート
+Restore	復元
+Restore and restart	復元して再起動
+Saved. Anyone who has the file can read the notes in it.	保存しました。このファイルを持っている人は中のメモを読めます。
+This replaces your settings, notes, tasks and reminders.	現在の設定、メモ、タスク、リマインダーが置き換えられます。
+The backup couldn't be saved.	バックアップを保存できませんでした。
+This is no LumenPerch backup, or it is damaged.	LumenPerch のバックアップではないか、壊れています。
+The backup couldn't be restored. Nothing was changed.	バックアップを復元できませんでした。何も変更されていません。
 Drag the closed island to move it; the button puts it back at the top centre	閉じたアイランドをドラッグして移動できます。ボタンで上部中央に戻します
 Island position	アイランドの位置
 Reset position	位置をリセット
+New version available	新しいバージョンがあります
+Open download page	ダウンロードページを開く
+{} is available	{} が利用可能です
+{}: open the download page to get it	{}：ダウンロードページを開いて入手
+Minutes	分

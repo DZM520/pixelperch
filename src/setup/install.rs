@@ -20,13 +20,13 @@ use crate::events::WM_APP_QUIT;
 use crate::log;
 use crate::window::overlay::CLASS_NAME;
 
-pub const EXE: &str = "pixelperch.exe";
-const NEW: &str = "pixelperch.new";
+pub const EXE: &str = "lumenperch.exe";
+const NEW: &str = "lumenperch.new";
 /// What an update took the place of.
-const OLD: &str = "pixelperch.old";
-const NAME: &str = "PixelPerch";
+const OLD: &str = "lumenperch.old";
+const NAME: &str = "LumenPerch";
 /// How Windows' list of apps knows it.
-const APPS_KEY: PCWSTR = w!(r"Software\Microsoft\Windows\CurrentVersion\Uninstall\PixelPerch");
+const APPS_KEY: PCWSTR = w!(r"Software\Microsoft\Windows\CurrentVersion\Uninstall\LumenPerch");
 /// The app has this long to end by itself.
 const ENDING: Duration = Duration::from_secs(10);
 
@@ -49,7 +49,7 @@ fn installed() -> Option<PathBuf> {
 }
 
 pub fn default_dir() -> PathBuf {
-    let usual = || known(&FOLDERID_LocalAppData).unwrap_or_else(|| PathBuf::from(r"C:\")).join(r"Programs\PixelPerch");
+    let usual = || known(&FOLDERID_LocalAppData).unwrap_or_else(|| PathBuf::from(r"C:\")).join(r"Programs\LumenPerch");
     installed().filter(|d| d.is_absolute()).unwrap_or_else(usual)
 }
 
@@ -62,7 +62,7 @@ pub fn folder_in(picked: &Path) -> PathBuf {
 /// Ends the running app, wherever it was started from.
 fn quit_running() -> Result<(), String> {
     let Ok(app) = (unsafe { FindWindowW(CLASS_NAME, None) }) else { return Ok(()) };
-    end(app).map_err(|e| trf("PixelPerch is still running and couldn't be closed: {}", &[&e]))
+    end(app).map_err(|e| trf("LumenPerch is still running and couldn't be closed: {}", &[&e]))
 }
 
 fn end(app: HWND) -> windows::core::Result<()> {
@@ -96,18 +96,23 @@ fn stage(program: &[u8], dir: &Path) -> io::Result<()> {
 /// Makes what `stage` laid there the app. One that is there (or still
 /// running) is moved aside first, and comes back if anything goes wrong.
 fn swap(dir: &Path) -> io::Result<()> {
-    let (exe, new, old) = (dir.join(EXE), dir.join(NEW), dir.join(OLD));
+    swap_to(&dir.join(EXE))
+}
+
+/// The same for a program that may have another name (a portable copy).
+fn swap_to(exe: &Path) -> io::Result<()> {
+    let (new, old) = (exe.with_file_name(NEW), exe.with_file_name(OLD));
     // A virus scanner or the program's last moments can hold it.
     let had = exe.is_file();
     if had {
         patiently(|| {
             let _ = std::fs::remove_file(&old);
-            std::fs::rename(&exe, &old)
+            std::fs::rename(exe, &old)
         })?;
     }
-    if let Err(e) = patiently(|| std::fs::rename(&new, &exe)) {
+    if let Err(e) = patiently(|| std::fs::rename(&new, exe)) {
         if had {
-            let _ = std::fs::rename(&old, &exe);
+            let _ = std::fs::rename(&old, exe);
         }
         let _ = std::fs::remove_file(&new);
         return Err(e);
@@ -144,6 +149,21 @@ pub fn tidy(dir: &Path) {
 fn this_as(app: bool) -> Result<Vec<u8>, String> {
     let bytes = std::env::current_exe().and_then(std::fs::read).map_err(|e| trf("This file can't be read: {}", &[&e]))?;
     identity::belonging(&bytes, app)
+}
+
+/// Makes the program at `exe` the app if it is still named a setup, as the
+/// portable copies up to 1.3.0 are: Windows never gave those their identity,
+/// however often they were set up (#253). Whether it changed anything; the
+/// new one counts from the next start on.
+pub fn become_app(exe: &Path) -> Result<bool, String> {
+    let now = std::fs::read(exe).map_err(|e| trf("This file can't be read: {}", &[&e]))?;
+    let app = identity::belonging(&now, true)?;
+    if app == now {
+        return Ok(false);
+    }
+    let dir = exe.parent().unwrap_or(exe);
+    stage(&app, dir).and_then(|_| swap_to(exe)).map_err(|e| trf("It couldn't be put in that folder: {}", &[&e]))?;
+    Ok(true)
 }
 
 pub fn install(dir: &Path, notifications: bool) -> Result<Option<Outcome>, String> {
@@ -228,7 +248,7 @@ fn list(dir: &Path, size: usize) -> windows::core::Result<()> {
 }
 
 fn shortcut_file() -> Option<PathBuf> {
-    known(&FOLDERID_Programs).map(|d| d.join("PixelPerch.lnk"))
+    known(&FOLDERID_Programs).map(|d| d.join("LumenPerch.lnk"))
 }
 
 /// In the Start menu. The app has no window to show, so it opens Settings.
@@ -249,7 +269,7 @@ fn shortcut(dir: &Path) -> windows::core::Result<()> {
 pub fn leave_and_uninstall() -> Result<(), String> {
     let exe = std::env::current_exe().map_err(|e| e.to_string())?;
     let dir = exe.parent().ok_or("no folder")?;
-    let copy = std::env::temp_dir().join("PixelPerch-Uninstall.exe");
+    let copy = std::env::temp_dir().join("LumenPerch-Uninstall.exe");
     std::fs::write(&copy, this_as(false)?).map_err(|e| e.to_string())?;
     start_setup(&copy, super::UNINSTALL_FROM, dir)
 }
@@ -263,13 +283,13 @@ pub fn start_setup(exe: &Path, what: &str, dir: &Path) -> Result<(), String> {
 /// Takes everything back; settings and history only if `data`.
 pub fn uninstall(dir: &Path, data: bool) -> Result<(), String> {
     if !dir.join(EXE).is_file() {
-        return Err(tr("PixelPerch isn't in that folder any more").into());
+        return Err(tr("LumenPerch isn't in that folder any more").into());
     }
     quit_running()?;
     // All or nothing: its watchdog, or a scanner, can still hold it.
     if let Err(e) = patiently(|| free(&dir.join(EXE))) {
         let _ = start(dir);
-        return Err(trf("PixelPerch is still in use: {}", &[&e]));
+        return Err(trf("LumenPerch is still in use: {}", &[&e]));
     }
     identity::unregister();
     if let Err(e) = crate::autostart::remove() {
@@ -315,9 +335,9 @@ mod tests {
 
     #[test]
     fn it_gets_a_folder_of_its_own() {
-        assert_eq!(folder_in(Path::new(r"D:\Apps")), Path::new(r"D:\Apps\PixelPerch"));
-        assert_eq!(folder_in(Path::new(r"D:\")), Path::new(r"D:\PixelPerch"));
-        assert_eq!(folder_in(Path::new(r"D:\Apps\pixelperch")), Path::new(r"D:\Apps\pixelperch"));
+        assert_eq!(folder_in(Path::new(r"D:\Apps")), Path::new(r"D:\Apps\LumenPerch"));
+        assert_eq!(folder_in(Path::new(r"D:\")), Path::new(r"D:\LumenPerch"));
+        assert_eq!(folder_in(Path::new(r"D:\Apps\lumenperch")), Path::new(r"D:\Apps\lumenperch"));
         let d = folder("own");
         std::fs::write(d.join(EXE), "x").unwrap();
         assert_eq!(folder_in(&d), d);
@@ -329,16 +349,31 @@ mod tests {
     }
 
     #[test]
+    fn a_portable_copy_becomes_the_app_whatever_its_name() {
+        let d = folder("portable");
+        let exe = d.join("My LumenPerch.exe");
+        let setup = include_bytes!("../../res/app.manifest");
+        std::fs::write(&exe, setup).unwrap();
+        assert_eq!(become_app(&exe), Ok(true));
+        assert_eq!(std::fs::read(&exe).unwrap(), identity::belonging(setup, true).unwrap());
+        assert_eq!(std::fs::read(d.join(OLD)).unwrap(), setup, "the running one is moved aside");
+        assert_eq!(become_app(&exe), Ok(false), "only once");
+        std::fs::write(&exe, "something else").unwrap();
+        assert!(become_app(&exe).is_err());
+        let _ = std::fs::remove_dir_all(&d);
+    }
+
+    #[test]
     fn a_folder_it_cant_be_in_shows_before_anything_is_closed() {
         let d = folder("unfit");
         std::fs::write(d.join("file"), "x").unwrap();
-        assert!(stage(b"one", &d.join("file").join("PixelPerch")).is_err());
+        assert!(stage(b"one", &d.join("file").join("LumenPerch")).is_err());
         let _ = std::fs::remove_dir_all(&d);
     }
 
     #[test]
     fn a_new_version_takes_the_place_and_settings_stay() {
-        let d = folder("put").join("PixelPerch");
+        let d = folder("put").join("LumenPerch");
         put(b"one", &d).unwrap();
         std::fs::create_dir_all(d.join("data")).unwrap();
         std::fs::write(d.join("data").join("config.toml"), "theme").unwrap();

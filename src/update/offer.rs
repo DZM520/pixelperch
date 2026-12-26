@@ -41,6 +41,7 @@ pub struct Offer {
     sha256: String,
 }
 
+// Keep the upstream signing domain: existing release signatures sign "PixelPerch update".
 fn signed_text(r: &Raw) -> String {
     format!("PixelPerch update\n{}\n{}\n{}", r.version, r.size, r.sha256)
 }

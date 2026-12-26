@@ -1,4 +1,4 @@
-//! The few requests PixelPerch makes to the internet, each for something the
+//! The few requests LumenPerch makes to the internet, each for something the
 //! user asked for (lyrics, weather, wallpapers). No cookies and nothing in
 //! Windows' web cache; what is kept, the callers keep in the data folder.
 
@@ -11,7 +11,7 @@ use windows::core::{HSTRING, Result};
 
 use crate::log;
 
-const USER_AGENT: &str = "PixelPerch";
+const USER_AGENT: &str = "LumenPerch";
 /// Larger answers are refused.
 const MAX_BYTES: u32 = 40 * 1024 * 1024;
 
@@ -43,6 +43,7 @@ impl Net {
     /// requests that do not come from its web player.
     fn get_with_referer(&self, url: &str, referer: &str) -> Result<Option<HttpResponseMessage>> {
         let request = HttpRequestMessage::new()?;
+        request.SetRequestUri(&Uri::CreateUri(&HSTRING::from(url))?)?;
         request.Headers()?.SetReferer(&Uri::CreateUri(&HSTRING::from(referer))?)?;
         let resp = self.0.SendRequestAsync(&request)?.join()?;
         Ok(resp.IsSuccessStatusCode()?.then_some(resp))

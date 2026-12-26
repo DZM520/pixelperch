@@ -6,7 +6,7 @@ use windows::Win32::Foundation::{LPARAM, LRESULT, RECT, WPARAM};
 use windows::Win32::System::SystemServices::MK_LBUTTON;
 use windows::Win32::Graphics::Direct2D::ID2D1Bitmap1;
 use windows::Win32::System::SystemInformation::GetTickCount64;
-use windows::Win32::UI::Input::KeyboardAndMouse::{TME_LEAVE, TRACKMOUSEEVENT, TrackMouseEvent};
+use windows::Win32::UI::Input::KeyboardAndMouse::{TME_HOVER, TME_LEAVE};
 use windows::Win32::UI::WindowsAndMessaging::{
     KillTimer, SHELLHOOKINFO, SetTimer, WM_CAPTURECHANGED, WM_CLOSE, WM_LBUTTONDBLCLK, WM_LBUTTONDOWN, WM_LBUTTONUP, WM_MOUSEMOVE, WM_RBUTTONUP, WM_TIMER,
 };
@@ -16,9 +16,9 @@ use super::flyout::{self, Flyout, FlyoutKind, MenuOf, MenuRowKind, RowHit};
 use super::geometry;
 use super::jumplist::{self, JumpAction};
 use super::pins::{self, PinTarget};
-use super::tasks::{self, Group, TaskClick, TaskWindow, click_action};
+use super::tasks::{self, Group, PinKeys, TaskClick, TaskWindow, click_action, matches_pin};
 use super::tray::host::Icon;
-use super::{Host, LANG_MS, TIMER_FADE, TIMER_LANG, TIMER_TRAY_MENU, WM_MOUSELEAVE, badges, icons, lang, point, winwatch};
+use super::{Host, LANG_MS, TIMER_FADE, TIMER_LANG, TIMER_TRAY_MENU, WM_MOUSEHOVER, WM_MOUSELEAVE, badges, icons, lang, point, relaunch, track_leave, winwatch};
 use crate::config::{BarApps, BarHide, Rgba};
 use crate::events::AppEvent;
 use crate::layout::{RectF, RectI};
@@ -105,7 +105,7 @@ fn task_lines(pinned: bool, windows: usize, end_task: bool) -> Vec<TaskLine> {
     v
 }
 
-/// A line of the dock's own right-click menu: PixelPerch's commands (also on
+/// A line of the dock's own right-click menu: LumenPerch's commands (also on
 /// the tray icon's menu, which can be hidden), with the dock's own between.
 #[derive(Clone, Copy, Debug, PartialEq, Eq)]
 enum DockLine {
@@ -195,7 +195,7 @@ fn windows_offers_end_task() -> bool {
 }
 
 /// The programs to end, each once, from the app's windows' (process id,
-/// program path). Never PixelPerch (`own`), and never Explorer: that would
+/// program path). Never LumenPerch (`own`), and never Explorer: that would
 /// take the desktop and taskbar down; its windows are closed instead.
 fn to_end(running: &[(u32, &str)], own: u32) -> Vec<u32> {
     let mut v: Vec<u32> = Vec::new();
@@ -402,7 +402,7 @@ impl Host {
 
     /// Whether each dock shows only its own screen's windows.
     pub(super) fn apart(&self) -> bool {
-        self.cfg.apps == BarApps::Screen && self.bars.len() > 1
+        self.cfg.apps != BarApps::All && self.bars.len() > 1
     }
 
     /// The apps dock `i` shows, in order (a button's number is its index).
@@ -412,7 +412,7 @@ impl Host {
         }
         let id = &self.bars[i].monitor.id;
         // A window not placed yet shows everywhere rather than nowhere.
-        tasks::on_screen(self.tasks.groups(), |w| self.screens.get(&w).is_none_or(|s| s == id))
+        tasks::on_screen(self.tasks.groups(), self.cfg.apps == BarApps::Screen, |w| self.screens.get(&w).is_none_or(|s| s == id))
     }
 
     /// The ids (lower case) an app's notifications can carry.
@@ -460,16 +460,38 @@ impl Host {
     fn icon_sources(&self, g: &Group) -> Vec<String> {
         let own = std::env::current_exe().map(|p| p.to_string_lossy().into_owned()).unwrap_or_default();
         match self.first_window(g) {
+            Some(w) if winwatch::is_this_program(w.hwnd) => {
+                // By its process: started by another spelling of its path, our
+                // own program looked like someone else's. The window's icon is
+                // there for when none of the others can be read (#261).
+                let mut v = icon_order(self.pin_entry(g), Some(pins::entry_for_window(w)), &own, &own, None, None);
+                v.push(icons::window_source(w.hwnd));
+                v
+            }
             Some(w) => {
                 let has_icon = icons::has_icon(&w.exe);
                 let named = w.aumid.as_deref().is_some_and(|id| !tasks::is_web_app(id));
                 let custom = if has_icon && !named { icons::custom_window_icon(w.hwnd, &w.exe) } else { None };
                 let window = (!has_icon).then(|| icons::window_source(w.hwnd));
                 let custom = custom.filter(|_| uses_window_icon(has_icon, named, true)).map(|icon| icons::custom_source(w.hwnd, icon));
-                icon_order(self.pin_entry(g), Some(pins::entry_for_window(w)), &w.exe, &own, window, custom)
+                let mut v = icon_order(self.pin_entry(g), Some(pins::entry_for_window(w)), &w.exe, &own, window, custom);
+                // As on Windows: the icon the window asks for (a browser
+                // profile's, with its picture), unless it's under a pin.
+                if let Some(icon) = self.own_relaunch(g).and_then(relaunch::icon) {
+                    v.insert(0, icon);
+                }
+                v
             }
             None => self.pin_entry(g).into_iter().collect(),
         }
+    }
+
+    /// The window whose own icon, name and command the button takes, as on
+    /// Windows' taskbar: an unpinned app's first window, when it names its
+    /// own app id (they come with one).
+    fn own_relaunch(&self, g: &Group) -> Option<isize> {
+        let w = self.first_window(g).filter(|_| g.pin.is_none())?;
+        w.aumid.as_ref().filter(|a| !a.is_empty()).map(|_| w.hwnd)
     }
 
     /// What opens the app (and what pinning it saves): its pin, else its
@@ -484,6 +506,9 @@ impl Host {
     /// The app's name as Start shows it, else its window's title, else its
     /// program's.
     fn group_name(&self, g: &Group) -> String {
+        if let Some(name) = self.own_relaunch(g).and_then(|h| relaunch::of_window(h)?.1) {
+            return name;
+        }
         let shell = self
             .pin_entry(g)
             .into_iter()
@@ -500,6 +525,9 @@ impl Host {
     /// The application's own display name for the menu's launch row (never a
     /// document or channel window title).
     fn app_menu_name(&self, g: &Group) -> String {
+        if let Some(name) = self.own_relaunch(g).and_then(|h| relaunch::of_window(h)?.1) {
+            return name;
+        }
         let shell = self
             .pin_entry(g)
             .into_iter()
@@ -536,8 +564,21 @@ impl Host {
         }
     }
 
-    /// Opens the app (a new window when it's running).
+    /// Opens the app (a new window when it's running), or opens Settings
+    /// when the button belongs to LumenPerch itself (#223).
     pub(super) fn launch_group(&self, g: &Group) {
+        let (own_exe, own_aumid) = own_identity();
+        let pin_keys = self.pin_entry(g).map(|e| pins::keys_for(&e));
+        if is_own_group(pin_keys.as_ref(), self.first_window(g), own_exe, own_aumid.as_deref()) {
+            self.tx.send(AppEvent::Run(TrayCommand::OpenSettings));
+            return;
+        }
+        // A window that says how it's reopened (a browser: in its profile).
+        if let Some((l, _)) = self.own_relaunch(g).and_then(relaunch::of_window)
+            && relaunch::open(&l)
+        {
+            return;
+        }
         let Some(e) = self.launch_entry(g) else { return };
         if !pins::launch(&e)
             && let Some(w) = self.first_window(g)
@@ -545,6 +586,13 @@ impl Host {
             && w.exe != e
         {
             pins::launch(&w.exe);
+        }
+    }
+
+    /// Middle click on app `g`: closes its windows like the taskbar's Close all.
+    pub(super) fn close_group(&self, g: &Group) {
+        for w in &g.windows {
+            winwatch::close(*w);
         }
     }
 
@@ -660,7 +708,7 @@ impl Host {
     }
 
     /// Right click on the dock itself, at (`x`, `y`) in bar `i` (client px).
-    /// PixelPerch's own commands are here as well as on the tray icon, so the
+    /// LumenPerch's own commands are here as well as on the tray icon, so the
     /// icon can be hidden without losing Settings, Pause, Restart and Quit.
     pub(super) fn dock_menu(&mut self, i: usize, x: i32, y: i32) {
         let hides = self.cfg.hiding() != BarHide::Off;
@@ -951,6 +999,7 @@ impl Host {
     /// Puts `open` up in place of any flyout showing (which fades away).
     pub(super) fn replace_flyout(&mut self, open: OpenFlyout) {
         if let Some(old) = self.flyout.replace(open) {
+            self.tip.hide();
             self.fade(old.flyout);
         }
     }
@@ -961,6 +1010,9 @@ impl Host {
         if let Some(f) = self.flyout.take() {
             let was_tray = f.is_overflow();
             let bar = f.bar;
+            if was_tray {
+                self.tip.hide();
+            }
             self.last_close = Some((f.flyout.kind.clone(), bar, now_ms()));
             self.fade(f.flyout);
             // The "^" points back into the screen.
@@ -1025,18 +1077,26 @@ impl Host {
                 let found = f.hit(x, y);
                 let hit = found.map(|(h, _)| h);
                 if !f.tracking {
-                    let mut t = TRACKMOUSEEVENT { cbSize: size_of::<TRACKMOUSEEVENT>() as u32, dwFlags: TME_LEAVE, hwndTrack: f.flyout.hwnd, dwHoverTime: 0 };
-                    unsafe {
-                        let _ = TrackMouseEvent(&mut t);
-                    }
+                    track_leave(f.flyout.hwnd, TME_LEAVE);
                     f.tracking = true;
                 }
                 if hit != f.hover {
                     f.hover = hit;
                     f.flyout.show_hover(found.map(|(_, r)| r), &self.theme);
+                    if overflow {
+                        self.tip.hide();
+                        if hit.is_some() {
+                            // Hover tracking ends with each hover: armed again per icon.
+                            track_leave(f.flyout.hwnd, TME_HOVER | TME_LEAVE);
+                        }
+                    }
                 }
             }
+            WM_MOUSEHOVER if overflow => self.on_overflow_hover(),
             WM_MOUSELEAVE => {
+                if overflow {
+                    self.tip.hide();
+                }
                 let f = self.flyout.as_mut()?;
                 f.tracking = false;
                 if f.hover.take().is_some() {
@@ -1108,6 +1168,24 @@ impl Host {
     }
 }
 
+fn own_identity() -> &'static (String, Option<String>) {
+    static OWN: std::sync::OnceLock<(String, Option<String>)> = std::sync::OnceLock::new();
+    OWN.get_or_init(|| {
+        let exe = std::env::current_exe().map(|p| p.to_string_lossy().into_owned()).unwrap_or_default();
+        (exe, winwatch::own_aumid())
+    })
+}
+
+/// Whether a dock button's pin or open window belongs to this LumenPerch copy.
+fn is_own_group(pin: Option<&PinKeys>, window: Option<&TaskWindow>, own_exe: &str, own_aumid: Option<&str>) -> bool {
+    let own_win = TaskWindow { hwnd: 0, title: String::new(), aumid: own_aumid.map(str::to_string), exe: own_exe.to_string() };
+    if pin.is_some_and(|p| matches_pin(&own_win, p)) {
+        return true;
+    }
+    let own_pin = PinKeys { aumid: own_aumid.map(str::to_string), exe: (!own_exe.is_empty()).then(|| own_exe.to_string()) };
+    window.is_some_and(|w| matches_pin(w, &own_pin))
+}
+
 #[cfg(test)]
 mod tests {
     #[test]
@@ -1123,15 +1201,15 @@ mod tests {
 
     #[test]
     fn our_own_windows_take_the_icon_from_our_program() {
-        let own = r"E:\app\pixelperch.exe";
-        let pkg = r"shell:AppsFolder\PixelPerch!App".to_string();
+        let own = r"E:\app\lumenperch.exe";
+        let pkg = r"shell:AppsFolder\LumenPerch!App".to_string();
         // Someone else's app: pin, then its app id, then its program.
         assert_eq!(
             icon_order(Some("pin".into()), Some(pkg.clone()), r"C:\x.exe", own, None, None),
             ["pin".to_string(), pkg.clone(), r"C:\x.exe".to_string()]
         );
         // Ours (any letter case): the program first.
-        assert_eq!(icon_order(None, Some(pkg), r"e:\APP\PixelPerch.exe", own, None, None)[0], r"e:\APP\PixelPerch.exe");
+        assert_eq!(icon_order(None, Some(pkg), r"e:\APP\LumenPerch.exe", own, None, None)[0], r"e:\APP\LumenPerch.exe");
     }
 
     #[test]
@@ -1146,7 +1224,7 @@ mod tests {
     #[test]
     fn a_custom_window_icon_comes_after_the_pin_and_before_the_program() {
         // As Windows' taskbar: a pinned app keeps its pin's icon (#63).
-        let own = r"E:\app\pixelperch.exe";
+        let own = r"E:\app\lumenperch.exe";
         let v = icon_order(Some("pin".into()), Some("entry".into()), r"C:\files.exe", own, None, Some("window:7:9".into()));
         assert_eq!(v, ["pin", "window:7:9", "entry", r"C:\files.exe"]);
         let v = icon_order(None, Some("entry".into()), r"C:\files.exe", own, None, Some("window:7:9".into()));
@@ -1156,7 +1234,7 @@ mod tests {
     #[test]
     fn an_app_whose_program_has_no_icon_shows_its_windows_own() {
         // Avalonia apps set their icon on the window only (#49).
-        let own = r"E:\app\pixelperch.exe";
+        let own = r"E:\app\lumenperch.exe";
         let v = icon_order(Some("pin".into()), Some("entry".into()), r"C:\game.exe", own, Some("window:7".into()), None);
         assert_eq!(v, ["window:7", "pin", "entry", r"C:\game.exe"]);
     }
@@ -1187,7 +1265,7 @@ mod tests {
     }
 
     #[test]
-    fn the_dock_menu_keeps_pixelperchs_commands_for_a_hidden_tray_icon() {
+    fn the_dock_menu_keeps_lumenperchs_commands_for_a_hidden_tray_icon() {
         // No update ready, notch showing, auto-hide on, our bar replacing Windows'.
         assert_eq!(
             dock_lines(false, true, true, false),
@@ -1214,8 +1292,26 @@ mod tests {
     }
 
     #[test]
-    fn end_task_never_ends_pixelperch_or_explorer_and_ends_each_program_once() {
-        let running = [(10, "C:\\A\\app.exe"), (10, "C:\\A\\app.exe"), (11, "C:\\A\\app.exe"), (7, "C:\\Windows\\Explorer.EXE"), (5, "E:\\pp\\pixelperch.exe")];
+    fn end_task_never_ends_lumenperch_or_explorer_and_ends_each_program_once() {
+        let running = [(10, "C:\\A\\app.exe"), (10, "C:\\A\\app.exe"), (11, "C:\\A\\app.exe"), (7, "C:\\Windows\\Explorer.EXE"), (5, "E:\\pp\\lumenperch.exe")];
         assert_eq!(to_end(&running, 5), [10, 11]);
+    }
+
+    #[test]
+    fn lumenperchs_own_pin_or_window_is_recognised() {
+        let own_exe = r"C:\Users\me\AppData\Local\Programs\LumenPerch\lumenperch.exe";
+        let store_id = "Rover1218.PixelPerch_abc!PixelPerch";
+        let exe_pin = PinKeys { aumid: None, exe: Some(own_exe.to_ascii_uppercase()) };
+        let store_pin = PinKeys { aumid: Some(store_id.into()), exe: None };
+        let other_pin = PinKeys { aumid: None, exe: Some(r"C:\Windows\notepad.exe".into()) };
+
+        assert!(is_own_group(Some(&exe_pin), None, own_exe, None));
+        assert!(is_own_group(Some(&store_pin), None, own_exe, Some(store_id)));
+        assert!(!is_own_group(Some(&other_pin), None, own_exe, Some(store_id)));
+
+        let own_win = TaskWindow { hwnd: 1, title: "LumenPerch Settings".into(), aumid: None, exe: own_exe.into() };
+        let other_win = TaskWindow { hwnd: 2, title: "Notepad".into(), aumid: None, exe: r"C:\Windows\notepad.exe".into() };
+        assert!(is_own_group(None, Some(&own_win), own_exe, None));
+        assert!(!is_own_group(None, Some(&other_win), own_exe, None));
     }
 }
