@@ -21,14 +21,14 @@ use windows::Win32::System::LibraryLoader::GetModuleHandleW;
 use windows::Win32::System::WinRT::Composition::ICompositorDesktopInterop;
 use windows::Win32::UI::Controls::MARGINS;
 use windows::Win32::UI::HiDpi::GetDpiForWindow;
-use windows::Win32::UI::Input::KeyboardAndMouse::{ReleaseCapture, SetCapture, TME_LEAVE, TRACKMOUSEEVENT, TrackMouseEvent};
+use windows::Win32::UI::Input::KeyboardAndMouse::{ReleaseCapture, SetCapture, TME_LEAVE, TRACKMOUSEEVENT, TrackMouseEvent, VK_ESCAPE};
 use windows::Win32::UI::Shell::ShellExecuteW;
 use windows::Win32::UI::WindowsAndMessaging::{
     CS_HREDRAW, CS_VREDRAW, KillTimer, SetTimer, WM_TIMER, HWND_NOTOPMOST, HWND_TOPMOST, SWP_NOMOVE, SWP_NOSIZE, CW_USEDEFAULT, CreateWindowExW, DefWindowProcW, DestroyWindow, GWLP_USERDATA, GetClientRect,
     GetSystemMetrics, GetWindowLongPtrW, HICON, IDC_ARROW, IMAGE_ICON, IsIconic, LR_DEFAULTCOLOR, LoadCursorW, LoadIconW, LoadImageW, MINMAXINFO,
     SM_CXSMICON, SM_CYSMICON, RegisterClassExW, SW_RESTORE, SW_SHOWNORMAL,
     SWP_NOACTIVATE, SWP_NOZORDER, SetForegroundWindow, SetWindowLongPtrW, SetWindowPos, SetWindowTextW, ShowWindow, WM_ACTIVATE, WM_CAPTURECHANGED,
-    WM_CLOSE, WM_DPICHANGED, WM_GETMINMAXINFO, WM_LBUTTONDOWN, WM_LBUTTONUP, WM_MOUSEMOVE, WM_MOUSEWHEEL, WM_NCDESTROY,
+    WM_CLOSE, WM_DPICHANGED, WM_GETMINMAXINFO, WM_KEYDOWN, WM_LBUTTONDOWN, WM_LBUTTONUP, WM_MOUSEMOVE, WM_MOUSEWHEEL, WM_NCDESTROY,
     WM_SIZE, WNDCLASSEXW, WS_EX_NOREDIRECTIONBITMAP, WS_OVERLAPPEDWINDOW,
 };
 use windows::core::{BOOL, HSTRING, Interface, PCWSTR, Result, w};
@@ -36,6 +36,7 @@ use windows::core::{BOOL, HSTRING, Interface, PCWSTR, Result, w};
 use super::apps::{self, AppsHit};
 use super::calendars::{self, CalHit, PROVIDERS};
 use super::edit::{SaveError, toml_array, toml_string};
+use super::support_qr::{self, Modal as SupportModal};
 use crate::calendar::feeds::{self, Check};
 use super::model::{Control, Page, Row, cards, chosen_language, languages, needs, pages, slider_toml, slider_value, toggle_panel};
 use super::widgets::{self, INSET, Look, Pointer, R_CARD, R_CONTROL, WHITE, faint, lit};
@@ -116,6 +117,10 @@ enum Hit {
     ForgetBackup,
     Project,
     Support,
+    /// The WeChat support card: its inside (nothing), its outside and its × (close).
+    SupportCard,
+    SupportOutside,
+    SupportClose,
     Releases,
     CheckUpdate,
     InstallUpdate,
@@ -212,6 +217,8 @@ struct View {
     size: (f32, f32),
     /// The switch flipped last: its table, key, the side it went to, and when.
     flip: Option<(&'static str, &'static str, bool, Instant)>,
+    /// Whether the WeChat support QR card is showing over the settings.
+    support: bool,
 }
 
 /// Opens the Settings window, or brings it forward if it is already open.
@@ -387,7 +394,7 @@ impl Win {
             content,
             surface,
             text: TextCache::default(),
-view: View { pages: pages(), page: 0, cfg: read_config(), scroll: 0.0, scroll_to: 0.0, glide: None, drag: None, provider: 0, apps_said: None, unsaved: None, ptr: Pointer::default(), size: (0.0, 0.0), flip: None },
+view: View { pages: pages(), page: 0, cfg: read_config(), scroll: 0.0, scroll_to: 0.0, glide: None, drag: None, provider: 0, apps_said: None, unsaved: None, ptr: Pointer::default(), size: (0.0, 0.0), flip: None, support: false },
             hits: Vec::new(),
             finger: None,
             tracking: false,
@@ -469,6 +476,10 @@ view: View { pages: pages(), page: 0, cfg: read_config(), scroll: 0.0, scroll_to
                 self.redraw();
                 return None;
             }
+            WM_KEYDOWN if self.view.support && wparam.0 as u16 == VK_ESCAPE.0 => {
+                self.view.support = false;
+                self.redraw();
+            }
             WM_LBUTTONDOWN => {
                 let at = self.dip(lparam);
                 // A finger lost on the way never lifted: start afresh.
@@ -531,6 +542,9 @@ view: View { pages: pages(), page: 0, cfg: read_config(), scroll: 0.0, scroll_to
             }
             WM_MOUSELEAVE => self.on_leave(),
             WM_MOUSEWHEEL => {
+                if self.view.support {
+                    return Some(LRESULT(0));
+                }
                 let delta = ((wparam.0 >> 16) & 0xFFFF) as i16 as f32;
                 let now = Instant::now();
                 // A fast wheel keeps sending notches ahead of the timer, so bring the
@@ -768,7 +782,9 @@ view: View { pages: pages(), page: 0, cfg: read_config(), scroll: 0.0, scroll_to
             }
             Hit::ForgetBackup => backup::forget(),
             Hit::Project => shell_open(crate::update::PAGE),
-            Hit::Support => shell_open(crate::update::SPONSOR),
+            Hit::Support => self.view.support = true,
+            Hit::SupportCard => {}
+            Hit::SupportOutside | Hit::SupportClose => self.view.support = false,
             Hit::Releases => shell_open(crate::update::RELEASES),
             Hit::CheckUpdate => crate::update::check_now(),
             Hit::InstallUpdate => crate::update::ask_install(),
@@ -902,6 +918,15 @@ impl View {
         }
         self.draw_sidebar(p, h, hits);
         self.draw_page(p, RectF { x: SIDEBAR_W, y: 0.0, w: w - SIDEBAR_W, h }, hits);
+        if self.support {
+            let modal = SupportModal::at(self.size);
+            support_qr::draw(p, &self.ptr, &modal, self.size);
+            // Later hits win: the card swallows clicks, the × and the dimmed
+            // window around it close the card.
+            hits.push((RectF { x: 0.0, y: 0.0, w, h }, Hit::SupportOutside));
+            hits.push((modal.card, Hit::SupportCard));
+            hits.push((modal.close, Hit::SupportClose));
+        }
     }
 
     fn draw_sidebar(&self, p: &mut Painter, h: f32, hits: &mut Vec<(RectF, Hit)>) {
@@ -1545,7 +1570,7 @@ mod tests {
     fn view(title: &str, ptr: Pointer) -> View {
         let pages = pages();
         let page = pages.iter().position(|p| p.title == title).expect("page");
-let mut v = View { pages, page, cfg: Config::default(), scroll: 0.0, scroll_to: 0.0, glide: None, drag: None, provider: 0, apps_said: None, unsaved: None, ptr, size: (W, H), flip: None };
+let mut v = View { pages, page, cfg: Config::default(), scroll: 0.0, scroll_to: 0.0, glide: None, drag: None, provider: 0, apps_said: None, unsaved: None, ptr, size: (W, H), flip: None, support: false };
         v.clamp_scroll();
         v
     }
@@ -1563,6 +1588,24 @@ let mut v = View { pages, page, cfg: Config::default(), scroll: 0.0, scroll_to: 
         assert!(r.y >= NAV_TOP + n as f32 * NAV_STEP, "under the last page");
         assert!(r.y + r.h <= H, "inside the window");
         assert_eq!(support_spot(NAV_TOP + n as f32 * NAV_STEP, n), None, "no room, no link");
+    }
+
+    #[test]
+    fn wechat_support_card_fits_and_sits_above_the_page() {
+        let mut v = view("Data & about", Pointer::default());
+        v.support = true;
+        let hits = drawn("settings-support-qr", &v);
+        let modal = SupportModal::at((W, H));
+        assert!(modal.card.x >= 0.0 && modal.card.x + modal.card.w <= W, "{:?}", modal.card);
+        assert!(modal.card.y >= 0.0 && modal.card.y + modal.card.h <= H, "{:?}", modal.card);
+        assert!(modal.poster.w >= 320.0, "large enough to scan: {:?}", modal.poster);
+        assert!((modal.poster.w / modal.poster.h - 1377.0 / 1876.0).abs() < 0.01);
+        assert!(modal.close.x >= modal.card.x && modal.close.x + modal.close.w <= modal.card.x + modal.card.w);
+        assert!(hits.iter().any(|(_, h)| matches!(h, Hit::SupportCard)));
+        assert!(hits.iter().any(|(_, h)| matches!(h, Hit::SupportClose)));
+        assert!(matches!(hits.last().map(|(_, h)| h), Some(Hit::SupportClose)), "the × is hit first");
+        let small = SupportModal::at((MIN_W, MIN_H - 32.0));
+        assert!(small.card.y >= 0.0 && small.card.y + small.card.h <= MIN_H - 32.0, "{:?}", small.card);
     }
 
     #[test]

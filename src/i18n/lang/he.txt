@@ -780,3 +780,5 @@ Island position	מיקום האי
 Reset position	איפוס המיקום
 Updates are off for this custom build	העדכונים כבויים בגרסה מותאמת זו
 Minutes	Minutes
+Click outside or press Esc to close	לחצו מחוץ לחלון או הקישו Esc לסגירה
+Scan with WeChat to support LumenPerch	סרקו ב-WeChat כדי לתמוך ב-LumenPerch

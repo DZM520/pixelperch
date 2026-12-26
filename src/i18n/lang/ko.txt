@@ -779,3 +779,5 @@ Open download page	다운로드 페이지 열기
 {} is available	{} 사용 가능
 {}: open the download page to get it	{}: 다운로드 페이지에서 받으세요
 Minutes	분
+Click outside or press Esc to close	바깥을 클릭하거나 Esc를 눌러 닫기
+Scan with WeChat to support LumenPerch	WeChat으로 스캔하여 LumenPerch 후원하기

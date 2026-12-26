@@ -779,3 +779,5 @@ Open download page	打开下载页
 {} is available	{} 可用
 {}: open the download page to get it	{}：打开下载页获取更新
 Minutes	分钟
+Click outside or press Esc to close	点击空白处或按 Esc 关闭
+Scan with WeChat to support LumenPerch	使用微信扫码支持 LumenPerch

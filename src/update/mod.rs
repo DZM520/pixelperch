@@ -23,8 +23,6 @@ use offer::{Found, Offer};
 pub const PAGE: &str = "https://github.com/huuohuo/lumenperch";
 /// Latest release page for this custom build (updates are installed by hand).
 pub const RELEASES: &str = "https://github.com/huuohuo/lumenperch/releases/latest";
-/// Where people can support LumenPerch with a coffee or a monthly amount.
-pub const SPONSOR: &str = "https://github.com/sponsors/huuohuo";
 /// Where the newest release keeps its files. Set while building to try
 /// updates without GitHub.
 const FEED: &str = match option_env!("LUMENPERCH_FEED") {

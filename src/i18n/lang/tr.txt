@@ -779,3 +779,5 @@ Open download page	Open download page
 {} is available	{} is available
 {}: open the download page to get it	{}: open the download page to get it
 Minutes	Minutes
+Click outside or press Esc to close	Kapatmak için dışarı tıklayın veya Esc'e basın
+Scan with WeChat to support LumenPerch	LumenPerch'ü desteklemek için WeChat ile tarayın

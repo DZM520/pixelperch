@@ -779,3 +779,5 @@ Open download page	ダウンロードページを開く
 {} is available	{} が利用可能です
 {}: open the download page to get it	{}：ダウンロードページを開いて入手
 Minutes	分
+Click outside or press Esc to close	外側をクリックするか Esc で閉じる
+Scan with WeChat to support LumenPerch	WeChatでスキャンしてLumenPerchを支援

@@ -76,6 +76,7 @@ Clear unpinned?
 Clear?
 Click
 Click one to show or hide it in the AI tab
+Click outside or press Esc to close
 Click to add
 Clicking an item also pastes it where you were typing
 Clipboard
@@ -488,6 +489,7 @@ Saved just now
 Saved {} ago
 Saved. Anyone who has the file can read the notes in it.
 Say Yes when Windows asks
+Scan with WeChat to support LumenPerch
 Screen
 Screen time
 Screen {}
