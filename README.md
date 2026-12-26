@@ -3,9 +3,9 @@
   <h1>PixelPerch · Windows 11 灵动岛</h1>
   <p>顶部灵动岛 + 玻璃 Dock，单文件 Rust 应用；本仓库是 1.3.0 自定义增强版。</p>
   <p>
-    <a href="https://github.com/DZM520/pixelperch/releases/latest"><img alt="下载安装" src="https://img.shields.io/badge/下载安装-GitHub%20Release-e8384f?style=flat-square"></a>
+    <a href="https://github.com/huuohuo/pixelperch/releases/latest"><img alt="下载安装" src="https://img.shields.io/badge/下载安装-GitHub%20Release-e8384f?style=flat-square"></a>
     <a href="https://github.com/Rover1218/PixelPerch"><img alt="上游项目" src="https://img.shields.io/badge/上游-Rover1218%2FPixelPerch-e99043?style=flat-square"></a>
-    <a href="https://github.com/DZM520/pixelperch/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/DZM520/pixelperch?style=flat-square&label=最新版本"></a>
+    <a href="https://github.com/huuohuo/pixelperch/releases/latest"><img alt="最新版本" src="https://img.shields.io/github/v/release/huuohuo/pixelperch?style=flat-square&label=最新版本"></a>
     <img alt="Windows" src="https://img.shields.io/badge/Windows-11%20x64-0078d4?style=flat-square">
     <img alt="Rust" src="https://img.shields.io/badge/Rust-2024%20edition-dea584?style=flat-square">
   </p>
@@ -15,38 +15,33 @@
 
 ## 这是什么
 
-**PixelPerch** 是跑在 Windows 11 顶部的灵动岛与玻璃 Dock：收起时是一枚显示日期和时间的小胶囊，鼠标移上去即可展开音乐、搜索、剪贴板、日历、待办、文件架、天气、快捷设置等面板；开启 Dock 后还可以替代系统任务栏。整个应用是一个约 3 MB 的单文件 Rust 程序，配置和记录全部保存在本机 `data\` 目录。
+**PixelPerch** 是跑在 Windows 11 顶部的灵动岛与玻璃 Dock：收起时显示日期与时间，展开后可放音乐、搜索、剪贴板、日历、待办、文件架、天气和快捷控制；开启 Dock 后可替代任务栏。单文件 Rust 程序，配置与记录保存在同目录 `data\`。
 
-本仓库是上游 [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) `v1.3.0` 的**非官方自定义增强版**：保留官方 1.3.0 全部功能与修复，并加入多源歌词（含 QQ 音乐）、可拖动灵动岛与复原入口、中文三段日期布局、中文地名天气兜底、全应用流畅度修复和自定义应用图标。自动更新已关闭，避免官方更新器覆盖后不识别自定义偏移配置。
+本仓库是上游 [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) `v1.3.0` 的非官方增强版：加入多源歌词（含 QQ 音乐）、灵动岛拖动与复原、中文三段日期、中文地名天气兜底、流畅度优化和自定义图标；已关闭官方自动更新，避免覆盖自定义配置。
 
 ## 界面预览
 
 ![PixelPerch 界面演示](docs/pictures/film.webp)
 
-*上图为官方 1.3.0 功能演示；本仓库的自定义改动见下方「自定义增强」与「版本记录」。*
+*官方 1.3.0 功能演示；本仓库改动见下方「其他能力」与「版本记录」。*
 
 ## 下载安装
 
 | 端 | 安装包 | 适用 | 说明 |
 | --- | --- | --- | --- |
-| Windows | [pixelperch.exe](https://github.com/DZM520/pixelperch/releases/latest/download/pixelperch.exe) | Windows 11 x64 | 免安装单文件，放到固定目录双击运行；配置存同目录 `data\`，覆盖 exe 即可升级 |
+| Windows | [pixelperch.exe](https://github.com/huuohuo/pixelperch/releases/latest/download/pixelperch.exe) | Windows 11 x64 | 免安装单文件，放到固定目录双击运行；配置存同目录 `data\`，覆盖 exe 即可升级 |
 
-- **下载页 / 全部版本**：<https://github.com/DZM520/pixelperch/releases>
-- **当前版本**：以 <https://github.com/DZM520/pixelperch/releases/latest> 为准；从 `build-20` 起已内置自定义图标。
-- **源码**：完整 Rust 源码已在本仓库（`src\`、`res\`、`Cargo.toml`），构建与发布脚本见 `.github\workflows\build.yml`。
-- 安装包未签名：Windows 若提示「已保护你的电脑」，点「更多信息」→「仍要运行」。开启 Smart App Control 的系统可能直接拦截未签名程序，可在系统设置中关闭后再安装，或自行从源码构建。
-- 本自定义版已关闭官方自动更新：避免官方更新器覆盖 `pixelperch.exe` 后不识别 `offset_x` / `offset_y`，导致位置与配置看起来丢失。
-- 包内为纯净副本，不含历史配置与个人数据。
+- **全部版本**：<https://github.com/huuohuo/pixelperch/releases>
+- **源码**：完整 Rust 源码在本仓库（`src\`、`res\`、`Cargo.toml`），构建发布见 `.github\workflows\build.yml`。
+- 安装包未签名：Windows 若提示「已保护你的电脑」，点「更多信息」→「仍要运行」；不放心可从源码构建。
+- 覆盖升级前先退出旧版，替换 `pixelperch.exe` 即可，`data\` 与配置不变；本版已关闭官方自动更新。
 
 ## 快速开始
 
-1. 下载 `pixelperch.exe`，放到一个固定目录（例如 `E:\AppStoreDownload\PixelPerch\`），双击运行。以后移动程序时，把同目录的 `data\` 一起带走。
-2. 鼠标移到屏幕顶部胶囊即展开；右键托盘里的 PixelPerch 图标打开「设置」。所有面板都可以在设置里单独开关。
-3. 首次启动会在程序目录生成 `data\config.toml`；拖动灵动岛后，`offset_x` / `offset_y` 会自动保存，重启后仍在原位置。
-4. 如果位置拖乱了：点展开页的「复原图标」，或到「设置 → 常规 → 还原初始位置」。
-5. 需要通知栏消息时，在「设置 → 通知」允许 Windows 通知权限；不允许也不影响其他功能。
-
-> 覆盖升级前先退出旧版，替换 `pixelperch.exe` 即可，`data\` 目录和配置保持不变。
+1. 下载 `pixelperch.exe` 放到固定目录（如 `E:\AppStoreDownload\PixelPerch\`）并运行；移动程序时把同目录 `data\` 一起带走。
+2. 鼠标移到顶部胶囊展开；右键托盘图标进入「设置」，各面板可单独开关。
+3. 拖动灵动岛后 `offset_x` / `offset_y` 自动保存；位置拖乱时点展开页「复原图标」，或到「设置 → 常规 → 还原初始位置」。
+4. 需要通知栏消息时，在「设置 → 通知」允许 Windows 通知权限。
 
 ## 功能与页面
 
@@ -70,22 +65,9 @@
 
 - **多源歌词**：LRCLIB、网易云音乐、酷狗音乐并行查询，并接入 QQ 音乐歌词源；精确匹配、仅歌名 + 时长差、去括号后缀兜底。
 - **拖动与复原**：收起态 / 展开态均可拖动，位置写回 `config.toml`；展开页复原图标、设置页「还原初始位置」。
-- **中文日期布局**：收起态按「12月21日　周一　时间」三段排布，四段间距均分。
-- **天气兜底**：中文区县 / 地名搜索失败时逐级回退，避免「找不到该地点」。
+- **中文日期与天气**：收起态按「12月21日　周一　时间」三段排布，四段间距均分；中文区县 / 地名搜索失败时逐级回退。
 - **流畅度**：1ms 定时器精度、切换 tab 不重置定时器、DirectWrite 文本布局缓存、设置页滚轮缓动、歌词按需重绘、进程描述缓存、列表平滑滚动与悬停高亮。
 - **官方 1.3.0 合并**：透明度滑条、Windows 主题色、收起态完全隐藏、平滑滚动 + 细滚动条 + 可拖动 thumb、磁盘卡片、Dock 跳转列表、更多文件预览、多屏托盘图标、固定浏览器配置文件，以及官方 1.3.0 的 Dock / 灵动岛 / 设置修复。
-
-## 自定义增强
-
-| 项 | 官方 1.3.0 | 本仓库增强版 |
-| --- | --- | --- |
-| 歌词 | 在线歌词源 | 增加 QQ 音乐歌词源；精确匹配、歌名 + 时长与去括号后缀兜底 |
-| 位置 | 固定在顶部居中 | 可拖动并保存 `offset_x` / `offset_y`；展开页复原图标 + 设置页「还原初始位置」 |
-| 中文收起态 | 日期时间顺序固定 | `12月21日　周一　时间` 三段布局，间距均分 |
-| 天气 | 地名查询 | 中文区县 / 地名查询兜底 |
-| 流畅度 | 标准渲染 | 定时器、DirectWrite 缓存、滚轮缓动、按需重绘、平滑滚动与悬停高亮 |
-| 自动更新 | 官方更新器 | 关闭更新器，避免覆盖自定义版 exe 与偏移配置 |
-| 应用图标 | 官方图标 | 内置自定义图标（`res/pixelperch.ico`） |
 
 ## 快捷键
 
@@ -102,7 +84,7 @@
 
 - 配置：`data\config.toml`（含 `offset_x` / `offset_y` 等外观与位置设置）。
 - 其他数据：`data\clipboard\`（剪贴板历史）、`data\wallpapers\`（壁纸缓存）、`data\screentime.json`（屏幕使用时间）、`data\ddc-skip.txt`（显示器 DDC 跳过记录）。
-- 备份：退出程序后整体复制 `data\` 目录即可；换机或覆盖升级时放回 exe 同级目录。
+- 备份：退出程序后复制整个 `data\` 目录；换机或覆盖升级时放回 exe 同级目录。
 - 网络：歌词（LRCLIB / 网易云音乐 / 酷狗音乐 / QQ 音乐）、天气（Open-Meteo 地理编码与预报）、日历订阅（Google / Outlook / Todoist 的 iCal 链接）、壁纸（必应 / Wallhaven 等）按功能访问；无账号体系，不收集使用数据。
 - 自动更新已关闭；需要升级时从 Releases 下载新版 `pixelperch.exe` 覆盖即可。
 
@@ -123,9 +105,7 @@ target\release\pixelperch.exe
 
 - 构建后需要把 `pixelperch.exe` 内嵌清单里的 `packageName="PixelPerch.SetupApp"` 等长替换为 `packageName="PixelPerch.Personal"`（用于通知权限包身份）；`.github\workflows\build.yml` 会自动完成这一步。
 - `res/pixelperch.ico` 是构建时嵌入的唯一图标源；`res/app.rc` 通过资源 ID 1 引用，`build.rs` 负责打包资源。
-- `.gitattributes` 已将 `*.rs` 标记为 `linguist-language=Rust`，避免与 RenderScript 共用扩展名时被误判。
-- 推送到 `main` 会触发 GitHub Actions：构建 → 替换包身份 → 运行测试 → 发布 `build-N` Release；测试日志随 Release 一并上传为 `test.log`。
-- 源码不含构建产物、日志与个人配置。
+- 推送到 `main` 会触发 GitHub Actions：构建 → 替换包身份 → 运行测试 → 发布 `build-N` Release；测试日志随 Release 一并上传为 `test.log`。仅改文档不会触发构建。
 
 ## 目录结构
 
@@ -144,23 +124,14 @@ pixelperch\
 
 | 版本 | 主要变化 |
 | --- | --- |
+| build-21+ | 源码迁入本仓库，Actions 从 `main` 直接构建（当前 build-27） |
 | build-20 | 内置自定义图标（`res/pixelperch.ico`） |
-| build-19 | 合并官方 1.3.0 + 卡顿修复 |
-| build-18 | 中文收起态三段布局：日期 / 周几 / 时间 |
-| build-17 | 日期移至左侧、时间移至右侧，间距均分 |
-| build-16 | 中文日期格式改为「12月21日」 |
-| build-15 | 关闭官方自动更新器，保护自定义配置 |
-| build-13 | 全应用卡顿修复 |
-| build-11 | QQ 音乐歌词源 + 天气地点兜底 |
-| build-10 | 收起态拖动不再带动下层窗口 |
-| build-9 | 展开页增加复原图标 |
-| build-8 | 灵动岛支持自定义拖动并保存偏移 |
+| build-15~19 | 关闭官方更新器、中文日期三段布局、合并官方 1.3.0 与卡顿修复 |
+| build-8~13 | 灵动岛拖动与复原、收起态拖动隔离、QQ 音乐歌词、天气兜底、全应用卡顿修复 |
 
 ## 安全与声明
 
 - 本项目为非官方自定义增强版，基于 [Rover1218/PixelPerch](https://github.com/Rover1218/PixelPerch) `v1.3.0`，遵循 MIT 许可；上游版权归原作者所有。
 - 应用无账号体系、无遥测；所有设置与历史数据保存在本机 `data\` 目录。
 - 歌词、天气、日历、壁纸等在线内容由第三方接口提供，需要联网；接口不可用时对应功能会回退或显示空状态。
-- 自定义版关闭了官方自动更新；请只从本仓库 Releases 下载，不要混用官方安装包覆盖。
-- 安装包未签名，Windows SmartScreen 提示属正常现象；如不放心可自行从源码构建。
-- 本项目仅供学习与个人使用。
+- 安装包未签名，Windows SmartScreen 提示属正常现象；请只从本仓库 Releases 下载，不要混用官方安装包覆盖。本项目仅供学习与个人使用。
