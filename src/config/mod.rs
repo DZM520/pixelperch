@@ -396,7 +396,7 @@ impl Default for PopupsCfg {
     }
 }
 
-#[derive(Clone, Debug, PartialEq, Deserialize, Default)]
+#[derive(Clone, Debug, PartialEq, Deserialize)]
 #[serde(default, deny_unknown_fields)]
 pub struct MusicCfg {
     /// Synced lyrics from LRCLIB. The only network feature; off by default.
@@ -413,6 +413,12 @@ pub struct MusicCfg {
     pub icons_only: bool,
     /// The time between the cover and the bars on the closed island (#57).
     pub clock: bool,
+}
+
+impl Default for MusicCfg {
+    fn default() -> Self {
+        Self { lyrics: false, closed_lyrics: true, tint: false, player: String::new(), icons_only: false, clock: false }
+    }
 }
 
 /// The AI tab (#27): which of the well-known assistants it shows, and the
@@ -1189,31 +1195,22 @@ mod tests {
     #[test]
     fn the_clock_beside_the_music_is_off_until_chosen() {
         assert!(!MusicCfg::default().clock);
-        assert!(parse("[music]
-clock = true
-").unwrap().music.clock);
+        assert!(parse("[music]\nclock = true\n").unwrap().music.clock);
     }
 
     #[test]
     fn the_music_colour_on_the_island_is_off_until_chosen() {
         assert!(!MusicCfg::default().tint);
-        assert!(parse("[music]
-tint = true
-").unwrap().music.tint);
+        assert!(parse("[music]\ntint = true\n").unwrap().music.tint);
     }
 
     #[test]
     fn the_docks_speed_and_show_desktop_are_read() {
         let d = TaskbarCfg::default();
         assert_eq!((d.speed, d.desktop), (BarSpeed::Normal, false));
-        let c = parse("[taskbar]
-speed = \"calm\"
-desktop = true
-").unwrap();
+        let c = parse("[taskbar]\nspeed = \"calm\"\ndesktop = true\n").unwrap();
         assert_eq!((c.taskbar.speed, c.taskbar.desktop), (BarSpeed::Calm, true));
-        assert_eq!(parse("[taskbar]
-speed = \"quick\"
-").unwrap().taskbar.speed, BarSpeed::Quick);
+        assert_eq!(parse("[taskbar]\nspeed = \"quick\"\n").unwrap().taskbar.speed, BarSpeed::Quick);
         assert!(BarSpeed::Calm.pace() > BarSpeed::Normal.pace() && BarSpeed::Normal.pace() > BarSpeed::Quick.pace());
         assert_eq!(BarSpeed::Normal.pace(), 1.0);
     }
@@ -1348,7 +1345,7 @@ speed = \"quick\"
     #[test]
     fn the_island_opens_on_hover_without_a_key_by_default() {
         let island = parse("").unwrap().island;
-        assert_eq!(island.open_on, OpenOn::Hover);
+        assert_eq!(island.open_on, OnOpen::Hover);
         assert!(island.key.is("off"));
         assert_eq!(parse("[island]\nopen_on = \"hover\"\nkey = \"off\"").unwrap().island, island);
     }
@@ -1373,8 +1370,7 @@ speed = \"quick\"
         assert_eq!(i.hover_delay_ms, 250);
         assert_eq!(i.dodge, Dodge::Slim);
         assert_eq!((i.slim_w, i.slim_h), (120.0, 6.0));
-        assert_eq!(parse("[island]
-dodge = \"off\"").unwrap().island.dodge, Dodge::Off);
+        assert_eq!(parse("[island]\ndodge = \"off\"").unwrap().island.dodge, Dodge::Off);
     }
 
     #[test]
@@ -1399,8 +1395,9 @@ dodge = \"off\"").unwrap().island.dodge, Dodge::Off);
     }
 
     #[test]
-    fn closed_lyrics_defaults_off_and_parses() {
-        assert!(!parse("").unwrap().music.closed_lyrics);
+    fn closed_lyrics_defaults_on_and_parses() {
+        assert!(parse("").unwrap().music.closed_lyrics);
         assert!(parse("[music]\nclosed_lyrics = true\n").unwrap().music.closed_lyrics);
+        assert!(!parse("[music]\nclosed_lyrics = false\n").unwrap().music.closed_lyrics);
     }
 }
