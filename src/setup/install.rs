@@ -9,14 +9,13 @@ use std::time::{Duration, Instant};
 
 use windows::Win32::Foundation::{CloseHandle, HWND, LPARAM, PROPERTYKEY, WAIT_OBJECT_0, WPARAM};
 use windows::Win32::System::Com::StructuredStorage::PROPVARIANT;
-use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, CoCreateInstance, CoTaskMemAlloc, CoTaskMemFree, IPersistFile};
+use windows::Win32::System::Com::{CLSCTX_INPROC_SERVER, CoCreateInstance, CoTaskMemFree, IPersistFile};
 use windows::Win32::System::Registry::{HKEY_CURRENT_USER, REG_DWORD, REG_SZ, RRF_RT_REG_SZ, RegDeleteTreeW, RegGetValueW, RegSetKeyValueW};
 use windows::Win32::System::Threading::{OpenProcess, PROCESS_SYNCHRONIZE, PROCESS_TERMINATE, TerminateProcess, WaitForSingleObject};
-use windows::Win32::System::Variant::VT_LPWSTR;
 use windows::Win32::UI::Shell::PropertiesSystem::IPropertyStore;
 use windows::Win32::UI::Shell::{FOLDERID_LocalAppData, FOLDERID_Programs, IShellLinkW, IsUserAnAdmin, KF_FLAG_DEFAULT, SHGetKnownFolderPath, ShellLink};
 use windows::Win32::UI::WindowsAndMessaging::{FindWindowW, GetWindowThreadProcessId, PostMessageW};
-use windows::core::{GUID, HSTRING, Interface, PCWSTR, PWSTR, w};
+use windows::core::{GUID, HSTRING, Interface, PCWSTR, w};
 
 use super::identity::{self, Outcome};
 use crate::events::WM_APP_QUIT;
@@ -279,18 +278,8 @@ fn shortcut(dir: &Path) -> windows::core::Result<()> {
         // Windows groups the settings window under its package AppUserModelID;
         // matching it here is what gives the taskbar button our icon and name.
         let store: IPropertyStore = link.cast()?;
-        let wide: Vec<u16> = APP_USER_MODEL_ID.encode_utf16().chain(std::iter::once(0)).collect();
-        let mem = CoTaskMemAlloc(wide.len() * size_of::<u16>());
-        if mem.is_null() {
-            return Err(windows::core::Error::from(windows::Win32::Foundation::E_OUTOFMEMORY));
-        }
-        std::ptr::copy_nonoverlapping(wide.as_ptr(), mem.cast::<u16>(), wide.len());
-        let mut prop = PROPVARIANT::default();
-        prop.Anonymous.Anonymous.vt = VT_LPWSTR;
-        prop.Anonymous.Anonymous.Anonymous.pwszVal = PWSTR(mem.cast());
-        let set = store.SetValue(&PKEY_APP_USER_MODEL_ID, &prop);
-        CoTaskMemFree(Some(mem.cast()));
-        set?;
+        let prop = PROPVARIANT::from(APP_USER_MODEL_ID);
+        store.SetValue(&PKEY_APP_USER_MODEL_ID, &prop)?;
         store.Commit()?;
         link.cast::<IPersistFile>()?.Save(&HSTRING::from(file.as_path()), true)
     }
