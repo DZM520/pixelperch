@@ -6,65 +6,89 @@ on:
     paths-ignore:
       - '**.md'
       - 'docs/**'
-      - '.gitattributes'
+      - 'LICENSE'
       - '.gitignore'
+      - '.gitattributes'
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: lumenperch-build
+  group: build-main
   cancel-in-progress: false
 
 jobs:
-  windows:
+  build:
     runs-on: windows-latest
-    timeout-minutes: 30
+    timeout-minutes: 40
+    env:
+      LUMENPERCH_BUILD: ${{ github.run_number }}
     steps:
       - uses: actions/checkout@v4
       - uses: dtolnay/rust-toolchain@stable
-      - uses: Swatinem/rust-cache@v2
       - name: Build
         shell: pwsh
         run: |
-          cargo build --release --locked *> "$env:GITHUB_WORKSPACE\build.log"
-          $code = $LASTEXITCODE
-          Get-Content "$env:GITHUB_WORKSPACE\build.log" -Tail 120
-          exit $code
-      - name: Make the installed-app build (package identity)
-        shell: python
-        run: |
-          p = "target/release/lumenperch.exe"
-          b = open(p, "rb").read()
-          old = b'packageName="PixelPerch.SetupApp"'
-          new = b'packageName="PixelPerch.Personal"'
-          assert len(old) == len(new)
-          assert b.count(old) == 1, b.count(old)
-          open(p, "wb").write(b.replace(old, new))
+          cargo build --release --locked *> build.log
+          if ($LASTEXITCODE -ne 0) { Get-Content build.log -Tail 200; exit $LASTEXITCODE }
       - name: Test
         shell: pwsh
         run: |
-          cargo test --release --locked *> "$env:GITHUB_WORKSPACE\test.log"
-          $code = $LASTEXITCODE
-          Get-Content "$env:GITHUB_WORKSPACE\test.log" -Tail 150
-          exit $code
-      - name: Report failed build
-        if: failure()
+          cargo test --release --locked *> test.log
+          if ($LASTEXITCODE -ne 0) { Get-Content test.log -Tail 200; exit $LASTEXITCODE }
+      - name: Package setup and portable zip
         shell: pwsh
-        env:
-          GH_TOKEN: ${{ github.token }}
         run: |
-          $log = "$env:GITHUB_WORKSPACE\build.log"
-          if (-not (Test-Path $log)) { Set-Content -Path $log -Value "build did not reach cargo build" }
-          $tag = "fail-${{ github.run_number }}"
-          gh release create $tag "$log#build.log" --title $tag --notes "failed build log for run ${{ github.run_number }}"
-      - name: Release
-        shell: pwsh
+          $ErrorActionPreference = 'Stop'
+          $dist = 'dist'
+          New-Item -ItemType Directory -Force $dist | Out-Null
+          # The setup is the binary as built (self-installs as PixelPerch.SetupApp).
+          Copy-Item target\release\lumenperch.exe "$dist\LumenPerch-Setup.exe" -Force
+          # The portable copy is the same binary under its app identity, zipped in a folder of its own.
+          # Windows' embedded package manifest names pixelperch.exe, which is what grants notification identity.
+          $latin = [Text.Encoding]::GetEncoding(28591)
+          $program = $latin.GetString([IO.File]::ReadAllBytes('target\release\lumenperch.exe'))
+          $asSetup = 'packageName="PixelPerch.SetupApp"'
+          if ([regex]::Matches($program, [regex]::Escape($asSetup)).Count -ne 1) {
+            throw 'the program names its package more or less than once'
+          }
+          $box = Join-Path $dist 'portable\LumenPerch'
+          New-Item -ItemType Directory -Force $box | Out-Null
+          [IO.File]::WriteAllBytes((Join-Path $box 'pixelperch.exe'), $latin.GetBytes($program.Replace($asSetup, 'packageName="PixelPerch.Personal"')))
+          Compress-Archive -Path (Join-Path $dist 'portable\LumenPerch') -DestinationPath "$dist\LumenPerch-portable-x64.zip" -Force
+          Remove-Item -Recurse -Force (Join-Path $dist 'portable')
+          Get-FileHash "$dist\LumenPerch-Setup.exe", "$dist\LumenPerch-portable-x64.zip" -Algorithm SHA256 |
+            ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" } |
+            Set-Content "$dist\SHA256SUMS.txt" -Encoding ascii
+          Get-ChildItem $dist | Select-Object Name, Length
+      - name: Publish GitHub release
         env:
           GH_TOKEN: ${{ github.token }}
+        shell: pwsh
         run: |
           $tag = "build-${{ github.run_number }}"
-          $hash = (Get-FileHash target/release/lumenperch.exe -Algorithm SHA256).Hash.ToLower()
-          $notes = "LumenPerch 光栖 1.4.0（$tag），由 main 源码自动构建。`n`n包含：上游 1.4.0 全部更新、多源歌词（含 QQ 音乐）、灵动岛拖动与还原位置、中文三段日期、天气地点兜底、流畅度优化、自定义图标。`n`nSHA-256: $hash"
-          gh release create $tag "target/release/lumenperch.exe#lumenperch.exe" "$env:GITHUB_WORKSPACE\test.log#test.log" --title $tag --notes $notes
+          @"
+          LumenPerch 光栖 $tag
+
+          基于 PixelPerch 1.4.0，保留本仓库自定义功能并继续增强（手动更新提醒、逐字歌词高亮、自定义计时器等）。
+
+          - 安装版：LumenPerch-Setup.exe
+          - 便携版：LumenPerch-portable-x64.zip（解压即用）
+          - 校验：SHA256SUMS.txt
+          "@ | Set-Content notes.md -Encoding utf8
+          gh release view $tag *> $null
+          if ($LASTEXITCODE -eq 0) {
+            gh release upload $tag dist/* notes.md --clobber
+            gh release edit $tag --title "LumenPerch 光栖 $tag" --notes-file notes.md --latest
+          } else {
+            gh release create $tag dist/* --title "LumenPerch 光栖 $tag" --notes-file notes.md --latest
+          }
+      - name: Upload logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: build-logs
+          path: |
+            build.log
+            test.log
