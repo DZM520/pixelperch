@@ -1345,7 +1345,7 @@ mod tests {
     #[test]
     fn the_island_opens_on_hover_without_a_key_by_default() {
         let island = parse("").unwrap().island;
-        assert_eq!(island.open_on, OnOpen::Hover);
+        assert_eq!(island.open_on, OpenOn::Hover);
         assert!(island.key.is("off"));
         assert_eq!(parse("[island]\nopen_on = \"hover\"\nkey = \"off\"").unwrap().island, island);
     }
