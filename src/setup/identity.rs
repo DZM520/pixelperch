@@ -47,10 +47,10 @@ fn ours() -> &'static Signed {
 }
 
 /// As in package\content\AppxManifest.xml, the same for all.
-const NAME: &str = "PixelPerch.Personal";
-const PUBLISHER: &str = "CN=PixelPerch Dev";
-const VERSION: (u16, u16, u16, u16) = (1, 0, 2, 0);
-/// Part of the certificate's subject.
+const NAME: &str = crate::compat::PACKAGE_NAME;
+const PUBLISHER: &str = crate::compat::PACKAGE_PUBLISHER;
+const VERSION: (u16, u16, u16, u16) = crate::compat::PACKAGE_VERSION;
+/// Part of the certificate's subject; `compat::PACKAGE_SUBJECT` is tested against it.
 const SUBJECT: PCWSTR = w!("PixelPerch Dev");
 
 /// In front of the name in the manifest, and the two ends it can have.
@@ -183,7 +183,7 @@ fn add(dir: &Path) -> Result<()> {
     for p in registered() {
         PackageManager::new()?.RemovePackageAsync(&p.Id()?.FullName()?)?.join()?;
     }
-    let file = std::env::temp_dir().join(format!("PixelPerch-{}.msix", std::process::id()));
+    let file = std::env::temp_dir().join(format!("LumenPerch-{}.msix", std::process::id()));
     std::fs::write(&file, ours().package).map_err(|e| Error::new(HRESULT(-1), e.to_string()))?;
     let uri = |p: &Path| Uri::CreateUri(&HSTRING::from(crate::tools::libre::address(p)));
     let done = (|| {
@@ -269,7 +269,8 @@ mod tests {
         // The installed exe's manifest must name the same one.
         let exe = belonging(include_bytes!("../../res/app.manifest"), true).unwrap();
         assert!(String::from_utf8(exe).unwrap().contains(&format!("publisher=\"{PUBLISHER}\" packageName=\"{NAME}\"")));
-        assert!(PUBLISHER.ends_with(&unsafe { SUBJECT.to_string() }.unwrap()));
+        assert_eq!(crate::compat::PACKAGE_SUBJECT, unsafe { SUBJECT.to_string() }.unwrap());
+        assert!(PUBLISHER.ends_with(crate::compat::PACKAGE_SUBJECT));
     }
 
     #[test]

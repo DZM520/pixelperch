@@ -182,6 +182,7 @@ Found 1 event in {} ✓	נמצא אירוע אחד ב-{} ✓
 Found {} events in {} ✓	נמצאו {} אירועים ב-{} ✓
 Frequent	תכופים
 From the section you switch "Daily" on for in the Wallpapers tab	מהקטגוריה שבה הפעלת "יומי" בכרטיסיית תמונות הרקע
+Full date	תאריך מלא
 Full over maximised windows	מלא מעל חלונות מוגדלים
 Full width	רוחב מלא
 GPU	GPU
@@ -495,6 +496,7 @@ Settings error	שגיאה בהגדרות
 Shape	צורה
 Show Windows taskbar	הצג את שורת המשימות של Windows
 Show Windows' taskbar	הצג את שורת המשימות של Windows
+Show date	הצג תאריך
 Show desktop	הצג את שולחן העבודה
 Show hidden icons	הצג סמלים מוסתרים
 Show it	הצג

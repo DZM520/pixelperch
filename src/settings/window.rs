@@ -41,7 +41,7 @@ use crate::calendar::feeds::{self, Check};
 use super::model::{Control, Page, Row, cards, chosen_language, languages, needs, pages, slider_toml, slider_value, toggle_panel};
 use super::widgets::{self, INSET, Look, Pointer, R_CARD, R_CONTROL, WHITE, faint, lit};
 use crate::backup;
-use crate::config::{self, Config, Rgba, Theme};
+use crate::config::{self, ClockDate, Config, Rgba, Theme};
 use crate::i18n::{tr, trf};
 use crate::layout::RectF;
 use crate::log;
@@ -101,6 +101,8 @@ enum Hit {
     Nav(usize),
     Toggle(&'static str, &'static str, bool),
     Choice(&'static str, &'static str, &'static str),
+    /// The closed clock's date switch: on keeps the last chosen format.
+    ClockDateToggle(bool),
     Language(&'static str),
     Slider(usize, RectF),
     Panel(&'static str, bool),
@@ -211,6 +213,8 @@ struct View {
     apps_said: Option<&'static str>,
     /// Why the last change wasn't saved, until one is.
     unsaved: Option<String>,
+    /// The last date format shown on the clock, restored when the switch goes back on.
+    clock_date_last: ClockDate,
     /// The mouse, for what lights up under it.
     ptr: Pointer,
     /// The client area in DIPs.
@@ -394,7 +398,14 @@ impl Win {
             content,
             surface,
             text: TextCache::default(),
-view: View { pages: pages(), page: 0, cfg: read_config(), scroll: 0.0, scroll_to: 0.0, glide: None, drag: None, provider: 0, apps_said: None, unsaved: None, ptr: Pointer::default(), size: (0.0, 0.0), flip: None, support: false },
+            view: {
+                let cfg = read_config();
+                let clock_date_last = if cfg.island.clock_date == ClockDate::None { ClockDate::Day } else { cfg.island.clock_date };
+                View {
+                    pages: pages(), page: 0, cfg, scroll: 0.0, scroll_to: 0.0, glide: None, drag: None, provider: 0, apps_said: None, unsaved: None,
+                    clock_date_last, ptr: Pointer::default(), size: (0.0, 0.0), flip: None, support: false,
+                }
+            },
             hits: Vec::new(),
             finger: None,
             tracking: false,
@@ -746,7 +757,19 @@ view: View { pages: pages(), page: 0, cfg: read_config(), scroll: 0.0, scroll_to
                     None => self.write(t, k, &value),
                 }
             }
-            Hit::Choice(t, k, v) => self.write(t, k, &toml_string(v)),
+            Hit::Choice(t, k, v) => {
+                if t == "island" && k == "clock_date"
+                    && let Some(style) = clock_date_of(v)
+                {
+                    self.view.clock_date_last = style;
+                }
+                self.write(t, k, &toml_string(v));
+            }
+            Hit::ClockDateToggle(on) => {
+                let (next, last) = toggled_clock_date(self.view.cfg.island.clock_date, self.view.clock_date_last, on);
+                self.view.clock_date_last = last;
+                self.write("island", "clock_date", &toml_string(clock_date_key(next)));
+            }
             Hit::Panel(name, on) => {
                 let list = toggle_panel(&self.view.cfg.panels, name, on);
                 if list.is_empty() {
@@ -1081,6 +1104,10 @@ impl View {
     }
 
     fn draw_row(&self, p: &mut Painter, r: RectF, i: usize, row: &Row, hits: &mut Vec<(RectF, Hit)>) {
+        if matches!(row.control, Control::ClockDate) {
+            self.draw_clock_date(p, r, hits);
+            return;
+        }
         // A switch's whole card is pressed to flip it, so the whole card lights up.
         let look = if row.control.flips() { self.ptr.look(r) } else { Look::Idle };
         self.draw_label(p, r, row);
@@ -1127,6 +1154,7 @@ impl View {
             Control::DataFolder => draw_data(p, &self.ptr, r, hits),
             Control::Backup => draw_backup(p, &self.ptr, r, &backup::state(), hits),
             Control::Updates => draw_updates(p, &self.ptr, r, &crate::update::status(), hits),
+            Control::ClockDate => {}
             Control::Language => self.draw_languages(p, r, hits),
             Control::Calendars => {
                 let mut cal = Vec::new();
@@ -1156,6 +1184,81 @@ impl View {
         if has_desc {
             let d = TextStyle { size: 12.0, color: faint(0xA8), ..TextStyle::default() };
             p.text(tr(row.desc), RectF { x: r.x + INSET, y: top + 21.0, w, h: 18.0 }, &d);
+        }
+    }
+
+    /// The clock date row: a "Show date" switch over four format cards, each
+    /// previewing today's date in that style. Wide cards put the switch and
+    /// cards beside the label; narrow ones stack them below it.
+    fn draw_clock_date(&self, p: &mut Painter, r: RectF, hits: &mut Vec<(RectF, Hit)>) {
+        let cur = self.cfg.island.clock_date;
+        let on = cur != ClockDate::None;
+        let wide = clock_date_wide(r.w);
+        let inner_x = r.x + INSET;
+        let inner_w = r.w - 2.0 * INSET;
+        let (label_w, control_x, cards_y, switch_cy) = if wide {
+            (inner_w - CLOCK_CTRL_W - 16.0, r.x + r.w - INSET - CLOCK_CTRL_W, r.y + 42.0, r.y + 20.0)
+        } else {
+            // Center the four cards when the window is too narrow to sit them beside the text.
+            let x = inner_x + (inner_w - CLOCK_CTRL_W).max(0.0) / 2.0;
+            (inner_w, x, r.y + 104.0, r.y + 84.0)
+        };
+        let title = TextStyle { size: 14.0, color: WHITE, ..TextStyle::default() };
+        p.text(tr("Date on the island's clock"), RectF { x: inner_x, y: r.y + 12.0, w: label_w, h: 20.0 }, &title);
+        let desc = TextStyle { size: 12.0, color: faint(0xA8), ellipsis: !wide, ..TextStyle::default() };
+        p.text(tr("Shown beside the time; Windows means your short date"), RectF { x: inner_x, y: r.y + 33.0, w: label_w, h: 36.0 }, &desc);
+
+        let right = control_x + CLOCK_CTRL_W;
+        let st = TextStyle { size: 12.0, color: faint(0xC8), align: Align::Right, ..TextStyle::default() };
+        let words = tr("Show date");
+        let words_w = p.text_width(words, &st).ceil() + 1.0;
+        let text_left = right - widgets::SWITCH_W - 10.0 - words_w;
+        p.text(words, RectF { x: text_left, y: switch_cy - 9.0, w: words_w, h: 18.0 }, &st);
+        let switch_left = right - widgets::SWITCH_W;
+        let toggle_hit = RectF { x: text_left.min(switch_left) - 6.0, y: switch_cy - 16.0, w: right - text_left.min(switch_left) + 6.0, h: 32.0 };
+        widgets::switch_as(p, right, switch_cy, on, self.ptr.look(toggle_hit));
+        hits.push((toggle_hit, Hit::ClockDateToggle(!on)));
+
+        let formats: [(ClockDate, &str, &str); 4] = [
+            (ClockDate::Weekday, "weekday", k!("Weekday")),
+            (ClockDate::Day, "day", k!("Day and month")),
+            (ClockDate::Short, "short", k!("Windows")),
+            (ClockDate::Iso, "iso", k!("Full date")),
+        ];
+        let card_w = (CLOCK_CTRL_W - 3.0 * CLOCK_GAP) / 4.0;
+        for (i, (style, value, label)) in formats.iter().enumerate() {
+            let card = RectF { x: control_x + i as f32 * (card_w + CLOCK_GAP), y: cards_y, w: card_w, h: CLOCK_CARD_H };
+            let look = self.ptr.look(card);
+            let is_on = on && cur == *style;
+            let accent = p.theme.accent;
+            if is_on {
+                let a = match look {
+                    Look::Idle => 0x34,
+                    Look::Hover => 0x44,
+                    Look::Pressed => 0x26,
+                };
+                p.round_rect(card, R_CONTROL, Rgba(accent.0, accent.1, accent.2, a));
+                p.round_rect_stroke(card, R_CONTROL, 1.5, accent);
+            } else {
+                let fill = match look {
+                    Look::Idle => 0x0B,
+                    Look::Hover => 0x15,
+                    Look::Pressed => 0x08,
+                };
+                p.round_rect(card, R_CONTROL, faint(fill));
+                p.round_rect_stroke(card, R_CONTROL, 1.0, faint(if look == Look::Idle { 0x16 } else { 0x24 }));
+            }
+            if look == Look::Pressed {
+                p.round_rect(card, R_CONTROL, Rgba(0, 0, 0, 0x22));
+            }
+            let name_color = if is_on { WHITE } else if on { faint(0xD8) } else { faint(0x98) };
+            let name_style = TextStyle { size: 11.5, weight: if is_on { 600 } else { 400 }, color: name_color, align: Align::Center, ..TextStyle::default() };
+            p.text(tr(label), RectF { x: card.x + 4.0, y: card.y + 5.0, w: card.w - 8.0, h: 16.0 }, &name_style);
+            let sample = crate::taskbar::clock::day_text(*style);
+            let sample_color = if is_on { faint(0xD8) } else if on { faint(0xA8) } else { faint(0x78) };
+            let sample_style = TextStyle { size: 10.5, color: sample_color, align: Align::Center, ..TextStyle::default() };
+            p.text(&sample, RectF { x: card.x + 3.0, y: card.y + 24.0, w: card.w - 6.0, h: 15.0 }, &sample_style);
+            hits.push((card, Hit::Choice("island", "clock_date", value)));
         }
     }
 
@@ -1342,6 +1445,55 @@ const LANG_H: f32 = 42.0;
 const LANG_GAP: f32 = 10.0;
 const LANG_STEP: f32 = LANG_H + LANG_GAP;
 
+/// Clock date cards: four formats in a row, with their examples under the names.
+const CLOCK_GAP: f32 = 8.0;
+const CLOCK_CARD_W: f32 = 78.0;
+const CLOCK_CARD_H: f32 = 46.0;
+const CLOCK_CTRL_W: f32 = 4.0 * CLOCK_CARD_W + 3.0 * CLOCK_GAP;
+const CLOCK_WIDE_H: f32 = 108.0;
+const CLOCK_STACK_H: f32 = 168.0;
+
+fn clock_date_wide(w: f32) -> bool {
+    w - 2.0 * INSET >= CLOCK_CTRL_W + 16.0 + 200.0
+}
+
+fn clock_date_height(w: f32) -> f32 {
+    if clock_date_wide(w) { CLOCK_WIDE_H } else { CLOCK_STACK_H }
+}
+
+fn clock_date_key(d: ClockDate) -> &'static str {
+    match d {
+        ClockDate::None => "none",
+        ClockDate::Weekday => "weekday",
+        ClockDate::Day => "day",
+        ClockDate::Short => "short",
+        ClockDate::Iso => "iso",
+    }
+}
+
+fn clock_date_of(v: &str) -> Option<ClockDate> {
+    match v {
+        "none" => Some(ClockDate::None),
+        "weekday" => Some(ClockDate::Weekday),
+        "day" => Some(ClockDate::Day),
+        "short" => Some(ClockDate::Short),
+        "iso" => Some(ClockDate::Iso),
+        _ => None,
+    }
+}
+
+/// The date style after flipping the switch; `last` remembers the format to
+/// bring back when it is switched on again.
+fn toggled_clock_date(current: ClockDate, last: ClockDate, on: bool) -> (ClockDate, ClockDate) {
+    if on {
+        let next = if last == ClockDate::None { ClockDate::Day } else { last };
+        (next, next)
+    } else {
+        let last = if current != ClockDate::None { current } else { last };
+        (ClockDate::None, last)
+    }
+}
+
 fn languages_in_row(w: f32) -> usize {
     ((w - 2.0 * INSET + LANG_GAP) / (LANG_W + LANG_GAP)).max(1.0) as usize
 }
@@ -1370,6 +1522,7 @@ fn row_height(r: &Row, w: f32, cfg: &Config) -> f32 {
             112.0 + rows as f32 * BUTTON_ROW
         }
         Control::Calendars => calendars::height(feeds::feeds().len()),
+        Control::ClockDate => clock_date_height(w),
         Control::Language => language_height(w),
         _ if r.desc.is_empty() => ROW_H,
         _ => ROW_DESC_H,
@@ -1560,219 +1713,4 @@ fn under(hits: &[(RectF, Hit)], at: Option<(f32, f32)>) -> Option<RectF> {
 }
 
 #[cfg(test)]
-mod tests {
-    use super::*;
-
-    /// The window at its first size, less the title bar.
-    const W: f32 = START_W;
-    const H: f32 = START_H - 32.0;
-
-    fn view(title: &str, ptr: Pointer) -> View {
-        let pages = pages();
-        let page = pages.iter().position(|p| p.title == title).expect("page");
-let mut v = View { pages, page, cfg: Config::default(), scroll: 0.0, scroll_to: 0.0, glide: None, drag: None, provider: 0, apps_said: None, unsaved: None, ptr, size: (W, H), flip: None, support: false };
-        v.clamp_scroll();
-        v
-    }
-
-    fn drawn(name: &str, v: &View) -> Vec<(RectF, Hit)> {
-        let mut hits = Vec::new();
-        crate::ui::painter::shot::take(name, W as u32, H as u32, |p| v.draw(p, true, &mut hits));
-        hits
-    }
-
-    #[test]
-    fn support_sits_at_the_sidebar_foot_only_when_it_fits_under_the_pages() {
-        let n = pages().len();
-        let r = support_spot(H, n).expect("room at the first size");
-        assert!(r.y >= NAV_TOP + n as f32 * NAV_STEP, "under the last page");
-        assert!(r.y + r.h <= H, "inside the window");
-        assert_eq!(support_spot(NAV_TOP + n as f32 * NAV_STEP, n), None, "no room, no link");
-    }
-
-    #[test]
-    fn wechat_support_card_fits_and_sits_above_the_page() {
-        let mut v = view("Data & about", Pointer::default());
-        v.support = true;
-        let hits = drawn("settings-support-qr", &v);
-        let modal = SupportModal::at((W, H));
-        assert!(modal.card.x >= 0.0 && modal.card.x + modal.card.w <= W, "{:?}", modal.card);
-        assert!(modal.card.y >= 0.0 && modal.card.y + modal.card.h <= H, "{:?}", modal.card);
-        assert!(modal.poster.w >= 320.0, "large enough to scan: {:?}", modal.poster);
-        assert!((modal.poster.w / modal.poster.h - 1377.0 / 1876.0).abs() < 0.01);
-        assert!(modal.close.x >= modal.card.x && modal.close.x + modal.close.w <= modal.card.x + modal.card.w);
-        assert!(hits.iter().any(|(_, h)| matches!(h, Hit::SupportCard)));
-        assert!(hits.iter().any(|(_, h)| matches!(h, Hit::SupportClose)));
-        assert!(matches!(hits.last().map(|(_, h)| h), Some(Hit::SupportClose)), "the × is hit first");
-        let small = SupportModal::at((MIN_W, MIN_H - 32.0));
-        assert!(small.card.y >= 0.0 && small.card.y + small.card.h <= MIN_H - 32.0, "{:?}", small.card);
-    }
-
-    #[test]
-    fn every_page_draws_inside_the_window() {
-        for page in pages() {
-            let hits = drawn("settings-any", &view(page.title, Pointer::default()));
-            assert!(hits.iter().any(|(_, h)| !matches!(h, Hit::Nav(_))), "{}", page.title);
-            for (r, h) in &hits {
-                assert!(r.x >= 0.0 && r.x + r.w <= W && r.y + r.h > 0.0, "{}: {h:?} at {r:?}", page.title);
-            }
-        }
-    }
-
-    #[test]
-    fn a_change_that_was_not_saved_says_why() {
-        assert!(why_unsaved(&SaveError::Disk("denied".into())).contains("folder"));
-        assert!(why_unsaved(&SaveError::Refused("bad".into())).contains("config.toml"));
-        let mut v = view("General", Pointer::default());
-        v.unsaved = Some("Not saved. LumenPerch can't write to its folder: C:\\Program Files\\LumenPerch\\data".into());
-        crate::ui::painter::shot::take("settings-unsaved", 900, 300, |p| v.draw(p, true, &mut Vec::new()));
-    }
-
-    #[test]
-    fn a_flipped_switch_slides_from_its_old_side() {
-        let mut v = view("General", Pointer::default());
-        v.flip = Some(("general", "start_with_windows", true, Instant::now()));
-        assert!(v.slid("general", "start_with_windows", true) < 0.2, "just flipped: still near off");
-        assert_eq!(v.slid("general", "other", true), 1.0, "other switches stay put");
-        assert_eq!(v.slid("general", "start_with_windows", false), 0.0, "the change did not take: no slide");
-        v.flip = Some(("general", "start_with_windows", false, Instant::now() - Duration::from_secs(1)));
-        assert_eq!(v.slid("general", "start_with_windows", false), 0.0, "settled off");
-    }
-
-    #[test]
-    fn a_switch_flips_from_anywhere_on_its_row() {
-        let hits = drawn("settings-general", &view("General", Pointer::default()));
-        let (r, _) = hits.iter().find(|(_, h)| matches!(h, Hit::Toggle("general", "start_with_windows", _))).expect("switch row");
-        assert!(r.w > W - SIDEBAR_W - 2.0 * PAD - 1.0 && r.h >= ROW_H, "{r:?}");
-    }
-
-    /// Run with NP_SHOTS set to look at them.
-    /// Long and non-Latin text in the Settings window. Run alone with NP_SHOTS
-    /// set: it changes the app's language while it draws.
-    #[test]
-    #[ignore]
-    fn picture_settings_languages() {
-        use crate::i18n::{Lang, set};
-        for (lang, name) in [(Lang::Ja, "ja"), (Lang::Hi, "hi"), (Lang::De, "de"), (Lang::Ru, "ru"), (Lang::ZhCn, "zh"), (Lang::Ko, "ko"), (Lang::Es, "es"), (Lang::He, "he")] {
-            set(lang);
-            drawn(&format!("settings-taskbar-{name}"), &view("Taskbar", Pointer::default()));
-        }
-        set(Lang::En);
-    }
-
-    #[test]
-    #[ignore = "pictures to look at"]
-    fn picture_settings_about() {
-        drawn("settings-about", &view("Data & about", Pointer::default()));
-        backup::pretend_chosen(&std::env::temp_dir().join("no-such-folder"));
-        crate::i18n::set(crate::i18n::Lang::De);
-        let mut narrow = view("Data & about", Pointer::default());
-        narrow.size = (MIN_W, MIN_H - 32.0);
-        crate::ui::painter::shot::take("settings-backup-narrow", MIN_W as u32, (MIN_H - 32.0) as u32, |p| narrow.draw(p, true, &mut Vec::new()));
-        crate::i18n::set(crate::i18n::Lang::En);
-        backup::forget();
-    }
-
-    #[test]
-    #[ignore = "pictures to look at"]
-    fn picture_settings_ai() {
-        let mut v = view("AI", Pointer::default());
-        v.cfg.ai.hidden = vec!["poe".into(), "kimi".into()];
-        v.cfg.ai.apps = vec![
-            config::AiApp { name: "Claude".into(), target: r"shell:AppsFolder\Claude_pzs8sxrjxfjjc!Claude".into() },
-            config::AiApp { name: "Phind".into(), target: "https://www.phind.com/".into() },
-        ];
-        v.apps_said = Some("The clipboard has no link or program path.");
-        drawn("settings-ai", &v);
-        v.scroll = f32::MAX;
-        v.clamp_scroll();
-        drawn("settings-ai-end", &v);
-        let mut m = view("Music", Pointer::default());
-        m.cfg.music.player = "Spotify.exe".into();
-        drawn("settings-music", &m);
-    }
-
-    #[test]
-    #[ignore = "pictures to look at"]
-    fn picture_settings() {
-        let at = |x: f32, y: f32| Pointer { at: Some((x, y)), down: false };
-        drawn("settings-general", &view("General", at(600.0, 140.0)));
-        let mut language = view("General", at(560.0, 560.0));
-        language.scroll = f32::MAX;
-        language.clamp_scroll();
-        drawn("settings-language", &language);
-        drawn("settings-appearance", &view("Appearance", at(120.0, 98.0)));
-        drawn("settings-taskbar", &view("Taskbar", Pointer { at: Some((697.0, 282.0)), down: true }));
-        drawn("settings-tabs", &view("Tabs", at(780.0, 190.0)));
-        drawn("settings-data", &view("Data & about", at(330.0, 205.0)));
-        drawn("settings-calendar", &view("Calendar", Pointer::default()));
-        let mut narrow = view("Taskbar", at(330.0, 210.0));
-        narrow.size = (MIN_W, MIN_H - 32.0);
-        let mut hits = Vec::new();
-        crate::ui::painter::shot::take("settings-narrow", MIN_W as u32, (MIN_H - 32.0) as u32, |p| narrow.draw(p, true, &mut hits));
-    }
-
-    #[test]
-    fn buttons_that_dont_fit_go_on_the_next_line() {
-        let labels = ["Check for updates", "Project page", "Releases", "Support LumenPerch"];
-        assert_eq!(button_rows(&labels, 900.0), [0, 0, 0, 0]);
-        assert_eq!(button_rows(&labels, 460.0), [0, 0, 0, 1]);
-        assert_eq!(button_rows(&labels, 10.0), [0, 1, 2, 3], "one a line at worst, never an empty line");
-    }
-
-    #[test]
-    fn rows_of_a_card_touch_and_cards_stand_apart() {
-        let (ys, total) = stack(&[50.0, 64.0, 50.0, 120.0], &[0..2, 2..3, 3..4]);
-        assert_eq!(ys, [0.0, 50.0, 114.0 + CARD_GAP, 164.0 + 2.0 * CARD_GAP]);
-        assert_eq!(total, 284.0 + 2.0 * CARD_GAP);
-        assert_eq!(stack(&[], &[]), (vec![], 0.0));
-    }
-
-    #[test]
-    fn the_pointer_is_over_the_topmost_thing() {
-        let a = RectF { x: 0.0, y: 0.0, w: 100.0, h: 40.0 };
-        let b = RectF { x: 60.0, y: 10.0, w: 20.0, h: 20.0 };
-        let hits = [(a, Hit::Nav(0)), (b, Hit::OpenData)];
-        assert_eq!(under(&hits, Some((70.0, 20.0))), Some(b));
-        assert_eq!(under(&hits, Some((10.0, 20.0))), Some(a));
-        assert_eq!(under(&hits, Some((10.0, 50.0))), None);
-        assert_eq!(under(&hits, None), None);
-    }
-
-    #[test]
-    fn a_wheel_step_glides_from_where_the_page_is_to_where_it_is_going() {
-        let now = Instant::now();
-        let g = ScrollGlide::new(0.0, 60.0, now);
-        assert_eq!(g.at(now), (0.0, false), "the step starts where the page was");
-        let (early, done) = g.at(now + Duration::from_millis(45));
-        let (late, done_late) = g.at(now + Duration::from_millis(105));
-        assert!(early > 0.0 && early < late && late < 60.0 && !done && !done_late, "{early} {late}");
-        assert!(60.0 - late < 60.0 - early, "eases out: slower near the end");
-        assert_eq!(g.at(now + Duration::from_millis(200)), (60.0, true));
-        assert_eq!(g.at(now + Duration::from_secs(2)), (60.0, true));
-    }
-
-    #[test]
-    fn the_scroll_and_where_the_wheel_is_taking_it_stay_on_the_page() {
-        let mut v = view("General", Pointer::default());
-        let max = v.max_scroll();
-        assert!(max > 0.0, "the General page scrolls at this size");
-        v.scroll = f32::MAX;
-        v.scroll_to = f32::MAX;
-        v.glide = Some(ScrollGlide::new(0.0, f32::MAX, Instant::now()));
-        v.clamp_scroll();
-        assert_eq!((v.scroll, v.scroll_to, v.glide.map(|g| g.to)), (max, max, Some(max)));
-        v.scroll = -20.0;
-        v.scroll_to = -20.0;
-        v.clamp_scroll();
-        assert_eq!((v.scroll, v.scroll_to), (0.0, 0.0));
-    }
-
-    #[test]
-    fn a_dragged_slider_redraws_only_when_its_value_changes() {
-        assert!(!slider_moved(10.0, 10.0, 1.0));
-        assert!(!slider_moved(10.0, 10.006, 1.0), "sub-step moves still show 10");
-        assert!(slider_moved(10.0, 11.0, 1.0));
-        assert!(slider_moved(40.0, 45.0, 5.0));
-    }
-}
+mod tests;

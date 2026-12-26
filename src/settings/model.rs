@@ -3,7 +3,7 @@
 
 use std::ops::Range;
 
-use crate::config::{Backdrop, Rgba, BarApps, BatteryOpens, QuickButton, StartLogo, BarEdge, BarHide, BarMonitors, BarShape, BarSpeed, BarWidth, ClockDate, Config, Dodge, FollowMode, Idle, OpenOn, PANELS, Shape, SortBy, VerticalAlign, with_panel};
+use crate::config::{Backdrop, Rgba, BarApps, BatteryOpens, QuickButton, StartLogo, BarEdge, BarHide, BarMonitors, BarShape, BarSpeed, BarWidth, Config, Dodge, FollowMode, Idle, OpenOn, PANELS, Shape, SortBy, VerticalAlign, with_panel};
 use crate::i18n::Lang;
 use crate::layout::{OPEN_WIDTH_MIN, SLIM_H_MAX, SLIM_H_MIN};
 use crate::panels::PanelId;
@@ -52,6 +52,8 @@ pub enum Control {
     AiAdd,
     /// The music player the island follows.
     Player,
+    /// The closed island's date: a switch, then four format cards with examples.
+    ClockDate,
     /// The languages as chips (`general.language`).
     Language,
     /// Puts the island back at the top centre.
@@ -90,6 +92,7 @@ impl Control {
                 | Control::Backup
                 | Control::Updates
                 | Control::Calendars
+                | Control::ClockDate
                 | Control::Language
                 | Control::AiAssistants
                 | Control::AiAdd
@@ -200,24 +203,7 @@ pub fn pages() -> Vec<Page> {
                 row(
                     k!("Date on the island's clock"),
                     k!("Shown beside the time; Windows means your short date"),
-                    Control::Choice {
-                        table: "island",
-                        key: "clock_date",
-                        options: &[
-                            ("none", k!("Off")),
-                            ("weekday", k!("Weekday")),
-                            ("day", k!("Day and month")),
-                            ("short", k!("Windows")),
-                            ("iso", "2026-12-31"),
-                        ],
-                        get: |c| match c.island.clock_date {
-                            ClockDate::None => "none",
-                            ClockDate::Weekday => "weekday",
-                            ClockDate::Day => "day",
-                            ClockDate::Short => "short",
-                            ClockDate::Iso => "iso",
-                        },
-                    },
+                    Control::ClockDate,
                 ),
                 row(
                     k!("Thin line while music plays"),
@@ -781,7 +767,7 @@ mod tests {
 
     #[test]
     fn rows_are_grouped_into_cards() {
-        assert_eq!(cards_of("General"), [0..3, 3..9, 9..13, 13..14]);
+        assert_eq!(cards_of("General"), [0..3, 3..9, 9..10, 10..11, 11..13, 13..14]);
         // The theme cards stand alone; sizes and corners each have their own card.
 assert_eq!(cards_of("Appearance"), [0..1, 1..5, 5..10, 10..13, 13..14]);
         let behaviour = cards_of("Behaviour");

@@ -9,14 +9,18 @@ on:
       - 'LICENSE'
       - '.gitignore'
       - '.gitattributes'
-      - '.github/workflows/**'
   workflow_dispatch:
+    inputs:
+      publish:
+        description: 'Publish a GitHub release for this run (main only)'
+        type: boolean
+        default: false
 
 permissions:
   contents: write
 
 concurrency:
-  group: build-main
+  group: build-${{ github.ref }}
   cancel-in-progress: false
 
 jobs:
@@ -27,7 +31,16 @@ jobs:
       LUMENPERCH_BUILD: ${{ github.run_number }}
     steps:
       - uses: actions/checkout@v4
-      - uses: dtolnay/rust-toolchain@stable
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: 1.101.0
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: Clippy
+        shell: pwsh
+        run: |
+          cargo clippy --all-targets --locked -- -D warnings *> clippy.log
+          if ($LASTEXITCODE -ne 0) { Get-Content clippy.log -Tail 200; exit $LASTEXITCODE }
       - name: Build
         shell: pwsh
         run: |
@@ -63,12 +76,24 @@ jobs:
             ForEach-Object { "$($_.Hash.ToLower())  $(Split-Path $_.Path -Leaf)" } |
             Set-Content "$dist\SHA256SUMS.txt" -Encoding ascii
           Get-ChildItem $dist | Select-Object Name, Length
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: LumenPerch-build-${{ github.run_number }}
+          path: |
+            dist/LumenPerch-Setup.exe
+            dist/LumenPerch-portable-x64.zip
+            dist/SHA256SUMS.txt
+          retention-days: 14
       - name: Publish GitHub release
+        if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ github.token }}
         shell: pwsh
         run: |
+          $ErrorActionPreference = 'Stop'
           $tag = "build-${{ github.run_number }}"
+          $repo = "${{ github.repository }}"
           @"
           LumenPerch 光栖 $tag
 
@@ -78,6 +103,21 @@ jobs:
           - 便携版：LumenPerch-portable-x64.zip（解压即用）
           - 校验：SHA256SUMS.txt
           "@ | Set-Content notes.md -Encoding utf8
+          $base = "https://github.com/$repo/releases/download/$tag"
+          $assets = foreach ($name in 'LumenPerch-Setup.exe', 'LumenPerch-portable-x64.zip', 'SHA256SUMS.txt') {
+            [ordered]@{
+              name = $name
+              size = (Get-Item "dist\$name").Length
+              browser_download_url = "$base/$name"
+            }
+          }
+          $version = [ordered]@{
+            tag_name = $tag
+            published_at = (Get-Date).ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ')
+            html_url = "https://github.com/$repo/releases/tag/$tag"
+            assets = @($assets)
+          }
+          $version | ConvertTo-Json -Depth 5 | Set-Content dist\version.json -Encoding utf8
           gh release view $tag *> $null
           if ($LASTEXITCODE -eq 0) {
             gh release upload $tag dist/* notes.md --clobber
@@ -85,11 +125,25 @@ jobs:
           } else {
             gh release create $tag dist/* --title "LumenPerch 光栖 $tag" --notes-file notes.md --latest
           }
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          # Keep the download page's static manifest in step with the release.
+          Copy-Item dist\version.json docs\version.json -Force
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add docs/version.json
+          if (-not (git diff --cached --quiet)) {
+            git commit -m "docs: sync downloadable version $tag"
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
+          }
       - name: Upload logs on failure
         if: failure()
         uses: actions/upload-artifact@v4
         with:
           name: build-logs
           path: |
+            clippy.log
             build.log
             test.log
+          if-no-files-found: ignore

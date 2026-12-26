@@ -1,0 +1,43 @@
+name: CI
+
+on:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: windows-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@master
+        with:
+          toolchain: 1.101.0
+          components: rustfmt, clippy
+      - uses: Swatinem/rust-cache@v2
+      - name: Clippy
+        shell: pwsh
+        run: |
+          cargo clippy --all-targets --locked -- -D warnings *> clippy.log
+          if ($LASTEXITCODE -ne 0) { Get-Content clippy.log -Tail 200; exit $LASTEXITCODE }
+      - name: Test
+        shell: pwsh
+        run: |
+          cargo test --release --locked *> test.log
+          if ($LASTEXITCODE -ne 0) { Get-Content test.log -Tail 200; exit $LASTEXITCODE }
+      - name: Upload logs on failure
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ci-logs
+          path: |
+            clippy.log
+            test.log
+          if-no-files-found: ignore

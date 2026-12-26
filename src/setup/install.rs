@@ -24,7 +24,7 @@ use crate::window::overlay::CLASS_NAME;
 
 /// The embedded package manifest (package/pixelperch.msix) names this
 /// executable; Windows only gives that name the app's notification identity.
-pub const EXE: &str = "pixelperch.exe";
+pub const EXE: &str = crate::compat::EXE_NAME;
 const NEW: &str = "pixelperch.new";
 /// What an update took the place of.
 const OLD: &str = "pixelperch.old";
@@ -259,7 +259,7 @@ fn shortcut_file() -> Option<PathBuf> {
 
 /// The app's package identity names this id; Windows' taskbar looks its icon
 /// up through the Start menu shortcut that has the same AppUserModelID.
-const APP_USER_MODEL_ID: &str = "PixelPerch.Personal_m4v0krknvcxs2!PixelPerch";
+const APP_USER_MODEL_ID: &str = crate::compat::APP_USER_MODEL_ID;
 const PKEY_APP_USER_MODEL_ID: PROPERTYKEY = PROPERTYKEY { fmtid: GUID::from_u128(0x9f4c2855_9f79_4b39_a8d0_e1d42de1d5f3), pid: 5 };
 
 /// In the Start menu. The app has no window to show, so it opens Settings.

@@ -15,9 +15,20 @@ cargo build --release                   # 1 to 4 minutes (LTO)
 powershell -ExecutionPolicy Bypass -File scripts\install.ps1    # build, then install to .\app and start
 python scripts\pictures.py              # draws docs\pictures again (needs Pillow)
 python scripts\film.py                  # the README's film, link.png and dist\film.mp4 (needs ffmpeg too)
-powershell -ExecutionPolicy Bypass -File scripts\release.ps1 -Version 1.2.3 -Notes "..." -Arm64 -Publish
+powershell -ExecutionPolicy Bypass -File scripts\release.ps1 -Version 1.2.3 -Arm64   # local signed artifacts only; -Publish is disabled
 powershell -ExecutionPolicy Bypass -File scripts\store.ps1      # the Microsoft Store's package, into dist
 ```
+
+- Public releases come from `.github/workflows/build.yml`: push to `main` runs
+  Clippy/tests/package and uploads an artifact; publishing requires a manual
+  `workflow_dispatch` on `main` with `publish=true`. PR checks live in
+  `.github/workflows/ci.yml`. The toolchain is pinned in `rust-toolchain.toml`
+  (1.101.0) with Clippy and rustfmt. No `cargo fmt --check` gate: the codebase
+  predates rustfmt's default style and a whole-repo reformat is not intended.
+  Clippy runs with `-D warnings`; pre-existing 1.4.0 lints under Rust 1.101 are
+  allowed as a baseline at the top of `src/main.rs` — do not add new allows.
+- `scripts\release.ps1` keeps its `-Publish` switch only to fail loudly; do not
+  add a second publishing path.
 
 - Rust 2024, `windows` crate 0.101, MSVC toolchain. `.cargo/config.toml` links
   the C runtime statically, so no redistributable is needed.
@@ -252,8 +263,11 @@ Installing is per user: no administrator, an entry in `HKCU\...\Uninstall`, a
 Start menu shortcut, and the Run entry the app itself writes at its start.
 
 **Package identity** (`setup/identity.rs`). Reading notifications needs one. A
-small signed package (`package\lumenperch.msix`) with an "external location"
-gives it to the exe in its folder.
+small signed package (`package\pixelperch.msix` and its Windows 10 / ARM64
+variants) with an "external location" gives it to the exe in its folder.
+The upstream PixelPerch strings (package name, certificate subject, AppUserModelID,
+update signing domain) are centralized in `src/compat.rs` and tested against the
+manifests/scripts; `docs/compat.md` lists what must stay unchanged and why.
 
 - Windows ends every process of a package when the package is removed. So the
   setup must not belong to it: as built, the manifest names a package that
@@ -263,8 +277,8 @@ gives it to the exe in its folder.
   that name into it. Copies up to 1.3.0 still had the setup's name, and "Set up"
   in the Notifications tab did nothing (#253): `identity::set_up` now renames
   such an exe first (`install::become_app`), then registers and starts again.
-- Windows 10 and ARM64 have packages of their own (`lumenperch-win10.msix`,
-  `lumenperch-arm64.msix`) with a second certificate, made by
+- Windows 10 and ARM64 have packages of their own (`pixelperch-win10.msix`,
+  `pixelperch-arm64.msix`) with a second certificate, made by
   `make-package.ps1 -Others`, so nobody on Windows 11 x64 is asked again.
 - The certificate's key was destroyed after signing (`make-package.ps1`), so
   trusting it can't be abused. A new package therefore means a new certificate
@@ -273,40 +287,46 @@ gives it to the exe in its folder.
 - The setup runs in the downloads folder and asks for an administrator, so it
   loads DLLs only from System32 (`build.rs`, `setup::run`). Keep that.
 
-**Updates** (`src/update/`). 20 seconds after the start and then every hour,
-the app reads `update.json` from the newest GitHub release. It holds
-the version, size, SHA-256 and an ECDSA P-256 signature over all three, checked
-with `res\update-key.txt`. A newer version is fetched, checked, and offered; it
-is installed only on a click.
+**Updates** (`src/update/`). In this fork the official auto-installer is off
+(`PATCHED`). The patched build reads `version.json` from `FEED` first (static
+manifest served by GitHub Pages and attached to each release), and only falls
+back to `https://api.github.com/repos/huuohuo/lumenperch/releases/latest` when
+the manifest is missing or has no tag; an older `build-49` release has no
+`version.json`, so keep that fallback. `check_patched` compares the tag with
+`LUMENPERCH_BUILD` every six hours. `docs/index.html` uses the same
+`version.json` first and the API second.
 
-- `signed_text` in `update/offer.rs` and the text in `scripts\sign-update.ps1`
-  must stay the same.
+The upstream update code (`look`, `offer.rs`) is retained for reference: it
+reads `update.json` and verifies an ECDSA P-256 signature with
+`res\update-key.txt`. `signed_text` in `update/offer.rs` and the text in
+`scripts\sign-update.ps1` must stay the same (`compat::UPDATE_SIGN_DOMAIN`).
+
 - To try updates without GitHub, build with `LUMENPERCH_FEED` set to an address
   such as `http://127.0.0.1:8765/` and serve the two files there. `release.ps1`
   clears that variable.
 
 ## Making a release
 
-1. Everything committed, tests green, on the branch that is pushed.
-2. The update key is in `..\LumenPerch-Keys\update-key.txt`, next to the
+1. Everything committed, tests green on `main`.
+2. Run the `Build LumenPerch` workflow **on `main`** with `publish=true`
+   (`workflow_dispatch`). It runs Clippy, tests, packages, creates
+   `build-<run>` with `LumenPerch-Setup.exe`, `LumenPerch-portable-x64.zip`,
+   `SHA256SUMS.txt` and `version.json`, then commits `docs/version.json` back
+   to `main` for GitHub Pages. A plain push to `main` only builds and uploads
+   an artifact; it never publishes.
+3. `scripts\release.ps1` builds local signed-update artifacts into `dist\` for
+   the upstream updater only. Its `-Publish` switch now throws: do not create
+   `v*` releases or a second release path.
+4. The update key is in `..\LumenPerch-Keys\update-key.txt`, next to the
    repository, never inside it. **Never print, commit or upload it.** If it is
    lost, installed copies can't be updated any more. Don't run `make-keys.ps1`
    on a PC without it: that would make a different key.
-3. `scripts\release.ps1 -Version X.Y.Z -Notes "..." -Arm64 -Publish` (with
-   `-Gh <path>` if the GitHub CLI isn't on `PATH`). It sets the version in
-   `Cargo.toml`, tests, builds, signs, commits, tags, pushes, and creates the
-   release with all its files. Without `-Publish` it only fills `dist\`, but it
-   changes the version in `Cargo.toml` all the same: put that back after a trial,
-   and never install a trial that carries the coming version, as it wouldn't
-   update to the real one.
-4. A release always has these six files, under exactly these names:
-   `PixelPerch-Setup.exe`, `LumenPerch-portable-x64.zip`, `update.json`, and
-   `PixelPerch-Setup-arm64.exe`, `LumenPerch-portable-arm64.zip`,
-   `update-arm64.json`. If the script stops after the tag was pushed, create the
-   release by hand with all six (`gh release create vX.Y.Z <files> --latest`).
-5. **Only the owner says when.** Nothing is pushed or published before that: not
-   the code, the tag, the release or the wiki. The Store's package and texts
+5. **Only the owner says when.** Nothing is published before that: not the
+   code, the tag, the release or the wiki. The Store's package and texts
    (`package\store\listing.md`) are made for the same version.
+6. Check `docs/TESTING.md` before announcing a release. The date format row in
+   Settings (C scheme: switch + four example cards) and the patched update
+   manifest fallback are on that list.
 
 ## The Microsoft Store's copy
 
@@ -521,8 +541,8 @@ Since then, work follows GitHub issues: each fix is its own commit naming the
 issue, the issue is closed with "coming in the next update", and releases
 gather several days of fixes.
 
-Latest release: 1.3.0 (2026-12-16), the most stable one so far, and about 2.9 MB
-instead of 5.2. New in it, and where it is:
+Latest release: `build-49` (2026-12-26) for this fork; upstream 1.3.0 was the
+most stable release before it, about 2.9 MB instead of 5.2. New in 1.3.0, and where it is:
 
 - **Opacity** (`[island] opacity`, 20 to 100): `Theme::with_opacity`. One the
   user chose skips the minimum `render::glass_tint` keeps when there is no blur.
@@ -623,3 +643,8 @@ The wiki is a git repository of its own (`PixelPerch.wiki.git`, branch
   game. "Set up" in a portable copy (#253) wasn't tried from start to end, and the
   first person who reported #253 had the right name in the exe, so may have another
   cause.
+- See `docs/TESTING.md` for the maintained manual smoke checklist: Store
+  update path, mixed-DPI dual screens, Windows 10 tray/dock/Store builds, ARM64
+  real hardware, Office conversion while Office is open, administrator program
+  GUID icons, SpotiFast, the date setting's wide/narrow layouts and switch
+  memory, and the static `version.json` plus API fallback.

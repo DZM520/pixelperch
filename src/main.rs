@@ -2,6 +2,34 @@
 #![windows_subsystem = "windows"]
 // Modules are wired up task by task; remove this allow in Task 17.
 #![allow(dead_code)]
+// Clippy gate baseline for Rust 1.101: these lints fire on pre-existing 1.4.0
+// code. They stay allowed so CI can run `-D warnings` and catch everything
+// else; burn this list down in follow-up cleanups, never extend it casually.
+#![allow(
+    clippy::assertions_on_constants,
+    clippy::bool_assert_comparison,
+    clippy::chunks_exact_to_as_chunks,
+    clippy::clone_on_copy,
+    clippy::cloned_ref_to_slice_refs,
+    clippy::collapsible_if,
+    clippy::double_ended_iterator_last,
+    clippy::explicit_auto_deref,
+    clippy::field_reassign_with_default,
+    clippy::items_after_test_module,
+    clippy::let_unit_value,
+    clippy::manual_checked_ops,
+    clippy::manual_range_contains,
+    clippy::map_entry,
+    clippy::misnamed_getters,
+    clippy::question_mark,
+    clippy::redundant_pattern_matching,
+    clippy::too_many_arguments,
+    clippy::type_complexity,
+    clippy::unnecessary_fold,
+    clippy::unnecessary_lazy_evaluations,
+    clippy::unnecessary_sort_by,
+    clippy::wrong_self_convention
+)]
 
 #[macro_use]
 mod i18n;
@@ -15,6 +43,7 @@ mod controls;
 mod notes;
 mod notifications;
 mod config;
+mod compat;
 mod events;
 mod kept;
 mod launch;

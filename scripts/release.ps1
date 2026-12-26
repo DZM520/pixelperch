@@ -1,13 +1,13 @@
-# Makes a release: raises the version, tests, builds the one file people
-# download and signs it for the updater.
+# Builds the local signed-update artifacts of the upstream updater.
 #
-#   powershell -ExecutionPolicy Bypass -File scripts\release.ps1 -Version 1.0.1 -Notes "What is new"
-#   ... the same with -Publish: commits, tags, pushes and puts it on GitHub
+#   powershell -ExecutionPolicy Bypass -File scripts\release.ps1 -Version 1.0.1
 #
-# Needs the private key made by make-keys.ps1, and for -Publish the GitHub
-# CLI (gh), signed in. Installed copies find the release within an hour.
-# Since 1.4.0 always with -Arm64: ARM copies look for update-arm64.json in the
-# newest release, and find no update in one without it.
+# LumenPerch's public builds are built and published only by
+# .github/workflows/build.yml: run "Build LumenPerch" on main with
+# publish=true. -Publish is kept only to fail loudly, so a v* release can
+# never replace the newest build-N release. Needs the private key made by
+# make-keys.ps1. Since 1.4.0 always with -Arm64: ARM copies look for
+# update-arm64.json in the newest release.
 param(
     [Parameter(Mandatory = $true)][ValidatePattern('^\d+\.\d+\.\d+$')][string]$Version,
     [string]$Notes = '',
@@ -18,6 +18,9 @@ param(
     [switch]$Publish
 )
 $ErrorActionPreference = 'Stop'
+if ($Publish) {
+    throw 'LumenPerch releases come from .github/workflows/build.yml: run "Build LumenPerch" on main with publish=true. -Publish is disabled here so a v* release cannot replace the newest build-N.'
+}
 $root = Split-Path $PSScriptRoot
 if (-not $Keys) { $Keys = Join-Path (Split-Path $root) 'LumenPerch-Keys' }
 # The owner's Rust; elsewhere the usual one is used.
@@ -78,15 +81,4 @@ try {
         $setup, $zip, $offer
     }
     Write-Host "Ready: $($files -join ', ')"
-
-    if (-not $Publish) { return }
-    if (git status --porcelain) {
-        Step 'Commit' { git commit -q -m "chore: release $Version" -- Cargo.toml Cargo.lock }
-    }
-    Step 'Tag' { git tag "v$Version" }
-    Step 'Push' { git push origin HEAD "v$Version" }
-    # All files at once: "latest" must never have one without the others.
-    $text = Join-Path $dist 'notes.md'
-    [IO.File]::WriteAllText($text, $(if ($Notes) { $Notes } else { "LumenPerch $Version" }))
-    Step 'Release' { & $Gh release create "v$Version" @files --title "LumenPerch $Version" --notes-file $text --latest }
 } finally { Pop-Location }

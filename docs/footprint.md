@@ -2,6 +2,8 @@
 
 TM memory = private working set (what Task Manager shows). Private bytes = committed memory incl. graphics driver. CPU = average over the run, as % of all logical CPUs.
 
+> **Status:** the rows below are the original 2026-12-06 samples taken before the 1.4.0 changes; keep them for comparison only. The current build-49 figures live in the README section “内存与功耗” (recorded 2026-12-26 on an i7-13700HX: private memory ~77 MB, working set ~109 MB, idle CPU ~0.08% of one core / ~0.003% across 24 threads over a 20 s idle sample; power was estimated from CPU, not measured with an external meter). Do not merge the two tables: they use different code revisions and labels.
+
 | Label | Date | Seconds | Avg TM memory MB | Max TM memory MB | Avg private bytes MB | Avg CPU % |
 |---|---|---|---|---|---|---|
 | T3 collapsed idle | 2026-12-06 15:08 | 60 | 24.6 | 24.6 | 48.1 | 0 |

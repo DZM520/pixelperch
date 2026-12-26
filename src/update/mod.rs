@@ -35,7 +35,10 @@ const BUILD: &str = match option_env!("LUMENPERCH_BUILD") {
     Some(s) => s,
     None => "",
 };
-/// This patched fork's newest release, queried without authentication.
+/// Static manifest written by the release workflow, served from GitHub Pages
+/// and carried as a release asset. Avoids the unauthenticated API limit.
+const VERSION_FILE: &str = "version.json";
+/// Fallback when an older release has no `version.json`; unauthenticated API.
 const OWN_RELEASES: &str = "https://api.github.com/repos/huuohuo/lumenperch/releases/latest";
 /// The patched build asks at most every six hours, and on demand.
 const MANUAL_EVERY: Duration = Duration::from_secs(6 * 60 * 60);
@@ -204,16 +207,35 @@ fn newer_build(tag: &str, current: &str) -> bool {
     }
 }
 
-/// The patched fork has no auto-install: it only asks GitHub for the latest
-/// build tag and lets the user know when there is something newer.
+/// The release tag in either `version.json` or GitHub's release JSON.
+fn tag_of(json: &serde_json::Value) -> Option<&str> {
+    let tag = json.get("tag_name").and_then(|v| v.as_str()).unwrap_or("").trim();
+    (!tag.is_empty()).then_some(tag)
+}
+
+/// Reads the latest tag from the static manifest first and only falls back
+/// to GitHub's API when an older release has no manifest or it is unreachable.
+fn latest_tag(net: &Net) -> Result<String, String> {
+    match net.json(&format!("{FEED}{VERSION_FILE}")) {
+        Ok(Some(json)) => {
+            if let Some(tag) = tag_of(&json) {
+                return Ok(tag.to_string());
+            }
+            log::debug("update: version.json has no tag; trying the GitHub API");
+        }
+        Ok(None) => log::debug("update: no version.json in the latest release; trying the GitHub API"),
+        Err(e) => log::debug(&format!("update: static version.json unavailable ({e}); trying the GitHub API")),
+    }
+    let json = net.json(OWN_RELEASES).map_err(|e| e.to_string())?.ok_or("no release to be found")?;
+    tag_of(&json).map(str::to_string).ok_or_else(|| "the release has no tag".into())
+}
+
+/// The patched fork has no auto-install: it only asks for the latest build
+/// tag and lets the user know when there is something newer.
 fn check_patched() -> Result<Status, String> {
     let net = Net::new().map_err(|e| e.to_string())?;
-    let json = net.json(OWN_RELEASES).map_err(|e| e.to_string())?.ok_or("no release to be found")?;
-    let tag = json.get("tag_name").and_then(|v| v.as_str()).unwrap_or("").trim();
-    if tag.is_empty() {
-        return Err("the release has no tag".into());
-    }
-    Ok(if newer_build(tag, BUILD) { Status::Newer(tag.to_string()) } else { Status::Latest })
+    let tag = latest_tag(&net)?;
+    Ok(if newer_build(&tag, BUILD) { Status::Newer(tag) } else { Status::Latest })
 }
 
 fn run_manual(tx: &EventSender, asked: &Receiver<()>, by_itself: bool) {
@@ -362,6 +384,16 @@ mod tests {
         assert!(!newer_build("build-32", "build-33"));
         // A local build without a number never nags.
         assert!(!newer_build("build-34", ""));
+    }
+
+    #[test]
+    fn reads_the_tag_from_static_or_api_json() {
+        let static_manifest: serde_json::Value = serde_json::from_str(r#"{"tag_name":"build-64","assets":[]}"#).unwrap();
+        let api_json: serde_json::Value = serde_json::from_str(r#"{"tag_name":"build-65"}"#).unwrap();
+        assert_eq!(tag_of(&static_manifest), Some("build-64"));
+        assert_eq!(tag_of(&api_json), Some("build-65"));
+        assert_eq!(tag_of(&serde_json::json!({"tag_name": "  "})), None);
+        assert_eq!(tag_of(&serde_json::json!({})), None);
     }
 
     #[test]

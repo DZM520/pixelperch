@@ -117,7 +117,7 @@
     <div class="feature"><b>桌面小工具</b><span>天气、磁盘、自定义分钟计时器、日历、待办、便签与截图工具。</span></div>
     <div class="feature"><b>任务栏增强</b><span>玻璃质感任务栏、应用预览与中键关闭窗口，可替代系统任务栏。</span></div>
     <div class="feature"><b>桌面整理</b><span>桌面图标收纳架、壁纸工具与窗口置顶、剪贴板等效率面板。</span></div>
-    <div class="feature"><b>手动更新提醒</b><span>定时查询 GitHub 最新构建并提示，由你决定何时下载更新。</span></div>
+    <div class="feature"><b>手动更新提醒</b><span>优先读取静态版本清单并提示，由你决定何时下载更新。</span></div>
   </section>
 
   <footer>
@@ -143,10 +143,22 @@
     const mb = bytes / 1048576;
     return mb >= 1 ? mb.toFixed(1) + ' MB' : Math.max(1, Math.round(bytes / 1024)) + ' KB';
   }
-  try {
+  async function loadRelease() {
+    // Prefer the static manifest synced by the release workflow; fall back to
+    // GitHub's API for older releases or when Pages hasn't caught up yet.
+    try {
+      const local = await fetch('version.json?ts=' + Date.now(), { cache: 'no-store' });
+      if (local.ok) {
+        const data = await local.json();
+        if (data && data.tag_name) return data;
+      }
+    } catch (_) {}
     const res = await fetch(api, { headers: { Accept: 'application/vnd.github+json' } });
     if (!res.ok) throw new Error('HTTP ' + res.status);
-    const rel = await res.json();
+    return res.json();
+  }
+  try {
+    const rel = await loadRelease();
     const tag = rel.tag_name || 'latest';
     ver.textContent = '最新版本 · ' + tag;
     if (rel.published_at) date.textContent = new Date(rel.published_at).toLocaleDateString('zh-CN');

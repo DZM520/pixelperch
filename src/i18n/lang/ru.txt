@@ -52,6 +52,7 @@ Ctrl+Shift+Space	Ctrl+Shift+Пробел
 Device Manager	Диспетчер устройств
 Disk Management	Управление дисками
 Environment variables	Переменные среды
+Full date	Полная дата
 Group Policy	Групповая политика
 Hover	Наведение
 Local Security Policy	Локальная политика безопасности
@@ -444,6 +445,7 @@ Settings error	Ошибка параметров
 Shape	Форма
 Show Windows taskbar	Показать панель задач Windows
 Show Windows' taskbar	Показать панель задач Windows
+Show date	Показать дату
 Show desktop	Показать рабочий стол
 Show hidden icons	Показать скрытые значки
 Show it	Показать
